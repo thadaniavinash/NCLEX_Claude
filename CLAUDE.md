@@ -345,8 +345,10 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   3–6 interventions each with a rationale; scenario `carePlans` with `id`), `cp-eval` (goal met / partly met / not met,
   evidence, continue / revise / resolved; `carePlanEvaluations`, `plan` = plan id; "Evaluate" opens `cp-eval:<id>`),
   `ipcp` (discipline, problem, shared goal, plan, how communicated; `interprofessional`), `teaching` (learners,
-  readiness, methods, content, response, teach-back; `teaching`), `handoff` (I-PASS with the receiver's synthesis
-  required; `handoffs`). Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
+  readiness, methods, content, response, teach-back; `teaching`), `handoff` (`handoffs`; format from the scenario's
+  `handoffFormat`: `ISBAR` (default; user decision, Dec 2026: best for novice students, same structure as the SBAR call)
+  or `I-PASS`; each report stores its `format`, so older reports still display after a switch; the read-back /
+  synthesis by the receiver is required; Stage 7 authoring is to offer the switch so students meet both). Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
   gained tp5 1845 "End of shift" (afternoon vital signs, repeat lactate, oxygen weaned, supper glucose, ceftriaxone
   due 1830, team entries, a teaching need at 1500, handoff).
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they

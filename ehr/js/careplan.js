@@ -5,7 +5,7 @@
    - cp-eval:  an evaluation of a care plan's goal (carePlanEvaluations, "plan" = the plan's id)
    - ipcp:     an interprofessional care plan entry or referral (interprofessional)
    - teaching: a teaching record (teaching)
-   - handoff:  the end-of-shift handoff report, I-PASS (handoffs) */
+   - handoff:  the end-of-shift handoff report, ISBAR or I-PASS as the scenario's handoffFormat says (handoffs) */
 
 const IV_ROWS = 6;
 
@@ -17,6 +17,50 @@ const TEACH_LEARNERS = ['Client', 'Spouse or partner', 'Other family member'];
 const TEACH_READINESS = ['Alert and able to focus', 'Asks questions', 'Wants to learn', 'Tired', 'Short of breath', 'In pain', 'Anxious', 'Not interested right now', 'Needs an interpreter'];
 const TEACH_METHODS = ['Explanation', 'Demonstration', 'Return demonstration', 'Written handout', 'Video', 'Teach-back'];
 const TEACH_RESPONSE = ['Teach-back correct', 'Return demonstration correct', 'Partly understood', 'Needs more teaching', 'Declined teaching'];
+
+/* Handoff formats. The scenario chooses one (handoffFormat, default ISBAR); each report keeps the format it was
+   written in, so reports stay readable if the scenario's format changes later. */
+const HANDOFF_FORMATS = {
+  ISBAR: {
+    intro: 'ISBAR: identify, situation, background, assessment, recommendation. Then the receiving nurse repeats back the key points.',
+    fields: [
+      ['identify', 'I · Identify', 'Identify: yourself, the nurse you are reporting to, and the client (two identifiers)', 2],
+      ['situation', 'S · Situation', 'Situation: why the client is here and how the client is right now', 3],
+      ['background', 'B · Background', 'Background: history, what happened this shift, treatments and results', 4],
+      ['assessment', 'A · Assessment', 'Assessment: your latest findings and what you think is going on', 3],
+      ['recommendation', 'R · Recommendation', 'Recommendation: what the next nurse needs to do and watch for, with times (one per line)', 4]
+    ],
+    synthesis: 'The evening nurse repeated back the key points, and I answered the nurse’s questions.',
+    guide: [
+      ['I · Identify', 'Who you are, who you are reporting to, and the client, with two identifiers.'],
+      ['S · Situation', 'The diagnosis and how the client is right now.'],
+      ['B · Background', 'History, what happened during the shift, treatments and results.'],
+      ['A · Assessment', 'Your latest findings and what you make of them.'],
+      ['R · Recommendation', 'What is due and pending, with times, and what to watch for.'],
+      ['Read-back', 'The receiving nurse repeats back the key points and asks questions.']
+    ]
+  },
+  'I-PASS': {
+    intro: 'I-PASS: illness severity, client summary, action list, situation awareness and contingency plans, synthesis by the receiver.',
+    severity: true,
+    fields: [
+      ['summary', 'P · Client summary', 'P · Client summary: why the client is here, what happened this shift, the current assessment', 5],
+      ['actions', 'A · Action list', 'A · Action list: what the next nurse must do, with times (one per line)', 4],
+      ['awareness', 'S · Situation awareness', 'S · Situation awareness and contingency: what to watch for, and what to do if it happens', 3]
+    ],
+    synthesis: 'The evening nurse summarized the report back to me, and I answered the nurse’s questions.',
+    guide: [
+      ['I · Illness severity', 'Stable, watcher or unstable.'],
+      ['P · Client summary', 'Diagnosis, what happened during the shift, the latest assessment and results.'],
+      ['A · Action list', 'What is due and pending, with times: medications, results, reassessments, calls.'],
+      ['S · Situation awareness', 'What could go wrong and what to do: “If …, then …”.'],
+      ['S · Synthesis', 'The receiving nurse sums up and asks questions.']
+    ]
+  }
+};
+const handoffFormat = () => (HANDOFF_FORMATS[clock.scenario.handoffFormat] ? clock.scenario.handoffFormat : 'ISBAR');
+const reportFormat = h => (HANDOFF_FORMATS[h.format] ? h.format : h.severity ? 'I-PASS' : 'ISBAR');
+const LIST_FIELDS = ['actions', 'recommendation'];
 
 const HANDOFF_SEVERITY = [['Stable', 'expected to stay stable'], ['Watcher', 'could get worse; watch closely'], ['Unstable', 'getting worse or needs action now']];
 
@@ -49,8 +93,7 @@ Object.assign(CHART_TYPES, {
     intro: 'Add what the team does for one problem, or refer the client to another discipline and say why.' },
   teaching: { label: 'Teaching record', section: 'teaching',
     intro: 'Record what you taught, to whom, how, and how you know it was understood.' },
-  handoff: { label: 'Handoff report', section: 'handoff',
-    intro: 'I-PASS: illness severity, client summary, action list, situation awareness and contingency plans, synthesis by the receiver.' }
+  handoff: { label: 'Handoff report', section: 'handoff' }
 });
 
 Object.assign(FORM_EXT, {
@@ -178,25 +221,35 @@ Object.assign(FORM_EXT, {
 
   handoff: {
     section: 'handoffs',
-    form() {
-      return `<label class="field"><span class="field-label">Report to</span><select name="to"><option>Evening nurse</option></select></label>
-        <fieldset class="system"><legend>I · Illness severity</legend><div class="chips">${HANDOFF_SEVERITY.map(([v, h]) => `<label class="chip"><input type="radio" name="severity" value="${v}" required><span>${v} <small>${h}</small></span></label>`).join('')}</div></fieldset>
-        ${area('summary', 'P · Client summary: why the client is here, what happened this shift, the current assessment', 5, 'required')}
-        ${area('actions', 'A · Action list: what the next nurse must do, with times (one per line)', 4, 'required')}
-        ${area('awareness', 'S · Situation awareness and contingency: what to watch for, and what to do if it happens', 3, 'required')}
-        <fieldset class="system"><legend>S · Synthesis by the receiver</legend>
-          <label class="check"><input type="checkbox" name="synthesis" value="yes"><span>The evening nurse summarized the report back to me, and I answered the nurse’s questions.</span></label></fieldset>`;
+    form(preset, editing) {
+      const key = editing ? reportFormat(editing.data) : handoffFormat();
+      const fmt = HANDOFF_FORMATS[key];
+      return `<p class="ehr-subtle">${fmt.intro}</p><input type="hidden" name="format" value="${key}">
+        <label class="field"><span class="field-label">Report to</span><select name="to"><option>Evening nurse</option></select></label>
+        ${fmt.severity ? `<fieldset class="system"><legend>I · Illness severity</legend><div class="chips">${HANDOFF_SEVERITY.map(([v, h]) => `<label class="chip"><input type="radio" name="severity" value="${v}" required><span>${v} <small>${h}</small></span></label>`).join('')}</div></fieldset>` : ''}
+        ${fmt.fields.map(([name, , label, rows]) => area(name, label, rows, 'required')).join('')}
+        <fieldset class="system"><legend>${key === 'ISBAR' ? 'Read-back' : 'S · Synthesis by the receiver'}</legend>
+          <label class="check"><input type="checkbox" name="synthesis" value="yes"><span>${fmt.synthesis}</span></label></fieldset>`;
     },
     read(f, errors) {
-      const d = { to: cpVal(f, 'to') || 'Evening nurse', severity: cpVal(f, 'severity'), summary: cpVal(f, 'summary'), actions: cpVal(f, 'actions'), awareness: cpVal(f, 'awareness'), synthesis: f.get('synthesis') === 'yes' };
-      if (!d.severity) errors.push('Choose the illness severity.');
-      if (!d.summary || !d.actions || !d.awareness) errors.push('Fill in the client summary, the action list and the situation awareness.');
-      if (!d.synthesis) errors.push('Check that the evening nurse summarized the report back.');
+      const format = HANDOFF_FORMATS[cpVal(f, 'format')] ? cpVal(f, 'format') : handoffFormat();
+      const fmt = HANDOFF_FORMATS[format];
+      const d = { format, to: cpVal(f, 'to') || 'Evening nurse', synthesis: f.get('synthesis') === 'yes' };
+      fmt.fields.forEach(([name]) => { d[name] = cpVal(f, name); });
+      if (fmt.severity) { d.severity = cpVal(f, 'severity'); if (!d.severity) errors.push('Choose the illness severity.'); }
+      const missing = fmt.fields.filter(([name]) => !d[name]).map(x => x[1].split(' · ')[1].toLowerCase());
+      if (missing.length) errors.push(`Fill in: ${missing.join(', ')}.`);
+      if (!d.synthesis) errors.push(format === 'ISBAR' ? 'Check that the evening nurse repeated back the key points.' : 'Check that the evening nurse summarized the report back.');
       return d;
     },
-    fill(form, d, set, check) { ['to', 'summary', 'actions', 'awareness'].forEach(k => set(k, d[k])); check('severity', [d.severity]); if (form.elements.synthesis) form.elements.synthesis.checked = !!d.synthesis; },
+    fill(form, d, set, check) {
+      const fmt = HANDOFF_FORMATS[reportFormat(d)];
+      ['to', ...fmt.fields.map(x => x[0])].forEach(k => set(k, d[k]));
+      if (fmt.severity) check('severity', [d.severity]);
+      if (form.elements.synthesis) form.elements.synthesis.checked = !!d.synthesis;
+    },
     add(s, e, base) { (s.handoffs = s.handoffs || []).push({ ...base, ...e.data }); },
-    summary: d => `${d.severity} · to the ${String(d.to || 'evening nurse').toLowerCase()}`
+    summary: d => `${reportFormat(d)}${d.severity ? ` · ${d.severity}` : ''} · to the ${String(d.to || 'evening nurse').toLowerCase()}`
   }
 });
 
@@ -254,21 +307,21 @@ function handoffPage() {
   const now = nowMin();
   const list = shown(s.handoffs, now).reverse();
   const received = shown(s.nursingNotes, now).filter(n => /shift report/i.test(n.title || ''));
-  const end = s.shift.end;
-  return `${pageHead('Handoff', `The shift ends at ${escapeHTML(end)}`, chartButton('handoff', 'Give the handoff report', true))}
-    <section class="card"><div class="card-head"><h2>I-PASS</h2></div>
+  const key = handoffFormat();
+  const report = h => {
+    const k = reportFormat(h);
+    const fmt = HANDOFF_FORMATS[k];
+    return `<section class="card"><div class="card-head"><h2>${k} handoff to the ${escapeHTML(String(h.to || 'evening nurse').toLowerCase())}</h2><span class="ehr-subtle">${when(h)} · ${byHTML(h)}</span></div>
       <dl class="cp-fields">
-        <dt>I · Illness severity</dt><dd>Stable, watcher or unstable.</dd>
-        <dt>P · Client summary</dt><dd>Diagnosis, what happened during the shift, the latest assessment and results.</dd>
-        <dt>A · Action list</dt><dd>What is due and pending, with times: medications, results, reassessments, calls.</dd>
-        <dt>S · Situation awareness</dt><dd>What could go wrong and what to do: “If …, then …”.</dd>
-        <dt>S · Synthesis</dt><dd>The receiving nurse sums up and asks questions.</dd>
-      </dl></section>
-    ${list.map(h => `<section class="card"><div class="card-head"><h2>Handoff to the ${escapeHTML(String(h.to || 'evening nurse').toLowerCase())}</h2><span class="ehr-subtle">${when(h)} · ${byHTML(h)}</span></div>
-      <dl class="cp-fields"><dt>Illness severity</dt><dd><span class="status-chip ${h.severity === 'Unstable' ? 'status-new' : h.severity === 'Watcher' ? 'status-hold' : 'status-active'}">${escapeHTML(h.severity)}</span></dd>
-        <dt>Client summary</dt><dd class="pre">${escapeHTML(h.summary)}</dd>
-        <dt>Action list</dt><dd><ul>${cpLines(h.actions).map(a => `<li>${escapeHTML(a)}</li>`).join('')}</ul></dd>
-        <dt>Situation awareness</dt><dd class="pre">${escapeHTML(h.awareness)}</dd>
-        <dt>Synthesis</dt><dd>${h.synthesis ? 'The receiving nurse summarized the report back.' : '<span class="flag-abn">Not confirmed</span>'}</dd></dl></section>`).join('')}
+        ${fmt.severity ? `<dt>Illness severity</dt><dd><span class="status-chip ${h.severity === 'Unstable' ? 'status-new' : h.severity === 'Watcher' ? 'status-hold' : 'status-active'}">${escapeHTML(h.severity || '')}</span></dd>` : ''}
+        ${fmt.fields.map(([name, title]) => `<dt>${escapeHTML(title)}</dt>${LIST_FIELDS.includes(name) && cpLines(h[name]).length > 1
+          ? `<dd><ul>${cpLines(h[name]).map(a => `<li>${escapeHTML(a)}</li>`).join('')}</ul></dd>` : `<dd class="pre">${escapeHTML(h[name] || '')}</dd>`}`).join('')}
+        <dt>${k === 'ISBAR' ? 'Read-back' : 'Synthesis'}</dt><dd>${h.synthesis ? (k === 'ISBAR' ? 'The receiving nurse repeated back the key points.' : 'The receiving nurse summarized the report back.') : '<span class="flag-abn">Not confirmed</span>'}</dd>
+      </dl></section>`;
+  };
+  return `${pageHead('Handoff', `The shift ends at ${escapeHTML(s.shift.end)} · report format: ${key}`, chartButton('handoff', 'Give the handoff report', true))}
+    <section class="card"><div class="card-head"><h2>${key}</h2></div>
+      <dl class="cp-fields">${HANDOFF_FORMATS[key].guide.map(([t, d]) => `<dt>${escapeHTML(t)}</dt><dd>${escapeHTML(d)}</dd>`).join('')}</dl></section>
+    ${list.map(report).join('')}
     ${received.map(n => `<section class="card"><div class="card-head"><h2>Report received at the start of the shift</h2><span class="ehr-subtle">${when(n)} · ${escapeHTML(n.by)}</span></div><p class="pre">${escapeHTML(n.text)}</p></section>`).join('')}`;
 }

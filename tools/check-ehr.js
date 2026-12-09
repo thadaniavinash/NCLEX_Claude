@@ -477,16 +477,30 @@ async function advanceSelf(page) {
       await fill({ evaluation: 'Reached 1000 mL.', time: '1520' });
       check(await ok(), 'teaching saved');
       check(/Incentive spirometer/.test(await text(page, '#ehr-main')) && (await page.evaluate(() => taskDone({ type: 'teaching' }, 4))), 'the teaching record is shown and its task is done');
-      // Handoff
+      // Handoff: ISBAR (the scenario's format), and I-PASS when a scenario chooses it.
       await go(page, 'handoff');
+      check(/report format: ISBAR/.test(await text(page, '#ehr-main')), 'the handoff page names the format');
+      await openForm('handoff');
+      check(!(await page.$('#ehr-dialog [name="severity"]')) && !!(await page.$('#ehr-dialog [name="identify"]')), 'the ISBAR form has Identify and no illness severity');
+      await fill({ identify: 'Student nurse to the evening nurse; R. T., MRN 0048 2916.', situation: 'Pneumonia, sepsis this morning, better now.', background: 'Bolus given; lactate 3.4 → 2.2.' });
+      check(!(await ok()) && /assessment, recommendation/.test(await errorText()), 'every ISBAR part is required');
+      await fill({ assessment: 'Stable vital signs.', recommendation: 'Azithromycin at 1900\nVital signs at 2030' });
+      check(!(await ok()) && /repeated back/.test(await errorText()), 'the handoff needs the read-back');
+      await page.check('#ehr-dialog [name="synthesis"]');
+      check(await ok(), 'ISBAR handoff saved');
+      let ho = await text(page, '#ehr-main');
+      check(/ISBAR handoff to the evening nurse/.test(ho) && /Vital signs at 2030/.test(ho) && /Report received at the start of the shift/.test(ho), 'the handoff page shows the report and the one received');
+      await page.evaluate(() => { clock.scenario.handoffFormat = 'I-PASS'; renderChart(); });
+      await go(page, 'handoff');
+      check(/report format: I-PASS/.test(await text(page, '#ehr-main')) && /ISBAR handoff to the evening nurse/.test(await text(page, '#ehr-main')), 'an earlier ISBAR report still shows as ISBAR');
       await openForm('handoff');
       await page.check('#ehr-dialog [name="severity"][value="Watcher"]', { force: true });
       await fill({ summary: 'Pneumonia with sepsis this morning, better now.', actions: 'Azithromycin at 1900\nVital signs at 2030', awareness: 'If SBP below 90, call the provider.' });
-      check(!(await ok()) && /summarized/.test(await errorText()), 'the handoff needs the receiver’s synthesis');
       await page.check('#ehr-dialog [name="synthesis"]');
-      check(await ok(), 'handoff saved');
-      const ho = await text(page, '#ehr-main');
-      check(/Watcher/.test(ho) && /Vital signs at 2030/.test(ho) && /Report received at the start of the shift/.test(ho), 'the handoff page shows the report and the one received');
+      check(await ok(), 'I-PASS handoff saved');
+      ho = await text(page, '#ehr-main');
+      check(/I-PASS handoff/.test(ho) && /Watcher/.test(ho), 'the I-PASS report shows its illness severity');
+      await page.evaluate(() => { clock.scenario.handoffFormat = 'ISBAR'; work.entries = work.entries.filter((e, i, all) => e.type !== 'handoff' || all.findIndex(x => x.type === 'handoff') === i); saveWork(); renderChart(); });
       // Backup round trip keeps the new entries.
       check((await page.evaluate(() => backupPayload().entries.map(e => e.type).filter(t => ['careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].includes(t)).length)) === 5, 'the backup holds the new entries');
       check(page.errors.length === 0, 'Stage 4 run has no errors', page.errors.join(' | '));

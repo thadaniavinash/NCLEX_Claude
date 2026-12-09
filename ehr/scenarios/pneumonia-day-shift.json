@@ -5,8 +5,9 @@
  "course": "NURS 1021",
  "topic": "Respiratory infection and sepsis",
  "draft": true,
- "authorReview": "New scenario (stages 1–4). Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the I-PASS handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
+ "authorReview": "New scenario (stages 1–4). Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
  "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
+ "handoffFormat": "ISBAR",
  "shift": {
   "day": 2,
   "start": "0700",
@@ -2296,11 +2297,13 @@
    "time": "1845",
    "by": "Primary nurse",
    "role": "student",
+   "format": "ISBAR",
    "to": "Evening nurse",
-   "severity": "Watcher",
-   "summary": "68-year-old, Day 2 of right lower lobe pneumonia; type 2 diabetes, hypertension. At 1100: T 38.9° C, P 118 beats/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min: sepsis. Bolus 1000 mL given, lactate 3.4 → 2.2 mmol/L, lisinopril on hold, maintenance fluid 100 mL/h. Blood culture: Gram-positive cocci in pairs in 1 of 2 bottles, identification pending. Now (1830): T 37.8° C, P 94 beats/min, RR 20 breaths/min, BP 120/72 mm Hg, SpO₂ 95% on 3 L/min, crackles right lower lobe fewer, alert and oriented, urine 220 mL at 1800.",
-   "actions": "Azithromycin 500 mg IV due at 1900 (ceftriaxone given at 1835).\nVital signs every 4 hours: next at 2030.\nGlucose at bedtime; insulin glargine 18 units and atorvastatin at 2100.\nFollow up the blood culture identification and susceptibility.\nIncentive spirometer every hour while awake; diabetes nurse educator referral sent.",
-   "awareness": "If SBP falls below 90 mm Hg, MAP below 65 mm Hg, or urine output below 46 mL/h for 2 hours, call the provider (ICU outreach if SBP stays below 90). If SpO₂ is below 92% on 6 L/min, call. Watch for new confusion and for crackles or worse SpO₂ with the IV fluids.",
+   "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 4B-12: R. T., MRN 0048 2916.",
+   "situation": "68-year-old, Day 2 of right lower lobe pneumonia, treated for sepsis this morning; better now but still needs close watching.",
+   "background": "Type 2 diabetes, hypertension. At 1100: T 38.9° C, P 118 beats/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Bolus 1000 mL 0.9% sodium chloride given; lactate 3.4 → 2.2 mmol/L; lisinopril on hold; maintenance fluid 100 mL/h. Blood culture: Gram-positive cocci in pairs in 1 of 2 bottles, identification pending. Ceftriaxone given at 1835. Taught the incentive spirometer at 1520; diabetes nurse educator referral sent.",
+   "assessment": "At 1830: T 37.8° C, P 94 beats/min, RR 20 breaths/min, BP 120/72 mm Hg, SpO₂ 95% on 3 L/min. Fewer crackles in the right lower lobe; alert and oriented; urine 220 mL at 1800. Improving, but at risk of septic shock and of fluid overload with the IV fluids.",
+   "recommendation": "Azithromycin 500 mg IV due at 1900.\nVital signs every 4 hours: next at 2030.\nGlucose at bedtime; insulin glargine 18 units and atorvastatin at 2100.\nFollow up the blood culture identification and susceptibility.\nIncentive spirometer every hour while awake.\nCall the provider for SBP below 90 mm Hg, MAP below 65 mm Hg, urine output below 46 mL/h for 2 hours, or SpO₂ below 92% on 6 L/min; watch for new confusion, and for crackles or worse SpO₂ with the IV fluids.",
    "synthesis": true,
    "task": "tp5"
   }
