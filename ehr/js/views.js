@@ -109,6 +109,14 @@ function openDialog(html, onSubmit, opts = {}) {
 
 function confirmAdvance() {
   const next = clock.scenario.timePoints[clock.tp + 1];
+  const missing = unmetRequirements(clock.tp + 1);
+  if (missing.length) {
+    openDialog(`<div class="dialog-body"><h2 id="ehr-dialog-title">Before ${escapeHTML(next.time)}</h2>
+        <p>The chart moves to ${escapeHTML(next.time)} after you ${missing.map(m => escapeHTML(m.label.charAt(0).toLowerCase() + m.label.slice(1))).join(' and ')}.</p></div>
+      <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Not now</button><button class="btn btn-primary" value="ok">${escapeHTML(missing[0].label)}</button></div>`,
+    () => { setTimeout(() => openChartForm(missing[0].type), 30); });
+    return;
+  }
   openDialog(`
     <div class="dialog-body">
       <h2 id="ehr-dialog-title">Move the chart to ${escapeHTML(next.time)}?</h2>
@@ -229,7 +237,7 @@ function workCard() {
       ${list.map(e => `<tr class="${e.error ? 'entry-error' : ''}"><td class="num">${escapeHTML(fmtWhen(e, nowDay))}</td>
         <td><strong>${escapeHTML(CHART_TYPES[e.type].label)}</strong><span class="range">${escapeHTML(entrySummary(e))}</span>${e.error ? `<span class="range">Entered in error</span>` : ''}</td>
         <td><span class="range">${escapeHTML(new Date(e.savedAt).toLocaleString([], { hour: '2-digit', minute: '2-digit', month: 'short', day: 'numeric' }))}${e.editedAt && !e.error ? ' · edited' : ''}${e.late ? ' · late entry' : ''}</span></td>
-        <td>${e.error ? '' : `<button type="button" class="link-btn" data-edit="${escapeHTML(e.id)}">Edit</button>`}</td></tr>`).join('')}</tbody></table></div>` : emptyNote('Nothing charted yet.')}
+        <td>${e.error || e.type === 'ack' ? '' : `<button type="button" class="link-btn" data-edit="${escapeHTML(e.id)}">Edit</button>`}</td></tr>`).join('')}</tbody></table></div>` : emptyNote('Nothing charted yet.')}
   </section>`;
 }
 
@@ -277,7 +285,7 @@ const PAGE_RENDERERS = {
       ${tasksCard()}
       <section class="card"><div class="card-head"><h2>New in the chart since ${clock.tp ? escapeHTML(s.timePoints[clock.tp - 1].time) : 'the start of the shift'}</h2><span class="ehr-subtle">${items.length} ${items.length === 1 ? 'entry' : 'entries'}</span></div>
         ${items.length ? `<ul class="new-list">${items.map(n => `<li><a href="#/${n.section === 'summary' ? 'summary' : n.section}">${escapeHTML(n.text)}</a> <span class="ehr-subtle">${when(n.when)}</span></li>`).join('')}</ul>` : emptyNote('Nothing new.')}</section>
-      ${due.length ? `<section class="card"><div class="card-head"><h2>Medications due</h2><a href="#/mar">Open the MAR</a></div><ul class="new-list">${due.map(x => `<li>${escapeHTML(x.r.name)} ${escapeHTML(x.r.dose)} · <span class="status-chip ${x.st.cls}">${escapeHTML(x.st.label)}</span></li>`).join('')}</ul></section>` : ''}
+      ${due.length ? `<section class="card"><div class="card-head"><h2>Medications due</h2><a href="#/mar">Open the MAR</a></div><ul class="task-list">${due.map(x => `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(x.r.name)} ${escapeHTML(x.r.dose)} ${escapeHTML(x.r.route)} <span class="status-chip ${x.st.cls}">${escapeHTML(x.st.label)}</span></span>${marActionable(s, x.r, now) ? chartButton(`mar:${x.r.id}`, 'Give or hold') : ''}</li>`).join('')}</ul></section>` : ''}
       <section class="card"><div class="card-head"><h2>Latest vital signs</h2><a href="#/vitals">Flowsheet</a></div>
         <div class="grid-tiles">
           ${tile('Temperature', t, t && `${t.t}° C`, '', t && vitalFlag('t', t.t))}
@@ -357,14 +365,24 @@ const PAGE_RENDERERS = {
     const s = chartScenario();
     const now = nowMin();
     const list = shown(s.orders, now).reverse();
-    return `${pageHead('Orders', 'Newest first')}
+    const targets = ackTargetsBetween(-Infinity, now);
+    const open = targets.filter(t => !isAcknowledged(t.key));
+    const ackCell = o => targets.filter(t => t.order.id === o.id).map(t => {
+      const a = ackEntry(t.key);
+      const what = t.key === o.id ? 'New order' : t.label.split(':')[0];
+      return a ? `<span class="ack-done">✓ ${escapeHTML(what)} acknowledged ${escapeHTML(fmtWhen(a, nowDay()))}${a.data.readBack ? ' (read back)' : ''}</span>`
+        : `<button type="button" class="btn btn-quiet btn-small" data-ack="${escapeHTML(t.key)}">Acknowledge ${escapeHTML(what.toLowerCase())}</button>`;
+    }).join('');
+    return `${pageHead('Orders', open.length ? `Newest first · ${open.length} to acknowledge` : 'Newest first', open.length > 1 ? `<button type="button" class="btn btn-primary" data-ack-all>Acknowledge all (${open.length})</button>` : '')}
       <div class="table-wrap"><table class="ehr-table">
-        <thead><tr><th scope="col" style="width:14%">Ordered</th><th scope="col">Order</th><th scope="col" style="width:12%">Type</th><th scope="col" style="width:20%">Status</th></tr></thead>
+        <thead><tr><th scope="col" style="width:12%">Ordered</th><th scope="col">Order</th><th scope="col" style="width:10%">Type</th><th scope="col" style="width:17%">Status</th><th scope="col" style="width:19%">Acknowledged</th></tr></thead>
         <tbody>${list.map(o => {
           const st = orderStatus(o, now);
-          return `<tr><td class="num">${when(o)}</td><td>${escapeHTML(o.text)}<span class="range">${escapeHTML(o.by || s.patient.attending)}${o.mode ? ` · ${escapeHTML(o.mode)}` : ''}</span></td><td>${escapeHTML(o.type)}</td>
-            <td><span class="status-chip ${st.cls}">${escapeHTML(st.status)}${st.at ? ` ${escapeHTML(fmtWhen(st.at, nowDay()))}` : ''}</span>${st.note ? `<span class="range">${escapeHTML(st.note)}</span>` : ''}</td></tr>`;
-        }).join('')}</tbody></table></div>`;
+          const needs = targets.some(t => t.order.id === o.id && !isAcknowledged(t.key));
+          return `<tr${needs ? ' class="row-new"' : ''}><td class="num">${when(o)}</td><td>${escapeHTML(o.text)}<span class="range">${escapeHTML(o.by || s.patient.attending)}${o.mode ? ` · ${escapeHTML(o.mode)}` : ''}</span></td><td>${escapeHTML(o.type)}</td>
+            <td><span class="status-chip ${st.cls}">${escapeHTML(st.status)}${st.at ? ` ${escapeHTML(fmtWhen(st.at, nowDay()))}` : ''}</span>${st.note ? `<span class="range">${escapeHTML(st.note)}</span>` : ''}</td><td>${ackCell(o)}</td></tr>`;
+        }).join('')}</tbody></table></div>
+      <p class="ehr-subtle">Orders written or changed during your shift need your acknowledgement: read them, then act on them.</p>`;
   },
 
   mar() {
@@ -373,16 +391,17 @@ const PAGE_RENDERERS = {
     const rows = (s.mar || []).filter(r => { const o = orderById(s, r.order); return o && minutesOf(o) <= now; });
     return `${pageHead('Medication administration record', `Chart time ${escapeHTML(tpLabel(s.timePoints[clock.tp]))}`)}
       <div class="table-wrap"><table class="ehr-table">
-        <thead><tr><th scope="col" style="width:30%">Medication</th><th scope="col" style="width:18%">Route · schedule</th><th scope="col" style="width:28%">Last documented</th><th scope="col" style="width:24%">Status</th></tr></thead>
+        <thead><tr><th scope="col" style="width:24%">Medication</th><th scope="col" style="width:15%">Route · schedule</th><th scope="col" style="width:28%">Last documented</th><th scope="col" style="width:20%">Status</th><th scope="col" style="width:13%"><span class="visually-hidden">Action</span></th></tr></thead>
         <tbody>${rows.map(r => {
           const st = marState(s, r, now);
           const sched = r.kind === 'scheduled' ? r.times.join(', ') : r.kind === 'prn' ? `every ${r.everyHours} h as needed` : r.kind === 'continuous' ? 'continuous' : 'once';
           const admins = shown(r.admin, now).reverse();
           const last = admins[0];
           return `<tr><th scope="row">${escapeHTML(r.name)} <span style="font-weight:400">${escapeHTML(r.dose)}</span></th><td>${escapeHTML(r.route)}<span class="range">${escapeHTML(sched)}</span></td>
-            <td>${last ? `${when(last)} · ${escapeHTML(last.status)}${last.note ? `<span class="range">${escapeHTML(last.note)} · ${escapeHTML(last.by)}</span>` : `<span class="range">${escapeHTML(last.by)}</span>`}` : '<span class="ehr-subtle">Nothing yet</span>'}
+            <td>${last ? `${when(last)} · ${escapeHTML(last.status)}${last.note ? `<span class="range">${escapeHTML(last.note)}</span>` : ''}<span class="range">${byHTML(last)}</span>` : '<span class="ehr-subtle">Nothing yet</span>'}
               ${admins.length > 1 ? `<details><summary class="ehr-subtle">Earlier (${admins.length - 1})</summary>${admins.slice(1).map(a => `<div class="range">${when(a)} · ${escapeHTML(a.status)}${a.note ? ` · ${escapeHTML(a.note)}` : ''} · ${escapeHTML(a.by)}</div>`).join('')}</details>` : ''}</td>
-            <td><span class="status-chip ${st.cls}">${escapeHTML(st.label)}</span>${st.detail ? `<span class="range">${escapeHTML(st.detail)}</span>` : ''}</td></tr>`;
+            <td><span class="status-chip ${st.cls}">${escapeHTML(st.label)}</span>${st.detail ? `<span class="range">${escapeHTML(st.detail)}</span>` : ''}</td>
+            <td>${!marActionable(s, r, now) ? '' : /Due|Overdue|On hold/.test(st.label) && r.kind === 'scheduled' && marOpenSlot(s, r, now) ? chartButton(`mar:${r.id}`, 'Give or hold', true) : r.kind === 'prn' ? chartButton(`mar:${r.id}`, 'Give') : ''}</td></tr>`;
         }).join('')}</tbody></table></div>
       <p class="ehr-subtle">Due times, “not before” times and 24-hour totals are worked out from the orders.</p>`;
   },
@@ -457,10 +476,13 @@ function onMainClick(e) {
   if (note) { view.providerNote = note.dataset.note; renderSection(); return; }
   const tab = e.target.closest('[data-nursing-tab]');
   if (tab) { view.nursingTab = tab.dataset.nursingTab; renderSection(); return; }
+  const ack = e.target.closest('[data-ack]');
+  if (ack) { const t = ackTargetsBetween(-Infinity, nowMin()).find(x => x.key === ack.dataset.ack); if (t) { acknowledge([t]); toast('Order acknowledged.'); renderChart(); } return; }
+  if (e.target.closest('[data-ack-all]')) { const open = ackTargetsBetween(-Infinity, nowMin()).filter(t => !isAcknowledged(t.key)); acknowledge(open); toast(`${open.length} orders acknowledged.`); renderChart(); return; }
   const chart = e.target.closest('[data-chart]');
   if (chart) { openChartForm(chart.dataset.chart); return; }
   const edit = e.target.closest('[data-edit]');
-  if (edit) { const en = work.entries.find(x => x.id === edit.dataset.edit); if (en) openChartForm(en.type, en.id); return; }
+  if (edit) { const en = work.entries.find(x => x.id === edit.dataset.edit); if (en) openChartForm(en.type === 'mar' ? `mar:${en.data.row}` : en.type, en.id); return; }
   const action = e.target.closest('[data-action]');
   if (!action || action.tagName === 'INPUT') return;
   if (action.dataset.action === 'theme') toggleTheme();

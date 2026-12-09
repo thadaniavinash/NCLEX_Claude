@@ -112,6 +112,10 @@ async function go(page, section) {
   await page.waitForTimeout(80);
 }
 async function advanceSelf(page) {
+  // A time point that waits for the SBAR call: make the call in the chart first.
+  await page.evaluate(() => {
+    if (unmetRequirements(clock.tp + 1).length) saveEntry('sbar', { to: 'Provider', situation: 'Test call.', background: '', assessment: '', recommendation: '' }, { day: clock.scenario.timePoints[clock.tp].day, time: clock.scenario.timePoints[clock.tp].time });
+  });
   await page.click('#ehr-clock button:has-text("Go to")');
   await page.click('#ehr-dialog button[value="ok"]');
   await page.waitForTimeout(120);
@@ -236,7 +240,7 @@ async function advanceSelf(page) {
     const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
     const pick = async (name, value) => page.check(`#ehr-dialog input[name="${name}"][value="${value}"]`, { force: true });
     check((await page.evaluate(() => chartScenario().vitals.some(v => v.task))) === false, 'answer-key entries are hidden from the chart');
-    check((await page.evaluate(() => tasksAt(0).length)) === 7, 'time point 1 lists 7 charting tasks', String(await page.evaluate(() => tasksAt(0).length)));
+    check((await page.evaluate(() => tasksAt(0).length)) === 9, 'time point 1 lists 9 charting tasks', String(await page.evaluate(() => tasksAt(0).map(t => t.type))));
     // Vital signs: validation, then a good entry.
     await openForm('vitals');
     await fill({ t: '38.4', p: '106', rr: '24', sbp: '70', dbp: '118', spo2: '92', pain: '3' });
@@ -278,7 +282,7 @@ async function advanceSelf(page) {
     await pick('format', 'DAR');
     await fill({ focus: 'Breathing', data: 'The client reports feeling worn out.', action: 'Encouraged fluids.', response: 'The client drank 240 mL.' });
     check(await saveForm(), 'focus (DAR) note saves');
-    check((await page.evaluate(() => openTasks(0).length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
     await go(page, 'tracking');
     check(/120/.test(await text(page, '#ehr-main tfoot')), 'student’s urine output counts in the totals');
     await go(page, 'nursing');
@@ -297,7 +301,7 @@ async function advanceSelf(page) {
     await page.click('#ehr-dialog button[value="error"]');
     await page.waitForTimeout(80);
     check(!/You/.test(await text(page, '#ehr-main tbody')), 'an entry marked in error leaves the flowsheet');
-    check((await page.evaluate(() => openTasks(0).map(t => t.type).join())) === 'vitals', 'its task opens again');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).map(t => t.type).join())) === 'vitals', 'its task opens again');
     // Advancing with open tasks warns; a late entry is marked late.
     await page.click('#ehr-clock button:has-text("Go to")');
     check(/Not charted yet for 0800: Vital signs/.test(await text(page, '#ehr-dialog')), 'moving on lists what is not charted');
@@ -308,7 +312,7 @@ async function advanceSelf(page) {
     await fill({ t: '38.4', p: '106', time: '0800' });
     check(await saveForm(), 'a late entry saves');
     check(await page.evaluate(() => work.entries.some(e => e.type === 'vitals' && !e.error && e.late)), 'it is marked as a late entry');
-    check((await page.evaluate(() => openTasks(0).length)) === 0, 'a late entry completes the earlier task');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).length)) === 0, 'a late entry completes the earlier task');
     // Backup: download, start over, restore.
     await go(page, 'assignment');
     const [download] = await Promise.all([page.waitForEvent('download'), page.click('[data-action="backup"]')]);
@@ -327,6 +331,92 @@ async function advanceSelf(page) {
     check((await page.evaluate(() => work.entries.length)) === 8, 'a backup restores the charting');
     check((await page.evaluate(() => clock.tp)) === 1, 'restoring a self-paced backup restores the time point');
     check(page.errors.length === 0, 'charting has no errors', page.errors.join(' | '));
+    await page.context().close();
+
+    /* Orders and MAR in action (Stage 3) */
+    page = await newPage(browser);
+    await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift#/mar`);
+    await page.waitForSelector('#ehr-clock');
+    {
+      const openForm = async type => { await page.click(`#ehr-main [data-chart="${type}"]`); await page.waitForSelector('#ehr-dialog[open] form'); };
+      const ok = async () => { await page.click('#ehr-dialog button[value="ok"]'); await page.waitForTimeout(80); return !(await page.$('#ehr-dialog[open]')); };
+      const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
+      const rights = async () => { for (const n of ['r-id', 'r-allergy', 'r-order']) await page.check(`#ehr-dialog [name="${n}"]`); };
+      const alertText = async () => (await page.$('#ehr-dialog .alert-box:not([hidden])')) ? text(page, '#ehr-dialog .alert-box ul') : '';
+      check((await page.evaluate(() => chartScenario().mar.some(r => r.admin.some(a => a.task)))) === false, 'medication answer key is hidden');
+      // Lisinopril: low BP raises the hold-parameter alert; hold it instead.
+      await openForm('mar:m-lisinopril');
+      check(!(await ok()), 'giving needs the three rights checks');
+      await rights(); await fill({ sbp: '96', dbp: '60' });
+      check(!(await ok()) && /Hold parameter/.test(await alertText()), 'SBP below the hold parameter raises an alert');
+      await page.check('#ehr-dialog [name="status"][value="Held"]', { force: true });
+      check(!(await ok()), 'holding needs a reason');
+      await page.selectOption('#ehr-dialog [name="holdReason"]', 'Hold parameter met');
+      check(await ok(), 'lisinopril held');
+      check(/Held: Hold parameter met/.test(await text(page, '#ehr-main')), 'the MAR shows the hold');
+      // Enoxaparin: the site is required.
+      await openForm('mar:m-enox');
+      await rights();
+      check(!(await ok()), 'an injection needs a site');
+      await page.selectOption('#ehr-dialog [name="site"]', 'Left abdomen');
+      check(await ok(), 'enoxaparin given');
+      check((await page.evaluate(() => openTasks(0).filter(t => t.type.startsWith('mar:')).length)) === 0, 'medication tasks are done');
+      // Acetaminophen: the fever reason needs a temperature above 38.5; too soon the second time.
+      await openForm('mar:m-apap');
+      await rights(); await fill({ t: '38.4', pain: '3' });
+      await page.selectOption('#ehr-dialog [name="reason"]', 'Temperature above 38.5° C');
+      check(!(await ok()) && /temperature above 38.5/.test(await alertText()), 'a PRN reason that does not fit raises an alert');
+      await page.selectOption('#ehr-dialog [name="reason"]', 'Mild pain');
+      check(await ok(), 'acetaminophen given for pain');
+      await openForm('mar:m-apap');
+      await rights(); await fill({ t: '38.4', pain: '3' });
+      await page.selectOption('#ehr-dialog [name="reason"]', 'Mild pain');
+      check(!(await ok()) && /Too soon/.test(await alertText()), 'a second PRN dose too soon raises an alert');
+      await page.click('#ehr-dialog button[value="cancel"]');
+      // 1100: the 1130 time point opens only after the SBAR call.
+      await page.click('#ehr-clock button:has-text("Go to")');
+      await page.click('#ehr-dialog button[value="ok"]');
+      await page.waitForTimeout(100);
+      await page.click('#ehr-clock button:has-text("Go to")');
+      check(/Before 1130/.test(await text(page, '#ehr-dialog')), '1130 waits for the SBAR call');
+      await page.click('#ehr-dialog button[value="ok"]');
+      await page.waitForSelector('#ehr-dialog[open] [name="situation"]');
+      await fill({ situation: 'BP 94/58 mm Hg and P 118 beats/min.', background: 'Pneumonia, day 1 of antibiotics.', assessment: 'Possible sepsis.', recommendation: 'Please assess the client.' });
+      await page.click('#ehr-dialog button[value="ok"]');
+      await page.waitForSelector('#ehr-dialog[open] .readback');
+      check(/bolus/.test(await text(page, '#ehr-dialog')), 'the provider answers with telephone orders');
+      check(!(await ok()), 'every order must be read back');
+      for (const el of await page.$$('#ehr-dialog .readback input')) await el.check();
+      check(await ok(), 'telephone orders read back');
+      check((await page.evaluate(() => work.entries.filter(e => e.type === 'ack' && e.data.readBack).length)) === 5, 'read-back orders are acknowledged');
+      await page.click('#ehr-clock button:has-text("Go to")');
+      await page.click('#ehr-dialog button[value="ok"]');
+      await page.waitForTimeout(100);
+      check((await page.evaluate(() => clock.tp)) === 2, 'after the call the chart moves to 1130');
+      // Orders to acknowledge at 1130: the two order changes are left.
+      check((await page.evaluate(() => ackTargetsAt(2).filter(t => !isAcknowledged(t.key)).length)) === 2, 'two order changes are left to acknowledge');
+      await go(page, 'orders');
+      await page.click('[data-ack-all]');
+      await page.waitForTimeout(80);
+      check((await page.evaluate(() => taskDone({ type: 'ack' }, 2))), 'acknowledging completes the task');
+      check(/acknowledged/.test(await text(page, '#ehr-main')), 'the Orders page shows the acknowledgement');
+      // Insulin: glucose first, then the dose from the scale.
+      await go(page, 'tracking');
+      await openForm('glucose');
+      await fill({ value: '13.6' });
+      check(await ok(), 'glucose charted');
+      await go(page, 'mar');
+      await openForm('mar:m-lispro');
+      await rights(); await fill({ glucose: '13.6', units: '4' });
+      await page.selectOption('#ehr-dialog [name="site"]', 'Right abdomen');
+      check(!(await ok()) && /scale gives 6 units/.test(await alertText()), 'a dose that does not match the scale raises an alert');
+      await fill({ units: '6' });
+      check(await ok(), 'correction insulin given');
+      check((await page.evaluate(() => openTasks(2).length)) === 0, 'all 1130 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(2))));
+      // Lisinopril is on hold now: no dose to give.
+      check(/On hold/.test(await text(page, '#ehr-main')), 'the MAR shows lisinopril on hold');
+      check(page.errors.length === 0, 'Stage 3 run has no errors', page.errors.join(' | '));
+    }
     await page.context().close();
 
     /* Phone width: no sideways scrolling */

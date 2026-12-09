@@ -86,6 +86,21 @@ function orderStatus(order, now) {
 }
 
 /* ---------- MAR ---------- */
+const MAR_WINDOW_MIN = 60;
+
+// The scheduled dose a "Give" at this chart time is for (the earliest open one in its window), or null.
+function marOpenSlot(scenario, row, now) {
+  if (row.kind !== 'scheduled') return null;
+  const order = orderById(scenario, row.order);
+  const orderMin = order ? minutesOf(order) : -Infinity;
+  const admins = shown(row.admin, now);
+  const day = atMinutes(now).day;
+  const slots = [];
+  for (let d = day - 1; d <= day + 1; d++) (row.times || []).forEach(t => slots.push(minutesOf({ day: d, time: t })));
+  slots.sort((a, b) => a - b);
+  const open = slots.filter(m => m - MAR_WINDOW_MIN <= now && m >= orderMin && !admins.some(a => a.for && minutesOf({ day: a.day, time: a.for }) === m));
+  return open.length ? atMinutes(open[0]) : null;
+}
 function orderById(scenario, id) {
   return scenario.orders.find(o => o.id === id);
 }
@@ -127,13 +142,14 @@ function marState(scenario, row, now) {
   for (let d = nowDay - 2; d <= nowDay + 1; d++) (row.times || []).forEach(t => slots.push(minutesOf({ day: d, time: t })));
   slots.sort((a, b) => a - b);
   const givenFor = m => admins.some(a => a.for && minutesOf({ day: a.day, time: a.for }) === m);
-  const pending = slots.filter(m => m <= now && m >= orderMin && !givenFor(m));
+  // A dose can be given from 60 minutes before to 60 minutes after its time (MAR_WINDOW_MIN).
+  const pending = slots.filter(m => m - MAR_WINDOW_MIN <= now && m >= orderMin && !givenFor(m));
   if (pending.length) {
-    const due = pending[pending.length - 1];
-    const late = now - due > 60;
+    const due = pending[0];
+    const late = now - due > MAR_WINDOW_MIN;
     return { label: `${late ? 'Overdue' : 'Due'} ${fmtWhen(atMinutes(due), nowDay)}`, cls: late ? 'status-new' : 'status-due', last };
   }
-  const next = slots.find(m => m > now);
+  const next = slots.find(m => m > now && !givenFor(m));
   return { label: next != null ? `Next ${fmtWhen(atMinutes(next), nowDay)}` : 'No more doses', cls: '', last };
 }
 

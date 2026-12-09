@@ -301,7 +301,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .tile-sub { font-size: 12px; color: var(--text-subtle); }
 
 /* Tables */
-.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.table-wrap { position: relative; overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
 .ehr-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .ehr-table th, .ehr-table td { padding: 8px 10px; border-bottom: 1px solid var(--border-subtle); text-align: left; vertical-align: top; }
 .ehr-table thead th { background: var(--surface-sunken); font-size: 12px; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
@@ -467,3 +467,19 @@ fieldset.system legend { font-weight: 700; font-size: 14px; padding: 0 4px; colo
 .risk-total { font-weight: 700; font-size: 15px; margin: 0; }
 .form-error { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--danger-bg); color: var(--danger-text); font-size: 14px; }
 @media (pointer: coarse) { .chip span { padding: 10px 14px; } }
+
+/* ---------- Orders and MAR in action (Stage 3) ---------- */
+.btn-small { padding: 5px 10px; font-size: 13px; }
+.row-new { background: var(--warning-bg-subtle); }
+.ack-done { display: block; font-size: 12px; color: var(--success-text); }
+.order-box { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-radius: 10px; background: var(--surface-muted); border: 1px solid var(--border-subtle); font-size: 14px; }
+.check { display: flex; align-items: flex-start; gap: 8px; font-size: 14px; line-height: 1.4; }
+.check input { width: 18px; height: 18px; margin: 1px 0 0; flex: 0 0 18px; }
+.alert-box { border: 1px solid var(--danger-border, var(--border)); background: var(--danger-bg); color: var(--danger-text); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.alert-box ul { margin: 0; padding-left: 18px; }
+.alert-box .field-label { color: var(--text); }
+.provider-says { margin: 0; padding: 12px 16px; border-left: 4px solid var(--brand); background: var(--surface-muted); border-radius: 0 10px 10px 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.5; }
+.readback { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.readback label { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border-subtle); border-radius: 8px; font-size: 14px; cursor: pointer; }
+.readback input { width: 18px; height: 18px; margin: 1px 0 0; flex: 0 0 18px; }
+.readback label:has(input:checked) { border-color: var(--success-border); background: var(--success-bg-subtle); }

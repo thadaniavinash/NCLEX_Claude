@@ -302,12 +302,12 @@ work stays in the browser, with a submission file (Stage 6); both shift-clock mo
 **class-paced** (the instructor moves everyone) and **self-paced** (each student moves on).
 Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 2026); 2 student charting (vital
 signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file; done, Dec 2026); 3 orders + MAR in action
-(acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points); 4 care plans (nursing
+(acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
 and interprofessional), teaching, handoff; 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
 7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
-  with the client's primary nurse** (Claude's framing, Dec 2026, to confirm with the user: it explains the scenario's
+  with the client's primary nurse** (confirmed by the user, Dec 2026: it explains the scenario's
   "Primary nurse" entries between time points). Scenario entries with `task: "<time point id>"` are the answer key for
   what the student charts at that time point: `chartScenario()` (a copy of the scenario) leaves them out and adds the
   student's entries (`mine: true`, signed "You"), and every page draws from it, so flags, totals and the Summary use the
@@ -320,11 +320,28 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   out of the chart. Storage: `work.entries` in the same `cjl_ehr_v1` record (`[{id, type, day, time, tp, late, error,
   savedAt, editedAt, data, history}]`), saved on every save; unsaved forms are drafts (`work.drafts`) restored on
   reopening. Assignment page: "Your charting" list, Download a backup (JSON, `app: clinical-judgment-lab-ehr`) and
-  Restore; Start over erases the charting. MAR administration stays scenario-driven until Stage 3.
+  Restore; Start over erases the charting.
+- Orders and MAR in action (Stage 3, `ehr/js/meds.js`, loaded after charting.js; done Dec 2026):
+  - Give or hold (`openMarDialog`) for scheduled and PRN rows: three rights checks, the assessment the row asks
+    for, dose, injection site, hold reason + provider notified. Alerts that need a written override reason:
+    order on hold, allergy, hold parameter, no dose due / outside the 60-minute window (`MAR_WINDOW_MIN`), PRN
+    too soon, 24-hour maximum, PRN reason that the findings do not support, no glucose in the last hour,
+    insulin dose that differs from the scale. Saved as `type: 'mar'` entries; the MAR shows them as
+    administrations. Scenario admins with `task` are the answer key (hidden like other keys); one marked
+    `optional` is hidden but not listed as a task.
+  - MAR row fields: `assess` (`bp`, `t`, `pain`, `glucose`), `hold: {sbpBelow}`, `scale: [[from, to, units]]`,
+    `prnReasons`, `site: 'subcut'`, `showLab` (lab shown in the dialog), `doseUnit`.
+  - Orders: orders written after shift start and changes On hold / Changed / Discontinued must be
+    acknowledged (`type: 'ack'` entries, keys `orderId` or `orderId@minutes`; "Acknowledge all"; a task).
+  - SBAR (`type: 'sbar'`, a nursing note with `kind: 'sbar'`): saving it opens the provider's answer
+    (`scenario.sbarResponse: {provider, says, orders}`); every telephone order must be read back, which
+    acknowledges it (`readBack: true`).
+  - Unlocks: a time point with `requires: ['sbar']` cannot be reached in self-paced mode until the call is made
+    (`unmetRequirements`); class-paced mode is not blocked.
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
-  (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `views.js` (top bar, banner, menu, ten pages:
+  (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `meds.js` (MAR, orders, SBAR), `views.js` (top bar, banner, menu, ten pages:
   Assignment, Summary, At the bedside, Provider charts, Nursing documentation, Vital signs, Orders, MAR, Patient
   tracking, Patient data), `instructor.js` (`?case=<id>&run=1`: mode choice, link + QR, class clock, projector view,
   unlock code, auto-advance timer), `main.js`. Pages are `#/<section>`.

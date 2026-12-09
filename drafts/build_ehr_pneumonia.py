@@ -30,12 +30,12 @@ HOSP = 'Hospitalist service'
 
 scenario = {
     'id': 'pneumonia-day-shift',
-    'version': 2,
+    'version': 3,
     'title': 'Pneumonia, day shift',
     'course': 'NURS 1021',
     'topic': 'Respiratory infection and sepsis',
     'draft': True,
-    'authorReview': 'New scenario (stages 1–2). Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
+    'authorReview': 'New scenario (stages 1–3). Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
     'summary': 'A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.',
     'shift': {'day': 2, 'start': '0700', 'end': '1900', 'label': 'Day 2, 0700–1900'},
     'brief': [
@@ -48,7 +48,7 @@ scenario = {
          'brief': 'You have received the shift report and are in the room for your first assessment.'},
         {'id': 'tp2', **at(2, '1100'), 'title': 'A change in the client',
          'brief': 'The client’s call light comes on at 1100.'},
-        {'id': 'tp3', **at(2, '1130'), 'title': 'After the call to the provider',
+        {'id': 'tp3', **at(2, '1130'), 'title': 'After the call to the provider', 'requires': ['sbar'],
          'brief': 'The primary nurse called the provider at 1110. Review what has happened since.'},
         {'id': 'tp4', **at(2, '1400'), 'title': 'Reassessment',
          'brief': 'Two and a half hours after the fluid bolus started, you reassess the client.'},
@@ -139,7 +139,7 @@ scenario = {
         {**at(2, '0700'), 'by': NIGHT, 'title': 'Shift report', 'text': 'Situation: 68-year-old in 4B-12, day 1 of treatment for right lower lobe pneumonia. Background: type 2 diabetes, hypertension; ceftriaxone and azithromycin started in the emergency department last evening; metformin on hold. Assessment: temperature 37.9–38.1° C overnight, P 96–98 beats/min, SpO₂ 93–94% on 2 L/min, crackles right lower lobe. Poor oral intake; urine output 650 mL overnight. Creatinine up to 112 µmol/L this morning. Recommendation: encourage fluids, watch the blood pressure and urine output, glucose before breakfast is due.'},
         {**at(2, '0830'), 'by': PRIMARY, 'role': 'student', 'text': 'The client reports feeling “more tired than yesterday.” Coarse crackles in the right lower lobe. Incentive spirometer 750 mL. Encouraged oral fluids; the client drank 240 mL.'},
         {**at(2, '1105'), 'by': PRIMARY, 'role': 'student', 'text': 'The client reports being more short of breath. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called.'},
-        {**at(2, '1110'), 'by': PRIMARY, 'role': 'student', 'title': 'SBAR call to the provider', 'text': 'Situation: BP down to 94/58 mm Hg and P 118 beats/min since 1100. Background: right lower lobe pneumonia, on antibiotics since 1830 yesterday; lisinopril given at 0900. Assessment: T 38.9° C, RR 28 breaths/min, SpO₂ 89% on 2 L/min, now 93% on 4 L/min; urine 200 mL since 0700; concerned about sepsis. Recommendation: asked the provider to assess the client and whether a fluid bolus and lactate are wanted. Telephone orders received at 1115, read back and verified.'},
+        {**at(2, '1110'), 'by': PRIMARY, 'role': 'student', 'kind': 'sbar', 'title': 'SBAR call to the provider', 'text': 'Situation: BP down to 94/58 mm Hg and P 118 beats/min since 1100. Background: right lower lobe pneumonia, on antibiotics since 1830 yesterday; lisinopril given at 0900. Assessment: T 38.9° C, RR 28 breaths/min, SpO₂ 89% on 2 L/min, now 93% on 4 L/min; urine 200 mL since 0700; concerned about sepsis. Recommendation: asked the provider to assess the client and whether a fluid bolus and lactate are wanted. Telephone orders received at 1115, read back and verified.'},
         {**at(2, '1125'), 'by': PRIMARY, 'role': 'student', 'text': '0.9% sodium chloride 1000 mL bolus started at 1000 mL/h through the left forearm IV. Lungs reassessed before the bolus: crackles right lower lobe only. Lactate drawn at 1120.'},
         {**at(2, '1230'), 'by': PRIMARY, 'role': 'student', 'text': 'Bolus completed at 1225. BP 108/64 mm Hg, P 106 beats/min, SpO₂ 94% on 4 L/min. No new crackles. The provider assessed the client at the bedside.'},
         {**at(2, '1400'), 'by': PRIMARY, 'role': 'student', 'title': 'Reassessment', 'text': 'Reassessed 2.5 hours after the fluid bolus started. T 38.6° C, P 102 beats/min, RR 22 breaths/min, BP 112/66 mm Hg (MAP 81), SpO₂ 94% on 4 L/min. Crackles right lower lobe, unchanged; no new crackles. Voided 140 mL at 1330. The client reports that breathing is easier. Hourly vital signs continue.'},
@@ -251,14 +251,19 @@ scenario = {
          'admin': [{**at(1, '1950'), 'by': EVENING, 'status': 'Started', 'note': '75 mL/h'},
                    {**at(2, '1240'), 'by': PRIMARY, 'role': 'student', 'status': 'Rate changed', 'note': '100 mL/h per 1235 order'}]},
         {'id': 'm-lispro', 'order': 'o15', 'name': 'Insulin lispro', 'dose': 'Correction scale', 'route': 'Subcut', 'kind': 'scheduled', 'times': ['0730', '1130', '1630'],
+         'site': 'subcut', 'assess': ['glucose'], 'doseUnit': 'units',
+         'scale': [[0, 8.0, 0], [8.1, 10.0, 2], [10.1, 12.0, 4], [12.1, 14.0, 6], [14.1, 16.0, 8], [16.1, 40, 10]],
          'admin': [{**at(2, '0745'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': '4 units, left abdomen (glucose 11.8 mmol/L)', 'for': '0730'},
                    {**at(2, '1145'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': '6 units, right abdomen (glucose 13.6 mmol/L)', 'for': '1130'}]},
         {'id': 'm-apap', 'order': 'o11', 'name': 'Acetaminophen', 'dose': '650 mg', 'route': 'PO', 'kind': 'prn', 'everyHours': 6, 'maxMgPerDay': 3000, 'mgPerDose': 650,
+         'assess': ['t', 'pain'], 'prnReasons': ['Temperature above 38.5° C', 'Mild pain'],
          'admin': [{**at(2, '0200'), 'by': NIGHT, 'status': 'Given', 'note': 'Chest pain 3/10'},
                    {**at(2, '0815'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Chest pain 3/10, T 38.4° C'}]},
         {'id': 'm-lisinopril', 'order': 'o12', 'name': 'Lisinopril', 'dose': '10 mg', 'route': 'PO', 'kind': 'scheduled', 'times': ['0900'],
+         'assess': ['bp'], 'hold': {'sbpBelow': 100},
          'admin': [{**at(2, '0900'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'BP 118/70 mm Hg at 0800', 'for': '0900'}]},
         {'id': 'm-enox', 'order': 'o13', 'name': 'Enoxaparin', 'dose': '40 mg', 'route': 'Subcut', 'kind': 'scheduled', 'times': ['0900'],
+         'site': 'subcut', 'showLab': 'Platelet count',
          'admin': [{**at(2, '0910'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Left abdomen', 'for': '0900'}]},
         {'id': 'm-ceftriaxone', 'order': 'o9', 'name': 'Ceftriaxone', 'dose': '1 g', 'route': 'IV', 'kind': 'scheduled', 'times': ['1830'],
          'admin': [{**at(1, '1830'), 'by': ED, 'status': 'Given', 'for': '1830'}]},
@@ -269,6 +274,10 @@ scenario = {
         {'id': 'm-atorva', 'order': 'o16', 'name': 'Atorvastatin', 'dose': '40 mg', 'route': 'PO', 'kind': 'scheduled', 'times': ['2100'],
          'admin': [{**at(1, '2100'), 'by': EVENING, 'status': 'Given', 'for': '2100'}]},
     ],
+
+    # What the provider says after the student's SBAR call (Stage 3): telephone orders to read back.
+    'sbarResponse': {'provider': HOSP, 'says': 'Thanks for calling. I will come and see the client by 1230. For now: give a 1000 mL bolus of 0.9% sodium chloride over 60 minutes, STAT. You can titrate the oxygen up to 6 L/min to keep the SpO₂ at 92 to 96%; call me if it is below 92% on 6 L/min. Draw a lactate now and repeat it 2 hours after the bolus ends. Hold the lisinopril. Call me for a systolic below 90, a MAP below 65, or urine output below 46 mL an hour for 2 hours.',
+                     'orders': ['o23', 'o24', 'o25', 'o26', 'o27']},
 
     # Laboratory results: flag is H or L when outside the range shown.
     'labs': [
@@ -361,7 +370,8 @@ TASKS = {
     ('riskScores', '0830', 'Morse fall scale'): 'tp1', ('riskScores', '0830', 'Braden scale'): 'tp1',
     ('lines', '0830'): 'tp1', ('io', '0730'): 'tp1',
     ('vitals', '1100'): 'tp2', ('assessments', '1100'): 'tp2', ('io', '1045'): 'tp2', ('nursingNotes', '1105'): 'tp2',
-    ('glucose', '1130'): 'tp3',
+    ('glucose', '1130'): 'tp3', ('nursingNotes', '1110'): 'tp2',
+    ('mar', 'm-lisinopril', '0900'): 'tp1', ('mar', 'm-enox', '0910'): 'tp1', ('mar', 'm-apap', '0815'): 'tp1', ('mar', 'm-lispro', '1145'): 'tp3',
     ('vitals', '1400'): 'tp4', ('assessments', '1400'): 'tp4', ('nursingNotes', '1400'): 'tp4',
 }
 found = set()
@@ -371,6 +381,16 @@ for section in ('vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'gl
         if e.get('day') == 2 and k in TASKS:
             assert e.get('role') == 'student', k
             e['task'] = TASKS[k]
+            found.add(k)
+OPTIONAL = {('mar', 'm-apap', '0815')}  # judgment calls: hidden key, not listed as a task
+for row in scenario['mar']:
+    for a in row['admin']:
+        k = ('mar', row['id'], a['time'])
+        if a.get('day') == 2 and k in TASKS:
+            assert a.get('role') == 'student', k
+            a['task'] = TASKS[k]
+            if k in OPTIONAL:
+                a['optional'] = True
             found.add(k)
 for line in scenario['lines']:
     for c in line['checks']:

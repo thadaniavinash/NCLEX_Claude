@@ -77,7 +77,10 @@ const CHART_TYPES = {
   line: { label: 'IV site check', section: 'tracking' },
   respiratory: { label: 'Respiratory care', section: 'tracking' },
   'risk-morse': { label: 'Fall risk (Morse)', section: 'tracking' },
-  'risk-braden': { label: 'Pressure injury risk (Braden)', section: 'tracking' }
+  'risk-braden': { label: 'Pressure injury risk (Braden)', section: 'tracking' },
+  sbar: { label: 'SBAR call to the provider', section: 'nursing' },
+  mar: { label: 'Medication', section: 'mar', noForm: true },      // meds.js
+  ack: { label: 'Order acknowledged', section: 'orders', noForm: true } // meds.js
 };
 
 /* ---------- Storage ---------- */
@@ -122,6 +125,7 @@ function chartScenario() {
   const notKey = list => (list || []).filter(e => !e.task);
   ['vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'respiratory'].forEach(k => { s[k] = notKey(s[k]); });
   (s.lines || []).forEach(l => { l.checks = notKey(l.checks); });
+  (s.mar || []).forEach(r => { r.admin = notKey(r.admin); });
   work.entries.filter(e => !e.error).forEach(e => addToChart(s, e));
   mergedCache = { rev: work.rev, base: clock.scenario, s };
   return s;
@@ -132,6 +136,8 @@ function addToChart(s, e) {
   const base = { day: e.day, time: e.time, by: YOU, mine: true, entryId: e.id, late: e.late };
   if (e.type === 'vitals') s.vitals.push({ ...base, t: d.t, p: d.p, rr: d.rr, sbp: d.sbp, dbp: d.dbp, spo2: d.spo2, o2: d.o2, pain: d.pain });
   if (e.type === 'assessment') s.assessments.push({ ...base, title: d.title || 'Assessment', systems: (d.systems || []).filter(x => (x.findings || []).length || x.comment).map(x => [x.name, systemText(x)]) });
+  if (e.type === 'sbar') s.nursingNotes.push({ ...base, kind: 'sbar', title: `SBAR call to the provider (${d.to || 'provider'})`, text: sbarText(d) });
+  if (e.type === 'mar') { const row = (s.mar || []).find(r => r.id === d.row); if (row) row.admin.push({ ...base, status: d.status, for: d.for || undefined, note: marNote(d) }); }
   if (e.type === 'note') s.nursingNotes.push({ ...base, title: d.format === 'DAR' ? `Focus: ${d.focus}` : (d.title || ''), text: noteText(d) });
   if (e.type === 'io') s.io.push({ ...base, kind: d.kind, route: d.route, amount: d.amount, note: d.note || '' });
   if (e.type === 'glucose') s.glucose.push({ ...base, value: d.value, note: d.note || '' });
@@ -157,6 +163,10 @@ function noteText(d) {
   return String(d.text || '').trim();
 }
 
+function sbarText(d) {
+  return ['Situation', 'Background', 'Assessment', 'Recommendation'].map(k => `${k}: ${String(d[k.toLowerCase()] || '').trim()}`).join('\n');
+}
+
 function lineText(d) {
   return [...(d.findings || []).map(f => sentence(f)), sentence(d.comment)].filter(Boolean).join(' ');
 }
@@ -174,6 +184,9 @@ function entrySummary(e) {
   }
   if (e.type === 'note') return (d.format === 'DAR' ? `Focus: ${d.focus}` : (d.title || noteText(d))).slice(0, 90);
   if (e.type === 'io') return `${d.route} ${d.amount} mL`;
+  if (e.type === 'sbar') return String(d.situation || '').slice(0, 90);
+  if (e.type === 'mar') return marSummary(d);
+  if (e.type === 'ack') return `${d.readBack ? 'Read back: ' : ''}${d.label || ''}`.slice(0, 110);
   if (e.type === 'glucose') return `${d.value} mmol/L`;
   if (e.type === 'line') return lineText(d).slice(0, 90);
   if (e.type === 'respiratory') return respiratoryText(d).slice(0, 90);
@@ -186,6 +199,7 @@ function entrySummary(e) {
 
 /* ---------- Tasks: what to chart at each time point ---------- */
 function taskTypeOf(section, e) {
+  if (section === 'nursingNotes' && e.kind === 'sbar') return 'sbar';
   if (section === 'riskScores') return /morse/i.test(e.tool) ? 'risk-morse' : 'risk-braden';
   return { vitals: 'vitals', assessments: 'assessment', nursingNotes: 'note', io: 'io', glucose: 'glucose', lines: 'line', respiratory: 'respiratory' }[section];
 }
@@ -196,15 +210,20 @@ function tasksAt(tpIndex) {
   const id = s.timePoints[tpIndex].id;
   const out = [];
   const add = (section, e) => {
-    if (e.task !== id) return;
+    if (e.task !== id || e.optional) return;
     const type = taskTypeOf(section, e);
     if (!type || out.some(t => t.type === type)) return;
     out.push({ type, label: type === 'assessment' ? (e.title || 'Assessment') : CHART_TYPES[type].label });
   };
   ['vitals', 'assessments', 'io', 'glucose', 'respiratory', 'riskScores', 'nursingNotes'].forEach(k => (s[k] || []).forEach(e => add(k, e)));
   (s.lines || []).forEach(l => (l.checks || []).forEach(c => add('lines', c)));
-  const order = ['vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'respiratory', 'note'];
-  return out.sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type));
+  (s.mar || []).forEach(r => (r.admin || []).forEach(a => {
+    if (a.task === id && !a.optional && !out.some(t => t.type === `mar:${r.id}`)) out.push({ type: `mar:${r.id}`, label: `${r.name} ${/^\d/.test(r.dose) ? r.dose : `(${r.dose.toLowerCase()})`}: give or hold` });
+  }));
+  const acks = ackTargetsAt(tpIndex);
+  if (acks.length) out.push({ type: 'ack', label: `Acknowledge new orders (${acks.length})` });
+  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'sbar', 'respiratory', 'note'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
+  return out.sort((a, b) => rank(a) - rank(b));
 }
 
 // Done when the student charted that kind of entry while at this time point, or with a chart time
@@ -213,7 +232,9 @@ function taskDone(task, tpIndex) {
   const s = clock.scenario;
   const from = previousMinutes(s, tpIndex);
   const to = nowMinutes(s, tpIndex);
-  return work.entries.some(e => !e.error && e.type === task.type && (e.tp === tpIndex || (minutesOf(e) > from && minutesOf(e) <= to)));
+  if (task.type === 'ack') return ackTargetsAt(tpIndex).every(t => isAcknowledged(t.key));
+  const [type, row] = task.type.split(':');
+  return work.entries.some(e => !e.error && e.type === type && (!row || e.data.row === row) && (e.tp === tpIndex || (minutesOf(e) > from && minutesOf(e) <= to)));
 }
 
 function openTasks(tpIndex) {
@@ -233,6 +254,7 @@ function saveEntry(type, data, when, editId) {
     delete work.drafts[type];
   }
   saveWork();
+  return editId || work.entries[work.entries.length - 1].id;
 }
 
 function markEntryError(id, reason) {
@@ -277,6 +299,15 @@ const FORMS = {
     return `<label class="field"><span class="field-label">Kind of assessment</span><select name="title"><option>Shift assessment</option><option>Focused assessment</option></select></label>
       <p class="ehr-subtle">Mark what you found and add details (location, amount, what the client says). Leave a system empty if you did not assess it.</p>
       ${ASSESSMENT_SYSTEMS.map(([sys, opts], i) => `<fieldset class="system"><legend>${sys}</legend>${chips(`sys${i}`, opts)}${text(`sys${i}c`, 'Details', 'autocomplete="off"')}</fieldset>`).join('')}`;
+  },
+  sbar() {
+    const s = clock.scenario;
+    return `<label class="field"><span class="field-label">Calling</span><select name="to"><option>${escapeHTML(s.patient.attending)} (on call)</option></select></label>
+      <p class="ehr-subtle">Say who you are and where you are calling from, then give the report in order. Be brief and specific: the provider needs the facts to decide.</p>
+      ${area('situation', 'Situation: what is happening now', 3, 'required')}
+      ${area('background', 'Background: what the provider needs to know about the client', 3, 'required')}
+      ${area('assessment', 'Assessment: your findings and what you think the problem is', 3, 'required')}
+      ${area('recommendation', 'Recommendation: what you are asking for', 3, 'required')}`;
   },
   note() {
     return `<fieldset class="system"><legend>Format</legend><div class="chips">
@@ -341,6 +372,9 @@ function readForm(type, form) {
     data = { format: f.get('format') === 'DAR' ? 'DAR' : 'Narrative', title: String(f.get('title') || '').trim(), text: String(f.get('text') || '').trim(), focus: String(f.get('focus') || '').trim(), data: String(f.get('data') || '').trim(), action: String(f.get('action') || '').trim(), response: String(f.get('response') || '').trim() };
     if (data.format === 'Narrative' && !data.text) errors.push('Write the note.');
     if (data.format === 'DAR' && (!data.focus || !data.data || !data.action || !data.response)) errors.push('Fill in the focus, data, action and response.');
+  } else if (type === 'sbar') {
+    data = { to: String(f.get('to') || ''), situation: String(f.get('situation') || '').trim(), background: String(f.get('background') || '').trim(), assessment: String(f.get('assessment') || '').trim(), recommendation: String(f.get('recommendation') || '').trim() };
+    if (!data.situation || !data.background || !data.assessment || !data.recommendation) errors.push('Fill in all four parts of the SBAR.');
   } else if (type === 'io') {
     const [kind, route] = String(f.get('route') || '').split('|');
     data = { kind, route, amount: n('amount', 'Amount', 0, 5000, true), note: String(f.get('note') || '').trim() };
@@ -370,6 +404,7 @@ function fillForm(type, form, data) {
   const check = (name, values) => form.querySelectorAll(`[name="${name}"]`).forEach(el => { el.checked = values.map(String).includes(el.value); });
   if (type === 'vitals') { ['t', 'p', 'rr', 'sbp', 'dbp', 'spo2', 'pain', 'o2device', 'o2flow'].forEach(k => set(k, data[k])); }
   else if (type === 'assessment') { set('title', data.title); (data.systems || []).forEach((x, i) => { check(`sys${i}`, x.findings || []); set(`sys${i}c`, x.comment); }); }
+  else if (type === 'sbar') { ['to', 'situation', 'background', 'assessment', 'recommendation'].forEach(k => set(k, data[k])); }
   else if (type === 'note') { check('format', [data.format || 'Narrative']); ['title', 'text', 'focus', 'data', 'action', 'response'].forEach(k => set(k, data[k])); }
   else if (type === 'io') { set('route', data.kind && data.route ? `${data.kind}|${data.route}` : ''); set('amount', data.amount); set('note', data.note); }
   else if (type === 'glucose') { set('value', data.value); set('note', data.note); }
@@ -433,8 +468,10 @@ function wireForm(type, form, editId) {
 }
 
 function openChartForm(type, editId) {
+  if (type.startsWith('mar:')) { openMarDialog(type.slice(4), editId); return; }
+  if (type === 'ack') { window.location.hash = '#/orders'; return; }
   const def = CHART_TYPES[type];
-  if (!def) return;
+  if (!def || def.noForm) return;
   const editing = editId ? work.entries.find(e => e.id === editId) : null;
   const draft = !editing && work.drafts[type];
   const body = type.startsWith('risk-') ? FORMS.risk(type.slice(5)) : FORMS[type]();
@@ -473,6 +510,7 @@ function openChartForm(type, editId) {
     saveEntry(type, data, t.when, editId);
     toast(editing ? `${def.label}: change saved.` : `${def.label} saved to the chart at ${t.when.time}.`);
     afterCharting();
+    if (type === 'sbar' && !editing) setTimeout(openSbarResponse, 50);
     return true;
   }, { wide: true });
   const form = document.querySelector('#ehr-dialog form');
