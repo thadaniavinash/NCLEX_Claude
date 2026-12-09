@@ -305,7 +305,7 @@ signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup fi
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points); 4 care plans (nursing
 and interprofessional), teaching, handoff; 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
-7 scenario authoring in the studio (Supabase); 8 polish (projector, accessibility, phones, CI, more scenarios).
+7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
