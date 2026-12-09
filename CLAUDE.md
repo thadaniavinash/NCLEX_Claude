@@ -304,7 +304,7 @@ Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 
 signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file; done, Dec 2026); 3 orders + MAR in action
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
 and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine (done, Dec 2026); 6 answer
-key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
+key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files (done, Dec 2026);
 7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
   with the client's primary nurse** (confirmed by the user, Dec 2026: it explains the scenario's
@@ -363,10 +363,39 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   the chart cannot leave that time point until it is finished (`unmetRequirements`). Pneumonia scenario: cj1 0800
   (select all, findings that need follow-up), cj2 1100 (drop-down cloze sepsis + first action), cj3 1130 (matrix,
   next hour of care), cj4 1845 (matrix, evaluate outcomes). `tools/check-ehr.js` scores every checkpoint question
-  with its answer key in the real player. Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
+  with its answer key in the real player.
+- Answer key, scoring, submission, review (Stage 6; `ehr/js/scoring.js`, `pdf.js`, `submit.js`, `review.js`; done Dec 2026):
+  - Scoring (`scoreShift`, `scoreTask`): each task of each time point reached is compared with its key entries
+    (`keyEntriesFor`); the student's entry is the one whose chart time falls in that time point's window (`windowOf`;
+    `e.tp` later = late entry), for a MAR task the entry for the same dose (`data.for` = key `for`). Points per task:
+    1 for charting it on time (½ late, `LATE_CREDIT`) + 1 per matching check (`SCORE_CHECKS`: vital values, assessment
+    and IV-site chips, risk items, I&O, glucose, MAR status/time/dose/assessment/site/no override, care-plan problem and
+    priority, evaluated plan, discipline, teaching topic/learners/teach-back, handoff format); checks with `ok: null` are
+    shown only. Category = mean of task percentages: Assessment and charting, Medications and orders, Communication and
+    care planning, Checkpoints, Written work (instructor rating Met 2 / Partly 1 / Not met 0 for note, sbar, careplan,
+    cp-eval, ipcp, teaching, handoff); Overall = mean of categories with a score. `taskDone` now uses the same window
+    rule (a late entry no longer also counts for the time point it was written at) and MAR tasks carry `slot`.
+  - Key entries' `scoring`: `expect`/`avoid` (per system, or a flat list for IV sites; "A|B" = either; an avoid chip
+    marked costs a point), `accept`, `acceptRegex`, `priority`, `acceptStatus` (lisinopril 0900 accepts Given or Held),
+    `learners`, `methods`. Written in the generator (`SCORING` in `drafts/build_ehr_pneumonia.py`).
+  - Finish the shift (`#/finish`): checklist per time point with "Chart a late entry" (form opens with that time),
+    orders to acknowledge, unsaved forms; name (+ optional number, section) and "own work" → downloads
+    `EHR-<scenario>-<name>-<stamp>.pdf` (own PDF writer, Helvetica/WinAnsi, no library; `PdfDoc`), with the data
+    attached as `ehr-submission.json` (`kind: 'submission'`, `check` = FNV hash of the data, detects casual edits
+    only; the key is public anyway). `work.student`/`work.submissions` are saved and in the backup; "Restore from a
+    backup" also takes the PDF. A change after the file was made asks for a new file.
+  - Debrief (`#/debrief`, after the first file, unless scenario `debrief: 'never'`): scores and every task with the
+    checks (mismatches first, matching ones folded) and the student's entry beside the key. Exam-mode checkpoints
+    (`checkpointMode: 'exam'`) show no answers or scores to the student (PDF and debrief).
+  - Review (`ehr/?review=1`, linked from the instructor page and the landing for authors/localhost): drop PDFs or
+    backup JSON; each is scored with `withSubmission` (temporarily swaps clock/work); class table, per-student detail
+    with ratings and comments, notes for changed files, older scenario version, chart not at the end, alerts overridden;
+    "Download results (CSV)". Ratings stay in the instructor's browser (`cjl_ehr_review_v1`, keyed by file); nothing
+    is uploaded. Stage 7 authoring should offer `debrief` and the scoring details.
+  - `tools/ehr-perfect-student.js` charts the answer key in the page; `check-ehr.js` checks that it scores 100%. Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
   gained tp5 1845 "End of shift" (afternoon vital signs, repeat lactate, oxygen weaned, supper glucose, ceftriaxone
   due 1830, team entries, a teaching need at 1500, handoff).
-- Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
+- Files (Stage 6 adds `scoring.js`, `pdf.js`, `submit.js` after checkpoints.js and `review.js` after instructor.js): `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
   (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `meds.js` (MAR, orders, SBAR), `views.js` (top bar, banner, menu, ten pages:

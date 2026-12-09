@@ -5,7 +5,7 @@
  "course": "NURS 1021",
  "topic": "Respiratory infection and sepsis",
  "draft": true,
- "authorReview": "New scenario (stages 1–5). Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
+ "authorReview": "New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
  "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
  "handoffFormat": "ISBAR",
  "shift": {
@@ -440,7 +440,70 @@
      "Right-sided chest pain on deep breathing, 3/10."
     ]
    ],
-   "task": "tp1"
+   "task": "tp1",
+   "scoring": {
+    "expect": {
+     "Neurological": [
+      "Alert",
+      "Oriented to person, place and time"
+     ],
+     "Respiratory": [
+      "Laboured",
+      "Crackles",
+      "Bronchial breath sounds",
+      "Productive cough",
+      "Oxygen in use"
+     ],
+     "Cardiovascular": [
+      "Tachycardic",
+      "Capillary refill under 3 seconds",
+      "No edema"
+     ],
+     "Gastrointestinal": [
+      "Bowel sounds present",
+      "Poor appetite"
+     ],
+     "Genitourinary": [
+      "Voiding",
+      "Urine dark amber"
+     ],
+     "Integumentary": [
+      "Warm",
+      "Flushed",
+      "Mucous membranes dry",
+      "IV site without redness or swelling"
+     ],
+     "Pain": [
+      "Pain on deep breathing|Chest pain"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Confused",
+      "Drowsy"
+     ],
+     "Respiratory": [
+      "Unlaboured",
+      "Wheezes",
+      "Dry cough"
+     ],
+     "Cardiovascular": [
+      "Capillary refill 3 seconds or more",
+      "Edema"
+     ],
+     "Genitourinary": [
+      "Urine pale yellow"
+     ],
+     "Integumentary": [
+      "Cool",
+      "Pale",
+      "Mucous membranes moist"
+     ],
+     "Pain": [
+      "No pain"
+     ]
+    }
+   }
   },
   {
    "day": 2,
@@ -466,7 +529,48 @@
      "Hot and diaphoretic."
     ]
    ],
-   "task": "tp2"
+   "task": "tp2",
+   "scoring": {
+    "expect": {
+     "Respiratory": [
+      "Laboured",
+      "Accessory muscle use",
+      "Crackles",
+      "Short of breath",
+      "Oxygen in use"
+     ],
+     "Cardiovascular": [
+      "Tachycardic"
+     ],
+     "Neurological": [
+      "Alert",
+      "Oriented to person, place and time"
+     ],
+     "Integumentary": [
+      "Hot",
+      "Diaphoretic"
+     ],
+     "Pain": [
+      "Pain on deep breathing|Chest pain"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Confused",
+      "Drowsy"
+     ],
+     "Respiratory": [
+      "Unlaboured"
+     ],
+     "Integumentary": [
+      "Cool",
+      "Dry"
+     ],
+     "Pain": [
+      "No pain"
+     ]
+    }
+   }
   },
   {
    "day": 2,
@@ -488,7 +592,38 @@
      "Alert and oriented."
     ]
    ],
-   "task": "tp4"
+   "task": "tp4",
+   "scoring": {
+    "expect": {
+     "Respiratory": [
+      "Crackles",
+      "Oxygen in use"
+     ],
+     "Cardiovascular": [
+      "Tachycardic"
+     ],
+     "Neurological": [
+      "Alert",
+      "Oriented to person, place and time"
+     ],
+     "Pain": [
+      "Pain on deep breathing|Chest pain"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Confused",
+      "Drowsy"
+     ],
+     "Respiratory": [
+      "Accessory muscle use",
+      "Breath sounds clear"
+     ],
+     "Pain": [
+      "No pain"
+     ]
+    }
+   }
   }
  ],
  "admissionHistory": {
@@ -1190,7 +1325,13 @@
      "status": "Given",
      "note": "BP 118/70 mm Hg at 0800",
      "for": "0900",
-     "task": "tp1"
+     "task": "tp1",
+     "scoring": {
+      "acceptStatus": [
+       "Given",
+       "Held"
+      ]
+     }
     }
    ]
   },
@@ -1874,7 +2015,23 @@
      "by": "Primary nurse",
      "role": "student",
      "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
-     "task": "tp1"
+     "task": "tp1",
+     "scoring": {
+      "expect": [
+       "No redness",
+       "No swelling",
+       "No pain at the site",
+       "Flushes easily",
+       "Dressing dry and intact"
+      ],
+      "avoid": [
+       "Redness",
+       "Swelling",
+       "Pain at the site",
+       "Leaking",
+       "Dressing loose or wet"
+      ]
+     }
     },
     {
      "day": 2,
@@ -2139,7 +2296,17 @@
      "Treats the infection that causes the consolidation."
     ]
    ],
-   "task": "tp1"
+   "task": "tp1",
+   "scoring": {
+    "accept": [
+     "Impaired gas exchange",
+     "Ineffective airway clearance",
+     "Ineffective breathing pattern"
+    ],
+    "priority": [
+     1
+    ]
+   }
   },
   {
    "id": "cp-shock",
@@ -2178,7 +2345,19 @@
      "Early treatment of septic shock saves lives."
     ]
    ],
-   "task": "tp4"
+   "task": "tp4",
+   "scoring": {
+    "accept": [
+     "Risk for shock",
+     "Deficient fluid volume",
+     "Risk for deficient fluid volume",
+     "Ineffective peripheral tissue perfusion"
+    ],
+    "priority": [
+     1,
+     2
+    ]
+   }
   }
  ],
  "carePlanEvaluations": [
@@ -2255,7 +2434,12 @@
    "problem": "Type 2 diabetes for 9 years with HbA1c 8.1% and no diabetes teaching since diagnosis; glucose 10.6–13.6 mmol/L during infection; the client says, “I don’t really know what to do with my diabetes when I’m sick.”",
    "goal": "Before discharge, the client and spouse describe sick-day management and home glucose monitoring.",
    "plan": "Referral to the diabetes nurse educator for teaching with the client and spouse; nursing reinforces glucose checks before meals in hospital.",
-   "task": "tp5"
+   "task": "tp5",
+   "scoring": {
+    "accept": [
+     "Diabetes nurse educator"
+    ]
+   }
   }
  ],
  "teaching": [
@@ -2288,7 +2472,21 @@
    ],
    "evaluation": "The client reached 1000 mL and explained, “It keeps my lungs open so the infection clears.” The spouse will remind the client each hour.",
    "followUp": "Reinforce each hour; check volumes at the next assessment.",
-   "task": "tp5"
+   "task": "tp5",
+   "scoring": {
+    "accept": [
+     "Incentive spirometer, deep breathing and coughing"
+    ],
+    "acceptRegex": "spiromet|deep breath",
+    "learners": [
+     "Client",
+     "Spouse or partner"
+    ],
+    "methods": [
+     "Return demonstration",
+     "Teach-back"
+    ]
+   }
   }
  ],
  "handoffs": [

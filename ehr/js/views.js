@@ -14,7 +14,9 @@ const SECTIONS = [
   ['data', 'Patient data'],
   ['careplan', 'Care plan'],
   ['teaching', 'Teaching'],
-  ['handoff', 'Handoff']
+  ['handoff', 'Handoff'],
+  ['finish', 'Finish the shift'],
+  ['debrief', 'Debrief']
 ];
 
 const view = { section: 'summary', providerNote: null, nursingTab: 'notes', careTab: 'nursing' };
@@ -45,6 +47,7 @@ function renderChartShell() {
   document.getElementById('ehr-clock').addEventListener('click', onClockClick);
   document.getElementById('ehr-main').addEventListener('click', onMainClick);
   document.getElementById('ehr-main').addEventListener('change', onMainChange);
+  document.getElementById('ehr-main').addEventListener('submit', onMainSubmit);
 }
 
 function renderChart() {
@@ -63,7 +66,7 @@ function renderClock() {
   if (clock.mode === 'self') {
     control = next
       ? `<button type="button" class="btn btn-light" data-clock="advance">Go to ${escapeHTML(next.time)} →</button>`
-      : `<span class="ehr-clock-mode">End of the scenario</span>`;
+      : `<a class="btn btn-light" href="#/finish">Finish the shift</a>`;
   } else {
     const statusText = {
       idle: 'Connecting to the class clock…',
@@ -187,7 +190,7 @@ function newItems() {
 function renderNav() {
   const counts = {};
   newItems().forEach(n => { counts[n.section] = (counts[n.section] || 0) + 1; });
-  document.getElementById('ehr-nav').innerHTML = `<div class="ehr-nav-title">Chart</div>` + SECTIONS.map(([id, label]) => {
+  document.getElementById('ehr-nav').innerHTML = `<div class="ehr-nav-title">Chart</div>` + SECTIONS.filter(([id]) => id !== 'debrief' || debriefAllowed() || view.section === 'debrief').map(([id, label]) => {
     const n = id === 'summary' ? 0 : counts[id] || 0;
     return `<a href="#/${id}"${view.section === id ? ' aria-current="page"' : ''}><span>${label}</span>${n ? `<span class="ehr-badge" aria-label="${n} new">${n} new</span>` : ''}</a>`;
   }).join('');
@@ -226,7 +229,8 @@ function tasksCard() {
     <ul class="task-list">${tasks.map(t => taskDone(t, clock.tp)
       ? `<li class="is-done"><span class="task-check" aria-hidden="true">✓</span><span>${escapeHTML(t.label)}</span><span class="ehr-subtle">${t.type.startsWith('checkpoint:') ? 'Finished' : 'Charted'}</span></li>`
       : `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(t.label)}</span>${chartButton(t.type, t.type.startsWith('checkpoint:') ? (checkpointRecord(t.type.slice(11)) ? 'Continue' : 'Start') : 'Chart')}</li>`).join('')}</ul>
-    <p class="ehr-subtle">Use what you find at the bedside. Your entries appear in the chart signed “You”.</p></section>`;
+    <p class="ehr-subtle">Use what you find at the bedside. Your entries appear in the chart signed “You”.</p>
+    ${isLastTimePoint() ? '<div class="link-row"><a class="btn btn-primary" href="#/finish">Finish the shift</a></div>' : ''}</section>`;
 }
 
 function workCard() {
@@ -235,7 +239,7 @@ function workCard() {
   return `<section class="card"><div class="card-head"><h2>Your charting</h2><span class="ehr-subtle">${list.filter(e => !e.error).length} in the chart</span></div>
     <p>Saved in this browser as you go. Nothing is sent anywhere. Download a backup now and then, and keep it until your work is submitted.</p>
     <div class="link-row"><button type="button" class="btn btn-primary" data-action="backup">Download a backup</button>
-      <label class="btn btn-quiet file-btn">Restore from a backup<input type="file" accept=".json,application/json" data-action="restore"></label></div>
+      <label class="btn btn-quiet file-btn">Restore from a backup<input type="file" accept=".json,application/json,.pdf,application/pdf" data-action="restore"></label></div>
     ${list.length ? `<div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">Time</th><th scope="col">Entry</th><th scope="col">Saved</th><th scope="col"></th></tr></thead><tbody>
       ${list.map(e => `<tr class="${e.error ? 'entry-error' : ''}"><td class="num">${escapeHTML(fmtWhen(e, nowDay))}</td>
         <td><strong>${escapeHTML(CHART_TYPES[e.type].label)}</strong><span class="range">${escapeHTML(entrySummary(e))}</span>${e.error ? `<span class="range">Entered in error</span>` : ''}</td>
@@ -248,6 +252,8 @@ const PAGE_RENDERERS = {
   careplan: () => careplanPage(),   // careplan.js
   teaching: () => teachingPage(),
   handoff: () => handoffPage(),
+  finish: () => finishPage(),       // submit.js
+  debrief: () => debriefPage(),
 
   assignment() {
     const s = chartScenario();
@@ -490,7 +496,7 @@ function onMainClick(e) {
   if (ack) { const t = ackTargetsBetween(-Infinity, nowMin()).find(x => x.key === ack.dataset.ack); if (t) { acknowledge([t]); toast('Order acknowledged.'); renderChart(); } return; }
   if (e.target.closest('[data-ack-all]')) { const open = ackTargetsBetween(-Infinity, nowMin()).filter(t => !isAcknowledged(t.key)); acknowledge(open); toast(`${open.length} orders acknowledged.`); renderChart(); return; }
   const chart = e.target.closest('[data-chart]');
-  if (chart) { openChartForm(chart.dataset.chart); return; }
+  if (chart) { openChartForm(chart.dataset.chart, null, chart.dataset.time ? { time: chart.dataset.time } : {}); return; }
   const edit = e.target.closest('[data-edit]');
   if (edit) { const en = work.entries.find(x => x.id === edit.dataset.edit); if (en) openChartForm(en.type === 'mar' ? `mar:${en.data.row}` : en.type, en.id); return; }
   const action = e.target.closest('[data-action]');
@@ -501,6 +507,10 @@ function onMainClick(e) {
     openDialog(`<div class="dialog-body"><h2 id="ehr-dialog-title">Start over?</h2><p>The chart goes back to ${escapeHTML(clock.scenario.timePoints[0].time)}${work.entries.length ? ` and your charting (${work.entries.length} ${work.entries.length === 1 ? 'entry' : 'entries'}) is erased from this browser. Download a backup first if you may want it` : ''}.</p></div>
       <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Start over</button></div>`, () => { if (checkpointUI.id) closeCheckpoint(); clearWork(); startOver(); });
   }
+}
+
+function onMainSubmit(e) {
+  if (e.target.id === 'submit-form') { e.preventDefault(); onSubmitForm(e.target); }
 }
 
 function onMainChange(e) {

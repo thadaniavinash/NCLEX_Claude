@@ -35,7 +35,7 @@ scenario = {
     'course': 'NURS 1021',
     'topic': 'Respiratory infection and sepsis',
     'draft': True,
-    'authorReview': 'New scenario (stages 1–5). Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
+    'authorReview': 'New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
     'summary': 'A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.',
     'handoffFormat': 'ISBAR',  # or 'I-PASS'; the EHR offers both
     'shift': {'day': 2, 'start': '0700', 'end': '1900', 'label': 'Day 2, 0700–1900'},
@@ -617,6 +617,59 @@ for line in scenario['lines']:
             c['task'] = TASKS[k]
             found.add(k)
 assert found == set(TASKS), set(TASKS) - found
+
+# Stage 6 scoring details for the answer key (scoring.js). Assessment and IV-site findings are the chips of
+# the student's forms; "A|B" accepts either. "avoid" = findings that contradict the bedside (a point off if marked).
+PAIN = 'Pain on deep breathing|Chest pain'
+SCORING = {
+    ('assessments', '0830'): {
+        'expect': {'Neurological': ['Alert', 'Oriented to person, place and time'],
+                   'Respiratory': ['Laboured', 'Crackles', 'Bronchial breath sounds', 'Productive cough', 'Oxygen in use'],
+                   'Cardiovascular': ['Tachycardic', 'Capillary refill under 3 seconds', 'No edema'],
+                   'Gastrointestinal': ['Bowel sounds present', 'Poor appetite'],
+                   'Genitourinary': ['Voiding', 'Urine dark amber'],
+                   'Integumentary': ['Warm', 'Flushed', 'Mucous membranes dry', 'IV site without redness or swelling'],
+                   'Pain': [PAIN]},
+        'avoid': {'Neurological': ['Confused', 'Drowsy'], 'Respiratory': ['Unlaboured', 'Wheezes', 'Dry cough'],
+                  'Cardiovascular': ['Capillary refill 3 seconds or more', 'Edema'], 'Genitourinary': ['Urine pale yellow'],
+                  'Integumentary': ['Cool', 'Pale', 'Mucous membranes moist'], 'Pain': ['No pain']}},
+    ('assessments', '1100'): {
+        'expect': {'Respiratory': ['Laboured', 'Accessory muscle use', 'Crackles', 'Short of breath', 'Oxygen in use'],
+                   'Cardiovascular': ['Tachycardic'], 'Neurological': ['Alert', 'Oriented to person, place and time'],
+                   'Integumentary': ['Hot', 'Diaphoretic'], 'Pain': [PAIN]},
+        'avoid': {'Neurological': ['Confused', 'Drowsy'], 'Respiratory': ['Unlaboured'], 'Integumentary': ['Cool', 'Dry'], 'Pain': ['No pain']}},
+    ('assessments', '1400'): {
+        'expect': {'Respiratory': ['Crackles', 'Oxygen in use'], 'Cardiovascular': ['Tachycardic'],
+                   'Neurological': ['Alert', 'Oriented to person, place and time'], 'Pain': [PAIN]},
+        'avoid': {'Neurological': ['Confused', 'Drowsy'], 'Respiratory': ['Accessory muscle use', 'Breath sounds clear'], 'Pain': ['No pain']}},
+    ('lines', '0830'): {'expect': ['No redness', 'No swelling', 'No pain at the site', 'Flushes easily', 'Dressing dry and intact'],
+                        'avoid': ['Redness', 'Swelling', 'Pain at the site', 'Leaking', 'Dressing loose or wet']},
+    # Lisinopril at 0900: BP 118/70 mm Hg is above the hold parameter, so giving it follows the order; holding it
+    # because of rising creatinine and poor intake, and telling the provider, is also defensible (author's note).
+    ('mar', 'm-lisinopril', '0900'): {'acceptStatus': ['Given', 'Held']},
+    ('carePlans', '0845'): {'accept': ['Impaired gas exchange', 'Ineffective airway clearance', 'Ineffective breathing pattern'], 'priority': [1]},
+    ('carePlans', '1400'): {'accept': ['Risk for shock', 'Deficient fluid volume', 'Risk for deficient fluid volume', 'Ineffective peripheral tissue perfusion'], 'priority': [1, 2]},
+    ('interprofessional', '1830'): {'accept': ['Diabetes nurse educator']},
+    ('teaching', '1520'): {'accept': ['Incentive spirometer, deep breathing and coughing'], 'acceptRegex': 'spiromet|deep breath',
+                           'learners': ['Client', 'Spouse or partner'], 'methods': ['Return demonstration', 'Teach-back']},
+}
+done = set()
+for section in ('assessments', 'carePlans', 'interprofessional', 'teaching'):
+    for e in scenario[section]:
+        k = (section, e['time'])
+        if e.get('task') and k in SCORING:
+            e['scoring'] = SCORING[k]; done.add(k)
+for row in scenario['mar']:
+    for a in row['admin']:
+        k = ('mar', row['id'], a['time'])
+        if a.get('task') and k in SCORING:
+            a['scoring'] = SCORING[k]; done.add(k)
+for line in scenario['lines']:
+    for c in line['checks']:
+        k = ('lines', c['time'])
+        if c.get('task') and k in SCORING:
+            c['scoring'] = SCORING[k]; done.add(k)
+assert done == set(SCORING), set(SCORING) - done
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as f:

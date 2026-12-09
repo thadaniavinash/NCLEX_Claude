@@ -8,7 +8,8 @@ const { chromium } = require('playwright');
 
 const BASE = (process.argv[2] || 'http://localhost:8765').replace(/\/$/, '');
 const ROOT = path.join(__dirname, '..');
-const SECTIONS = ['assignment', 'summary', 'bedside', 'provider', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'data', 'careplan', 'teaching', 'handoff'];
+const SECTIONS = ['assignment', 'summary', 'bedside', 'provider', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'data', 'careplan', 'teaching', 'handoff', 'finish', 'debrief'];
+const { perfectAtTp } = require('./ehr-perfect-student.js');
 let failures = 0;
 let passes = 0;
 function check(ok, label, detail) {
@@ -75,7 +76,7 @@ function tokenBlock(css) {
 
 /* ---------- 2. In the browser ---------- */
 async function newPage(browser, opts = {}) {
-  const context = await browser.newContext({ viewport: opts.viewport || { width: 1440, height: 900 } });
+  const context = await browser.newContext({ viewport: opts.viewport || { width: 1440, height: 900 }, acceptDownloads: true });
   const page = await context.newPage();
   page.errors = [];
   page.on('pageerror', e => page.errors.push(e.message));
@@ -582,6 +583,146 @@ async function advanceSelf(page) {
       await page.evaluate(() => { clock.scenario.checkpointMode = 'practice'; closeCheckpoint(); });
       check((await page.evaluate(() => backupPayload().checkpoints.cj1.done)) === true, 'the backup holds the checkpoint answers');
       check(page.errors.length === 0, 'Stage 5 run has no errors', page.errors.join(' | '));
+    }
+    await page.context().close();
+
+    /* Answer key, scoring, submission file, review (Stage 6) */
+    {
+      page = await newPage(browser);
+      await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift#/summary`);
+      await page.waitForSelector('#ehr-clock');
+      const nTp = await page.evaluate(() => clock.scenario.timePoints.length);
+      // Every task has an answer-key entry (or is an acknowledgement or a checkpoint).
+      const noKey = await page.evaluate(() => clock.scenario.timePoints.flatMap((tp, i) => tasksAt(i).filter(t => t.type !== 'ack' && !t.type.startsWith('checkpoint:') && !keyEntriesFor(t, i).length).map(t => `${tp.time} ${t.label}`)));
+      check(noKey.length === 0, 'every charting task has an answer-key entry', noKey.join(', '));
+      // A student who charts exactly the answer key scores full marks.
+      for (let i = 0; i < nTp; i++) {
+        await page.evaluate(`(${perfectAtTp.toString()})()`);
+        const open = await page.evaluate(() => openTasks(clock.tp).map(t => t.label));
+        check(open.length === 0, `answer key charted at time point ${i + 1}: no open tasks`, open.join(', '));
+        if (i < nTp - 1) await page.evaluate(() => setTimePoint(clock.tp + 1, 'self'));
+      }
+      const perfect = await page.evaluate(() => { const r = scoreShift(); return { cats: Object.fromEntries(Object.entries(r.cats).map(([k, v]) => [k, v.pct])), counts: r.counts, low: r.all.filter(t => t.earned < t.possible).map(t => t.key) }; });
+      ['chart', 'meds', 'plan', 'checkpoint'].forEach(c => check(perfect.cats[c] === 1, `the answer key scores 100% in ${c}`, JSON.stringify(perfect.low)));
+      check(perfect.counts.total > 25 && perfect.counts.onTime === perfect.counts.total, 'every task done on time', JSON.stringify(perfect.counts));
+
+      // Checks against the key: a wrong value, a contradicting finding, a late entry, a missing task.
+      const imperfect = await page.evaluate(() => {
+        const backup = JSON.stringify(work.entries);
+        const at = (type, tpIndex) => work.entries.find(e => e.type === type && !e.error && windowOf(minutesOf(e)) === tpIndex);
+        const v = at('vitals', 0); v.data = { ...v.data, p: 110 };
+        const a = at('assessment', 0); a.data = JSON.parse(JSON.stringify(a.data)); a.data.systems.find(x => x.name === 'Respiratory').findings.push('Unlaboured');
+        const io = at('io', 1); io.tp = 2; // charted later, for 1045
+        const g = at('glucose', 2); g.error = true; // the glucose task is now missing
+        const lis = work.entries.find(e => e.type === 'mar' && e.data.row === 'm-lisinopril'); lis.data = { row: 'm-lisinopril', status: 'Held', for: '0900', reason: 'Client condition: provider to be notified', providerNotified: true, note: '' };
+        work.rev++;
+        const find = key => scoreShift().all.find(t => t.key === key);
+        const r = {
+          vit: find('tp1|vitals').items[0].checks.find(c => c.label === 'Pulse').ok,
+          vitPct: find('tp1|vitals').earned / find('tp1|vitals').possible,
+          avoid: find('tp1|assessment').items[0].checks.some(c => /Unlaboured/.test(c.label) && c.ok === false),
+          late: find('tp2|io').status, lateEarned: find('tp2|io').earned, ioPossible: find('tp2|io').possible,
+          missing: find('tp3|glucose').status, missingEarned: find('tp3|glucose').earned,
+          held: find('tp1|mar:m-lisinopril').earned === find('tp1|mar:m-lisinopril').possible,
+          done: taskDone(tasksAt(2).find(t => t.type === 'glucose'), 2)
+        };
+        work.entries = JSON.parse(backup); work.rev++;
+        return r;
+      });
+      check(imperfect.vit === false && imperfect.vitPct < 1, 'a wrong pulse fails its check', JSON.stringify(imperfect));
+      check(imperfect.avoid, 'a finding the bedside does not support costs a point');
+      check(imperfect.late === 'late' && imperfect.lateEarned === imperfect.ioPossible - 0.5, 'a late entry is marked late and gets half the charting point', JSON.stringify(imperfect));
+      check(imperfect.missing === 'missing' && imperfect.missingEarned === 0 && !imperfect.done, 'a task with no entry scores 0 and stays open');
+      check(imperfect.held, 'lisinopril held with the provider told is accepted');
+      // A medication task is done by the dose it names, whenever it was charted.
+      check(await page.evaluate(() => { const t = tasksAt(0).find(x => x.type === 'mar:m-lisinopril'); return !!t.slot && taskDone(t, 0); }), 'a medication task is done by its due time');
+
+      // Finish the shift: checklist, then the submission file.
+      await go(page, 'finish');
+      check(/33 of 33 tasks done|(\d+) of \1 tasks done/.test(await text(page, '#ehr-main')), 'the checklist counts every task done');
+      check(!(await page.$('#ehr-nav a[href="#/debrief"]')), 'no debrief before the file is made');
+      await page.click('#submit-form button[type=submit]');
+      check(/Type your name/.test(await text(page, '#submit-form .form-error')), 'the file needs the student’s name');
+      await page.fill('#submit-form [name=name]', 'Test Student');
+      await page.fill('#submit-form [name=number]', 'A123');
+      await page.check('#submit-form [name=own]');
+      const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#submit-form button[type=submit]')]);
+      const pdfPath = path.join(require('os').tmpdir(), `ehr-check-${process.pid}.pdf`);
+      await dl.saveAs(pdfPath);
+      const pdfText = fs.readFileSync(pdfPath, 'latin1');
+      check(/^%PDF-1\.7/.test(pdfText) && /%%EOF\s*$/.test(pdfText), 'the submission file is a PDF');
+      check(/EHR-pneumonia-day-shift-Test-Student-\d{8}-\d{4}\.pdf/.test(dl.suggestedFilename()), 'the file is named after the scenario and the student', dl.suggestedFilename());
+      const embedded = await page.evaluate(async b64 => { const bin = atob(b64); const bytes = Uint8Array.from(bin, c => c.charCodeAt(0)); return pdfEmbeddedTexts(bytes.buffer); }, fs.readFileSync(pdfPath).toString('base64'));
+      const sub = JSON.parse(embedded[0] || '{}');
+      check(sub.kind === 'submission' && sub.student.name === 'Test Student' && sub.entries.length > 30, 'the PDF holds the submission data');
+      check(await page.evaluate(d => submissionCheck(d) === d.check, sub), 'the check code matches the data');
+      check(await page.$('#ehr-nav a[href="#/debrief"]'), 'the debrief opens after the file is made');
+      await go(page, 'debrief');
+      check((await page.$$('.rv-task')).length === perfect.counts.total, 'the debrief shows every task');
+      check((await page.$$('.ck-no')).length === 0 && (await page.$$('.ck-ok')).length > 50, 'the answer key shows every check as matching');
+      // Exam conditions: the debrief does not show the checkpoint answers.
+      await page.evaluate(() => { clock.scenario.checkpointMode = 'exam'; renderChart(); });
+      check(/Reviewed by your instructor/.test(await text(page, '#ehr-main')) && !(await page.$('.rv-q')), 'exam conditions: no checkpoint answers in the debrief');
+      await page.evaluate(() => { clock.scenario.checkpointMode = 'practice'; clock.scenario.debrief = 'never'; renderChart(); });
+      check(!(await page.$('#ehr-nav a[href="#/debrief"]')) || /goes over the answer key/.test(await text(page, '#ehr-main')), 'debrief: never hides the debrief');
+      await page.evaluate(() => { delete clock.scenario.debrief; });
+      // A change after the file was made is pointed out.
+      await page.evaluate(() => { saveEntry('note', { format: 'Narrative', title: '', text: 'Later note.' }, { day: 2, time: '1845' }); });
+      await go(page, 'finish');
+      check(/make a new file/i.test(await text(page, '#ehr-main')), 'the checklist asks for a new file after a change');
+      // The PDF restores the work like a backup.
+      await page.evaluate(() => { work.entries = []; work.rev++; saveWork(); });
+      await go(page, 'assignment');
+      await page.setInputFiles('input[data-action="restore"]', pdfPath);
+      await page.waitForSelector('#ehr-dialog[open]');
+      await page.click('#ehr-dialog button[value="ok"]');
+      await page.waitForTimeout(150);
+      check((await page.evaluate(() => work.entries.length)) === sub.entries.length, 'a submission PDF restores the work');
+      check(page.errors.length === 0, 'Stage 6 student run has no errors', page.errors.join(' | '));
+
+      // The instructor's review page.
+      const tampered = path.join(require('os').tmpdir(), `ehr-check-${process.pid}-changed.json`);
+      const changed = JSON.parse(JSON.stringify(sub));
+      changed.student.name = 'Changed Student';
+      changed.entries.find(e => e.type === 'vitals').data.p = 80;
+      fs.writeFileSync(tampered, JSON.stringify(changed));
+      const rp = await newPage(browser);
+      await rp.goto(`${BASE}/ehr/?review=1`);
+      await rp.waitForSelector('#review-drop');
+      await rp.setInputFiles('input[data-review="files"]', [pdfPath, tampered]);
+      await rp.waitForSelector('.review-table');
+      const rows = await rp.$$eval('.review-table tbody tr', trs => trs.map(tr => tr.textContent.replace(/\s+/g, ' ').trim()));
+      check(rows.length === 2, 'the review page lists both files', rows.join(' / '));
+      const mine = rows.find(r => r.startsWith('Test Student')) || '';
+      check(/100%\s*$|100%$/.test(mine.replace(/\s*\d+ notes?$/, '')) || / 100% /.test(` ${mine} `), 'the perfect submission scores 100% overall', mine);
+      check(/Changed Student/.test(rows.join(' ')) && /note/.test(rows.find(r => /Changed/.test(r)) || ''), 'a changed file is flagged');
+      const ti = rows.findIndex(r => r.startsWith('Test Student'));
+      await rp.click(`[data-open="${ti}"]`);
+      await rp.waitForSelector('.rv-task');
+      check((await rp.$$('.rv-rate')).length === 10, 'every written task can be rated', String((await rp.$$('.rv-rate')).length));
+      await rp.check('.rv-rate input[value="1"]');
+      await rp.waitForTimeout(80);
+      check(/50%/.test(await text(rp, '#review-tiles')) && /1 of 10 rated/.test(await text(rp, '#review-tiles')), 'rating a written task updates the scores', await text(rp, '#review-tiles'));
+      await rp.fill('[data-note]', 'Good work.');
+      await rp.click('[data-review="back"]');
+      const [csv] = await Promise.all([rp.waitForEvent('download'), rp.click('[data-review="csv"]')]);
+      const csvText = fs.readFileSync(await csv.path(), 'utf8');
+      check(/Test Student,A123,/.test(csvText) && /Good work\./.test(csvText) && csvText.split('\r\n').length >= 4, 'the results download as CSV', csvText.slice(0, 200));
+      // Ratings come back when the same file is opened again.
+      await rp.reload();
+      await rp.waitForSelector('#review-drop');
+      await rp.setInputFiles('input[data-review="files"]', pdfPath);
+      await rp.waitForSelector('.review-table');
+      check(/1 of 10 rated/.test(await text(rp, '.review-table')), 'ratings are kept for the same file');
+      check(rp.errors.length === 0, 'review page has no errors', rp.errors.join(' | '));
+      // Phone width.
+      await rp.setViewportSize({ width: 390, height: 844 });
+      await rp.click('[data-open="0"]');
+      await rp.waitForSelector('.rv-task');
+      const wide = await rp.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+      check(wide <= 1, 'the review page fits a phone screen', `${wide}px too wide`);
+      await rp.context().close();
+      fs.unlinkSync(pdfPath); fs.unlinkSync(tampered);
     }
     await page.context().close();
 

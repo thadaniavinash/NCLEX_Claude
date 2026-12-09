@@ -12,7 +12,7 @@
 
 const YOU = 'You (student nurse)';
 
-const work = { entries: [], drafts: {}, checkpoints: {}, rev: 0 };
+const work = { entries: [], drafts: {}, checkpoints: {}, student: null, submissions: [], rev: 0 };
 
 /* ---------- Forms' building blocks (generic, not tied to one scenario) ---------- */
 const ASSESSMENT_SYSTEMS = [
@@ -97,6 +97,8 @@ function loadWork() {
   work.entries = Array.isArray(saved.entries) ? saved.entries.map(cleanEntry).filter(Boolean) : [];
   work.drafts = saved.drafts && typeof saved.drafts === 'object' ? saved.drafts : {};
   work.checkpoints = saved.checkpoints && typeof saved.checkpoints === 'object' ? saved.checkpoints : {};
+  work.student = saved.student && typeof saved.student === 'object' ? saved.student : null;
+  work.submissions = Array.isArray(saved.submissions) ? saved.submissions : [];
   work.rev++;
 }
 
@@ -104,7 +106,7 @@ function saveWork() {
   work.rev++;
   const all = readProgress();
   const key = attemptKey();
-  all[key] = { ...(all[key] || {}), tp: clock.tp, version: clock.scenario.version || 1, updatedAt: new Date().toISOString(), work: { entries: work.entries, drafts: work.drafts, checkpoints: work.checkpoints } };
+  all[key] = { ...(all[key] || {}), tp: clock.tp, version: clock.scenario.version || 1, updatedAt: new Date().toISOString(), work: { entries: work.entries, drafts: work.drafts, checkpoints: work.checkpoints, student: work.student, submissions: work.submissions } };
   clock.savedAt = writeProgress(all) ? new Date() : null;
 }
 
@@ -230,7 +232,7 @@ function tasksAt(tpIndex) {
   [...KEY_LISTS, ...extKeyLists()].forEach(k => (s[k] || []).forEach(e => add(k, e)));
   (s.lines || []).forEach(l => (l.checks || []).forEach(c => add('lines', c)));
   (s.mar || []).forEach(r => (r.admin || []).forEach(a => {
-    if (a.task === id && !a.optional && !out.some(t => t.type === `mar:${r.id}`)) out.push({ type: `mar:${r.id}`, label: `${r.name} ${/^\d/.test(r.dose) ? r.dose : `(${r.dose.toLowerCase()})`}: give or hold` });
+    if (a.task === id && !a.optional && !out.some(t => t.type === `mar:${r.id}`)) out.push({ type: `mar:${r.id}`, slot: a.for || '', label: `${r.name} ${/^\d/.test(r.dose) ? r.dose : `(${r.dose.toLowerCase()})`}: give or hold` });
   }));
   checkpointsAt(tpIndex).forEach(cp => out.push({ type: `checkpoint:${cp.id}`, label: `Checkpoint: ${cp.title}` }));
   const acks = ackTargetsAt(tpIndex);
@@ -239,8 +241,9 @@ function tasksAt(tpIndex) {
   return out.sort((a, b) => rank(a) - rank(b));
 }
 
-// Done when the student charted that kind of entry while at this time point, or with a chart time
-// inside it (a late entry written later for this time point).
+// Done when the student charted that kind of entry for a chart time inside this time point (after the
+// previous time point, up to this one; written then or later as a late entry). A medication task is done
+// when the dose it names (its due time) is documented as given or held, whenever that was charted.
 function taskDone(task, tpIndex) {
   const s = clock.scenario;
   const from = previousMinutes(s, tpIndex);
@@ -248,7 +251,8 @@ function taskDone(task, tpIndex) {
   if (task.type === 'ack') return ackTargetsAt(tpIndex).every(t => isAcknowledged(t.key));
   if (task.type.startsWith('checkpoint:')) return checkpointDone(task.type.slice(11));
   const [type, row] = task.type.split(':');
-  return work.entries.some(e => !e.error && e.type === type && (!row || e.data.row === row) && (e.tp === tpIndex || (minutesOf(e) > from && minutesOf(e) <= to)));
+  if (type === 'mar' && task.slot) return work.entries.some(e => !e.error && e.type === 'mar' && e.data.row === row && e.data.for === task.slot);
+  return work.entries.some(e => !e.error && e.type === type && (!row || e.data.row === row) && minutesOf(e) > from && minutesOf(e) <= to);
 }
 
 function openTasks(tpIndex) {
@@ -484,7 +488,7 @@ function wireForm(type, form, editId) {
   return ctl;
 }
 
-function openChartForm(type, editId) {
+function openChartForm(type, editId, opts = {}) {
   if (type.startsWith('mar:')) { openMarDialog(type.slice(4), editId); return; }
   if (type === 'ack') { window.location.hash = '#/orders'; return; }
   if (type.startsWith('checkpoint:')) { openCheckpoint(type.slice(11)); return; }
@@ -537,6 +541,7 @@ function openChartForm(type, editId) {
   const form = document.querySelector('#ehr-dialog form');
   if (editing) { fillForm(type, form, editing.data); form.elements.time.value = editing.time; }
   else if (draft) { fillForm(type, form, draft.data); if (draft.time) form.elements.time.value = draft.time; }
+  if (opts.time && !editing) form.elements.time.value = opts.time;
   if (preset && form.elements.plan) form.elements.plan.value = preset;
   const ctl = wireForm(type, form, editId);
   const discard = form.querySelector('[data-draft="discard"]');
@@ -553,7 +558,7 @@ function backupPayload() {
     app: 'clinical-judgment-lab-ehr', kind: 'backup', format: 1,
     scenarioId: clock.scenario.id, scenarioVersion: clock.scenario.version || 1, scenarioTitle: clock.scenario.title,
     mode: clock.mode, classCode: clock.classCode, tp: clock.tp,
-    savedAt: new Date().toISOString(), entries: work.entries, checkpoints: work.checkpoints
+    savedAt: new Date().toISOString(), entries: work.entries, checkpoints: work.checkpoints, student: work.student, submissions: work.submissions
   };
 }
 
@@ -572,7 +577,12 @@ function downloadBackup() {
 
 async function restoreBackup(file) {
   let data;
-  try { data = JSON.parse(await file.text()); } catch (e) { toast('That file is not an EHR backup.'); return; }
+  try {
+    if (/\.pdf$/i.test(file.name) || file.type === 'application/pdf') { // a submission file holds the same data
+      const texts = await pdfEmbeddedTexts(await file.arrayBuffer());
+      data = texts.map(t => { try { return JSON.parse(t); } catch (e) { return null; } }).find(d => d && d.app === 'clinical-judgment-lab-ehr');
+    } else data = JSON.parse(await file.text());
+  } catch (e) { toast('That file is not an EHR backup.'); return; }
   if (!data || data.app !== 'clinical-judgment-lab-ehr' || !Array.isArray(data.entries)) { toast('That file is not an EHR backup.'); return; }
   if (data.scenarioId !== clock.scenario.id) { toast(`That backup is for another scenario (${data.scenarioTitle || data.scenarioId}).`); return; }
   const entries = data.entries.map(cleanEntry).filter(Boolean);
@@ -581,6 +591,8 @@ async function restoreBackup(file) {
     <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Restore</button></div>`, () => {
     work.entries = entries;
     work.checkpoints = data.checkpoints && typeof data.checkpoints === 'object' ? data.checkpoints : {};
+    if (data.student && typeof data.student === 'object') work.student = data.student;
+    if (Array.isArray(data.submissions)) work.submissions = data.submissions;
     if (clock.mode === 'self' && Number.isInteger(data.tp) && data.tp > clock.tp) clock.tp = Math.min(data.tp, clock.scenario.timePoints.length - 1);
     saveWork();
     toast(`Backup restored: ${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}.`);
@@ -592,5 +604,6 @@ function clearWork() {
   work.entries = [];
   work.drafts = {};
   work.checkpoints = {};
+  work.submissions = [];
   saveWork();
 }

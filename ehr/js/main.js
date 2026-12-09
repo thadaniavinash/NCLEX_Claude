@@ -3,6 +3,7 @@
    ./?case=<id>                a scenario, self-paced
    ./?case=<id>&class=<code>   a scenario, class-paced (the class code alone also works: ./?class=<code>)
    ./?case=<id>&run=1          the instructor's "Run this assignment" page
+   ./?review=1                 the instructor's "Review submissions" page (students' submission files)
    #/<section>                 the chart page (summary, orders, mar, …), so Back moves between pages */
 
 async function loadScenario(id) {
@@ -72,6 +73,7 @@ async function renderLanding() {
         <p class="ehr-subtle" id="join-error" role="alert"></p></section>
       <h2>Scenarios</h2>
       ${cards.join('') || '<p>No scenarios yet.</p>'}
+      ${isAdminLoggedIn || isLocalhost() ? '<section class="card"><h2>Instructor</h2><p>Open your students’ submission files, score them against the answer key and rate the written work.</p><div class="link-row"><a class="btn btn-quiet" href="?review=1">Review submissions</a></div></section>' : ''}
     </main>`;
   document.getElementById('join-form').addEventListener('submit', e => {
     e.preventDefault();
@@ -95,6 +97,7 @@ async function initEhr() {
       return showProblem('Can’t reach the class', 'The class clock can’t be reached. Check your connection, or open the full class link from your instructor.');
     }
   }
+  if (params.get('review')) return startReview();
   if (!caseId) return renderLanding();
   let scenario;
   try {

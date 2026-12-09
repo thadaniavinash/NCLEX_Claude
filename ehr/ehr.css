@@ -532,3 +532,43 @@ body.cp-open:not(.cp-minimized) #app { margin-right: var(--cp-width); }
   body.cp-open:not(.cp-minimized) #app { margin-right: 0; }
 }
 
+
+/* ---------- Stage 6: finish the shift, debrief, review ---------- */
+.page-wide { max-width: 1280px; margin: 0 auto; padding: 28px 24px 56px; display: flex; flex-direction: column; gap: 16px; }
+.cl-time { font-size: 15px; margin: 14px 0 4px; }
+.cl-time:first-of-type { margin-top: 4px; }
+.task-list li .task-check:not(:empty) { color: var(--success-text); font-weight: 700; text-align: center; }
+.score-tiles .tile-value strong { color: var(--brand-text); }
+.rv-tp { font-size: 18px; margin: 10px 0 0; }
+.rv-task { display: flex; flex-direction: column; gap: 10px; }
+.rv-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.rv-head h3 { margin: 0; font-size: 16px; flex: 1 1 auto; }
+.rv-score { font-size: 13px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+.rv-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rv-cols > div { border: 1px solid var(--border-subtle); border-radius: 8px; padding: 10px 12px; background: var(--surface-muted); min-width: 0; }
+.rv-cols ul { margin: 4px 0 0; padding-left: 18px; font-size: 14px; }
+.rv-col-head { display: block; font-size: 12px; font-weight: 600; color: var(--text-muted); margin-bottom: 6px; }
+.rv-checks td:last-child { width: 32px; text-align: center; }
+.rv-q { border-top: 1px solid var(--border-subtle); padding-top: 8px; }
+.rv-q p { margin: 0 0 6px; }
+.rv-rate { border-top: 1px solid var(--border-subtle); padding-top: 10px; display: flex; flex-direction: column; gap: 8px; }
+.rv-rate .chips { align-items: center; }
+.rv-extra { border-top: 1px solid var(--border-subtle); padding-top: 8px; margin-top: 8px; }
+.rv-extra p { margin: 0 0 6px; }
+.ck { display: inline-block; width: 22px; height: 22px; line-height: 22px; border-radius: 50%; text-align: center; font-weight: 700; font-size: 13px; }
+.ck-ok { background: var(--success-bg-subtle); color: var(--success-text); }
+.ck-no { background: var(--danger-bg-subtle); color: var(--danger-text); }
+.ck-info { color: var(--text-subtle); }
+.kv { display: grid; grid-template-columns: minmax(110px, 220px) 1fr; gap: 4px 12px; margin: 0; font-size: 14px; }
+.kv dt { font-weight: 600; color: var(--text-secondary); }
+.kv dd { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.review-drop { border-style: dashed; }
+.review-drop.is-over { border-color: var(--brand); background: var(--surface-selected); }
+.review-table th button { font-weight: 600; text-align: left; }
+@media (max-width: 760px) {
+  .rv-cols { grid-template-columns: 1fr; }
+  .kv { grid-template-columns: 1fr; }
+  .kv dt { margin-top: 4px; }
+}
+.rv-more summary { cursor: pointer; font-size: 14px; color: var(--brand-text); padding: 4px 0; }
+.rv-more[open] summary { margin-bottom: 6px; }
