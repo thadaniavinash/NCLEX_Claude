@@ -221,6 +221,11 @@ function newSince(scenario, from, to) {
   (scenario.nursingNotes || []).filter(inWindow).forEach(e => add('nursing', `Nursing note${e.title ? `: ${e.title}` : ''} (${e.by})`, e));
   (scenario.vitals || []).filter(inWindow).forEach(e => add('vitals', 'Vital signs', e));
   (scenario.mar || []).forEach(m => (m.admin || []).filter(inWindow).forEach(a => add('mar', `${m.name}: ${a.status.toLowerCase()}`, a)));
+  (scenario.carePlans || []).filter(inWindow).forEach(e => add('careplan', `Care plan: ${e.problem} (${e.by})`, e));
+  (scenario.carePlanEvaluations || []).filter(inWindow).forEach(e => add('careplan', `Care plan evaluated: ${e.status.toLowerCase()} (${e.by})`, e));
+  (scenario.interprofessional || []).filter(inWindow).forEach(e => add('careplan', `Interprofessional plan: ${e.discipline}`, e));
+  (scenario.teaching || []).filter(inWindow).forEach(e => add('teaching', `Teaching: ${e.topic} (${e.by})`, e));
+  (scenario.handoffs || []).filter(inWindow).forEach(e => add('handoff', `Handoff report (${e.by})`, e));
   (scenario.bannerChanges || []).filter(inWindow).forEach(c => add('summary', `${c.field === 'isolation' ? 'Isolation' : c.field}: ${c.value}`, c));
   return out.sort((a, b) => byTime(a.when, b.when));
 }

@@ -483,3 +483,21 @@ fieldset.system legend { font-weight: 700; font-size: 14px; padding: 0 4px; colo
 .readback label { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border-subtle); border-radius: 8px; font-size: 14px; cursor: pointer; }
 .readback input { width: 18px; height: 18px; margin: 1px 0 0; flex: 0 0 18px; }
 .readback label:has(input:checked) { border-color: var(--success-border); background: var(--success-bg-subtle); }
+
+/* Care plans, teaching, handoff (Stage 4) */
+.form-grid-wide { grid-template-columns: minmax(0, 3fr) minmax(140px, 1fr); }
+.iv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; }
+.iv-grid textarea { width: 100%; min-width: 0; resize: vertical; }
+.cp-fields { display: grid; grid-template-columns: minmax(120px, 170px) 1fr; gap: 6px 16px; margin: 0 0 12px; }
+.cp-fields dt { font-weight: 600; color: var(--text-secondary); }
+.cp-fields dd { margin: 0; }
+.cp-fields ul { margin: 0; padding-left: 18px; }
+.cp-sub { font-size: 15px; margin: 14px 0 6px; }
+.priority { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--brand); color: var(--text-on-brand); font-size: 13px; margin-right: 4px; vertical-align: 2px; }
+.pre { white-space: pre-line; }
+.row-mine { background: var(--surface-selected); }
+.chip small { font-weight: 400; color: var(--text-muted); }
+@media (max-width: 640px) {
+  .form-grid-wide, .iv-grid, .cp-fields { grid-template-columns: 1fr; }
+  .cp-fields dt { margin-top: 6px; }
+}

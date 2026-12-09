@@ -303,7 +303,7 @@ work stays in the browser, with a submission file (Stage 6); both shift-clock mo
 Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 2026); 2 student charting (vital
 signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file; done, Dec 2026); 3 orders + MAR in action
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
-and interprofessional), teaching, handoff; 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
+and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
 7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
@@ -338,6 +338,17 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
     acknowledges it (`readBack: true`).
   - Unlocks: a time point with `requires: ['sbar']` cannot be reached in self-paced mode until the call is made
     (`unmetRequirements`); class-paced mode is not blocked.
+- Care plans, teaching, handoff (Stage 4, `ehr/js/careplan.js`, after meds.js; done Dec 2026): pages Care plan (tabs
+  Nursing care plan / Interprofessional), Teaching, Handoff. New entry kinds, registered through `FORM_EXT` in
+  charting.js (`{section, form, read, fill, add, summary, update}`; the scenario list named by `section` holds the
+  answer key like the others): `careplan` (problem, priority, related to / risk factors, evidence, measurable goal,
+  3–6 interventions each with a rationale; scenario `carePlans` with `id`), `cp-eval` (goal met / partly met / not met,
+  evidence, continue / revise / resolved; `carePlanEvaluations`, `plan` = plan id; "Evaluate" opens `cp-eval:<id>`),
+  `ipcp` (discipline, problem, shared goal, plan, how communicated; `interprofessional`), `teaching` (learners,
+  readiness, methods, content, response, teach-back; `teaching`), `handoff` (I-PASS with the receiver's synthesis
+  required; `handoffs`). Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
+  gained tp5 1845 "End of shift" (afternoon vital signs, repeat lactate, oxygen weaned, supper glucose, ceftriaxone
+  due 1830, team entries, a teaching need at 1500, handoff).
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`

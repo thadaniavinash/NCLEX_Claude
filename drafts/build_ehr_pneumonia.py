@@ -30,18 +30,19 @@ HOSP = 'Hospitalist service'
 
 scenario = {
     'id': 'pneumonia-day-shift',
-    'version': 3,
+    'version': 4,
     'title': 'Pneumonia, day shift',
     'course': 'NURS 1021',
     'topic': 'Respiratory infection and sepsis',
     'draft': True,
-    'authorReview': 'New scenario (stages 1–3). Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
+    'authorReview': 'New scenario (stages 1–4). Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the I-PASS handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
     'summary': 'A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.',
     'shift': {'day': 2, 'start': '0700', 'end': '1900', 'label': 'Day 2, 0700–1900'},
     'brief': [
         'You are a nursing student caring for the client in room 4B-12 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.',
         'The client was admitted last evening from the emergency department with community-acquired pneumonia. Begin by reading the shift report in the nursing notes, then review the provider charts, orders, MAR and results.',
         'The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes. Assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.',
+        'Plan the client’s care as you go: write a nursing care plan for the priority problems, evaluate it, add to the interprofessional plan, record any teaching, and give the handoff report to the evening nurse at the end of the shift.',
     ],
     'timePoints': [
         {'id': 'tp1', **at(2, '0800'), 'title': 'Start of shift',
@@ -52,6 +53,8 @@ scenario = {
          'brief': 'The primary nurse called the provider at 1110. Review what has happened since.'},
         {'id': 'tp4', **at(2, '1400'), 'title': 'Reassessment',
          'brief': 'Two and a half hours after the fluid bolus started, you reassess the client.'},
+        {'id': 'tp5', **at(2, '1845'), 'title': 'End of shift',
+         'brief': 'The evening nurse arrives at 1845. Review the afternoon, finish your charting, and give the handoff report.'},
     ],
     'patient': {
         'initials': 'R. T.',
@@ -99,6 +102,18 @@ scenario = {
             'Crackles over the right lower posterior chest, unchanged; no new crackles. Alert and oriented. Chest pain 3/10.',
             'Voided 140 mL of amber urine at 1330.',
         ]},
+        {**at(2, '1500'), 'text': [
+            'The incentive spirometer sits on the table out of reach. The client says, “I’ve only done it a few times since lunch. It makes me cough, so what’s the point?” The best volume today is 900 mL (goal 1500 mL).',
+            'The client is alert, breathing more easily, and says, “Show me again, then.” The spouse has arrived and asks how to help.',
+        ]},
+        {**at(2, '1830'), 'text': [
+            'The client is sitting in the chair after supper and says, “I feel better than this morning.” The spouse is at the bedside.',
+            'Monitor: P 94 beats/min, BP 120/72 mm Hg, SpO₂ 95% on 3 L/min by nasal cannula. Tympanic temperature 37.8° C. Respirations 20 breaths/min, unlaboured.',
+            'Crackles over the right lower posterior chest, fewer than at 1400. Cough productive of thick, rust-coloured sputum. Chest pain 2/10 on deep breathing. The client reaches 1000 mL on the incentive spirometer and has used it each hour since 1530.',
+            'Alert and oriented. Mucous membranes moist. Voided 220 mL of yellow urine at 1800.',
+            'The client asks, “My sugar has never been this high. Is that the infection? I don’t really know what to do with my diabetes when I’m sick.”',
+            'Ceftriaxone 1 g IV is due at 1830; the IV in the left forearm has no redness or swelling and flushes easily. The blood culture identification is still pending.',
+        ]},
     ],
 
     'providerNotes': [
@@ -144,6 +159,8 @@ scenario = {
         {**at(2, '1230'), 'by': PRIMARY, 'role': 'student', 'text': 'Bolus completed at 1225. BP 108/64 mm Hg, P 106 beats/min, SpO₂ 94% on 4 L/min. No new crackles. The provider assessed the client at the bedside.'},
         {**at(2, '1400'), 'by': PRIMARY, 'role': 'student', 'title': 'Reassessment', 'text': 'Reassessed 2.5 hours after the fluid bolus started. T 38.6° C, P 102 beats/min, RR 22 breaths/min, BP 112/66 mm Hg (MAP 81), SpO₂ 94% on 4 L/min. Crackles right lower lobe, unchanged; no new crackles. Voided 140 mL at 1330. The client reports that breathing is easier. Hourly vital signs continue.'},
         {**at(2, '1345'), 'by': PRIMARY, 'role': 'student', 'text': 'Microbiology called with a critical result: blood culture growing Gram-positive cocci in pairs in 1 of 2 bottles. Result read back. Provider notified at 1347; no new orders, current antibiotics continue.'},
+        {**at(2, '1430'), 'by': PRIMARY, 'text': 'T 38.6° C and chest pain 3/10; acetaminophen 650 mg PO given. Repeat lactate drawn at 1425.'},
+        {**at(2, '1700'), 'by': PRIMARY, 'text': 'SpO₂ 96% on 4 L/min; oxygen weaned to 3 L/min per order, SpO₂ 95%. The client ate 50% of supper and drank 300 mL. Glucose 10.6 mmol/L before supper; insulin lispro 4 units given at 1645.'},
     ],
 
     'assessments': [
@@ -199,6 +216,10 @@ scenario = {
         {**at(2, '1230'), 'by': PRIMARY, 'role': 'student', 'p': 106, 'rr': 24, 'sbp': 108, 'dbp': 64, 'spo2': 94, 'o2': 'NC 4 L/min'},
         {**at(2, '1330'), 'by': PRIMARY, 'role': 'student', 'p': 104, 'rr': 22, 'sbp': 110, 'dbp': 66, 'spo2': 94, 'o2': 'NC 4 L/min'},
         {**at(2, '1400'), 'by': PRIMARY, 'role': 'student', 't': 38.6, 'p': 102, 'rr': 22, 'sbp': 112, 'dbp': 66, 'spo2': 94, 'o2': 'NC 4 L/min', 'pain': 3},
+        {**at(2, '1430'), 'by': PRIMARY, 'p': 100, 'rr': 22, 'sbp': 114, 'dbp': 68, 'spo2': 95, 'o2': 'NC 4 L/min'},
+        {**at(2, '1530'), 'by': PRIMARY, 't': 38.0, 'p': 98, 'rr': 20, 'sbp': 116, 'dbp': 70, 'spo2': 95, 'o2': 'NC 4 L/min', 'pain': 2},
+        {**at(2, '1630'), 'by': PRIMARY, 't': 37.9, 'p': 96, 'rr': 20, 'sbp': 118, 'dbp': 70, 'spo2': 96, 'o2': 'NC 4 L/min'},
+        {**at(2, '1700'), 'by': PRIMARY, 'spo2': 95, 'o2': 'NC 3 L/min'},
     ],
 
     # Orders. changes: later status of the order (On hold, Changed, Discontinued, Completed, Resulted).
@@ -234,7 +255,8 @@ scenario = {
         {'id': 'o23', **at(2, '1115'), 'type': 'Medication', 'mode': 'Telephone order, read back and verified', 'text': '0.9% sodium chloride 1000 mL IV bolus over 60 minutes. STAT.',
          'changes': [{**at(2, '1225'), 'status': 'Completed'}]},
         {'id': 'o24', **at(2, '1115'), 'type': 'Respiratory', 'mode': 'Telephone order, read back and verified', 'text': 'Oxygen by nasal cannula up to 6 L/min to keep SpO₂ 92–96%. Notify if SpO₂ is below 92% on 6 L/min.'},
-        {'id': 'o25', **at(2, '1115'), 'type': 'Laboratory', 'mode': 'Telephone order, read back and verified', 'text': 'Lactate STAT, and repeat 2 hours after the bolus ends.'},
+        {'id': 'o25', **at(2, '1115'), 'type': 'Laboratory', 'mode': 'Telephone order, read back and verified', 'text': 'Lactate STAT, and repeat 2 hours after the bolus ends.',
+         'changes': [{**at(2, '1450'), 'status': 'Resulted', 'note': 'Repeat lactate 2.2 mmol/L'}]},
         {'id': 'o26', **at(2, '1115'), 'type': 'Medication', 'mode': 'Telephone order, read back and verified', 'text': 'Hold lisinopril until reassessed by the provider.'},
         {'id': 'o27', **at(2, '1115'), 'type': 'Nursing', 'mode': 'Telephone order, read back and verified', 'text': 'Notify the provider for SBP below 90 mm Hg, MAP below 65 mm Hg, or urine output below 46 mL/h (0.5 mL/kg/h) for 2 hours.'},
         {'id': 'o28', **at(2, '1235'), 'type': 'IV', 'text': 'Increase 0.9% sodium chloride IV to 100 mL/h.'},
@@ -254,11 +276,13 @@ scenario = {
          'site': 'subcut', 'assess': ['glucose'], 'doseUnit': 'units',
          'scale': [[0, 8.0, 0], [8.1, 10.0, 2], [10.1, 12.0, 4], [12.1, 14.0, 6], [14.1, 16.0, 8], [16.1, 40, 10]],
          'admin': [{**at(2, '0745'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': '4 units, left abdomen (glucose 11.8 mmol/L)', 'for': '0730'},
-                   {**at(2, '1145'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': '6 units, right abdomen (glucose 13.6 mmol/L)', 'for': '1130'}]},
+                   {**at(2, '1145'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': '6 units, right abdomen (glucose 13.6 mmol/L)', 'for': '1130'},
+                   {**at(2, '1645'), 'by': PRIMARY, 'status': 'Given', 'note': '4 units, left abdomen (glucose 10.6 mmol/L)', 'for': '1630'}]},
         {'id': 'm-apap', 'order': 'o11', 'name': 'Acetaminophen', 'dose': '650 mg', 'route': 'PO', 'kind': 'prn', 'everyHours': 6, 'maxMgPerDay': 3000, 'mgPerDose': 650,
          'assess': ['t', 'pain'], 'prnReasons': ['Temperature above 38.5° C', 'Mild pain'],
          'admin': [{**at(2, '0200'), 'by': NIGHT, 'status': 'Given', 'note': 'Chest pain 3/10'},
-                   {**at(2, '0815'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Chest pain 3/10, T 38.4° C'}]},
+                   {**at(2, '0815'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Chest pain 3/10, T 38.4° C'},
+                   {**at(2, '1430'), 'by': PRIMARY, 'status': 'Given', 'note': 'T 38.6° C, chest pain 3/10'}]},
         {'id': 'm-lisinopril', 'order': 'o12', 'name': 'Lisinopril', 'dose': '10 mg', 'route': 'PO', 'kind': 'scheduled', 'times': ['0900'],
          'assess': ['bp'], 'hold': {'sbpBelow': 100},
          'admin': [{**at(2, '0900'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'BP 118/70 mm Hg at 0800', 'for': '0900'}]},
@@ -266,7 +290,8 @@ scenario = {
          'site': 'subcut', 'showLab': 'Platelet count',
          'admin': [{**at(2, '0910'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Left abdomen', 'for': '0900'}]},
         {'id': 'm-ceftriaxone', 'order': 'o9', 'name': 'Ceftriaxone', 'dose': '1 g', 'route': 'IV', 'kind': 'scheduled', 'times': ['1830'],
-         'admin': [{**at(1, '1830'), 'by': ED, 'status': 'Given', 'for': '1830'}]},
+         'admin': [{**at(1, '1830'), 'by': ED, 'status': 'Given', 'for': '1830'},
+                   {**at(2, '1835'), 'by': PRIMARY, 'role': 'student', 'status': 'Given', 'note': 'Left forearm IV, over 30 minutes', 'for': '1830'}]},
         {'id': 'm-azithro', 'order': 'o10', 'name': 'Azithromycin', 'dose': '500 mg', 'route': 'IV', 'kind': 'scheduled', 'times': ['1900'],
          'admin': [{**at(1, '1900'), 'by': ED, 'status': 'Given', 'for': '1900'}]},
         {'id': 'm-glargine', 'order': 'o14', 'name': 'Insulin glargine', 'dose': '18 units', 'route': 'Subcut', 'kind': 'scheduled', 'times': ['2100'],
@@ -293,7 +318,7 @@ scenario = {
         {'name': 'Creatinine', 'range': 'Male: 49–93 µmol/L', 'results': [{**at(1, '1840'), 'value': '98', 'flag': 'H'}, {**at(2, '0600'), 'value': '112', 'flag': 'H'}]},
         {'name': 'Glucose, random', 'range': '4.0–11.0 mmol/L', 'results': [{**at(1, '1840'), 'value': '14.2', 'flag': 'H'}, {**at(2, '0600'), 'value': '11.9', 'flag': 'H'}]},
         {'name': 'C-reactive protein', 'range': '≤ 10 mg/L', 'results': [{**at(1, '1840'), 'value': '186', 'flag': 'H'}, {**at(2, '0600'), 'value': '212', 'flag': 'H'}]},
-        {'name': 'Lactate', 'range': '0.5–2.5 mmol/L', 'results': [{**at(1, '1840'), 'value': '2.1'}, {**at(2, '0600'), 'value': '2.4'}, {**at(2, '1130'), 'value': '3.4', 'flag': 'H'}]},
+        {'name': 'Lactate', 'range': '0.5–2.5 mmol/L', 'results': [{**at(1, '1840'), 'value': '2.1'}, {**at(2, '0600'), 'value': '2.4'}, {**at(2, '1130'), 'value': '3.4', 'flag': 'H'}, {**at(2, '1450'), 'value': '2.2'}]},
     ],
     'imaging': [
         {**at(1, '1815'), 'title': 'Chest x-ray, PA and lateral', 'findings': 'Airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Heart size normal.', 'impression': 'Right lower lobe pneumonia.'},
@@ -329,11 +354,16 @@ scenario = {
         {**at(2, '1215'), 'by': PRIMARY, 'role': 'student', 'kind': 'output', 'route': 'Urine', 'amount': 110, 'note': 'Amber'},
         {**at(2, '1230'), 'by': PRIMARY, 'role': 'student', 'kind': 'intake', 'route': 'Oral', 'amount': 180, 'note': 'Lunch fluids; ate 30% of lunch'},
         {**at(2, '1330'), 'by': PRIMARY, 'role': 'student', 'kind': 'output', 'route': 'Urine', 'amount': 140, 'note': 'Amber'},
+        {**at(2, '1500'), 'by': PRIMARY, 'kind': 'intake', 'route': 'Oral', 'amount': 200, 'note': 'Water and juice'},
+        {**at(2, '1530'), 'by': PRIMARY, 'kind': 'output', 'route': 'Urine', 'amount': 160, 'note': 'Amber'},
+        {**at(2, '1700'), 'by': PRIMARY, 'kind': 'intake', 'route': 'Oral', 'amount': 300, 'note': 'Supper fluids; ate 50% of supper'},
+        {**at(2, '1800'), 'by': PRIMARY, 'role': 'student', 'kind': 'output', 'route': 'Urine', 'amount': 220, 'note': 'Yellow'},
     ],
     'glucose': [
         {**at(1, '2100'), 'by': EVENING, 'value': 12.4, 'note': 'Bedtime; no correction dose ordered at bedtime'},
         {**at(2, '0730'), 'by': PRIMARY, 'role': 'student', 'value': 11.8, 'note': 'Insulin lispro 4 units at 0745'},
         {**at(2, '1130'), 'by': PRIMARY, 'role': 'student', 'value': 13.6, 'note': 'Insulin lispro 6 units at 1145'},
+        {**at(2, '1630'), 'by': PRIMARY, 'value': 10.6, 'note': 'Insulin lispro 4 units at 1645'},
     ],
     'weights': [
         {**at(1, '1950'), 'by': EVENING, 'kg': 92.0, 'note': 'Admission, standing scale'},
@@ -351,6 +381,7 @@ scenario = {
         {**at(2, '1000'), 'by': PRIMARY, 'role': 'student', 'text': 'Incentive spirometer 700 mL.'},
         {**at(2, '1105'), 'by': PRIMARY, 'role': 'student', 'text': 'Oxygen increased from 2 to 4 L/min by nasal cannula; SpO₂ 89% → 93%.'},
         {**at(2, '1300'), 'by': PRIMARY, 'role': 'student', 'text': 'Incentive spirometer 900 mL.'},
+        {**at(2, '1700'), 'by': PRIMARY, 'text': 'Oxygen weaned from 4 to 3 L/min by nasal cannula; SpO₂ 95%. Incentive spirometer 1000 mL.'},
     ],
     # Risk scores: items with points; the app adds them up.
     'riskScores': [
@@ -360,6 +391,95 @@ scenario = {
         {**at(2, '0830'), 'by': PRIMARY, 'role': 'student', 'tool': 'Braden scale', 'lowIsRisk': True, 'bands': [[6, 9, 'Very high risk'], [10, 12, 'High risk'], [13, 14, 'Moderate risk'], [15, 18, 'Mild risk'], [19, 23, 'No risk']], 'items': [
             ['Sensory perception', 'No impairment', 4], ['Moisture', 'Occasionally moist (diaphoretic)', 3], ['Activity', 'Walks occasionally', 3],
             ['Mobility', 'Slightly limited', 3], ['Nutrition', 'Probably inadequate', 2], ['Friction and shear', 'No apparent problem', 3]]},
+    ],
+
+    # Care plans (Stage 4). Suggestions offered in the forms; the student may write any problem.
+    'carePlanProblems': [
+        'Impaired gas exchange', 'Ineffective airway clearance', 'Acute pain', 'Hyperthermia', 'Risk for shock',
+        'Deficient fluid volume', 'Activity intolerance', 'Risk for unstable blood glucose level', 'Risk for falls',
+        'Imbalanced nutrition: less than body requirements', 'Anxiety', 'Deficient knowledge',
+    ],
+    'teachingTopics': [
+        'Incentive spirometer, deep breathing and coughing', 'Signs of worsening breathing to report',
+        'Hand hygiene and covering a cough', 'Blood glucose during illness (sick-day management)',
+        'Influenza and pneumococcal vaccines', 'Fluids and nutrition while recovering', 'Antibiotics: why they are given',
+    ],
+    'carePlans': [
+        {'id': 'cp-pain', **at(1, '2100'), 'by': EVENING, 'problem': 'Acute pain', 'priority': 2,
+         'relatedTo': 'Inflammation of the pleura with right lower lobe pneumonia.',
+         'evidence': 'Right-sided chest pain on deep breathing, 4/10; guarding when coughing.',
+         'goal': 'The client rates chest pain at 3/10 or less on deep breathing within 1 hour of analgesia and can use the incentive spirometer, throughout the stay.',
+         'interventions': [
+             ['Assess pain (location, intensity, character) every 4 hours and 1 hour after analgesia.', 'Shows whether the plan works and detects new pain.'],
+             ['Give acetaminophen as ordered before deep breathing and coughing exercises.', 'Less pain allows deeper breaths and a more effective cough.'],
+             ['Teach splinting the chest with a pillow when coughing.', 'Supporting the chest wall reduces pain on coughing.'],
+             ['Position with the head of the bed at 30–45°.', 'Eases breathing and reduces the effort of each breath.'],
+         ]},
+        {'id': 'cp-gas', **at(2, '0845'), 'by': PRIMARY, 'role': 'student', 'problem': 'Impaired gas exchange', 'priority': 1,
+         'relatedTo': 'Alveolar consolidation and exudate in the right lower lobe (pneumonia).',
+         'evidence': 'SpO₂ 92% on 2 L/min, RR 24 breaths/min and slightly laboured, coarse crackles and bronchial breath sounds right lower lobe, fatigue.',
+         'goal': 'By the end of the shift, the client keeps SpO₂ 92–96% on 2 L/min or less with RR 12–20 breaths/min and unlaboured breathing.',
+         'interventions': [
+             ['Monitor SpO₂ continuously and RR, work of breathing and breath sounds at least every 4 hours and with any change.', 'Detects worsening gas exchange early.'],
+             ['Titrate oxygen by nasal cannula to keep SpO₂ 92–96%, as ordered.', 'Corrects hypoxemia while avoiding too much oxygen.'],
+             ['Keep the head of the bed at 30–45° or higher.', 'Lets the diaphragm descend and improves lung expansion.'],
+             ['Coach the incentive spirometer 10 times an hour while awake, and deep breathing and coughing.', 'Opens alveoli and moves secretions out of the airways.'],
+             ['Cluster care and plan rest periods.', 'Reduces oxygen demand.'],
+             ['Give antibiotics on time, as ordered.', 'Treats the infection that causes the consolidation.'],
+         ]},
+        {'id': 'cp-shock', **at(2, '1400'), 'by': PRIMARY, 'role': 'student', 'problem': 'Risk for shock', 'priority': 1,
+         'relatedTo': 'Risk factors: sepsis from pneumonia (temperature 38.9° C, P 118 beats/min, BP 94/58 mm Hg at 1100, lactate 3.4 mmol/L), poor oral intake, low urine output.',
+         'evidence': '',
+         'goal': 'Through the shift, the client keeps MAP 65 mm Hg or higher, SBP 90 mm Hg or higher, urine output at least 46 mL/h (0.5 mL/kg/h), stays alert and oriented, and the repeat lactate falls.',
+         'interventions': [
+             ['Monitor vital signs every hour for 4 hours, then every 4 hours, as ordered.', 'Detects falling blood pressure or rising heart rate early.'],
+             ['Measure intake and urine output; work out mL/kg/h.', 'Urine output shows kidney perfusion.'],
+             ['Assess level of consciousness, skin and capillary refill with each set of vital signs.', 'New confusion or mottled skin shows poor perfusion.'],
+             ['Give IV fluids as ordered and listen to the lungs before and after.', 'Restores circulating volume; crackles or worse SpO₂ can mean fluid overload.'],
+             ['Follow up the repeat lactate and the blood culture.', 'A falling lactate shows better perfusion; the culture guides antibiotics.'],
+             ['Notify the provider for SBP below 90 mm Hg, MAP below 65 mm Hg or urine output below 46 mL/h for 2 hours.', 'Early treatment of septic shock saves lives.'],
+         ]},
+    ],
+    'carePlanEvaluations': [
+        {'plan': 'cp-pain', **at(2, '0600'), 'by': NIGHT, 'status': 'Partly met', 'text': 'Pain 2–3/10 after acetaminophen at 0200; the client still avoids deep breaths.', 'next': 'Continue the plan'},
+        {'plan': 'cp-gas', **at(2, '1830'), 'by': PRIMARY, 'role': 'student', 'status': 'Partly met',
+         'text': 'SpO₂ 95% on 3 L/min (goal: 2 L/min or less), RR 20 breaths/min and unlaboured, fewer crackles in the right lower lobe; incentive spirometer 1000 mL.',
+         'next': 'Continue the plan', 'revision': ''},
+    ],
+    'interprofessional': [
+        {**at(2, '0930'), 'by': 'Respiratory therapist', 'discipline': 'Respiratory therapy', 'communication': 'Discussed at interprofessional rounds',
+         'problem': 'Hypoxemia and retained secretions from right lower lobe pneumonia.', 'goal': 'SpO₂ 92–96% on the least oxygen; clears secretions.',
+         'plan': 'Oxygen titration with nursing; incentive spirometer goal 1500 mL; reassess each morning and with any increase in oxygen.'},
+        {**at(2, '1000'), 'by': 'Pharmacist', 'discipline': 'Pharmacy', 'communication': 'Discussed at interprofessional rounds',
+         'problem': 'Creatinine up to 112 µmol/L; age 68.', 'goal': 'Safe doses while kidney function changes.',
+         'plan': 'Estimated creatinine clearance about 70 mL/min: no change to ceftriaxone, azithromycin or enoxaparin. Acetaminophen maximum 3 g a day. Metformin stays on hold. Recheck if the creatinine keeps rising.'},
+        {**at(2, '1500'), 'by': 'Dietitian', 'discipline': 'Dietitian', 'communication': 'Referral sent',
+         'problem': 'Poor intake for 3 days, glucose 10–14 mmol/L during infection.', 'goal': 'Eats at least 50% of meals; steady carbohydrate intake.',
+         'plan': 'Consistent carbohydrate diet with small meals and a protein snack at 1500 and 2000; nursing to record the percentage of each meal eaten.'},
+        {**at(2, '1530'), 'by': 'Physiotherapist', 'discipline': 'Physiotherapy', 'communication': 'Referral sent',
+         'problem': 'Weakness and fatigue; up with assistance; fall risk.', 'goal': 'Sits in the chair for meals and walks to the bathroom with one assist by Day 3.',
+         'plan': 'Sitting in the chair for meals from today; hallway walking with assistance once vital signs are stable; review daily.'},
+        {**at(2, '1830'), 'by': PRIMARY, 'role': 'student', 'discipline': 'Diabetes nurse educator', 'communication': 'Referral sent',
+         'problem': 'Type 2 diabetes for 9 years with HbA1c 8.1% and no diabetes teaching since diagnosis; glucose 10.6–13.6 mmol/L during infection; the client says, “I don’t really know what to do with my diabetes when I’m sick.”',
+         'goal': 'Before discharge, the client and spouse describe sick-day management and home glucose monitoring.',
+         'plan': 'Referral to the diabetes nurse educator for teaching with the client and spouse; nursing reinforces glucose checks before meals in hospital.'},
+    ],
+    'teaching': [
+        {**at(2, '1520'), 'by': PRIMARY, 'role': 'student', 'topic': 'Incentive spirometer, deep breathing and coughing',
+         'learners': ['Client', 'Spouse or partner'], 'readiness': ['Alert and able to focus', 'Wants to learn', 'Tired'],
+         'barriers': 'Coughing makes the chest hurt; acetaminophen given at 1430; taught splinting with a pillow.',
+         'methods': ['Explanation', 'Demonstration', 'Return demonstration', 'Teach-back'],
+         'content': 'Why the spirometer helps open the lungs after pneumonia; sit upright, breathe out, seal the lips, breathe in slowly and hold 3–5 seconds; 10 times an hour while awake; then cough with a pillow against the chest.',
+         'response': ['Return demonstration correct', 'Teach-back correct'],
+         'evaluation': 'The client reached 1000 mL and explained, “It keeps my lungs open so the infection clears.” The spouse will remind the client each hour.',
+         'followUp': 'Reinforce each hour; check volumes at the next assessment.'},
+    ],
+    'handoffs': [
+        {**at(2, '1845'), 'by': PRIMARY, 'role': 'student', 'to': 'Evening nurse', 'severity': 'Watcher',
+         'summary': '68-year-old, Day 2 of right lower lobe pneumonia; type 2 diabetes, hypertension. At 1100: T 38.9° C, P 118 beats/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min: sepsis. Bolus 1000 mL given, lactate 3.4 → 2.2 mmol/L, lisinopril on hold, maintenance fluid 100 mL/h. Blood culture: Gram-positive cocci in pairs in 1 of 2 bottles, identification pending. Now (1830): T 37.8° C, P 94 beats/min, RR 20 breaths/min, BP 120/72 mm Hg, SpO₂ 95% on 3 L/min, crackles right lower lobe fewer, alert and oriented, urine 220 mL at 1800.',
+         'actions': 'Azithromycin 500 mg IV due at 1900 (ceftriaxone given at 1835).\nVital signs every 4 hours: next at 2030.\nGlucose at bedtime; insulin glargine 18 units and atorvastatin at 2100.\nFollow up the blood culture identification and susceptibility.\nIncentive spirometer every hour while awake; diabetes nurse educator referral sent.',
+         'awareness': 'If SBP falls below 90 mm Hg, MAP below 65 mm Hg, or urine output below 46 mL/h for 2 hours, call the provider (ICU outreach if SBP stays below 90). If SpO₂ is below 92% on 6 L/min, call. Watch for new confusion and for crackles or worse SpO₂ with the IV fluids.',
+         'synthesis': True},
     ],
 }
 
@@ -373,9 +493,12 @@ TASKS = {
     ('glucose', '1130'): 'tp3', ('nursingNotes', '1110'): 'tp2',
     ('mar', 'm-lisinopril', '0900'): 'tp1', ('mar', 'm-enox', '0910'): 'tp1', ('mar', 'm-apap', '0815'): 'tp1', ('mar', 'm-lispro', '1145'): 'tp3',
     ('vitals', '1400'): 'tp4', ('assessments', '1400'): 'tp4', ('nursingNotes', '1400'): 'tp4',
+    ('carePlans', '0845'): 'tp1', ('carePlans', '1400'): 'tp4',
+    ('io', '1800'): 'tp5', ('mar', 'm-ceftriaxone', '1835'): 'tp5',
+    ('carePlanEvaluations', '1830'): 'tp5', ('interprofessional', '1830'): 'tp5', ('teaching', '1520'): 'tp5', ('handoffs', '1845'): 'tp5',
 }
 found = set()
-for section in ('vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose'):
+for section in ('vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs'):
     for e in scenario[section]:
         k = (section, e['time'], e['tool']) if section == 'riskScores' else (section, e['time'])
         if e.get('day') == 2 and k in TASKS:

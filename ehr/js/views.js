@@ -11,10 +11,13 @@ const SECTIONS = [
   ['orders', 'Orders'],
   ['mar', 'MAR'],
   ['tracking', 'Patient tracking'],
-  ['data', 'Patient data']
+  ['data', 'Patient data'],
+  ['careplan', 'Care plan'],
+  ['teaching', 'Teaching'],
+  ['handoff', 'Handoff']
 ];
 
-const view = { section: 'summary', providerNote: null, nursingTab: 'notes' };
+const view = { section: 'summary', providerNote: null, nursingTab: 'notes', careTab: 'nursing' };
 
 function nowMin() { return nowMinutes(clock.scenario, clock.tp); }
 function nowDay() { return clock.scenario.timePoints[clock.tp].day; }
@@ -242,6 +245,10 @@ function workCard() {
 }
 
 const PAGE_RENDERERS = {
+  careplan: () => careplanPage(),   // careplan.js
+  teaching: () => teachingPage(),
+  handoff: () => handoffPage(),
+
   assignment() {
     const s = chartScenario();
     const steps = s.timePoints.map((tp, i) => `<li><strong>${escapeHTML(tp.time)}</strong> · ${escapeHTML(tp.title)}${i === clock.tp ? ' <span class="status-chip status-active">Now</span>' : i < clock.tp ? ' <span class="status-chip">Done</span>' : ''}</li>`).join('');
@@ -476,6 +483,8 @@ function onMainClick(e) {
   if (note) { view.providerNote = note.dataset.note; renderSection(); return; }
   const tab = e.target.closest('[data-nursing-tab]');
   if (tab) { view.nursingTab = tab.dataset.nursingTab; renderSection(); return; }
+  const careTab = e.target.closest('[data-care-tab]');
+  if (careTab) { view.careTab = careTab.dataset.careTab; renderSection(); return; }
   const ack = e.target.closest('[data-ack]');
   if (ack) { const t = ackTargetsBetween(-Infinity, nowMin()).find(x => x.key === ack.dataset.ack); if (t) { acknowledge([t]); toast('Order acknowledged.'); renderChart(); } return; }
   if (e.target.closest('[data-ack-all]')) { const open = ackTargetsBetween(-Infinity, nowMin()).filter(t => !isAcknowledged(t.key)); acknowledge(open); toast(`${open.length} orders acknowledged.`); renderChart(); return; }

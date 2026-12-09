@@ -83,6 +83,13 @@ const CHART_TYPES = {
   ack: { label: 'Order acknowledged', section: 'orders', noForm: true } // meds.js
 };
 
+/* Kinds of entries added by later files (careplan.js): CHART_TYPES[type] plus FORM_EXT[type] =
+   { section (scenario list), form(preset), read(f, errors), fill(form, data, set, check), add(s, e, base),
+     summary(d), update(form) }. */
+const FORM_EXT = {};
+const KEY_LISTS = ['vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'respiratory'];
+const extKeyLists = () => Object.values(FORM_EXT).map(x => x.section);
+
 /* ---------- Storage ---------- */
 function loadWork() {
   const rec = readProgress()[attemptKey()] || {};
@@ -123,7 +130,7 @@ function chartScenario() {
   if (mergedCache && mergedCache.rev === work.rev && mergedCache.base === clock.scenario) return mergedCache.s;
   const s = JSON.parse(JSON.stringify(clock.scenario));
   const notKey = list => (list || []).filter(e => !e.task);
-  ['vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'respiratory'].forEach(k => { s[k] = notKey(s[k]); });
+  [...KEY_LISTS, ...extKeyLists()].forEach(k => { s[k] = notKey(s[k]); });
   (s.lines || []).forEach(l => { l.checks = notKey(l.checks); });
   (s.mar || []).forEach(r => { r.admin = notKey(r.admin); });
   work.entries.filter(e => !e.error).forEach(e => addToChart(s, e));
@@ -134,6 +141,7 @@ function chartScenario() {
 function addToChart(s, e) {
   const d = e.data;
   const base = { day: e.day, time: e.time, by: YOU, mine: true, entryId: e.id, late: e.late };
+  if (FORM_EXT[e.type]) { FORM_EXT[e.type].add(s, e, base); return; }
   if (e.type === 'vitals') s.vitals.push({ ...base, t: d.t, p: d.p, rr: d.rr, sbp: d.sbp, dbp: d.dbp, spo2: d.spo2, o2: d.o2, pain: d.pain });
   if (e.type === 'assessment') s.assessments.push({ ...base, title: d.title || 'Assessment', systems: (d.systems || []).filter(x => (x.findings || []).length || x.comment).map(x => [x.name, systemText(x)]) });
   if (e.type === 'sbar') s.nursingNotes.push({ ...base, kind: 'sbar', title: `SBAR call to the provider (${d.to || 'provider'})`, text: sbarText(d) });
@@ -177,6 +185,7 @@ function respiratoryText(d) {
 
 function entrySummary(e) {
   const d = e.data;
+  if (FORM_EXT[e.type]) return FORM_EXT[e.type].summary(d);
   if (e.type === 'vitals') return [d.t != null && `T ${d.t}° C`, d.p != null && `P ${d.p}`, d.rr != null && `RR ${d.rr}`, d.sbp != null && `BP ${d.sbp}/${d.dbp}`, d.spo2 != null && `SpO₂ ${d.spo2}%`, d.o2, d.pain != null && `pain ${d.pain}/10`].filter(Boolean).join(', ');
   if (e.type === 'assessment') {
     const n = (d.systems || []).filter(x => (x.findings || []).length || x.comment).length;
@@ -201,6 +210,8 @@ function entrySummary(e) {
 function taskTypeOf(section, e) {
   if (section === 'nursingNotes' && e.kind === 'sbar') return 'sbar';
   if (section === 'riskScores') return /morse/i.test(e.tool) ? 'risk-morse' : 'risk-braden';
+  const ext = Object.keys(FORM_EXT).find(t => FORM_EXT[t].section === section);
+  if (ext) return ext;
   return { vitals: 'vitals', assessments: 'assessment', nursingNotes: 'note', io: 'io', glucose: 'glucose', lines: 'line', respiratory: 'respiratory' }[section];
 }
 
@@ -215,14 +226,14 @@ function tasksAt(tpIndex) {
     if (!type || out.some(t => t.type === type)) return;
     out.push({ type, label: type === 'assessment' ? (e.title || 'Assessment') : CHART_TYPES[type].label });
   };
-  ['vitals', 'assessments', 'io', 'glucose', 'respiratory', 'riskScores', 'nursingNotes'].forEach(k => (s[k] || []).forEach(e => add(k, e)));
+  [...KEY_LISTS, ...extKeyLists()].forEach(k => (s[k] || []).forEach(e => add(k, e)));
   (s.lines || []).forEach(l => (l.checks || []).forEach(c => add('lines', c)));
   (s.mar || []).forEach(r => (r.admin || []).forEach(a => {
     if (a.task === id && !a.optional && !out.some(t => t.type === `mar:${r.id}`)) out.push({ type: `mar:${r.id}`, label: `${r.name} ${/^\d/.test(r.dose) ? r.dose : `(${r.dose.toLowerCase()})`}: give or hold` });
   }));
   const acks = ackTargetsAt(tpIndex);
   if (acks.length) out.push({ type: 'ack', label: `Acknowledge new orders (${acks.length})` });
-  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'sbar', 'respiratory', 'note'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
+  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
   return out.sort((a, b) => rank(a) - rank(b));
 }
 
@@ -354,7 +365,8 @@ function readForm(type, form) {
     return v;
   };
   let data = {};
-  if (type === 'vitals') {
+  if (FORM_EXT[type]) data = FORM_EXT[type].read(f, errors, n);
+  else if (type === 'vitals') {
     data = { t: n('t', 'Temperature', 30, 43.5), p: n('p', 'Pulse', 20, 250, true), rr: n('rr', 'Respirations', 4, 70, true), sbp: n('sbp', 'Systolic pressure', 40, 280, true), dbp: n('dbp', 'Diastolic pressure', 20, 180, true), spo2: n('spo2', 'SpO₂', 50, 100, true), pain: n('pain', 'Pain', 0, 10, true) };
     if ((data.sbp == null) !== (data.dbp == null)) errors.push('Blood pressure: enter both the systolic and the diastolic value.');
     if (data.sbp != null && data.dbp != null && data.dbp >= data.sbp) errors.push('Blood pressure: the diastolic value must be lower than the systolic value.');
@@ -402,7 +414,8 @@ function fillForm(type, form, data) {
   if (!data) return;
   const set = (name, value) => { const el = form.elements[name]; if (el && value != null && !(el instanceof RadioNodeList)) el.value = value; };
   const check = (name, values) => form.querySelectorAll(`[name="${name}"]`).forEach(el => { el.checked = values.map(String).includes(el.value); });
-  if (type === 'vitals') { ['t', 'p', 'rr', 'sbp', 'dbp', 'spo2', 'pain', 'o2device', 'o2flow'].forEach(k => set(k, data[k])); }
+  if (FORM_EXT[type]) FORM_EXT[type].fill(form, data, set, check);
+  else if (type === 'vitals') { ['t', 'p', 'rr', 'sbp', 'dbp', 'spo2', 'pain', 'o2device', 'o2flow'].forEach(k => set(k, data[k])); }
   else if (type === 'assessment') { set('title', data.title); (data.systems || []).forEach((x, i) => { check(`sys${i}`, x.findings || []); set(`sys${i}c`, x.comment); }); }
   else if (type === 'sbar') { ['to', 'situation', 'background', 'assessment', 'recommendation'].forEach(k => set(k, data[k])); }
   else if (type === 'note') { check('format', [data.format || 'Narrative']); ['title', 'text', 'focus', 'data', 'action', 'response'].forEach(k => set(k, data[k])); }
@@ -428,6 +441,7 @@ function readTime(form) {
 // Live parts of a form: MAP, the risk total, the note format, the draft.
 function wireForm(type, form, editId) {
   const update = () => {
+    if (FORM_EXT[type] && FORM_EXT[type].update) FORM_EXT[type].update(form);
     if (type === 'vitals') {
       const sbp = Number(form.elements.sbp.value), dbp = Number(form.elements.dbp.value);
       form.querySelector('[data-out="map"]').textContent = sbp && dbp && dbp < sbp ? `MAP ${mapOf({ sbp, dbp })} (worked out)` : '';
@@ -470,14 +484,17 @@ function wireForm(type, form, editId) {
 function openChartForm(type, editId) {
   if (type.startsWith('mar:')) { openMarDialog(type.slice(4), editId); return; }
   if (type === 'ack') { window.location.hash = '#/orders'; return; }
+  let preset = null;
+  if (type.includes(':')) [type, preset] = [type.slice(0, type.indexOf(':')), type.slice(type.indexOf(':') + 1)];
   const def = CHART_TYPES[type];
   if (!def || def.noForm) return;
   const editing = editId ? work.entries.find(e => e.id === editId) : null;
   const draft = !editing && work.drafts[type];
-  const body = type.startsWith('risk-') ? FORMS.risk(type.slice(5)) : FORMS[type]();
+  const body = FORM_EXT[type] ? FORM_EXT[type].form(preset, editing) : type.startsWith('risk-') ? FORMS.risk(type.slice(5)) : FORMS[type]();
   openDialog(`
     <div class="dialog-body">
       <h2 id="ehr-dialog-title">${editing ? 'Edit: ' : ''}${escapeHTML(type === 'assessment' ? 'Assessment' : def.label)}</h2>
+      ${def.intro ? `<p class="ehr-subtle">${def.intro}</p>` : ''}
       ${draft ? `<p class="notice">Your unfinished entry from earlier is back. <button type="button" class="link-btn" data-draft="discard">Discard it</button></p>` : ''}
       ${editing ? `<p class="ehr-subtle">First saved ${escapeHTML(new Date(editing.savedAt).toLocaleString())}. Your change is kept with the earlier version.</p>` : ''}
       ${timeField()}
@@ -516,6 +533,7 @@ function openChartForm(type, editId) {
   const form = document.querySelector('#ehr-dialog form');
   if (editing) { fillForm(type, form, editing.data); form.elements.time.value = editing.time; }
   else if (draft) { fillForm(type, form, draft.data); if (draft.time) form.elements.time.value = draft.time; }
+  if (preset && form.elements.plan) form.elements.plan.value = preset;
   const ctl = wireForm(type, form, editId);
   const discard = form.querySelector('[data-draft="discard"]');
   if (discard) discard.addEventListener('click', () => { ctl.saved = true; delete work.drafts[type]; saveWork(); openChartForm(type); });

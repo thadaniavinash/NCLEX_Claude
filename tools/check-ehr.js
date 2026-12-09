@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 
 const BASE = (process.argv[2] || 'http://localhost:8765').replace(/\/$/, '');
 const ROOT = path.join(__dirname, '..');
-const SECTIONS = ['assignment', 'summary', 'bedside', 'provider', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'data'];
+const SECTIONS = ['assignment', 'summary', 'bedside', 'provider', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'data', 'careplan', 'teaching', 'handoff'];
 let failures = 0;
 let passes = 0;
 function check(ok, label, detail) {
@@ -240,7 +240,7 @@ async function advanceSelf(page) {
     const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
     const pick = async (name, value) => page.check(`#ehr-dialog input[name="${name}"][value="${value}"]`, { force: true });
     check((await page.evaluate(() => chartScenario().vitals.some(v => v.task))) === false, 'answer-key entries are hidden from the chart');
-    check((await page.evaluate(() => tasksAt(0).length)) === 9, 'time point 1 lists 9 charting tasks', String(await page.evaluate(() => tasksAt(0).map(t => t.type))));
+    check((await page.evaluate(() => tasksAt(0).length)) === 10, 'time point 1 lists 10 tasks', String(await page.evaluate(() => tasksAt(0).map(t => t.type))));
     // Vital signs: validation, then a good entry.
     await openForm('vitals');
     await fill({ t: '38.4', p: '106', rr: '24', sbp: '70', dbp: '118', spo2: '92', pain: '3' });
@@ -282,7 +282,7 @@ async function advanceSelf(page) {
     await pick('format', 'DAR');
     await fill({ focus: 'Breathing', data: 'The client reports feeling worn out.', action: 'Encouraged fluids.', response: 'The client drank 240 mL.' });
     check(await saveForm(), 'focus (DAR) note saves');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
     await go(page, 'tracking');
     check(/120/.test(await text(page, '#ehr-main tfoot')), 'student’s urine output counts in the totals');
     await go(page, 'nursing');
@@ -301,7 +301,7 @@ async function advanceSelf(page) {
     await page.click('#ehr-dialog button[value="error"]');
     await page.waitForTimeout(80);
     check(!/You/.test(await text(page, '#ehr-main tbody')), 'an entry marked in error leaves the flowsheet');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).map(t => t.type).join())) === 'vitals', 'its task opens again');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').map(t => t.type).join())) === 'vitals', 'its task opens again');
     // Advancing with open tasks warns; a late entry is marked late.
     await page.click('#ehr-clock button:has-text("Go to")');
     check(/Not charted yet for 0800: Vital signs/.test(await text(page, '#ehr-dialog')), 'moving on lists what is not charted');
@@ -312,7 +312,7 @@ async function advanceSelf(page) {
     await fill({ t: '38.4', p: '106', time: '0800' });
     check(await saveForm(), 'a late entry saves');
     check(await page.evaluate(() => work.entries.some(e => e.type === 'vitals' && !e.error && e.late)), 'it is marked as a late entry');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:')).length)) === 0, 'a late entry completes the earlier task');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').length)) === 0, 'a late entry completes the earlier task');
     // Backup: download, start over, restore.
     await go(page, 'assignment');
     const [download] = await Promise.all([page.waitForEvent('download'), page.click('[data-action="backup"]')]);
@@ -416,6 +416,80 @@ async function advanceSelf(page) {
       // Lisinopril is on hold now: no dose to give.
       check(/On hold/.test(await text(page, '#ehr-main')), 'the MAR shows lisinopril on hold');
       check(page.errors.length === 0, 'Stage 3 run has no errors', page.errors.join(' | '));
+    }
+    await page.context().close();
+
+    /* Care plans, teaching and handoff (Stage 4) */
+    page = await newPage(browser);
+    await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift#/careplan`);
+    await page.waitForSelector('#ehr-clock');
+    {
+      const openForm = async type => { await page.click(`#ehr-main [data-chart="${type}"]`); await page.waitForSelector('#ehr-dialog[open] form'); };
+      const ok = async () => { await page.click('#ehr-dialog button[value="ok"]'); await page.waitForTimeout(80); return !(await page.$('#ehr-dialog[open]')); };
+      const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
+      const errorText = async () => text(page, '#ehr-dialog .form-error');
+      check(/Acute pain/.test(await text(page, '#ehr-main')), 'the admission care plan is shown');
+      check(!/Impaired gas exchange/.test(await text(page, '#ehr-main')), 'the answer-key care plan is hidden');
+      await openForm('careplan');
+      await fill({ problem: 'Impaired gas exchange', relatedTo: 'Consolidation of the right lower lobe.', evidence: 'SpO₂ 92% on 2 L/min, RR 24 breaths/min, crackles.', goal: 'SpO₂ 92–96% on 2 L/min or less by 1900.', iv0: 'Monitor SpO₂', rt0: 'Detects hypoxemia' });
+      check(!(await ok()) && /three interventions/.test(await errorText()), 'a care plan needs three interventions');
+      await fill({ iv1: 'Head of the bed 30–45°', iv2: 'Incentive spirometer 10 times an hour', rt2: 'Opens alveoli' });
+      check(!(await ok()) && /rationale/.test(await errorText()), 'each intervention needs a rationale');
+      await fill({ rt1: 'Improves lung expansion' });
+      check(await ok(), 'care plan saved');
+      check(/Impaired gas exchange/.test(await text(page, '#ehr-main')) && (await page.evaluate(() => taskDone({ type: 'careplan' }, 0))), 'the care plan is shown and its task is done');
+      const planId = await page.evaluate(() => work.entries.find(e => e.type === 'careplan').id);
+      await page.click(`#ehr-main [data-chart="cp-eval:${planId}"]`);
+      await page.waitForSelector('#ehr-dialog[open] form');
+      check((await page.$eval('#ehr-dialog [name="plan"]', el => el.value)) === planId, 'Evaluate opens with that plan chosen');
+      check(/Goal: SpO₂ 92–96%/.test(await text(page, '#ehr-dialog')), 'the evaluation shows the goal');
+      await page.check('#ehr-dialog [name="status"][value="Partly met"]', { force: true });
+      await page.check('#ehr-dialog [name="next"][value="Revise the plan"]', { force: true });
+      await fill({ text: 'SpO₂ 95% on 3 L/min.' });
+      check(!(await ok()) && /revise/.test(await errorText()), 'revising the plan needs the change');
+      await fill({ revision: 'Wean oxygen by 1 L/min while SpO₂ stays above 92%.' });
+      check(await ok(), 'evaluation saved');
+      check(/Partly met/.test(await text(page, '#ehr-main .care-plan')), 'the goal status is shown on the plan');
+      // Interprofessional
+      await page.click('[data-care-tab="team"]');
+      await openForm('ipcp');
+      await page.selectOption('#ehr-dialog [name="discipline"]', 'Diabetes nurse educator');
+      await fill({ problem: 'No diabetes teaching in 9 years.', goal: 'Describes sick-day management.', plan: 'Referral for teaching.' });
+      check(await ok(), 'interprofessional entry saved');
+      check(/Diabetes nurse educator/.test(await text(page, '#ehr-main')), 'the team plan shows the entry');
+      // Jump to the end of the shift (self-paced): the 1845 tasks.
+      await page.evaluate(() => { saveEntry('sbar', { to: 'Provider', situation: 'Test.', background: '', assessment: '', recommendation: '' }, { day: 2, time: '0800' }); setTimePoint(4); });
+      await page.waitForTimeout(150);
+      const tp5 = await page.evaluate(() => tasksAt(4).map(t => t.type));
+      check(['io', 'mar:m-ceftriaxone', 'cp-eval', 'ipcp', 'teaching', 'handoff'].every(t => tp5.includes(t)), 'the 1845 tasks include the evaluation, team plan, teaching and handoff', tp5.join());
+      await go(page, 'careplan');
+      check(/Physiotherapy/.test(await text(page, '#ehr-main')) || (await page.click('[data-care-tab="team"]'), /Physiotherapy/.test(await text(page, '#ehr-main'))), 'team entries from the afternoon are shown');
+      check((await page.evaluate(() => newItems().some(n => n.section === 'careplan'))), 'new team entries are listed as new');
+      // Teaching
+      await go(page, 'teaching');
+      await openForm('teaching');
+      await fill({ topic: 'Incentive spirometer', content: 'Slow deep breath, hold 3 seconds, 10 times an hour.' });
+      await page.check('#ehr-dialog [name="learners"][value="Client"]', { force: true });
+      check(!(await ok()) && /method/.test(await errorText()), 'teaching needs a method');
+      await page.check('#ehr-dialog [name="methods"][value="Return demonstration"]', { force: true });
+      check(!(await ok()) && /response/.test(await errorText()), 'teaching needs the learner’s response');
+      await page.check('#ehr-dialog [name="response"][value="Return demonstration correct"]', { force: true });
+      await fill({ evaluation: 'Reached 1000 mL.', time: '1520' });
+      check(await ok(), 'teaching saved');
+      check(/Incentive spirometer/.test(await text(page, '#ehr-main')) && (await page.evaluate(() => taskDone({ type: 'teaching' }, 4))), 'the teaching record is shown and its task is done');
+      // Handoff
+      await go(page, 'handoff');
+      await openForm('handoff');
+      await page.check('#ehr-dialog [name="severity"][value="Watcher"]', { force: true });
+      await fill({ summary: 'Pneumonia with sepsis this morning, better now.', actions: 'Azithromycin at 1900\nVital signs at 2030', awareness: 'If SBP below 90, call the provider.' });
+      check(!(await ok()) && /summarized/.test(await errorText()), 'the handoff needs the receiver’s synthesis');
+      await page.check('#ehr-dialog [name="synthesis"]');
+      check(await ok(), 'handoff saved');
+      const ho = await text(page, '#ehr-main');
+      check(/Watcher/.test(ho) && /Vital signs at 2030/.test(ho) && /Report received at the start of the shift/.test(ho), 'the handoff page shows the report and the one received');
+      // Backup round trip keeps the new entries.
+      check((await page.evaluate(() => backupPayload().entries.map(e => e.type).filter(t => ['careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].includes(t)).length)) === 5, 'the backup holds the new entries');
+      check(page.errors.length === 0, 'Stage 4 run has no errors', page.errors.join(' | '));
     }
     await page.context().close();
 
