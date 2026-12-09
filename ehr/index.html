@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulated EHR · Clinical Judgment Lab</title>
+  <meta name="description" content="A simulated electronic health record for clinical judgment practice.">
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('nclex_color_theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ehr.css?v=20261209153848">
+</head>
+<body>
+  <div id="app"><main class="page-narrow"><p>Loading the chart…</p></main></div>
+  <noscript><p class="page-narrow">The simulated EHR needs JavaScript.</p></noscript>
+  <script src="js/config.js?v=20261209153848"></script>
+  <script src="../js/auth.js?v=20261209153848"></script>
+  <script src="js/chart.js?v=20261209153848"></script>
+  <script src="js/clock.js?v=20261209153848"></script>
+  <script src="js/views.js?v=20261209153848"></script>
+  <script src="js/instructor.js?v=20261209153848"></script>
+  <script src="js/main.js?v=20261209153848"></script>
+</body>
+</html>

@@ -1,0 +1,421 @@
+/* Simulated EHR (Clinical Judgment Lab). Design tokens copied from ../style.css (keep in sync:
+   tools/check-ehr.js fails if they differ); EHR layout rules follow them. */
+:root,
+.theme-locked-light {
+  color-scheme: light;
+
+  /* Brand (the same in both themes: header bars, primary buttons) */
+  --brand: #025287;
+  --brand-hover: #013f69;
+  --brand-deep: #002f5c;
+  --brand-bar: #166da9;
+  --brand-sky: #4ba3e3;
+  --text-on-brand: #ffffff;
+
+  /* Surfaces */
+  --surface-page: #eef2f5;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --surface-sunken: #f1f5f9;
+  --surface-strong: #e2e8f0;
+  --surface-selected: #f0f7fc;
+
+  /* Text */
+  --text: #1e293b;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-subtle: #64748b;
+  --text-faint: #94a3b8;
+  --brand-text: #025287;
+  --brand-text-strong: #002f5c;
+  --info-text: #0369a1;
+
+  /* Borders */
+  --border: #cbd5e1;
+  --border-subtle: #e2e8f0;
+  --border-strong: #94a3b8;
+
+  /* Status: -bg/-border for fills, -text for words on them, bare name for icons and dots */
+  --success: #059669;
+  --success-bg: #dcfce7;
+  --success-bg-subtle: #ecfdf5;
+  --success-border: #a7f3d0;
+  --success-text: #166534;
+  --warning: #d97706;
+  --warning-bg: #fef3c7;
+  --warning-bg-subtle: #fffbeb;
+  --warning-border: #fcd34d;
+  --warning-text: #92400e;
+  --danger: #dc2626;
+  --danger-bg: #fee2e2;
+  --danger-bg-subtle: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #991b1b;
+  --info-bg: #e0f2fe;
+  --info-border: #bfdbfe;
+
+  /* Bowtie diagram (actions, condition, parameters) */
+  --bowtie-action-bg: #ecf5f4;
+  --bowtie-action-ink: #025287;
+  --bowtie-condition-bg: #bae6f2;
+  --bowtie-condition-ink: #0891b2;
+  --bowtie-param-bg: #ecf0f5;
+  --bowtie-param-ink: #475569;
+  --bowtie-head-bg: #e9f1f7;
+
+  /* Focus and touch */
+  --focus-ring: #4ba3e3;
+  --touch-target: 44px;
+
+  /* Type scale */
+  --font-title: 'Outfit', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+  --fs-2xs: 10px;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-body-sm: 13px;
+  --fs-body: 14px;
+  --fs-md: 16px;
+  --fs-lg: 18px;
+  --fs-xl: 20px;
+  --fs-2xl: 24px;
+  --fs-3xl: 28px;
+  --fs-4xl: 32px;
+  --fs-5xl: 40px;
+
+  /* Spacing scale (4px steps) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Shadows & Radius */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-premium: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+
+  /* Older names still used around the stylesheet */
+  --bg-exam: var(--surface-page);
+  --bg-exam-card: var(--surface);
+  --nclex-blue: var(--brand);
+  --nclex-blue-hover: var(--brand-hover);
+  --nclex-sky: var(--brand-sky);
+  --nclex-border: #ccd8e0;
+  --text-exam-primary: var(--text);
+  --text-exam-secondary: var(--text-subtle);
+  --accent-green: #10b981;
+  --accent-red: #ef4444;
+  --accent-orange: #f59e0b;
+  --accent-purple: #8b5cf6;
+
+  /* The editor's own dark palette (the editor is dark-first; see the note above) */
+  --bg-dash: #0f172a;
+  --bg-dash-card: #1e293b;
+  --text-dash-primary: #f8fafc;
+  --text-dash-secondary: #94a3b8;
+  --border-dash: #334155;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --surface-page: #0b1220;
+  --surface: #162033;
+  --surface-muted: #1a2539;
+  --surface-sunken: #111a2b;
+  --surface-strong: #26334a;
+  --surface-selected: #16334d;
+
+  --text: #e6ebf2;
+  --text-secondary: #d0d8e4;
+  --text-muted: #b3bfcf;
+  --text-subtle: #9aa8bb;
+  --text-faint: #7f8da3;
+  --brand-text: #8cc8f2;
+  --brand-text-strong: #c4e2f8;
+  --info-text: #7dd3fc;
+
+  --border: #364459;
+  --border-subtle: #273347;
+  --border-strong: #56657d;
+  --nclex-border: #364459;
+
+  --success: #34d399;
+  --success-bg: #0f3b2c;
+  --success-bg-subtle: #0e2b22;
+  --success-border: #1f7a57;
+  --success-text: #9ff0c8;
+  --warning: #fbbf24;
+  --warning-bg: #3b2d0c;
+  --warning-bg-subtle: #2a220f;
+  --warning-border: #8a6414;
+  --warning-text: #fcd98a;
+  --danger: #f87171;
+  --danger-bg: #431a1d;
+  --danger-bg-subtle: #301719;
+  --danger-border: #8b2c33;
+  --danger-text: #fecaca;
+  --info-bg: #10304a;
+  --info-border: #1f4f78;
+
+  --bowtie-action-bg: #173341;
+  --bowtie-action-ink: #8cc8f2;
+  --bowtie-condition-bg: #103d4a;
+  --bowtie-condition-ink: #67e8f9;
+  --bowtie-param-bg: #222d40;
+  --bowtie-param-ink: #c0cadb;
+  --bowtie-head-bg: #1d2a3e;
+
+  --focus-ring: #7cc4f5;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 8px -1px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 10px 20px -3px rgba(0, 0, 0, 0.5);
+  --shadow-premium: 0 20px 30px -5px rgba(0, 0, 0, 0.55);
+}
+
+/* ================= EHR LAYOUT ================= */
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: var(--fs-base, 15px);
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--surface-page);
+}
+h1, h2, h3 { margin: 0; color: var(--brand-text-strong); }
+h1 { font-family: 'Outfit', 'Inter', sans-serif; font-size: 28px; line-height: 1.2; }
+h2 { font-size: 17px; }
+h3 { font-size: 15px; }
+p { margin: 0; }
+a { color: var(--brand-text); }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+[hidden] { display: none !important; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 40px; padding: 8px 16px; border-radius: 8px; cursor: pointer;
+  font-weight: 600; font-size: 14px; text-decoration: none;
+  border: 1px solid var(--brand); background: var(--surface); color: var(--brand-text);
+}
+.btn:hover { background: var(--surface-selected); }
+.btn-primary { background: var(--brand); color: var(--text-on-brand); border-color: var(--brand); }
+.btn-primary:hover { background: var(--brand-hover); }
+.btn-quiet { border-color: var(--border); color: var(--text-secondary); }
+.btn-on-dark { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.35); }
+.btn-on-dark:hover { background: rgba(255, 255, 255, 0.1); }
+.btn-light { background: #fff; color: #002f5c; border-color: #fff; }
+.btn-light:hover { background: #e6f0f8; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+@media (pointer: coarse) { .btn { min-height: var(--touch-target, 44px); } }
+
+/* Top bar */
+.ehr-top {
+  background: #002f5c; color: #fff;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px;
+  padding: 10px 24px; min-height: 60px;
+}
+.ehr-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
+.ehr-brand-name { font-family: 'Outfit', 'Inter', sans-serif; font-weight: 600; font-size: 16px; display: block; }
+.ehr-brand-sub { font-size: 11px; color: #b9d4ea; display: block; }
+.ehr-assignment { flex: 1 1 220px; font-size: 13px; color: #dbe8f3; }
+.ehr-clock { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.ehr-clock-time { display: flex; flex-direction: column; }
+.ehr-clock-label { font-size: 11px; color: #b9d4ea; }
+.ehr-clock-value { font-weight: 700; font-size: 16px; }
+.ehr-clock-mode {
+  display: flex; align-items: center; gap: 8px; padding: 6px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; font-size: 12px;
+}
+.ehr-clock-mode small { display: block; font-size: 11px; color: #b9d4ea; }
+.ehr-saved { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #b9d4ea; }
+.ehr-status-warn { color: #fcd98a; }
+
+/* Patient banner */
+.ehr-banner {
+  background: var(--surface); border-bottom: 1px solid var(--border);
+  padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px;
+}
+.ehr-patient { display: flex; align-items: center; gap: 14px; }
+.ehr-avatar {
+  width: 48px; height: 48px; border-radius: 50%; background: var(--brand); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Outfit', 'Inter', sans-serif; font-weight: 600; font-size: 18px;
+}
+.ehr-patient-name { font-family: 'Outfit', 'Inter', sans-serif; font-weight: 600; font-size: 19px; color: var(--brand-text-strong); }
+.ehr-patient-sub { font-size: 13px; color: var(--text-muted); }
+.ehr-banner-fields { display: flex; flex-wrap: wrap; gap: 8px 24px; flex: 1 1 600px; font-size: 13px; margin: 0; }
+.ehr-banner-fields div { display: flex; flex-direction: column; gap: 1px; }
+.ehr-banner-fields dt { font-size: 11px; color: var(--text-subtle); text-transform: uppercase; letter-spacing: 0.04em; }
+.ehr-banner-fields dd { margin: 0; font-weight: 600; }
+.ehr-allergy { color: var(--danger-text); background: var(--danger-bg); padding: 0 6px; border-radius: 4px; }
+.ehr-isolation { color: var(--warning-text); }
+
+/* Body: menu + content */
+.ehr-body { display: flex; align-items: stretch; min-height: calc(100vh - 140px); }
+.ehr-nav {
+  flex: 0 0 236px; background: var(--surface); border-right: 1px solid var(--border);
+  padding: 14px 10px; display: flex; flex-direction: column; gap: 2px;
+}
+.ehr-nav-title { font-size: 11px; font-weight: 600; color: var(--text-subtle); letter-spacing: 0.06em; text-transform: uppercase; padding: 0 10px 6px; }
+.ehr-nav a {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  min-height: 40px; padding: 0 10px; border-radius: 8px; text-decoration: none;
+  color: var(--text); font-size: 14px;
+}
+.ehr-nav a:hover { background: var(--surface-sunken); }
+.ehr-nav a[aria-current="page"] { background: var(--surface-selected); color: var(--brand-text-strong); font-weight: 600; }
+.ehr-badge {
+  font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px;
+  background: var(--danger-bg); color: var(--danger-text); white-space: nowrap; flex: 0 0 auto;
+}
+.ehr-main { flex: 1 1 auto; min-width: 0; padding: 24px 28px 48px; display: flex; flex-direction: column; gap: 18px; max-width: 1180px; }
+.ehr-page-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; }
+.ehr-page-head .ehr-muted { font-size: 13px; }
+.ehr-muted { color: var(--text-muted); }
+.ehr-subtle { color: var(--text-subtle); font-size: 13px; }
+
+.card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+  padding: 18px 20px; display: flex; flex-direction: column; gap: 10px;
+}
+.card-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.grid-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; display: flex; flex-direction: column; gap: 2px; }
+.tile-label { font-size: 12px; color: var(--text-muted); }
+.tile-value { font-size: 22px; font-weight: 700; }
+.tile-value small { font-size: 13px; font-weight: 500; }
+.tile-sub { font-size: 12px; color: var(--text-subtle); }
+
+/* Tables */
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.ehr-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.ehr-table th, .ehr-table td { padding: 8px 10px; border-bottom: 1px solid var(--border-subtle); text-align: left; vertical-align: top; }
+.ehr-table thead th { background: var(--surface-sunken); font-size: 12px; font-weight: 600; color: var(--text-secondary); white-space: nowrap; }
+.ehr-table tbody tr:last-child th, .ehr-table tbody tr:last-child td { border-bottom: 0; }
+.ehr-table tbody th { font-weight: 600; }
+.ehr-table tfoot th, .ehr-table tfoot td { border-top: 1px solid var(--border); background: var(--surface-muted); font-weight: 600; }
+.ehr-table .num { white-space: nowrap; }
+.range { display: block; font-weight: 400; font-size: 12px; color: var(--text-subtle); }
+.flag-abn { color: var(--danger-text); font-weight: 700; }
+:root:not([data-theme="dark"]) .flag-abn { color: #991b1b; }
+.status-chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: var(--surface-strong); color: var(--text-secondary); white-space: nowrap; }
+.status-active { background: var(--success-bg); color: var(--success-text); }
+.status-hold { background: var(--warning-bg); color: var(--warning-text); }
+.status-done { background: var(--surface-strong); color: var(--text-secondary); }
+.status-stop { background: var(--surface-strong); color: var(--text-subtle); text-decoration: line-through; }
+.status-due { background: var(--warning-bg); color: var(--warning-text); }
+.status-new { background: var(--danger-bg); color: var(--danger-text); }
+
+/* Notes */
+.note-list { display: flex; flex-direction: column; gap: 12px; }
+.note { display: grid; grid-template-columns: 118px 1fr; gap: 4px 16px; }
+.note-time { font-weight: 700; white-space: nowrap; }
+.note-by { font-size: 12px; color: var(--text-subtle); }
+.doc { display: flex; flex-direction: column; gap: 10px; line-height: 1.6; }
+.doc-list { display: flex; flex-direction: column; gap: 8px; }
+.doc-pick {
+  text-align: left; display: flex; flex-direction: column; gap: 2px; width: 100%;
+  padding: 10px 12px; border-radius: 8px; cursor: pointer;
+  border: 1px solid var(--border-subtle); background: var(--surface);
+}
+.doc-pick[aria-pressed="true"] { border-color: var(--brand); background: var(--surface-selected); }
+.doc-pick strong { color: var(--brand-text-strong); font-size: 14px; }
+.doc-pick span { font-size: 12px; color: var(--text-muted); }
+.split { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; }
+.split > .doc-list { flex: 1 1 200px; max-width: 260px; }
+.split > .card { flex: 999 1 420px; min-width: 0; }
+
+/* Bedside findings */
+.bedside {
+  background: var(--info-bg, #f0f7fc); border: 1px solid var(--info-border, #bcdcf3); border-radius: 12px;
+  padding: 16px 18px; display: flex; flex-direction: column; gap: 8px;
+}
+.bedside-time { font-weight: 700; color: var(--brand-text-strong); }
+.new-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+
+/* Notices, dialogs */
+.notice { border-radius: 10px; padding: 12px 14px; font-size: 14px; border: 1px solid var(--border); background: var(--surface-muted); }
+.notice-warn { background: var(--warning-bg-subtle); border-color: var(--warning-border); color: var(--warning-text); }
+.notice-ok { background: var(--success-bg-subtle); border-color: var(--success-border); color: var(--success-text); }
+dialog {
+  border: 0; border-radius: 14px; padding: 0; max-width: 520px; width: calc(100% - 32px);
+  background: var(--surface); color: var(--text); box-shadow: var(--shadow-premium);
+}
+dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+.dialog-body { padding: 22px 24px; display: flex; flex-direction: column; gap: 12px; }
+.dialog-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 0 24px 20px; }
+.field { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.field input, .field select { padding: 9px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
+.field-label { font-weight: 600; }
+.code-input { font-family: ui-monospace, monospace; letter-spacing: 0.15em; text-transform: uppercase; }
+
+/* Landing and instructor pages */
+.page-narrow { max-width: 980px; margin: 0 auto; padding: 32px 24px 56px; display: flex; flex-direction: column; gap: 18px; }
+.scenario-card { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.choice-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.choice {
+  text-align: left; display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 10px; cursor: pointer;
+  border: 2px solid var(--border-subtle); background: var(--surface);
+}
+.choice[aria-checked="true"] { border-color: var(--brand); background: var(--surface-selected); }
+.choice strong { font-size: 15px; color: var(--brand-text-strong); }
+.choice span { font-size: 13px; color: var(--text-muted); }
+.class-clock { background: #002f5c; color: #fff; border-radius: 12px; padding: 22px 24px; display: flex; flex-direction: column; gap: 16px; }
+.class-clock h2, .class-clock h3 { color: #fff; }
+.class-clock-now { font-family: 'Outfit', 'Inter', sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1; }
+.class-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.class-step { display: flex; flex-direction: column; gap: 4px; padding: 12px; border-radius: 10px; border: 1px dashed #4b739a; color: #8fb3d1; font-size: 12px; }
+.class-step strong { font-size: 15px; }
+.class-step.is-done { background: #13466f; border-color: #13466f; color: #dbe8f3; }
+.class-step.is-now { background: #fff; border-color: #fff; color: #002f5c; }
+.class-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; font-size: 13px; color: #dbe8f3; }
+.class-notes b { color: #fff; }
+.big-code { font-family: ui-monospace, monospace; font-size: 28px; font-weight: 700; letter-spacing: 0.12em; }
+.link-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.link-row input { flex: 1 1 320px; padding: 9px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-muted); font-size: 13px; }
+.qr-box { background: #fff; padding: 10px; border-radius: 8px; width: max-content; }
+
+/* Phones and narrow windows: the menu becomes a scrolling row */
+@media (max-width: 860px) {
+  .ehr-top, .ehr-banner { padding-left: 14px; padding-right: 14px; }
+  .ehr-body { flex-direction: column; min-height: 0; }
+  .ehr-nav {
+    flex: none; flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--border);
+    padding: 8px; gap: 4px; position: sticky; top: 0; z-index: 5;
+  }
+  .ehr-nav-title { display: none; }
+  .ehr-nav a { white-space: nowrap; flex: none; }
+  .ehr-main { padding: 18px 14px 40px; }
+  .grid-2, .choice-grid { grid-template-columns: minmax(0, 1fr); }
+  .note { grid-template-columns: minmax(0, 1fr); }
+}
+@media print {
+  .ehr-top, .ehr-nav { display: none; }
+}
+
+/* Projector view of the class clock (full screen) */
+.class-clock:fullscreen { justify-content: center; padding: 48px 64px; font-size: 20px; overflow: auto; }
+.class-clock:fullscreen .class-clock-now { font-size: 96px; }
+.class-clock:fullscreen .big-code { font-size: 72px; }
+.class-clock:fullscreen .class-step { font-size: 16px; }
+.class-clock:fullscreen .class-step strong { font-size: 28px; }
+
+/* Auto-advance timer on the class clock */
+.class-timer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: #dbe8f3; font-size: 13px; }
+.class-timer label { display: inline-flex; align-items: center; gap: 8px; }
+.class-timer input[type="checkbox"] { width: 18px; height: 18px; }
+.class-timer input[type="number"] { width: 72px; padding: 6px 8px; border-radius: 6px; border: 0; color: #0f172a; background: #fff; font: inherit; }

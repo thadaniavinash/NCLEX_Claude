@@ -1,0 +1,1772 @@
+{
+ "id": "pneumonia-day-shift",
+ "version": 1,
+ "title": "Pneumonia, day shift",
+ "course": "NURS 1021",
+ "topic": "Respiratory infection and sepsis",
+ "draft": true,
+ "authorReview": "New scenario (stage 1). Clinical values, orders, the correction-insulin scale and the timeline need clinician review before class use.",
+ "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
+ "shift": {
+  "day": 2,
+  "start": "0700",
+  "end": "1900",
+  "label": "Day 2, 0700–1900"
+ },
+ "brief": [
+  "You are the nurse for the client in room 4B-12 on the medical unit from 0700 to 1900 on Day 2 of the admission.",
+  "The client was admitted last evening from the emergency department with community-acquired pneumonia. Begin by reading the shift report in the nursing notes, then review the provider charts, orders, MAR and results.",
+  "The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes."
+ ],
+ "timePoints": [
+  {
+   "id": "tp1",
+   "day": 2,
+   "time": "0800",
+   "title": "Start of shift",
+   "brief": "You have received the shift report and are in the room for your first assessment."
+  },
+  {
+   "id": "tp2",
+   "day": 2,
+   "time": "1100",
+   "title": "A change in the client",
+   "brief": "The client’s call light comes on at 1100."
+  },
+  {
+   "id": "tp3",
+   "day": 2,
+   "time": "1130",
+   "title": "After the call to the provider",
+   "brief": "The primary nurse called the provider at 1110. Review what has happened since."
+  },
+  {
+   "id": "tp4",
+   "day": 2,
+   "time": "1400",
+   "title": "Reassessment",
+   "brief": "Two and a half hours after the fluid bolus started, you reassess the client."
+  }
+ ],
+ "patient": {
+  "initials": "R. T.",
+  "age": 68,
+  "sex": "Male",
+  "mrn": "0048 2916",
+  "codeStatus": "Full code",
+  "allergies": [
+   {
+    "agent": "Sulfonamides",
+    "reaction": "rash"
+   }
+  ],
+  "isolation": "Droplet (influenza and SARS-CoV-2 PCR pending)",
+  "diet": "Consistent carbohydrate",
+  "heightCm": 175,
+  "weightKg": 92,
+  "room": "4B-12",
+  "admitted": {
+   "day": 1,
+   "time": "1950"
+  },
+  "diagnosis": "Community-acquired pneumonia, right lower lobe",
+  "attending": "Hospitalist service"
+ },
+ "bannerChanges": [
+  {
+   "day": 2,
+   "time": "1300",
+   "field": "isolation",
+   "value": "None (droplet precautions stopped at 1300)"
+  }
+ ],
+ "bedside": [
+  {
+   "day": 2,
+   "time": "0800",
+   "text": [
+    "The client is sitting up in bed, coughing, and says, “I feel worn out.” The breakfast tray is untouched.",
+    "Monitor: P 106 beats/min, BP 118/70 mm Hg, SpO₂ 92% on 2 L/min by nasal cannula. Tympanic temperature 38.4° C. You count respirations at 24 breaths/min, slightly laboured.",
+    "Coarse crackles and bronchial breath sounds over the right lower posterior chest; the other lung fields are clear. Cough productive of thick, rust-coloured sputum. Right-sided chest pain on deep breathing, 3/10.",
+    "Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1100",
+   "text": [
+    "The call light is on. The client says, “I can’t catch my breath.”",
+    "Monitor: P 118 beats/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Tympanic temperature 38.9° C. Respirations 28 breaths/min with accessory muscle use.",
+    "Crackles over the right lower posterior chest, unchanged; no crackles elsewhere. Skin hot and diaphoretic. Alert and oriented, more tired. Chest pain 4/10 on deep breathing.",
+    "Last void at 1045: 80 mL of dark amber urine."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1400",
+   "text": [
+    "The client is resting with the head of the bed at 45° and says, “My breathing is a bit easier.”",
+    "Monitor: P 102 beats/min, BP 112/66 mm Hg, SpO₂ 94% on 4 L/min. Tympanic temperature 38.6° C. Respirations 22 breaths/min.",
+    "Crackles over the right lower posterior chest, unchanged; no new crackles. Alert and oriented. Chest pain 3/10.",
+    "Voided 140 mL of amber urine at 1330."
+   ]
+  }
+ ],
+ "providerNotes": [
+  {
+   "id": "hp",
+   "day": 1,
+   "time": "1930",
+   "type": "History and physical",
+   "author": "Hospitalist service",
+   "sections": [
+    [
+     "Reason for admission",
+     "Cough, fever and shortness of breath for 3 days."
+    ],
+    [
+     "History of present illness",
+     "The client is a 68-year-old with type 2 diabetes and hypertension who reports 3 days of cough with rust-coloured sputum, fever to 38.9° C at home, chills, right-sided chest pain on deep breathing and increasing shortness of breath. Oral intake has been poor for 2 days. No hospital stay or antibiotics in the past 90 days."
+    ],
+    [
+     "Past history",
+     "Type 2 diabetes (HbA1c 8.1% three months ago), hypertension, hyperlipidemia. Former smoker, 30 pack-years, quit 8 years ago. No influenza vaccine this season; pneumococcal vaccine status unknown."
+    ],
+    [
+     "Home medications",
+     "Metformin 1000 mg PO twice daily; lisinopril 10 mg PO daily; atorvastatin 40 mg PO at bedtime."
+    ],
+    [
+     "Allergies",
+     "Sulfonamides (rash)."
+    ],
+    [
+     "Social",
+     "Lives with spouse in a bungalow; independent in daily activities; alcohol about 2 drinks per week."
+    ],
+    [
+     "Examination (emergency department)",
+     "T 38.6° C, P 104 beats/min, RR 24 breaths/min, BP 136/82 mm Hg, SpO₂ 91% on room air. Alert and oriented. Crackles and bronchial breath sounds over the right lower posterior chest, dull to percussion. Dry mucous membranes. No peripheral edema."
+    ],
+    [
+     "Results",
+     "Chest x-ray: right lower lobe consolidation. WBC 15.9 × 10⁹/L, CRP 186 mg/L, lactate 2.1 mmol/L, urea 9.4 mmol/L, creatinine 98 µmol/L."
+    ],
+    [
+     "Severity",
+     "CURB-65 score 2 (urea above 7 mmol/L; age 65 or older)."
+    ],
+    [
+     "Assessment and plan",
+     "Community-acquired pneumonia, right lower lobe, CURB-65 score 2: admit to the medical unit. Ceftriaxone and azithromycin; blood and sputum cultures sent before the first doses. IV fluids. Oxygen to keep SpO₂ 92–96%. Hold metformin; basal insulin with correction doses. VTE prophylaxis. Monitor for sepsis."
+    ]
+   ]
+  },
+  {
+   "id": "prog1",
+   "day": 2,
+   "time": "0730",
+   "type": "Progress note",
+   "author": "Hospitalist service",
+   "sections": [
+    [
+     "Subjective",
+     "The client slept poorly because of coughing and is still short of breath with activity."
+    ],
+    [
+     "Objective",
+     "Overnight temperature up to 38.1° C. SpO₂ 93–94% on 2 L/min. WBC 16.8 × 10⁹/L, creatinine 112 µmol/L (98 on admission), urea 10.8 mmol/L. Blood cultures: no growth at 12 hours."
+    ],
+    [
+     "Assessment",
+     "Pneumonia, day 1 of antibiotics. Mild acute kidney injury, likely from dehydration."
+    ],
+    [
+     "Plan",
+     "Continue antibiotics and IV fluids. Encourage oral fluids. Nursing to notify for SBP below 100 mm Hg, SpO₂ below 92% or new confusion."
+    ]
+   ]
+  },
+  {
+   "id": "event",
+   "day": 2,
+   "time": "1120",
+   "type": "Event note",
+   "author": "Hospitalist service",
+   "sections": [
+    [
+     "Called by nursing at 1110",
+     "Temperature 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min, improved to 93% on 4 L/min. Urine output 200 mL since 0700."
+    ],
+    [
+     "Assessment",
+     "Possible sepsis from right lower lobe pneumonia, with low blood pressure and falling urine output."
+    ],
+    [
+     "Plan",
+     "0.9% sodium chloride 1000 mL bolus over 60 minutes. Lactate now and 2 hours after the bolus. Hold lisinopril. Titrate oxygen up to 6 L/min. Bedside review at 1230; ICU outreach if SBP stays below 90 mm Hg after fluids."
+    ]
+   ]
+  },
+  {
+   "id": "review",
+   "day": 2,
+   "time": "1235",
+   "type": "Bedside review",
+   "author": "Hospitalist service",
+   "sections": [
+    [
+     "Findings",
+     "After the bolus: BP 108/64 mm Hg, P 106 beats/min, RR 24 breaths/min, SpO₂ 94% on 4 L/min. Crackles right lower lobe, no new crackles. Alert and oriented. Lactate 3.4 mmol/L at 1130."
+    ],
+    [
+     "Assessment",
+     "Sepsis from right lower lobe pneumonia, responding to fluids. No signs of fluid overload."
+    ],
+    [
+     "Plan",
+     "Continue ceftriaxone and azithromycin. Increase 0.9% sodium chloride to 100 mL/h. Vital signs every hour for 4 hours. Repeat lactate as ordered. Lisinopril stays on hold. ICU outreach if SBP below 90 mm Hg or lactate rising."
+    ]
+   ]
+  }
+ ],
+ "nursingNotes": [
+  {
+   "day": 1,
+   "time": "2030",
+   "by": "Evening nurse",
+   "text": "The client arrived on the unit at 1950 by stretcher from the emergency department. Oxygen at 2 L/min by nasal cannula. The client reports right-sided chest pain on deep breathing, 4/10. Oriented to the room and call light. The spouse is at the bedside."
+  },
+  {
+   "day": 2,
+   "time": "0230",
+   "by": "Night nurse",
+   "text": "The client woke coughing and reports right-sided chest pain, 3/10. Acetaminophen given at 0200. Repositioned with the head of the bed at 45°. Drank 150 mL of water."
+  },
+  {
+   "day": 2,
+   "time": "0600",
+   "by": "Night nurse",
+   "text": "Morning bloodwork drawn. Weight 91.4 kg. The client slept about 3 hours in total. SpO₂ 93% on 2 L/min."
+  },
+  {
+   "day": 2,
+   "time": "0700",
+   "by": "Night nurse",
+   "title": "Shift report",
+   "text": "Situation: 68-year-old in 4B-12, day 1 of treatment for right lower lobe pneumonia. Background: type 2 diabetes, hypertension; ceftriaxone and azithromycin started in the emergency department last evening; metformin on hold. Assessment: temperature 37.9–38.1° C overnight, P 96–98 beats/min, SpO₂ 93–94% on 2 L/min, crackles right lower lobe. Poor oral intake; urine output 650 mL overnight. Creatinine up to 112 µmol/L this morning. Recommendation: encourage fluids, watch the blood pressure and urine output, glucose before breakfast is due."
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "The client reports feeling “more tired than yesterday.” Coarse crackles in the right lower lobe. Incentive spirometer 750 mL. Encouraged oral fluids; the client drank 240 mL."
+  },
+  {
+   "day": 2,
+   "time": "1105",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "The client reports being more short of breath. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called."
+  },
+  {
+   "day": 2,
+   "time": "1110",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "SBAR call to the provider",
+   "text": "Situation: BP down to 94/58 mm Hg and P 118 beats/min since 1100. Background: right lower lobe pneumonia, on antibiotics since 1830 yesterday; lisinopril given at 0900. Assessment: T 38.9° C, RR 28 breaths/min, SpO₂ 89% on 2 L/min, now 93% on 4 L/min; urine 200 mL since 0700; concerned about sepsis. Recommendation: asked the provider to assess the client and whether a fluid bolus and lactate are wanted. Telephone orders received at 1115, read back and verified."
+  },
+  {
+   "day": 2,
+   "time": "1125",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "0.9% sodium chloride 1000 mL bolus started at 1000 mL/h through the left forearm IV. Lungs reassessed before the bolus: crackles right lower lobe only. Lactate drawn at 1120."
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Bolus completed at 1225. BP 108/64 mm Hg, P 106 beats/min, SpO₂ 94% on 4 L/min. No new crackles. The provider assessed the client at the bedside."
+  },
+  {
+   "day": 2,
+   "time": "1345",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Microbiology called with a critical result: blood culture growing Gram-positive cocci in pairs in 1 of 2 bottles. Result read back. Provider notified at 1347; no new orders, current antibiotics continue."
+  }
+ ],
+ "assessments": [
+  {
+   "day": 1,
+   "time": "2030",
+   "by": "Evening nurse",
+   "title": "Admission assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Alert and oriented to person, place and time. Moves all limbs."
+    ],
+    [
+     "Respiratory",
+     "RR 24 breaths/min. Crackles and bronchial breath sounds right lower lobe. Productive cough, rust-coloured sputum. Oxygen 2 L/min by nasal cannula."
+    ],
+    [
+     "Cardiovascular",
+     "P 104 beats/min, regular. Capillary refill under 3 seconds. No edema."
+    ],
+    [
+     "Gastrointestinal",
+     "Poor appetite. Bowel sounds present. Last bowel movement yesterday."
+    ],
+    [
+     "Genitourinary",
+     "Voiding; urine dark yellow."
+    ],
+    [
+     "Integumentary",
+     "Warm, flushed. Skin intact. Mucous membranes dry."
+    ],
+    [
+     "Psychosocial",
+     "Worried about being in hospital; the spouse is supportive."
+    ]
+   ]
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Shift assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Alert and oriented to person, place and time."
+    ],
+    [
+     "Respiratory",
+     "RR 24 breaths/min, slightly laboured. Coarse crackles and bronchial breath sounds right lower lobe; other fields clear. Productive cough, thick rust-coloured sputum. SpO₂ 92% on 2 L/min."
+    ],
+    [
+     "Cardiovascular",
+     "P 106 beats/min, regular. Capillary refill under 3 seconds. No edema."
+    ],
+    [
+     "Gastrointestinal",
+     "Breakfast untouched. Bowel sounds present."
+    ],
+    [
+     "Genitourinary",
+     "Voiding; urine dark amber."
+    ],
+    [
+     "Integumentary",
+     "Warm, flushed, dry mucous membranes. Skin intact. Peripheral IV left forearm: no redness or swelling."
+    ],
+    [
+     "Pain",
+     "Right-sided chest pain on deep breathing, 3/10."
+    ]
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1100",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Focused assessment",
+   "systems": [
+    [
+     "Respiratory",
+     "RR 28 breaths/min with accessory muscle use. Crackles right lower lobe, unchanged. SpO₂ 89% on 2 L/min."
+    ],
+    [
+     "Cardiovascular",
+     "P 118 beats/min, BP 94/58 mm Hg."
+    ],
+    [
+     "Neurological",
+     "Alert and oriented; more tired."
+    ],
+    [
+     "Integumentary",
+     "Hot and diaphoretic."
+    ]
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1400",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Focused assessment",
+   "systems": [
+    [
+     "Respiratory",
+     "RR 22 breaths/min. Crackles right lower lobe, unchanged; no new crackles. SpO₂ 94% on 4 L/min."
+    ],
+    [
+     "Cardiovascular",
+     "P 102 beats/min, BP 112/66 mm Hg."
+    ],
+    [
+     "Neurological",
+     "Alert and oriented."
+    ]
+   ]
+  }
+ ],
+ "admissionHistory": {
+  "day": 1,
+  "time": "2030",
+  "by": "Evening nurse",
+  "sections": [
+   [
+    "Reason for admission (client’s words)",
+    "“I can’t shake this cough and I get winded walking to the bathroom.”"
+   ],
+   [
+    "Functional status",
+    "Independent at home; walks without an aid; no falls in the past year."
+   ],
+   [
+    "Support",
+    "Lives with spouse, who visits daily."
+   ],
+   [
+    "Diabetes self-care",
+    "Checks glucose “a few times a week”; no diabetes teaching since diagnosis 9 years ago."
+   ],
+   [
+    "Advance care planning",
+    "Full code, confirmed with the client."
+   ]
+  ]
+ },
+ "vitals": [
+  {
+   "day": 1,
+   "time": "1950",
+   "by": "Evening nurse",
+   "t": 38.6,
+   "p": 104,
+   "rr": 24,
+   "sbp": 136,
+   "dbp": 82,
+   "spo2": 94,
+   "o2": "NC 2 L/min",
+   "pain": 4
+  },
+  {
+   "day": 2,
+   "time": "0000",
+   "by": "Night nurse",
+   "t": 38.1,
+   "p": 98,
+   "rr": 22,
+   "sbp": 130,
+   "dbp": 78,
+   "spo2": 94,
+   "o2": "NC 2 L/min",
+   "pain": 3
+  },
+  {
+   "day": 2,
+   "time": "0400",
+   "by": "Night nurse",
+   "t": 37.9,
+   "p": 96,
+   "rr": 22,
+   "sbp": 126,
+   "dbp": 74,
+   "spo2": 93,
+   "o2": "NC 2 L/min",
+   "pain": 2
+  },
+  {
+   "day": 2,
+   "time": "0800",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 38.4,
+   "p": 106,
+   "rr": 24,
+   "sbp": 118,
+   "dbp": 70,
+   "spo2": 92,
+   "o2": "NC 2 L/min",
+   "pain": 3
+  },
+  {
+   "day": 2,
+   "time": "1100",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 38.9,
+   "p": 118,
+   "rr": 28,
+   "sbp": 94,
+   "dbp": 58,
+   "spo2": 89,
+   "o2": "NC 2 L/min",
+   "pain": 4
+  },
+  {
+   "day": 2,
+   "time": "1110",
+   "by": "Primary nurse",
+   "role": "student",
+   "spo2": 93,
+   "o2": "NC 4 L/min"
+  },
+  {
+   "day": 2,
+   "time": "1145",
+   "by": "Primary nurse",
+   "role": "student",
+   "p": 116,
+   "rr": 26,
+   "sbp": 98,
+   "dbp": 60,
+   "spo2": 93,
+   "o2": "NC 4 L/min"
+  },
+  {
+   "day": 2,
+   "time": "1200",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 38.8,
+   "p": 112,
+   "rr": 26,
+   "sbp": 102,
+   "dbp": 62,
+   "spo2": 93,
+   "o2": "NC 4 L/min"
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "p": 106,
+   "rr": 24,
+   "sbp": 108,
+   "dbp": 64,
+   "spo2": 94,
+   "o2": "NC 4 L/min"
+  },
+  {
+   "day": 2,
+   "time": "1330",
+   "by": "Primary nurse",
+   "role": "student",
+   "p": 104,
+   "rr": 22,
+   "sbp": 110,
+   "dbp": 66,
+   "spo2": 94,
+   "o2": "NC 4 L/min"
+  },
+  {
+   "day": 2,
+   "time": "1400",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 38.6,
+   "p": 102,
+   "rr": 22,
+   "sbp": 112,
+   "dbp": 66,
+   "spo2": 94,
+   "o2": "NC 4 L/min",
+   "pain": 3
+  }
+ ],
+ "orders": [
+  {
+   "id": "o1",
+   "day": 1,
+   "time": "1950",
+   "type": "Admission",
+   "text": "Admit to the medical unit, Hospitalist service. Condition: guarded."
+  },
+  {
+   "id": "o2",
+   "day": 1,
+   "time": "1950",
+   "type": "Admission",
+   "text": "Code status: full code."
+  },
+  {
+   "id": "o3",
+   "day": 1,
+   "time": "1950",
+   "type": "Nursing",
+   "text": "Vital signs every 4 hours and as needed; continuous pulse oximetry.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1235",
+     "status": "Changed",
+     "note": "See the 1235 order"
+    }
+   ]
+  },
+  {
+   "id": "o4",
+   "day": 1,
+   "time": "1950",
+   "type": "Respiratory",
+   "text": "Oxygen by nasal cannula 1–4 L/min to keep SpO₂ 92–96%.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1115",
+     "status": "Changed",
+     "note": "See the 1115 order"
+    }
+   ]
+  },
+  {
+   "id": "o5",
+   "day": 1,
+   "time": "1950",
+   "type": "Nursing",
+   "text": "Droplet precautions until influenza A/B and SARS-CoV-2 PCR results.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1300",
+     "status": "Discontinued",
+     "note": "PCR not detected"
+    }
+   ]
+  },
+  {
+   "id": "o6",
+   "day": 1,
+   "time": "1950",
+   "type": "Nursing",
+   "text": "Activity: up with assistance; fall precautions."
+  },
+  {
+   "id": "o7",
+   "day": 1,
+   "time": "1950",
+   "type": "Diet",
+   "text": "Diet: consistent carbohydrate; encourage oral fluids."
+  },
+  {
+   "id": "o8",
+   "day": 1,
+   "time": "1950",
+   "type": "IV",
+   "text": "0.9% sodium chloride IV at 75 mL/h.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1235",
+     "status": "Changed",
+     "note": "Increased to 100 mL/h"
+    }
+   ]
+  },
+  {
+   "id": "o9",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Ceftriaxone 1 g IV every 24 hours."
+  },
+  {
+   "id": "o10",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Azithromycin 500 mg IV every 24 hours."
+  },
+  {
+   "id": "o11",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Acetaminophen 650 mg PO every 6 hours as needed for temperature above 38.5° C or mild pain. Maximum 3 g in 24 hours."
+  },
+  {
+   "id": "o12",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Lisinopril 10 mg PO daily at 0900. Hold if SBP below 100 mm Hg.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1115",
+     "status": "On hold",
+     "note": "Held until reassessed by the provider"
+    }
+   ]
+  },
+  {
+   "id": "o13",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Enoxaparin 40 mg subcut daily."
+  },
+  {
+   "id": "o14",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Insulin glargine 18 units subcut at 2100."
+  },
+  {
+   "id": "o15",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Insulin lispro subcut before meals, by point-of-care glucose: 8.1–10.0 mmol/L 2 units; 10.1–12.0 mmol/L 4 units; 12.1–14.0 mmol/L 6 units; 14.1–16.0 mmol/L 8 units; above 16.0 mmol/L 10 units and notify the provider."
+  },
+  {
+   "id": "o16",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Atorvastatin 40 mg PO at bedtime."
+  },
+  {
+   "id": "o17",
+   "day": 1,
+   "time": "1950",
+   "type": "Medication",
+   "text": "Hold home metformin."
+  },
+  {
+   "id": "o18",
+   "day": 1,
+   "time": "1950",
+   "type": "Nursing",
+   "text": "Point-of-care glucose before meals and at bedtime."
+  },
+  {
+   "id": "o19",
+   "day": 1,
+   "time": "1950",
+   "type": "Respiratory",
+   "text": "Incentive spirometer 10 times an hour while awake."
+  },
+  {
+   "id": "o20",
+   "day": 1,
+   "time": "1950",
+   "type": "Nursing",
+   "text": "Intake and output. Daily weight at 0600."
+  },
+  {
+   "id": "o21",
+   "day": 1,
+   "time": "1950",
+   "type": "Laboratory",
+   "text": "CBC, electrolytes, urea, creatinine, glucose, CRP and lactate at 0600 on Day 2.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "0645",
+     "status": "Resulted"
+    }
+   ]
+  },
+  {
+   "id": "o22",
+   "day": 1,
+   "time": "1800",
+   "type": "Laboratory",
+   "by": "Emergency physician",
+   "text": "Blood cultures × 2, sputum culture and Gram stain before the first antibiotic dose. Influenza A/B and SARS-CoV-2 PCR."
+  },
+  {
+   "id": "o23",
+   "day": 2,
+   "time": "1115",
+   "type": "Medication",
+   "mode": "Telephone order, read back and verified",
+   "text": "0.9% sodium chloride 1000 mL IV bolus over 60 minutes. STAT.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1225",
+     "status": "Completed"
+    }
+   ]
+  },
+  {
+   "id": "o24",
+   "day": 2,
+   "time": "1115",
+   "type": "Respiratory",
+   "mode": "Telephone order, read back and verified",
+   "text": "Oxygen by nasal cannula up to 6 L/min to keep SpO₂ 92–96%. Notify if SpO₂ is below 92% on 6 L/min."
+  },
+  {
+   "id": "o25",
+   "day": 2,
+   "time": "1115",
+   "type": "Laboratory",
+   "mode": "Telephone order, read back and verified",
+   "text": "Lactate STAT, and repeat 2 hours after the bolus ends."
+  },
+  {
+   "id": "o26",
+   "day": 2,
+   "time": "1115",
+   "type": "Medication",
+   "mode": "Telephone order, read back and verified",
+   "text": "Hold lisinopril until reassessed by the provider."
+  },
+  {
+   "id": "o27",
+   "day": 2,
+   "time": "1115",
+   "type": "Nursing",
+   "mode": "Telephone order, read back and verified",
+   "text": "Notify the provider for SBP below 90 mm Hg, MAP below 65 mm Hg, or urine output below 46 mL/h (0.5 mL/kg/h) for 2 hours."
+  },
+  {
+   "id": "o28",
+   "day": 2,
+   "time": "1235",
+   "type": "IV",
+   "text": "Increase 0.9% sodium chloride IV to 100 mL/h."
+  },
+  {
+   "id": "o29",
+   "day": 2,
+   "time": "1235",
+   "type": "Nursing",
+   "text": "Vital signs every hour for 4 hours, then every 4 hours."
+  }
+ ],
+ "mar": [
+  {
+   "id": "m-bolus",
+   "order": "o23",
+   "name": "0.9% sodium chloride",
+   "dose": "1000 mL bolus",
+   "route": "IV over 60 min",
+   "kind": "once",
+   "admin": [
+    {
+     "day": 2,
+     "time": "1125",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Started",
+     "note": "1000 mL/h, left forearm IV"
+    },
+    {
+     "day": 2,
+     "time": "1225",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Completed",
+     "note": "1000 mL infused"
+    }
+   ]
+  },
+  {
+   "id": "m-ns",
+   "order": "o8",
+   "name": "0.9% sodium chloride",
+   "dose": "75 mL/h",
+   "route": "IV continuous",
+   "kind": "continuous",
+   "rates": [
+    {
+     "day": 1,
+     "time": "1950",
+     "rate": 75
+    },
+    {
+     "day": 2,
+     "time": "1240",
+     "rate": 100
+    }
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1950",
+     "by": "Evening nurse",
+     "status": "Started",
+     "note": "75 mL/h"
+    },
+    {
+     "day": 2,
+     "time": "1240",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Rate changed",
+     "note": "100 mL/h per 1235 order"
+    }
+   ]
+  },
+  {
+   "id": "m-lispro",
+   "order": "o15",
+   "name": "Insulin lispro",
+   "dose": "Correction scale",
+   "route": "Subcut",
+   "kind": "scheduled",
+   "times": [
+    "0730",
+    "1130",
+    "1630"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0745",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "note": "4 units, left abdomen (glucose 11.8 mmol/L)",
+     "for": "0730"
+    },
+    {
+     "day": 2,
+     "time": "1145",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "note": "6 units, right abdomen (glucose 13.6 mmol/L)",
+     "for": "1130"
+    }
+   ]
+  },
+  {
+   "id": "m-apap",
+   "order": "o11",
+   "name": "Acetaminophen",
+   "dose": "650 mg",
+   "route": "PO",
+   "kind": "prn",
+   "everyHours": 6,
+   "maxMgPerDay": 3000,
+   "mgPerDose": 650,
+   "admin": [
+    {
+     "day": 2,
+     "time": "0200",
+     "by": "Night nurse",
+     "status": "Given",
+     "note": "Chest pain 3/10"
+    },
+    {
+     "day": 2,
+     "time": "0815",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "note": "Chest pain 3/10, T 38.4° C"
+    }
+   ]
+  },
+  {
+   "id": "m-lisinopril",
+   "order": "o12",
+   "name": "Lisinopril",
+   "dose": "10 mg",
+   "route": "PO",
+   "kind": "scheduled",
+   "times": [
+    "0900"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0900",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "note": "BP 118/70 mm Hg at 0800",
+     "for": "0900"
+    }
+   ]
+  },
+  {
+   "id": "m-enox",
+   "order": "o13",
+   "name": "Enoxaparin",
+   "dose": "40 mg",
+   "route": "Subcut",
+   "kind": "scheduled",
+   "times": [
+    "0900"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0910",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "note": "Left abdomen",
+     "for": "0900"
+    }
+   ]
+  },
+  {
+   "id": "m-ceftriaxone",
+   "order": "o9",
+   "name": "Ceftriaxone",
+   "dose": "1 g",
+   "route": "IV",
+   "kind": "scheduled",
+   "times": [
+    "1830"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1830",
+     "by": "Emergency department nurse",
+     "status": "Given",
+     "for": "1830"
+    }
+   ]
+  },
+  {
+   "id": "m-azithro",
+   "order": "o10",
+   "name": "Azithromycin",
+   "dose": "500 mg",
+   "route": "IV",
+   "kind": "scheduled",
+   "times": [
+    "1900"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1900",
+     "by": "Emergency department nurse",
+     "status": "Given",
+     "for": "1900"
+    }
+   ]
+  },
+  {
+   "id": "m-glargine",
+   "order": "o14",
+   "name": "Insulin glargine",
+   "dose": "18 units",
+   "route": "Subcut",
+   "kind": "scheduled",
+   "times": [
+    "2100"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "2100",
+     "by": "Evening nurse",
+     "status": "Given",
+     "note": "Right abdomen",
+     "for": "2100"
+    }
+   ]
+  },
+  {
+   "id": "m-atorva",
+   "order": "o16",
+   "name": "Atorvastatin",
+   "dose": "40 mg",
+   "route": "PO",
+   "kind": "scheduled",
+   "times": [
+    "2100"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "2100",
+     "by": "Evening nurse",
+     "status": "Given",
+     "for": "2100"
+    }
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "name": "WBC",
+   "range": "3.5–10.5 × 10⁹/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "15.9",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "16.8",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Neutrophils, absolute",
+   "range": "2.0–7.5 × 10⁹/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "13.1",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "14.2",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Hemoglobin",
+   "range": "Male: 125–170 g/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "142"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "136"
+    }
+   ]
+  },
+  {
+   "name": "Platelet count",
+   "range": "130–380 × 10⁹/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "248"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "231"
+    }
+   ]
+  },
+  {
+   "name": "Sodium",
+   "range": "136–146 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "134",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "135",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "name": "Potassium",
+   "range": "3.5–5.1 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "4.2"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "4.4"
+    }
+   ]
+  },
+  {
+   "name": "Chloride",
+   "range": "98–107 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "99"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "101"
+    }
+   ]
+  },
+  {
+   "name": "Bicarbonate",
+   "range": "21–32 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "22"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "name": "Urea",
+   "range": "2.1–8.0 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "9.4",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "10.8",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Creatinine",
+   "range": "Male: 49–93 µmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "98",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "112",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Glucose, random",
+   "range": "4.0–11.0 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "14.2",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "11.9",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "C-reactive protein",
+   "range": "≤ 10 mg/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "186",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "212",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Lactate",
+   "range": "0.5–2.5 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1840",
+     "value": "2.1"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "2.4"
+    },
+    {
+     "day": 2,
+     "time": "1130",
+     "value": "3.4",
+     "flag": "H"
+    }
+   ]
+  }
+ ],
+ "imaging": [
+  {
+   "day": 1,
+   "time": "1815",
+   "title": "Chest x-ray, PA and lateral",
+   "findings": "Airspace consolidation in the right lower lobe with air bronchograms. No pleural effusion. No pneumothorax. Heart size normal.",
+   "impression": "Right lower lobe pneumonia."
+  }
+ ],
+ "micro": [
+  {
+   "title": "Blood cultures × 2",
+   "collected": {
+    "day": 1,
+    "time": "1800"
+   },
+   "results": [
+    {
+     "day": 2,
+     "time": "0600",
+     "text": "No growth at 12 hours."
+    },
+    {
+     "day": 2,
+     "time": "1340",
+     "text": "Gram-positive cocci in pairs in 1 of 2 bottles (aerobic). Critical result called to the unit at 1345. Identification and susceptibility to follow.",
+     "flag": "Critical"
+    }
+   ]
+  },
+  {
+   "title": "Sputum Gram stain and culture",
+   "collected": {
+    "day": 1,
+    "time": "1805"
+   },
+   "results": [
+    {
+     "day": 2,
+     "time": "0900",
+     "text": "Gram stain: many neutrophils; Gram-positive diplococci. Culture pending."
+    }
+   ]
+  },
+  {
+   "title": "Influenza A/B and SARS-CoV-2 PCR",
+   "collected": {
+    "day": 1,
+    "time": "1805"
+   },
+   "results": [
+    {
+     "day": 2,
+     "time": "1300",
+     "text": "Influenza A, influenza B and SARS-CoV-2: not detected."
+    }
+   ]
+  }
+ ],
+ "infusions": [
+  {
+   "name": "IV maintenance (0.9% sodium chloride)",
+   "rates": [
+    {
+     "day": 1,
+     "time": "1950",
+     "rate": 75
+    },
+    {
+     "day": 2,
+     "time": "1240",
+     "rate": 100
+    }
+   ]
+  },
+  {
+   "name": "IV bolus (0.9% sodium chloride)",
+   "rates": [
+    {
+     "day": 2,
+     "time": "1125",
+     "rate": 1000
+    },
+    {
+     "day": 2,
+     "time": "1225",
+     "rate": 0
+    }
+   ]
+  }
+ ],
+ "io": [
+  {
+   "day": 1,
+   "time": "2100",
+   "by": "Evening nurse",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 150,
+   "note": "Water"
+  },
+  {
+   "day": 1,
+   "time": "2200",
+   "by": "Evening nurse",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 200,
+   "note": "Dark yellow"
+  },
+  {
+   "day": 2,
+   "time": "0230",
+   "by": "Night nurse",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 150,
+   "note": "Water"
+  },
+  {
+   "day": 2,
+   "time": "0230",
+   "by": "Night nurse",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 250,
+   "note": "Dark yellow"
+  },
+  {
+   "day": 2,
+   "time": "0545",
+   "by": "Night nurse",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 200,
+   "note": "Dark amber"
+  },
+  {
+   "day": 2,
+   "time": "0730",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 120,
+   "note": "Dark amber"
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 240,
+   "note": "Tea and water"
+  },
+  {
+   "day": 2,
+   "time": "1000",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 120,
+   "note": "Water"
+  },
+  {
+   "day": 2,
+   "time": "1045",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 80,
+   "note": "Dark amber"
+  },
+  {
+   "day": 2,
+   "time": "1215",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 110,
+   "note": "Amber"
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 180,
+   "note": "Lunch fluids; ate 30% of lunch"
+  },
+  {
+   "day": 2,
+   "time": "1330",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 140,
+   "note": "Amber"
+  }
+ ],
+ "glucose": [
+  {
+   "day": 1,
+   "time": "2100",
+   "by": "Evening nurse",
+   "value": 12.4,
+   "note": "Bedtime; no correction dose ordered at bedtime"
+  },
+  {
+   "day": 2,
+   "time": "0730",
+   "by": "Primary nurse",
+   "role": "student",
+   "value": 11.8,
+   "note": "Insulin lispro 4 units at 0745"
+  },
+  {
+   "day": 2,
+   "time": "1130",
+   "by": "Primary nurse",
+   "role": "student",
+   "value": 13.6,
+   "note": "Insulin lispro 6 units at 1145"
+  }
+ ],
+ "weights": [
+  {
+   "day": 1,
+   "time": "1950",
+   "by": "Evening nurse",
+   "kg": 92.0,
+   "note": "Admission, standing scale"
+  },
+  {
+   "day": 2,
+   "time": "0600",
+   "by": "Night nurse",
+   "kg": 91.4
+  }
+ ],
+ "lines": [
+  {
+   "name": "Peripheral IV, 20 G, left forearm",
+   "inserted": {
+    "day": 1,
+    "time": "1820"
+   },
+   "insertedBy": "Emergency department nurse",
+   "checks": [
+    {
+     "day": 2,
+     "time": "0000",
+     "by": "Night nurse",
+     "text": "No redness or swelling; flushes easily; dressing dry and intact."
+    },
+    {
+     "day": 2,
+     "time": "0830",
+     "by": "Primary nurse",
+     "role": "student",
+     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact."
+    },
+    {
+     "day": 2,
+     "time": "1125",
+     "by": "Primary nurse",
+     "role": "student",
+     "text": "Patent; bolus started."
+    }
+   ]
+  }
+ ],
+ "respiratory": [
+  {
+   "day": 2,
+   "time": "0900",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Incentive spirometer 750 mL (goal 1500 mL)."
+  },
+  {
+   "day": 2,
+   "time": "1000",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Incentive spirometer 700 mL."
+  },
+  {
+   "day": 2,
+   "time": "1105",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Oxygen increased from 2 to 4 L/min by nasal cannula; SpO₂ 89% → 93%."
+  },
+  {
+   "day": 2,
+   "time": "1300",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Incentive spirometer 900 mL."
+  }
+ ],
+ "riskScores": [
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "tool": "Morse fall scale",
+   "bands": [
+    [
+     0,
+     24,
+     "Low risk"
+    ],
+    [
+     25,
+     44,
+     "Moderate risk"
+    ],
+    [
+     45,
+     125,
+     "High risk"
+    ]
+   ],
+   "items": [
+    [
+     "History of falling",
+     "No",
+     0
+    ],
+    [
+     "Secondary diagnosis",
+     "Yes",
+     15
+    ],
+    [
+     "Ambulatory aid",
+     "None, nurse assists",
+     0
+    ],
+    [
+     "IV or heparin lock",
+     "Yes",
+     20
+    ],
+    [
+     "Gait",
+     "Weak",
+     10
+    ],
+    [
+     "Mental status",
+     "Knows own limits",
+     0
+    ]
+   ]
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "tool": "Braden scale",
+   "lowIsRisk": true,
+   "bands": [
+    [
+     6,
+     9,
+     "Very high risk"
+    ],
+    [
+     10,
+     12,
+     "High risk"
+    ],
+    [
+     13,
+     14,
+     "Moderate risk"
+    ],
+    [
+     15,
+     18,
+     "Mild risk"
+    ],
+    [
+     19,
+     23,
+     "No risk"
+    ]
+   ],
+   "items": [
+    [
+     "Sensory perception",
+     "No impairment",
+     4
+    ],
+    [
+     "Moisture",
+     "Occasionally moist (diaphoretic)",
+     3
+    ],
+    [
+     "Activity",
+     "Walks occasionally",
+     3
+    ],
+    [
+     "Mobility",
+     "Slightly limited",
+     3
+    ],
+    [
+     "Nutrition",
+     "Probably inadequate",
+     2
+    ],
+    [
+     "Friction and shear",
+     "No apparent problem",
+     3
+    ]
+   ]
+  }
+ ]
+}

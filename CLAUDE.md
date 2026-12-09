@@ -294,6 +294,43 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   (Supabase email OTP, the same email also carries a link), no passwords; Guest stays available; the first
   sign-in offers to add this browser's results to the account. Same account button and sign-in page.
 
+## Simulated EHR (`ehr/`, started Dec 2026)
+
+User request: a SimChart-style simulated EHR for classroom clinical judgment practice, a separate site in this repo
+(`…/NCLEX_Claude/ehr/`). Mock-up of all screens: claude.ai artifact XahB9L5yLcEnwLMNKXpUNS. User decisions: student
+work stays in the browser, with a submission file (Stage 6); both shift-clock modes, chosen per run with a toggle:
+**class-paced** (the instructor moves everyone) and **self-paced** (each student moves on).
+Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 2026); 2 student charting (vital
+signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file); 3 orders + MAR in action
+(acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points); 4 care plans (nursing
+and interprofessional), teaching, handoff; 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
+key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
+7 scenario authoring in the studio (Supabase); 8 polish (projector, accessibility, phones, CI, more scenarios).
+- Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
+  differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
+  `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
+  (progress storage, time points, unlock codes, class session REST), `views.js` (top bar, banner, menu, ten pages:
+  Assignment, Summary, At the bedside, Provider charts, Nursing documentation, Vital signs, Orders, MAR, Patient
+  tracking, Patient data), `instructor.js` (`?case=<id>&run=1`: mode choice, link + QR, class clock, projector view,
+  unlock code, auto-advance timer), `main.js`. Pages are `#/<section>`.
+- Addresses: `ehr/` landing (join a class, scenarios); `?case=<id>` self-paced; `?class=<CODE>` (with or without
+  `case`) class-paced; `?case=<id>&run=1` instructor page (admin or localhost).
+- Scenario JSON (`ehr/scenarios/<id>.json`, listed in `EHR_SCENARIOS` in config.js), written by a generator in
+  `drafts/` (`build_ehr_pneumonia.py`). Every entry has `{day, time:"HHMM"}` and is shown once the chart time reaches it,
+  so the chart only grows. `timePoints` are the stops of the clock. Entries with `role:'student'` are the primary
+  nurse's charting (shown in Stage 1; from Stage 2 they become the answer key the student's own charting is
+  compared with). Orders carry `changes` (On hold, Changed, Discontinued, Completed, Resulted); MAR rows are
+  `once`/`continuous`/`scheduled`/`prn`, and due times, "not before" and 24-hour totals are worked out from them.
+- Class clock: table `ehr_class_sessions` (`supabase/003_ehr_class_sessions.sql`; the user must run it): code,
+  scenario_id, time_point. Students poll it every 8 s and never move back. No student data is sent. Offline: the
+  instructor page shows a 4-character unlock code per time point (hash of class code, scenario, time point), which
+  students type with "Enter code".
+- Progress: localStorage `cjl_ehr_v1` (`self:<id>` / `class:<code>:<id>`; reset when the scenario's `version`
+  changes); sessionStorage while an author is signed in (preview, like the practice site).
+- First scenario: `pneumonia-day-shift` (NURS 1021, community-acquired pneumonia → early sepsis, day 2 0800–1400,
+  `draft: true` + `authorReview`): needs clinician review (values, orders, correction-insulin scale, timeline).
+- Checks: `node tools/check-ehr.js` (expected: 0 failures).
+
 ## Pending setup (user's side; check the README "Administrators" section)
 
 Until these are done, anyone with the public key can still write the database:
@@ -301,6 +338,7 @@ Until these are done, anyone with the public key can still write the database:
 2. Disable public email sign-ups.
 3. Run `supabase/002_admin_logins.sql` with the admin email filled in.
 4. Add the `SUPABASE_SECRET_KEY` repository secret (needed by the workflow's add/upload after step 3).
+6. Run `supabase/003_ehr_class_sessions.sql` (simulated EHR class clock; after step 3).
 5. Done (25 Nov 2026, user): Supabase Authentication → URL Configuration, Redirect URLs
    `https://thadaniavinash.github.io/NCLEX_Claude/**` (for "Forgot password?", which returns to `?studio`).
 The old hard-coded admin password is still in git history; the user was told to change it if reused.

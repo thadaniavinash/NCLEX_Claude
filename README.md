@@ -13,6 +13,8 @@ the original `NCLEX` app or its database.
 | `tools/` | Maintenance scripts (below) |
 | `drafts/` | Case studies being written, not yet in the bank |
 | `supabase/setup.sql` | One-time setup for this copy's own Supabase project |
+| `ehr/` | Simulated EHR (separate site at `…/NCLEX_Claude/ehr/`): chart viewer with a shift clock, class-paced or self-paced |
+| `supabase/003_ehr_class_sessions.sql` | Class clock table for the simulated EHR (run after `002`) |
 | `server.js`, `*.bat` | Optional local server for Windows: saves from the editor go straight to `cases-data.js` |
 
 The app loads and saves the question bank in this copy's own Supabase project
@@ -42,6 +44,9 @@ One-time setup (Supabase dashboard of this project):
    `https://thadaniavinash.github.io/NCLEX_Claude/` and add
    `https://thadaniavinash.github.io/NCLEX_Claude/**` under *Redirect URLs*, so the
    "Forgot password?" email on the sign-in page brings you back to the studio instead of `localhost`.
+6. **SQL Editor** (for the simulated EHR's class-paced mode): run `supabase/003_ehr_class_sessions.sql`
+   after step 3. It creates `ehr_class_sessions`, which holds only the chart time of each class
+   session (no student data); anyone can read it, only admins can change it.
 
 Addresses: the practice site is `https://thadaniavinash.github.io/NCLEX_Claude/`; the studio is
 `https://thadaniavinash.github.io/NCLEX_Claude/studio/` (it opens `?studio`; the older `?author=1`
@@ -57,6 +62,10 @@ marks) are kept out of student sessions and marked *Hidden from students* in the
 
 - `python3 tools/bump_version.py` - after changing any `.js` or `.css` file (or
   `cases-data.js`), stamps a new `?v=` on them in `index.html` so browsers fetch the new version.
+- `node tools/check-ehr.js [base-url]` - with the repo served locally, checks the simulated EHR:
+  design tokens match `style.css`, scenario data, every page at every chart time, the chart only
+  grows, self-paced and class-paced clocks (database simulated), unlock codes, the instructor page,
+  phone width.
 - `node tools/check.js [base-url]` - with the repo served locally
   (`python3 -m http.server 8765`), loads the real app in headless Chromium and, for every
   question, checks it renders, that its answer key scores full marks, and that opening and

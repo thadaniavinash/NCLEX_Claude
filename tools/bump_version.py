@@ -8,10 +8,13 @@ import datetime
 import os
 import re
 
-INDEX = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "index.html")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PAGES = ["index.html", os.path.join("ehr", "index.html")]  # the practice site and the simulated EHR
 
 version = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M%S")
-html = open(INDEX, encoding="utf-8").read()
-updated, count = re.subn(r'((?:src|href)="[^"?]+\.(?:js|css))\?v=[^"]*"', rf'\1?v={version}"', html)
-open(INDEX, "w", encoding="utf-8").write(updated)
-print(f"Stamped version {version} on {count} files in index.html")
+for page in PAGES:
+    path = os.path.join(ROOT, page)
+    html = open(path, encoding="utf-8").read()
+    updated, count = re.subn(r'((?:src|href)="[^"?]+\.(?:js|css))\?v=[^"]*"', rf'\1?v={version}"', html)
+    open(path, "w", encoding="utf-8").write(updated)
+    print(f"Stamped version {version} on {count} files in {page}")
