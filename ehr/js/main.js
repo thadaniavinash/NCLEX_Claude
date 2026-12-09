@@ -6,12 +6,82 @@
    ./?review=1                 the instructor's "Review submissions" page (students' submission files)
    #/<section>                 the chart page (summary, orders, mar, …), so Back moves between pages */
 
+let builtInList = null;
+
+// The scenario files published with the site: [{ id, file }].
+async function builtInScenarios() {
+  if (!builtInList) {
+    try {
+      const res = await fetch(BUILT_IN_INDEX, { cache: 'no-cache' });
+      builtInList = res.ok ? (await res.json()).map(e => ({ id: e.id, file: `scenarios/${e.file}` })) : [];
+    } catch (e) {
+      builtInList = [];
+    }
+  }
+  return builtInList;
+}
+
+function looksLikeScenario(s) {
+  return !!(s && typeof s === 'object' && s.id && Array.isArray(s.timePoints) && s.timePoints.length && s.patient && s.shift);
+}
+
+// Scenarios written in the studio: rows { id, data, published }, or null when the table can't be read
+// (not set up yet, offline). `id` limits the answer to one scenario.
+async function fetchStudioScenarios(id) {
+  const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+  const timer = ctrl ? setTimeout(() => ctrl.abort(), 6000) : null;
+  try {
+    const filter = id ? `&id=eq.${encodeURIComponent(id)}` : '';
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/ehr_scenarios?select=id,data,published${filter}`, { headers: restHeaders(), signal: ctrl ? ctrl.signal : undefined });
+    if (!res.ok) return null;
+    const rows = await res.json();
+    return Array.isArray(rows) ? rows.filter(r => looksLikeScenario(r.data)) : null;
+  } catch (e) {
+    return null;
+  } finally {
+    if (timer) clearTimeout(timer);
+  }
+}
+
+// The studio's preview of unsaved changes (?case=<id>&preview=1), or null.
+function studioPreviewScenario(id) {
+  if (new URLSearchParams(window.location.search).get('preview') !== '1') return null;
+  try {
+    const saved = JSON.parse(localStorage.getItem(STUDIO_PREVIEW_KEY) || 'null');
+    return saved && saved.id === id && looksLikeScenario(saved.data) ? saved.data : null;
+  } catch (e) {
+    return null;
+  }
+}
+
 async function loadScenario(id) {
-  const entry = EHR_SCENARIOS.find(s => s.id === id);
+  const preview = studioPreviewScenario(id);
+  if (preview) { window.ehrStudioPreview = true; return preview; }
+  const rows = await fetchStudioScenarios(id);
+  if (rows && rows.length) return rows[0].data;
+  const entry = (await builtInScenarios()).find(s => s.id === id);
   if (!entry) throw new Error('not-found');
   const res = await fetch(entry.file, { cache: 'no-cache' });
   if (!res.ok) throw new Error(`load-failed ${res.status}`);
   return res.json();
+}
+
+// The start page's list: published studio scenarios (all of them, marked, for the author), then the
+// files that no studio scenario replaces.
+async function scenarioList() {
+  const author = isAdminLoggedIn || isLocalhost();
+  const rows = (await fetchStudioScenarios()) || [];
+  const list = rows.filter(r => r.published || author).map(r => ({ scenario: r.data, hidden: !r.published }));
+  const files = await builtInScenarios();
+  const loaded = await Promise.all(files.filter(f => !rows.some(r => r.id === f.id)).map(async f => {
+    try {
+      const res = await fetch(f.file, { cache: 'no-cache' });
+      return res.ok ? { scenario: await res.json(), hidden: false } : null;
+    } catch (e) {
+      return null;
+    }
+  }));
+  return list.concat(loaded.filter(Boolean)).sort((a, b) => String(a.scenario.title).localeCompare(String(b.scenario.title)));
 }
 
 function showProblem(title, text) {
@@ -55,15 +125,9 @@ async function startChart(scenario, mode, classCode) {
 
 async function renderLanding() {
   document.title = `Simulated EHR · ${EHR_APP_NAME}`;
-  const cards = await Promise.all(EHR_SCENARIOS.map(async e => {
-    try {
-      const s = await loadScenario(e.id);
-      return `<section class="card scenario-card"><div><h2>${escapeHTML(s.title)}</h2><p class="ehr-muted">${escapeHTML(s.course)} · ${escapeHTML(s.summary || '')}</p></div>
-        <div class="link-row"><a class="btn btn-primary" href="?case=${encodeURIComponent(s.id)}">Open</a>${isAdminLoggedIn || isLocalhost() ? `<a class="btn btn-quiet" href="?case=${encodeURIComponent(s.id)}&run=1">Run this assignment</a>` : ''}</div></section>`;
-    } catch (err) {
-      return '';
-    }
-  }));
+  const author = isAdminLoggedIn || isLocalhost();
+  const cards = (await scenarioList()).map(({ scenario: s, hidden }) => `<section class="card scenario-card"><div><h2>${escapeHTML(s.title)}${hidden ? ' <span class="mine-tag">Hidden from students</span>' : ''}</h2><p class="ehr-muted">${escapeHTML(s.course || '')} · ${escapeHTML(s.summary || '')}</p></div>
+        <div class="link-row"><a class="btn btn-primary" href="?case=${encodeURIComponent(s.id)}">Open</a>${author ? `<a class="btn btn-quiet" href="?case=${encodeURIComponent(s.id)}&run=1">Run this assignment</a>` : ''}</div></section>`);
   document.getElementById('app').innerHTML = `
     <header class="ehr-top"><span class="ehr-brand"><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR</span></span></span></header>
     <main class="page-narrow" id="ehr-main">
@@ -106,6 +170,7 @@ async function initEhr() {
     return showProblem('Scenario not found', 'This link does not open a scenario. Check the link with your instructor.');
   }
   if (params.get('run')) return startInstructor(scenario);
+  if (window.ehrStudioPreview) setTimeout(() => toast('Preview from the studio: the scenario as it is in the editor, saved or not.'), 400);
   return startChart(scenario, classCode ? 'class' : 'self', classCode);
 }
 

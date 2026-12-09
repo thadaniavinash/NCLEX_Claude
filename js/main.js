@@ -29,6 +29,7 @@ async function initApp() {
   initShareDialog();
   initProgressEvents();
   initOverviewEvents();
+  initEhrStudioEvents();
   initCalculator();
   makeCalculatorDraggable();
   
@@ -108,7 +109,7 @@ if (document.readyState === 'loading') {
 
 // Screens inside the app frame (top bar + sidebar) and the area whose navigation they show.
 // The exam player and the editor fill the whole window instead.
-const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', dashboard: 'studio' };
+const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio' };
 
 // Whether this visitor may use the Practise page (see STUDENT_PORTAL_OPEN in js/state.js).
 function studentPortalOpenForViewer() {
@@ -119,7 +120,7 @@ function switchView(viewId) {
   // Practise (the session builder) is closed to students for now: they stay on Home.
   if (viewId === 'student' && !studentPortalOpenForViewer()) viewId = 'home';
   // The studio needs the author signed in (except on the local server): show the sign-in page.
-  if ((viewId === 'overview' || viewId === 'dashboard') && studioNeedsSignIn()) {
+  if (['overview', 'dashboard', 'ehr', 'ehredit'].includes(viewId) && studioNeedsSignIn()) {
     signinReturnView = viewId;
     if (currentShellView() !== 'signin') { openSignIn(viewId); return; }
     viewId = 'signin';
@@ -134,7 +135,7 @@ function switchView(viewId) {
   if (shell) {
     shell.classList.toggle('hidden', !area);
     if (area) shell.dataset.area = area;
-    const navId = ['results', 'paused'].includes(viewId) ? 'home' : viewId;
+    const navId = ['results', 'paused'].includes(viewId) ? 'home' : viewId === 'ehredit' ? 'ehr' : viewId;
     shell.querySelectorAll('[data-nav]').forEach(b => {
       if (b.dataset.nav === navId) b.setAttribute('aria-current', 'page');
       else b.removeAttribute('aria-current');
@@ -156,6 +157,10 @@ function switchView(viewId) {
     renderProgressView();
   } else if (viewId === 'overview') {
     renderOverview();
+  } else if (viewId === 'ehr') {
+    renderEhrScenarios();
+  } else if (viewId === 'ehredit') {
+    renderEhrEditorPage();
   }
 }
 

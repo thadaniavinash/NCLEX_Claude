@@ -305,7 +305,7 @@ signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup fi
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
 and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine (done, Dec 2026); 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files (done, Dec 2026);
-7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
+7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank; done, Dec 2026); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
   with the client's primary nurse** (confirmed by the user, Dec 2026: it explains the scenario's
   "Primary nurse" entries between time points). Scenario entries with `task: "<time point id>"` are the answer key for
@@ -395,6 +395,26 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   - `tools/ehr-perfect-student.js` charts the answer key in the page; `check-ehr.js` checks that it scores 100%. Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
   gained tp5 1845 "End of shift" (afternoon vital signs, repeat lactate, oxygen weaned, supper glucose, ceftriaxone
   due 1830, team entries, a teaching need at 1500, handoff).
+- Scenario authoring (Stage 7, done Dec 2026; `js/ehr-studio.js` list + database, `js/ehr-scenario-editor.js` editor, in the
+  practice site's studio): pages `ehr` (`./?studio&page=ehr`, sidebar "EHR scenarios") and `ehredit` (`&edit=<id>`).
+  Storage: table `ehr_scenarios` (`supabase/004_ehr_scenarios.sql`: id, data jsonb, published, rev; readable by all, admin
+  writes; rev + 1 per update, saves send `rev=eq.<loaded>`, a conflict offers "Save mine anyway" / "Load theirs"). The EHR
+  (`loadScenario` in ehr/js/main.js) reads the table first, then the files listed in `ehr/scenarios/index.json` (a studio
+  row with a file's id replaces the file; "Edit" on a built-in file saves a studio copy with that id, shown to students);
+  `published` only controls the EHR start page (hidden ones still open from links and class codes). Editor tabs:
+  Settings (title, id until first save, course, summary, brief, shift, version, handoff ISBAR/I-PASS, checkpoint mode,
+  debrief `after-submit`/`never`, form suggestions, `authorReview`), Client, Time points (+ requires SBAR, provider's SBAR
+  answer), Chart (every section; forms built from each entry: strings, numbers, line lists, [heading, text] pairs, nested
+  lists such as MAR `admin`; "Edit as JSON"), Answer key (per time point; scoring: assessment/IV-site chips cycle
+  expect → avoid → none, either-or "A|B", care-plan problems + priorities, disciplines, teaching topic/regex/learners/
+  methods, MAR accepted decisions, Optional), Checkpoints (copy a question from the bank: case screen step N → CJ step
+  N−1; or paste JSON; `screenProblem` shows incomplete keys), Check (errors block saving, warnings), JSON (apply whole).
+  Unsaved edits are kept in localStorage `cjl_ehr_studio_drafts_v1` (restore/discard on reopening); Preview puts the
+  editor's scenario in localStorage `cjl_ehr_studio_preview` and opens `ehr/?case=<id>&preview=1`. A save that changes the
+  time points raises `version` (students' saved work belongs to one version). Delete takes two clicks and downloads a
+  copy first. The finding/discipline/teaching lists are copied from the EHR's forms; `tools/check-ehr-studio.js` fails if
+  they differ. The workflow's `download` also writes `backup/ehr/<id>.json` (deleted ones to `backup/deleted/ehr/`).
+  Checks: `node tools/check-ehr-studio.js` (simulated Supabase; expected: all pass).
 - Files (Stage 6 adds `scoring.js`, `pdf.js`, `submit.js` after checkpoints.js and `review.js` after instructor.js): `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
@@ -428,6 +448,7 @@ Until these are done, anyone with the public key can still write the database:
 3. Run `supabase/002_admin_logins.sql` with the admin email filled in.
 4. Add the `SUPABASE_SECRET_KEY` repository secret (needed by the workflow's add/upload after step 3).
 6. Run `supabase/003_ehr_class_sessions.sql` (simulated EHR class clock; after step 3).
+7. Run `supabase/004_ehr_scenarios.sql` (EHR scenarios written in the studio; after step 3).
 5. Done (25 Nov 2026, user): Supabase Authentication → URL Configuration, Redirect URLs
    `https://thadaniavinash.github.io/NCLEX_Claude/**` (for "Forgot password?", which returns to `?studio`).
 The old hard-coded admin password is still in git history; the user was told to change it if reused.

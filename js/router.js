@@ -6,6 +6,7 @@
                      ./?page=practise    Practise (session builder)
      studio          ./?studio           Overview   (./?author=1 and ./?studio=1 still work)
                      ./?studio&page=bank Question bank
+                     ./?studio&page=ehr  EHR scenarios (&edit=<id>: the scenario editor)
    The sign-in page keeps the address of the studio page it leads to.
    The exam player, the editor, results and the paused page keep the address they were opened from but
    get their own history entry, so Back leaves them for the page underneath (the player saves the
@@ -20,7 +21,9 @@ const ROUTED_VIEWS = {
   progress: 'page=progress',
   student: 'page=practise',
   overview: 'studio',
-  dashboard: 'studio&page=bank'
+  dashboard: 'studio&page=bank',
+  ehr: 'studio&page=ehr',
+  ehredit: 'studio&page=ehr'
 };
 const OVERLAY_VIEWS = ['player', 'editor', 'results', 'paused', 'signin', 'link'];
 
@@ -32,6 +35,7 @@ let routerInitialDone = false;
 function urlForView(view) {
   if (view === 'signin') view = (typeof signinReturnView !== 'undefined' && ROUTED_VIEWS[signinReturnView] !== undefined) ? signinReturnView : 'overview';
   const q = ROUTED_VIEWS[view];
+  if (view === 'ehredit' && typeof ehrStudio !== 'undefined' && ehrStudio.editId) return `${window.location.pathname}?${q}&edit=${encodeURIComponent(ehrStudio.editId)}`;
   return window.location.pathname + (q ? `?${q}` : '');
 }
 
@@ -43,7 +47,13 @@ function isStudioAddress(params) {
 function viewFromUrl(search) {
   const params = new URLSearchParams(search === undefined ? window.location.search : search);
   const page = params.get('page');
-  if (isStudioAddress(params)) return page === 'bank' ? 'dashboard' : 'overview';
+  if (isStudioAddress(params)) {
+    if (page === 'ehr') {
+      if (params.get('edit') && typeof ehrStudio !== 'undefined') { ehrStudio.editId = params.get('edit'); return 'ehredit'; }
+      return 'ehr';
+    }
+    return page === 'bank' ? 'dashboard' : 'overview';
+  }
   if (page === 'progress') return 'progress';
   if (page === 'practise' || page === 'practice') return 'student';
   return 'home';
@@ -140,6 +150,7 @@ function onRouterPopState(e) {
   }
 
   let target = state.view;
+  if (target === 'ehredit') viewFromUrl(); // picks up the scenario id from the address
   // Entries of a session or editor that has since closed (Forward, or Back past them): show the page
   // they were opened from instead.
   if (target === 'player' || target === 'editor' || target === 'link' || target === 'signin') {

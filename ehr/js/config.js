@@ -10,10 +10,13 @@ let isAdminLoggedIn = false;
 const EHR_APP_NAME = 'Clinical Judgment Lab';
 const EHR_SITE_URL = 'https://thadaniavinash.github.io/NCLEX_Claude/ehr/';
 
-// Scenarios published with the site (ehr/scenarios/<id>.json). The studio will manage these later.
-const EHR_SCENARIOS = [
-  { id: 'pneumonia-day-shift', file: 'scenarios/pneumonia-day-shift.json' }
-];
+// Scenarios come from two places (see loadScenario in main.js):
+//  - written in the authoring studio: table ehr_scenarios (supabase/004_ehr_scenarios.sql), one row each;
+//  - files published with the site: ehr/scenarios/<id>.json, listed in ehr/scenarios/index.json.
+// A studio scenario with the same id as a file replaces the file.
+const BUILT_IN_INDEX = 'scenarios/index.json';
+// The studio's "Preview" puts the scenario being edited here (same site), so unsaved changes can be tried.
+const STUDIO_PREVIEW_KEY = 'cjl_ehr_studio_preview';
 
 // Students' progress in this browser: { "<attempt key>": { tp, startedAt, updatedAt } }.
 const EHR_STORAGE_KEY = 'cjl_ehr_v1';

@@ -211,6 +211,35 @@ async function download() {
   console.log(`Saved ${merged.cases.length} case studies and ${merged.standalone.length} stand-alone questions to cases-data.js ` +
               `(${changed} added or edited in the database, ${removed} removed).`);
   writeItemFiles(merged);
+  await writeEhrScenarioFiles();
+}
+
+// Simulated EHR scenarios written in the studio (table ehr_scenarios, supabase/004_ehr_scenarios.sql):
+// one file each in backup/ehr/<id>.json; a scenario no longer in the database moves to backup/deleted/ehr/.
+// Skipped quietly while the table does not exist yet.
+async function writeEhrScenarioFiles() {
+  const res = await fetch(`${NEW_URL}/rest/v1/ehr_scenarios?select=id,data,published,updated_at&order=id`, { headers: headers(NEW_KEY) });
+  if (!res.ok) { console.log(`EHR scenarios: not backed up (${res.status}; has supabase/004_ehr_scenarios.sql been run?).`); return; }
+  const rows = await res.json();
+  const dir = path.join(REPO_DIR, 'backup', 'ehr');
+  fs.mkdirSync(dir, { recursive: true });
+  const keep = new Set();
+  let written = 0, moved = 0;
+  for (const row of rows) {
+    const name = `${String(row.id).replace(/[^A-Za-z0-9_-]/g, '_')}.json`;
+    keep.add(name);
+    const text = JSON.stringify({ id: row.id, published: row.published, updated_at: row.updated_at, data: row.data }, null, 2) + '\n';
+    const file = path.join(dir, name);
+    if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) { fs.writeFileSync(file, text, 'utf8'); written++; }
+  }
+  for (const name of fs.readdirSync(dir)) {
+    if (!name.endsWith('.json') || keep.has(name)) continue;
+    const target = path.join(DELETED_DIR, 'ehr');
+    fs.mkdirSync(target, { recursive: true });
+    fs.renameSync(path.join(dir, name), path.join(target, name));
+    moved++;
+  }
+  console.log(`EHR scenarios: ${rows.length} in the database, ${written} file(s) written in backup/ehr${moved ? `, ${moved} moved to backup/deleted/ehr` : ''}.`);
 }
 
 // One readable JSON file per item (backup/items/cases/<id>.json, backup/items/standalone/<id>.json), next

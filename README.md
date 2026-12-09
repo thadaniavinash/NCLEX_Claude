@@ -47,6 +47,9 @@ One-time setup (Supabase dashboard of this project):
 6. **SQL Editor** (for the simulated EHR's class-paced mode): run `supabase/003_ehr_class_sessions.sql`
    after step 3. It creates `ehr_class_sessions`, which holds only the chart time of each class
    session (no student data); anyone can read it, only admins can change it.
+7. **SQL Editor** (for EHR scenarios written in the studio): run `supabase/004_ehr_scenarios.sql` after
+   step 3. It creates `ehr_scenarios` (one row per scenario; anyone can read, only admins can change).
+   Until then the studio's "EHR scenarios" page can open, preview and download scenarios but not save them.
 
 Addresses: the practice site is `https://thadaniavinash.github.io/NCLEX_Claude/`; the studio is
 `https://thadaniavinash.github.io/NCLEX_Claude/studio/` (it opens `?studio`; the older `?author=1`

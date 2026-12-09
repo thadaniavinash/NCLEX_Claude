@@ -45,9 +45,10 @@ function tokenBlock(css) {
   keys.forEach(k => check(a[k] === b[k], `token ${k} matches style.css`, `${b[k]} vs ${a[k]}`));
 
   // Scenario files: structure and time order.
-  const config = fs.readFileSync(path.join(ROOT, 'ehr', 'js', 'config.js'), 'utf8');
-  const files = [...config.matchAll(/file:\s*'([^']+)'/g)].map(m => m[1]);
-  check(files.length > 0, 'config lists scenarios');
+  const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'ehr', 'scenarios', 'index.json'), 'utf8'));
+  const files = index.map(e => `scenarios/${e.file}`);
+  check(files.length > 0, 'ehr/scenarios/index.json lists scenarios');
+  index.forEach(e => check(JSON.parse(fs.readFileSync(path.join(ROOT, 'ehr', 'scenarios', e.file), 'utf8')).id === e.id, `index entry ${e.id} matches its file's id`));
   files.forEach(f => {
     const s = JSON.parse(fs.readFileSync(path.join(ROOT, 'ehr', f), 'utf8'));
     const label = `scenario ${s.id}`;
