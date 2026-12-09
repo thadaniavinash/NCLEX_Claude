@@ -7,6 +7,11 @@ async function initApp() {
     initPreviewFrame();
     return;
   }
+  // The simulated EHR's clinical judgment checkpoints (ehr/): player only, content arrives by message.
+  if (new URLSearchParams(window.location.search).get('embed') === 'checkpoint') {
+    initCheckpointFrame();
+    return;
+  }
 
   initTheme();
   initRouter();

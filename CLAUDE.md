@@ -303,7 +303,7 @@ work stays in the browser, with a submission file (Stage 6); both shift-clock mo
 Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 2026); 2 student charting (vital
 signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file; done, Dec 2026); 3 orders + MAR in action
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
-and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
+and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine (done, Dec 2026); 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
 7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
@@ -348,7 +348,22 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   readiness, methods, content, response, teach-back; `teaching`), `handoff` (`handoffs`; format from the scenario's
   `handoffFormat`: `ISBAR` (default; user decision, Dec 2026: best for novice students, same structure as the SBAR call)
   or `I-PASS`; each report stores its `format`, so older reports still display after a switch; the read-back /
-  synthesis by the receiver is required; Stage 7 authoring is to offer the switch so students meet both). Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
+  synthesis by the receiver is required; Stage 7 authoring is to offer the switch so students meet both).
+- Clinical judgment checkpoints (Stage 5, `ehr/js/checkpoints.js` + `js/embed-checkpoint.js` in the practice site; done
+  Dec 2026): scenario `checkpoints: [{id, tp, title, intro, questions: [{step 0–5, question}]}]` (questions in the bank's
+  format) and `checkpointMode` `practice` (default: Submit shows the score, answer markers and rationale; after
+  finishing, the answers stay open for review) or `exam` (exam conditions, no score shown, locked once finished). The
+  real player runs in `../index.html?embed=checkpoint` inside a panel docked beside the chart (`#ehr-checkpoint`, outside
+  `#app`; full screen under 1000 px with "Show the chart" / "Back to the checkpoint"), so students look things up in the
+  chart while answering. Messages: EHR → frame `{cjlCheckpoint, item, mode, review, saved}`; frame → EHR
+  `{cjlCheckpointReady}`, `{cjlCheckpointState, state, done}` after every click (answers survive closing),
+  `{cjlCheckpointClose}`; the frame replaces `loadResultsView` to report the finish instead of showing results, and
+  nothing is recorded in My progress. Stored in `work.checkpoints[id]` (`answers, submitted, scores, done, doneAt, tp`),
+  in the backup file. A checkpoint is a task of its time point, shown as a card on the Summary, and in self-paced mode
+  the chart cannot leave that time point until it is finished (`unmetRequirements`). Pneumonia scenario: cj1 0800
+  (select all, findings that need follow-up), cj2 1100 (drop-down cloze sepsis + first action), cj3 1130 (matrix,
+  next hour of care), cj4 1845 (matrix, evaluate outcomes). `tools/check-ehr.js` scores every checkpoint question
+  with its answer key in the real player. Form suggestions: `carePlanProblems`, `teachingTopics`. The pneumonia scenario (version 4)
   gained tp5 1845 "End of shift" (afternoon vital signs, repeat lactate, oxygen weaned, supper glucose, ceftriaxone
   due 1830, team entries, a teaching need at 1500, handoff).
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they

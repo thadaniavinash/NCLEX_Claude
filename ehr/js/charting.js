@@ -12,7 +12,7 @@
 
 const YOU = 'You (student nurse)';
 
-const work = { entries: [], drafts: {}, rev: 0 };
+const work = { entries: [], drafts: {}, checkpoints: {}, rev: 0 };
 
 /* ---------- Forms' building blocks (generic, not tied to one scenario) ---------- */
 const ASSESSMENT_SYSTEMS = [
@@ -96,6 +96,7 @@ function loadWork() {
   const saved = rec.work || {};
   work.entries = Array.isArray(saved.entries) ? saved.entries.map(cleanEntry).filter(Boolean) : [];
   work.drafts = saved.drafts && typeof saved.drafts === 'object' ? saved.drafts : {};
+  work.checkpoints = saved.checkpoints && typeof saved.checkpoints === 'object' ? saved.checkpoints : {};
   work.rev++;
 }
 
@@ -103,7 +104,7 @@ function saveWork() {
   work.rev++;
   const all = readProgress();
   const key = attemptKey();
-  all[key] = { ...(all[key] || {}), tp: clock.tp, version: clock.scenario.version || 1, updatedAt: new Date().toISOString(), work: { entries: work.entries, drafts: work.drafts } };
+  all[key] = { ...(all[key] || {}), tp: clock.tp, version: clock.scenario.version || 1, updatedAt: new Date().toISOString(), work: { entries: work.entries, drafts: work.drafts, checkpoints: work.checkpoints } };
   clock.savedAt = writeProgress(all) ? new Date() : null;
 }
 
@@ -231,9 +232,10 @@ function tasksAt(tpIndex) {
   (s.mar || []).forEach(r => (r.admin || []).forEach(a => {
     if (a.task === id && !a.optional && !out.some(t => t.type === `mar:${r.id}`)) out.push({ type: `mar:${r.id}`, label: `${r.name} ${/^\d/.test(r.dose) ? r.dose : `(${r.dose.toLowerCase()})`}: give or hold` });
   }));
+  checkpointsAt(tpIndex).forEach(cp => out.push({ type: `checkpoint:${cp.id}`, label: `Checkpoint: ${cp.title}` }));
   const acks = ackTargetsAt(tpIndex);
   if (acks.length) out.push({ type: 'ack', label: `Acknowledge new orders (${acks.length})` });
-  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
+  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'checkpoint', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
   return out.sort((a, b) => rank(a) - rank(b));
 }
 
@@ -244,6 +246,7 @@ function taskDone(task, tpIndex) {
   const from = previousMinutes(s, tpIndex);
   const to = nowMinutes(s, tpIndex);
   if (task.type === 'ack') return ackTargetsAt(tpIndex).every(t => isAcknowledged(t.key));
+  if (task.type.startsWith('checkpoint:')) return checkpointDone(task.type.slice(11));
   const [type, row] = task.type.split(':');
   return work.entries.some(e => !e.error && e.type === type && (!row || e.data.row === row) && (e.tp === tpIndex || (minutesOf(e) > from && minutesOf(e) <= to)));
 }
@@ -484,6 +487,7 @@ function wireForm(type, form, editId) {
 function openChartForm(type, editId) {
   if (type.startsWith('mar:')) { openMarDialog(type.slice(4), editId); return; }
   if (type === 'ack') { window.location.hash = '#/orders'; return; }
+  if (type.startsWith('checkpoint:')) { openCheckpoint(type.slice(11)); return; }
   let preset = null;
   if (type.includes(':')) [type, preset] = [type.slice(0, type.indexOf(':')), type.slice(type.indexOf(':') + 1)];
   const def = CHART_TYPES[type];
@@ -549,7 +553,7 @@ function backupPayload() {
     app: 'clinical-judgment-lab-ehr', kind: 'backup', format: 1,
     scenarioId: clock.scenario.id, scenarioVersion: clock.scenario.version || 1, scenarioTitle: clock.scenario.title,
     mode: clock.mode, classCode: clock.classCode, tp: clock.tp,
-    savedAt: new Date().toISOString(), entries: work.entries
+    savedAt: new Date().toISOString(), entries: work.entries, checkpoints: work.checkpoints
   };
 }
 
@@ -576,6 +580,7 @@ async function restoreBackup(file) {
       <p>The backup from ${escapeHTML(new Date(data.savedAt).toLocaleString())} has ${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}. It replaces the ${work.entries.length} ${work.entries.length === 1 ? 'entry' : 'entries'} now in this browser.</p></div>
     <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Restore</button></div>`, () => {
     work.entries = entries;
+    work.checkpoints = data.checkpoints && typeof data.checkpoints === 'object' ? data.checkpoints : {};
     if (clock.mode === 'self' && Number.isInteger(data.tp) && data.tp > clock.tp) clock.tp = Math.min(data.tp, clock.scenario.timePoints.length - 1);
     saveWork();
     toast(`Backup restored: ${entries.length} ${entries.length === 1 ? 'entry' : 'entries'}.`);
@@ -586,5 +591,6 @@ async function restoreBackup(file) {
 function clearWork() {
   work.entries = [];
   work.drafts = {};
+  work.checkpoints = {};
   saveWork();
 }

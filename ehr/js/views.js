@@ -224,8 +224,8 @@ function tasksCard() {
   const done = tasks.filter(t => taskDone(t, clock.tp)).length;
   return `<section class="card"><div class="card-head"><h2>Chart at ${escapeHTML(tp.time)}</h2><span class="ehr-subtle">${done} of ${tasks.length} done</span></div>
     <ul class="task-list">${tasks.map(t => taskDone(t, clock.tp)
-      ? `<li class="is-done"><span class="task-check" aria-hidden="true">✓</span><span>${escapeHTML(t.label)}</span><span class="ehr-subtle">Charted</span></li>`
-      : `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(t.label)}</span>${chartButton(t.type, 'Chart')}</li>`).join('')}</ul>
+      ? `<li class="is-done"><span class="task-check" aria-hidden="true">✓</span><span>${escapeHTML(t.label)}</span><span class="ehr-subtle">${t.type.startsWith('checkpoint:') ? 'Finished' : 'Charted'}</span></li>`
+      : `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(t.label)}</span>${chartButton(t.type, t.type.startsWith('checkpoint:') ? (checkpointRecord(t.type.slice(11)) ? 'Continue' : 'Start') : 'Chart')}</li>`).join('')}</ul>
     <p class="ehr-subtle">Use what you find at the bedside. Your entries appear in the chart signed “You”.</p></section>`;
 }
 
@@ -289,6 +289,7 @@ const PAGE_RENDERERS = {
     return `${pageHead('Summary', `Chart time ${escapeHTML(tpLabel(tp))}`)}
       <section class="bedside"><span class="bedside-time">${escapeHTML(tp.time)} · ${escapeHTML(tp.title)}</span><p>${escapeHTML(tp.brief)}</p>
         ${shown(s.bedside, now).some(b => minutesOf(b) > previousMinutes(s, clock.tp)) ? '<a href="#/bedside">See what you find at the bedside</a>' : ''}</section>
+      ${checkpointCards()}
       ${tasksCard()}
       <section class="card"><div class="card-head"><h2>New in the chart since ${clock.tp ? escapeHTML(s.timePoints[clock.tp - 1].time) : 'the start of the shift'}</h2><span class="ehr-subtle">${items.length} ${items.length === 1 ? 'entry' : 'entries'}</span></div>
         ${items.length ? `<ul class="new-list">${items.map(n => `<li><a href="#/${n.section === 'summary' ? 'summary' : n.section}">${escapeHTML(n.text)}</a> <span class="ehr-subtle">${when(n.when)}</span></li>`).join('')}</ul>` : emptyNote('Nothing new.')}</section>
@@ -498,7 +499,7 @@ function onMainClick(e) {
   if (action.dataset.action === 'backup') downloadBackup();
   if (action.dataset.action === 'start-over') {
     openDialog(`<div class="dialog-body"><h2 id="ehr-dialog-title">Start over?</h2><p>The chart goes back to ${escapeHTML(clock.scenario.timePoints[0].time)}${work.entries.length ? ` and your charting (${work.entries.length} ${work.entries.length === 1 ? 'entry' : 'entries'}) is erased from this browser. Download a backup first if you may want it` : ''}.</p></div>
-      <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Start over</button></div>`, () => { clearWork(); startOver(); });
+      <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Start over</button></div>`, () => { if (checkpointUI.id) closeCheckpoint(); clearWork(); startOver(); });
   }
 }
 

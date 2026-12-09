@@ -5742,6 +5742,12 @@ body.preview-frame #player-quit-btn {
   visibility: hidden;
 }
 
+/* The player inside the simulated EHR's checkpoint panel (js/embed-checkpoint.js): a question with no
+   chart tabs fills the panel's height at every width. */
+body.embed-frame .player-center-split.full-width {
+  grid-template-rows: minmax(0, 1fr) !important;
+}
+
 html:not([data-theme="dark"]) #editor-view .editor-preview-panel { background: #f8fafc; border-left-color: #cbd5e1; }
 html:not([data-theme="dark"]) #editor-view .preview-panel-header,
 html:not([data-theme="dark"]) #editor-view .preview-checks { border-color: #cbd5e1; color: #1e293b; }

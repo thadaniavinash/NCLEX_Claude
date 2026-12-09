@@ -97,7 +97,9 @@ const REQUIREMENT_LABELS = { sbar: 'Call the provider (SBAR)' };
 
 function unmetRequirements(tpIndex) {
   const tp = clock.scenario.timePoints[tpIndex];
-  return (tp && tp.requires || []).filter(r => !work.entries.some(e => e.type === r && !e.error)).map(r => ({ type: r, label: REQUIREMENT_LABELS[r] || r }));
+  // A time point's checkpoints are finished before the chart leaves it.
+  const checkpoints = checkpointsAt(tpIndex - 1).filter(cp => !checkpointDone(cp.id)).map(cp => ({ type: `checkpoint:${cp.id}`, label: `Finish the checkpoint (${cp.title})` }));
+  return [...checkpoints, ...(tp && tp.requires || []).filter(r => !work.entries.some(e => e.type === r && !e.error)).map(r => ({ type: r, label: REQUIREMENT_LABELS[r] || r }))];
 }
 
 /* ---------- MAR: give or hold ---------- */

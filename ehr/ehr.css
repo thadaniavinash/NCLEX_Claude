@@ -501,3 +501,34 @@ fieldset.system legend { font-weight: 700; font-size: 14px; padding: 0 4px; colo
   .form-grid-wide, .iv-grid, .cp-fields { grid-template-columns: 1fr; }
   .cp-fields dt { margin-top: 6px; }
 }
+
+/* Clinical judgment checkpoints (Stage 5): the question player in a panel beside the chart */
+:root { --cp-width: min(880px, 54vw); }
+.cp-panel { position: fixed; top: 0; right: 0; bottom: 0; width: var(--cp-width); z-index: 40; display: flex; flex-direction: column;
+  background: var(--surface); border-left: 1px solid var(--border-strong); box-shadow: -8px 0 24px rgba(0, 0, 0, 0.12); }
+.cp-panel[hidden], body.cp-minimized .cp-panel { display: none; }
+body.cp-open:not(.cp-minimized) #app { margin-right: var(--cp-width); }
+.cp-panel-head { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--border); background: var(--surface-muted); }
+.cp-panel-head h2 { margin: 2px 0 2px; font-size: 18px; }
+.cp-panel-kicker { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--brand-text); }
+.cp-panel-intro { margin: 0; font-size: 14px; color: var(--text-secondary); }
+.cp-panel-actions { display: flex; gap: 6px; flex: none; }
+.cp-panel-body { flex: 1; min-height: 0; position: relative; }
+.cp-panel-body iframe { border: 0; width: 100%; height: 100%; display: block; background: #fff; }
+.cp-locked iframe { display: none; }
+.cp-locked::before { content: 'Your answers are submitted. Your instructor reviews them.'; display: block; padding: 24px; color: var(--text-secondary); }
+.cp-pill { position: fixed; right: 18px; bottom: 18px; z-index: 41; border: 0; border-radius: 999px; padding: 12px 20px; font: inherit; font-weight: 600;
+  background: var(--brand); color: var(--text-on-brand); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); cursor: pointer; }
+.cp-pill[hidden] { display: none; }
+.cp-card-open { border-color: var(--brand); box-shadow: inset 4px 0 0 var(--brand); }
+@media (max-width: 640px) {
+  .cp-panel-head { padding: 8px 12px; align-items: center; }
+  .cp-panel-intro { display: none; }
+  .cp-panel-head h2 { font-size: 16px; }
+  .cp-panel-kicker { font-size: 11px; }
+}
+@media (max-width: 1000px) {
+  :root { --cp-width: 100vw; }
+  body.cp-open:not(.cp-minimized) #app { margin-right: 0; }
+}
+

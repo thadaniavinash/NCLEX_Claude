@@ -5,7 +5,7 @@
  "course": "NURS 1021",
  "topic": "Respiratory infection and sepsis",
  "draft": true,
- "authorReview": "New scenario (stages 1–4). Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
+ "authorReview": "New scenario (stages 1–5). Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and calling the provider is also defensible, to be decided for Stage 6 scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
  "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
  "handoffFormat": "ISBAR",
  "shift": {
@@ -2306,6 +2306,281 @@
    "recommendation": "Azithromycin 500 mg IV due at 1900.\nVital signs every 4 hours: next at 2030.\nGlucose at bedtime; insulin glargine 18 units and atorvastatin at 2100.\nFollow up the blood culture identification and susceptibility.\nIncentive spirometer every hour while awake.\nCall the provider for SBP below 90 mm Hg, MAP below 65 mm Hg, urine output below 46 mL/h for 2 hours, or SpO₂ below 92% on 6 L/min; watch for new confusion, and for crackles or worse SpO₂ with the IV fluids.",
    "synthesis": true,
    "task": "tp5"
+  }
+ ],
+ "checkpointMode": "practice",
+ "checkpoints": [
+  {
+   "id": "cj1",
+   "tp": "tp1",
+   "title": "Start of shift",
+   "intro": "You have the shift report and your first assessment. Use the chart and the bedside findings to answer.",
+   "questions": [
+    {
+     "step": 0,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The nurse reviews the chart and assesses the client at 0800. Which findings require follow-up? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "Oriented to person, place and time",
+        "correct": false
+       },
+       {
+        "text": "Tympanic temperature 38.4° C",
+        "correct": true
+       },
+       {
+        "text": "Respiratory rate 24 breaths/min, slightly laboured",
+        "correct": true
+       },
+       {
+        "text": "Platelet count 231 × 10⁹/L",
+        "correct": false
+       },
+       {
+        "text": "Urine 120 mL, dark amber, at 0730",
+        "correct": true
+       },
+       {
+        "text": "SpO₂ 92% on 2 L/min by nasal cannula",
+        "correct": true
+       },
+       {
+        "text": "Capillary refill under 3 seconds",
+        "correct": false
+       },
+       {
+        "text": "Creatinine 112 µmol/L (98 µmol/L on admission)",
+        "correct": true
+       },
+       {
+        "text": "Potassium 4.4 mmol/L",
+        "correct": false
+       },
+       {
+        "text": "Heart rate 106 beats/min",
+        "correct": true
+       }
+      ],
+      "explanation": "<b>Findings that require follow-up:</b> the temperature (38.4° C), heart rate (106 beats/min) and respiratory rate (24 breaths/min, slightly laboured) are all above normal and higher than overnight. An SpO₂ of 92% on 2 L/min is at the bottom of the ordered range (92–96%), so there is no reserve if the client gets worse. The small amount of dark amber urine and the creatinine rising from 98 to 112 µmol/L point to dehydration and reduced kidney perfusion, which matter in a client with an infection and poor intake.<br><br><b>Findings that are expected or normal:</b> the client is oriented, capillary refill is under 3 seconds, and the platelet count and potassium are within the reference ranges. They are useful baselines for later comparison.<br><br>Together, these findings are the early pattern of a systemic response to the infection: the nurse watches the blood pressure, urine output and mental status closely."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj2",
+   "tp": "tp2",
+   "title": "A change in the client",
+   "intro": "The client’s condition has changed. Analyze the findings before you call the provider.",
+   "questions": [
+    {
+     "step": 2,
+     "question": {
+      "type": "dropdown_cloze",
+      "preamble": "",
+      "stem": "Complete the following sentence by choosing from the lists of options.",
+      "cloze": {
+       "text": "The client is most likely developing [[drop0]], as shown by [[drop1]] and [[drop2]].",
+       "dropdowns": [
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "fluid volume overload",
+           "correct": false
+          },
+          {
+           "text": "pulmonary embolism",
+           "correct": false
+          },
+          {
+           "text": "sepsis",
+           "correct": true
+          },
+          {
+           "text": "hypoglycemia",
+           "correct": false
+          }
+         ]
+        },
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "chest pain 4/10 on deep breathing",
+           "correct": false
+          },
+          {
+           "text": "BP 94/58 mm Hg with P 118 beats/min",
+           "correct": true
+          },
+          {
+           "text": "crackles in the right lower lobe",
+           "correct": false
+          }
+         ]
+        },
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "no peripheral edema",
+           "correct": false
+          },
+          {
+           "text": "a glucose of 11.8 mmol/L at 0730",
+           "correct": false
+          },
+          {
+           "text": "a temperature of 38.9° C with falling urine output",
+           "correct": true
+          }
+         ]
+        }
+       ]
+      },
+      "explanation": "In a client with pneumonia, a new low blood pressure (94/58 mm Hg, MAP 70) with a rising heart rate (118 beats/min), a rising temperature (38.9° C), a faster respiratory rate and falling urine output (80 mL of dark amber urine at 1045) point to <b>sepsis</b>: the infection is causing a systemic response with poor perfusion.<br><br><b>Fluid volume overload</b> is unlikely: the blood pressure is low, the crackles are unchanged and only in the right lower lobe, and there is no edema. <b>Pulmonary embolism</b> can cause tachycardia and low SpO₂, but the client is on enoxaparin, and the fever, the known consolidation and the falling urine output are better explained by the infection. <b>Hypoglycemia</b> does not fit: the glucose has been high (11.8 mmol/L).<br><br>The chest pain on deep breathing and the crackles are part of the pneumonia and were present this morning; they do not show the new change."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "multiple_choice",
+      "preamble": "",
+      "stem": "Which action should the nurse take first?",
+      "options": [
+       {
+        "text": "Call the provider to report the change in the client.",
+        "correct": false
+       },
+       {
+        "text": "Encourage the client to drink 500 mL of fluid.",
+        "correct": false
+       },
+       {
+        "text": "Increase the oxygen by nasal cannula to keep the SpO₂ at 92% or higher, as ordered.",
+        "correct": true
+       },
+       {
+        "text": "Obtain a second set of blood cultures.",
+        "correct": false
+       }
+      ],
+      "explanation": "The SpO₂ is 89% on 2 L/min with accessory muscle use. Breathing comes first, and an existing order allows oxygen up to 4 L/min to keep the SpO₂ at 92–96%, so the nurse increases the oxygen right away (and raises the head of the bed). The nurse then calls the provider with an SBAR report: the new low blood pressure needs the provider’s orders, but calling does not correct the hypoxemia in the meantime.<br><br>Pushing 500 mL of oral fluid on a client who is short of breath is not safe or effective treatment for low blood pressure. Blood cultures were drawn before the first antibiotic dose; more are not ordered and would not come before oxygenation."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj3",
+   "tp": "tp3",
+   "title": "After the call to the provider",
+   "intro": "The fluid bolus is running. Plan the next hour of care.",
+   "questions": [
+    {
+     "step": 3,
+     "question": {
+      "type": "matrix_mc",
+      "preamble": "",
+      "stem": "For each nursing action, specify whether it is indicated or not indicated for the client at this time.",
+      "matrix": {
+       "firstColumnHeader": "Nursing action",
+       "columns": [
+        "Indicated",
+        "Not indicated"
+       ],
+       "rows": [
+        {
+         "text": "Listen to the lungs during the bolus and when it ends",
+         "correctIndex": 0
+        },
+        {
+         "text": "Lay the client flat in bed to raise the blood pressure",
+         "correctIndex": 1
+        },
+        {
+         "text": "Measure the urine output every hour",
+         "correctIndex": 0
+        },
+        {
+         "text": "Give the lisinopril as soon as the systolic pressure is above 100 mm Hg",
+         "correctIndex": 1
+        },
+        {
+         "text": "Check the blood pressure, pulse and SpO₂ during the bolus and when it ends",
+         "correctIndex": 0
+        },
+        {
+         "text": "Restrict oral fluids while the bolus runs",
+         "correctIndex": 1
+        },
+        {
+         "text": "Assess for new confusion or restlessness",
+         "correctIndex": 0
+        }
+       ]
+      },
+      "explanation": "<b>Indicated:</b> the nurse watches for the response to the fluid bolus and for fluid overload. Blood pressure, pulse and SpO₂ during and after the bolus show whether perfusion improves; listening to the lungs detects new crackles (fluid overload), a risk in a 68-year-old receiving 1000 mL in an hour. Hourly urine output shows kidney perfusion (the provider asked to be called for less than 46 mL/h for 2 hours). New confusion or restlessness is an early sign of poor brain perfusion or worse hypoxemia.<br><br><b>Not indicated:</b> lying flat makes breathing harder for a client with pneumonia and low SpO₂; the head of the bed stays raised. Lisinopril is on hold until the provider reassesses the client, whatever the blood pressure. Oral fluids are not restricted: the client is dehydrated, and the provider has not ordered a restriction."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj4",
+   "tp": "tp5",
+   "title": "End of shift",
+   "intro": "Compare the client now with earlier today, before you give the handoff report.",
+   "questions": [
+    {
+     "step": 5,
+     "question": {
+      "type": "matrix_mc",
+      "preamble": "",
+      "stem": "The nurse compares the client’s findings at the end of the shift with the findings earlier today. For each finding, specify whether it shows that the client’s condition has improved, not changed or worsened.",
+      "matrix": {
+       "firstColumnHeader": "Finding at the end of the shift",
+       "columns": [
+        "Improved",
+        "No change",
+        "Worsened"
+       ],
+       "rows": [
+        {
+         "text": "BP 120/72 mm Hg (94/58 mm Hg at 1100)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Cough with thick, rust-coloured sputum",
+         "correctIndex": 1
+        },
+        {
+         "text": "SpO₂ 95% on 3 L/min (89% on 2 L/min at 1100)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Lactate 2.2 mmol/L (3.4 mmol/L at 1130)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Alert and oriented to person, place and time",
+         "correctIndex": 1
+        },
+        {
+         "text": "Urine 220 mL, yellow, at 1800 (80 mL, dark amber, at 1045)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Tympanic temperature 37.8° C (38.9° C at 1100)",
+         "correctIndex": 0
+        }
+       ]
+      },
+      "explanation": "<b>Improved:</b> the blood pressure, the falling lactate and the larger amount of lighter urine show that perfusion has improved with the fluids. The SpO₂ is higher on less oxygen than at its lowest (4 L/min after 1100, now 3 L/min), and the fever is settling with antibiotics and acetaminophen.<br><br><b>No change:</b> the productive cough with rust-coloured sputum is expected to last for days with pneumococcal pneumonia; it has not changed during the shift. The client has stayed alert and oriented all day, which is reassuring: there was no confusion to improve.<br><br>None of the findings has worsened. The client is improving but is still on oxygen and IV antibiotics, with a positive blood culture pending identification, so the evening nurse keeps watching closely."
+     }
+    }
+   ]
   }
  ]
 }

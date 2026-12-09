@@ -114,7 +114,8 @@ async function go(page, section) {
 async function advanceSelf(page) {
   // A time point that waits for the SBAR call: make the call in the chart first.
   await page.evaluate(() => {
-    if (unmetRequirements(clock.tp + 1).length) saveEntry('sbar', { to: 'Provider', situation: 'Test call.', background: '', assessment: '', recommendation: '' }, { day: clock.scenario.timePoints[clock.tp].day, time: clock.scenario.timePoints[clock.tp].time });
+    checkpointsAt(clock.tp).forEach(cp => { work.checkpoints[cp.id] = { answers: {}, submitted: {}, scores: {}, done: true }; });
+    if (unmetRequirements(clock.tp + 1).some(r => r.type === 'sbar')) saveEntry('sbar', { to: 'Provider', situation: 'Test call.', background: '', assessment: '', recommendation: '' }, { day: clock.scenario.timePoints[clock.tp].day, time: clock.scenario.timePoints[clock.tp].time });
   });
   await page.click('#ehr-clock button:has-text("Go to")');
   await page.click('#ehr-dialog button[value="ok"]');
@@ -240,7 +241,7 @@ async function advanceSelf(page) {
     const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
     const pick = async (name, value) => page.check(`#ehr-dialog input[name="${name}"][value="${value}"]`, { force: true });
     check((await page.evaluate(() => chartScenario().vitals.some(v => v.task))) === false, 'answer-key entries are hidden from the chart');
-    check((await page.evaluate(() => tasksAt(0).length)) === 10, 'time point 1 lists 10 tasks', String(await page.evaluate(() => tasksAt(0).map(t => t.type))));
+    check((await page.evaluate(() => tasksAt(0).length)) === 11, 'time point 1 lists 11 tasks', String(await page.evaluate(() => tasksAt(0).map(t => t.type))));
     // Vital signs: validation, then a good entry.
     await openForm('vitals');
     await fill({ t: '38.4', p: '106', rr: '24', sbp: '70', dbp: '118', spo2: '92', pain: '3' });
@@ -282,7 +283,7 @@ async function advanceSelf(page) {
     await pick('format', 'DAR');
     await fill({ focus: 'Breathing', data: 'The client reports feeling worn out.', action: 'Encouraged fluids.', response: 'The client drank 240 mL.' });
     check(await saveForm(), 'focus (DAR) note saves');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && !t.type.startsWith('checkpoint:') && t.type !== 'careplan').length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
     await go(page, 'tracking');
     check(/120/.test(await text(page, '#ehr-main tfoot')), 'student’s urine output counts in the totals');
     await go(page, 'nursing');
@@ -301,8 +302,9 @@ async function advanceSelf(page) {
     await page.click('#ehr-dialog button[value="error"]');
     await page.waitForTimeout(80);
     check(!/You/.test(await text(page, '#ehr-main tbody')), 'an entry marked in error leaves the flowsheet');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').map(t => t.type).join())) === 'vitals', 'its task opens again');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && !t.type.startsWith('checkpoint:') && t.type !== 'careplan').map(t => t.type).join())) === 'vitals', 'its task opens again');
     // Advancing with open tasks warns; a late entry is marked late.
+    await page.evaluate(() => { work.checkpoints.cj1 = { answers: {}, submitted: {}, scores: {}, done: true }; saveWork(); });
     await page.click('#ehr-clock button:has-text("Go to")');
     check(/Not charted yet for 0800: Vital signs/.test(await text(page, '#ehr-dialog')), 'moving on lists what is not charted');
     await page.click('#ehr-dialog button[value="ok"]');
@@ -312,7 +314,7 @@ async function advanceSelf(page) {
     await fill({ t: '38.4', p: '106', time: '0800' });
     check(await saveForm(), 'a late entry saves');
     check(await page.evaluate(() => work.entries.some(e => e.type === 'vitals' && !e.error && e.late)), 'it is marked as a late entry');
-    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && t.type !== 'careplan').length)) === 0, 'a late entry completes the earlier task');
+    check((await page.evaluate(() => openTasks(0).filter(t => !t.type.startsWith('mar:') && !t.type.startsWith('checkpoint:') && t.type !== 'careplan').length)) === 0, 'a late entry completes the earlier task');
     // Backup: download, start over, restore.
     await go(page, 'assignment');
     const [download] = await Promise.all([page.waitForEvent('download'), page.click('[data-action="backup"]')]);
@@ -373,10 +375,12 @@ async function advanceSelf(page) {
       await page.selectOption('#ehr-dialog [name="reason"]', 'Mild pain');
       check(!(await ok()) && /Too soon/.test(await alertText()), 'a second PRN dose too soon raises an alert');
       await page.click('#ehr-dialog button[value="cancel"]');
-      // 1100: the 1130 time point opens only after the SBAR call.
+      // 1100: the 1130 time point opens only after the SBAR call (and the 1100 checkpoint).
+      await page.evaluate(() => { work.checkpoints.cj1 = { answers: {}, submitted: {}, scores: {}, done: true }; saveWork(); });
       await page.click('#ehr-clock button:has-text("Go to")');
       await page.click('#ehr-dialog button[value="ok"]');
       await page.waitForTimeout(100);
+      await page.evaluate(() => { work.checkpoints.cj2 = { answers: {}, submitted: {}, scores: {}, done: true }; saveWork(); });
       await page.click('#ehr-clock button:has-text("Go to")');
       check(/Before 1130/.test(await text(page, '#ehr-dialog')), '1130 waits for the SBAR call');
       await page.click('#ehr-dialog button[value="ok"]');
@@ -412,7 +416,7 @@ async function advanceSelf(page) {
       check(!(await ok()) && /scale gives 6 units/.test(await alertText()), 'a dose that does not match the scale raises an alert');
       await fill({ units: '6' });
       check(await ok(), 'correction insulin given');
-      check((await page.evaluate(() => openTasks(2).length)) === 0, 'all 1130 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(2))));
+      check((await page.evaluate(() => openTasks(2).filter(t => !t.type.startsWith('checkpoint:')).length)) === 0, 'all 1130 charting tasks are done', JSON.stringify(await page.evaluate(() => openTasks(2))));
       // Lisinopril is on hold now: no dose to give.
       check(/On hold/.test(await text(page, '#ehr-main')), 'the MAR shows lisinopril on hold');
       check(page.errors.length === 0, 'Stage 3 run has no errors', page.errors.join(' | '));
@@ -504,6 +508,80 @@ async function advanceSelf(page) {
       // Backup round trip keeps the new entries.
       check((await page.evaluate(() => backupPayload().entries.map(e => e.type).filter(t => ['careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].includes(t)).length)) === 5, 'the backup holds the new entries');
       check(page.errors.length === 0, 'Stage 4 run has no errors', page.errors.join(' | '));
+    }
+    await page.context().close();
+
+    /* Clinical judgment checkpoints (Stage 5) */
+    page = await newPage(browser);
+    await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift#/summary`);
+    await page.waitForSelector('#ehr-clock');
+    {
+      const frame = () => page.frames().find(f => f.url().includes('embed=checkpoint'));
+      check(/Clinical judgment checkpoint: Start of shift/.test(await text(page, '#ehr-main')), 'the Summary shows the checkpoint');
+      check((await page.evaluate(() => tasksAt(0).map(t => t.type))).includes('checkpoint:cj1'), 'the checkpoint is a task');
+      await page.click('#ehr-main [data-chart="checkpoint:cj1"]');
+      await page.waitForFunction(() => { const f = document.querySelector('#ehr-checkpoint iframe'); return f && f.contentDocument && f.contentDocument.querySelectorAll('.question-card input[type=checkbox]').length > 0; });
+      const fr = frame();
+      check(/require follow-up/.test(await fr.textContent('#player-question-stem')), 'the player in the panel shows the question');
+      const correct = await page.evaluate(() => checkpointById('cj1').questions[0].question.options.map(o => o.correct));
+      const boxes = await fr.$$('.question-card input[type=checkbox]');
+      for (let i = 0; i < boxes.length; i++) if (correct[i]) await boxes[i].click();
+      await page.waitForTimeout(200);
+      check((await page.evaluate(() => Object.keys(work.checkpoints.cj1.answers[0] || {}).length)) === correct.filter(Boolean).length, 'answers are saved in the EHR as they are chosen');
+      // Closing and reopening keeps the answers.
+      await page.click('#ehr-checkpoint [data-cp="close"]');
+      await page.click('#ehr-main [data-chart="checkpoint:cj1"]');
+      await page.waitForTimeout(400);
+      check((await frame().$$eval('.question-card input[type=checkbox]:checked', els => els.length)) === correct.filter(Boolean).length, 'reopening the checkpoint restores the answers');
+      await frame().click('#player-submit-btn');
+      await page.waitForTimeout(200);
+      check(/rationale|Rationale|follow-up/.test(await frame().textContent('#player-feedback-card')), 'practice mode shows the rationale after Submit');
+      await frame().click('#player-next-btn');
+      await page.waitForTimeout(500);
+      check(await page.evaluate(() => checkpointDone('cj1')), 'finishing marks the checkpoint done');
+      const sc = await page.evaluate(() => checkpointScore('cj1'));
+      check(sc.max > 0 && sc.score === sc.max, 'the answer key scores full marks', JSON.stringify(sc));
+      check(/Finished · 6 of 6 points/.test(await text(page, '#ehr-main')), 'the Summary shows the score');
+      check(await page.evaluate(() => taskDone({ type: 'checkpoint:cj1' }, 0)), 'the checkpoint task is done');
+      check(!(await page.$('#ehr-checkpoint[hidden]')) && /Your answers, with the rationales/.test(await text(page, '#ehr-checkpoint')), 'practice mode shows the answers for review');
+      await page.click('#ehr-checkpoint [data-cp="close"]');
+      // Every checkpoint question scores full marks with its answer key (scored by the real player).
+      await page.evaluate(() => setTimePoint(1));
+      await page.waitForTimeout(150);
+      const tpWith = { cj2: 1, cj3: 2, cj4: 4 };
+      for (const [id, tp] of Object.entries(tpWith)) {
+        await page.evaluate(([id, tp]) => { if (clock.tp !== tp) setTimePoint(tp); openCheckpoint(id); }, [id, tp]);
+        await page.waitForFunction(id => { const f = document.querySelector('#ehr-checkpoint iframe'); try { const cid = f && f.contentWindow && f.contentWindow.eval('currentCase && currentCase.id'); return !!cid && cid.endsWith(id); } catch (e) { return false; } }, id);
+        if (id === 'cj2') {
+          // 1100: the chart cannot move on before the checkpoint is finished.
+          check((await page.evaluate(() => unmetRequirements(2).map(r => r.type))).includes('checkpoint:cj2'), '1130 waits for the 1100 checkpoint');
+        }
+        const n = await frame().evaluate(() => {
+          currentCase.screens.forEach((s, i) => { playerAnswers[i] = previewAnswerKey(s.question); playerStepIndex = i; handlePlayerSubmit(); });
+          loadResultsView();
+          return currentCase.screens.length;
+        });
+        await page.waitForTimeout(300);
+        const r = await page.evaluate(id => ({ done: checkpointDone(id), sc: checkpointScore(id) }), id);
+        check(r.done && r.sc.score === r.sc.max && r.sc.max > 0, `${id}: ${n} question(s) score full marks with the answer key`, JSON.stringify(r));
+        await page.click('#ehr-checkpoint [data-cp="close"]');
+        if (id === 'cj2') {
+          await page.evaluate(() => saveEntry('sbar', { to: 'Provider', situation: 'x', background: 'x', assessment: 'x', recommendation: 'x' }, { day: 2, time: '1100' }));
+          check((await page.evaluate(() => unmetRequirements(2).length)) === 0, 'after the checkpoint and the call, 1130 opens');
+        }
+      }
+      // Exam mode: no feedback, and the finished checkpoint stays closed.
+      await page.evaluate(() => { clock.scenario.checkpointMode = 'exam'; delete work.checkpoints.cj4; openCheckpoint('cj4'); });
+      await page.waitForTimeout(600);
+      check(await frame().evaluate(() => sessionConfig.mode === 'test'), 'exam mode opens the player under exam conditions');
+      await frame().evaluate(() => { currentCase.screens.forEach((s, i) => { playerAnswers[i] = previewAnswerKey(s.question); }); loadResultsView(); });
+      await page.waitForTimeout(300);
+      check(await page.evaluate(() => checkpointDone('cj4')) && /Finished$|Finished /.test(await page.evaluate(() => checkpointStatusText(checkpointById('cj4')))) && !/points/.test(await page.evaluate(() => checkpointStatusText(checkpointById('cj4')))), 'exam mode does not show the score');
+      await page.evaluate(() => openCheckpoint('cj4'));
+      check(await page.$('#ehr-checkpoint .cp-locked'), 'a finished exam checkpoint cannot be reopened');
+      await page.evaluate(() => { clock.scenario.checkpointMode = 'practice'; closeCheckpoint(); });
+      check((await page.evaluate(() => backupPayload().checkpoints.cj1.done)) === true, 'the backup holds the checkpoint answers');
+      check(page.errors.length === 0, 'Stage 5 run has no errors', page.errors.join(' | '));
     }
     await page.context().close();
 
