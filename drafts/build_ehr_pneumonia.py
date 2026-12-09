@@ -2,9 +2,11 @@
 
 Writes ehr/scenarios/pneumonia-day-shift.json (stage 1 format: everything the chart shows, each entry
 with the chart time it was charted; the EHR shows an entry once the shift clock reaches its time).
-Entries with "role": "student" are what the student's nurse would chart; in stage 1 they are shown as
-the primary nurse's charting, from stage 2 on they become the answer key the student's charting is
-compared with.
+The student is a nursing student working with the client's primary nurse. Entries with "role": "student"
+are the primary nurse's charting. Those that also carry "task": "<time point id>" are what the student
+charts at that time point (stage 2 on): the EHR hides them from the student's chart and keeps them as the
+answer key (compared with the student's charting in stage 6). The bedside findings give the student every
+value those tasks need.
 
 Clinical content written for teaching (NURS 1021); flagged for clinician review before class use.
 Values in SI units with MCC reference ranges (js/lab-ranges.js); temperatures "38.4° C".
@@ -28,18 +30,18 @@ HOSP = 'Hospitalist service'
 
 scenario = {
     'id': 'pneumonia-day-shift',
-    'version': 1,
+    'version': 2,
     'title': 'Pneumonia, day shift',
     'course': 'NURS 1021',
     'topic': 'Respiratory infection and sepsis',
     'draft': True,
-    'authorReview': 'New scenario (stage 1). Clinical values, orders, the correction-insulin scale and the timeline need clinician review before class use.',
+    'authorReview': 'New scenario (stages 1–2). Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
     'summary': 'A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.',
     'shift': {'day': 2, 'start': '0700', 'end': '1900', 'label': 'Day 2, 0700–1900'},
     'brief': [
-        'You are the nurse for the client in room 4B-12 on the medical unit from 0700 to 1900 on Day 2 of the admission.',
+        'You are a nursing student caring for the client in room 4B-12 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.',
         'The client was admitted last evening from the emergency department with community-acquired pneumonia. Begin by reading the shift report in the nursing notes, then review the provider charts, orders, MAR and results.',
-        'The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes.',
+        'The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes. Assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.',
     ],
     'timePoints': [
         {'id': 'tp1', **at(2, '0800'), 'title': 'Start of shift',
@@ -77,7 +79,13 @@ scenario = {
             'The client is sitting up in bed, coughing, and says, “I feel worn out.” The breakfast tray is untouched.',
             'Monitor: P 106 beats/min, BP 118/70 mm Hg, SpO₂ 92% on 2 L/min by nasal cannula. Tympanic temperature 38.4° C. You count respirations at 24 breaths/min, slightly laboured.',
             'Coarse crackles and bronchial breath sounds over the right lower posterior chest; the other lung fields are clear. Cough productive of thick, rust-coloured sputum. Right-sided chest pain on deep breathing, 3/10.',
-            'Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema.',
+            'Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema. Bowel sounds present; abdomen soft. The client voided 120 mL of dark amber urine at 0730.',
+            'The 20 G IV in the left forearm has no redness, swelling or pain; it flushes easily and the dressing is dry and intact.',
+            'The client has not fallen in the past 3 months and walks only to the bathroom, with one person to steady a weak gait; the client knows to call for help. The client turns in bed without help but tires quickly, has eaten little for 2 days, and the gown is damp with sweat at times. Sensation is intact.',
+        ]},
+        {**at(2, '1130'), 'text': [
+            'The fluid bolus is running at 1000 mL/h through the left forearm IV. The client is on oxygen at 4 L/min by nasal cannula and says, “It’s a little easier to breathe.”',
+            'Before lunch, you check the point-of-care glucose: 13.6 mmol/L.',
         ]},
         {**at(2, '1100'), 'text': [
             'The call light is on. The client says, “I can’t catch my breath.”',
@@ -134,6 +142,7 @@ scenario = {
         {**at(2, '1110'), 'by': PRIMARY, 'role': 'student', 'title': 'SBAR call to the provider', 'text': 'Situation: BP down to 94/58 mm Hg and P 118 beats/min since 1100. Background: right lower lobe pneumonia, on antibiotics since 1830 yesterday; lisinopril given at 0900. Assessment: T 38.9° C, RR 28 breaths/min, SpO₂ 89% on 2 L/min, now 93% on 4 L/min; urine 200 mL since 0700; concerned about sepsis. Recommendation: asked the provider to assess the client and whether a fluid bolus and lactate are wanted. Telephone orders received at 1115, read back and verified.'},
         {**at(2, '1125'), 'by': PRIMARY, 'role': 'student', 'text': '0.9% sodium chloride 1000 mL bolus started at 1000 mL/h through the left forearm IV. Lungs reassessed before the bolus: crackles right lower lobe only. Lactate drawn at 1120.'},
         {**at(2, '1230'), 'by': PRIMARY, 'role': 'student', 'text': 'Bolus completed at 1225. BP 108/64 mm Hg, P 106 beats/min, SpO₂ 94% on 4 L/min. No new crackles. The provider assessed the client at the bedside.'},
+        {**at(2, '1400'), 'by': PRIMARY, 'role': 'student', 'title': 'Reassessment', 'text': 'Reassessed 2.5 hours after the fluid bolus started. T 38.6° C, P 102 beats/min, RR 22 breaths/min, BP 112/66 mm Hg (MAP 81), SpO₂ 94% on 4 L/min. Crackles right lower lobe, unchanged; no new crackles. Voided 140 mL at 1330. The client reports that breathing is easier. Hourly vital signs continue.'},
         {**at(2, '1345'), 'by': PRIMARY, 'role': 'student', 'text': 'Microbiology called with a critical result: blood culture growing Gram-positive cocci in pairs in 1 of 2 bottles. Result read back. Provider notified at 1347; no new orders, current antibiotics continue.'},
     ],
 
@@ -344,6 +353,32 @@ scenario = {
             ['Mobility', 'Slightly limited', 3], ['Nutrition', 'Probably inadequate', 2], ['Friction and shear', 'No apparent problem', 3]]},
     ],
 }
+
+# The student's charting tasks: (section, chart time[, risk tool]) → time point. These entries are the
+# answer key; the EHR hides them from the student's chart.
+TASKS = {
+    ('vitals', '0800'): 'tp1', ('assessments', '0830'): 'tp1', ('nursingNotes', '0830'): 'tp1',
+    ('riskScores', '0830', 'Morse fall scale'): 'tp1', ('riskScores', '0830', 'Braden scale'): 'tp1',
+    ('lines', '0830'): 'tp1', ('io', '0730'): 'tp1',
+    ('vitals', '1100'): 'tp2', ('assessments', '1100'): 'tp2', ('io', '1045'): 'tp2', ('nursingNotes', '1105'): 'tp2',
+    ('glucose', '1130'): 'tp3',
+    ('vitals', '1400'): 'tp4', ('assessments', '1400'): 'tp4', ('nursingNotes', '1400'): 'tp4',
+}
+found = set()
+for section in ('vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose'):
+    for e in scenario[section]:
+        k = (section, e['time'], e['tool']) if section == 'riskScores' else (section, e['time'])
+        if e.get('day') == 2 and k in TASKS:
+            assert e.get('role') == 'student', k
+            e['task'] = TASKS[k]
+            found.add(k)
+for line in scenario['lines']:
+    for c in line['checks']:
+        k = ('lines', c['time'])
+        if c.get('day') == 2 and k in TASKS:
+            c['task'] = TASKS[k]
+            found.add(k)
+assert found == set(TASKS), set(TASKS) - found
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as f:

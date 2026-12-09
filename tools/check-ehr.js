@@ -227,6 +227,108 @@ async function advanceSelf(page) {
     check(page.errors.length === 0, 'instructor page has no errors', page.errors.join(' | '));
     await page.context().close();
 
+    /* Student charting (Stage 2) */
+    page = await newPage(browser);
+    await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift#/summary`);
+    await page.waitForSelector('#ehr-clock');
+    const openForm = async type => { await page.click(`#ehr-main [data-chart="${type}"]`); await page.waitForSelector('#ehr-dialog[open] form'); };
+    const saveForm = async () => { await page.click('#ehr-dialog button[value="ok"]'); await page.waitForTimeout(80); return !(await page.$('#ehr-dialog[open]')); };
+    const fill = async values => { for (const [k, v] of Object.entries(values)) await page.fill(`#ehr-dialog [name="${k}"]`, String(v)); };
+    const pick = async (name, value) => page.check(`#ehr-dialog input[name="${name}"][value="${value}"]`, { force: true });
+    check((await page.evaluate(() => chartScenario().vitals.some(v => v.task))) === false, 'answer-key entries are hidden from the chart');
+    check((await page.evaluate(() => tasksAt(0).length)) === 7, 'time point 1 lists 7 charting tasks', String(await page.evaluate(() => tasksAt(0).length)));
+    // Vital signs: validation, then a good entry.
+    await openForm('vitals');
+    await fill({ t: '38.4', p: '106', rr: '24', sbp: '70', dbp: '118', spo2: '92', pain: '3' });
+    check(!(await saveForm()), 'diastolic above systolic is refused');
+    await fill({ sbp: '118', dbp: '70', time: '0900' });
+    check(!(await saveForm()), 'a time after the chart time is refused');
+    await fill({ time: '0800' });
+    await page.selectOption('#ehr-dialog [name="o2device"]', 'Nasal cannula');
+    await fill({ o2flow: '2' });
+    check(await saveForm(), 'vital signs save');
+    await go(page, 'vitals');
+    const vitRow = await text(page, '#ehr-main tbody tr:last-child');
+    check(/0800/.test(vitRow) && /118\/70/.test(vitRow) && /You/.test(vitRow) && /NC 2 L\/min/.test(vitRow), 'the flowsheet shows the student’s vital signs', vitRow);
+    check(/1 entry/.test(await text(page, '#ehr-clock')), 'the top bar counts saved entries');
+    // Every other kind of entry.
+    await go(page, 'summary');
+    await openForm('assessment');
+    await pick('sys1', 'Crackles'); await pick('sys1', 'Productive cough'); await fill({ sys1c: 'Right lower lobe' });
+    await page.click('#ehr-dialog button[value="cancel"]');
+    await openForm('assessment');
+    check(await page.isChecked('#ehr-dialog input[name="sys1"][value="Crackles"]'), 'an unsaved form comes back as a draft');
+    check(await saveForm(), 'assessment saves');
+    await openForm('risk-morse');
+    for (const [i, j] of [[0, 0], [1, 1], [2, 0], [3, 1], [4, 1], [5, 0]]) await pick(`item${i}`, j);
+    check(/Total 45 · High risk/.test(await text(page, '#ehr-dialog [data-out="risk"]')), 'Morse total and band are worked out');
+    check(await saveForm(), 'Morse score saves');
+    await openForm('risk-braden');
+    check(!(await saveForm()), 'an incomplete Braden score is refused');
+    for (const [i, j] of [[0, 3], [1, 2], [2, 2], [3, 2], [4, 1], [5, 2]]) await pick(`item${i}`, j);
+    check(await saveForm(), 'Braden score saves');
+    await openForm('line');
+    await pick('findings', 'No redness'); await pick('findings', 'Flushes easily');
+    check(await saveForm(), 'IV site check saves');
+    await openForm('io');
+    await page.selectOption('#ehr-dialog [name="route"]', 'output|Urine');
+    await fill({ amount: '120', note: 'Dark amber', time: '0730' });
+    check(await saveForm(), 'urine output saves');
+    await openForm('note');
+    await pick('format', 'DAR');
+    await fill({ focus: 'Breathing', data: 'The client reports feeling worn out.', action: 'Encouraged fluids.', response: 'The client drank 240 mL.' });
+    check(await saveForm(), 'focus (DAR) note saves');
+    check((await page.evaluate(() => openTasks(0).length)) === 0, 'all time point 1 tasks are done', JSON.stringify(await page.evaluate(() => openTasks(0))));
+    await go(page, 'tracking');
+    check(/120/.test(await text(page, '#ehr-main tfoot')), 'student’s urine output counts in the totals');
+    await go(page, 'nursing');
+    check(/Focus: Breathing/.test(await text(page, '#ehr-main')), 'the note shows in the nursing notes');
+    // Saved across a reload.
+    await page.reload();
+    await page.waitForSelector('#ehr-clock');
+    check((await page.evaluate(() => work.entries.length)) === 7, 'charting survives a reload', String(await page.evaluate(() => work.entries.length)));
+    // Edit, then mark as entered in error.
+    await go(page, 'vitals');
+    await page.click('#ehr-main tbody tr:last-child [data-edit]');
+    await fill({ p: '108' });
+    check(await saveForm(), 'an edit saves');
+    check((await page.evaluate(() => work.entries.find(e => e.type === 'vitals').history.length)) === 1, 'an edit keeps the earlier version');
+    await page.click('#ehr-main tbody tr:last-child [data-edit]');
+    await page.click('#ehr-dialog button[value="error"]');
+    await page.waitForTimeout(80);
+    check(!/You/.test(await text(page, '#ehr-main tbody')), 'an entry marked in error leaves the flowsheet');
+    check((await page.evaluate(() => openTasks(0).map(t => t.type).join())) === 'vitals', 'its task opens again');
+    // Advancing with open tasks warns; a late entry is marked late.
+    await page.click('#ehr-clock button:has-text("Go to")');
+    check(/Not charted yet for 0800: Vital signs/.test(await text(page, '#ehr-dialog')), 'moving on lists what is not charted');
+    await page.click('#ehr-dialog button[value="ok"]');
+    await page.waitForTimeout(100);
+    await go(page, 'vitals');
+    await openForm('vitals');
+    await fill({ t: '38.4', p: '106', time: '0800' });
+    check(await saveForm(), 'a late entry saves');
+    check(await page.evaluate(() => work.entries.some(e => e.type === 'vitals' && !e.error && e.late)), 'it is marked as a late entry');
+    check((await page.evaluate(() => openTasks(0).length)) === 0, 'a late entry completes the earlier task');
+    // Backup: download, start over, restore.
+    await go(page, 'assignment');
+    const [download] = await Promise.all([page.waitForEvent('download'), page.click('[data-action="backup"]')]);
+    const file = await download.path();
+    const backup = JSON.parse(fs.readFileSync(file, 'utf8'));
+    check(backup.app === 'clinical-judgment-lab-ehr' && backup.entries.length === 8, 'backup file holds the charting', String(backup.entries.length));
+    await page.click('[data-action="start-over"]');
+    await page.click('#ehr-dialog button[value="ok"]');
+    await page.waitForTimeout(100);
+    check((await page.evaluate(() => work.entries.length)) === 0, 'start over erases the charting');
+    await go(page, 'assignment');
+    await page.setInputFiles('input[data-action="restore"]', file);
+    await page.waitForSelector('#ehr-dialog[open]');
+    await page.click('#ehr-dialog button[value="ok"]');
+    await page.waitForTimeout(100);
+    check((await page.evaluate(() => work.entries.length)) === 8, 'a backup restores the charting');
+    check((await page.evaluate(() => clock.tp)) === 1, 'restoring a self-paced backup restores the time point');
+    check(page.errors.length === 0, 'charting has no errors', page.errors.join(' | '));
+    await page.context().close();
+
     /* Phone width: no sideways scrolling */
     page = await newPage(browser, { viewport: { width: 390, height: 844 } });
     await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift`);
@@ -236,6 +338,11 @@ async function advanceSelf(page) {
       const wide = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
       check(wide <= 1, `${s} fits a phone screen`, `${wide}px too wide`);
     }
+    await go(page, 'summary');
+    await page.click('#ehr-main [data-chart="assessment"]');
+    await page.waitForSelector('#ehr-dialog[open]');
+    const box = await page.evaluate(() => { const r = document.getElementById('ehr-dialog').getBoundingClientRect(); return r.right <= window.innerWidth + 1 && r.bottom <= window.innerHeight + 1; });
+    check(box, 'a charting form fits a phone screen');
     await page.context().close();
   } finally {
     await browser.close();

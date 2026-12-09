@@ -41,6 +41,7 @@ function renderChartShell() {
     <dialog id="ehr-dialog" aria-labelledby="ehr-dialog-title"></dialog>`;
   document.getElementById('ehr-clock').addEventListener('click', onClockClick);
   document.getElementById('ehr-main').addEventListener('click', onMainClick);
+  document.getElementById('ehr-main').addEventListener('change', onMainChange);
 }
 
 function renderChart() {
@@ -74,7 +75,7 @@ function renderClock() {
       ${next ? '<button type="button" class="btn btn-on-dark" data-clock="code">Enter code</button>' : ''}`;
   }
   const saved = clock.savedAt
-    ? `<span class="ehr-saved"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7fd3a3" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>${isAdminLoggedIn ? 'Author preview · not kept' : 'Saved on this device'}</span>`
+    ? `<span class="ehr-saved"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#7fd3a3" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>${isAdminLoggedIn ? 'Author preview · not kept' : 'Saved on this device'}${work.entries.length ? ` · ${work.entries.filter(e => !e.error).length} ${work.entries.filter(e => !e.error).length === 1 ? 'entry' : 'entries'}` : ''}</span>`
     : '<span class="ehr-saved ehr-status-warn">Not saved: this browser blocks storage</span>';
   document.getElementById('ehr-clock').innerHTML = `
     <div class="ehr-clock-time"><span class="ehr-clock-label">Chart time</span><span class="ehr-clock-value">${escapeHTML(tpLabel(tp))}</span></div>
@@ -88,19 +89,21 @@ function onClockClick(e) {
   if (btn.dataset.clock === 'code') askUnlockCode();
 }
 
-function openDialog(html, onSubmit) {
+// onSubmit(form, button value) runs for every button except Cancel/Close; returning false keeps the dialog open.
+function openDialog(html, onSubmit, opts = {}) {
   const dlg = document.getElementById('ehr-dialog');
-  dlg.innerHTML = `<form method="dialog">${html}</form>`;
+  dlg.classList.toggle('dialog-wide', !!opts.wide);
+  dlg.innerHTML = `<form method="dialog" novalidate>${html}</form>`;
   const form = dlg.querySelector('form');
   form.addEventListener('submit', ev => {
     const action = ev.submitter && ev.submitter.value;
-    if (action === 'ok' && onSubmit) {
-      const keepOpen = onSubmit(form) === false;
+    if (action && action !== 'cancel' && onSubmit) {
+      const keepOpen = onSubmit(form, action) === false;
       if (keepOpen) ev.preventDefault();
     }
   });
-  dlg.showModal();
-  const first = dlg.querySelector('input, button[value="ok"]');
+  if (!dlg.open) dlg.showModal();
+  const first = dlg.querySelector('input:not([type="checkbox"]):not([type="radio"]), select, button[value="ok"]');
   if (first) first.focus();
 }
 
@@ -110,6 +113,7 @@ function confirmAdvance() {
     <div class="dialog-body">
       <h2 id="ehr-dialog-title">Move the chart to ${escapeHTML(next.time)}?</h2>
       <p>${escapeHTML(next.title)}. Everything in the chart stays; new information appears for ${escapeHTML(next.time)}.</p>
+      ${openTasks(clock.tp).length ? `<p class="notice notice-warn">Not charted yet for ${escapeHTML(clock.scenario.timePoints[clock.tp].time)}: ${openTasks(clock.tp).map(t => escapeHTML(t.label)).join(', ')}. You can still chart them later as late entries.</p>` : ''}
       <p class="ehr-subtle">The chart cannot go back to ${escapeHTML(clock.scenario.timePoints[clock.tp].time)}.</p>
     </div>
     <div class="dialog-actions">
@@ -166,7 +170,7 @@ function renderBanner() {
 
 /* ---------- Menu ---------- */
 function newItems() {
-  return newSince(clock.scenario, previousMinutes(clock.scenario, clock.tp), nowMin());
+  return newSince(chartScenario(), previousMinutes(clock.scenario, clock.tp), nowMin());
 }
 
 function renderNav() {
@@ -186,30 +190,73 @@ function renderSection() {
   document.title = `${(SECTIONS.find(x => x[0] === view.section) || SECTIONS[1])[1]} · ${clock.scenario.title} · ${EHR_APP_NAME}`;
 }
 
-function pageHead(title, sub) {
-  return `<div class="ehr-page-head"><h1>${title}</h1>${sub ? `<span class="ehr-muted">${sub}</span>` : ''}</div>`;
+function pageHead(title, sub, actions) {
+  return `<div class="ehr-page-head"><div><h1>${title}</h1>${sub ? `<span class="ehr-muted">${sub}</span>` : ''}</div>${actions ? `<div class="page-actions">${actions}</div>` : ''}</div>`;
+}
+
+function chartButton(type, label, primary) {
+  return `<button type="button" class="btn ${primary ? 'btn-primary' : 'btn-quiet'}" data-chart="${type}">${label}</button>`;
+}
+
+// "Charted by": the student's own entries get a mark and an Edit button.
+function byHTML(e) {
+  if (!e.mine) return escapeHTML(e.by);
+  return `<span class="mine-tag">You${e.late ? ' · late entry' : ''}</span> <button type="button" class="link-btn" data-edit="${escapeHTML(e.entryId)}">Edit</button>`;
 }
 
 function emptyNote(text) { return `<p class="ehr-subtle">${text}</p>`; }
 
+function tasksCard() {
+  const tasks = tasksAt(clock.tp);
+  if (!tasks.length) return '';
+  const tp = clock.scenario.timePoints[clock.tp];
+  const done = tasks.filter(t => taskDone(t, clock.tp)).length;
+  return `<section class="card"><div class="card-head"><h2>Chart at ${escapeHTML(tp.time)}</h2><span class="ehr-subtle">${done} of ${tasks.length} done</span></div>
+    <ul class="task-list">${tasks.map(t => taskDone(t, clock.tp)
+      ? `<li class="is-done"><span class="task-check" aria-hidden="true">✓</span><span>${escapeHTML(t.label)}</span><span class="ehr-subtle">Charted</span></li>`
+      : `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(t.label)}</span>${chartButton(t.type, 'Chart')}</li>`).join('')}</ul>
+    <p class="ehr-subtle">Use what you find at the bedside. Your entries appear in the chart signed “You”.</p></section>`;
+}
+
+function workCard() {
+  const list = work.entries.slice().sort((a, b) => byTime(b, a) || (b.savedAt > a.savedAt ? 1 : -1));
+  const nowDay = clock.scenario.timePoints[clock.tp].day;
+  return `<section class="card"><div class="card-head"><h2>Your charting</h2><span class="ehr-subtle">${list.filter(e => !e.error).length} in the chart</span></div>
+    <p>Saved in this browser as you go. Nothing is sent anywhere. Download a backup now and then, and keep it until your work is submitted.</p>
+    <div class="link-row"><button type="button" class="btn btn-primary" data-action="backup">Download a backup</button>
+      <label class="btn btn-quiet file-btn">Restore from a backup<input type="file" accept=".json,application/json" data-action="restore"></label></div>
+    ${list.length ? `<div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">Time</th><th scope="col">Entry</th><th scope="col">Saved</th><th scope="col"></th></tr></thead><tbody>
+      ${list.map(e => `<tr class="${e.error ? 'entry-error' : ''}"><td class="num">${escapeHTML(fmtWhen(e, nowDay))}</td>
+        <td><strong>${escapeHTML(CHART_TYPES[e.type].label)}</strong><span class="range">${escapeHTML(entrySummary(e))}</span>${e.error ? `<span class="range">Entered in error</span>` : ''}</td>
+        <td><span class="range">${escapeHTML(new Date(e.savedAt).toLocaleString([], { hour: '2-digit', minute: '2-digit', month: 'short', day: 'numeric' }))}${e.editedAt && !e.error ? ' · edited' : ''}${e.late ? ' · late entry' : ''}</span></td>
+        <td>${e.error ? '' : `<button type="button" class="link-btn" data-edit="${escapeHTML(e.id)}">Edit</button>`}</td></tr>`).join('')}</tbody></table></div>` : emptyNote('Nothing charted yet.')}
+  </section>`;
+}
+
 const PAGE_RENDERERS = {
   assignment() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const steps = s.timePoints.map((tp, i) => `<li><strong>${escapeHTML(tp.time)}</strong> · ${escapeHTML(tp.title)}${i === clock.tp ? ' <span class="status-chip status-active">Now</span>' : i < clock.tp ? ' <span class="status-chip">Done</span>' : ''}</li>`).join('');
     const modeText = clock.mode === 'class'
       ? `Your instructor moves the chart time for the whole class (class code ${escapeHTML(clock.classCode)}).`
       : 'You move the chart time yourself with “Go to …” in the top bar, when you are ready.';
     return `${pageHead('Assignment', `${escapeHTML(s.course)} · ${escapeHTML(s.topic || '')}`)}
       <section class="card">${s.brief.map(p => `<p>${escapeHTML(p)}</p>`).join('')}</section>
+      <section class="card"><div class="card-head"><h2>What to chart</h2></div>
+        <ul class="task-list">${s.timePoints.slice(0, clock.tp + 1).map((tp, i) => {
+          const tasks = tasksAt(i);
+          return tasks.length ? `<li><strong>${escapeHTML(tp.time)}</strong> · ${tasks.map(t => `${taskDone(t, i) ? '✓ ' : ''}${escapeHTML(t.label)}`).join(', ')}</li>` : '';
+        }).join('')}</ul>
+        <p class="ehr-subtle">Later time points add more. ✓ = charted.</p></section>
       <section class="card"><div class="card-head"><h2>Time points</h2></div><ol class="new-list">${steps}</ol><p class="ehr-subtle">${modeText}</p></section>
-      <section class="card"><div class="card-head"><h2>Your work on this device</h2></div>
-        <p>Your place in the scenario is saved in this browser only. Nothing is sent anywhere.</p>
+      ${workCard()}
+      <section class="card"><div class="card-head"><h2>This device</h2></div>
         <div class="link-row">${clock.mode === 'self' ? '<button type="button" class="btn btn-quiet" data-action="start-over">Start over from the beginning</button>' : ''}
         <button type="button" class="btn btn-quiet" data-action="theme">Switch light / dark theme</button></div></section>`;
   },
 
   summary() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const tp = s.timePoints[clock.tp];
     const items = newItems();
@@ -227,6 +274,7 @@ const PAGE_RENDERERS = {
     return `${pageHead('Summary', `Chart time ${escapeHTML(tpLabel(tp))}`)}
       <section class="bedside"><span class="bedside-time">${escapeHTML(tp.time)} · ${escapeHTML(tp.title)}</span><p>${escapeHTML(tp.brief)}</p>
         ${shown(s.bedside, now).some(b => minutesOf(b) > previousMinutes(s, clock.tp)) ? '<a href="#/bedside">See what you find at the bedside</a>' : ''}</section>
+      ${tasksCard()}
       <section class="card"><div class="card-head"><h2>New in the chart since ${clock.tp ? escapeHTML(s.timePoints[clock.tp - 1].time) : 'the start of the shift'}</h2><span class="ehr-subtle">${items.length} ${items.length === 1 ? 'entry' : 'entries'}</span></div>
         ${items.length ? `<ul class="new-list">${items.map(n => `<li><a href="#/${n.section === 'summary' ? 'summary' : n.section}">${escapeHTML(n.text)}</a> <span class="ehr-subtle">${when(n.when)}</span></li>`).join('')}</ul>` : emptyNote('Nothing new.')}</section>
       ${due.length ? `<section class="card"><div class="card-head"><h2>Medications due</h2><a href="#/mar">Open the MAR</a></div><ul class="new-list">${due.map(x => `<li>${escapeHTML(x.r.name)} ${escapeHTML(x.r.dose)} · <span class="status-chip ${x.st.cls}">${escapeHTML(x.st.label)}</span></li>`).join('')}</ul></section>` : ''}
@@ -247,14 +295,14 @@ const PAGE_RENDERERS = {
   },
 
   bedside() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const list = shown(s.bedside, nowMin()).reverse();
     return `${pageHead('At the bedside', 'What you see, hear and are told when you assess the client')}
       ${list.length ? list.map(b => `<section class="bedside"><span class="bedside-time">${when(b)}</span>${b.text.map(t => `<p>${escapeHTML(t)}</p>`).join('')}</section>`).join('') : emptyNote('No bedside findings yet.')}`;
   },
 
   provider() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const notes = shown(s.providerNotes, nowMin()).reverse();
     if (!notes.length) return pageHead('Provider charts') + emptyNote('No provider documents yet.');
     const sel = notes.find(n => n.id === view.providerNote) || notes[0];
@@ -267,16 +315,16 @@ const PAGE_RENDERERS = {
   },
 
   nursing() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const tabs = [['notes', 'Nursing notes'], ['assessments', 'Assessments'], ['history', 'Admission history']];
     let body = '';
     if (view.nursingTab === 'notes') {
       const notes = shown(s.nursingNotes, now).reverse();
-      body = `<section class="card"><div class="note-list">${notes.map(n => `<div class="note"><span class="note-time">${when(n)}</span><div>${n.title ? `<strong>${escapeHTML(n.title)}</strong><br>` : ''}${escapeHTML(n.text)}<div class="note-by">${escapeHTML(n.by)}</div></div></div>`).join('') || emptyNote('No notes yet.')}</div></section>`;
+      body = `<section class="card"><div class="note-list">${notes.map(n => `<div class="note${n.mine ? ' note-mine' : ''}"><span class="note-time">${when(n)}</span><div>${n.title ? `<strong>${escapeHTML(n.title)}</strong><br>` : ''}<span class="note-text">${escapeHTML(n.text)}</span><div class="note-by">${byHTML(n)}</div></div></div>`).join('') || emptyNote('No notes yet.')}</div></section>`;
     } else if (view.nursingTab === 'assessments') {
       const list = shown(s.assessments, now).reverse();
-      body = list.map(a => `<section class="card"><div class="card-head"><h2>${escapeHTML(a.title)}</h2><span class="ehr-subtle">${when(a)} · ${escapeHTML(a.by)}</span></div>
+      body = list.map(a => `<section class="card"><div class="card-head"><h2>${escapeHTML(a.title)}</h2><span class="ehr-subtle">${when(a)} · ${byHTML(a)}</span></div>
         <div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col" style="width:22%">System</th><th scope="col">Findings</th></tr></thead><tbody>
         ${a.systems.map(([sys, f]) => `<tr><th scope="row">${escapeHTML(sys)}</th><td>${escapeHTML(f)}</td></tr>`).join('')}</tbody></table></div></section>`).join('') || emptyNote('No assessments yet.');
     } else {
@@ -284,28 +332,29 @@ const PAGE_RENDERERS = {
       body = h && minutesOf(h) <= now ? `<section class="card doc"><div class="card-head"><h2>Nursing admission history</h2><span class="ehr-subtle">${when(h)} · ${escapeHTML(h.by)}</span></div>
         ${h.sections.map(([k, t]) => `<p><strong>${escapeHTML(k)}:</strong> ${escapeHTML(t)}</p>`).join('')}</section>` : emptyNote('Not yet documented.');
     }
-    return `${pageHead('Nursing documentation')}
+    const act = view.nursingTab === 'notes' ? chartButton('note', 'Write a note', true) : view.nursingTab === 'assessments' ? chartButton('assessment', 'Chart an assessment', true) : '';
+    return `${pageHead('Nursing documentation', '', act)}
       <div class="link-row" role="group" aria-label="Nursing documentation">${tabs.map(([id, label]) => `<button type="button" class="btn ${view.nursingTab === id ? 'btn-primary' : 'btn-quiet'}" data-nursing-tab="${id}" aria-pressed="${view.nursingTab === id}">${label}</button>`).join('')}</div>
       ${body}`;
   },
 
   vitals() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const rows = shown(s.vitals, nowMin());
     const cell = (key, value, text) => `<td class="num${vitalFlag(key, value) ? ' flag-abn' : ''}">${value == null ? '' : escapeHTML(text != null ? text : value)}</td>`;
-    return `${pageHead('Vital signs', 'Flowsheet · red values are outside the adult range')}
+    return `${pageHead('Vital signs', 'Flowsheet · red values are outside the adult range', chartButton('vitals', 'Chart vital signs', true))}
       <div class="table-wrap"><table class="ehr-table">
         <thead><tr><th scope="col">Time</th><th scope="col">T (° C)</th><th scope="col">P (beats/min)</th><th scope="col">RR (breaths/min)</th><th scope="col">BP (mm Hg)</th><th scope="col">MAP</th><th scope="col">SpO₂ (%)</th><th scope="col">Oxygen</th><th scope="col">Pain /10</th><th scope="col">Charted by</th></tr></thead>
         <tbody>${rows.map(v => {
           const m = mapOf(v);
           const bpFlag = vitalFlag('sbp', v.sbp) || vitalFlag('dbp', v.dbp);
-          return `<tr><th scope="row" class="num">${when(v)}</th>${cell('t', v.t)}${cell('p', v.p)}${cell('rr', v.rr)}<td class="num${bpFlag ? ' flag-abn' : ''}">${v.sbp ? `${v.sbp}/${v.dbp}` : ''}</td>${cell('map', m)}${cell('spo2', v.spo2)}<td>${escapeHTML(v.o2 || '')}</td><td class="num">${v.pain == null ? '' : v.pain}</td><td>${escapeHTML(v.by)}</td></tr>`;
+          return `<tr><th scope="row" class="num">${when(v)}</th>${cell('t', v.t)}${cell('p', v.p)}${cell('rr', v.rr)}<td class="num${bpFlag ? ' flag-abn' : ''}">${v.sbp ? `${v.sbp}/${v.dbp}` : ''}</td>${cell('map', m)}${cell('spo2', v.spo2)}<td>${escapeHTML(v.o2 || '')}</td><td class="num">${v.pain == null ? '' : v.pain}</td><td>${byHTML(v)}</td></tr>`;
         }).join('')}</tbody></table></div>
       <p class="ehr-subtle">MAP (mean arterial pressure) = (systolic + 2 × diastolic) ÷ 3, worked out by the chart.</p>`;
   },
 
   orders() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const list = shown(s.orders, now).reverse();
     return `${pageHead('Orders', 'Newest first')}
@@ -319,7 +368,7 @@ const PAGE_RENDERERS = {
   },
 
   mar() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const rows = (s.mar || []).filter(r => { const o = orderById(s, r.order); return o && minutesOf(o) <= now; });
     return `${pageHead('Medication administration record', `Chart time ${escapeHTML(tpLabel(s.timePoints[clock.tp]))}`)}
@@ -339,7 +388,7 @@ const PAGE_RENDERERS = {
   },
 
   tracking() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const start = shiftStartMinutes(s);
     const io = ioPeriod(s, start, now);
@@ -347,31 +396,31 @@ const PAGE_RENDERERS = {
     const w = weightAt(s, now);
     const ukgh = io.urine / Math.max(io.hours, 0.5) / w;
     const glucose = shown(s.glucose, now).reverse();
-    const scores = shown(s.riskScores, now);
+    const scores = shown(s.riskScores, now).reverse();
     const lines = (s.lines || []).filter(l => minutesOf(l.inserted) <= now);
     const resp = shown(s.respiratory, now).reverse();
-    return `${pageHead('Patient tracking')}
+    return `${pageHead('Patient tracking', '', `${chartButton('io', 'Intake or output', true)}${chartButton('glucose', 'Glucose')}${chartButton('line', 'IV site')}${chartButton('respiratory', 'Respiratory')}${chartButton('risk-morse', 'Fall risk')}${chartButton('risk-braden', 'Braden')}`)}
       <section class="card"><div class="card-head"><h2>Intake and output · this shift (from ${escapeHTML(s.shift.start)})</h2></div>
         <div class="table-wrap"><table class="ehr-table">
           <thead><tr><th scope="col" style="width:14%">Time</th><th scope="col">Entry</th><th scope="col" style="width:14%">Intake (mL)</th><th scope="col" style="width:14%">Output (mL)</th><th scope="col" style="width:18%">Charted by</th></tr></thead>
-          <tbody>${io.entries.map(e => `<tr><td class="num">${when(e)}</td><td>${escapeHTML(e.route)}${e.note ? ` · ${escapeHTML(e.note)}` : ''}</td><td class="num">${e.kind === 'intake' ? e.amount : ''}</td><td class="num">${e.kind === 'output' ? e.amount : ''}</td><td>${escapeHTML(e.by)}</td></tr>`).join('')}
+          <tbody>${io.entries.map(e => `<tr><td class="num">${when(e)}</td><td>${escapeHTML(e.route)}${e.note ? ` · ${escapeHTML(e.note)}` : ''}</td><td class="num">${e.kind === 'intake' ? e.amount : ''}</td><td class="num">${e.kind === 'output' ? e.amount : ''}</td><td>${byHTML(e)}</td></tr>`).join('')}
           ${io.iv.map(x => `<tr><td class="num">${escapeHTML(s.shift.start)}–${escapeHTML(s.timePoints[clock.tp].time)}</td><td>${escapeHTML(x.name)} <span class="range">From the pump rate</span></td><td class="num">${x.amount}</td><td></td><td>Worked out</td></tr>`).join('')}</tbody>
           <tfoot><tr><th scope="row">Totals</th><td>Balance ${io.balance >= 0 ? '+' : ''}${io.balance} mL · urine ${Math.round(io.urine / Math.max(io.hours, 0.5))} mL/h = <span class="${ukgh < 0.5 ? 'flag-abn' : ''}">${ukgh.toFixed(2)} mL/kg/h</span></td><td class="num">${io.intake}</td><td class="num">${io.output}</td><td></td></tr></tfoot>
         </table></div>
         <p class="ehr-subtle">Previous 12 hours: intake ${prev.intake} mL, output ${prev.output} mL (balance ${prev.balance >= 0 ? '+' : ''}${prev.balance} mL). Weight used: ${w} kg.</p></section>
       <div class="grid-2">
         <section class="card"><div class="card-head"><h2>Point-of-care glucose</h2></div>
-          ${glucose.length ? `<div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">Time</th><th scope="col">mmol/L</th><th scope="col">Note</th></tr></thead><tbody>${glucose.map(g => `<tr><td class="num">${when(g)}</td><td class="num${g.value > 10 || g.value < 4 ? ' flag-abn' : ''}">${g.value}</td><td>${escapeHTML(g.note || '')}</td></tr>`).join('')}</tbody></table></div>` : emptyNote('None yet.')}</section>
+          ${glucose.length ? `<div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">Time</th><th scope="col">mmol/L</th><th scope="col">Note</th><th scope="col">Charted by</th></tr></thead><tbody>${glucose.map(g => `<tr><td class="num">${when(g)}</td><td class="num${g.value > 10 || g.value < 4 ? ' flag-abn' : ''}">${g.value}</td><td>${escapeHTML(g.note || '')}</td><td>${byHTML(g)}</td></tr>`).join('')}</tbody></table></div>` : emptyNote('None yet.')}</section>
         <section class="card"><div class="card-head"><h2>Weight</h2></div>
           ${shown(s.weights, now).reverse().map(x => `<p><strong>${x.kg} kg</strong> · ${when(x)}${x.note ? ` · ${escapeHTML(x.note)}` : ''}</p>`).join('')}</section>
       </div>
       <section class="card"><div class="card-head"><h2>Lines</h2></div>
         ${lines.map(l => `<p><strong>${escapeHTML(l.name)}</strong> · inserted ${when(l.inserted)} (${escapeHTML(l.insertedBy)})</p>
-          <ul class="new-list">${shown(l.checks, now).reverse().map(c => `<li>${when(c)} · ${escapeHTML(c.text)} <span class="ehr-subtle">${escapeHTML(c.by)}</span></li>`).join('')}</ul>`).join('') || emptyNote('No lines.')}</section>
-      ${resp.length ? `<section class="card"><div class="card-head"><h2>Respiratory</h2></div><ul class="new-list">${resp.map(r => `<li>${when(r)} · ${escapeHTML(r.text)}</li>`).join('')}</ul></section>` : ''}
+          <ul class="new-list">${shown(l.checks, now).reverse().map(c => `<li>${when(c)} · ${escapeHTML(c.text)} <span class="ehr-subtle">${byHTML(c)}</span></li>`).join('')}</ul>`).join('') || emptyNote('No lines.')}</section>
+      ${resp.length ? `<section class="card"><div class="card-head"><h2>Respiratory</h2></div><ul class="new-list">${resp.map(r => `<li>${when(r)} · ${escapeHTML(r.text)} <span class="ehr-subtle">${byHTML(r)}</span></li>`).join('')}</ul></section>` : ''}
       ${scores.length ? `<div class="grid-2">${scores.map(sc => {
         const r = riskTotal(sc);
-        return `<section class="card"><div class="card-head"><h2>${escapeHTML(sc.tool)}</h2><span class="ehr-subtle">${when(sc)} · ${escapeHTML(sc.by)}</span></div>
+        return `<section class="card"><div class="card-head"><h2>${escapeHTML(sc.tool)}</h2><span class="ehr-subtle">${when(sc)} · ${byHTML(sc)}</span></div>
           <div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">Item</th><th scope="col">Score</th></tr></thead>
           <tbody>${sc.items.map(it => `<tr><td>${escapeHTML(it[0])}: ${escapeHTML(it[1])}</td><td class="num">${it[2]}</td></tr>`).join('')}</tbody>
           <tfoot><tr><th scope="row">Total · ${escapeHTML(r.band)}</th><td class="num">${r.total}</td></tr></tfoot></table></div></section>`;
@@ -379,7 +428,7 @@ const PAGE_RENDERERS = {
   },
 
   data() {
-    const s = clock.scenario;
+    const s = chartScenario();
     const now = nowMin();
     const cols = labColumns(s, now);
     const rows = labRows(s, now);
@@ -408,11 +457,21 @@ function onMainClick(e) {
   if (note) { view.providerNote = note.dataset.note; renderSection(); return; }
   const tab = e.target.closest('[data-nursing-tab]');
   if (tab) { view.nursingTab = tab.dataset.nursingTab; renderSection(); return; }
+  const chart = e.target.closest('[data-chart]');
+  if (chart) { openChartForm(chart.dataset.chart); return; }
+  const edit = e.target.closest('[data-edit]');
+  if (edit) { const en = work.entries.find(x => x.id === edit.dataset.edit); if (en) openChartForm(en.type, en.id); return; }
   const action = e.target.closest('[data-action]');
-  if (!action) return;
+  if (!action || action.tagName === 'INPUT') return;
   if (action.dataset.action === 'theme') toggleTheme();
+  if (action.dataset.action === 'backup') downloadBackup();
   if (action.dataset.action === 'start-over') {
-    openDialog(`<div class="dialog-body"><h2 id="ehr-dialog-title">Start over?</h2><p>The chart goes back to ${escapeHTML(clock.scenario.timePoints[0].time)}.</p></div>
-      <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Start over</button></div>`, () => { startOver(); });
+    openDialog(`<div class="dialog-body"><h2 id="ehr-dialog-title">Start over?</h2><p>The chart goes back to ${escapeHTML(clock.scenario.timePoints[0].time)}${work.entries.length ? ` and your charting (${work.entries.length} ${work.entries.length === 1 ? 'entry' : 'entries'}) is erased from this browser. Download a backup first if you may want it` : ''}.</p></div>
+      <div class="dialog-actions"><button class="btn btn-quiet" value="cancel">Cancel</button><button class="btn btn-primary" value="ok">Start over</button></div>`, () => { clearWork(); startOver(); });
   }
+}
+
+function onMainChange(e) {
+  const input = e.target.closest('input[data-action="restore"]');
+  if (input && input.files && input.files[0]) { restoreBackup(input.files[0]); input.value = ''; }
 }

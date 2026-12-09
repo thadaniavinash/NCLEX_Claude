@@ -191,7 +191,8 @@ function riskTotal(score) {
 /* ---------- What is new at this time point ---------- */
 // One list for the Summary and the menu's badges: [{ section, text, when }].
 function newSince(scenario, from, to) {
-  const inWindow = e => minutesOf(e) > from && minutesOf(e) <= to;
+  // The student's own entries are not news to the student.
+  const inWindow = e => !e.mine && minutesOf(e) > from && minutesOf(e) <= to;
   const out = [];
   const add = (section, text, e) => out.push({ section, text, when: e });
   (scenario.bedside || []).filter(inWindow).forEach(e => add('bedside', 'Bedside findings', e));

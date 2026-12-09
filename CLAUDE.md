@@ -301,15 +301,30 @@ User request: a SimChart-style simulated EHR for classroom clinical judgment pra
 work stays in the browser, with a submission file (Stage 6); both shift-clock modes, chosen per run with a toggle:
 **class-paced** (the instructor moves everyone) and **self-paced** (each student moves on).
 Plan, 8 stages: 1 chart viewer + shift clock + basic instructor page (done, Dec 2026); 2 student charting (vital
-signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file); 3 orders + MAR in action
+signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup file; done, Dec 2026); 3 orders + MAR in action
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points); 4 care plans (nursing
 and interprofessional), teaching, handoff; 5 clinical judgment checkpoints with the NCLEX question engine; 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files;
 7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank); 8 polish (projector, accessibility, phones, CI, more scenarios).
+- Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
+  with the client's primary nurse** (Claude's framing, Dec 2026, to confirm with the user: it explains the scenario's
+  "Primary nurse" entries between time points). Scenario entries with `task: "<time point id>"` are the answer key for
+  what the student charts at that time point: `chartScenario()` (a copy of the scenario) leaves them out and adds the
+  student's entries (`mine: true`, signed "You"), and every page draws from it, so flags, totals and the Summary use the
+  student's charting. The bedside findings give every value the tasks need. Forms (dialogs, `openChartForm(type)`):
+  vitals (MAP worked out, O₂ device + flow), assessment (8 body systems, finding chips + details), nursing note
+  (narrative or focus/DAR), intake/output, glucose, IV site check, respiratory, Morse, Braden (live totals and bands).
+  Time defaults to the chart time; allowed from shift start to the chart time; an entry for an earlier time point is a
+  "late entry". Summary "Chart at HHMM" task list (done when charted at that time point or for a time inside it);
+  "Go to" warns about open tasks. Edits keep the earlier version (`history`); "Mark as entered in error" takes an entry
+  out of the chart. Storage: `work.entries` in the same `cjl_ehr_v1` record (`[{id, type, day, time, tp, late, error,
+  savedAt, editedAt, data, history}]`), saved on every save; unsaved forms are drafts (`work.drafts`) restored on
+  reopening. Assignment page: "Your charting" list, Download a backup (JSON, `app: clinical-judgment-lab-ehr`) and
+  Restore; Start over erases the charting. MAR administration stays scenario-driven until Stage 3.
 - Files: `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
-  (progress storage, time points, unlock codes, class session REST), `views.js` (top bar, banner, menu, ten pages:
+  (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `views.js` (top bar, banner, menu, ten pages:
   Assignment, Summary, At the bedside, Provider charts, Nursing documentation, Vital signs, Orders, MAR, Patient
   tracking, Patient data), `instructor.js` (`?case=<id>&run=1`: mode choice, link + QR, class clock, projector view,
   unlock code, auto-advance timer), `main.js`. Pages are `#/<section>`.

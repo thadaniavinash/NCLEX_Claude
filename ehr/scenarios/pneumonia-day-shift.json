@@ -1,11 +1,11 @@
 {
  "id": "pneumonia-day-shift",
- "version": 1,
+ "version": 2,
  "title": "Pneumonia, day shift",
  "course": "NURS 1021",
  "topic": "Respiratory infection and sepsis",
  "draft": true,
- "authorReview": "New scenario (stage 1). Clinical values, orders, the correction-insulin scale and the timeline need clinician review before class use.",
+ "authorReview": "New scenario (stages 1–2). Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
  "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
  "shift": {
   "day": 2,
@@ -14,9 +14,9 @@
   "label": "Day 2, 0700–1900"
  },
  "brief": [
-  "You are the nurse for the client in room 4B-12 on the medical unit from 0700 to 1900 on Day 2 of the admission.",
+  "You are a nursing student caring for the client in room 4B-12 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.",
   "The client was admitted last evening from the emergency department with community-acquired pneumonia. Begin by reading the shift report in the nursing notes, then review the provider charts, orders, MAR and results.",
-  "The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes."
+  "The chart moves forward through the shift. At each time point new information appears: what you find at the bedside, results, orders and notes. Assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments."
  ],
  "timePoints": [
   {
@@ -88,7 +88,17 @@
     "The client is sitting up in bed, coughing, and says, “I feel worn out.” The breakfast tray is untouched.",
     "Monitor: P 106 beats/min, BP 118/70 mm Hg, SpO₂ 92% on 2 L/min by nasal cannula. Tympanic temperature 38.4° C. You count respirations at 24 breaths/min, slightly laboured.",
     "Coarse crackles and bronchial breath sounds over the right lower posterior chest; the other lung fields are clear. Cough productive of thick, rust-coloured sputum. Right-sided chest pain on deep breathing, 3/10.",
-    "Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema."
+    "Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema. Bowel sounds present; abdomen soft. The client voided 120 mL of dark amber urine at 0730.",
+    "The 20 G IV in the left forearm has no redness, swelling or pain; it flushes easily and the dressing is dry and intact.",
+    "The client has not fallen in the past 3 months and walks only to the bathroom, with one person to steady a weak gait; the client knows to call for help. The client turns in bed without help but tires quickly, has eaten little for 2 days, and the gown is damp with sweat at times. Sensation is intact."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1130",
+   "text": [
+    "The fluid bolus is running at 1000 mL/h through the left forearm IV. The client is on oxygen at 4 L/min by nasal cannula and says, “It’s a little easier to breathe.”",
+    "Before lunch, you check the point-of-care glucose: 13.6 mmol/L."
    ]
   },
   {
@@ -261,14 +271,16 @@
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports feeling “more tired than yesterday.” Coarse crackles in the right lower lobe. Incentive spirometer 750 mL. Encouraged oral fluids; the client drank 240 mL."
+   "text": "The client reports feeling “more tired than yesterday.” Coarse crackles in the right lower lobe. Incentive spirometer 750 mL. Encouraged oral fluids; the client drank 240 mL.",
+   "task": "tp1"
   },
   {
    "day": 2,
    "time": "1105",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports being more short of breath. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called."
+   "text": "The client reports being more short of breath. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called.",
+   "task": "tp2"
   },
   {
    "day": 2,
@@ -291,6 +303,15 @@
    "by": "Primary nurse",
    "role": "student",
    "text": "Bolus completed at 1225. BP 108/64 mm Hg, P 106 beats/min, SpO₂ 94% on 4 L/min. No new crackles. The provider assessed the client at the bedside."
+  },
+  {
+   "day": 2,
+   "time": "1400",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Reassessment",
+   "text": "Reassessed 2.5 hours after the fluid bolus started. T 38.6° C, P 102 beats/min, RR 22 breaths/min, BP 112/66 mm Hg (MAP 81), SpO₂ 94% on 4 L/min. Crackles right lower lobe, unchanged; no new crackles. Voided 140 mL at 1330. The client reports that breathing is easier. Hourly vital signs continue.",
+   "task": "tp4"
   },
   {
    "day": 2,
@@ -372,7 +393,8 @@
      "Pain",
      "Right-sided chest pain on deep breathing, 3/10."
     ]
-   ]
+   ],
+   "task": "tp1"
   },
   {
    "day": 2,
@@ -397,7 +419,8 @@
      "Integumentary",
      "Hot and diaphoretic."
     ]
-   ]
+   ],
+   "task": "tp2"
   },
   {
    "day": 2,
@@ -418,7 +441,8 @@
      "Neurological",
      "Alert and oriented."
     ]
-   ]
+   ],
+   "task": "tp4"
   }
  ],
  "admissionHistory": {
@@ -500,7 +524,8 @@
    "dbp": 70,
    "spo2": 92,
    "o2": "NC 2 L/min",
-   "pain": 3
+   "pain": 3,
+   "task": "tp1"
   },
   {
    "day": 2,
@@ -514,7 +539,8 @@
    "dbp": 58,
    "spo2": 89,
    "o2": "NC 2 L/min",
-   "pain": 4
+   "pain": 4,
+   "task": "tp2"
   },
   {
    "day": 2,
@@ -585,7 +611,8 @@
    "dbp": 66,
    "spo2": 94,
    "o2": "NC 4 L/min",
-   "pain": 3
+   "pain": 3,
+   "task": "tp4"
   }
  ],
  "orders": [
@@ -1479,7 +1506,8 @@
    "kind": "output",
    "route": "Urine",
    "amount": 120,
-   "note": "Dark amber"
+   "note": "Dark amber",
+   "task": "tp1"
   },
   {
    "day": 2,
@@ -1509,7 +1537,8 @@
    "kind": "output",
    "route": "Urine",
    "amount": 80,
-   "note": "Dark amber"
+   "note": "Dark amber",
+   "task": "tp2"
   },
   {
    "day": 2,
@@ -1564,7 +1593,8 @@
    "by": "Primary nurse",
    "role": "student",
    "value": 13.6,
-   "note": "Insulin lispro 6 units at 1145"
+   "note": "Insulin lispro 6 units at 1145",
+   "task": "tp3"
   }
  ],
  "weights": [
@@ -1602,7 +1632,8 @@
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact."
+     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "task": "tp1"
     },
     {
      "day": 2,
@@ -1699,7 +1730,8 @@
      "Knows own limits",
      0
     ]
-   ]
+   ],
+   "task": "tp1"
   },
   {
    "day": 2,
@@ -1766,7 +1798,8 @@
      "No apparent problem",
      3
     ]
-   ]
+   ],
+   "task": "tp1"
   }
  ]
 }

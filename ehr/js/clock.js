@@ -41,7 +41,7 @@ function saveClock() {
   const all = readProgress();
   const key = attemptKey();
   const prev = all[key] || {};
-  all[key] = { tp: clock.tp, startedAt: prev.startedAt || new Date().toISOString(), updatedAt: new Date().toISOString(), version: clock.scenario.version || 1 };
+  all[key] = { ...prev, tp: clock.tp, startedAt: prev.startedAt || new Date().toISOString(), updatedAt: new Date().toISOString(), version: clock.scenario.version || 1 };
   clock.savedAt = writeProgress(all) ? new Date() : null;
 }
 
@@ -54,6 +54,7 @@ function loadClock(scenario, mode, classCode) {
   clock.tp = sameVersion ? Math.min(saved.tp || 0, scenario.timePoints.length - 1) : 0;
   clock.savedAt = sameVersion && saved.updatedAt ? new Date(saved.updatedAt) : null;
   if (!saved) saveClock();
+  loadWork(); // the student's charting (charting.js); kept even if the scenario's version changed
 }
 
 function setTimePoint(index, reason) {

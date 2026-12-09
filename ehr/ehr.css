@@ -419,3 +419,51 @@ dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
 .class-timer label { display: inline-flex; align-items: center; gap: 8px; }
 .class-timer input[type="checkbox"] { width: 18px; height: 18px; }
 .class-timer input[type="number"] { width: 72px; padding: 6px 8px; border-radius: 6px; border: 0; color: #0f172a; background: #fff; font: inherit; }
+
+/* ---------- Student charting (Stage 2) ---------- */
+.ehr-page-head > div:first-child { display: flex; flex-direction: column; gap: 2px; }
+.page-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.link-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 13px; color: var(--brand-text); text-decoration: underline; cursor: pointer; }
+.link-btn:hover { color: var(--brand-hover); }
+.mine-tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--surface-selected); color: var(--brand-text-strong); white-space: nowrap; }
+.note-mine { border-left: 3px solid var(--brand); padding-left: 10px; }
+.note-text { white-space: pre-line; }
+.task-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.task-list li { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--border-subtle); }
+.task-list li:last-child { border-bottom: 0; }
+.task-list li > span:nth-child(2) { flex: 1 1 auto; font-weight: 600; }
+.task-list li.is-done > span:nth-child(2) { font-weight: 500; color: var(--text-muted); }
+.task-check { width: 20px; height: 20px; flex: 0 0 20px; border-radius: 50%; border: 2px solid var(--border-strong); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; }
+.is-done .task-check { background: var(--success-bg, #e7f6ee); border-color: var(--success-border, #8fd3ad); color: var(--success-text, #146c43); }
+.entry-error td { color: var(--text-subtle); text-decoration: line-through; }
+.entry-error td .range:last-child { text-decoration: none; }
+.file-btn { position: relative; overflow: hidden; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.file-btn:focus-within { outline: 2px solid var(--brand); outline-offset: 2px; }
+
+dialog.dialog-wide { max-width: 860px; max-height: calc(100vh - 32px); }
+dialog form { display: flex; flex-direction: column; max-height: calc(100vh - 32px); }
+dialog .dialog-body { overflow-y: auto; }
+.dialog-actions { padding-top: 14px; border-top: 1px solid var(--border-subtle); }
+.dialog-spacer { flex: 1 1 auto; }
+.btn-danger { color: var(--danger-text); border-color: var(--danger-border, var(--border)); }
+.field input, .field select, .field textarea { color: var(--text); font: inherit; font-size: 14px; }
+.field textarea { padding: 9px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); resize: vertical; }
+.field input:disabled { background: var(--surface-sunken); color: var(--text-faint); }
+.field-time input { max-width: 120px; font-family: ui-monospace, monospace; }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px 14px; }
+.bp-pair { display: flex; align-items: center; gap: 6px; }
+.bp-pair input { width: 100%; min-width: 0; padding: 9px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); font: inherit; font-size: 14px; }
+fieldset.system { border: 1px solid var(--border-subtle); border-radius: 10px; padding: 10px 12px 12px; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+fieldset.system legend { font-weight: 700; font-size: 14px; padding: 0 4px; color: var(--brand-text-strong); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { position: relative; display: inline-flex; }
+.chip input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip span { display: inline-block; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); font-size: 13px; cursor: pointer; user-select: none; }
+.chip span b { font-weight: 700; color: var(--text-muted); margin-left: 2px; }
+.chip input:checked + span { background: var(--brand); border-color: var(--brand); color: var(--text-on-brand); }
+.chip input:checked + span b { color: var(--text-on-brand); }
+.chip input:focus-visible + span { outline: 2px solid var(--brand); outline-offset: 2px; }
+.risk-total { font-weight: 700; font-size: 15px; margin: 0; }
+.form-error { margin: 0; padding: 10px 12px; border-radius: 8px; background: var(--danger-bg); color: var(--danger-text); font-size: 14px; }
+@media (pointer: coarse) { .chip span { padding: 10px 14px; } }
