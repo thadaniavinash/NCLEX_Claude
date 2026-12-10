@@ -451,7 +451,7 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   hemorrhage protocol), `dic-postop-bowel-surgery` (postoperative day 2 after a Hartmann procedure; heparin held; DIC vs
   HIT), `dic-hemolytic-transfusion-reaction` (wrong blood in tube → ABO reaction → DIC; the student records the
   reaction); 3 `aplastic-anemia-transfusion` (febrile non-hemolytic reaction, nosebleed with platelets 9); 4
-  `ckd-anemia-taco` (hemodialysis, TACO on a non-dialysis day, TACO vs TRALI); 5 `thalassemia-transfusion-day` (allergic reaction with hives, restarted on order; deferoxamine pump teaching); 6 `iron-deficiency-gi-bleed` (naproxen ulcer, rebleed with a near-faint, care after endoscopy, IV iron). Each anemia scenario has a matrix
+  `ckd-anemia-taco` (hemodialysis, TACO on a non-dialysis day, TACO vs TRALI); 5 `thalassemia-transfusion-day` (allergic reaction with hives, restarted on order; deferoxamine pump teaching); 6 `iron-deficiency-gi-bleed` (naproxen ulcer, rebleed with a near-faint, care after endoscopy, IV iron); 7 `megaloblastic-anemia-alcohol` (folate and B12, B12 given with folic acid, Wernicke encephalopathy, thiamine before glucose); 8 `sickle-cell-aplastic-crisis` (parvovirus B19, droplet precautions, pregnant visitor, red cells). Each anemia scenario has a matrix
   checkpoint setting its results against other anemias. Key times must fall inside their time point's window (a student cannot chart after the chart time).
   The assessment form gained blood disorder findings, a Musculoskeletal system, "Incision or wound" and "Postpartum"
   systems (same lists in the studio). Blood transfusion record (`ehr/js/transfusion.js`, a `FORM_EXT` kind

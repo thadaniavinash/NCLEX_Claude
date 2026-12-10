@@ -1,0 +1,1887 @@
+{
+ "id": "megaloblastic-anemia-alcohol",
+ "version": 1,
+ "title": "Megaloblastic anemia and alcohol use disorder",
+ "course": "NURS 1021",
+ "topic": "Blood disorders: megaloblastic anemia",
+ "draft": true,
+ "authorReview": "New scenario (blood disorders: megaloblastic anemia). Please review: Hb 84 g/L, MCV 121 fL, folate 4.2 nmol/L, B12 168 pmol/L (low-normal), methylmalonic acid 0.62 µmol/L at 1700; WBC 3.4 and platelets 96; cyanocobalamin 1000 mcg IM daily with folic acid 1 mg daily; thiamine 100 mg IV daily then 500 mg IV every 8 hours for suspected Wernicke encephalopathy (the change at 1030: new confusion, nystagmus, truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9); magnesium sulfate 2 g IV for Mg 0.58 mmol/L; the lorazepam protocol (CIWA-Ar 10 or more); the differential matrix; teaching the brother with the client present.",
+ "summary": "A 54-year-old with alcohol use disorder, a sore tongue and numb feet has a large-cell anemia, and becomes confused on the second morning.",
+ "handoffFormat": "ISBAR",
+ "debrief": "after-submit",
+ "checkpointMode": "practice",
+ "shift": {
+  "day": 2,
+  "start": "0700",
+  "end": "1900",
+  "label": "Day 2, 0700–1900"
+ },
+ "brief": [
+  "You are a nursing student caring for the client in room 4C-07 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.",
+  "The client was admitted yesterday after a fall at home, with a large-cell anemia, a sore tongue, numb feet and an unsteady gait. The client drinks alcohol daily. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
+  "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
+ ],
+ "timePoints": [
+  {
+   "id": "tp1",
+   "day": 2,
+   "time": "0800",
+   "title": "Start of shift",
+   "brief": "You have received the shift report and are at the bedside for your first assessment. The morning medications are due at 0800."
+  },
+  {
+   "id": "tp2",
+   "day": 2,
+   "time": "1030",
+   "title": "A change in the client",
+   "brief": "At 1020 the bed alarm sounds. The client is sitting on the edge of the bed. It is now 1030."
+  },
+  {
+   "id": "tp3",
+   "day": 2,
+   "time": "1230",
+   "title": "After the call",
+   "requires": [
+    "sbar"
+   ],
+   "brief": "The provider was called at 1030. A sitter has been with the client since 1100. It is now 1230."
+  },
+  {
+   "id": "tp4",
+   "day": 2,
+   "time": "1600",
+   "title": "Reassessment",
+   "brief": "You reassess the client."
+  },
+  {
+   "id": "tp5",
+   "day": 2,
+   "time": "1845",
+   "title": "End of shift",
+   "brief": "The 1700 results are back. The evening nurse arrives at 1845: finish your charting and give the handoff report."
+  }
+ ],
+ "patient": {
+  "initials": "J. M.",
+  "age": 54,
+  "sex": "Male",
+  "mrn": "0019 8835",
+  "codeStatus": "Full code",
+  "allergies": [],
+  "isolation": "None",
+  "diet": "Regular, soft; supplements twice daily",
+  "heightCm": 180,
+  "weightKg": 61,
+  "room": "4C-07",
+  "admitted": {
+   "day": 1,
+   "time": "1400"
+  },
+  "diagnosis": "Macrocytic (megaloblastic) anemia; alcohol use disorder; fall at home",
+  "attending": "Internal medicine service"
+ },
+ "bedside": [
+  {
+   "day": 2,
+   "time": "0800",
+   "text": [
+    "The client is sitting up in bed and says, “My tongue is so sore I can only drink. And my feet feel like they are wrapped in cotton.”",
+    "Monitor: P 102 beats/min, regular; BP 138/84 mm Hg; SpO₂ 97% on room air. Oral temperature 37.2° C. Respirations 18 breaths/min; breath sounds clear.",
+    "Alert and oriented to person, place and time. Speech clear. A fine tremor of both hands. Numbness and tingling of both feet to the ankles; position sense reduced in the toes.",
+    "The tongue is smooth, red and sore; the corners of the mouth are cracked. Skin pale; the whites of the eyes slightly yellow. Capillary refill under 3 seconds. No edema.",
+    "Abdomen soft, not tender; bowel sounds present. Poor appetite; drank a supplement at 0700; no nausea or vomiting.",
+    "Voided 450 mL of dark yellow urine at 0730.",
+    "The 20 G IV in the left forearm has no redness, swelling or pain; flushes easily; dressing dry and intact. 0.9% sodium chloride with potassium chloride 20 mmol/L at 100 mL/h.",
+    "The client fell in the kitchen last week; walks with a wide-based, unsteady gait, holding on to the furniture. Got up alone to the bathroom twice overnight.",
+    "Last drink: Day 1 at 0500 (“about 8 beers a day”). CIWA-Ar score at 0700: 6.",
+    "Due at 0800: thiamine, cyanocobalamin (IM), folic acid, multivitamin."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1030",
+   "text": [
+    "At 1020 the bed alarm sounded: the client was sitting on the edge of the bed, swaying, and said, “I have to get to work, the truck is waiting.” The client was guided back into bed without a fall.",
+    "Oriented to person only. Speech clear. Cannot sit upright without support (sways to both sides). Jerking eye movements (nystagmus) when looking to either side; the client says, “I see two of you.”",
+    "Monitor: P 112 beats/min, BP 146/88 mm Hg, SpO₂ 96% on room air. Oral temperature 37.4° C. Respirations 20 breaths/min. Mild sweating; tremor unchanged. CIWA-Ar score: 9.",
+    "Capillary blood glucose: 5.4 mmol/L.",
+    "Moves all limbs; grips equal. No facial droop."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "text": [
+    "A sitter is at the bedside. The client is calm, drowsy at times, oriented to person, and thinks it is the year 2019.",
+    "Monitor: P 104 beats/min, BP 140/84 mm Hg, SpO₂ 97% on room air. Oral temperature 37.3° C. Respirations 18 breaths/min. CIWA-Ar score: 7.",
+    "Nystagmus on looking to the side; still sways when sitting.",
+    "Magnesium sulfate 2 g IV running since 1100 (over 2 hours). Thiamine 500 mg IV was due at 1200.",
+    "The lunch tray holds toast, orange juice and chili. The client pushes it away: “It burns my tongue.”"
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1600",
+   "text": [
+    "The client is awake with the sitter and says, “I’m in the hospital. My brother is coming later.” Not sure of the date.",
+    "Monitor: P 96 beats/min, BP 134/80 mm Hg, SpO₂ 97% on room air. Oral temperature 37.1° C. Respirations 16 breaths/min. CIWA-Ar score: 5.",
+    "Nystagmus only on looking far to the side. Sits without support; stands with two people but the gait is still wide-based and unsteady. Feet still numb.",
+    "Ate mashed potatoes, yogurt and a cool supplement at 1500."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1700",
+   "text": [
+    "The client’s brother visits and asks, “Why does my brother need shots and pills? The tongue, the feet and now the confusion: is it all the drinking?” The client is awake and listening, oriented to person and place."
+   ]
+  },
+  {
+   "day": 2,
+   "time": "1830",
+   "text": [
+    "The client is resting with the sitter.",
+    "Monitor: P 94 beats/min, BP 132/80 mm Hg, SpO₂ 97% on room air. Oral temperature 37.0° C. Respirations 16 breaths/min. CIWA-Ar score: 4.",
+    "Oriented to person and place. Voided 1200 mL since 0730."
+   ]
+  }
+ ],
+ "providerNotes": [
+  {
+   "id": "hp",
+   "day": 1,
+   "time": "1500",
+   "type": "History and physical",
+   "author": "Internal medicine service",
+   "sections": [
+    [
+     "Reason for admission",
+     "Fall at home; 3 months of tiredness, a sore tongue, numb feet and unsteady walking."
+    ],
+    [
+     "History",
+     "Alcohol use disorder, about 8 beers a day for years; last drink today at 0500. Eats little (“toast and coffee”). No withdrawal seizures. Smokes 1 pack a day."
+    ],
+    [
+     "Examination",
+     "P 104 beats/min, BP 140/86 mm Hg, T 37.1° C. Pale; mild scleral icterus; smooth red tongue, angular cheilitis. Reduced vibration and position sense in the feet; wide-based gait. Liver edge 2 cm below the costal margin. Oriented."
+    ],
+    [
+     "Results",
+     "Hb 86 g/L, MCV 121 fL, WBC 3.6 × 10⁹/L, platelets 98 × 10⁹/L. Smear: oval macrocytes, hypersegmented neutrophils. AST 96 IU/L, GGT 310 IU/L. Mg 0.58 mmol/L, K 3.3 mmol/L. CT head: no bleed."
+    ],
+    [
+     "Assessment and plan",
+     "Megaloblastic anemia from folate deficiency (poor diet, alcohol); B12 low-normal with neuropathy, so B12 deficiency is not ruled out: methylmalonic acid sent. Give cyanocobalamin with folic acid (folic acid alone could let the nerve damage progress). Thiamine IV before any glucose. Withdrawal protocol (CIWA-Ar). Replace potassium and magnesium. Fall precautions. Dietitian and social work."
+    ]
+   ]
+  },
+  {
+   "id": "event",
+   "day": 2,
+   "time": "1045",
+   "type": "Event note",
+   "author": "Internal medicine service",
+   "sections": [
+    [
+     "Called at 1030",
+     "New confusion (oriented to person only), nystagmus, double vision and truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness."
+    ],
+    [
+     "Assessment",
+     "Probable Wernicke encephalopathy (thiamine deficiency). Alcohol withdrawal delirium less likely at this score; hypoglycemia ruled out."
+    ],
+    [
+     "Plan",
+     "Thiamine 500 mg IV every 8 hours for 3 days. Magnesium sulfate 2 g IV now. No dextrose-containing fluids until thiamine given. Neurological checks every 2 hours. Constant observation (sitter). Repeat Mg at 1500."
+    ]
+   ]
+  }
+ ],
+ "nursingNotes": [
+  {
+   "day": 1,
+   "time": "1600",
+   "by": "Evening nurse",
+   "text": "Admitted from the emergency department at 1400 after a fall at home. Unsteady gait; fall precautions in place. CIWA-Ar every 4 hours."
+  },
+  {
+   "day": 2,
+   "time": "0300",
+   "by": "Night nurse",
+   "text": "CIWA-Ar 12 (tremor, sweating, anxiety). Lorazepam 2 mg PO given per protocol. Found walking to the bathroom alone; returned to bed. Bed alarm on."
+  },
+  {
+   "day": 2,
+   "time": "0700",
+   "by": "Night nurse",
+   "title": "Shift report",
+   "text": "Situation: 54-year-old in 4C-07 with a large-cell anemia, a sore tongue and numb feet, admitted after a fall. Background: alcohol use disorder, last drink Day 1 at 0500; no known allergies. Assessment: CIWA-Ar 12 at 0300 (lorazepam 2 mg), 6 at 0700; got up alone twice overnight; oriented. Recommendation: thiamine, B12, folic acid and multivitamin at 0800; keep the bed alarm on; CIWA-Ar every 4 hours."
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "The client reports a sore tongue and numb feet. Oriented to person, place and time; fine hand tremor; CIWA-Ar 6 at 0700. P 102 beats/min, BP 138/84 mm Hg, T 37.2° C. Smooth, red tongue; cracked corners of the mouth; pale; slight scleral icterus. Numbness and tingling of both feet; wide-based, unsteady gait. Thiamine, cyanocobalamin (IM, left deltoid), folic acid and multivitamin given. Bed low, bed alarm on, call bell and urinal within reach; reminded to call before getting up.",
+   "task": "tp1"
+  },
+  {
+   "day": 2,
+   "time": "1025",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Bed alarm at 1020: client sitting on the edge of the bed, swaying, saying the truck is waiting. Guided back to bed; no fall. Oriented to person only (oriented to all three at 0830). Nystagmus on looking to either side; double vision; cannot sit without support. P 112 beats/min, BP 146/88 mm Hg, T 37.4° C, SpO₂ 96%. Mild sweating, tremor unchanged; CIWA-Ar 9. Glucose 5.4 mmol/L. Moves all limbs; no facial droop. Staying with the client.",
+   "task": "tp2"
+  },
+  {
+   "day": 2,
+   "time": "1030",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "sbar",
+   "title": "SBAR call to the provider",
+   "text": "Situation: new confusion since 0830 (oriented to person only), nystagmus, double vision and swaying when sitting. Background: macrocytic anemia with folate deficiency and a low-normal B12; alcohol use disorder, last drink 29 hours ago; thiamine 100 mg IV at 0800; Mg 0.58 mmol/L yesterday. Assessment: P 112 beats/min, BP 146/88 mm Hg, T 37.4° C; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness. I am concerned about Wernicke encephalopathy. Recommendation: please assess; I am asking about more thiamine, magnesium and a sitter. Telephone orders received at 1035, read back and verified.",
+   "task": "tp2"
+  },
+  {
+   "day": 2,
+   "time": "1100",
+   "by": "Primary nurse",
+   "text": "Sitter at the bedside from 1100. Magnesium sulfate 2 g IV started at 1100. Neurological checks every 2 hours."
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "text": "Thiamine 500 mg IV given at 1200. Oriented to person only; calm; nystagmus on looking to the side; sways when sitting. P 104 beats/min, BP 140/84 mm Hg. CIWA-Ar 7. Sitter at the bedside. Lunch changed to soft, cool, bland foods (the client could not eat toast, juice and chili because of the sore tongue).",
+   "task": "tp3"
+  },
+  {
+   "day": 2,
+   "time": "1600",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Reassessment",
+   "text": "Oriented to person and place, not the date. Nystagmus only on far gaze; sits without support; stands with two people, gait wide-based. P 96 beats/min, BP 134/80 mm Hg, T 37.1° C. CIWA-Ar 5. Ate soft foods and a supplement at 1500. Mg 0.78 mmol/L at 1500.",
+   "task": "tp4"
+  }
+ ],
+ "assessments": [
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Shift assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Alert, oriented; fine tremor; numbness and tingling of both feet."
+    ],
+    [
+     "Respiratory",
+     "RR 18 breaths/min, clear."
+    ],
+    [
+     "Cardiovascular",
+     "P 102 beats/min, regular; capillary refill under 3 seconds; no edema."
+    ],
+    [
+     "Gastrointestinal",
+     "Sore, smooth, red tongue; poor appetite; abdomen soft."
+    ],
+    [
+     "Genitourinary",
+     "Voiding dark yellow urine."
+    ],
+    [
+     "Musculoskeletal",
+     "Wide-based, unsteady gait."
+    ],
+    [
+     "Integumentary",
+     "Pale; slight scleral icterus; cracked corners of the mouth."
+    ]
+   ],
+   "task": "tp1",
+   "scoring": {
+    "expect": {
+     "Neurological": [
+      "Alert",
+      "Oriented to person, place and time",
+      "Numbness or tingling"
+     ],
+     "Respiratory": [
+      "Unlaboured",
+      "Breath sounds clear"
+     ],
+     "Cardiovascular": [
+      "Capillary refill under 3 seconds",
+      "No edema"
+     ],
+     "Gastrointestinal": [
+      "Sore, smooth tongue",
+      "Poor appetite"
+     ],
+     "Genitourinary": [
+      "Voiding"
+     ],
+     "Musculoskeletal": [
+      "Unsteady gait"
+     ],
+     "Integumentary": [
+      "Pale"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Confused"
+     ],
+     "Musculoskeletal": [
+      "Steady gait"
+     ],
+     "Integumentary": [
+      "Petechiae"
+     ],
+     "Gastrointestinal": [
+      "Black or bloody stool"
+     ]
+    }
+   }
+  },
+  {
+   "day": 2,
+   "time": "1025",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Focused assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Confused, oriented to person only; nystagmus; double vision; moves all limbs."
+    ],
+    [
+     "Musculoskeletal",
+     "Cannot sit without support."
+    ],
+    [
+     "Integumentary",
+     "Mild sweating."
+    ],
+    [
+     "Psychosocial",
+     "Restless."
+    ]
+   ],
+   "task": "tp2",
+   "scoring": {
+    "expect": {
+     "Neurological": [
+      "Confused",
+      "Moves all limbs"
+     ],
+     "Musculoskeletal": [
+      "Unsteady gait"
+     ],
+     "Integumentary": [
+      "Diaphoretic"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Oriented to person, place and time",
+      "Weakness"
+     ],
+     "Musculoskeletal": [
+      "Steady gait"
+     ]
+    }
+   }
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Focused assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Drowsy at times; oriented to person only; nystagmus."
+    ],
+    [
+     "Gastrointestinal",
+     "Sore tongue; poor appetite."
+    ],
+    [
+     "Musculoskeletal",
+     "Sways when sitting."
+    ],
+    [
+     "Psychosocial",
+     "Calm; sitter at the bedside."
+    ]
+   ],
+   "task": "tp3",
+   "scoring": {
+    "expect": {
+     "Neurological": [
+      "Confused"
+     ],
+     "Gastrointestinal": [
+      "Sore, smooth tongue",
+      "Poor appetite"
+     ],
+     "Psychosocial": [
+      "Calm"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Oriented to person, place and time"
+     ],
+     "Gastrointestinal": [
+      "Tolerating diet"
+     ]
+    }
+   }
+  },
+  {
+   "day": 2,
+   "time": "1600",
+   "by": "Primary nurse",
+   "role": "student",
+   "title": "Focused assessment",
+   "systems": [
+    [
+     "Neurological",
+     "Oriented to person and place; feet numb."
+    ],
+    [
+     "Gastrointestinal",
+     "Ate soft foods."
+    ],
+    [
+     "Musculoskeletal",
+     "Stands with two people; unsteady gait."
+    ]
+   ],
+   "task": "tp4",
+   "scoring": {
+    "expect": {
+     "Neurological": [
+      "Alert",
+      "Numbness or tingling"
+     ],
+     "Musculoskeletal": [
+      "Unsteady gait"
+     ]
+    },
+    "avoid": {
+     "Neurological": [
+      "Oriented to person, place and time"
+     ],
+     "Musculoskeletal": [
+      "Steady gait"
+     ]
+    }
+   }
+  }
+ ],
+ "admissionHistory": {
+  "day": 1,
+  "time": "1600",
+  "by": "Evening nurse",
+  "sections": [
+   [
+    "Reason for admission (client’s words)",
+    "“My legs gave out in the kitchen. I have been wobbly for months.”"
+   ],
+   [
+    "Alcohol and diet",
+    "About 8 beers a day; little food; no withdrawal seizures before. Would like help to cut down."
+   ],
+   [
+    "Support",
+    "Lives alone; a brother nearby; drives a delivery truck."
+   ]
+  ]
+ },
+ "vitals": [
+  {
+   "day": 1,
+   "time": "1600",
+   "by": "Evening nurse",
+   "t": 37.1,
+   "p": 104,
+   "rr": 18,
+   "sbp": 140,
+   "dbp": 86,
+   "spo2": 97,
+   "pain": 3
+  },
+  {
+   "day": 2,
+   "time": "0300",
+   "by": "Night nurse",
+   "t": 37.4,
+   "p": 114,
+   "rr": 20,
+   "sbp": 152,
+   "dbp": 90,
+   "spo2": 96
+  },
+  {
+   "day": 2,
+   "time": "0800",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 37.2,
+   "p": 102,
+   "rr": 18,
+   "sbp": 138,
+   "dbp": 84,
+   "spo2": 97,
+   "pain": 3,
+   "task": "tp1"
+  },
+  {
+   "day": 2,
+   "time": "1025",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 37.4,
+   "p": 112,
+   "rr": 20,
+   "sbp": 146,
+   "dbp": 88,
+   "spo2": 96,
+   "task": "tp2"
+  },
+  {
+   "day": 2,
+   "time": "1230",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 37.3,
+   "p": 104,
+   "rr": 18,
+   "sbp": 140,
+   "dbp": 84,
+   "spo2": 97,
+   "task": "tp3"
+  },
+  {
+   "day": 2,
+   "time": "1600",
+   "by": "Primary nurse",
+   "role": "student",
+   "t": 37.1,
+   "p": 96,
+   "rr": 16,
+   "sbp": 134,
+   "dbp": 80,
+   "spo2": 97,
+   "task": "tp4"
+  },
+  {
+   "day": 2,
+   "time": "1830",
+   "by": "Primary nurse",
+   "t": 37.0,
+   "p": 94,
+   "rr": 16,
+   "sbp": 132,
+   "dbp": 80,
+   "spo2": 97
+  }
+ ],
+ "orders": [
+  {
+   "id": "o1",
+   "day": 1,
+   "time": "1500",
+   "type": "Admission",
+   "text": "Admit to the medical unit, Internal medicine service. Condition: fair."
+  },
+  {
+   "id": "o2",
+   "day": 1,
+   "time": "1500",
+   "type": "Admission",
+   "text": "Code status: full code."
+  },
+  {
+   "id": "o3",
+   "day": 1,
+   "time": "1500",
+   "type": "Nursing",
+   "text": "Vital signs and CIWA-Ar every 4 hours. Fall precautions; bed alarm. Notify for CIWA-Ar 20 or more, seizure, new confusion, or SBP above 170 mm Hg."
+  },
+  {
+   "id": "o4",
+   "day": 1,
+   "time": "1500",
+   "type": "Diet",
+   "text": "Regular, soft diet; nutritional supplement twice daily. Dietitian consult."
+  },
+  {
+   "id": "o5",
+   "day": 1,
+   "time": "1500",
+   "type": "IV",
+   "text": "0.9% sodium chloride with potassium chloride 20 mmol/L IV at 100 mL/h. No dextrose-containing fluids before thiamine."
+  },
+  {
+   "id": "o6",
+   "day": 1,
+   "time": "1500",
+   "type": "Medication",
+   "text": "Thiamine 100 mg IV daily at 0800.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1035",
+     "status": "Discontinued",
+     "note": "Replaced by thiamine 500 mg IV every 8 hours"
+    }
+   ]
+  },
+  {
+   "id": "o7",
+   "day": 1,
+   "time": "1500",
+   "type": "Medication",
+   "text": "Cyanocobalamin 1000 mcg IM daily at 0800 for 7 days."
+  },
+  {
+   "id": "o8",
+   "day": 1,
+   "time": "1500",
+   "type": "Medication",
+   "text": "Folic acid 1 mg PO daily at 0800."
+  },
+  {
+   "id": "o9",
+   "day": 1,
+   "time": "1500",
+   "type": "Medication",
+   "text": "Multivitamin 1 tablet PO daily at 0800."
+  },
+  {
+   "id": "o10",
+   "day": 1,
+   "time": "1500",
+   "type": "Medication",
+   "text": "Lorazepam 2 mg PO every hour as needed for CIWA-Ar 10 or more. Hold for sedation or RR below 12 breaths/min."
+  },
+  {
+   "id": "o11",
+   "day": 1,
+   "time": "1500",
+   "type": "Laboratory",
+   "text": "Methylmalonic acid and homocysteine (sent Day 1). CBC, reticulocytes, electrolytes, Mg at 0600.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "0650",
+     "status": "Resulted"
+    }
+   ]
+  },
+  {
+   "id": "o12",
+   "day": 1,
+   "time": "1500",
+   "type": "Consult",
+   "text": "Social work: alcohol use disorder, treatment options."
+  },
+  {
+   "id": "o13",
+   "day": 2,
+   "time": "1035",
+   "type": "Medication",
+   "mode": "Telephone order, read back and verified",
+   "text": "Thiamine 500 mg IV every 8 hours (1200, 2000, 0400) for 3 days."
+  },
+  {
+   "id": "o14",
+   "day": 2,
+   "time": "1035",
+   "type": "Medication",
+   "mode": "Telephone order, read back and verified",
+   "text": "Magnesium sulfate 2 g IV in 50 mL over 2 hours now."
+  },
+  {
+   "id": "o15",
+   "day": 2,
+   "time": "1035",
+   "type": "Nursing",
+   "mode": "Telephone order, read back and verified",
+   "text": "Neurological checks every 2 hours. Constant observation (sitter)."
+  },
+  {
+   "id": "o16",
+   "day": 2,
+   "time": "1035",
+   "type": "Laboratory",
+   "mode": "Telephone order, read back and verified",
+   "text": "Mg at 1500.",
+   "changes": [
+    {
+     "day": 2,
+     "time": "1520",
+     "status": "Resulted"
+    }
+   ]
+  }
+ ],
+ "mar": [
+  {
+   "id": "m-thia",
+   "order": "o6",
+   "name": "Thiamine",
+   "dose": "100 mg",
+   "route": "IV",
+   "kind": "scheduled",
+   "times": [
+    "0800"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1600",
+     "by": "Evening nurse",
+     "status": "Given",
+     "note": "First dose, before any glucose"
+    },
+    {
+     "day": 2,
+     "time": "0800",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "for": "0800",
+     "task": "tp1"
+    }
+   ]
+  },
+  {
+   "id": "m-b12",
+   "order": "o7",
+   "name": "Cyanocobalamin",
+   "dose": "1000 mcg",
+   "route": "IM",
+   "kind": "scheduled",
+   "times": [
+    "0800"
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1600",
+     "by": "Evening nurse",
+     "status": "Given",
+     "note": "Right deltoid, first dose"
+    },
+    {
+     "day": 2,
+     "time": "0800",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "for": "0800",
+     "note": "Left deltoid",
+     "task": "tp1"
+    }
+   ]
+  },
+  {
+   "id": "m-fol",
+   "order": "o8",
+   "name": "Folic acid",
+   "dose": "1 mg",
+   "route": "PO",
+   "kind": "scheduled",
+   "times": [
+    "0800"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0800",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "for": "0800",
+     "task": "tp1"
+    }
+   ]
+  },
+  {
+   "id": "m-mvi",
+   "order": "o9",
+   "name": "Multivitamin",
+   "dose": "1 tablet",
+   "route": "PO",
+   "kind": "scheduled",
+   "times": [
+    "0800"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0800",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "for": "0800",
+     "task": "tp1"
+    }
+   ]
+  },
+  {
+   "id": "m-thia-hi",
+   "order": "o13",
+   "name": "Thiamine (high dose)",
+   "dose": "500 mg",
+   "route": "IV",
+   "kind": "scheduled",
+   "times": [
+    "1200",
+    "2000",
+    "0400"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "1200",
+     "by": "Primary nurse",
+     "role": "student",
+     "status": "Given",
+     "for": "1200",
+     "task": "tp3"
+    }
+   ]
+  },
+  {
+   "id": "m-mg",
+   "order": "o14",
+   "name": "Magnesium sulfate",
+   "dose": "2 g in 50 mL",
+   "route": "IV over 2 hours",
+   "kind": "once",
+   "admin": [
+    {
+     "day": 2,
+     "time": "1100",
+     "by": "Primary nurse",
+     "status": "Started"
+    },
+    {
+     "day": 2,
+     "time": "1300",
+     "by": "Primary nurse",
+     "status": "Completed"
+    }
+   ]
+  },
+  {
+   "id": "m-lzp",
+   "order": "o10",
+   "name": "Lorazepam",
+   "dose": "2 mg",
+   "route": "PO",
+   "kind": "prn",
+   "everyHours": 1,
+   "prnReasons": [
+    "CIWA-Ar 10 or more"
+   ],
+   "admin": [
+    {
+     "day": 2,
+     "time": "0300",
+     "by": "Night nurse",
+     "status": "Given",
+     "note": "CIWA-Ar 12"
+    }
+   ]
+  },
+  {
+   "id": "m-ivf",
+   "order": "o5",
+   "name": "0.9% sodium chloride with potassium chloride 20 mmol/L",
+   "dose": "100 mL/h",
+   "route": "IV continuous",
+   "kind": "continuous",
+   "rates": [
+    {
+     "day": 1,
+     "time": "1500",
+     "rate": 100
+    }
+   ],
+   "admin": [
+    {
+     "day": 1,
+     "time": "1500",
+     "by": "Evening nurse",
+     "status": "Started",
+     "note": "100 mL/h"
+    }
+   ]
+  }
+ ],
+ "sbarResponse": {
+  "provider": "Internal medicine service",
+  "says": "With confusion, nystagmus and ataxia in someone who drinks heavily, I am treating this as Wernicke encephalopathy. Give thiamine 500 mg IV every 8 hours for 3 days, the first dose at 1200, and keep any dextrose away until it is in. Magnesium sulfate 2 g IV over 2 hours now, because thiamine does not work well when magnesium is low; repeat the Mg at 1500. Neurological checks every 2 hours and a sitter. Keep using the CIWA protocol. Call me for a seizure, a CIWA of 20 or more, or if the confusion gets worse.",
+  "orders": [
+   "o13",
+   "o14",
+   "o15",
+   "o16"
+  ]
+ },
+ "labs": [
+  {
+   "name": "Hemoglobin",
+   "range": "Male: 125–170 g/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "86",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "84",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "1700",
+     "value": "83",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "name": "MCV",
+   "range": "80–100 fL",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "121",
+     "flag": "H"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "120",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "WBC",
+   "range": "3.5–10.5 × 10⁹/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "3.6"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "3.4",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "name": "Platelet count",
+   "range": "130–380 × 10⁹/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "98",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "96",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "name": "Reticulocytes",
+   "range": "0.5%–1.5%",
+   "results": [
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "0.6%"
+    },
+    {
+     "day": 2,
+     "time": "1700",
+     "value": "0.7%"
+    }
+   ]
+  },
+  {
+   "name": "Folate",
+   "range": "≥ 10.0 nmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "4.2",
+     "flag": "L"
+    }
+   ]
+  },
+  {
+   "name": "Vitamin B12",
+   "range": "133–675 pmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "168"
+    }
+   ]
+  },
+  {
+   "name": "Methylmalonic acid",
+   "range": "≤ 0.40 µmol/L",
+   "results": [
+    {
+     "day": 2,
+     "time": "1700",
+     "value": "0.62",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Homocysteine",
+   "range": "≤ 15 µmol/L",
+   "results": [
+    {
+     "day": 2,
+     "time": "1700",
+     "value": "34",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "LDH",
+   "range": "100–205 IU/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "640",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Bilirubin (total)",
+   "range": "3–17 µmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "28",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "AST",
+   "range": "15–37 IU/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "96",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "GGT",
+   "range": "Male: 15.0–85.0 IU/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "310",
+     "flag": "H"
+    }
+   ]
+  },
+  {
+   "name": "Magnesium",
+   "range": "0.74–1.03 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "0.58",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "0.62",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "1500",
+     "value": "0.78"
+    }
+   ]
+  },
+  {
+   "name": "Potassium",
+   "range": "3.5–5.1 mmol/L",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "3.3",
+     "flag": "L"
+    },
+    {
+     "day": 2,
+     "time": "0600",
+     "value": "3.7"
+    }
+   ]
+  },
+  {
+   "name": "Peripheral blood smear",
+   "range": "",
+   "results": [
+    {
+     "day": 1,
+     "time": "1430",
+     "value": "Oval macrocytes; hypersegmented neutrophils (6 lobes)"
+    }
+   ]
+  }
+ ],
+ "imaging": [
+  {
+   "title": "CT head without contrast",
+   "day": 1,
+   "time": "1300",
+   "text": "No bleed or fracture. Mild generalized atrophy."
+  }
+ ],
+ "micro": [],
+ "infusions": [
+  {
+   "name": "IV 0.9% sodium chloride with KCl 20 mmol/L",
+   "rates": [
+    {
+     "day": 1,
+     "time": "1500",
+     "rate": 100
+    }
+   ]
+  }
+ ],
+ "io": [
+  {
+   "day": 2,
+   "time": "0700",
+   "by": "Night nurse",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 240,
+   "note": "Supplement"
+  },
+  {
+   "day": 2,
+   "time": "0730",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 450,
+   "note": "Dark yellow",
+   "task": "tp1"
+  },
+  {
+   "day": 2,
+   "time": "1500",
+   "by": "Primary nurse",
+   "kind": "intake",
+   "route": "Oral",
+   "amount": 360,
+   "note": "Supplement and water"
+  },
+  {
+   "day": 2,
+   "time": "1800",
+   "by": "Primary nurse",
+   "role": "student",
+   "kind": "output",
+   "route": "Urine",
+   "amount": 1200,
+   "note": "Since 0730, yellow",
+   "task": "tp5"
+  }
+ ],
+ "glucose": [
+  {
+   "day": 1,
+   "time": "1400",
+   "by": "Evening nurse",
+   "value": 4.8,
+   "note": "On admission"
+  },
+  {
+   "day": 2,
+   "time": "1025",
+   "by": "Primary nurse",
+   "role": "student",
+   "value": 5.4,
+   "note": "New confusion",
+   "task": "tp2"
+  }
+ ],
+ "weights": [
+  {
+   "day": 1,
+   "time": "1600",
+   "by": "Evening nurse",
+   "kg": 61.0,
+   "note": "Bed scale; about 8 kg lost in 6 months"
+  }
+ ],
+ "lines": [
+  {
+   "name": "Peripheral IV, 20 G, left forearm",
+   "inserted": {
+    "day": 1,
+    "time": "1230"
+   },
+   "insertedBy": "Emergency department nurse",
+   "checks": [
+    {
+     "day": 2,
+     "time": "0000",
+     "by": "Night nurse",
+     "text": "No redness or swelling; infusing."
+    },
+    {
+     "day": 2,
+     "time": "0830",
+     "by": "Primary nurse",
+     "role": "student",
+     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "task": "tp1",
+     "scoring": {
+      "expect": [
+       "No redness",
+       "No swelling",
+       "No pain at the site",
+       "Flushes easily",
+       "Dressing dry and intact"
+      ],
+      "avoid": [
+       "Redness",
+       "Swelling",
+       "Pain at the site",
+       "Leaking",
+       "Dressing loose or wet"
+      ]
+     }
+    },
+    {
+     "day": 2,
+     "time": "1600",
+     "by": "Primary nurse",
+     "text": "No redness or swelling; infusing."
+    }
+   ]
+  }
+ ],
+ "respiratory": [],
+ "riskScores": [
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "tool": "Morse fall scale",
+   "bands": [
+    [
+     0,
+     24,
+     "Low risk"
+    ],
+    [
+     25,
+     44,
+     "Moderate risk"
+    ],
+    [
+     45,
+     125,
+     "High risk"
+    ]
+   ],
+   "items": [
+    [
+     "History of falling",
+     "Yes, in the past 3 months",
+     25
+    ],
+    [
+     "Secondary diagnosis",
+     "Yes",
+     15
+    ],
+    [
+     "Ambulatory aid",
+     "Holds on to furniture",
+     30
+    ],
+    [
+     "IV or heparin lock",
+     "Yes",
+     20
+    ],
+    [
+     "Gait",
+     "Impaired",
+     20
+    ],
+    [
+     "Mental status",
+     "Overestimates or forgets limits",
+     15
+    ]
+   ],
+   "task": "tp1"
+  },
+  {
+   "day": 2,
+   "time": "0830",
+   "by": "Primary nurse",
+   "role": "student",
+   "tool": "Braden scale",
+   "lowIsRisk": true,
+   "bands": [
+    [
+     6,
+     9,
+     "Very high risk"
+    ],
+    [
+     10,
+     12,
+     "High risk"
+    ],
+    [
+     13,
+     14,
+     "Moderate risk"
+    ],
+    [
+     15,
+     18,
+     "Mild risk"
+    ],
+    [
+     19,
+     23,
+     "No risk"
+    ]
+   ],
+   "items": [
+    [
+     "Sensory perception",
+     "Slightly limited",
+     3
+    ],
+    [
+     "Moisture",
+     "Occasionally moist",
+     3
+    ],
+    [
+     "Activity",
+     "Walks occasionally",
+     3
+    ],
+    [
+     "Mobility",
+     "Slightly limited",
+     3
+    ],
+    [
+     "Nutrition",
+     "Probably inadequate",
+     2
+    ],
+    [
+     "Friction and shear",
+     "Potential problem",
+     2
+    ]
+   ],
+   "task": "tp1"
+  }
+ ],
+ "carePlanProblems": [
+  "Risk for falls",
+  "Acute confusion",
+  "Imbalanced nutrition: less than body requirements",
+  "Impaired oral mucous membrane",
+  "Risk for injury",
+  "Activity intolerance",
+  "Disturbed sensory perception",
+  "Ineffective health management",
+  "Deficient knowledge"
+ ],
+ "teachingTopics": [
+  "Why B12 and folic acid are both needed",
+  "Thiamine and alcohol",
+  "Eating with a sore tongue",
+  "Folate-rich foods",
+  "Preventing falls at home",
+  "Getting help to stop drinking"
+ ],
+ "carePlans": [
+  {
+   "id": "cp-falls",
+   "day": 2,
+   "time": "0845",
+   "by": "Primary nurse",
+   "role": "student",
+   "problem": "Risk for falls",
+   "priority": 1,
+   "relatedTo": "Risk factors: fall last week, numb feet with poor position sense, wide-based unsteady gait, Hb 84 g/L, alcohol withdrawal, lorazepam overnight, gets up alone (Morse 125).",
+   "evidence": "",
+   "goal": "Through the shift, the client has no falls and calls for help before getting up.",
+   "interventions": [
+    [
+     "Bed low and locked, bed alarm on, call bell and urinal within reach.",
+     "Reduces unassisted trips and alerts staff."
+    ],
+    [
+     "Help with every transfer and walk; non-slip socks.",
+     "The client cannot feel where the feet are."
+    ],
+    [
+     "Check orientation and CIWA-Ar every 4 hours and with any change.",
+     "Confusion and withdrawal raise the fall risk."
+    ],
+    [
+     "Give thiamine, B12 and folic acid as ordered.",
+     "Treats the causes of the neuropathy, ataxia and anemia."
+    ],
+    [
+     "Toilet the client every 2 hours while awake.",
+     "Prevents rushed trips to the bathroom."
+    ]
+   ],
+   "task": "tp1",
+   "scoring": {
+    "accept": [
+     "Risk for falls",
+     "Risk for injury"
+    ],
+    "priority": [
+     1
+    ]
+   }
+  },
+  {
+   "id": "cp-nutr",
+   "day": 2,
+   "time": "1600",
+   "by": "Primary nurse",
+   "role": "student",
+   "problem": "Imbalanced nutrition: less than body requirements",
+   "priority": 2,
+   "relatedTo": "Related to alcohol replacing meals and a sore tongue that makes eating painful.",
+   "evidence": "Lost about 8 kg in 6 months; folate 4.2 nmol/L; smooth, red, sore tongue; pushed away lunch.",
+   "goal": "By discharge, the client eats at least half of each meal and drinks 2 supplements a day.",
+   "interventions": [
+    [
+     "Offer soft, cool, bland foods; avoid hot, spicy and acidic foods.",
+     "Less pain from the sore tongue."
+    ],
+    [
+     "Mouth care with a soft brush and saline rinses; no alcohol-based mouthwash.",
+     "Soothes the mucosa; alcohol stings and dries."
+    ],
+    [
+     "Record intake and weigh twice weekly.",
+     "Shows whether intake is improving."
+    ],
+    [
+     "Work with the dietitian on folate-rich foods the client likes.",
+     "Preferred foods improve intake after discharge."
+    ]
+   ],
+   "task": "tp4",
+   "scoring": {
+    "accept": [
+     "Imbalanced nutrition: less than body requirements",
+     "Impaired oral mucous membrane",
+     "Acute confusion"
+    ],
+    "priority": [
+     1,
+     2
+    ]
+   }
+  }
+ ],
+ "carePlanEvaluations": [
+  {
+   "plan": "cp-falls",
+   "day": 2,
+   "time": "1830",
+   "by": "Primary nurse",
+   "role": "student",
+   "status": "Partly met",
+   "text": "No falls. At 1020 the client tried to get up alone while confused (bed alarm, guided back to bed); a sitter has been at the bedside since 1100. Oriented to person and place at 1830; gait still unsteady.",
+   "next": "Revise the plan",
+   "revision": "Keep the sitter while confused; two people for transfers until the gait improves.",
+   "task": "tp5"
+  }
+ ],
+ "interprofessional": [
+  {
+   "day": 2,
+   "time": "1500",
+   "by": "Primary nurse",
+   "discipline": "Dietitian",
+   "communication": "Discussed at interprofessional rounds",
+   "problem": "Poor intake, folate deficiency, sore tongue.",
+   "goal": "Half of each meal and 2 supplements a day.",
+   "plan": "Soft, cool diet; supplements twice daily; folate-rich food list for home."
+  },
+  {
+   "day": 2,
+   "time": "1830",
+   "by": "Primary nurse",
+   "role": "student",
+   "discipline": "Social work",
+   "communication": "Referral sent",
+   "problem": "Alcohol use disorder; the client asked for help to cut down; lives alone.",
+   "goal": "The client chooses a treatment option before discharge.",
+   "plan": "Social worker to meet the client and brother tomorrow (once less confused): withdrawal management, addiction services, support groups, medication options with the provider.",
+   "task": "tp5",
+   "scoring": {
+    "accept": [
+     "Social work",
+     "Dietitian"
+    ]
+   }
+  }
+ ],
+ "teaching": [
+  {
+   "day": 2,
+   "time": "1700",
+   "by": "Primary nurse",
+   "role": "student",
+   "topic": "Why B12 and folic acid are both needed",
+   "learners": [
+    "Client",
+    "Other family member"
+   ],
+   "readiness": [
+    "Asks questions",
+    "Wants to learn",
+    "Tired"
+   ],
+   "barriers": "The client is still confused; the brother will help after discharge. Kept it short and will repeat it with the client tomorrow.",
+   "methods": [
+    "Explanation",
+    "Written handout",
+    "Teach-back"
+   ],
+   "content": "Heavy drinking and little food used up folate and thiamine; the B12 level is also low enough to matter. Without folate and B12 the bone marrow makes large, faulty red cells. Folic acid alone could fix the blood count while the nerves in the feet keep getting worse, so B12 shots are given with it. Thiamine prevents and treats the brain problem causing the confusion and unsteadiness. The blood count improves over weeks; the numbness may improve slowly or not completely. Stopping alcohol and eating regular meals prevent it from coming back.",
+   "response": [
+    "Teach-back correct"
+   ],
+   "evaluation": "The brother said, “The B12 shots protect the nerves, the folic acid makes the blood, and the thiamine is for the brain. Drinking and not eating caused it.” The client nodded and said, “No more beer instead of food.”",
+   "followUp": "Repeat with the client tomorrow when less confused; social work and dietitian visits.",
+   "task": "tp5",
+   "scoring": {
+    "accept": [
+     "Why B12 and folic acid are both needed",
+     "Thiamine and alcohol"
+    ],
+    "acceptRegex": "b12|folic|folate|thiamine",
+    "learners": [
+     "Other family member"
+    ],
+    "methods": [
+     "Teach-back"
+    ]
+   }
+  }
+ ],
+ "handoffs": [
+  {
+   "day": 2,
+   "time": "1845",
+   "by": "Primary nurse",
+   "role": "student",
+   "format": "ISBAR",
+   "to": "Evening nurse",
+   "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 4C-07: J. M., MRN 0019 8835.",
+   "situation": "54-year-old with megaloblastic anemia (folate and B12) and alcohol use disorder who developed probable Wernicke encephalopathy at 1020; improving on high-dose thiamine.",
+   "background": "Admitted Day 1 after a fall; Hb 84 g/L, MCV 120 fL, folate 4.2 nmol/L, B12 168 pmol/L, methylmalonic acid 0.62 µmol/L (B12 deficiency too). Sore tongue, numb feet, wide-based gait. Last drink Day 1 at 0500; lorazepam 2 mg at 0300 (CIWA-Ar 12). At 1020 confused, nystagmus, truncal ataxia; glucose 5.4 mmol/L. Thiamine 500 mg IV at 1200; Mg 2 g IV 1100–1300 (Mg 0.78 at 1500). B12 IM, folic acid and multivitamin given at 0800. No allergies.",
+   "assessment": "At 1830: P 94 beats/min, BP 132/80 mm Hg, T 37.0° C, SpO₂ 97%. Oriented to person and place; nystagmus only on far gaze; stands with two people. CIWA-Ar 4. Eating soft foods. Sitter at the bedside.",
+   "recommendation": "Thiamine 500 mg IV at 2000 and 0400; no dextrose fluids before thiamine.\nNeurological checks every 2 hours; CIWA-Ar every 4 hours (lorazepam for 10 or more); call for a seizure, CIWA-Ar 20 or more or worse confusion.\nSitter and bed alarm; two people for transfers.\nSoft, cool foods; social work and dietitian tomorrow.",
+   "synthesis": true,
+   "task": "tp5"
+  }
+ ],
+ "checkpoints": [
+  {
+   "id": "cj1",
+   "tp": "tp1",
+   "title": "Which anemia?",
+   "intro": "Compare the client’s results with the patterns of other anemias.",
+   "questions": [
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mc",
+      "preamble": "",
+      "stem": "The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.",
+      "matrix": {
+       "firstColumnHeader": "Pattern of results",
+       "columns": [
+        "Megaloblastic anemia",
+        "Iron deficiency anemia",
+        "Aplastic anemia",
+        "Anemia of chronic kidney disease"
+       ],
+       "rows": [
+        {
+         "text": "Hb 84 g/L, MCV 120 fL, hypersegmented neutrophils, folate low, LDH high",
+         "correctIndex": 0
+        },
+        {
+         "text": "Hb 76 g/L, MCV 70 fL, ferritin 4 µg/L, TIBC high",
+         "correctIndex": 1
+        },
+        {
+         "text": "Hb 70 g/L, MCV 94 fL, WBC 1.1 × 10⁹/L, platelets 9 × 10⁹/L, empty bone marrow",
+         "correctIndex": 2
+        },
+        {
+         "text": "Hb 95 g/L, MCV 88 fL, ferritin 300 µg/L, creatinine 420 µmol/L",
+         "correctIndex": 3
+        }
+       ]
+      },
+      "explanation": "<b>Megaloblastic anemia</b> (this client): without folate or B12 the cells cannot make DNA, so they grow large (MCV above 100 fL, often above 115) and many die in the marrow (high LDH and bilirubin). Hypersegmented neutrophils are a classic sign; the WBC and platelets can be low too. Alcohol alone raises the MCV, but rarely above 110 fL and without hypersegmented neutrophils.<br><br><b>Iron deficiency:</b> small cells, low ferritin. <b>Aplastic anemia:</b> all three cell lines very low, normal-sized or slightly large cells, an empty marrow. <b>Anemia of CKD:</b> normal-sized cells, a high creatinine (too little erythropoietin)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj2",
+   "tp": "tp2",
+   "title": "A change in the client",
+   "intro": "The client is confused, sways when sitting and has jerking eye movements.",
+   "questions": [
+    {
+     "step": 2,
+     "question": {
+      "type": "dropdown_cloze",
+      "preamble": "",
+      "stem": "Complete the following sentence by choosing from the lists of options.",
+      "cloze": {
+       "text": "The client is most likely experiencing [[drop0]], as shown by [[drop1]], and the nurse should expect [[drop2]].",
+       "dropdowns": [
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "alcohol withdrawal delirium",
+           "correct": false
+          },
+          {
+           "text": "hypoglycemia",
+           "correct": false
+          },
+          {
+           "text": "Wernicke encephalopathy",
+           "correct": true
+          },
+          {
+           "text": "a stroke",
+           "correct": false
+          }
+         ]
+        },
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "new confusion with nystagmus and truncal ataxia",
+           "correct": true
+          },
+          {
+           "text": "a CIWA-Ar score of 9",
+           "correct": false
+          },
+          {
+           "text": "a glucose of 5.4 mmol/L",
+           "correct": false
+          }
+         ]
+        },
+        {
+         "placeholder": "Select...",
+         "options": [
+          {
+           "text": "D5W to be started to protect the brain",
+           "correct": false
+          },
+          {
+           "text": "high-dose IV thiamine before any glucose-containing fluid",
+           "correct": true
+          },
+          {
+           "text": "lorazepam under the withdrawal protocol",
+           "correct": false
+          }
+         ]
+        }
+       ]
+      },
+      "explanation": "Confusion, abnormal eye movements (nystagmus, double vision) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from a lack of thiamine, common with heavy drinking and poor eating. High-dose IV thiamine is urgent; glucose given first uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia. A CIWA-Ar of 9 is below the protocol threshold of 10, and withdrawal delirium brings severe tremor, sweating, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj3",
+   "tp": "tp3",
+   "title": "Treatment and comfort",
+   "intro": "The client has had high-dose thiamine and cannot eat the lunch tray.",
+   "questions": [
+    {
+     "step": 3,
+     "question": {
+      "type": "matrix_mc",
+      "preamble": "",
+      "stem": "For each nursing action, specify whether it is indicated or not indicated for the client at this time.",
+      "matrix": {
+       "firstColumnHeader": "Nursing action",
+       "columns": [
+        "Indicated",
+        "Not indicated"
+       ],
+       "rows": [
+        {
+         "text": "Give cyanocobalamin with the folic acid as ordered",
+         "correctIndex": 0
+        },
+        {
+         "text": "Give folic acid alone until the methylmalonic acid result is back",
+         "correctIndex": 1
+        },
+        {
+         "text": "Offer soft, cool, bland foods",
+         "correctIndex": 0
+        },
+        {
+         "text": "Use an alcohol-based mouthwash after meals",
+         "correctIndex": 1
+        },
+        {
+         "text": "Keep the sitter at the bedside while the client is confused",
+         "correctIndex": 0
+        },
+        {
+         "text": "Encourage the client to walk alone to the bathroom to improve balance",
+         "correctIndex": 1
+        }
+       ]
+      },
+      "explanation": "<b>Indicated:</b> B12 is given with folic acid until B12 deficiency is ruled out, because folic acid alone can correct the anemia while the nerve damage from B12 deficiency goes on. A smooth, sore tongue (glossitis) hurts with hot, spicy or acidic food. A confused client with poor balance needs constant observation to prevent falls.<br><br><b>Not indicated:</b> waiting for the result while giving folic acid alone risks the nerves. Alcohol-based mouthwash stings and dries the sore mouth. Walking alone with ataxia and numb feet leads to falls."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cj4",
+   "tp": "tp5",
+   "title": "End of shift",
+   "intro": "Compare the client now with earlier findings, before you give the handoff report.",
+   "questions": [
+    {
+     "step": 5,
+     "question": {
+      "type": "matrix_mc",
+      "preamble": "",
+      "stem": "The nurse compares the client’s findings at the end of the shift with earlier findings. For each finding, specify whether it shows that the client’s condition has improved, not changed or worsened.",
+      "matrix": {
+       "firstColumnHeader": "Finding",
+       "columns": [
+        "Improved",
+        "No change",
+        "Worsened"
+       ],
+       "rows": [
+        {
+         "text": "Oriented to person and place (person only at 1025)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Nystagmus only on far gaze (on looking to either side at 1025)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Hb 83 g/L (84 g/L at 0600)",
+         "correctIndex": 1
+        },
+        {
+         "text": "Mg 0.78 mmol/L (0.62 mmol/L at 0600)",
+         "correctIndex": 0
+        },
+        {
+         "text": "Numbness of both feet (numb at 0800)",
+         "correctIndex": 1
+        }
+       ]
+      },
+      "explanation": "<b>Improved:</b> eye signs and confusion often improve within hours to days of high-dose thiamine; magnesium was replaced.<br><br><b>No change (expected):</b> the hemoglobin does not rise on the first day: the reticulocytes rise in 3–5 days and the hemoglobin over the following weeks. Nerve damage from B12 deficiency recovers slowly over months and may not recover completely, which is why B12 was started early."
+     }
+    }
+   ]
+  }
+ ]
+}
