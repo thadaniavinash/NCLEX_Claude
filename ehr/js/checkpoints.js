@@ -9,7 +9,7 @@
    until it is finished. Answers are kept in work.checkpoints[id] = { answers, submitted, scores, step,
    done, startedAt, doneAt } in the same browser record as the charting, and in the backup file. */
 
-const CJ_STEP_NAMES = ['Recognize cues', 'Analyze cues', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
+const CJ_STEP_NAMES = ['Recognize findings', 'Analyze findings', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
 
 const checkpointUI = { id: null, review: false, ready: false, frame: null, minimized: false };
 

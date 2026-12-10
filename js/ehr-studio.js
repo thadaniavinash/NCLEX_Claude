@@ -15,7 +15,7 @@ const EHR_SITE_DIR = 'ehr/';
 const EHR_PREVIEW_KEY = 'cjl_ehr_studio_preview';      // read by ehr/js/main.js (STUDIO_PREVIEW_KEY)
 const EHR_DRAFTS_KEY = 'cjl_ehr_studio_drafts_v1';
 const EHR_ID_PATTERN = /^[a-z0-9][a-z0-9-]{1,63}$/;
-const EHR_CJ_STEPS = ['Recognize cues', 'Analyze cues', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
+const EHR_CJ_STEPS = ['Recognize findings', 'Analyze findings', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
 
 const ehrStudio = {
   loaded: false,

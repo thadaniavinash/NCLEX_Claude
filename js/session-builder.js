@@ -694,7 +694,7 @@ const NEW_CASE_TEMPLATE = [
   { type: 'dropdown_cloze' }
 ];
 
-// A new case study starts with the six clinical judgment screens (recognize cues … evaluate outcomes),
+// A new case study starts with the six clinical judgment screens (recognize findings … evaluate outcomes),
 // each with the usual chart tabs and a suggested question type. It stays hidden from students until
 // every screen has a question and an answer key.
 function createNewCase() {

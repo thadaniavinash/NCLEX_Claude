@@ -80,7 +80,7 @@ const TYPE_NAMES = {
   drag_drop_cloze: 'Drag-and-drop (cloze)', highlight: 'Highlight', highlight_2: 'Highlight (chart)',
   ordered_response: 'Ordered response', bowtie: 'Bow-tie',
 };
-const STEPS = ['Recognize cues', 'Analyze cues', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
+const STEPS = ['Recognize findings', 'Analyze findings', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
 
 (async () => {
   const browser = await playwright.chromium.launch();

@@ -550,7 +550,7 @@ function typeLabelFor(step) {
 }
 
 // Clinical judgment step of each screen in a standard six-screen case study.
-const CLINICAL_JUDGMENT_STEPS = ['Recognize cues', 'Analyze cues', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
+const CLINICAL_JUDGMENT_STEPS = ['Recognize findings', 'Analyze findings', 'Prioritize hypotheses', 'Generate solutions', 'Take action', 'Evaluate outcomes'];
 
 function renderStepsSidebar() {
   const stepsList = document.getElementById('editor-steps-list');
