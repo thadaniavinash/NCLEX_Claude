@@ -53,7 +53,7 @@ function renderInstructor() {
     </header>
     <main class="page-narrow" id="ehr-main" tabindex="-1">
       <div class="ehr-page-head"><h1>Run this assignment</h1><span class="ehr-muted">${escapeHTML(s.summary || '')}</span></div>
-      ${s.draft ? `<div class="notice notice-warn">This scenario is a draft${s.authorReview ? `: ${escapeHTML(s.authorReview)}` : '.'}</div>` : ''}
+      ${s.draft ? `<details class="notice notice-warn draft-note"><summary>This scenario is a draft${s.authorReview ? ' (notes to review)' : ''}</summary>${s.authorReview ? `<p>${escapeHTML(s.authorReview)}</p>` : ''}</details>` : ''}
       <section class="card">
         <h2>Who moves the clock?</h2>
         <div class="choice-grid" role="radiogroup" aria-label="Who moves the clock">

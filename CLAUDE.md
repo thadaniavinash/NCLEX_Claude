@@ -195,7 +195,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   open-and-save changes nothing, no case screen drops chart content. Expected: 0 failures, 3 known incomplete items. (Since the September
   2026 content sync it also reports 2 stand-alone items whose chart tab the editor changes on save.)
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
-- `node tools/check.js` currently also reports "Lower Extremity Fracture" screen 4 (unfinished, hidden item).
+- "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
   tests so nothing is written.
 - In earlier sessions this container could not reach `*.supabase.co` (proxy) or github.io; reach the
@@ -305,7 +305,7 @@ signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup fi
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
 and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine (done, Dec 2026); 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files (done, Dec 2026);
-7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank; done, Dec 2026); 8 polish (projector, accessibility, phones, CI, more scenarios).
+7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank; done, Dec 2026); 8 polish (projector, accessibility, phones, CI, more scenarios; started Dec 2026: compact client banner on phones with a Details toggle, folded draft note on the instructor page, CI workflow `checks.yml`; more scenarios await the user's choice of topics).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
   with the client's primary nurse** (confirmed by the user, Dec 2026: it explains the scenario's
   "Primary nurse" entries between time points). Scenario entries with `task: "<time point id>"` are the answer key for
@@ -469,8 +469,9 @@ The old hard-coded admin password is still in git history; the user was told to 
     remain, mostly overriding inline styles from content and JS, so they go away only once those inline
     styles become classes. The editor is still written dark-first (see "Design system").
 11. Accessibility: almost no ARIA labels; drag-and-drop questions lack keyboard support.
-12. Run `check.js`/`check-saving.js` in CI on every push.
-13. The workflow's actions run on Node 20, which GitHub is deprecating.
+12. Done (Dec 2026): `.github/workflows/checks.yml` runs check-ehr, check-ehr-studio, check-saving and check.js
+    on every push to main (not for backup/, drafts/ or Markdown-only changes) and on pull requests.
+13. Done (Dec 2026): both workflows use checkout/setup-node v5 on Node 24.
 
 ## UI/UX work
 

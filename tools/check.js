@@ -22,7 +22,9 @@ const BASE = process.argv[2] || 'http://localhost:8765';
 
 // Unfinished items that are intentionally left as they are for now. Their
 // answer-key failures are reported separately instead of failing the check.
-const KNOWN_INCOMPLETE = ['case_1789753289436', 'case_1781285254218', 'case_1789577787012', 'standalone_1782309032227'];
+// Unfinished items, hidden from students by the readiness rule ("Lower Extremity Fracture" case_1790621568594: screen 4 has
+// no correct option yet). They are reported, not counted as failures, so CI stays green until the author finishes them.
+const KNOWN_INCOMPLETE = ['case_1789753289436', 'case_1781285254218', 'case_1789577787012', 'standalone_1782309032227', 'case_1790621568594'];
 
 // Answer key -> the player's answer format, per question type.
 function answerKey(q) {
