@@ -118,6 +118,7 @@ function marState(scenario, row, now) {
   if (row.kind === 'once') {
     if (!last) return { label: 'Due now (STAT)', cls: 'status-new', last };
     if (last.status === 'Completed') return { label: `Completed ${fmtWhen(last, nowDay)}`, cls: 'status-done', last };
+    if (last.status === 'Given' || last.status === 'Held') return { label: `${last.status} ${fmtWhen(last, nowDay)}`, cls: last.status === 'Given' ? 'status-done' : 'status-hold', last };
     const end = atMinutes(minutesOf(last) + 60);
     return { label: `Running · ends ${fmtWhen(end, nowDay)}`, cls: 'status-active', last };
   }

@@ -727,6 +727,47 @@ async function advanceSelf(page) {
     }
     await page.context().close();
 
+    /* Every scenario: each page draws at each time point, the answer key scores 100%, and every checkpoint
+       question scores full marks with its answer key in the real player. */
+    for (const entry of JSON.parse(fs.readFileSync(path.join(ROOT, 'ehr', 'scenarios', 'index.json'), 'utf8'))) {
+      const id = entry.id;
+      page = await newPage(browser);
+      await page.goto(`${BASE}/ehr/?case=${id}#/summary`);
+      await page.waitForSelector('#ehr-clock');
+      const nTp = await page.evaluate(() => clock.scenario.timePoints.length);
+      const noKey = await page.evaluate(() => clock.scenario.timePoints.flatMap((tp, i) => tasksAt(i).filter(t => t.type !== 'ack' && !t.type.startsWith('checkpoint:') && !keyEntriesFor(t, i).length).map(t => `${tp.time} ${t.label}`)));
+      check(noKey.length === 0, `${id}: every charting task has an answer-key entry`, noKey.join(', '));
+      const frame = () => page.frames().find(f => f.url().includes('embed=checkpoint'));
+      for (let i = 0; i < nTp; i++) {
+        for (const s of SECTIONS) await go(page, s);
+        const empty = await page.evaluate(() => !document.querySelector('#ehr-main').textContent.trim());
+        check(!empty, `${id}: pages draw at time point ${i + 1}`);
+        await go(page, 'summary');
+        for (const cp of await page.evaluate(() => checkpointsAt(clock.tp).map(c => c.id))) {
+          await page.evaluate(cid => openCheckpoint(cid), cp);
+          await page.waitForFunction(cid => { const f = document.querySelector('#ehr-checkpoint iframe'); try { const c = f && f.contentWindow && f.contentWindow.eval('currentCase && currentCase.id'); return !!c && c.endsWith(cid); } catch (e) { return false; } }, cp);
+          const n = await frame().evaluate(() => {
+            currentCase.screens.forEach((s, k) => { playerAnswers[k] = previewAnswerKey(s.question); playerStepIndex = k; handlePlayerSubmit(); });
+            loadResultsView();
+            return currentCase.screens.length;
+          });
+          await page.waitForTimeout(300);
+          const r = await page.evaluate(cid => ({ done: checkpointDone(cid), sc: checkpointScore(cid) }), cp);
+          check(r.done && r.sc.score === r.sc.max && r.sc.max > 0, `${id} ${cp}: ${n} question(s) score full marks with the answer key`, JSON.stringify(r));
+          await page.click('#ehr-checkpoint [data-cp="close"]');
+        }
+        await page.evaluate(`(${perfectAtTp.toString()})()`);
+        const open = await page.evaluate(() => openTasks(clock.tp).map(t => t.label));
+        check(open.length === 0, `${id}: answer key charted at time point ${i + 1}: no open tasks`, open.join(', '));
+        if (i < nTp - 1) await page.evaluate(() => setTimePoint(clock.tp + 1, 'self'));
+      }
+      const perfect = await page.evaluate(() => { const r = scoreShift(); return { cats: Object.fromEntries(Object.entries(r.cats).map(([k, v]) => [k, v.pct])), counts: r.counts, low: r.all.filter(t => t.earned < t.possible).map(t => t.key) }; });
+      ['chart', 'meds', 'plan', 'checkpoint'].forEach(c => check(perfect.cats[c] === 1, `${id}: the answer key scores 100% in ${c}`, JSON.stringify(perfect.low)));
+      check(perfect.counts.onTime === perfect.counts.total, `${id}: every task done on time`, JSON.stringify(perfect.counts));
+      check(page.errors.length === 0, `${id}: no page errors`, page.errors.join(' | '));
+      await page.context().close();
+    }
+
     /* Phone width: no sideways scrolling */
     page = await newPage(browser, { viewport: { width: 390, height: 844 } });
     await page.goto(`${BASE}/ehr/?case=pneumonia-day-shift`);

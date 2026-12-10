@@ -123,7 +123,7 @@ async function simulate(route) {
 
   // 3. Signed out on the local server: read only.
   await openList();
-  await page.click('#ehr-content .app-btn[data-ehr-action="edit"]');
+  await page.click('#ehr-content .app-btn[data-ehr-action="edit"][data-id="pneumonia-day-shift"]');
   await page.waitForSelector('.ehrs-tabs');
   check('editor address names the scenario', /page=ehr&edit=pneumonia-day-shift/.test(page.url()), page.url());
   check('signed out: Save disabled', await page.isDisabled('[data-ehr-ed="save"]'));
@@ -165,7 +165,8 @@ async function simulate(route) {
   check('EHR opens the studio version', await ehrPage.evaluate(() => clock.scenario.title) === 'Pneumonia, day shift (studio)');
   await ehrPage.goto(`${BASE}/ehr/`);
   await ehrPage.waitForSelector('.scenario-card');
-  check('EHR start page lists it once', (await ehrPage.$$('.scenario-card')).length === 1 && /\(studio\)/.test(await ehrPage.textContent('.scenario-card')));
+  const pnCards = await ehrPage.$$eval('.scenario-card', els => els.map(e => e.textContent).filter(t => /Pneumonia/.test(t)));
+  check('EHR start page lists it once', pnCards.length === 1 && /\(studio\)/.test(pnCards[0]), JSON.stringify(pnCards));
 
   // 7. Scoring editor: a chip cycles expect → avoid → not scored.
   await tab('key');

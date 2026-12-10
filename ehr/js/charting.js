@@ -16,13 +16,14 @@ const work = { entries: [], drafts: {}, checkpoints: {}, student: null, submissi
 
 /* ---------- Forms' building blocks (generic, not tied to one scenario) ---------- */
 const ASSESSMENT_SYSTEMS = [
-  ['Neurological', ['Alert', 'Oriented to person, place and time', 'Drowsy', 'Confused', 'Restless', 'Moves all limbs', 'Weakness', 'Speech clear']],
+  ['Neurological', ['Alert', 'Oriented to person, place and time', 'Drowsy', 'Confused', 'Restless', 'Moves all limbs', 'Weakness', 'Speech clear', 'Headache', 'Dizziness', 'Numbness or tingling']],
   ['Respiratory', ['Unlaboured', 'Laboured', 'Accessory muscle use', 'Breath sounds clear', 'Crackles', 'Wheezes', 'Diminished breath sounds', 'Bronchial breath sounds', 'Productive cough', 'Dry cough', 'Short of breath', 'Oxygen in use']],
   ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'No edema', 'Edema']],
-  ['Gastrointestinal', ['Bowel sounds present', 'Abdomen soft, non-tender', 'Tolerating diet', 'Poor appetite', 'Nausea', 'Vomiting']],
-  ['Genitourinary', ['Voiding', 'Urine pale yellow', 'Urine dark amber', 'Decreased urine output', 'Urinary catheter']],
-  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
-  ['Pain', ['No pain', 'Pain on deep breathing', 'Chest pain', 'Pain relieved by medication']],
+  ['Gastrointestinal', ['Bowel sounds present', 'Abdomen soft, non-tender', 'Tolerating diet', 'Poor appetite', 'Nausea', 'Vomiting', 'Bleeding gums', 'Sore, smooth tongue', 'Black or bloody stool']],
+  ['Genitourinary', ['Voiding', 'Urine pale yellow', 'Urine dark amber', 'Decreased urine output', 'Urinary catheter', 'Blood in urine']],
+  ['Musculoskeletal', ['Full range of motion', 'Limited range of motion', 'Joint swelling', 'Joint warm to touch', 'Muscle weakness', 'Steady gait', 'Unsteady gait', 'On bed rest']],
+  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Jaundice', 'Bruising', 'Petechiae', 'Oozing at puncture sites', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
+  ['Pain', ['No pain', 'Pain on deep breathing', 'Chest pain', 'Joint pain', 'Bone or limb pain', 'Back pain', 'Abdominal pain', 'Groin pain', 'Pain relieved by medication']],
   ['Psychosocial', ['Calm', 'Anxious', 'Tired', 'Family at the bedside', 'Coping']]
 ];
 

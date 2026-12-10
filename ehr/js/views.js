@@ -161,6 +161,7 @@ function askUnlockCode() {
 function renderBanner() {
   const p = bannerAt(clock.scenario, nowMin());
   const allergies = (p.allergies || []).map(a => `${a.agent} (${a.reaction})`).join(', ') || 'No known allergies';
+  const hasAllergy = (p.allergies || []).length > 0;
   const field = (label, value, cls) => `<div><dt>${label}</dt><dd${cls ? ` class="${cls}"` : ''}>${escapeHTML(value)}</dd></div>`;
   const initials = p.initials.replace(/[^A-Z]/g, '');
   const isolated = p.isolation && !/^None/.test(p.isolation);
@@ -172,12 +173,12 @@ function renderBanner() {
       <div class="ehr-avatar" aria-hidden="true">${escapeHTML(initials)}</div>
       <div class="ehr-patient-id"><div class="ehr-patient-name">${escapeHTML(p.initials)}</div>
       <div class="ehr-patient-sub">${p.age != null ? `${p.age} years · ` : ''}${escapeHTML(p.sex)} · MRN ${escapeHTML(p.mrn)}</div>
-      <div class="ehr-banner-compact"><span class="ehr-allergy">${escapeHTML(allergies)}</span>${escapeHTML(p.codeStatus ? ` · ${p.codeStatus}` : '')}${isolated ? ` · <span class="ehr-isolation">${escapeHTML(p.isolation)}</span>` : ''}</div></div>
+      <div class="ehr-banner-compact"><span${hasAllergy ? ' class="ehr-allergy"' : ''}>${escapeHTML(allergies)}</span>${escapeHTML(p.codeStatus ? ` · ${p.codeStatus}` : '')}${isolated ? ` · <span class="ehr-isolation">${escapeHTML(p.isolation)}</span>` : ''}</div></div>
       <button type="button" class="ehr-banner-toggle" aria-expanded="${!!view.bannerOpen}" aria-controls="ehr-banner-fields">${view.bannerOpen ? 'Less' : 'Details'}</button>
     </div>
     <dl class="ehr-banner-fields" id="ehr-banner-fields">
       ${field('Code status', p.codeStatus)}
-      ${field('Allergies', allergies, 'ehr-allergy')}
+      ${field('Allergies', allergies, hasAllergy ? 'ehr-allergy' : '')}
       ${field('Isolation', p.isolation, isolated ? 'ehr-isolation' : '')}
       ${field('Diet', p.diet)}
       ${field('Height · Weight', hw)}

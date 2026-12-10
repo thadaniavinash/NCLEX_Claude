@@ -305,7 +305,7 @@ signs, assessments, I&O, glucose, lines, risk scores, notes; autosave; backup fi
 (acknowledge, give/hold with checks, SBAR/telephone orders, actions that unlock time points; done, Dec 2026); 4 care plans (nursing
 and interprofessional), teaching, handoff (done, Dec 2026); 5 clinical judgment checkpoints with the NCLEX question engine (done, Dec 2026); 6 answer
 key, scoring, end-of-shift checklist, submission PDF with embedded data, instructor review of submitted files (done, Dec 2026);
-7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank; done, Dec 2026); 8 polish (projector, accessibility, phones, CI, more scenarios; started Dec 2026: compact client banner on phones with a Details toggle, folded draft note on the instructor page, CI workflow `checks.yml`; more scenarios await the user's choice of topics).
+7 scenario authoring inside the existing studio (user decision, Dec 2026: an "EHR scenarios" section beside the Question bank, same sign-in; scenarios stored apart from the bank; done, Dec 2026); 8 polish (projector, accessibility, phones, CI, more scenarios; started Dec 2026: compact client banner on phones with a Details toggle, folded draft note on the instructor page, CI workflow `checks.yml`; more scenarios: the user chose blood disorders first, see below).
 - Student charting (Stage 2, `ehr/js/charting.js`, loaded after clock.js): the student is a **nursing student working
   with the client's primary nurse** (confirmed by the user, Dec 2026: it explains the scenario's
   "Primary nurse" entries between time points). Scenario entries with `task: "<time point id>"` are the answer key for
@@ -439,6 +439,16 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
 - First scenario: `pneumonia-day-shift` (NURS 1021, community-acquired pneumonia → early sepsis, day 2 0800–1400,
   `draft: true` + `authorReview`): needs clinician review (values, orders, correction-insulin scale, timeline).
 - Checks: `node tools/check-ehr.js` (expected: 0 failures).
+- Blood disorders scenarios (Stage 8, user request Dec 2026: hemophilia, DIC, aplastic anemia, anemia of CKD,
+  megaloblastic, iron deficiency, thalassemia, sickle cell, hemolytic disease of the newborn; each a separate scenario,
+  the anemias set against each other as differential diagnoses). Plan: `drafts/ehr_blood_disorders_plan.md` (a different
+  client and story from each NURS 1021 Unit 1 case study; EHR additions: blood transfusion record, newborn charting).
+  Generators `drafts/build_ehr_<topic>.py` share `drafts/ehr_common.py` (`finish()` tags the answer-key tasks and
+  scoring, checks the wording rules, writes `ehr/scenarios/<id>.json` and adds it to `index.json`). Done: 1
+  `hemophilia-iliopsoas-bleed` (severe hemophilia A, expanding iliopsoas bleed with femoral nerve compression; draft,
+  `authorReview`). The assessment form gained blood disorder findings and a Musculoskeletal system (same lists in the
+  studio). `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
+  question with its key, and the answer key scoring 100%.
 
 ## Pending setup (user's side; check the README "Administrators" section)
 
