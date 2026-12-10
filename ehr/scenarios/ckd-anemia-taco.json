@@ -1782,6 +1782,63 @@
       },
       "explanation": "<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells of normal size; the ferritin is normal or high. The client also carries extra fluid between dialysis sessions (edema, crackles, weight above the dry weight). <i>Nursing focus:</i> because the client has little room for extra volume, a transfusion is given slowly with close watching of the breathing, blood pressure and lungs; the fistula arm is protected; missed erythropoiesis-stimulating agent doses and the fluid limit are part of the teaching.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow makes too few cells of every kind: tiredness and pallor (red cells), infection with fever (neutrophils), petechiae and bleeding gums (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Anemia of CKD",
+        "Hyperkalemia",
+        "Fluid volume excess"
+       ],
+       "rows": [
+        {
+         "text": "Pallor and feeling cold",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Tiredness and muscle weakness",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Peaked T waves on the ECG",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Crackles, ankle edema and a weight above the dry weight",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Shortness of breath on exertion",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "An irregular pulse",
+         "correctIndices": [
+          1
+         ]
+        }
+       ]
+      },
+      "explanation": "Three common problems of kidney failure, each with its own manifestations:<br><br><b>Anemia of CKD:</b> too little erythropoietin, so fewer red cells carry oxygen: pallor, cold intolerance, tiredness and breathlessness on exertion.<br><br><b>Hyperkalemia:</b> the kidneys cannot excrete potassium; potassium changes the electrical charge of muscle and heart cells: muscle weakness, peaked T waves and dangerous arrhythmias (an irregular pulse).<br><br><b>Fluid volume excess:</b> the kidneys cannot excrete water and salt: weight gain above the dry weight, edema, crackles and breathlessness. This is why a transfusion in this client is given slowly, with close watching of the lungs."
+     }
     }
    ]
   },
@@ -1921,6 +1978,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> dialysis removed 2.5 L, bringing the weight to the dry weight, so the lungs and neck veins cleared and the oxygen could be stopped; the red cells given during dialysis raised the hemoglobin without adding volume.<br><br><b>No change:</b> the fistula still has a thrill and bruit, as it should; it is checked every shift because a fistula can clot after low blood pressure or pressure on the arm."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “Why do my kidneys make me anemic, and why do I need the darbepoetin shot?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Healthy kidneys make a hormone, erythropoietin, that tells the bone marrow to make red cells.”",
+        "correct": true
+       },
+       {
+        "text": "“The dialysis machine destroys your red cells, and that is the main cause of the anemia.”",
+        "correct": false
+       },
+       {
+        "text": "“Darbepoetin works like that hormone, so missing doses lets your hemoglobin fall.”",
+        "correct": true
+       },
+       {
+        "text": "“The marrow also needs iron to make red cells, which is why you get iron at dialysis.”",
+        "correct": true
+       },
+       {
+        "text": "“Eating more red meat will correct the anemia, so you will not need the shots.”",
+        "correct": false
+       },
+       {
+        "text": "“Darbepoetin can raise your blood pressure, so it is checked before each dose.”",
+        "correct": true
+       }
+      ],
+      "explanation": "The kidneys sense oxygen in the blood and release erythropoietin, which stimulates red cell production; failing kidneys make too little, so the marrow slows down. Erythropoiesis-stimulating agents such as darbepoetin replace the signal, and iron is given with them because the new red cells need it (the client missed doses, and the hemoglobin fell). Dialysis causes small blood losses but is not the main cause, and diet alone cannot replace the hormone. ESAs raise the blood pressure and the risk of clots, so the blood pressure is checked before each dose and the target hemoglobin is kept moderate."
      }
     }
    ]

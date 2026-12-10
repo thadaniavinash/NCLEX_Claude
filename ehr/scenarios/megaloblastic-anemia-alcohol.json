@@ -1783,6 +1783,71 @@
       },
       "explanation": "Confusion, abnormal eye movements (nystagmus, double vision) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from a lack of thiamine, common with heavy drinking and poor eating. It is an emergency that can leave lasting memory loss, so the nurse keeps the confused, unsteady client safe (stays at the bedside, bed low, alarm on) and reports the change to the provider at once with SBAR. The nurse anticipates an order for high-dose IV thiamine and makes sure no glucose-containing fluid is started before it: glucose uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work, so the low magnesium is part of the report.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia, so juice is not needed. A CIWA-Ar of 9 is below the protocol threshold of 10, so lorazepam is not indicated by the protocol, and withdrawal delirium brings severe tremor, sweating, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Folate deficiency",
+        "Vitamin B12 deficiency",
+        "Wernicke encephalopathy"
+       ],
+       "rows": [
+        {
+         "text": "Large red cells (MCV above 100 fL)",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "A smooth, sore, red tongue",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "A raised methylmalonic acid level",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Confusion, nystagmus and an unsteady, wide-based gait together",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "A raised homocysteine level",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Common with heavy alcohol use and a poor diet",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Caused by a lack of intrinsic factor (pernicious anemia)",
+         "correctIndices": [
+          1
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Folate and B12 deficiency</b> both stop DNA synthesis in dividing cells: large red cells and a smooth, sore tongue. Both raise homocysteine; only B12 deficiency raises methylmalonic acid, because B12 alone is needed to convert it. Folate deficiency is common with alcohol use and a poor diet; B12 deficiency comes mainly from poor absorption (pernicious anemia, with no intrinsic factor; stomach or bowel surgery; metformin), and it also damages nerves.<br><br><b>Wernicke encephalopathy:</b> a lack of thiamine (common with heavy alcohol use and a poor diet) starves brain cells of energy: confusion, eye movement problems and ataxia."
+     }
     }
    ]
   },
@@ -1918,6 +1983,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> eye signs and confusion often improve within hours to days of high-dose thiamine; magnesium was replaced.<br><br><b>No change (expected):</b> the hemoglobin does not rise on the first day: the reticulocytes rise in 3–5 days and the hemoglobin over the following weeks. Nerve damage from B12 deficiency recovers slowly over months and may not recover completely, which is why B12 was started early."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "With the client’s permission, the brother joins the teaching and asks, “Why does drinking cause all this?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Alcohol reduces how much folate the gut absorbs and the liver stores.”",
+        "correct": true
+       },
+       {
+        "text": "“Heavy drinking often replaces meals, so less folate from green vegetables, legumes and fortified grains is eaten.”",
+        "correct": true
+       },
+       {
+        "text": "“The anemia will go away on its own once the drinking stops, without vitamins.”",
+        "correct": false
+       },
+       {
+        "text": "“The brain needs thiamine to use glucose for energy; without it brain cells are damaged.”",
+        "correct": true
+       },
+       {
+        "text": "“Eating too many leafy greens caused the vitamin shortage.”",
+        "correct": false
+       },
+       {
+        "text": "“Stopping alcohol and eating foods rich in folate help keep it from coming back.”",
+        "correct": true
+       }
+      ],
+      "explanation": "Alcohol lowers folate absorption, storage and use, and heavy drinkers often eat poorly, so folate deficiency develops within months. Thiamine is a coenzyme the brain needs to turn glucose into energy; without it, brain cells in the areas controlling memory, eye movements and balance are damaged (Wernicke encephalopathy). Supplements correct the deficiency faster than diet alone, and the anemia does not correct itself without them. Leafy greens are a source of folate, not a cause of deficiency. Prevention means stopping or reducing alcohol and eating folate-rich foods, and the nurse links the teaching to support for the alcohol use disorder."
      }
     }
    ]

@@ -1857,6 +1857,63 @@
       },
       "explanation": "<b>Iron deficiency anemia</b> (this client): without iron the marrow makes small, pale cells (low MCV); the ferritin, the iron store, is very low. In an older adult the cause is blood loss until proved otherwise, here from the stomach (black, tarry stools while taking an NSAID). <i>Nursing focus:</i> the dizziness on standing shows the client cannot yet compensate for the blood lost, so the priorities are fall prevention (help to stand, commode at the bedside), watching for more bleeding (stool colour, pulse and blood pressure), and later teaching about NSAIDs and iron.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from a lack of vitamin B12 or folate; a smooth, sore, red tongue; with B12 deficiency, numbness, poor balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Iron deficiency anemia",
+        "Peptic ulcer disease",
+        "Hypovolemic shock"
+       ],
+       "rows": [
+        {
+         "text": "Spoon-shaped nails, cracks at the corners of the mouth, craving ice",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Burning upper abdominal pain",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Black, tarry stools",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Dizziness on standing",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Cool, clammy skin with a fast pulse and a low blood pressure",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Fatigue and pallor",
+         "correctIndices": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Iron deficiency anemia:</b> without iron, rapidly growing tissues suffer (spoon-shaped nails, cracks at the mouth corners, a sore tongue, pica); fewer, smaller red cells cause fatigue, pallor and dizziness on standing.<br><br><b>Peptic ulcer disease:</b> acid erodes the stomach or duodenal lining: burning upper abdominal pain; when the ulcer bleeds, blood digested on its way through the bowel makes black, tarry stools (melena).<br><br><b>Hypovolemic shock:</b> a large, fast blood loss lowers the circulating volume; the body constricts the skin vessels and speeds the heart: cool, clammy, pale skin, a fast pulse, a low blood pressure and dizziness on standing."
+     }
     }
    ]
   },
@@ -2096,6 +2153,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> endoscopic treatment stopped the bleeding, and fluids and red cells restored the volume and hemoglobin, so the pulse, blood pressure and orthostatic tolerance are back to normal.<br><br><b>No change:</b> the iron stores are still empty: red cells raise the hemoglobin but replace only a little iron. The IV iron given at 1800 refills the stores over the next weeks, and the ferritin and Hb are rechecked in 4–8 weeks."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “How did the naproxen give me an ulcer, and why am I so low in iron?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Naproxen blocks prostaglandins, which protect the stomach lining with mucus and good blood flow.”",
+        "correct": true
+       },
+       {
+        "text": "“Ulcers are mainly caused by stress and spicy food.”",
+        "correct": false
+       },
+       {
+        "text": "“Taking naproxen with aspirin, being over 65 and taking it for a long time all raise the risk.”",
+        "correct": true
+       },
+       {
+        "text": "“The ulcer bled slowly for months, and each loss of blood took iron with it until your stores ran out.”",
+        "correct": true
+       },
+       {
+        "text": "“Now that the ulcer is clipped, the naproxen is safe to restart.”",
+        "correct": false
+       },
+       {
+        "text": "“A bacterium, H. pylori, is another common cause of ulcers, and it can be treated.”",
+        "correct": true
+       }
+      ],
+      "explanation": "NSAIDs inhibit COX-1, which makes the prostaglandins that keep the stomach lining protected (mucus, bicarbonate and blood flow), so acid can erode it. Risk rises with age over 65, combined NSAIDs and aspirin, long use, high doses, and anticoagulants or steroids. H. pylori infection is the other major cause. Most iron in the body is in the red cells, so slow, hidden blood loss empties the iron stores before the anemia shows. Stress and spicy food can worsen symptoms but are not the cause. NSAIDs are avoided for good after an NSAID ulcer."
      }
     }
    ]

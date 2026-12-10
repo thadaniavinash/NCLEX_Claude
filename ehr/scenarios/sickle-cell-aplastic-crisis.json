@@ -1878,6 +1878,64 @@
       },
       "explanation": "<b>Aplastic crisis</b> (this client): in sickle cell disease red cells live only 10–20 days, so the marrow must work hard (reticulocytes usually 8%–10%). When a virus such as parvovirus B19 stops red cell production for a week, the hemoglobin falls quickly and reticulocytes drop to almost zero; bilirubin and LDH do not rise above baseline because no extra cells are being destroyed.<br><br><b>Hemolytic crisis:</b> faster destruction, so reticulocytes, bilirubin and LDH all rise. <b>Splenic sequestration:</b> mostly in young children (adults with HbSS usually have no working spleen); blood pools in an enlarging spleen, the marrow responds with high reticulocytes, and shock can follow quickly. <b>Iron deficiency:</b> small cells and low ferritin.<br><br><i>Nursing focus:</i> whatever the cause, a hemoglobin this low leaves little reserve, so the nurse watches for poor tolerance of activity (fast pulse, dizziness, breathlessness), helps the client to move, and reports a falling blood pressure or chest pain at once. Parvovirus B19 spreads by droplets, so droplet precautions start, and pregnant visitors and staff are kept away: the virus can harm a fetus."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Vaso-occlusive crisis",
+        "Acute chest syndrome",
+        "Aplastic crisis"
+       ],
+       "rows": [
+        {
+         "text": "Severe pain in the back, arms and legs",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Fever, chest pain, a low SpO₂ and a new infiltrate on the chest X-ray",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "A sudden fall in hemoglobin with reticulocytes near zero",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Can be triggered by an infection",
+         "correctIndices": [
+          0,
+          1,
+          2
+         ]
+        },
+        {
+         "text": "Shortness of breath",
+         "correctIndices": [
+          1,
+          2
+         ]
+        },
+        {
+         "text": "Fatigue, pallor and a fast heart rate",
+         "correctIndices": [
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Vaso-occlusive crisis:</b> sickled cells block small vessels, so tissue downstream is starved of oxygen: severe pain, often in the back, limbs and chest; triggered by infection, dehydration, cold or stress.<br><br><b>Acute chest syndrome:</b> sickling in the lung vessels (often after infection, fat embolism from bone, or shallow breathing from pain): fever, chest pain, hypoxemia, shortness of breath and a new infiltrate. It is a leading cause of death, which is why incentive spirometry is used.<br><br><b>Aplastic crisis:</b> an infection, usually parvovirus B19, stops red cell production; red cells that live only 10–20 days are not replaced: a sudden fall in hemoglobin with almost no reticulocytes, fatigue, pallor, a fast heart rate and breathlessness on exertion."
+     }
     }
    ]
   },
@@ -2086,6 +2144,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the two units raised the hemoglobin, so the heart no longer has to race to deliver oxygen and the client no longer needs oxygen; the pain crisis is easing with regular analgesia and fluids.<br><br><b>No change:</b> the marrow is still switched off: the reticulocytes stay near zero until the infection clears, usually 7–10 days, so the hemoglobin will fall again and is checked daily. A rising reticulocyte count is the sign of recovery."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “How did my child’s rash make me this sick?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“The virus that caused the rash infects the cells in your marrow that make red cells and stops them for about a week.”",
+        "correct": true
+       },
+       {
+        "text": "“Your red cells live only 10 to 20 days instead of 120, so a week without new cells drops your hemoglobin quickly.”",
+        "correct": true
+       },
+       {
+        "text": "“The rash means you are now allergic to your child.”",
+        "correct": false
+       },
+       {
+        "text": "“The virus spreads by droplets from coughs and sneezes, so the precautions protect others, especially anyone who is pregnant.”",
+        "correct": true
+       },
+       {
+        "text": "“This crisis happened because the hydroxyurea was put on hold.”",
+        "correct": false
+       },
+       {
+        "text": "“Once your hemoglobin recovers, your marrow will start making red cells again.”",
+        "correct": true
+       }
+      ],
+      "explanation": "Parvovirus B19 (fifth disease, “slapped cheek” in children) infects red cell precursors in the marrow and stops production for about 7–10 days. In most people this goes unnoticed, but with sickle cell disease the red cells survive only 10–20 days, so the hemoglobin falls fast. The infection usually resolves and production restarts; reticulocytes rise first. It spreads by respiratory droplets, and infection in pregnancy can cause fetal anemia, hence the precautions and the advice to the pregnant sister. Hydroxyurea was held because it also suppresses the marrow; holding it did not cause the crisis."
      }
     }
    ]

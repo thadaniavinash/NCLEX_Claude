@@ -1227,6 +1227,64 @@
       },
       "explanation": "<b>ABO hemolytic disease</b> (this newborn): a group O mother has anti-A and anti-B IgG that cross the placenta and coat the newborn’s group A or B red cells, which the spleen destroys. It can happen in a first pregnancy, is usually milder than Rh disease, and shows a weakly positive DAT and spherocytes. Jaundice in the first 24 hours is never physiologic.<br><br><b>Rh disease:</b> an Rh-negative mother sensitized by an earlier pregnancy; strongly positive DAT, more severe anemia, possibly hydrops. <b>Physiologic jaundice:</b> appears after 24 hours (usually day 2–3) in a well newborn with a negative DAT. <b>Poor intake:</b> too little milk means more bilirubin is reabsorbed from the gut; weight loss, few diapers, dehydration.<br><br><i>Nursing focus:</i> jaundice in the first 24 hours is reported, and the bilirubin is checked; the nurse then watches how far the jaundice spreads (head to toe), how well the newborn feeds and how many wet diapers and stools there are, and for sleepiness, a weak suck or a high-pitched cry, which can be early signs of bilirubin affecting the brain."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "ABO hemolytic disease",
+        "Rh hemolytic disease",
+        "Physiologic jaundice"
+       ],
+       "rows": [
+        {
+         "text": "Jaundice within the first 24 hours of life",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "A positive direct antiglobulin (Coombs) test",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Can affect a first baby",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Severe anemia, an enlarged liver and spleen, and generalized swelling (hydrops)",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Jaundice that appears on day 2 or 3 in a well, feeding newborn",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Prevented by giving Rh immune globulin to the mother",
+         "correctIndices": [
+          1
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>ABO hemolytic disease:</b> a group O mother has anti-A and anti-B IgG that cross the placenta, so it can affect a first baby; the newborn’s red cells are coated with antibody (positive DAT) and destroyed, causing early jaundice (first 24 hours), usually with mild anemia.<br><br><b>Rh hemolytic disease:</b> an Rh-negative mother makes anti-D after exposure to Rh-positive blood (usually an earlier pregnancy), so first babies are rarely affected; the hemolysis can be severe (anemia, enlarged liver and spleen, hydrops). Rh immune globulin prevents the mother from making anti-D.<br><br><b>Physiologic jaundice:</b> every newborn breaks down fetal red cells and has an immature liver, so the bilirubin rises after 24 hours in a well baby; the DAT is negative."
+     }
     }
    ]
   },
@@ -1427,6 +1485,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> intensive phototherapy, IVIG (which slows the antibody-driven hemolysis) and better feeding turned the bilirubin around without an exchange transfusion; the jaundice recedes from the feet upward as the level falls.<br><br><b>No change:</b> tone and cry stayed normal all day: there were no signs of acute bilirubin encephalopathy, which is the outcome the care aimed to prevent. The bilirubin is still checked every 4 hours, as hemolysis can continue for days."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The mother asks, “Did I do something wrong? Will this happen to my next baby?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Your blood group O has antibodies against group A, and some crossed the placenta and broke down your baby’s red cells.”",
+        "correct": true
+       },
+       {
+        "text": "“When red cells break down, they release bilirubin, which makes the skin yellow.”",
+        "correct": true
+       },
+       {
+        "text": "“Nothing you did during the pregnancy caused this.”",
+        "correct": true
+       },
+       {
+        "text": "“An Rh immune globulin shot will prevent it in your next pregnancy.”",
+        "correct": false
+       },
+       {
+        "text": "“It can happen again if your next baby is group A or B, so tell your care team about this baby.”",
+        "correct": true
+       },
+       {
+        "text": "“Breastfeeding caused the jaundice, so it is best to stop.”",
+        "correct": false
+       }
+      ],
+      "explanation": "Explaining the cause in plain words relieves guilt and helps the parents understand the treatment: maternal anti-A antibodies crossed the placenta, the coated red cells were destroyed, and the released bilirubin is more than the newborn liver can clear, so it builds up in the skin (and, at very high levels, the brain). Nothing the mother did caused it. It can recur in a later baby with group A or B blood, so the next newborn’s bilirubin is watched closely. Rh immune globulin prevents only Rh disease. Frequent breastfeeding helps the newborn pass bilirubin in the stool and should continue."
      }
     }
    ]

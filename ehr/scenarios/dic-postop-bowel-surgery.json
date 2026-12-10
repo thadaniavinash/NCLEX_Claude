@@ -2272,6 +2272,64 @@
       ],
       "explanation": "Bright red drain output of more than 100 mL in an hour, oozing from several sites, a falling blood pressure and new confusion need the surgeon now for blood products and a decision about the operating room. The nurse reinforces the dressing with pressure and lowers the head of the bed while calling.<br><br>Removing the saturated dressing disturbs the clot that is forming; it is reinforced instead. Milking the drain is not done without an order and does not treat the cause. An opioid would lower the blood pressure further and cloud the level of consciousness; pain is treated once the client is stable."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Sepsis",
+        "DIC",
+        "Hypovolemic shock"
+       ],
+       "rows": [
+        {
+         "text": "Fever with a high white blood cell count",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "A low fibrinogen with a very high D-dimer",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Petechiae and oozing from the stoma and puncture sites",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "A fast pulse with a falling blood pressure",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "A rising lactate",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Bright red drain output with a falling hemoglobin",
+         "correctIndices": [
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Sepsis</b> (from the peritonitis): fever and a high WBC; dilated, leaky vessels lower the blood pressure and raise the pulse; tissue that gets too little oxygen makes lactate.<br><br><b>DIC:</b> the infection and the surgery trigger clotting everywhere, using up fibrinogen and platelets (petechiae, oozing) while clots are broken down (high D-dimer); the bleeding from the surgical bed fills the drain.<br><br><b>Hypovolemic shock:</b> the blood lost into the drain lowers the circulating volume: a fast pulse, a falling blood pressure and a rising lactate. In this client sepsis, DIC and blood loss feed each other, so the nurse watches all three together."
+     }
     }
    ]
   },
@@ -2372,6 +2430,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the products restored the platelets and clotting factors, so the drain, the incision and the stoma stopped bleeding; perfusion of the fingers and the brain recovered as the volume was restored.<br><br><b>No change:</b> petechiae fade over several days.<br><br>The fibrinogen (1.9 g/L) and platelets are still low and the infection that drives the DIC is still being treated, so the plan for bleeding was not met and is revised: hourly checks and a repeat at 2000."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “Why was my heparin stopped? Won’t I get a blood clot now?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Surgery, lying in bed and an infection all raise the risk of clots in the leg veins.”",
+        "correct": true
+       },
+       {
+        "text": "“The heparin was stopped because your blood is not clotting well right now and you have been bleeding.”",
+        "correct": true
+       },
+       {
+        "text": "“The heparin caused your bleeding, so you can never have it again.”",
+        "correct": false
+       },
+       {
+        "text": "“Moving your feet and ankles often, and getting up as soon as it is allowed, helps blood flow in your legs.”",
+        "correct": true
+       },
+       {
+        "text": "“Drinking less fluid will keep clots from forming.”",
+        "correct": false
+       },
+       {
+        "text": "“Tell us right away about pain or swelling in a calf, chest pain or sudden shortness of breath.”",
+        "correct": true
+       }
+      ],
+      "explanation": "The three causes of venous clots (Virchow’s triad) are slow blood flow (bed rest), vessel injury (surgery) and blood that clots too easily (infection, surgery). This client has all three, yet heparin is on hold because DIC is causing bleeding: the provider weighs the two risks, and mechanical measures and early movement protect the legs meanwhile. The bleeding comes from DIC, not from an allergy to heparin, so heparin may be restarted later. Dehydration makes blood thicker, not thinner. Teaching the signs of DVT and pulmonary embolism lets the client report them early."
      }
     }
    ]

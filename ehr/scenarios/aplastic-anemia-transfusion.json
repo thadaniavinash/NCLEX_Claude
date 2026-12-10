@@ -1821,6 +1821,65 @@
       },
       "explanation": "<b>Aplastic anemia</b> (this client): the marrow makes too few cells of every kind, so the red cells, neutrophils and platelets are all low (pancytopenia) and the reticulocyte count is very low. Each low count brings its own nursing priority: tiredness and breathlessness (plan rest, help with activity), fever with almost no neutrophils (neutropenic precautions; a temperature of 38.0° C or higher is reported at once, because infection can turn to sepsis within hours), and petechiae with a platelet count of 14 (bleeding precautions: soft toothbrush, electric razor, no IM injections, no rectal temperatures, watch for headache or confusion).<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from a lack of vitamin B12 or folate; a smooth, sore, red tongue; with B12 deficiency, numbness, poor balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Aplastic anemia",
+        "Acute leukemia",
+        "Immune thrombocytopenia"
+       ],
+       "rows": [
+        {
+         "text": "Fatigue, pallor and shortness of breath on exertion",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Petechiae and bleeding gums",
+         "correctIndices": [
+          0,
+          1,
+          2
+         ]
+        },
+        {
+         "text": "Fever and repeated infections",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Swollen lymph nodes, an enlarged liver and spleen, and bone pain",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "A low platelet count with normal red and white cell counts",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "An empty, fatty bone marrow on biopsy",
+         "correctIndices": [
+          0
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Aplastic anemia:</b> the stem cells in the marrow fail, so the marrow is empty and fatty and all three cell lines fall: anemia (fatigue, pallor, breathlessness), neutropenia (fever, infections) and thrombocytopenia (petechiae, bleeding gums).<br><br><b>Acute leukemia:</b> the marrow is packed with abnormal blast cells that crowd out normal cells, so the same three problems appear, plus signs of leukemic cells spreading: swollen nodes, an enlarged liver and spleen, and bone pain.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets only, so the client bleeds but the red and white cells are normal."
+     }
     }
    ]
   },
@@ -2056,6 +2115,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the red cells raised the hemoglobin; the platelets stopped the nosebleed and raised the count for now (transfused platelets last only a few days); the fever of the reaction has settled.<br><br><b>No change:</b> the neutrophil count does not respond to transfusions; it stays very low until the marrow recovers after the transplant, so neutropenic precautions and temperature checks continue."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “What caused this? And why does my sibling’s marrow fix it?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“In most people no single cause is found; the immune system attacks the stem cells in the bone marrow.”",
+        "correct": true
+       },
+       {
+        "text": "“It was caused by not eating enough iron.”",
+        "correct": false
+       },
+       {
+        "text": "“Some medicines, chemicals such as benzene, radiation and some viruses can damage the marrow.”",
+        "correct": true
+       },
+       {
+        "text": "“The transplant replaces your damaged marrow with healthy stem cells that can make all three kinds of blood cells.”",
+        "correct": true
+       },
+       {
+        "text": "“Aplastic anemia spreads from person to person, so visitors must stay away.”",
+        "correct": false
+       },
+       {
+        "text": "“Because your marrow makes so few white cells, an infection can become serious within hours.”",
+        "correct": true
+       }
+      ],
+      "explanation": "Most acquired aplastic anemia is immune-mediated: T cells attack the marrow’s stem cells; known triggers include some drugs, benzene and other chemicals, radiation and viral hepatitis. A transplant from a matched sibling gives new stem cells that make red cells, white cells and platelets, and can cure it. It is not caused by diet and is not contagious; visitors are screened for infections to protect the client, not the other way round. Linking the neutropenia to the risk of infection explains why a fever is reported at once."
      }
     }
    ]

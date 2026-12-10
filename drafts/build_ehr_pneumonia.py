@@ -685,6 +685,14 @@ for line in scenario['lines']:
             c['scoring'] = SCORING[k]; done.add(k)
 assert done == set(SCORING), set(SCORING) - done
 
+# Pathophysiology questions (shared with the other scenarios): drafts/ehr_patho.py.
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ehr_patho import PATHO
+_cps = {c['id']: c for c in scenario['checkpoints']}
+for _cj, _q in PATHO.get(scenario['id'], []):
+    _cps[_cj]['questions'].append(_q)
+
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as f:
     json.dump(scenario, f, ensure_ascii=False, indent=1)

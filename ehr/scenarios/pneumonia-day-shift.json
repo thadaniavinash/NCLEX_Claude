@@ -2668,6 +2668,63 @@
       ],
       "explanation": "The SpO₂ is 89% on 2 L/min with accessory muscle use. Breathing comes first, and an existing order allows oxygen up to 4 L/min to keep the SpO₂ at 92–96%, so the nurse increases the oxygen right away (and raises the head of the bed). The nurse then calls the provider with an SBAR report: the new low blood pressure needs the provider’s orders, but calling does not correct the hypoxemia in the meantime.<br><br>Pushing 500 mL of oral fluid on a client who is short of breath is not safe or effective treatment for low blood pressure. Blood cultures were drawn before the first antibiotic dose; more are not ordered and would not come before oxygenation."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Bacterial pneumonia",
+        "Sepsis",
+        "Heart failure"
+       ],
+       "rows": [
+        {
+         "text": "Fever with a cough of thick, rust-coloured sputum",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Crackles on auscultation",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Low blood pressure, a fast pulse and a lactate above 2 mmol/L",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "New confusion in an older adult",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Sharp chest pain on deep breathing",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Distended neck veins and swollen ankles",
+         "correctIndices": [
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Bacterial pneumonia:</b> bacteria fill the alveoli with fluid, white cells and blood (consolidation): fever, a productive cough (rust-coloured with pneumococcus), crackles, and sharp pleuritic pain when the inflamed pleura rubs on breathing. In older adults, new confusion may be the first or only sign.<br><br><b>Sepsis:</b> the body’s response to the infection injures its own tissues: the vessels dilate and leak, so the blood pressure falls and the pulse rises; poorly perfused tissue makes lactate; the brain is poorly perfused (new confusion).<br><br><b>Heart failure:</b> the heart cannot move the blood forward, so it backs up into the lungs (crackles, shortness of breath) and the veins (distended neck veins, ankle edema). Crackles alone do not tell infection from fluid; the nurse looks at the whole picture, which is why fluid boluses are given with the lungs checked during and after."
+     }
     }
    ]
   },
@@ -2811,6 +2868,45 @@
        ]
       },
       "explanation": "<b>Improved:</b> the blood pressure, the falling lactate and the larger amount of lighter urine show that perfusion has improved with the fluids. The SpO₂ is higher on less oxygen than at its lowest (4 L/min after 1100, now 3 L/min), and the fever is settling with antibiotics and acetaminophen.<br><br><b>No change:</b> the productive cough with rust-coloured sputum is expected to last for days with pneumococcal pneumonia; it has not changed during the shift. The client has stayed alert and oriented all day, which is reassuring: there was no confusion to improve.<br><br>None of the findings has worsened. The client is improving but is still on oxygen and IV antibiotics, with a positive blood culture pending identification, so the evening nurse keeps watching closely."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "Before discharge teaching, the client asks, “Why did I get pneumonia, and how do I keep from getting it again?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Pneumonia happens when germs reach the air sacs of the lungs faster than the lungs can clear them.”",
+        "correct": true
+       },
+       {
+        "text": "“Pneumonia is caused by going out in the cold with wet hair.”",
+        "correct": false
+       },
+       {
+        "text": "“High blood glucose weakens the white cells that fight infection, so keeping your diabetes in range helps protect you.”",
+        "correct": true
+       },
+       {
+        "text": "“Your years of smoking damaged the tiny hairs that sweep germs out of the airways, so staying smoke-free matters.”",
+        "correct": true
+       },
+       {
+        "text": "“Once the antibiotics are finished, you are immune to pneumonia.”",
+        "correct": false
+       },
+       {
+        "text": "“The pneumococcal vaccine and the yearly flu vaccine lower your risk.”",
+        "correct": true
+       },
+       {
+        "text": "“You can stop the antibiotics as soon as the fever is gone.”",
+        "correct": false
+       }
+      ],
+      "explanation": "Teaching that explains <i>why</i> (the pathogenesis and the client’s own risk factors) helps the client act on it. Pneumonia develops when microorganisms reach the alveoli and overcome the lung’s defences: the cough reflex, the mucus and cilia that sweep germs out, and the white cells. This client has two risk factors that weaken those defences: diabetes (high glucose impairs white cell function) and a 30 pack-year smoking history (damaged cilia). Age over 65 is a third. Vaccines (pneumococcal, influenza) prevent the most common causes, and the client’s pneumococcal vaccine status is unknown.<br><br>Cold or wet hair does not cause pneumonia. One episode does not give immunity. Stopping antibiotics early lets the infection return and encourages resistant bacteria."
      }
     }
    ]

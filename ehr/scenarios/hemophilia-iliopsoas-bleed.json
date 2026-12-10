@@ -2062,6 +2062,65 @@
       ],
       "explanation": "<b>Findings that require follow-up:</b> pain that is increasing (6/10, up from 4/10) and a falling hemoglobin (138 to 131 g/L) can both mean the iliopsoas bleed is still growing; the nurse reports the trend and watches the pulse, blood pressure and the right leg closely. Ibuprofen at the bedside is a safety risk: NSAIDs impair platelet function and increase bleeding, so the nurse explains why it must not be taken and has it sent home. The missed prophylaxis doses probably let this bleed happen, and they are a teaching need.<br><br><b>Findings that are expected or normal:</b> the platelet count and SpO₂ are normal. Intact sensation and brisk capillary refill in the right leg are reassuring baselines for the neurovascular checks. A trough factor VIII level of 0.62 IU/mL meets the target set by hematology (above 0.50 IU/mL)."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Hemophilia A",
+        "von Willebrand disease",
+        "Immune thrombocytopenia"
+       ],
+       "rows": [
+        {
+         "text": "Bleeding into joints and deep muscles",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Petechiae and purpura",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Bleeding from the gums and nose, and heavy menstrual periods",
+         "correctIndices": [
+          1,
+          2
+         ]
+        },
+        {
+         "text": "Prolonged bleeding after surgery or a tooth extraction",
+         "correctIndices": [
+          0,
+          1,
+          2
+         ]
+        },
+        {
+         "text": "A normal platelet count",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "A low platelet count",
+         "correctIndices": [
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Hemophilia A:</b> factor VIII is missing, so the platelet plug forms but a firm fibrin clot does not: bleeding is deep (joints, muscles) and goes on or restarts hours later. The platelet count is normal and the aPTT is prolonged.<br><br><b>von Willebrand disease:</b> von Willebrand factor helps platelets stick to the injured vessel and carries factor VIII, so bleeding is mostly from the skin and mucous membranes (nose, gums, heavy periods); the platelet count is normal.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets, so the count is low and the bleeding is in the skin and mucous membranes (petechiae, purpura, gum and nose bleeds, heavy periods).<br><br>All three bleed longer after surgery or dental work, which is why the nurse asks about bleeding history before procedures."
+     }
     }
    ]
   },
@@ -2270,6 +2329,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the pulse has come down, the area of numbness has shrunk, and the pain is less, so the extra factor VIII has controlled the bleed and the pressure on the femoral nerve is easing.<br><br><b>No change:</b> the hemoglobin of 112 g/L is about the same as at 1115 (a difference of 2 g/L is within the variation of the test), which shows no further large blood loss since the STAT dose. The right foot has been warm with palpable pulses all day.<br><br><b>Worsened:</b> the ultrasound at 1300 showed a larger hematoma than on the CT on Day 1: the bleed grew before the extra dose. A large hematoma takes weeks to be reabsorbed, so the client still needs factor VIII, bed rest and neurovascular checks."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client’s partner asks, “We want children some day. Will they have hemophilia?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“The gene for hemophilia A is on the X chromosome.”",
+        "correct": true
+       },
+       {
+        "text": "“Each of your children has a 50% chance of having severe hemophilia.”",
+        "correct": false
+       },
+       {
+        "text": "“Your sons get your Y chromosome, so they will not inherit hemophilia from you.”",
+        "correct": true
+       },
+       {
+        "text": "“Your daughters get your X chromosome, so all of them will be carriers.”",
+        "correct": true
+       },
+       {
+        "text": "“Hemophilia is caused by low platelets, which can be fixed with platelet transfusions.”",
+        "correct": false
+       },
+       {
+        "text": "“A genetic counsellor can explain the options and testing before a pregnancy.”",
+        "correct": true
+       }
+      ],
+      "explanation": "Hemophilia A is X-linked recessive. A father passes an X chromosome to every daughter and a Y chromosome to every son. So, if the partner is not a carrier, all daughters of a father with hemophilia are carriers (usually without severe bleeding) and no sons are affected. A carrier mother, by contrast, gives each son a 50% chance of hemophilia. The cause is too little factor VIII, not low platelets. Referral to genetic counselling is part of the nurse’s teaching."
      }
     }
    ]

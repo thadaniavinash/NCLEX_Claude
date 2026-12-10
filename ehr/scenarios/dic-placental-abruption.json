@@ -2344,6 +2344,63 @@
       ],
       "explanation": "<b>Findings that require follow-up:</b> fibrinogen is normally 4–6 g/L at term, so 3.1 g/L before surgery was already low, and 1.9 g/L now means clotting factors are being used up; a fibrinogen below 2 g/L after birth predicts severe postpartum hemorrhage. Platelets falling by 40% overnight, a very high D-dimer (clots being formed and broken down) and a large bruise after a routine venipuncture complete the picture of developing DIC after an abruption.<br><br><b>Expected findings:</b> on the first day after a cesarean birth, a firm fundus at or 1 cm below the umbilicus, moderate lochia with a few small clots, a temperature up to 38° C and urine output above 30 mL/h are expected. They are baselines to compare with later."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Placental abruption",
+        "Placenta previa",
+        "DIC"
+       ],
+       "rows": [
+        {
+         "text": "Painless, bright red vaginal bleeding in the third trimester",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Sudden abdominal or back pain with a firm, tender uterus",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Dark red bleeding that can be hidden behind the placenta",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Oozing from the incision and IV sites; blood that does not clot",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "A falling fibrinogen and platelet count with a rising D-dimer",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Heavy bleeding that can lead to hypovolemic shock",
+         "correctIndices": [
+          0,
+          1,
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Placental abruption:</b> the placenta separates early from the uterine wall; the bleeding behind it causes pain and a firm, tender uterus, and the blood can stay hidden, so shock may be worse than the visible bleeding.<br><br><b>Placenta previa:</b> the placenta lies over or near the cervix; as the cervix changes, vessels tear and bleed bright red, without pain.<br><br><b>DIC:</b> the separated placenta releases tissue factor into the mother’s blood, which sets off clotting everywhere and uses up fibrinogen and platelets: blood that does not clot and oozing from every wound. All three can bleed enough to cause hypovolemic shock."
+     }
     }
    ]
   },
@@ -2552,6 +2609,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the uterotonics and massage keep the uterus contracted, and the cryoprecipitate, plasma and platelets restored the fibrinogen and platelets, so the blood clots again and the bleeding has slowed to light or moderate lochia. The pulse, blood pressure and urine output show that the volume has been restored.<br><br><b>No change:</b> petechiae are small bleeds into the skin; they fade over several days and do not disappear once the counts recover.<br><br>The client still has a platelet count of 92 × 10⁹/L and lost nearly 1 L today, so hourly checks continue overnight."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “Why did my placenta come away early? Could it happen again?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“High blood pressure in pregnancy can damage the blood vessels that hold the placenta to the wall of the uterus.”",
+        "correct": true
+       },
+       {
+        "text": "“Having had an abruption raises the chance in a future pregnancy, so early prenatal care is important.”",
+        "correct": true
+       },
+       {
+        "text": "“It cannot happen again because you had a cesarean birth.”",
+        "correct": false
+       },
+       {
+        "text": "“Smoking, cocaine use and a blow to the abdomen are other known causes.”",
+        "correct": true
+       },
+       {
+        "text": "“It was caused by lifting your groceries late in the pregnancy.”",
+        "correct": false
+       },
+       {
+        "text": "“The bleeding behind the placenta released substances that started clotting all through your body, which used up your clotting factors.”",
+        "correct": true
+       }
+      ],
+      "explanation": "The client’s gestational hypertension is the main risk factor here: hypertension damages the small spiral arteries that anchor the placenta. Other risk factors are a previous abruption (the risk in a later pregnancy is clearly higher), smoking, cocaine, abdominal trauma, multiple pregnancy and sudden loss of a large amount of amniotic fluid. A cesarean does not protect a future pregnancy. Everyday lifting is not a cause, and saying so relieves guilt. Explaining how the abruption led to DIC helps the client understand the blood products and the close monitoring."
      }
     }
    ]

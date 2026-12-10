@@ -89,6 +89,12 @@ def finish(scenario, TASKS, SCORING, OPTIONAL=()):
                 done.add(k)
     assert done == set(SCORING), set(SCORING) - done
 
+    # Pathophysiology questions (manifestations matrix, teaching from etiology/pathogenesis): drafts/ehr_patho.py.
+    from ehr_patho import PATHO
+    cps = {c['id']: c for c in scenario['checkpoints']}
+    for cj, q in PATHO.get(scenario['id'], []):
+        cps[cj]['questions'].append(q)
+
     # Plain-text checks that the EHR's own check (tools/check-ehr.js) also makes.
     text = json.dumps(scenario, ensure_ascii=False)
     import re

@@ -2280,6 +2280,64 @@
       },
       "explanation": "In an acute hemolytic reaction the client’s antibodies destroy the transfused red cells inside the vessels: fever, chills, back or flank pain, chest tightness, a sense of doom, low blood pressure and hemoglobin in the urine (dark red urine), usually within minutes and after only a small volume. It is most often caused by an identification error.<br><br>A <b>febrile non-hemolytic</b> reaction causes fever and chills without low blood pressure, back pain or red urine. An <b>allergic</b> reaction causes hives and itching. <b>Circulatory overload</b> causes shortness of breath, crackles and a high blood pressure, usually later and with larger volumes."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Acute hemolytic reaction",
+        "Febrile non-hemolytic reaction",
+        "Allergic or anaphylactic reaction",
+        "Circulatory overload (TACO)"
+       ],
+       "rows": [
+        {
+         "text": "Fever and chills",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Back or flank pain with dark red urine",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Hives and itching",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Wheezing and swelling of the lips or throat",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "A falling blood pressure",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Crackles, a high blood pressure and distended neck veins",
+         "correctIndices": [
+          3
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Acute hemolytic reaction:</b> the client’s antibodies destroy the donor red cells inside the vessels: fever and chills, back or flank pain, a feeling of doom, a falling blood pressure, and dark urine from free hemoglobin.<br><br><b>Febrile non-hemolytic reaction:</b> white cells and cytokines in the unit cause fever and chills, but the blood pressure is stable and there is no hemolysis.<br><br><b>Allergic reaction:</b> antibodies to plasma proteins release histamine: hives and itching (mild); in anaphylaxis, wheeze, swelling of the airway and a falling blood pressure.<br><br><b>TACO:</b> too much volume too fast: crackles, a high blood pressure and distended neck veins. Because fever can be the first sign of a hemolytic reaction, the nurse stops any transfusion when a reaction is suspected."
+     }
     }
    ]
   },
@@ -2380,6 +2438,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> with the transfusion stopped early and fluids given, the hemolysis is settling: the urine is clearing, the fever is gone, and the blood pressure and pulse are back to baseline. Cryoprecipitate raised the fibrinogen.<br><br><b>No change:</b> the outlined dressing mark has not spread, which is the goal: the wound is no longer oozing.<br><br><b>Worsened:</b> the creatinine is still rising, a sign of kidney injury from the free hemoglobin and the period of low blood pressure. The urine output and potassium are watched every hour overnight."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “How could the wrong blood hurt me so badly?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Your blood already contained antibodies against blood group A, which you do not have.”",
+        "correct": true
+       },
+       {
+        "text": "“The antibodies attacked the donor red cells and broke them open inside your blood vessels.”",
+        "correct": true
+       },
+       {
+        "text": "“You reacted because it was your first transfusion; a second one will be safer.”",
+        "correct": false
+       },
+       {
+        "text": "“Hemoglobin released from the broken cells can injure the kidneys, which is why we measure your urine every hour.”",
+        "correct": true
+       },
+       {
+        "text": "“Group O blood would have caused the same reaction.”",
+        "correct": false
+       },
+       {
+        "text": "“The damage to the red cells also set off clotting through your body, which used up clotting factors.”",
+        "correct": true
+       }
+      ],
+      "explanation": "A group O person has naturally occurring anti-A and anti-B antibodies from early childhood, without ever being transfused. Group A cells given to this group O client were destroyed at once inside the vessels (intravascular hemolysis). Free hemoglobin and the drop in blood pressure injure the kidneys, and the cell debris triggers DIC. Group O red cells have neither A nor B antigens, so they would have been safe; and this reaction does not depend on earlier transfusions. The nurse answers honestly; the full disclosure of the error is made by the surgeon, as the chart records."
      }
     }
    ]

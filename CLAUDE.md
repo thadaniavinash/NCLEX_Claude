@@ -470,6 +470,18 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   Delegation questions (what to assign to an unregulated care provider, UCP) are in pneumonia, iron deficiency, aplastic
   anemia, DIC sepsis and megaloblastic (sitter). Each revised scenario's `version` went up and its `authorReview` says what
   changed.
+- Pathophysiology questions (user directive, Dec 2026: the platform's main thrust is passing the NCLEX in a more realistic,
+  engaging setting, and pathophysiology is one of its focuses; nurses do not diagnose, but they must know which clinical
+  manifestations go with which disease or condition). **Every scenario includes both kinds, now and in future scenarios:**
+  1. a **matrix multiple-response** question (as on the NCLEX prep site): clinical manifestations (findings, results, risk
+     factors) × 3–4 related diseases/conditions, each row may have more than one answer (`matrix_mr`, `correctIndices`),
+     rationale explaining the pathophysiology behind each column; in the first checkpoint, or in the checkpoint of the
+     change when the conditions compared develop during the shift;
+  2. a **health-teaching** question: the client or family asks a question ("Why did this happen?", "Will my children have
+     it?") and the nurse answers with the etiology, risk factors or pathogenesis (select all that apply; step 4), in the
+     end-of-shift checkpoint, using the client's own risk factors from the chart.
+  Both live in `drafts/ehr_patho.py` (`PATHO`, keyed by scenario id), appended by `finish()` in `ehr_common.py` (and by
+  `build_ehr_pneumonia.py`, which writes its own file). A new scenario adds its two entries there.
 
 ## Pending setup (user's side; check the README "Administrators" section)
 

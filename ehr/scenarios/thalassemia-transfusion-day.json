@@ -1632,6 +1632,69 @@
       },
       "explanation": "<b>Beta-thalassemia major</b> (this client): almost no HbA is made, so the red cells are small (low MCV) and are destroyed in the marrow; the overworked marrow enlarges the cheekbones and forehead. Unlike iron deficiency, the ferritin is high: transfused iron cannot be excreted, so it builds up in the skin (bronze tinge), liver, glands (periods stopped) and heart. <i>Nursing focus:</i> a safe transfusion, support with chelation (the client skips doses), and watching for heart failure and arrhythmias from iron in the heart; iron supplements are never given.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Sickle cell disease:</b> normal-sized cells, a high reticulocyte count and jaundice from ongoing hemolysis, and painful vaso-occlusive crises. <i>Nursing focus:</i> prompt pain relief, fluids, incentive spirometry, and watching for acute chest syndrome, infection and stroke.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Beta-thalassemia major",
+        "Iron overload",
+        "Sickle cell disease"
+       ],
+       "rows": [
+        {
+         "text": "Prominent cheekbones and forehead",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Jaundice and gallstones",
+         "correctIndices": [
+          0,
+          2
+         ]
+        },
+        {
+         "text": "Bronze-grey skin, diabetes and missed periods",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Episodes of severe pain from blocked blood flow",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Small, pale red cells (low MCV)",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "An irregular heartbeat and heart failure",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "Fatigue and pallor",
+         "correctIndices": [
+          0,
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Beta-thalassemia major:</b> too few beta chains, so the red cells are small and pale and break down early (jaundice, pigment gallstones); the marrow expands to compensate, widening the facial bones.<br><br><b>Iron overload:</b> each unit of red cells adds iron the body cannot excrete; it deposits in the skin (bronze colour), the pancreas (diabetes), the pituitary (missed periods, delayed puberty) and the heart (arrhythmias, heart failure, the main cause of death). This is what chelation prevents.<br><br><b>Sickle cell disease:</b> sickled cells break down (jaundice, gallstones) and block small vessels (pain crises). Both hemoglobin disorders cause anemia with fatigue and pallor."
+     }
     }
    ]
   },
@@ -1770,6 +1833,41 @@
        ]
       },
       "explanation": "<b>Understanding:</b> the body has no way to excrete iron, so each unit (about 200 mg of iron) adds to the load in the heart, liver and glands; cardiac iron causes heart failure and arrhythmias, the main cause of death in thalassemia major. Deferoxamine can affect hearing and vision, so yearly checks are needed.<br><br><b>Needs more teaching:</b> deferoxamine is added to deferasirox, not instead of it; both are needed every day planned. Iron supplements add to the overload and must never be taken; the tiredness is from the anemia, which the transfusions treat."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client asks, “If I have children, will they have thalassemia like me?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“Thalassemia major happens when a child inherits a beta-thalassemia gene from each parent.”",
+        "correct": true
+       },
+       {
+        "text": "“Each of your children has a 50% chance of thalassemia major, no matter who your partner is.”",
+        "correct": false
+       },
+       {
+        "text": "“If your partner does not carry the gene, your children will be carriers but will not have thalassemia major.”",
+        "correct": true
+       },
+       {
+        "text": "“Your partner can have a blood test to find out whether they carry the gene.”",
+        "correct": true
+       },
+       {
+        "text": "“Thalassemia is caused by all the transfusions you have had.”",
+        "correct": false
+       },
+       {
+        "text": "“Taking an iron pill will help your body make normal hemoglobin.”",
+        "correct": false
+       }
+      ],
+      "explanation": "Beta-thalassemia is autosomal recessive. The client has two altered beta genes and passes one to every child. With a partner who is not a carrier, every child is a carrier (thalassemia trait: mild or no anemia); with a carrier partner, each child has a 50% chance of thalassemia major. A blood test (CBC and hemoglobin electrophoresis) shows whether a partner carries the gene, and genetic counselling helps the couple plan. Transfusions treat the disease and do not cause it; iron does not help and adds to the iron overload."
      }
     }
    ]

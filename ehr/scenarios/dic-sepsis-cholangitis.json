@@ -2467,6 +2467,63 @@
       ],
       "explanation": "The client has bleeding from several sites, low blood pressure (MAP 64 mm Hg), new confusion and signs of poor perfusion: this needs the provider at once for fluids, blood products and treatment of the cause. The nurse applies oxygen and pressure at the bleeding sites while the call is made.<br><br>Acetaminophen treats the fever but not the shock or the bleeding. Alcohol-based mouthwash irritates and dries bleeding gums; cool water or saline rinses are used. An oozing IV is removed only once a new IV is in place, and pressure is held with a pressure dressing afterwards; the client needs IV access for fluids and blood products."
      }
+    },
+    {
+     "step": 1,
+     "question": {
+      "type": "matrix_mr",
+      "preamble": "",
+      "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+      "matrix": {
+       "firstColumnHeader": "Clinical manifestation",
+       "columns": [
+        "Acute cholangitis",
+        "Sepsis",
+        "Disseminated intravascular coagulation (DIC)"
+       ],
+       "rows": [
+        {
+         "text": "Fever with shaking chills",
+         "correctIndices": [
+          0,
+          1
+         ]
+        },
+        {
+         "text": "Jaundice with right upper quadrant pain",
+         "correctIndices": [
+          0
+         ]
+        },
+        {
+         "text": "Oozing from IV sites and the gums",
+         "correctIndices": [
+          2
+         ]
+        },
+        {
+         "text": "Cool, dusky fingertips",
+         "correctIndices": [
+          1,
+          2
+         ]
+        },
+        {
+         "text": "Low blood pressure with a high lactate",
+         "correctIndices": [
+          1
+         ]
+        },
+        {
+         "text": "A low fibrinogen with a very high D-dimer",
+         "correctIndices": [
+          2
+         ]
+        }
+       ]
+      },
+      "explanation": "<b>Acute cholangitis:</b> a blocked bile duct (often a stone) becomes infected: fever with chills, jaundice and right upper quadrant pain (Charcot’s triad).<br><br><b>Sepsis:</b> bacteria from the bile enter the blood; the response dilates and injures the vessels: fever and chills, low blood pressure, a high lactate, and poor perfusion of the skin (cool, mottled or dusky fingers).<br><br><b>DIC:</b> the infection switches on clotting everywhere; tiny clots block small vessels (dusky fingertips, falling urine output) while platelets and fibrinogen are used up and the clots are broken down (high D-dimer), so the client oozes from every puncture site."
+     }
     }
    ]
   },
@@ -2606,6 +2663,41 @@
        ]
       },
       "explanation": "<b>Improved:</b> the products replaced platelets and fibrinogen, and draining the infected bile duct removed the cause of the DIC, so the counts are rising, the bleeding has stopped and the urine is no longer red. Better blood pressure, a return to full orientation and good urine output show that perfusion has improved.<br><br><b>No change:</b> the jaundice will take days to fade after the bile duct is drained; it is expected to be unchanged today.<br><br>The client still has a low platelet count and an INR of 1.4, so bleeding precautions and close monitoring continue overnight."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The client’s daughter asks, “How can an infection make someone bleed like this?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "“The infection switched on clotting in the small blood vessels all through the body.”",
+        "correct": true
+       },
+       {
+        "text": "“The antibiotics thinned the blood.”",
+        "correct": false
+       },
+       {
+        "text": "“The many tiny clots used up the platelets and clotting proteins, so there were not enough left to stop bleeding.”",
+        "correct": true
+       },
+       {
+        "text": "“The tiny clots can also block blood flow to organs such as the kidneys, so we watch the urine closely.”",
+        "correct": true
+       },
+       {
+        "text": "“This is an inherited bleeding disorder, so the family should be tested.”",
+        "correct": false
+       },
+       {
+        "text": "“Draining the infected bile duct treats the cause, which lets the clotting system recover.”",
+        "correct": true
+       }
+      ],
+      "explanation": "The nurse explains the pathogenesis of DIC in plain words: sepsis triggers widespread clotting in small vessels (thrombosis), which consumes platelets and clotting factors (bleeding) and blocks blood flow to organs (kidney injury, dusky fingers). DIC is always caused by another condition, so treating the cause (antibiotics and ERCP to drain the duct) is what stops it; blood products support the client meanwhile. The antibiotics did not cause the bleeding, and DIC is not inherited."
      }
     }
    ]
