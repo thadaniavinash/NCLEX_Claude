@@ -6,5 +6,7 @@
   {"id": "dic-postop-bowel-surgery", "file": "dic-postop-bowel-surgery.json"},
   {"id": "dic-hemolytic-transfusion-reaction", "file": "dic-hemolytic-transfusion-reaction.json"},
   {"id": "aplastic-anemia-transfusion", "file": "aplastic-anemia-transfusion.json"},
-  {"id": "ckd-anemia-taco", "file": "ckd-anemia-taco.json"}
+  {"id": "ckd-anemia-taco", "file": "ckd-anemia-taco.json"},
+  {"id": "thalassemia-transfusion-day", "file": "thalassemia-transfusion-day.json"},
+  {"id": "iron-deficiency-gi-bleed", "file": "iron-deficiency-gi-bleed.json"}
 ]
