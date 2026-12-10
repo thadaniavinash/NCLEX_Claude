@@ -41,7 +41,7 @@ const EHR_SECTIONS = [
   ['io', 'Intake and output', 'kind “intake” or “output”; route as in the EHR’s form (Oral, Urine, …); amount in mL.'],
   ['glucose', 'Glucose', 'Capillary blood glucose in mmol/L.'],
   ['weights', 'Weights', 'Weight in kg.'],
-  ['lines', 'Lines', 'IV lines with their site checks (a check with a time point is an answer key).'],
+  ['lines', 'Lines and drains', 'IV lines with their site checks (a check with a time point is an answer key).'],
   ['respiratory', 'Respiratory', 'Respiratory treatments and incentive spirometer readings.'],
   ['riskScores', 'Risk scores', 'Morse fall scale or Braden scale: items [item, choice, points] and the score bands.'],
   ['orders', 'Orders', 'Provider orders; changes (On hold, Changed, Discontinued, Completed, Resulted) are shown from their time.'],
@@ -53,10 +53,10 @@ const EHR_SECTIONS = [
   ['carePlans', 'Nursing care plans', 'Problem, priority, related to, evidence, goal and interventions [intervention, rationale].'],
   ['carePlanEvaluations', 'Care plan evaluations', 'plan = the care plan’s id; status Met, Partly met or Not met.'],
   ['interprofessional', 'Interprofessional plan', 'Entries by other disciplines, and referrals.'],
-  ['teaching', 'Teaching', 'Teaching records: topic, learners, readiness, methods, content, response.'],
+  ['teaching', 'Patient education', 'Teaching records: topic, learners, readiness, methods, content, response.'],
   ['transfusions', 'Blood transfusions', 'Transfusion records: product, checks, vital signs before and at 15 minutes (pre, at15), reaction, signs, actions.'],
   ['newbornCare', 'Newborn care', 'Newborn records (patient.newborn: true): weight in grams, feeding, wet diapers and stools, jaundice, findings, phototherapy checks.'],
-  ['handoffs', 'Handoff reports', 'ISBAR or I-PASS reports; the end-of-shift report is usually an answer key.'],
+  ['handoffs', 'Hand-off reports', 'ISBAR or I-PASS reports; the end-of-shift report is usually an answer key.'],
   ['bannerChanges', 'Banner changes', 'Changes to the client banner from a time (field: isolation, codeStatus, diet, …).']
 ];
 
@@ -446,7 +446,7 @@ function ehrSettingsTab() {
       ${ehrField('Version', ehrInput(['version'], 'num', s.version || 1, 'min="1" step="1"'), 'Students’ saved work belongs to one version: raising it starts everyone again. It is raised for you when a save changes the time points.')}
     </div></section>
     <section class="app-card"><h2 class="app-card-title">How students work</h2><div class="ehrs-form-grid">
-      ${ehrRadioGroup('Handoff report format', ['handoffFormat'], s.handoffFormat, [['ISBAR', 'ISBAR', 'Identify, Situation, Background, Assessment, Recommendation: the same structure as the SBAR call; best for novice students.'], ['I-PASS', 'I-PASS', 'Illness severity, Patient summary, Action list, Situation awareness, Synthesis by receiver.']], 'Switch between runs so students meet both. Reports already written keep their own format.')}
+      ${ehrRadioGroup('Hand-off report format', ['handoffFormat'], s.handoffFormat, [['ISBAR', 'ISBAR', 'Identify, Situation, Background, Assessment, Recommendation: the same structure as the SBAR call; best for novice students.'], ['I-PASS', 'I-PASS', 'Illness severity, Patient summary, Action list, Situation awareness, Synthesis by receiver.']], 'Switch between runs so students meet both. Reports already written keep their own format.')}
       ${ehrRadioGroup('Clinical judgment checkpoints', ['checkpointMode'], s.checkpointMode, [['practice', 'Practice', 'Submit shows the score, the answer key and the rationale.'], ['exam', 'Exam conditions', 'No score or answers shown; locked once finished. You see the results in Review submissions.']])}
       ${ehrRadioGroup('Debrief after submitting', ['debrief'], s.debrief || 'after-submit', [['after-submit', 'Show the debrief', 'After the first submission file, students see their scores and every task beside the answer key.'], ['never', 'No debrief', 'Students see nothing of the answer key (for example while other sections still have to do the scenario).']])}
     </div></section>

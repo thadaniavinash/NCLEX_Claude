@@ -446,8 +446,14 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   Document care, Plan and communicate (Care plan, Patient education, Call the provider (SBAR), Hand-off report), End of
   shift (Submit my shift, Debrief). Section ids (page addresses) never change. Worklist (`#/worklist`): tasks due now,
   tasks still open from earlier time points ("Chart a late entry"), done; the Summary's card is "Worklist · due at HHMM".
-  Still to come (steps 3–5): Summary cards, "+ Document" menu, "Same idea, other systems" page, learning-tips switch,
-  re-recorded video.
+  Summary cards (`summaryVitalsCard`: first, previous and latest vital signs with ↑↓; `summaryLabsCard`: latest and previous
+  value per test, flagged and new first, 8 shown; "Due and new"; "Problems this admission" from `patient.diagnosis` split on
+  ";"; I&O). "+ Document" (`documentMenu()`, top of the menu; every charting form, newborn/transfusion only when the scenario
+  has them). Menu foot: "Learning tips" switch (`PAGE_TIPS`, one RN-focused tip per page under the page head; localStorage
+  `cjl_ehr_tips`, default on) and "Same idea, other systems" (`#/systems`, `OTHER_SYSTEMS`: our page names beside the usual
+  Epic / MEDITECH Expanse / Oracle Health terms, with the caveat that names vary by hospital build). The studio's section
+  labels match (Patient education, Hand-off reports, Lines and drains). Still to come: re-recorded video (after the user
+  approves the layout).
 - Walkthrough video (Dec 2026, user request): `ehr/tutorial/` (player page: Pause, speeds 0.5×–2×, chapters; `walkthrough.mp4`, about
   30 MB, 20 min, the sickle cell scenario charted by clicking and typing, narrated with an offline Kokoro voice), linked from the
   EHR start page ("New here? Watch how it works"). Every re-recording adds another 30 MB to git history: replace it only when needed.

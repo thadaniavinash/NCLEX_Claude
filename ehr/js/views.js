@@ -21,7 +21,8 @@ const SECTIONS = [
   ['teaching', 'Patient education'],
   ['handoff', 'Hand-off report'],
   ['finish', 'Submit my shift'],
-  ['debrief', 'Debrief']
+  ['debrief', 'Debrief'],
+  ['systems', 'Same idea, other systems']
 ];
 // Chart review: the pages the student reads, shown as tabs under one menu item.
 const REVIEW_TABS = ['summary', 'orders', 'data', 'provider', 'history'];
@@ -62,7 +63,24 @@ function renderChartShell() {
     <dialog id="ehr-dialog" aria-labelledby="ehr-dialog-title"></dialog>`;
   document.getElementById('ehr-clock').addEventListener('click', onClockClick);
   document.getElementById('ehr-main').addEventListener('click', onMainClick);
-  document.getElementById('ehr-nav').addEventListener('click', e => { const b = e.target.closest('[data-chart]'); if (b) openChartForm(b.dataset.chart); });
+  document.getElementById('ehr-nav').addEventListener('click', e => {
+    const b = e.target.closest('[data-chart]');
+    if (!b) return;
+    const menu = b.closest('details');
+    if (menu) menu.open = false;
+    openChartForm(b.dataset.chart);
+  });
+  // A click elsewhere or Esc closes the "+ Document" list.
+  document.addEventListener('click', e => { const m = document.querySelector('.doc-menu[open]'); if (m && !m.contains(e.target)) m.open = false; });
+  document.addEventListener('keydown', e => { const m = document.querySelector('.doc-menu[open]'); if (e.key === 'Escape' && m) { m.open = false; m.querySelector('summary').focus(); } });
+  // On phones the menu is a scrolling row, so the "+ Document" list is placed just under it.
+  document.getElementById('ehr-nav').addEventListener('toggle', e => {
+    const list = e.target.open && e.target.querySelector && e.target.querySelector('.doc-menu-list');
+    if (list) list.style.setProperty('--doc-menu-top', `${Math.max(8, document.getElementById('ehr-nav').getBoundingClientRect().bottom + 4)}px`);
+  }, true);
+  document.getElementById('ehr-nav').addEventListener('change', e => {
+    if (e.target.matches('[data-tips]')) { setTips(e.target.checked); renderSection(); }
+  });
   document.getElementById('ehr-main').addEventListener('change', onMainChange);
   document.getElementById('ehr-main').addEventListener('submit', onMainSubmit);
 }
@@ -229,8 +247,52 @@ function renderNav() {
     if (id === 'worklist') { const n = worklistOpenCount(); return link(id, 'Worklist', view.section === id, n ? `<span class="ehr-badge ehr-badge-todo" aria-label="${n} to do">${n} to do</span>` : ''); }
     return link(id, sectionLabel(id), view.section === id, badge(counts[id] || 0));
   };
-  document.getElementById('ehr-nav').innerHTML = NAV_GROUPS.map(([title, ids]) =>
-    `<div class="ehr-nav-group" role="group" aria-label="${title}"><div class="ehr-nav-title">${title}</div>${ids.map(item).join('')}</div>`).join('');
+  document.getElementById('ehr-nav').innerHTML = documentMenu() + NAV_GROUPS.map(([title, ids]) =>
+    `<div class="ehr-nav-group" role="group" aria-label="${title}"><div class="ehr-nav-title">${title}</div>${ids.map(item).join('')}</div>`).join('')
+    + `<div class="ehr-nav-foot">
+        <label class="tips-switch"><input type="checkbox" data-tips${tipsOn() ? ' checked' : ''}> Learning tips</label>
+        <a href="#/systems"${view.section === 'systems' ? ' aria-current="page"' : ''}>Same idea, other systems</a></div>`;
+}
+
+// "+ Document": every charting form in one menu, so students can chart from any page.
+function documentMenu() {
+  const s = clock.scenario;
+  const nb = 'newbornCare' in s || work.entries.some(e => e.type === 'newborn');
+  const tx = 'transfusions' in s || work.entries.some(e => e.type === 'transfusion');
+  const groups = [
+    ['Measure and assess', ['vitals', 'assessment', 'glucose', 'respiratory', ...(nb ? ['newborn'] : ['risk-morse', 'risk-braden'])]],
+    ['Fluids and lines', ['io', 'line', ...(tx ? ['transfusion'] : [])]],
+    ['Notes and calls', ['note', 'sbar']]
+  ];
+  return `<details class="doc-menu"><summary class="btn btn-primary">+ Document</summary><div class="doc-menu-list" role="group" aria-label="Document">
+    ${groups.map(([title, types]) => `<div class="doc-menu-title">${title}</div>${types.map(t => `<button type="button" data-chart="${t}">${escapeHTML(CHART_TYPES[t].label)}</button>`).join('')}`).join('')}
+    </div></details>`;
+}
+
+/* ---------- Learning tips (one short note per page; the student can turn them off) ---------- */
+const TIPS_KEY = 'cjl_ehr_tips';
+function tipsOn() { try { return localStorage.getItem(TIPS_KEY) !== 'off'; } catch (e) { return true; } }
+function setTips(on) { try { localStorage.setItem(TIPS_KEY, on ? 'on' : 'off'); } catch (e) { /* storage blocked: stays on */ } }
+const PAGE_TIPS = {
+  assignment: 'Read the assignment and the time points first. Each time point adds new information to the chart and new work to the Worklist.',
+  worklist: 'A worklist tracks what is due, but it does not replace your own judgment: a task done on time can still miss a change in the client. Look at the client, then the list.',
+  summary: 'Start each time point here: what is new, what is due, and how the vital signs and results have moved. A trend often says more than one value.',
+  orders: 'Read new orders and changes before you act on them, then acknowledge them. If an order seems unclear or unsafe for this client, question it before you carry it out.',
+  data: 'Compare each result with the client’s earlier values, not only the reference range. Ask: is this expected for this client’s condition, and does it change what I do now?',
+  provider: 'Provider notes give the plan and what the team is watching for. Check that what you find at the bedside fits that plan; if it does not, report it.',
+  history: 'The admission history gives the client’s baseline: what is usual for this client, the medications taken at home, and the supports at home.',
+  bedside: 'This is what you find when you assess the client. The chart knows only what a nurse documents, so chart what you find yourself.',
+  vitals: 'Chart the values you measured, at the time you measured them. A red value is outside the usual range: decide whether it is new, expected for this client, or a reason to act.',
+  tracking: 'Intake and output show the fluid balance over time. Work out the urine output per hour (or per kilogram per hour) and compare it with the target.',
+  lines: 'Check each IV site at the start of the shift and when your unit requires it: the site, the dressing, whether it flushes, and signs of infiltration or phlebitis.',
+  nursing: 'A good note says what you found, what you did, how the client responded and whom you told. Use SBAR when you call the provider.',
+  mar: 'Before each dose: right client, medication, dose, route and time; check allergies, hold parameters and the assessment the medication needs. Document right after you give or hold it.',
+  careplan: 'A care plan links your assessment to goals the client can reach and to interventions with reasons. Come back to evaluate it: is the goal met?',
+  teaching: 'Check readiness to learn, teach in plain words, and use teach-back to confirm what the client or family understood.',
+  handoff: 'A structured hand-off keeps important information from being lost between nurses. The receiving nurse reads back or summarizes before taking over.'
+};
+function tipHTML(id) {
+  return tipsOn() && PAGE_TIPS[id] ? `<aside class="learn-tip"><strong>Learning tip</strong> ${escapeHTML(PAGE_TIPS[id])}</aside>` : '';
 }
 
 // The tabs above the pages of Chart review.
@@ -247,6 +309,9 @@ function renderSection() {
   const main = document.getElementById('ehr-main');
   const render = PAGE_RENDERERS[view.section] || PAGE_RENDERERS.summary;
   main.innerHTML = (REVIEW_TABS.includes(view.section) ? reviewTabs() : '') + render();
+  const tip = tipHTML(view.section);
+  const head = main.querySelector('.ehr-page-head');
+  if (tip && head) head.insertAdjacentHTML('afterend', tip);
   document.title = `${sectionLabel(view.section)} · ${clock.scenario.title} · ${EHR_APP_NAME}`;
 }
 
@@ -340,8 +405,86 @@ function workCard() {
   </section>`;
 }
 
+
+/* ---------- Summary cards ---------- */
+// Vital signs: the first reading in the chart, the one before the latest, and the latest, side by side.
+function summaryVitalsCard(s, now) {
+  const rows = shown(s.vitals, now);
+  if (!rows.length) return `<section class="card"><div class="card-head"><h2>Vital signs</h2><a href="#/vitals">Flowsheet</a></div>${emptyNote('None charted yet.')}</section>`;
+  const cols = [...new Set([rows[0], rows[rows.length - 2], rows[rows.length - 1]].filter(Boolean))];
+  const nb = !!(s.patient && s.patient.newborn);
+  const lines = [
+    ['T', r => r.t, r => r.t != null ? `${r.t}° C` : '', 't'],
+    ['P', r => r.p, r => r.p != null ? `${r.p}` : '', 'p', 'beats/min'],
+    ['RR', r => r.rr, r => r.rr != null ? `${r.rr}` : '', 'rr', 'breaths/min'],
+    ...(nb ? [] : [['BP', r => r.sbp, r => r.sbp ? `${r.sbp}/${r.dbp}` : '', 'sbp', 'mm Hg']]),
+    ['SpO₂', r => r.spo2, r => r.spo2 != null ? `${r.spo2}%${r.o2 ? ` · ${r.o2}` : ''}` : '', 'spo2'],
+    ...(nb ? [] : [['Pain', r => r.pain, r => r.pain != null ? `${r.pain}/10` : '', null]])
+  ];
+  const flagged = (key, r) => key === 'sbp' ? (vitalFlag('sbp', r.sbp) || vitalFlag('dbp', r.dbp)) : key && vitalFlag(key, key === 't' ? r.t : r[key]);
+  const arrow = (get, i) => {
+    if (i === 0) return '';
+    const a = get(cols[i - 1]), b = get(cols[i]);
+    if (a == null || b == null || a === b) return '';
+    return b > a ? ' <span class="trend" aria-label="up">↑</span>' : ' <span class="trend" aria-label="down">↓</span>';
+  };
+  return `<section class="card"><div class="card-head"><h2>Vital signs</h2><a href="#/vitals">Flowsheet</a></div>
+    <div class="table-wrap"><table class="ehr-table summary-table"><thead><tr><th scope="col"><span class="visually-hidden">Vital sign</span></th>
+      ${cols.map((r, i) => `<th scope="col">${i === cols.length - 1 && cols.length > 1 ? 'Latest · ' : i === 0 && cols.length > 1 ? 'First · ' : ''}${when(r)}</th>`).join('')}</tr></thead>
+      <tbody>${lines.map(([label, get, text, key, unit]) => `<tr><th scope="row">${label}${unit ? `<span class="range">${unit}</span>` : ''}</th>${cols.map((r, i) => {
+        const t = text(r);
+        return `<td class="num${t && flagged(key, r) ? ' flag-abn' : ''}">${t ? escapeHTML(t) + arrow(get, i) : '—'}</td>`;
+      }).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="ehr-subtle">Red = outside the ${nb ? 'newborn' : 'adult'} range. Arrows compare with the column before.</p></section>`;
+}
+
+// Laboratory: the latest value of each test with the one before it; flagged results first.
+function summaryLabsCard(s, now) {
+  const rows = labRows(s, now);
+  const since = previousMinutes(s, clock.tp);
+  const list = rows.map(t => {
+    const r = t.shownResults;
+    const last = r[r.length - 1];
+    return { t, last, prev: r[r.length - 2], fresh: clock.tp > 0 && minutesOf(last) > since };
+  }).sort((a, b) => (!!b.last.flag - !!a.last.flag) || (b.fresh - a.fresh));
+  const MAX = 8;
+  return `<section class="card"><div class="card-head"><h2>Lab results · latest</h2><a href="#/data">All results</a></div>
+    ${list.length ? `<div class="table-wrap"><table class="ehr-table summary-table"><thead><tr><th scope="col">Test</th><th scope="col">Latest</th><th scope="col">Before</th></tr></thead>
+      <tbody>${list.slice(0, MAX).map(x => `<tr><th scope="row">${escapeHTML(x.t.name)}${x.fresh ? ' <span class="ehr-badge">new</span>' : ''}<span class="range">${escapeHTML(x.t.range)}</span></th>
+        <td class="num${x.last.flag ? ' flag-abn' : ''}">${escapeHTML(x.last.value)}${x.last.flag ? ` ${x.last.flag}` : ''}<span class="range">${when(x.last)}</span></td>
+        <td class="num${x.prev && x.prev.flag ? ' flag-abn' : ''}">${x.prev ? `${escapeHTML(x.prev.value)}${x.prev.flag ? ` ${x.prev.flag}` : ''}<span class="range">${when(x.prev)}</span>` : '—'}</td></tr>`).join('')}</tbody></table></div>
+      ${list.length > MAX ? `<p class="ehr-subtle">${list.length - MAX} more in <a href="#/data">Results</a>.</p>` : ''}` : emptyNote('No results yet.')}</section>`;
+}
+
+/* ---------- Same idea, other systems ---------- */
+const OTHER_SYSTEMS = [
+  ['Patient banner', 'Storyboard (left side of the chart)', 'Patient header', 'Banner bar'],
+  ['Summary', 'Summary or Synopsis', 'Patient summary panel', 'Patient summary or nursing workflow page'],
+  ['Worklist', 'Brain, Worklist', 'Status board, Worklist', 'Task list, CareCompass'],
+  ['Chart review: Orders, Results, Provider notes', 'Chart Review, Results Review, Notes', 'Orders, Results, Notes', 'Orders, Results Review, Documentation'],
+  ['Vital signs and assessments', 'Flowsheets', 'Assessments, Interventions', 'Interactive View (iView), PowerForms'],
+  ['Intake and output', 'Intake/Output flowsheet', 'Intake and output', 'iView Intake and Output'],
+  ['Lines and drains', 'LDAs (lines, drains, airways)', 'Lines and devices', 'iView lines and devices'],
+  ['Nursing notes', 'Notes', 'Notes', 'Documentation, Clinical notes'],
+  ['MAR', 'MAR', 'eMAR (with bedside scanning)', 'MAR, MAR summary'],
+  ['Care plan', 'Care Plan', 'Care plan', 'Plan of care'],
+  ['Patient education', 'Education', 'Patient education', 'Patient education'],
+  ['Hand-off report', 'Handoff (often I-PASS)', 'Hand-off tools, Kardex', 'Handoff tool (often I-PASS)']
+];
+function systemsPage() {
+  return `${pageHead('Same idea, other systems', 'What our pages are often called in hospital EHRs')}
+    <section class="card"><p>Every hospital EHR has the same building blocks: a banner, orders, results, flowsheets for vital signs and
+      assessments, a MAR, notes, a care plan and a hand-off. The names and the layout differ. When you start on a unit, look for the same
+      pieces under its names.</p>
+      <div class="table-wrap"><table class="ehr-table"><thead><tr><th scope="col">In this EHR</th><th scope="col">Epic</th><th scope="col">MEDITECH Expanse</th><th scope="col">Oracle Health (Cerner)</th></tr></thead>
+        <tbody>${OTHER_SYSTEMS.map(([ours, ...rest]) => `<tr><th scope="row">${escapeHTML(ours)}</th>${rest.map(x => `<td>${escapeHTML(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+      <p class="ehr-subtle">Names vary by hospital, by version and by how each hospital set up its system. Ask on your unit. Product names belong to
+        their owners; this EHR is not affiliated with any of them and does not copy their screens.</p></section>`;
+}
+
 const PAGE_RENDERERS = {
   worklist: () => worklistPage(),
+  systems: () => systemsPage(),
   careplan: () => careplanPage(),   // careplan.js
   teaching: () => teachingPage(),
   handoff: () => handoffPage(),
@@ -374,10 +517,6 @@ const PAGE_RENDERERS = {
     const now = nowMin();
     const tp = s.timePoints[clock.tp];
     const items = newItems();
-    const v = key => latestVital(s, now, key);
-    const tile = (label, row, value, unit, flagged, sub) => row
-      ? `<div class="tile"><span class="tile-label">${label} · ${when(row)}</span><span class="tile-value${flagged ? ' flag-abn' : ''}">${value}${unit ? ` <small>${unit}</small>` : ''}</span><span class="tile-sub">${sub || ''}</span></div>` : '';
-    const t = v('t'), p = v('p'), rr = v('rr'), bp = v('bp'), sp = v('spo2');
     const io = ioPeriod(s, shiftStartMinutes(s), now);
     const hours = Math.max(io.hours, 0.5);
     const ukgh = io.urine / hours / weightAt(s, now);
@@ -385,28 +524,32 @@ const PAGE_RENDERERS = {
     const g = glucose[glucose.length - 1];
     const due = (s.mar || []).filter(r => { const o = orderById(s, r.order); return o && minutesOf(o) <= now; })
       .map(r => ({ r, st: marState(s, r, now) })).filter(x => /Due|Overdue|STAT/.test(x.st.label));
+    const problems = String(bannerAt(s, now).diagnosis || '').split(';').map(x => x.trim()).filter(Boolean);
     return `${pageHead('Summary', `Chart time ${escapeHTML(tpLabel(tp))}`)}
       <section class="bedside"><span class="bedside-time">${escapeHTML(tp.time)} · ${escapeHTML(tp.title)}</span><p>${escapeHTML(tp.brief)}</p>
         ${shown(s.bedside, now).some(b => minutesOf(b) > previousMinutes(s, clock.tp)) ? '<a href="#/bedside">See what you find at the bedside</a>' : ''}</section>
       ${checkpointCards()}
       ${tasksCard()}
-      <section class="card"><div class="card-head"><h2>New in the chart since ${clock.tp ? escapeHTML(s.timePoints[clock.tp - 1].time) : 'the start of the shift'}</h2><span class="ehr-subtle">${items.length} ${items.length === 1 ? 'entry' : 'entries'}</span></div>
-        ${items.length ? `<ul class="new-list">${items.map(n => `<li><a href="#/${n.section === 'summary' ? 'summary' : n.section}">${escapeHTML(n.text)}</a> <span class="ehr-subtle">${when(n.when)}</span></li>`).join('')}</ul>` : emptyNote('Nothing new.')}</section>
-      ${due.length ? `<section class="card"><div class="card-head"><h2>Medications due</h2><a href="#/mar">Open the MAR</a></div><ul class="task-list">${due.map(x => `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(x.r.name)} ${escapeHTML(x.r.dose)} ${escapeHTML(x.r.route)} <span class="status-chip ${x.st.cls}">${escapeHTML(x.st.label)}</span></span>${marActionable(s, x.r, now) ? chartButton(`mar:${x.r.id}`, 'Give or hold') : ''}</li>`).join('')}</ul></section>` : ''}
-      <section class="card"><div class="card-head"><h2>Latest vital signs</h2><a href="#/vitals">Flowsheet</a></div>
-        <div class="grid-tiles">
-          ${tile('Temperature', t, t && `${t.t}° C`, '', t && vitalFlag('t', t.t))}
-          ${tile('Pulse', p, p && p.p, 'beats/min', p && vitalFlag('p', p.p))}
-          ${tile('Respirations', rr, rr && rr.rr, 'breaths/min', rr && vitalFlag('rr', rr.rr))}
-          ${tile('Blood pressure', bp, bp && `${bp.sbp}/${bp.dbp}`, 'mm Hg', bp && (vitalFlag('sbp', bp.sbp) || vitalFlag('dbp', bp.dbp)), bp ? `MAP ${mapOf(bp)}` : '')}
-          ${tile('SpO₂', sp, sp && `${sp.spo2}%`, '', sp && vitalFlag('spo2', sp.spo2), sp ? escapeHTML(sp.o2 || '') : '')}
-        </div></section>
-      <section class="card"><div class="card-head"><h2>This shift so far</h2><a href="#/tracking">Intake and output</a></div>
-        <div class="grid-tiles">
-          <div class="tile"><span class="tile-label">Intake since ${escapeHTML(s.shift.start)}</span><span class="tile-value">${io.intake} <small>mL</small></span></div>
-          <div class="tile"><span class="tile-label">Output since ${escapeHTML(s.shift.start)}</span><span class="tile-value">${io.output} <small>mL</small></span><span class="tile-sub">Urine ${ukgh.toFixed(2)} mL/kg/h</span></div>
-          ${g ? `<div class="tile"><span class="tile-label">Glucose · ${when(g)}</span><span class="tile-value${g.value > 10 || g.value < 4 ? ' flag-abn' : ''}">${g.value} <small>mmol/L</small></span></div>` : ''}
-        </div></section>`;
+      <div class="grid-2 summary-grid">
+        ${summaryVitalsCard(s, now)}
+        ${summaryLabsCard(s, now)}
+      </div>
+      <div class="grid-2 summary-grid">
+        <section class="card"><div class="card-head"><h2>Due and new</h2><span class="ehr-subtle">since ${clock.tp ? escapeHTML(s.timePoints[clock.tp - 1].time) : 'the start of the shift'}</span></div>
+          ${due.length ? `<h3 class="summary-sub">Medications due · <a href="#/mar">MAR</a></h3><ul class="task-list">${due.map(x => `<li><span class="task-check" aria-hidden="true"></span><span>${escapeHTML(x.r.name)} ${escapeHTML(x.r.dose)} ${escapeHTML(x.r.route)} <span class="status-chip ${x.st.cls}">${escapeHTML(x.st.label)}</span></span>${marActionable(s, x.r, now) ? chartButton(`mar:${x.r.id}`, 'Give or hold') : ''}</li>`).join('')}</ul>` : ''}
+          <h3 class="summary-sub">New in the chart · ${items.length}</h3>
+          ${items.length ? `<ul class="new-list">${items.map(n => `<li><a href="#/${n.section}">${escapeHTML(n.text)}</a> <span class="ehr-subtle">${when(n.when)}</span></li>`).join('')}</ul>` : emptyNote('Nothing new.')}</section>
+        <div class="summary-stack">
+          <section class="card"><div class="card-head"><h2>Problems this admission</h2><a href="#/provider">Provider notes</a></div>
+            ${problems.length ? `<ul class="problem-list">${problems.map(x => `<li>${escapeHTML(x.charAt(0).toUpperCase() + x.slice(1))}</li>`).join('')}</ul>` : emptyNote('None listed.')}</section>
+          <section class="card"><div class="card-head"><h2>This shift so far</h2><a href="#/tracking">Intake and output</a></div>
+            <div class="grid-tiles">
+              <div class="tile"><span class="tile-label">Intake since ${escapeHTML(s.shift.start)}</span><span class="tile-value">${io.intake} <small>mL</small></span></div>
+              <div class="tile"><span class="tile-label">Output since ${escapeHTML(s.shift.start)}</span><span class="tile-value">${io.output} <small>mL</small></span><span class="tile-sub">Urine ${ukgh.toFixed(2)} mL/kg/h</span></div>
+              ${g ? `<div class="tile"><span class="tile-label">Glucose · ${when(g)}</span><span class="tile-value${g.value > 10 || g.value < 4 ? ' flag-abn' : ''}">${g.value} <small>mmol/L</small></span></div>` : ''}
+            </div></section>
+        </div>
+      </div>`;
   },
 
   bedside() {

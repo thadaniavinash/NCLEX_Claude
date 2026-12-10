@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 
 const BASE = (process.argv[2] || 'http://localhost:8765').replace(/\/$/, '');
 const ROOT = path.join(__dirname, '..');
-const SECTIONS = ['assignment', 'worklist', 'summary', 'bedside', 'provider', 'history', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'lines', 'data', 'careplan', 'teaching', 'handoff', 'finish', 'debrief'];
+const SECTIONS = ['assignment', 'worklist', 'summary', 'bedside', 'provider', 'history', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'lines', 'data', 'careplan', 'teaching', 'handoff', 'finish', 'debrief', 'systems'];
 const { perfectAtTp } = require('./ehr-perfect-student.js');
 let failures = 0;
 let passes = 0;
@@ -141,6 +141,7 @@ async function advanceSelf(page) {
     await page.waitForSelector('#ehr-clock');
     const scenario = await page.evaluate(() => clock.scenario);
     const seen = {};
+    check(await page.$$eval('#ehr-nav .doc-menu [data-chart]', b => b.length) >= 8, 'the + Document menu lists the charting forms');
     for (let tp = 0; tp < scenario.timePoints.length; tp++) {
       check((await text(page, '#ehr-clock')).includes(scenario.timePoints[tp].time), `clock shows ${scenario.timePoints[tp].time}`);
       for (const s of SECTIONS) {
@@ -151,7 +152,10 @@ async function advanceSelf(page) {
         // in the other sections an entry can change (an order's status, a lab row gains a column)
         // but the number of entries never goes down. The Summary shows only what is new.
         if (s === 'worklist' && tp > 0) check(/Still open from earlier/.test(t) && /Chart a late entry/.test(t), `worklist lists the open tasks of earlier time points at time point ${tp}`);
-        if (['summary', 'assignment', 'worklist'].includes(s)) continue;
+        if (s === 'summary') check(/Vital signs/.test(t) && /Lab results/.test(t) && /Problems this admission/.test(t), `summary shows the vital signs, lab and problem cards at time point ${tp}`);
+        if (tp === 0 && s === 'vitals') check(/Learning tip/.test(t), 'pages show a learning tip while tips are on');
+        if (tp === 0 && s === 'systems') check(/MEDITECH Expanse/.test(t) && /Oracle Health/.test(t), 'the other-systems page lists the other EHRs');
+        if (['summary', 'assignment', 'worklist', 'systems'].includes(s)) continue;
         const lines = await page.$$eval('#ehr-main tr, #ehr-main li, #ehr-main .note, #ehr-main .doc-pick', els => els.map(e => e.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean));
         const prev = seen[s];
         if (prev) {
