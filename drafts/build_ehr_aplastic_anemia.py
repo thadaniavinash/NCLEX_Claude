@@ -33,12 +33,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'aplastic-anemia-transfusion',
-    'version': 1,
+    'version': 2,
     'title': 'Aplastic anemia, transfusion reaction',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: aplastic anemia',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching.',
+    'authorReview': 'New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint.',
     'summary': 'A 22-year-old with severe aplastic anemia, waiting for a stem cell transplant, has a febrile reaction to a red cell transfusion and later a nosebleed with a platelet count of 9.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -357,19 +357,10 @@ scenario = {
     ],
 
     'checkpoints': [
-        {'id': 'cj1', 'tp': 'tp1', 'title': 'Which anemia?',
-         'intro': 'Compare the client’s results with the patterns of other anemias.',
-         'questions': [{'step': 1, 'question': {
-             'type': 'matrix_mc', 'preamble': '',
-             'stem': 'The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.',
-             'matrix': {'firstColumnHeader': 'Pattern of results', 'columns': ['Aplastic anemia', 'Iron deficiency anemia', 'Megaloblastic anemia', 'Anemia of chronic kidney disease'], 'rows': [
-                 {'text': 'Hb 68 g/L, MCV 98 fL, reticulocytes 0.2%, neutrophils 0.3 × 10⁹/L, platelets 14 × 10⁹/L', 'correctIndex': 0},
-                 {'text': 'Hb 84 g/L, MCV 66 fL, ferritin 5 µg/L, platelets 410 × 10⁹/L', 'correctIndex': 1},
-                 {'text': 'Hb 80 g/L, MCV 118 fL, low vitamin B12, hypersegmented neutrophils', 'correctIndex': 2},
-                 {'text': 'Hb 88 g/L, MCV 90 fL, ferritin 180 µg/L, creatinine 420 µmol/L', 'correctIndex': 3},
-             ]},
-             'explanation': '<b>Aplastic anemia</b> (this client): the marrow makes too few cells of every kind, so the red cells, neutrophils and platelets are all low (pancytopenia) and the reticulocyte count is very low; the cells it does make are normal in size or slightly large. The ferritin is high from repeated transfusions, and the B12 and folate are normal.<br><br><b>Iron deficiency:</b> small, pale cells (low MCV), a very low ferritin; platelets are often high. <b>Megaloblastic anemia:</b> large cells (high MCV) and hypersegmented neutrophils from low B12 or folate; severe cases can also lower the white cells and platelets, but the MCV and the vitamin levels tell it apart. <b>Anemia of CKD:</b> normal-sized cells, normal or high ferritin and a high creatinine, from too little erythropoietin.',
-         }}]},
+        anemia_checkpoint('Aplastic anemia',
+            'Tired, short of breath on the stairs, petechiae on both legs, fever overnight; Hb 68 g/L, neutrophils 0.3 × 10⁹/L, platelets 14 × 10⁹/L, reticulocytes 0.2%',
+            '<b>Aplastic anemia</b> (this client): the marrow makes too few cells of every kind, so the red cells, neutrophils and platelets are all low (pancytopenia) and the reticulocyte count is very low. Each low count brings its own nursing priority: tiredness and breathlessness (plan rest, help with activity), fever with almost no neutrophils (neutropenic precautions; a temperature of 38.0° C or higher is reported at once, because infection can turn to sepsis within hours), and petechiae with a platelet count of 14 (bleeding precautions: soft toothbrush, electric razor, no IM injections, no rectal temperatures, watch for headache or confusion).',
+            ['Iron deficiency anemia', 'Megaloblastic anemia', 'Anemia of chronic kidney disease'], 31),
         {'id': 'cj2', 'tp': 'tp2', 'title': 'During the transfusion',
          'intro': 'The client has chills 20 minutes into the red cells.',
          'questions': [
@@ -418,7 +409,22 @@ scenario = {
                  {'text': 'Take the next temperature rectally to avoid the mouth', 'correctIndex': 1},
              ]},
              'explanation': '<b>Indicated:</b> sitting up and leaning forward keeps blood out of the throat and stomach (swallowed blood causes vomiting and hides the amount lost); continuous pressure on the soft part of the nose compresses the bleeding vessels at the front of the nasal septum. With platelets below 10 × 10⁹/L, bleeding into the brain is the most dangerous complication, so headache and level of consciousness are checked.<br><br><b>Not indicated:</b> tilting the head back sends blood down the throat. Blowing the nose dislodges the clot. Rectal temperatures are avoided in neutropenic and thrombocytopenic clients (injury, bleeding and infection).',
-         }}]},
+         }},
+             {'step': 4, 'question': {
+                 'type': 'select_all', 'preamble': '',
+                 'stem': 'The nurse works with an unregulated care provider (UCP) for the rest of the shift. Which tasks are appropriate to assign to the UCP? <b>Select all that apply.</b>',
+                 'options': [
+                     {'text': 'Help with mouth care using a soft sponge swab', 'correct': True},
+                     {'text': 'Take the temperature rectally to avoid the nose bleeding again', 'correct': False},
+                     {'text': 'Measure and record the intake and output', 'correct': True},
+                     {'text': 'Decide whether the nosebleed needs a call to the provider', 'correct': False},
+                     {'text': 'Also care for the client with influenza in the next room', 'correct': False},
+                     {'text': 'Take the oral temperature every 4 hours and report 38.0° C or higher at once', 'correct': True},
+                     {'text': 'Give the acetaminophen before the next unit', 'correct': False},
+                 ],
+                 'explanation': 'The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, gentle mouth care, intake and output, and scheduled oral temperatures with a clear reporting rule can be assigned. A rectal temperature can injure the bowel lining and cause bleeding or infection. Deciding whether to call the provider is nursing judgment, and giving medications is not a UCP task. Assigning the same UCP to a client with influenza risks carrying the infection to a client with almost no neutrophils.',
+             }},
+         ]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with this morning, before you give the handoff report.',
          'questions': [{'step': 5, 'question': {

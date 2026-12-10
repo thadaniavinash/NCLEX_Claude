@@ -32,12 +32,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'ckd-anemia-taco',
-    'version': 1,
+    'version': 2,
     'title': 'Anemia of chronic kidney disease, circulatory overload',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: anemia of chronic kidney disease',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching.',
+    'authorReview': 'New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each.',
     'summary': 'A 67-year-old on hemodialysis with anemia of chronic kidney disease becomes breathless during a red cell transfusion on a non-dialysis day.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -357,19 +357,10 @@ scenario = {
     ],
 
     'checkpoints': [
-        {'id': 'cj1', 'tp': 'tp1', 'title': 'Which anemia?',
-         'intro': 'Compare the client’s results with the patterns of other anemias.',
-         'questions': [{'step': 1, 'question': {
-             'type': 'matrix_mc', 'preamble': '',
-             'stem': 'The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.',
-             'matrix': {'firstColumnHeader': 'Pattern of results', 'columns': ['Anemia of chronic kidney disease', 'Iron deficiency anemia', 'Aplastic anemia', 'Thalassemia'], 'rows': [
-                 {'text': 'Hb 71 g/L, MCV 88 fL, reticulocytes 0.6%, ferritin 420 µg/L, creatinine 760 µmol/L', 'correctIndex': 0},
-                 {'text': 'Hb 90 g/L, MCV 64 fL, ferritin 4 µg/L, transferrin saturation 0.05', 'correctIndex': 1},
-                 {'text': 'Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L, reticulocytes 0.1%', 'correctIndex': 2},
-                 {'text': 'Hb 96 g/L, MCV 62 fL, ferritin 210 µg/L, red cell count high for the hemoglobin', 'correctIndex': 3},
-             ]},
-             'explanation': '<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells: normal-sized cells, a low reticulocyte count for the degree of anemia, normal or high ferritin, and a high creatinine. It responds to erythropoiesis-stimulating agents, with IV iron when the transferrin saturation or ferritin is low.<br><br><b>Iron deficiency:</b> small cells with a very low ferritin and transferrin saturation. <b>Aplastic anemia:</b> all three cell lines are low. <b>Thalassemia:</b> very small cells with a normal or high ferritin and a red cell count that is high for the hemoglobin; iron does not help and can harm.',
-         }}]},
+        anemia_checkpoint('Anemia of chronic kidney disease',
+            'Worn out after a few metres, itchy skin, ankle edema, left arm fistula; Hb 71 g/L, MCV 88 fL, ferritin 420 µg/L, creatinine 760 µmol/L',
+            '<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells of normal size; the ferritin is normal or high. The client also carries extra fluid between dialysis sessions (edema, crackles, weight above the dry weight). <i>Nursing focus:</i> because the client has little room for extra volume, a transfusion is given slowly with close watching of the breathing, blood pressure and lungs; the fistula arm is protected; missed erythropoiesis-stimulating agent doses and the fluid limit are part of the teaching.',
+            ['Iron deficiency anemia', 'Aplastic anemia', 'Thalassemia'], 32),
         {'id': 'cj2', 'tp': 'tp2', 'title': 'During the transfusion',
          'intro': 'The client is breathless 60 minutes into the red cells.',
          'questions': [{'step': 4, 'question': {
@@ -390,7 +381,7 @@ scenario = {
          'intro': 'Tell circulatory overload from transfusion-related acute lung injury.',
          'questions': [{'step': 2, 'question': {
              'type': 'matrix_mc', 'preamble': '',
-             'stem': 'For each finding, specify whether it is more consistent with transfusion-associated circulatory overload (TACO) or transfusion-related acute lung injury (TRALI).',
+             'stem': 'The nurse analyzes the findings, because the nursing care for the two reactions differs. For each finding, specify whether it is more consistent with transfusion-associated circulatory overload (TACO) or transfusion-related acute lung injury (TRALI).',
              'matrix': {'firstColumnHeader': 'Finding', 'columns': ['TACO', 'TRALI'], 'rows': [
                  {'text': 'Blood pressure 184/100 mm Hg', 'correctIndex': 0},
                  {'text': 'Fever and a falling blood pressure', 'correctIndex': 1},
@@ -398,7 +389,7 @@ scenario = {
                  {'text': 'Breathing improves once fluid is removed', 'correctIndex': 0},
                  {'text': 'Normal heart size and neck veins with white-out of both lungs', 'correctIndex': 1},
              ]},
-             'explanation': 'Both cause sudden breathlessness, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: high blood pressure, distended neck veins, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, low blood pressure, normal neck veins and heart size, and it does not respond to fluid removal. This client’s high blood pressure, full neck veins, BNP and response to dialysis point to TACO.',
+             'explanation': 'Both cause sudden breathlessness, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: high blood pressure, distended neck veins, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, low blood pressure, normal neck veins and heart size, and it does not respond to fluid removal. This client’s high blood pressure, full neck veins, BNP and response to dialysis point to TACO.<br><br><i>Nursing focus:</i> for both, the nurse stops the transfusion, keeps the line open, gives oxygen, stays with the client and notifies the provider and the blood bank. With TACO, the client sits upright with the legs down and the nurse anticipates a diuretic or, for a client on dialysis, urgent fluid removal; later units run more slowly. With TRALI, the blood pressure may need fluids and the breathing may need the rapid response team; a diuretic can make it worse. Either way, the nurse records the reaction and sends the bag and tubing to the blood bank as policy requires.',
          }}]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with the findings at 1030, before you give the handoff report.',

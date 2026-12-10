@@ -32,12 +32,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'iron-deficiency-gi-bleed',
-    'version': 1,
+    'version': 2,
     'title': 'Iron deficiency anemia from GI blood loss',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: iron deficiency anemia',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching.',
+    'authorReview': 'New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added after the endoscopy.',
     'summary': 'A 72-year-old who takes naproxen every day is admitted with black stools and an Hb of 68 g/L, and bleeds again on the morning of the endoscopy.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -362,19 +362,10 @@ scenario = {
     ],
 
     'checkpoints': [
-        {'id': 'cj1', 'tp': 'tp1', 'title': 'Which anemia?',
-         'intro': 'Compare the client’s results with the patterns of other anemias.',
-         'questions': [{'step': 1, 'question': {
-             'type': 'matrix_mc', 'preamble': '',
-             'stem': 'The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.',
-             'matrix': {'firstColumnHeader': 'Pattern of results', 'columns': ['Iron deficiency anemia', 'Thalassemia', 'Megaloblastic anemia', 'Anemia of chronic kidney disease'], 'rows': [
-                 {'text': 'Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, TIBC high, platelets 420 × 10⁹/L', 'correctIndex': 0},
-                 {'text': 'Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L, red cell count high for the hemoglobin', 'correctIndex': 1},
-                 {'text': 'Hb 82 g/L, MCV 121 fL, folate low, hypersegmented neutrophils', 'correctIndex': 2},
-                 {'text': 'Hb 92 g/L, MCV 89 fL, ferritin 260 µg/L, creatinine 380 µmol/L', 'correctIndex': 3},
-             ]},
-             'explanation': '<b>Iron deficiency</b> (this client): without iron the marrow makes small, pale cells (low MCV, pencil cells on the smear); ferritin, the iron store, is very low and TIBC rises as the body looks for iron; platelets are often high with ongoing bleeding. In an adult man, the cause is blood loss (here from the stomach) until proved otherwise.<br><br><b>Thalassemia trait:</b> also small cells but with a normal or high ferritin; iron does not help. <b>Megaloblastic anemia:</b> large cells. <b>Anemia of CKD:</b> normal-sized cells with a high creatinine.',
-         }}]},
+        anemia_checkpoint('Iron deficiency anemia',
+            'Dizzy on standing, pale nail beds, cracked mouth corners, black stools, takes naproxen; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L',
+            '<b>Iron deficiency anemia</b> (this client): without iron the marrow makes small, pale cells (low MCV); the ferritin, the iron store, is very low. In an older adult the cause is blood loss until proved otherwise, here from the stomach (black, tarry stools while taking an NSAID). <i>Nursing focus:</i> the dizziness on standing shows the client cannot yet compensate for the blood lost, so the priorities are fall prevention (help to stand, commode at the bedside), watching for more bleeding (stool colour, pulse and blood pressure), and later teaching about NSAIDs and iron.',
+            ['Thalassemia', 'Megaloblastic anemia', 'Anemia of chronic kidney disease'], 33),
         {'id': 'cj2', 'tp': 'tp2', 'title': 'A change in the client',
          'intro': 'The client was found on the bathroom floor after a large maroon stool.',
          'questions': [
@@ -424,7 +415,22 @@ scenario = {
                  {'text': 'Keep the call bell in reach and the bed low while the client is drowsy', 'correctIndex': 0},
              ]},
              'explanation': '<b>Indicated:</b> the throat spray numbs the gag reflex; fluids are given only once it returns, to prevent aspiration. Endoscopic treatment can perforate the stomach (severe pain, a rigid abdomen, fever) and the ulcer can rebleed in the first 72 hours (new black or maroon stool, a rising pulse, a falling blood pressure). Sedation causes drowsiness and falls.<br><br><b>Not indicated:</b> water before the gag reflex returns risks aspiration. NSAIDs caused the ulcer and are stopped for good; acetaminophen is used for pain.',
-         }}]},
+         }},
+             {'step': 4, 'question': {
+                 'type': 'select_all', 'preamble': '',
+                 'stem': 'The nurse works with an unregulated care provider (UCP) for the rest of the shift. Which tasks are appropriate to assign to the UCP? <b>Select all that apply.</b>',
+                 'options': [
+                     {'text': 'Empty the commode and tell the nurse the colour of any stool', 'correct': True},
+                     {'text': 'Check the gag reflex before the client’s first drink', 'correct': False},
+                     {'text': 'Help the client wash and change position in bed', 'correct': True},
+                     {'text': 'Assess the abdomen for pain and rigidity', 'correct': False},
+                     {'text': 'Take and record the vital signs on schedule and report them to the nurse', 'correct': True},
+                     {'text': 'Teach the client which pain medications to avoid at home', 'correct': False},
+                     {'text': 'Help the client walk to the bathroom for the first time after the sedation', 'correct': False},
+                 ],
+                 'explanation': 'The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, emptying the commode (and reporting black or maroon stool), hygiene and turning, and scheduled vital signs in a client who is now stable can be assigned. Checking the gag reflex and the abdomen are assessments; teaching is the nurse’s role; and the first walk after sedation, in a client who nearly fainted this morning, needs the nurse’s judgment at the bedside.',
+             }},
+         ]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with the findings at 1025, before you give the handoff report.',
          'questions': [{'step': 5, 'question': {

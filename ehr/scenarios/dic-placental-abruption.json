@@ -1,11 +1,11 @@
 {
  "id": "dic-placental-abruption",
- "version": 1,
+ "version": 2,
  "title": "DIC after placental abruption",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 2 of 4: obstetric). Please review: the laboratory trend (fibrinogen 3.1 before surgery → 1.9 → 1.2 → 2.4 g/L; platelets 196 → 112 → 74 → 96), the quantitative blood loss (1400 mL at the cesarean, 650 mL from 1015 to 1030), the telephone orders at 1035 (massive hemorrhage protocol: red cells 2 units, cryoprecipitate 10 units, frozen plasma 4 units, platelets 1 dose; oxytocin increased; misoprostol 800 mcg sublingual; ketorolac discontinued; enoxaparin on hold), that tranexamic acid is not ordered (more than 3 hours after birth), the labetalol 0800 dose with a hold parameter, the transfusion record for red cell unit 1 in the answer key (start 1050, vital signs at 1048 and 1105), the care plans, the social work referral, the teaching, and the four checkpoints.",
+ "authorReview": "New scenario (blood disorders, DIC 2 of 4: obstetric). Please review: the laboratory trend (fibrinogen 3.1 before surgery → 1.9 → 1.2 → 2.4 g/L; platelets 196 → 112 → 74 → 96), the quantitative blood loss (1400 mL at the cesarean, 650 mL from 1015 to 1030), the telephone orders at 1035 (massive hemorrhage protocol: red cells 2 units, cryoprecipitate 10 units, frozen plasma 4 units, platelets 1 dose; oxytocin increased; misoprostol 800 mcg sublingual; ketorolac discontinued; enoxaparin on hold), that tranexamic acid is not ordered (more than 3 hours after birth), the labetalol 0800 dose with a hold parameter, the transfusion record for red cell unit 1 in the answer key (start 1050, vital signs at 1048 and 1105), the care plans, the social work referral, the teaching, and the four checkpoints. RN-focus revision (Dec 2026): the methylergonovine row was replaced by reporting a uterus that does not stay firm (the rationale notes the nurse would question methylergonovine in hypertension).",
  "summary": "The morning after an emergency cesarean for a placental abruption, a 31-year-old client bleeds heavily from a relaxed uterus with blood that does not clot.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -2475,8 +2475,8 @@
          "correctIndex": 0
         },
         {
-         "text": "Give methylergonovine IM if the uterus relaxes again",
-         "correctIndex": 1
+         "text": "Report a uterus that does not stay firm after massage at once",
+         "correctIndex": 0
         },
         {
          "text": "Give the red cells through a blood warmer",
@@ -2500,7 +2500,7 @@
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> weighing pads and linen gives the true blood loss (1 g ≈ 1 mL), which guides how many products are needed. Rapid transfusion of cold blood causes hypothermia, which makes clotting worse, so a blood warmer is used. Fundus, vital signs and oozing sites every 15 minutes show whether the treatment works; hourly urine output shows kidney perfusion.<br><br><b>Not indicated:</b> methylergonovine raises the blood pressure and is contraindicated in hypertension (the client has gestational hypertension); it is also an intramuscular injection in a client with DIC. The catheter keeps the bladder empty, so the uterus can contract, and measures the urine output. Enoxaparin is on hold: an anticoagulant during active bleeding with DIC would worsen the bleeding."
+      "explanation": "<b>Indicated:</b> weighing pads and linen gives the true blood loss (1 g ≈ 1 mL), which guides how many products are needed. Rapid transfusion of cold blood causes hypothermia, which makes clotting worse, so a blood warmer is used. Fundus, vital signs and oozing sites every 15 minutes show whether the treatment works; hourly urine output shows kidney perfusion. A uterus that relaxes again means the bleeding goes on, and the provider needs to know at once (more uterotonic medication or surgery). Note that if methylergonovine were ordered, the nurse would question the order: it raises the blood pressure and is contraindicated in hypertension, which this client has, and it is an intramuscular injection in a client with DIC.<br><br><b>Not indicated:</b> the catheter keeps the bladder empty, so the uterus can contract, and measures the urine output. Enoxaparin is on hold: an anticoagulant during active bleeding with DIC would worsen the bleeding."
      }
     }
    ]

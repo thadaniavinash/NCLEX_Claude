@@ -1,11 +1,11 @@
 {
  "id": "hemophilia-iliopsoas-bleed",
- "version": 1,
+ "version": 2,
  "title": "Hemophilia A, muscle bleed",
  "course": "NURS 1021",
  "topic": "Blood disorders: hemophilia",
  "draft": true,
- "authorReview": "New scenario (blood disorders, scenario 1 of 9). Please review: the factor VIII doses (loading 4000 IU = 50 IU/kg; maintenance 2000 IU every 8 hours; STAT 2000 IU at 1130) and the factor VIII levels; the timing of the femoral nerve signs at 1100 and their partial recovery by 1830; the provider’s telephone orders; the answer-key care plans (risk for bleeding at 0845; risk for peripheral neurovascular dysfunction at 1400), the physiotherapy referral, the teaching on prophylaxis and early treatment of bleeds, and the four checkpoints with their rationales.",
+ "authorReview": "New scenario (blood disorders, scenario 1 of 9). Please review: the factor VIII doses (loading 4000 IU = 50 IU/kg; maintenance 2000 IU every 8 hours; STAT 2000 IU at 1130) and the factor VIII levels; the timing of the femoral nerve signs at 1100 and their partial recovery by 1830; the provider’s telephone orders; the answer-key care plans (risk for bleeding at 0845; risk for peripheral neurovascular dysfunction at 1400), the physiotherapy referral, the teaching on prophylaxis and early treatment of bleeds, and the four checkpoints with their rationales. RN-focus revision (Dec 2026): the rationale for the femoral nerve question now stresses the nurse’s neurovascular checks and prompt reporting.",
  "summary": "A 27-year-old client with severe hemophilia A, admitted with a bleed into the right iliopsoas muscle, develops new numbness of the thigh and a falling hemoglobin during the day shift.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -2137,7 +2137,7 @@
         }
        ]
       },
-      "explanation": "The femoral nerve runs beside the iliopsoas muscle. When the bleed in the muscle grows, it presses on the nerve: the client feels numbness and tingling over the front and inner thigh, and the quadriceps weaken (the client cannot lift the leg or straighten the knee strongly). The pulse rising from 96 to 114 beats/min, the blood pressure falling from 126/74 to 108/66 mm Hg and pain increasing to 8/10 show that the bleed is still active and blood is being lost into the muscle.<br><br>A <b>deep vein thrombosis</b> causes calf or leg swelling and pain, not numbness in a nerve’s area; it is rare in severe hemophilia. An <b>opioid adverse effect</b> would cause drowsiness or slow breathing, not numbness of one thigh and a faster pulse. A <b>hip joint bleed</b> also holds the hip bent, but it makes rotating the hip painful and does not compress the femoral nerve.<br><br>The warm foot with palpable pulses shows that blood flow to the leg is intact: the problem is the nerve, not the artery."
+      "explanation": "The femoral nerve runs beside the iliopsoas muscle. When the bleed in the muscle grows, it presses on the nerve: the client feels numbness and tingling over the front and inner thigh, and the quadriceps weaken (the client cannot lift the leg or straighten the knee strongly). The pulse rising from 96 to 114 beats/min, the blood pressure falling from 126/74 to 108/66 mm Hg and pain increasing to 8/10 show that the bleed is still active and blood is being lost into the muscle.<br><br>A <b>deep vein thrombosis</b> causes calf or leg swelling and pain, not numbness in a nerve’s area; it is rare in severe hemophilia. An <b>opioid adverse effect</b> would cause drowsiness or slow breathing, not numbness of one thigh and a faster pulse. A <b>hip joint bleed</b> also holds the hip bent, but it makes rotating the hip painful and does not compress the femoral nerve.<br><br>The warm foot with palpable pulses shows that blood flow to the leg is intact: the problem is the nerve, not the artery.<br><br>Recognizing this pattern is a nursing responsibility: the hourly neurovascular checks (sensation, movement, pulses, colour, warmth and pain) are how the change is found early, and a femoral nerve that stays compressed can leave lasting leg weakness. The nurse reports the change at once rather than treating the pain alone."
      }
     },
     {

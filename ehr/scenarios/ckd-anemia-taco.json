@@ -1,11 +1,11 @@
 {
  "id": "ckd-anemia-taco",
- "version": 1,
+ "version": 2,
  "title": "Anemia of chronic kidney disease, circulatory overload",
  "course": "NURS 1021",
  "topic": "Blood disorders: anemia of chronic kidney disease",
  "draft": true,
- "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching.",
+ "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each.",
  "summary": "A 67-year-old on hemodialysis with anemia of chronic kidney disease becomes breathless during a red cell transfusion on a non-dialysis day.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -1744,17 +1744,17 @@
   {
    "id": "cj1",
    "tp": "tp1",
-   "title": "Which anemia?",
-   "intro": "Compare the client’s results with the patterns of other anemias.",
+   "title": "Recognize the anemia",
+   "intro": "Compare what the nurse sees and hears at the bedside, with a few key results, across types of anemia.",
    "questions": [
     {
      "step": 1,
      "question": {
       "type": "matrix_mc",
       "preamble": "",
-      "stem": "The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.",
+      "stem": "The nurse compares the findings of this client with those of clients who have other types of anemia. For each client, specify the type of anemia the findings are most consistent with.",
       "matrix": {
-       "firstColumnHeader": "Pattern of results",
+       "firstColumnHeader": "Client findings",
        "columns": [
         "Anemia of chronic kidney disease",
         "Iron deficiency anemia",
@@ -1763,24 +1763,24 @@
        ],
        "rows": [
         {
-         "text": "Hb 71 g/L, MCV 88 fL, reticulocytes 0.6%, ferritin 420 µg/L, creatinine 760 µmol/L",
-         "correctIndex": 0
-        },
-        {
-         "text": "Hb 90 g/L, MCV 64 fL, ferritin 4 µg/L, transferrin saturation 0.05",
+         "text": "Craves ice, spoon-shaped nails, cracks at the corners of the mouth, heavy periods; Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
          "correctIndex": 1
         },
         {
-         "text": "Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L, reticulocytes 0.1%",
+         "text": "Fever, petechiae on the legs, gums that bleed when brushing; Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L",
          "correctIndex": 2
         },
         {
-         "text": "Hb 96 g/L, MCV 62 fL, ferritin 210 µg/L, red cell count high for the hemoglobin",
+         "text": "Mild tiredness, no bleeding, a family from the Mediterranean; Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L",
          "correctIndex": 3
+        },
+        {
+         "text": "This client: Worn out after a few metres, itchy skin, ankle edema, left arm fistula; Hb 71 g/L, MCV 88 fL, ferritin 420 µg/L, creatinine 760 µmol/L",
+         "correctIndex": 0
         }
        ]
       },
-      "explanation": "<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells: normal-sized cells, a low reticulocyte count for the degree of anemia, normal or high ferritin, and a high creatinine. It responds to erythropoiesis-stimulating agents, with IV iron when the transferrin saturation or ferritin is low.<br><br><b>Iron deficiency:</b> small cells with a very low ferritin and transferrin saturation. <b>Aplastic anemia:</b> all three cell lines are low. <b>Thalassemia:</b> very small cells with a normal or high ferritin and a red cell count that is high for the hemoglobin; iron does not help and can harm."
+      "explanation": "<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells of normal size; the ferritin is normal or high. The client also carries extra fluid between dialysis sessions (edema, crackles, weight above the dry weight). <i>Nursing focus:</i> because the client has little room for extra volume, a transfusion is given slowly with close watching of the breathing, blood pressure and lungs; the fistula arm is protected; missed erythropoiesis-stimulating agent doses and the fluid limit are part of the teaching.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow makes too few cells of every kind: tiredness and pallor (red cells), infection with fever (neutrophils), petechiae and bleeding gums (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     }
    ]
@@ -1843,7 +1843,7 @@
      "question": {
       "type": "matrix_mc",
       "preamble": "",
-      "stem": "For each finding, specify whether it is more consistent with transfusion-associated circulatory overload (TACO) or transfusion-related acute lung injury (TRALI).",
+      "stem": "The nurse analyzes the findings, because the nursing care for the two reactions differs. For each finding, specify whether it is more consistent with transfusion-associated circulatory overload (TACO) or transfusion-related acute lung injury (TRALI).",
       "matrix": {
        "firstColumnHeader": "Finding",
        "columns": [
@@ -1873,7 +1873,7 @@
         }
        ]
       },
-      "explanation": "Both cause sudden breathlessness, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: high blood pressure, distended neck veins, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, low blood pressure, normal neck veins and heart size, and it does not respond to fluid removal. This client’s high blood pressure, full neck veins, BNP and response to dialysis point to TACO."
+      "explanation": "Both cause sudden breathlessness, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: high blood pressure, distended neck veins, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, low blood pressure, normal neck veins and heart size, and it does not respond to fluid removal. This client’s high blood pressure, full neck veins, BNP and response to dialysis point to TACO.<br><br><i>Nursing focus:</i> for both, the nurse stops the transfusion, keeps the line open, gives oxygen, stays with the client and notifies the provider and the blood bank. With TACO, the client sits upright with the legs down and the nurse anticipates a diuretic or, for a client on dialysis, urgent fluid removal; later units run more slowly. With TRALI, the blood pressure may need fluids and the breathing may need the rapid response team; a diuretic can make it worse. Either way, the nurse records the reaction and sends the bag and tubing to the blood bank as policy requires."
      }
     }
    ]

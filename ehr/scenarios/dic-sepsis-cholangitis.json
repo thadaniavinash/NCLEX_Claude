@@ -1,11 +1,11 @@
 {
  "id": "dic-sepsis-cholangitis",
- "version": 1,
+ "version": 2,
  "title": "DIC in sepsis (cholangitis)",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 1 of 4: sepsis). Please review: the laboratory trend (platelets 142 → 96 → 41, fibrinogen 4.6 → 2.6 → 1.3 g/L, INR 1.2 → 1.4 → 1.9, D-dimer to 9800 µg/L) and the response after products and drainage; the telephone orders at 1115 (bolus, platelets 1 adult dose, cryoprecipitate 10 units, frozen plasma 4 units, ICU outreach, ERCP after correction); the transfusion record in the answer key (platelets started 1140, vital signs at 1138 and 1155); the answer-key care plans (risk for shock at 0845, risk for bleeding at 1400), the dietitian referral, the bleeding precautions teaching, and the four checkpoints.",
+ "authorReview": "New scenario (blood disorders, DIC 1 of 4: sepsis). Please review: the laboratory trend (platelets 142 → 96 → 41, fibrinogen 4.6 → 2.6 → 1.3 g/L, INR 1.2 → 1.4 → 1.9, D-dimer to 9800 µg/L) and the response after products and drainage; the telephone orders at 1115 (bolus, platelets 1 adult dose, cryoprecipitate 10 units, frozen plasma 4 units, ICU outreach, ERCP after correction); the transfusion record in the answer key (platelets started 1140, vital signs at 1138 and 1155); the answer-key care plans (risk for shock at 0845, risk for bleeding at 1400), the dietitian referral, the bleeding precautions teaching, and the four checkpoints. RN-focus revision (Dec 2026): the vitamin K row was replaced by an IM-injection bleeding precaution, the rationale lists the nursing bleeding precautions, and a delegation question (UCP) was added to the blood products checkpoint.",
  "summary": "A 66-year-old client with sepsis from acute cholangitis, waiting for ERCP, starts bleeding from several sites with falling platelets and fibrinogen during the day shift.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -2510,7 +2510,7 @@
          "correctIndex": 0
         },
         {
-         "text": "Give vitamin K intramuscularly if the INR stays high",
+         "text": "Give an ordered medication by intramuscular injection if the IV is not working",
          "correctIndex": 1
         },
         {
@@ -2519,7 +2519,42 @@
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> the two-person bedside check prevents giving the wrong product to the wrong person. Hourly urine output and the colour and warmth of the fingers and toes show whether small clots are blocking blood flow to the kidneys and skin. Hourly level of consciousness detects bleeding into the brain or poor brain perfusion.<br><br><b>Not indicated:</b> rectal temperatures can injure the bowel lining and cause bleeding; a tympanic or oral route is used. Razors with blades cause cuts; an electric razor is used. Intramuscular injections cause muscle bleeds in a client with a low platelet count, and vitamin K does not correct the clotting factor loss of DIC."
+      "explanation": "<b>Indicated:</b> the two-person bedside check prevents giving the wrong product to the wrong person. Hourly urine output and the colour and warmth of the fingers and toes show whether small clots are blocking blood flow to the kidneys and skin. Hourly level of consciousness detects bleeding into the brain or poor brain perfusion.<br><br><b>Not indicated:</b> rectal temperatures can injure the bowel lining and cause bleeding; a tympanic or oral route is used. Razors with blades cause cuts; an electric razor is used. Intramuscular injections cause muscle bleeds in a client with a low platelet count; if the IV fails, the nurse restarts it or asks the provider for another route. These are the bleeding precautions the nurse uses for every client with DIC, along with gentle mouth care with a soft toothbrush or sponge, as few needle sticks as possible (blood drawn from an existing line when allowed), and firm pressure on puncture sites for at least 5 minutes."
+     }
+    },
+    {
+     "step": 4,
+     "question": {
+      "type": "select_all",
+      "preamble": "",
+      "stem": "The nurse works with an unregulated care provider (UCP) for the rest of the shift. Which tasks are appropriate to assign to the UCP? <b>Select all that apply.</b>",
+      "options": [
+       {
+        "text": "Shave the client with an electric razor",
+        "correct": true
+       },
+       {
+        "text": "Help the client blow the nose firmly to clear dried blood",
+        "correct": false
+       },
+       {
+        "text": "Help with mouth care using a soft toothbrush or sponge",
+        "correct": true
+       },
+       {
+        "text": "Check the platelets with the second nurse at the bedside",
+        "correct": false
+       },
+       {
+        "text": "Report new bleeding, such as pink urine or blood on the pillow, to the nurse at once",
+        "correct": true
+       },
+       {
+        "text": "Look at the fingers and decide whether the provider must be called",
+        "correct": false
+       }
+      ],
+      "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, the bleeding precautions of daily care (electric razor, soft toothbrush or sponge) and reporting new bleeding can be assigned. Blowing the nose firmly can restart bleeding. The bedside check of a blood product is done by two regulated nurses (or as hospital policy states), and judging perfusion and the need to call the provider is nursing assessment."
      }
     }
    ]

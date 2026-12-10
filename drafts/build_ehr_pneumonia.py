@@ -30,12 +30,12 @@ HOSP = 'Hospitalist service'
 
 scenario = {
     'id': 'pneumonia-day-shift',
-    'version': 4,
+    'version': 5,
     'title': 'Pneumonia, day shift',
     'course': 'NURS 1021',
     'topic': 'Respiratory infection and sepsis',
     'draft': True,
-    'authorReview': 'New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.',
+    'authorReview': 'New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use. RN-focus revision (Dec 2026): a delegation question (what to assign to a UCP during the bolus) was added to the 1130 checkpoint.',
     'summary': 'A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.',
     'handoffFormat': 'ISBAR',  # or 'I-PASS'; the EHR offers both
     'shift': {'day': 2, 'start': '0700', 'end': '1900', 'label': 'Day 2, 0700–1900'},
@@ -558,7 +558,21 @@ scenario = {
                  {'text': 'Assess for new confusion or restlessness', 'correctIndex': 0},
              ]},
              'explanation': '<b>Indicated:</b> the nurse watches for the response to the fluid bolus and for fluid overload. Blood pressure, pulse and SpO₂ during and after the bolus show whether perfusion improves; listening to the lungs detects new crackles (fluid overload), a risk in a 68-year-old receiving 1000 mL in an hour. Hourly urine output shows kidney perfusion (the provider asked to be called for less than 46 mL/h for 2 hours). New confusion or restlessness is an early sign of poor brain perfusion or worse hypoxemia.<br><br><b>Not indicated:</b> lying flat makes breathing harder for a client with pneumonia and low SpO₂; the head of the bed stays raised. Lisinopril is on hold until the provider reassesses the client, whatever the blood pressure. Oral fluids are not restricted: the client is dehydrated, and the provider has not ordered a restriction.',
-         }}]},
+         }},
+             {'step': 4, 'question': {
+                 'type': 'select_all', 'preamble': '',
+                 'stem': 'The nurse works with an unregulated care provider (UCP) for the rest of the shift. Which tasks are appropriate to assign to the UCP? <b>Select all that apply.</b>',
+                 'options': [
+                     {'text': 'Measure the urine output every hour and tell the nurse the amount', 'correct': True},
+                     {'text': 'Listen to the lungs during the fluid bolus', 'correct': False},
+                     {'text': 'Help the client change position and sit up for meals', 'correct': True},
+                     {'text': 'Decide whether the client is becoming confused', 'correct': False},
+                     {'text': 'Record the client’s oral fluid intake', 'correct': True},
+                     {'text': 'Increase the oxygen if the SpO₂ falls below 92%', 'correct': False},
+                 ],
+                 'explanation': 'The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, measuring and reporting the urine output, repositioning and recording oral intake can be assigned. Listening to the lungs during a bolus (for fluid overload), judging a change in mental status and adjusting oxygen are assessments and decisions that stay with the nurse; the UCP reports what the UCP sees, such as new restlessness or a low reading on the monitor.',
+             }},
+         ]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with earlier today, before you give the handoff report.',
          'questions': [{'step': 5, 'question': {

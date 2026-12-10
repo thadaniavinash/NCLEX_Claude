@@ -33,12 +33,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'sickle-cell-aplastic-crisis',
-    'version': 1,
+    'version': 2,
     'title': 'Sickle cell disease: aplastic crisis',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: sickle cell disease',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix.',
+    'authorReview': 'New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff).',
     'summary': 'A 24-year-old with sickle cell disease is in a pain crisis, and the hemoglobin keeps falling with almost no new red cells.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -378,7 +378,7 @@ scenario = {
                  {'text': 'Toddler with HbSS: Hb 45 g/L, reticulocytes 18%, a large, firm spleen, signs of shock', 'correctIndex': 2},
                  {'text': 'Hb 95 g/L, MCV 68 fL, ferritin 5 µg/L, reticulocytes low', 'correctIndex': 3},
              ]},
-             'explanation': '<b>Aplastic crisis</b> (this client): in sickle cell disease red cells live only 10–20 days, so the marrow must work hard (reticulocytes usually 8%–10%). When a virus such as parvovirus B19 stops red cell production for a week, the hemoglobin falls quickly and reticulocytes drop to almost zero; bilirubin and LDH do not rise above baseline because no extra cells are being destroyed.<br><br><b>Hemolytic crisis:</b> faster destruction, so reticulocytes, bilirubin and LDH all rise. <b>Splenic sequestration:</b> mostly in young children (adults with HbSS usually have no working spleen); blood pools in an enlarging spleen, the marrow responds with high reticulocytes, and shock can follow quickly. <b>Iron deficiency:</b> small cells and low ferritin.',
+             'explanation': '<b>Aplastic crisis</b> (this client): in sickle cell disease red cells live only 10–20 days, so the marrow must work hard (reticulocytes usually 8%–10%). When a virus such as parvovirus B19 stops red cell production for a week, the hemoglobin falls quickly and reticulocytes drop to almost zero; bilirubin and LDH do not rise above baseline because no extra cells are being destroyed.<br><br><b>Hemolytic crisis:</b> faster destruction, so reticulocytes, bilirubin and LDH all rise. <b>Splenic sequestration:</b> mostly in young children (adults with HbSS usually have no working spleen); blood pools in an enlarging spleen, the marrow responds with high reticulocytes, and shock can follow quickly. <b>Iron deficiency:</b> small cells and low ferritin.<br><br><i>Nursing focus:</i> whatever the cause, a hemoglobin this low leaves little reserve, so the nurse watches for poor tolerance of activity (fast pulse, dizziness, breathlessness), helps the client to move, and reports a falling blood pressure or chest pain at once. Parvovirus B19 spreads by droplets, so droplet precautions start, and pregnant visitors and staff are kept away: the virus can harm a fetus.',
          }}]},
         {'id': 'cj2', 'tp': 'tp2', 'title': 'A change in the client',
          'intro': 'The client came back from the bathroom short of breath and dizzy.',

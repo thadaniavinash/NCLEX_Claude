@@ -460,6 +460,16 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   chips that count, `avoidSigns`/`avoidActions` cost a point). I&O output routes "Blood loss (weighed)" and "Dialysis (fluid removed)"; cardiovascular findings for neck veins and the
   fistula thrill and bruit. `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
   question with its key, and the answer key scoring 100%.
+- RN focus (user reminder, Dec 2026: every scenario is a learning tool for a **novice RN student**, written from the RN's
+  perspective). Rubric used to review all 13 scenarios (NCSBN clinical judgment model; Canadian entry-level RN competencies):
+  questions test what the nurse recognizes, analyzes, prioritizes and does within RN scope (assessment, safety, escalation
+  with SBAR, giving and questioning orders, delegation, teaching, evaluation); no choosing medical treatments or doses (the
+  nurse anticipates, gives as ordered, or questions an order); a medical differential is asked only when the nursing care
+  differs, and its rationale says how (`Nursing focus:`). Anemia scenarios open with `anemia_checkpoint()`
+  (`drafts/ehr_common.py`, `ANEMIA_TYPES`): clients described by bedside findings plus a few key results, rows shuffled.
+  Delegation questions (what to assign to an unregulated care provider, UCP) are in pneumonia, iron deficiency, aplastic
+  anemia, DIC sepsis and megaloblastic (sitter). Each revised scenario's `version` went up and its `authorReview` says what
+  changed.
 
 ## Pending setup (user's side; check the README "Administrators" section)
 

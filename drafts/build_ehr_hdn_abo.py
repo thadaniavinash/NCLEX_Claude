@@ -32,12 +32,12 @@ NB_NIGHT = 'Night nurse'
 
 scenario = {
     'id': 'hdn-abo-phototherapy',
-    'version': 1,
+    'version': 2,
     'title': 'ABO hemolytic disease of the newborn',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: hemolytic disease of the newborn',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: hemolytic disease of the newborn) with the new newborn care record. Please review: mother O Rh positive, newborn A Rh positive, DAT weakly positive; total serum bilirubin 150 µmol/L at 16 hours, 214 at 28 hours, 262 at 32 hours (described as near the escalation-of-care level for a newborn with a risk factor), 251 at 36 and 229 at 40 hours; Hb 132 g/L, reticulocytes 7.8%; weight 3200 g (birth 3400 g, −5.9%); the telephone orders (intensive phototherapy with a light pad, IVIG 0.5 g/kg = 1.6 g IV over 2 hours, expressed milk or formula 15–30 mL by syringe after each breastfeed, bilirubin every 4 hours, crossmatch on hold for a possible exchange); the warm temperature at 1230 (37.6° C) under the lights; the differential matrix; teaching the parents.',
+    'authorReview': 'New scenario (blood disorders: hemolytic disease of the newborn) with the new newborn care record. Please review: mother O Rh positive, newborn A Rh positive, DAT weakly positive; total serum bilirubin 150 µmol/L at 16 hours, 214 at 28 hours, 262 at 32 hours (described as near the escalation-of-care level for a newborn with a risk factor), 251 at 36 and 229 at 40 hours; Hb 132 g/L, reticulocytes 7.8%; weight 3200 g (birth 3400 g, −5.9%); the telephone orders (intensive phototherapy with a light pad, IVIG 0.5 g/kg = 1.6 g IV over 2 hours, expressed milk or formula 15–30 mL by syringe after each breastfeed, bilirubin every 4 hours, crossmatch on hold for a possible exchange); the warm temperature at 1230 (37.6° C) under the lights; the differential matrix; teaching the parents. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (jaundice spread, feeding, diapers, early signs of bilirubin affecting the brain).',
     'summary': 'A 28-hour-old newborn of a group O mother is under phototherapy, and the bilirubin keeps rising while feeding falls off.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -301,7 +301,7 @@ scenario = {
                  {'text': 'Jaundice first seen on day 3 in a well, feeding newborn; DAT negative; normal Hb', 'correctIndex': 2},
                  {'text': 'Day 4: weight down 12% from birth, 2 wet diapers a day, DAT negative, sodium high', 'correctIndex': 3},
              ]},
-             'explanation': '<b>ABO hemolytic disease</b> (this newborn): a group O mother has anti-A and anti-B IgG that cross the placenta and coat the newborn’s group A or B red cells, which the spleen destroys. It can happen in a first pregnancy, is usually milder than Rh disease, and shows a weakly positive DAT and spherocytes. Jaundice in the first 24 hours is never physiologic.<br><br><b>Rh disease:</b> an Rh-negative mother sensitized by an earlier pregnancy; strongly positive DAT, more severe anemia, possibly hydrops. <b>Physiologic jaundice:</b> appears after 24 hours (usually day 2–3) in a well newborn with a negative DAT. <b>Poor intake:</b> too little milk means more bilirubin is reabsorbed from the gut; weight loss, few diapers, dehydration.',
+             'explanation': '<b>ABO hemolytic disease</b> (this newborn): a group O mother has anti-A and anti-B IgG that cross the placenta and coat the newborn’s group A or B red cells, which the spleen destroys. It can happen in a first pregnancy, is usually milder than Rh disease, and shows a weakly positive DAT and spherocytes. Jaundice in the first 24 hours is never physiologic.<br><br><b>Rh disease:</b> an Rh-negative mother sensitized by an earlier pregnancy; strongly positive DAT, more severe anemia, possibly hydrops. <b>Physiologic jaundice:</b> appears after 24 hours (usually day 2–3) in a well newborn with a negative DAT. <b>Poor intake:</b> too little milk means more bilirubin is reabsorbed from the gut; weight loss, few diapers, dehydration.<br><br><i>Nursing focus:</i> jaundice in the first 24 hours is reported, and the bilirubin is checked; the nurse then watches how far the jaundice spreads (head to toe), how well the newborn feeds and how many wet diapers and stools there are, and for sleepiness, a weak suck or a high-pitched cry, which can be early signs of bilirubin affecting the brain.',
          }}]},
         {'id': 'cj2', 'tp': 'tp2', 'title': 'A change in the newborn',
          'intro': 'The 1000 bilirubin is back and the newborn would not stay awake to feed.',

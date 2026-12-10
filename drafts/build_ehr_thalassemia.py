@@ -31,12 +31,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'thalassemia-transfusion-day',
-    'version': 1,
+    'version': 2,
     'title': 'Beta-thalassemia major, transfusion day',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: thalassemia',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching.',
+    'authorReview': 'New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale.',
     'summary': 'A 19-year-old with beta-thalassemia major gets hives during the monthly red cell transfusion; the cardiac MRI shows iron in the heart.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -341,19 +341,10 @@ scenario = {
     ],
 
     'checkpoints': [
-        {'id': 'cj1', 'tp': 'tp1', 'title': 'Which anemia?',
-         'intro': 'Compare the client’s results with the patterns of other anemias.',
-         'questions': [{'step': 1, 'question': {
-             'type': 'matrix_mc', 'preamble': '',
-             'stem': 'The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.',
-             'matrix': {'firstColumnHeader': 'Pattern of results', 'columns': ['Beta-thalassemia major', 'Iron deficiency anemia', 'Sickle cell disease', 'Anemia of chronic kidney disease'], 'rows': [
-                 {'text': 'Hb 82 g/L, MCV 70 fL, ferritin 2850 µg/L, no HbA on electrophoresis', 'correctIndex': 0},
-                 {'text': 'Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L, heavy periods', 'correctIndex': 1},
-                 {'text': 'Hb 78 g/L, MCV 88 fL, reticulocytes 12%, HbS 90%', 'correctIndex': 2},
-                 {'text': 'Hb 90 g/L, MCV 90 fL, ferritin 300 µg/L, creatinine 520 µmol/L', 'correctIndex': 3},
-             ]},
-             'explanation': '<b>Beta-thalassemia major</b> (this client): the genes for the beta chain do not work, so almost no HbA is made; the red cells are small (low MCV) and are destroyed in the marrow. Unlike iron deficiency, the ferritin is high: transfused iron cannot be excreted, so it builds up. Iron supplements are never given.<br><br><b>Iron deficiency:</b> also small cells, but a very low ferritin. <b>Sickle cell disease:</b> normal-sized cells, a high reticulocyte count from hemolysis, and HbS on electrophoresis. <b>Anemia of CKD:</b> normal-sized cells, a high creatinine.',
-         }}]},
+        anemia_checkpoint('Beta-thalassemia major',
+            'Bronze-grey skin, prominent cheekbones, enlarged liver, periods stopped, transfused every 3–4 weeks; Hb 82 g/L, MCV 70 fL, ferritin 2850 µg/L',
+            '<b>Beta-thalassemia major</b> (this client): almost no HbA is made, so the red cells are small (low MCV) and are destroyed in the marrow; the overworked marrow enlarges the cheekbones and forehead. Unlike iron deficiency, the ferritin is high: transfused iron cannot be excreted, so it builds up in the skin (bronze tinge), liver, glands (periods stopped) and heart. <i>Nursing focus:</i> a safe transfusion, support with chelation (the client skips doses), and watching for heart failure and arrhythmias from iron in the heart; iron supplements are never given.',
+            ['Iron deficiency anemia', 'Sickle cell disease', 'Anemia of chronic kidney disease'], 35),
         {'id': 'cj2', 'tp': 'tp2', 'title': 'During the transfusion',
          'intro': 'The client has hives 30 minutes into the first unit.',
          'questions': [{'step': 4, 'question': {

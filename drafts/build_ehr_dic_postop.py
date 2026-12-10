@@ -29,12 +29,12 @@ OR_NURSE = 'Recovery room nurse'
 
 scenario = {
     'id': 'dic-postop-bowel-surgery',
-    'version': 1,
+    'version': 2,
     'title': 'DIC after bowel surgery',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: disseminated intravascular coagulation',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders, DIC 3 of 4: post-surgical). Please review: postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon; the laboratory trend (platelets 245 → 168 → 102 → 58 → 84, fibrinogen 1.8 → 1.1 → 1.9 g/L, INR 1.5 → 1.8 → 1.4, D-dimer 12 800 µg/L); heparin put on hold at 0730 (the answer key holds the 0800 dose); the drain output (220 mL of bright red blood from 0900 to 1030); the telephone orders at 1050 (red cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, CT angiography if the drain keeps bleeding); the answer-key transfusion record for the first unit of plasma (start 1130, vital signs at 1128 and 1145); the DIC vs HIT vs dilution checkpoint; the pharmacy entry; and the four checkpoints.',
+    'authorReview': 'New scenario (blood disorders, DIC 3 of 4: post-surgical). Please review: postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon; the laboratory trend (platelets 245 → 168 → 102 → 58 → 84, fibrinogen 1.8 → 1.1 → 1.9 g/L, INR 1.5 → 1.8 → 1.4, D-dimer 12 800 µg/L); heparin put on hold at 0730 (the answer key holds the 0800 dose); the drain output (220 mL of bright red blood from 0900 to 1030); the telephone orders at 1050 (red cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, CT angiography if the drain keeps bleeding); the answer-key transfusion record for the first unit of plasma (start 1130, vital signs at 1128 and 1145); the DIC vs HIT vs dilution checkpoint; the pharmacy entry; and the four checkpoints. RN-focus revision (Dec 2026): the DIC vs HIT question now explains why the nursing care differs, a row on skin necrosis at the injection sites replaced the timing-of-onset row, and the rationale gives the nursing focus for each.',
     'summary': 'On the second day after emergency surgery for a perforated colon, a 61-year-old client starts bleeding from the drain, the incision and the stoma while the platelets and fibrinogen fall.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -410,16 +410,16 @@ scenario = {
          'questions': [
              {'step': 1, 'question': {
                  'type': 'matrix_mc', 'preamble': '',
-                 'stem': 'The nurse considers why the platelet count has fallen. For each finding, specify whether it is more consistent with disseminated intravascular coagulation (DIC) or with heparin-induced thrombocytopenia (HIT).',
+                 'stem': 'The surgeon put the heparin on hold at 0730. The nurse analyzes why the platelet count has fallen, because the nursing care for each cause differs. For each finding, specify whether it is more consistent with disseminated intravascular coagulation (DIC) or with heparin-induced thrombocytopenia (HIT).',
                  'matrix': {'firstColumnHeader': 'Finding', 'columns': ['DIC', 'HIT'], 'rows': [
                      {'text': 'Fibrinogen 1.1 g/L and INR 1.8', 'correctIndex': 0},
                      {'text': 'Platelets falling 5–10 days after heparin was started', 'correctIndex': 1},
                      {'text': 'Bleeding from the drain, the incision and the stoma', 'correctIndex': 0},
                      {'text': 'A new clot in a leg vein while on heparin', 'correctIndex': 1},
-                     {'text': 'Platelets falling within 36 hours of the first heparin dose, with no heparin in the past year', 'correctIndex': 0},
+                     {'text': 'Skin at the heparin injection sites turning dark, hard and painful', 'correctIndex': 1},
                      {'text': 'A trigger such as sepsis, major surgery or tissue injury', 'correctIndex': 0},
                  ]},
-                 'explanation': '<b>DIC:</b> a trigger (sepsis, surgery, tissue injury) sets off clotting throughout the small vessels; platelets <i>and</i> clotting factors are used up, so the fibrinogen falls, the INR and aPTT rise, and the client bleeds from many sites, surgical sites first.<br><br><b>HIT:</b> antibodies against heparin activate platelets, so the platelet count falls 5–10 days after heparin is started (within a day only if heparin was given in the past 100 days). The clotting factors are normal (normal INR and fibrinogen), and the danger is new clots, not bleeding. This client received the first heparin dose 36 hours ago, with no recent exposure, and is bleeding with a low fibrinogen: DIC.',
+                 'explanation': '<b>DIC:</b> a trigger (sepsis, surgery, tissue injury) sets off clotting throughout the small vessels; platelets <i>and</i> clotting factors are used up, so the fibrinogen falls, the INR and aPTT rise, and the client bleeds from many sites, surgical sites first.<br><br><b>HIT:</b> antibodies against heparin activate platelets, so the platelet count falls 5–10 days after heparin is started (within a day only if heparin was given in the past 100 days). The clotting factors are normal (normal INR and fibrinogen), and the danger is new clots, not bleeding. Skin at the injection sites can turn dark and die (necrosis). This client received the first heparin dose 36 hours ago, with no recent exposure, and is bleeding with a low fibrinogen: DIC.<br><br><i>Nursing focus:</i> with DIC, the nurse watches for bleeding and shock, applies pressure, reinforces dressings and gives blood products as ordered. With HIT, every source of heparin is stopped (including heparin flushes and heparin-coated catheters), heparin is recorded as an allergy, and the nurse watches for new clots (a swollen leg, chest pain, sudden breathlessness, a cold, pale limb).',
              }},
              {'step': 4, 'question': {
                  'type': 'multiple_choice', 'preamble': '',

@@ -27,12 +27,12 @@ MED = 'Internal medicine service'
 
 scenario = {
     'id': 'megaloblastic-anemia-alcohol',
-    'version': 1,
+    'version': 2,
     'title': 'Megaloblastic anemia and alcohol use disorder',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: megaloblastic anemia',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: megaloblastic anemia). Please review: Hb 84 g/L, MCV 121 fL, folate 4.2 nmol/L, B12 168 pmol/L (low-normal), methylmalonic acid 0.62 µmol/L at 1700; WBC 3.4 and platelets 96; cyanocobalamin 1000 mcg IM daily with folic acid 1 mg daily; thiamine 100 mg IV daily then 500 mg IV every 8 hours for suspected Wernicke encephalopathy (the change at 1030: new confusion, nystagmus, truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9); magnesium sulfate 2 g IV for Mg 0.58 mmol/L; the lorazepam protocol (CIWA-Ar 10 or more); the differential matrix; teaching the brother with the client present.',
+    'authorReview': 'New scenario (blood disorders: megaloblastic anemia). Please review: Hb 84 g/L, MCV 121 fL, folate 4.2 nmol/L, B12 168 pmol/L (low-normal), methylmalonic acid 0.62 µmol/L at 1700; WBC 3.4 and platelets 96; cyanocobalamin 1000 mcg IM daily with folic acid 1 mg daily; thiamine 100 mg IV daily then 500 mg IV every 8 hours for suspected Wernicke encephalopathy (the change at 1030: new confusion, nystagmus, truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9); magnesium sulfate 2 g IV for Mg 0.58 mmol/L; the lorazepam protocol (CIWA-Ar 10 or more); the differential matrix; teaching the brother with the client present. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the Wernicke drop-down now asks for the nurse’s first action (stay with the client, report at once) instead of the medical treatment; the B12 row is about not holding an ordered medication; a question on instructions for the sitter (UCP) was added.',
     'summary': 'A 54-year-old with alcohol use disorder, a sore tongue and numb feet has a large-cell anemia, and becomes confused on the second morning.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -335,25 +335,16 @@ scenario = {
     ],
 
     'checkpoints': [
-        {'id': 'cj1', 'tp': 'tp1', 'title': 'Which anemia?',
-         'intro': 'Compare the client’s results with the patterns of other anemias.',
-         'questions': [{'step': 1, 'question': {
-             'type': 'matrix_mc', 'preamble': '',
-             'stem': 'The nurse reviews the client’s results and compares them with other types of anemia. For each pattern of results, specify the type of anemia it is most consistent with.',
-             'matrix': {'firstColumnHeader': 'Pattern of results', 'columns': ['Megaloblastic anemia', 'Iron deficiency anemia', 'Aplastic anemia', 'Anemia of chronic kidney disease'], 'rows': [
-                 {'text': 'Hb 84 g/L, MCV 120 fL, hypersegmented neutrophils, folate low, LDH high', 'correctIndex': 0},
-                 {'text': 'Hb 76 g/L, MCV 70 fL, ferritin 4 µg/L, TIBC high', 'correctIndex': 1},
-                 {'text': 'Hb 70 g/L, MCV 94 fL, WBC 1.1 × 10⁹/L, platelets 9 × 10⁹/L, empty bone marrow', 'correctIndex': 2},
-                 {'text': 'Hb 95 g/L, MCV 88 fL, ferritin 300 µg/L, creatinine 420 µmol/L', 'correctIndex': 3},
-             ]},
-             'explanation': '<b>Megaloblastic anemia</b> (this client): without folate or B12 the cells cannot make DNA, so they grow large (MCV above 100 fL, often above 115) and many die in the marrow (high LDH and bilirubin). Hypersegmented neutrophils are a classic sign; the WBC and platelets can be low too. Alcohol alone raises the MCV, but rarely above 110 fL and without hypersegmented neutrophils.<br><br><b>Iron deficiency:</b> small cells, low ferritin. <b>Aplastic anemia:</b> all three cell lines very low, normal-sized or slightly large cells, an empty marrow. <b>Anemia of CKD:</b> normal-sized cells, a high creatinine (too little erythropoietin).',
-         }}]},
+        anemia_checkpoint('Megaloblastic anemia',
+            'Smooth, sore, red tongue, numb feet, wide-based unsteady gait, drinks 8 beers a day; Hb 84 g/L, MCV 121 fL, folate low',
+            '<b>Megaloblastic anemia</b> (this client): without folate or B12 the cells cannot make DNA, so they grow large (MCV above 100 fL) and many die in the marrow. Alcohol use and a poor diet cause folate deficiency; B12 deficiency adds nerve damage (numb feet, poor position sense, unsteady gait). <i>Nursing focus:</i> the unsteady gait and numb feet put the client at high risk for falls; the sore tongue makes eating painful (soft, cool, bland food, gentle mouth care); folic acid and B12 are given as ordered, and the alcohol use is part of the plan of care.',
+            ['Iron deficiency anemia', 'Aplastic anemia', 'Anemia of chronic kidney disease'], 34),
         {'id': 'cj2', 'tp': 'tp2', 'title': 'A change in the client',
          'intro': 'The client is confused, sways when sitting and has jerking eye movements.',
          'questions': [{'step': 2, 'question': {
              'type': 'dropdown_cloze', 'preamble': '',
              'stem': 'Complete the following sentence by choosing from the lists of options.',
-             'cloze': {'text': 'The client is most likely experiencing [[drop0]], as shown by [[drop1]], and the nurse should expect [[drop2]].', 'dropdowns': [
+             'cloze': {'text': 'The client is most likely experiencing [[drop0]], as shown by [[drop1]], and the nurse should first [[drop2]].', 'dropdowns': [
                  {'placeholder': 'Select...', 'options': [
                      {'text': 'alcohol withdrawal delirium', 'correct': False},
                      {'text': 'hypoglycemia', 'correct': False},
@@ -364,11 +355,11 @@ scenario = {
                      {'text': 'a CIWA-Ar score of 9', 'correct': False},
                      {'text': 'a glucose of 5.4 mmol/L', 'correct': False}]},
                  {'placeholder': 'Select...', 'options': [
-                     {'text': 'D5W to be started to protect the brain', 'correct': False},
-                     {'text': 'high-dose IV thiamine before any glucose-containing fluid', 'correct': True},
-                     {'text': 'lorazepam under the withdrawal protocol', 'correct': False}]},
+                     {'text': 'offer orange juice and recheck the glucose in 15 minutes', 'correct': False},
+                     {'text': 'stay with the client and report the change to the provider at once', 'correct': True},
+                     {'text': 'give lorazepam under the withdrawal protocol', 'correct': False}]},
              ]},
-             'explanation': 'Confusion, abnormal eye movements (nystagmus, double vision) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from a lack of thiamine, common with heavy drinking and poor eating. High-dose IV thiamine is urgent; glucose given first uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia. A CIWA-Ar of 9 is below the protocol threshold of 10, and withdrawal delirium brings severe tremor, sweating, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke.',
+             'explanation': 'Confusion, abnormal eye movements (nystagmus, double vision) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from a lack of thiamine, common with heavy drinking and poor eating. It is an emergency that can leave lasting memory loss, so the nurse keeps the confused, unsteady client safe (stays at the bedside, bed low, alarm on) and reports the change to the provider at once with SBAR. The nurse anticipates an order for high-dose IV thiamine and makes sure no glucose-containing fluid is started before it: glucose uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work, so the low magnesium is part of the report.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia, so juice is not needed. A CIWA-Ar of 9 is below the protocol threshold of 10, so lorazepam is not indicated by the protocol, and withdrawal delirium brings severe tremor, sweating, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke.',
          }}]},
         {'id': 'cj3', 'tp': 'tp3', 'title': 'Treatment and comfort',
          'intro': 'The client has had high-dose thiamine and cannot eat the lunch tray.',
@@ -377,14 +368,29 @@ scenario = {
              'stem': 'For each nursing action, specify whether it is indicated or not indicated for the client at this time.',
              'matrix': {'firstColumnHeader': 'Nursing action', 'columns': ['Indicated', 'Not indicated'], 'rows': [
                  {'text': 'Give cyanocobalamin with the folic acid as ordered', 'correctIndex': 0},
-                 {'text': 'Give folic acid alone until the methylmalonic acid result is back', 'correctIndex': 1},
+                 {'text': 'Hold the cyanocobalamin until the methylmalonic acid result is back', 'correctIndex': 1},
                  {'text': 'Offer soft, cool, bland foods', 'correctIndex': 0},
                  {'text': 'Use an alcohol-based mouthwash after meals', 'correctIndex': 1},
                  {'text': 'Keep the sitter at the bedside while the client is confused', 'correctIndex': 0},
                  {'text': 'Encourage the client to walk alone to the bathroom to improve balance', 'correctIndex': 1},
              ]},
-             'explanation': '<b>Indicated:</b> B12 is given with folic acid until B12 deficiency is ruled out, because folic acid alone can correct the anemia while the nerve damage from B12 deficiency goes on. A smooth, sore tongue (glossitis) hurts with hot, spicy or acidic food. A confused client with poor balance needs constant observation to prevent falls.<br><br><b>Not indicated:</b> waiting for the result while giving folic acid alone risks the nerves. Alcohol-based mouthwash stings and dries the sore mouth. Walking alone with ataxia and numb feet leads to falls.',
-         }}]},
+             'explanation': '<b>Indicated:</b> B12 is given with folic acid, as ordered, until B12 deficiency is ruled out, because folic acid alone can correct the anemia while the nerve damage from B12 deficiency goes on. A smooth, sore tongue (glossitis) hurts with hot, spicy or acidic food. A confused client with poor balance needs constant observation to prevent falls.<br><br><b>Not indicated:</b> the nurse does not hold an ordered medication to wait for a result unless the order says so; holding the B12 while folic acid is given risks the nerves. If the nurse is unsure about an order, the nurse clarifies it with the provider or pharmacist before the dose. Alcohol-based mouthwash stings and dries the sore mouth. Walking alone with ataxia and numb feet leads to falls.',
+         }},
+             {'step': 4, 'question': {
+                 'type': 'select_all', 'preamble': '',
+                 'stem': 'A sitter, an unregulated care provider (UCP), stays with the client. Which instructions should the nurse give the sitter? <b>Select all that apply.</b>',
+                 'options': [
+                     {'text': 'Stay within arm’s reach and call the nurse if the client tries to get up alone', 'correct': True},
+                     {'text': 'Check the client’s eye movements every hour and record them', 'correct': False},
+                     {'text': 'Tell the nurse at once about new shaking, sweating, seeing things or more confusion', 'correct': True},
+                     {'text': 'Decide whether the client needs lorazepam from the withdrawal protocol', 'correct': False},
+                     {'text': 'Keep the bed low, the bed alarm on and the call bell within reach', 'correct': True},
+                     {'text': 'Explain to the brother why the thiamine is given', 'correct': False},
+                     {'text': 'Help with mouth care using a soft toothbrush and plain water', 'correct': True},
+                 ],
+                 'explanation': 'The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment: staying close to prevent falls, keeping the environment safe, helping with hygiene, and reporting what the sitter sees. The nurse gives clear instructions on what to report and when (new tremor, sweating, hallucinations or worse confusion can mean alcohol withdrawal or a worsening Wernicke encephalopathy).<br><br>Assessing the eye movements, deciding on a protocol medication and teaching the family need nursing knowledge and judgment, so they stay with the nurse. The nurse remains accountable for the client and checks on the client and the sitter regularly.',
+             }},
+         ]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with earlier findings, before you give the handoff report.',
          'questions': [{'step': 5, 'question': {
