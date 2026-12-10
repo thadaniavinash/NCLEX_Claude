@@ -450,12 +450,15 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   cryoprecipitate, plasma, ERCP), `dic-placental-abruption` (postpartum hemorrhage after a cesarean for abruption; massive
   hemorrhage protocol), `dic-postop-bowel-surgery` (postoperative day 2 after a Hartmann procedure; heparin held; DIC vs
   HIT), `dic-hemolytic-transfusion-reaction` (wrong blood in tube → ABO reaction → DIC; the student records the
-  reaction). Key times must fall inside their time point's window (a student cannot chart after the chart time).
+  reaction); 3 `aplastic-anemia-transfusion` (febrile non-hemolytic reaction, nosebleed with platelets 9); 4
+  `ckd-anemia-taco` (hemodialysis, TACO on a non-dialysis day, TACO vs TRALI). Each anemia scenario has a matrix
+  checkpoint setting its results against other anemias. Key times must fall inside their time point's window (a student cannot chart after the chart time).
   The assessment form gained blood disorder findings, a Musculoskeletal system, "Incision or wound" and "Postpartum"
   systems (same lists in the studio). Blood transfusion record (`ehr/js/transfusion.js`, a `FORM_EXT` kind
   `transfusion`, scenario list `transfusions`, card under the MAR, scored with the medications: product, vital signs
   before and at 15 minutes, bedside checks, reaction, signs and actions; key `scoring.checks|signs|actions` narrow the
-  chips that count, `avoidSigns`/`avoidActions` cost a point). I&O output route "Blood loss (weighed)". `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
+  chips that count, `avoidSigns`/`avoidActions` cost a point). I&O output routes "Blood loss (weighed)" and "Dialysis (fluid removed)"; cardiovascular findings for neck veins and the
+  fistula thrill and bruit. `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
   question with its key, and the answer key scoring 100%.
 
 ## Pending setup (user's side; check the README "Administrators" section)

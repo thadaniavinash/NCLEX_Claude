@@ -4,5 +4,7 @@
   {"id": "dic-sepsis-cholangitis", "file": "dic-sepsis-cholangitis.json"},
   {"id": "dic-placental-abruption", "file": "dic-placental-abruption.json"},
   {"id": "dic-postop-bowel-surgery", "file": "dic-postop-bowel-surgery.json"},
-  {"id": "dic-hemolytic-transfusion-reaction", "file": "dic-hemolytic-transfusion-reaction.json"}
+  {"id": "dic-hemolytic-transfusion-reaction", "file": "dic-hemolytic-transfusion-reaction.json"},
+  {"id": "aplastic-anemia-transfusion", "file": "aplastic-anemia-transfusion.json"},
+  {"id": "ckd-anemia-taco", "file": "ckd-anemia-taco.json"}
 ]

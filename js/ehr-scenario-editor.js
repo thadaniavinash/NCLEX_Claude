@@ -15,7 +15,7 @@
 const EHR_ASSESSMENT_CHIPS = [
   ['Neurological', ['Alert', 'Oriented to person, place and time', 'Drowsy', 'Confused', 'Restless', 'Moves all limbs', 'Weakness', 'Speech clear', 'Headache', 'Dizziness', 'Numbness or tingling']],
   ['Respiratory', ['Unlaboured', 'Laboured', 'Accessory muscle use', 'Breath sounds clear', 'Crackles', 'Wheezes', 'Diminished breath sounds', 'Bronchial breath sounds', 'Productive cough', 'Dry cough', 'Short of breath', 'Oxygen in use']],
-  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'Peripheral pulses weak', 'No edema', 'Edema']],
+  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'Peripheral pulses weak', 'No edema', 'Edema', 'Neck veins distended', 'Fistula thrill and bruit present', 'Fistula thrill or bruit absent']],
   ['Gastrointestinal', ['Bowel sounds present', 'Abdomen soft, non-tender', 'Tolerating diet', 'Poor appetite', 'Nausea', 'Vomiting', 'Bleeding gums', 'Sore, smooth tongue', 'Black or bloody stool']],
   ['Genitourinary', ['Voiding', 'Urine pale yellow', 'Urine dark amber', 'Decreased urine output', 'Urinary catheter', 'Blood in urine']],
   ['Musculoskeletal', ['Full range of motion', 'Limited range of motion', 'Joint swelling', 'Joint warm to touch', 'Muscle weakness', 'Steady gait', 'Unsteady gait', 'On bed rest']],
