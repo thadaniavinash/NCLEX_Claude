@@ -31,7 +31,7 @@ module.exports.perfectAtTp = function () {
       }
       if (type === 'careplan') d = { problem: key.problem, priority: key.priority, relatedTo: key.relatedTo, evidence: key.evidence, goal: key.goal, interventions: key.interventions };
       if (type === 'cp-eval') { const plan = s.carePlans.find(p => p.id === key.plan); const mine = work.entries.find(e => e.type === 'careplan' && !e.error && e.data.problem === plan.problem); d = { plan: mine ? mine.id : key.plan, status: key.status, text: key.text, next: key.next, revision: key.revision || '' }; }
-      if (['ipcp', 'teaching', 'handoff'].includes(type)) { d = { ...key }; ['day', 'time', 'by', 'role', 'task', 'scoring'].forEach(k => delete d[k]); }
+      if (['ipcp', 'teaching', 'handoff', 'transfusion'].includes(type)) { d = { ...key }; ['day', 'time', 'by', 'role', 'task', 'scoring'].forEach(k => delete d[k]); }
       saveEntry(type, d, whenFor(key));
     });
   });

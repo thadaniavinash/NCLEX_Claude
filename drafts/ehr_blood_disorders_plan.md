@@ -1,6 +1,6 @@
 # Simulated EHR: blood disorders scenarios (NURS 1021 Unit 1), plan
 
-Nine scenarios, one per disorder, each a different client and story from the matching NURS 1021 Unit 1 case
+Twelve scenarios (four for DIC, user request Dec 2026: sepsis, obstetric, post-surgical, transfusion reaction; one for each other disorder), each a different client and story from the matching NURS 1021 Unit 1 case
 study, so students meet the disorder twice from different angles. Every scenario follows the pneumonia
 pattern: a 12-hour day shift (0700–1900, Day 2 of the admission unless noted), five time points with a change in
 the client, an SBAR call, a reassessment and an end-of-shift handoff (ISBAR); the student's charting tasks
@@ -14,7 +14,10 @@ thalassemia, sickle cell) has one checkpoint that sets its own client's results 
 | # | Scenario (id) | Client and setting | The change during the shift | Different from the case study |
 |---|---|---|---|---|
 | 1 | Hemophilia A, muscle bleed (`hemophilia-iliopsoas-bleed`) **written** | 27-year-old, severe hemophilia A, medical unit, factor VIII every 8 h | Expanding right iliopsoas bleed compresses the femoral nerve (numb thigh, weaker knee extension, P up, Hb down) → SBAR → STAT factor VIII | Case study: knee hemarthrosis and head injury in the ED |
-| 2 | DIC after bowel surgery | 61-year-old, Day 2 after emergency surgery for a perforated colon, sepsis | Oozing from the incision and IV sites, petechiae, hematuria, cool mottled fingers, falling platelets and fibrinogen, rising D-dimer → platelets and cryoprecipitate | Case study: DIC in septic shock from pyelonephritis |
+| 2a | DIC in sepsis (`dic-sepsis-cholangitis`) **written** | 66-year-old, acute cholangitis with gram-negative bacteremia, medical unit, waiting for ERCP | Bleeding gums, IV and venipuncture sites, petechiae, red-tinged urine, dusky fingertips, BP 88/52, confusion; platelets 41, fibrinogen 1.3, D-dimer 9800 → SBAR → bolus, platelets (transfusion record), cryoprecipitate, plasma, ERCP drainage | Case study: DIC in septic shock from pyelonephritis |
+| 2b | DIC after placental abruption | Postpartum unit, hours after an emergency cesarean for abruption | Boggy uterus and heavy bleeding that does not clot, oozing incision, fibrinogen falling → SBAR → massive hemorrhage protocol, cryoprecipitate | (user request: four DIC scenarios) |
+| 2c | DIC after bowel surgery | 61-year-old, Day 2 after emergency surgery for a perforated colon | Oozing from the incision and drain, hematuria, mottled fingers, falling platelets and fibrinogen | |
+| 2d | DIC from a hemolytic transfusion reaction | Red cell transfusion given to the wrong client (ABO incompatible) | Fever, back pain, dark urine and hypotension minutes into the transfusion, then oozing and DIC | |
 | 3 | Aplastic anemia, transfusion reaction | 22-year-old, severe aplastic anemia awaiting a sibling stem cell transplant; neutropenic and bleeding precautions | Fever and chills 20 minutes into a red cell transfusion (febrile non-hemolytic reaction: stop, assess, report); epistaxis with platelets 9 × 10⁹/L | Case study: benzene exposure, neutropenic fever, ATG |
 | 4 | Anemia of CKD on hemodialysis | 67-year-old on hemodialysis, admitted with fatigue and dyspnea on exertion, Hb 71 g/L | Red cell transfusion on a non-dialysis day → crackles, SpO₂ falls, BP rises (transfusion-associated circulatory overload) | Case study: CKD stage 4 not on dialysis, darbepoetin |
 | 5 | Megaloblastic anemia | 54-year-old with alcohol use disorder, macrocytic anemia, glossitis, unsteady gait; B12 and folate both pending at first | Folate low, B12 borderline: the order sequence (B12 before or with folic acid, thiamine), fall risk, nutrition | Case study: pernicious anemia with neurologic signs |
@@ -28,7 +31,7 @@ thalassemia, sickle cell) has one checkpoint that sets its own client's results 
 1. **Blood disorder findings in the assessment form** (done with scenario 1): headache, dizziness, numbness or
    tingling; bleeding gums, sore smooth tongue, black or bloody stool; blood in urine; a Musculoskeletal system;
    jaundice, bruising, petechiae, oozing at puncture sites; joint, bone or limb, back, abdominal and groin pain.
-2. **Blood transfusion record** (scenarios 2, 3, 4, 6, 7, 8): product and unit number, consent, two-person
+2. **Blood transfusion record** (done with scenario 2a, `ehr/js/transfusion.js`; scenarios 2a–2d, 3, 4, 6, 7, 8): product and unit number, consent, two-person
    check at the bedside, vital signs before, at 15 minutes and at the end, rate, volume given, and reaction
    (none / signs / actions taken: stop, keep the line open with 0.9% sodium chloride, notify, return the bag).
    Scored like the MAR.

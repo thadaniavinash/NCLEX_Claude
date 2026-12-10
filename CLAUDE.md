@@ -446,8 +446,12 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   Generators `drafts/build_ehr_<topic>.py` share `drafts/ehr_common.py` (`finish()` tags the answer-key tasks and
   scoring, checks the wording rules, writes `ehr/scenarios/<id>.json` and adds it to `index.json`). Done: 1
   `hemophilia-iliopsoas-bleed` (severe hemophilia A, expanding iliopsoas bleed with femoral nerve compression; draft,
-  `authorReview`). The assessment form gained blood disorder findings and a Musculoskeletal system (same lists in the
-  studio). `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
+  `authorReview`); 2a `dic-sepsis-cholangitis` (DIC in sepsis from cholangitis; platelets, cryoprecipitate, plasma, ERCP).
+  The assessment form gained blood disorder findings, a Musculoskeletal system, "Incision or wound" and "Postpartum"
+  systems (same lists in the studio). Blood transfusion record (`ehr/js/transfusion.js`, a `FORM_EXT` kind
+  `transfusion`, scenario list `transfusions`, card under the MAR, scored with the medications: product, vital signs
+  before and at 15 minutes, bedside checks, reaction, signs and actions; key `scoring.checks|signs|actions` narrow the
+  chips that count). `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
   question with its key, and the answer key scoring 100%.
 
 ## Pending setup (user's side; check the README "Administrators" section)

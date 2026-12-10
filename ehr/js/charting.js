@@ -18,11 +18,13 @@ const work = { entries: [], drafts: {}, checkpoints: {}, student: null, submissi
 const ASSESSMENT_SYSTEMS = [
   ['Neurological', ['Alert', 'Oriented to person, place and time', 'Drowsy', 'Confused', 'Restless', 'Moves all limbs', 'Weakness', 'Speech clear', 'Headache', 'Dizziness', 'Numbness or tingling']],
   ['Respiratory', ['Unlaboured', 'Laboured', 'Accessory muscle use', 'Breath sounds clear', 'Crackles', 'Wheezes', 'Diminished breath sounds', 'Bronchial breath sounds', 'Productive cough', 'Dry cough', 'Short of breath', 'Oxygen in use']],
-  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'No edema', 'Edema']],
+  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'Peripheral pulses weak', 'No edema', 'Edema']],
   ['Gastrointestinal', ['Bowel sounds present', 'Abdomen soft, non-tender', 'Tolerating diet', 'Poor appetite', 'Nausea', 'Vomiting', 'Bleeding gums', 'Sore, smooth tongue', 'Black or bloody stool']],
   ['Genitourinary', ['Voiding', 'Urine pale yellow', 'Urine dark amber', 'Decreased urine output', 'Urinary catheter', 'Blood in urine']],
   ['Musculoskeletal', ['Full range of motion', 'Limited range of motion', 'Joint swelling', 'Joint warm to touch', 'Muscle weakness', 'Steady gait', 'Unsteady gait', 'On bed rest']],
-  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Jaundice', 'Bruising', 'Petechiae', 'Oozing at puncture sites', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
+  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Mottled', 'Fingers or toes dusky', 'Jaundice', 'Bruising', 'Petechiae', 'Oozing at puncture sites', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
+  ['Incision or wound', ['Incision edges approximated', 'Incision oozing', 'Dressing dry and intact', 'Dressing saturated', 'Drain in place', 'Drain output bloody']],
+  ['Postpartum', ['Fundus firm, midline', 'Fundus boggy', 'Fundus above the umbilicus', 'Lochia light or moderate', 'Lochia heavy', 'Clots passed', 'Perineum intact']],
   ['Pain', ['No pain', 'Pain on deep breathing', 'Chest pain', 'Joint pain', 'Bone or limb pain', 'Back pain', 'Abdominal pain', 'Groin pain', 'Pain relieved by medication']],
   ['Psychosocial', ['Calm', 'Anxious', 'Tired', 'Family at the bedside', 'Coping']]
 ];
@@ -238,7 +240,7 @@ function tasksAt(tpIndex) {
   checkpointsAt(tpIndex).forEach(cp => out.push({ type: `checkpoint:${cp.id}`, label: `Checkpoint: ${cp.title}` }));
   const acks = ackTargetsAt(tpIndex);
   if (acks.length) out.push({ type: 'ack', label: `Acknowledge new orders (${acks.length})` });
-  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'checkpoint', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
+  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'transfusion', 'checkpoint', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
   return out.sort((a, b) => rank(a) - rank(b));
 }
 

@@ -31,7 +31,7 @@ const SCORE_CATEGORIES = [
 
 function taskCategory(type) {
   const t = type.split(':')[0];
-  if (t === 'mar' || t === 'ack') return 'meds';
+  if (t === 'mar' || t === 'ack' || t === 'transfusion') return 'meds';
   if (t === 'checkpoint') return 'checkpoint';
   if (WRITTEN_TYPES.includes(t)) return 'plan';
   return 'chart';
@@ -97,6 +97,7 @@ function entryLines(type, o) {
   if (t === 'ipcp') return [['Discipline', o.discipline], ['Communicated by', o.communication], ['Problem', o.problem], ['Shared goal', o.goal], ['Plan', o.plan]];
   if (t === 'teaching') return [['Topic', o.topic], ['Learners', list(o.learners)], ['Readiness', list(o.readiness)], ['Barriers', o.barriers], ['Methods', list(o.methods)],
     ['What was taught', o.content], ['Response', list(o.response)], ['Learner said or did', o.evaluation], ['Follow-up', o.followUp]];
+  if (t === 'transfusion') return transfusionLines(o);
   if (t === 'handoff') {
     const fmt = HANDOFF_FORMATS[reportFormat(o)];
     return [['Format', `${reportFormat(o)} · to the ${String(o.to || 'evening nurse').toLowerCase()}`], o.severity ? ['Illness severity', o.severity] : null,
@@ -236,6 +237,27 @@ const SCORE_CHECKS = {
     if (learners.length) out.push({ label: 'Learners', key: learners.join(' and '), mine: (d.learners || []).join(', ') || '—', ok: !!e && learners.every(x => (d.learners || []).includes(x)) });
     if (methods.length) out.push({ label: 'Checked understanding', key: methods.join(' or '), mine: (d.methods || []).join(', ') || '—', ok: !!e && methods.some(x => (d.methods || []).includes(x)) });
     out.push({ label: 'Response', key: (key.response || []).join(', '), mine: (d.response || []).join(', ') || '—', ok: null });
+    return out;
+  },
+  transfusion(key, e) {
+    const d = e ? e.data : {};
+    const sc = key.scoring || {};
+    const out = [{ label: 'Product', key: key.product, mine: d.product || 'not recorded', ok: !!e && d.product === key.product }];
+    const vit = (label, k) => {
+      const kv = key[k];
+      if (!kv) return;
+      const mv = d[k] || {};
+      const ok = !!e && Object.keys(kv).every(x => mv[x] != null && Math.abs(mv[x] - kv[x]) <= (x === 't' ? 0.1 : 0));
+      out.push({ label, key: txVitalsText(kv), mine: txVitalsText(d[k]) || 'not recorded', ok });
+    };
+    vit('Vital signs before', 'pre');
+    vit('Vital signs at 15 minutes', 'at15');
+    out.push(...chipChecks({ expect: { 'Checks': sc.checks || key.checks || [] } }, { 'Checks': d.checks || [] }));
+    out.push({ label: 'Reaction', key: key.reaction, mine: d.reaction || 'not recorded', ok: !!e && d.reaction === key.reaction });
+    if (key.reaction === 'Suspected reaction') {
+      out.push(...chipChecks({ expect: { 'Signs': sc.signs || key.signs || [] }, avoid: { 'Signs': sc.avoidSigns || [] } }, { 'Signs': d.signs || [] }));
+      out.push(...chipChecks({ expect: { 'Actions': sc.actions || key.actions || [] } }, { 'Actions': d.actions || [] }));
+    }
     return out;
   },
   handoff(key, e) {

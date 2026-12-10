@@ -1,4 +1,5 @@
 [
   {"id": "pneumonia-day-shift", "file": "pneumonia-day-shift.json"},
-  {"id": "hemophilia-iliopsoas-bleed", "file": "hemophilia-iliopsoas-bleed.json"}
+  {"id": "hemophilia-iliopsoas-bleed", "file": "hemophilia-iliopsoas-bleed.json"},
+  {"id": "dic-sepsis-cholangitis", "file": "dic-sepsis-cholangitis.json"}
 ]

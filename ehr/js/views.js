@@ -425,7 +425,8 @@ const PAGE_RENDERERS = {
             <td><span class="status-chip ${st.cls}">${escapeHTML(st.label)}</span>${st.detail ? `<span class="range">${escapeHTML(st.detail)}</span>` : ''}</td>
             <td>${!marActionable(s, r, now) ? '' : /Due|Overdue|On hold/.test(st.label) && r.kind === 'scheduled' && marOpenSlot(s, r, now) ? chartButton(`mar:${r.id}`, 'Give or hold', true) : r.kind === 'prn' ? chartButton(`mar:${r.id}`, 'Give') : ''}</td></tr>`;
         }).join('')}</tbody></table></div>
-      <p class="ehr-subtle">Due times, “not before” times and 24-hour totals are worked out from the orders.</p>`;
+      <p class="ehr-subtle">Due times, “not before” times and 24-hour totals are worked out from the orders.</p>
+      ${'transfusions' in clock.scenario || work.entries.some(e => e.type === 'transfusion') ? transfusionsCard() : ''}`;
   },
 
   tracking() {

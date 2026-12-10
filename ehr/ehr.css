@@ -585,3 +585,10 @@ body.cp-open:not(.cp-minimized) #app { margin-right: var(--cp-width); }
   .ehr-banner-toggle { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; padding: 0 14px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--brand-text); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
   .ehr-banner:not(.expanded) .ehr-banner-fields { display: none; }
 }
+
+/* Blood transfusion records (transfusion.js) */
+.tx-record { border-top: 1px solid var(--border-subtle); padding: 10px 0; }
+.tx-record:first-of-type { border-top: 0; }
+.tx-head { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
+.tx-alert .tx-head strong { color: var(--danger-text); }
+.tx-vitals { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }

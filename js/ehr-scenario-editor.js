@@ -15,11 +15,13 @@
 const EHR_ASSESSMENT_CHIPS = [
   ['Neurological', ['Alert', 'Oriented to person, place and time', 'Drowsy', 'Confused', 'Restless', 'Moves all limbs', 'Weakness', 'Speech clear', 'Headache', 'Dizziness', 'Numbness or tingling']],
   ['Respiratory', ['Unlaboured', 'Laboured', 'Accessory muscle use', 'Breath sounds clear', 'Crackles', 'Wheezes', 'Diminished breath sounds', 'Bronchial breath sounds', 'Productive cough', 'Dry cough', 'Short of breath', 'Oxygen in use']],
-  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'No edema', 'Edema']],
+  ['Cardiovascular', ['Regular rhythm', 'Irregular rhythm', 'Tachycardic', 'Capillary refill under 3 seconds', 'Capillary refill 3 seconds or more', 'Peripheral pulses palpable', 'Peripheral pulses weak', 'No edema', 'Edema']],
   ['Gastrointestinal', ['Bowel sounds present', 'Abdomen soft, non-tender', 'Tolerating diet', 'Poor appetite', 'Nausea', 'Vomiting', 'Bleeding gums', 'Sore, smooth tongue', 'Black or bloody stool']],
   ['Genitourinary', ['Voiding', 'Urine pale yellow', 'Urine dark amber', 'Decreased urine output', 'Urinary catheter', 'Blood in urine']],
   ['Musculoskeletal', ['Full range of motion', 'Limited range of motion', 'Joint swelling', 'Joint warm to touch', 'Muscle weakness', 'Steady gait', 'Unsteady gait', 'On bed rest']],
-  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Jaundice', 'Bruising', 'Petechiae', 'Oozing at puncture sites', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
+  ['Integumentary', ['Warm', 'Hot', 'Cool', 'Dry', 'Diaphoretic', 'Flushed', 'Pale', 'Mottled', 'Fingers or toes dusky', 'Jaundice', 'Bruising', 'Petechiae', 'Oozing at puncture sites', 'Mucous membranes moist', 'Mucous membranes dry', 'Skin intact', 'IV site without redness or swelling']],
+  ['Incision or wound', ['Incision edges approximated', 'Incision oozing', 'Dressing dry and intact', 'Dressing saturated', 'Drain in place', 'Drain output bloody']],
+  ['Postpartum', ['Fundus firm, midline', 'Fundus boggy', 'Fundus above the umbilicus', 'Lochia light or moderate', 'Lochia heavy', 'Clots passed', 'Perineum intact']],
   ['Pain', ['No pain', 'Pain on deep breathing', 'Chest pain', 'Joint pain', 'Bone or limb pain', 'Back pain', 'Abdominal pain', 'Groin pain', 'Pain relieved by medication']],
   ['Psychosocial', ['Calm', 'Anxious', 'Tired', 'Family at the bedside', 'Coping']]
 ];
@@ -52,6 +54,7 @@ const EHR_SECTIONS = [
   ['carePlanEvaluations', 'Care plan evaluations', 'plan = the care plan’s id; status Met, Partly met or Not met.'],
   ['interprofessional', 'Interprofessional plan', 'Entries by other disciplines, and referrals.'],
   ['teaching', 'Teaching', 'Teaching records: topic, learners, readiness, methods, content, response.'],
+  ['transfusions', 'Blood transfusions', 'Transfusion records: product, checks, vital signs before and at 15 minutes (pre, at15), reaction, signs, actions.'],
   ['handoffs', 'Handoff reports', 'ISBAR or I-PASS reports; the end-of-shift report is usually an answer key.'],
   ['bannerChanges', 'Banner changes', 'Changes to the client banner from a time (field: isolation, codeStatus, diet, …).']
 ];
@@ -81,6 +84,7 @@ const EHR_TEMPLATES = {
   interprofessional: { by: 'Primary nurse', discipline: 'Dietitian', communication: 'Referral sent', problem: '', goal: '', plan: '' },
   teaching: { by: 'Primary nurse', topic: '', learners: ['Client'], readiness: [], barriers: '', methods: ['Explanation', 'Teach-back'], content: '', response: [], evaluation: '', followUp: '' },
   handoffs: { by: 'Primary nurse', format: 'ISBAR', to: 'Evening nurse', identify: '', situation: '', background: '', assessment: '', recommendation: '' },
+  transfusions: { by: 'Primary nurse', product: 'Packed red blood cells', unitNo: '', checks: [], start: '', pre: { t: null, p: null, rr: null, sbp: null, dbp: null, spo2: null }, at15: null, rate: '', volume: null, reaction: 'No reaction', signs: [], actions: [], comment: '' },
   bannerChanges: { field: 'isolation', value: '' }
 };
 // Nested lists: what a new item starts with.
@@ -94,7 +98,7 @@ const EHR_SUB_TEMPLATES = {
 // Sections whose entries have their own id (made unique on add / duplicate).
 const EHR_ID_PREFIX = { providerNotes: 'pn', orders: 'o', mar: 'm', carePlans: 'cp' };
 const EHR_TIMED = new Set(['bedside', 'providerNotes', 'nursingNotes', 'assessments', 'vitals', 'io', 'glucose', 'weights', 'respiratory',
-  'riskScores', 'orders', 'imaging', 'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'bannerChanges']);
+  'riskScores', 'orders', 'imaging', 'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'transfusions', 'bannerChanges']);
 
 const EHR_FIELD_LABELS = {
   by: 'Charted by', role: 'Who', task: 'Answer key', text: 'Text', title: 'Title', t: 'Temperature (° C)', p: 'Pulse (beats/min)',
@@ -533,7 +537,7 @@ function ehrEntrySummary(section, e) {
     orders: () => `${e.id ? `${e.id}: ` : ''}${e.text}`, mar: () => `${e.name} ${e.dose} ${e.route} (${e.kind}) · ${(e.admin || []).length} administrations`,
     infusions: () => e.name, labs: () => `${e.name} · ${(e.results || []).map(r => r.value).join(', ')}`, micro: () => e.title, imaging: () => e.title,
     carePlans: () => `${e.problem} (priority ${e.priority})`, carePlanEvaluations: () => `${e.plan}: ${e.status}`, interprofessional: () => `${e.discipline}: ${e.problem || ''}`,
-    teaching: () => e.topic, handoffs: () => `${e.format || 'ISBAR'} to ${e.to || ''}`, bannerChanges: () => `${e.field}: ${e.value}`
+    teaching: () => e.topic, transfusions: () => `${e.product}${e.reaction === 'Suspected reaction' ? ': suspected reaction' : ''}`, handoffs: () => `${e.format || 'ISBAR'} to ${e.to || ''}`, bannerChanges: () => `${e.field}: ${e.value}`
   }[section];
   const text = plain(pick ? pick() : '');
   return text.length > 140 ? `${text.slice(0, 137)}…` : text;
