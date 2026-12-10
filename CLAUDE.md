@@ -446,12 +446,16 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   Generators `drafts/build_ehr_<topic>.py` share `drafts/ehr_common.py` (`finish()` tags the answer-key tasks and
   scoring, checks the wording rules, writes `ehr/scenarios/<id>.json` and adds it to `index.json`). Done: 1
   `hemophilia-iliopsoas-bleed` (severe hemophilia A, expanding iliopsoas bleed with femoral nerve compression; draft,
-  `authorReview`); 2a `dic-sepsis-cholangitis` (DIC in sepsis from cholangitis; platelets, cryoprecipitate, plasma, ERCP).
+  `authorReview`); 2a–2d, four DIC scenarios (user request): `dic-sepsis-cholangitis` (sepsis from cholangitis; platelets,
+  cryoprecipitate, plasma, ERCP), `dic-placental-abruption` (postpartum hemorrhage after a cesarean for abruption; massive
+  hemorrhage protocol), `dic-postop-bowel-surgery` (postoperative day 2 after a Hartmann procedure; heparin held; DIC vs
+  HIT), `dic-hemolytic-transfusion-reaction` (wrong blood in tube → ABO reaction → DIC; the student records the
+  reaction). Key times must fall inside their time point's window (a student cannot chart after the chart time).
   The assessment form gained blood disorder findings, a Musculoskeletal system, "Incision or wound" and "Postpartum"
   systems (same lists in the studio). Blood transfusion record (`ehr/js/transfusion.js`, a `FORM_EXT` kind
   `transfusion`, scenario list `transfusions`, card under the MAR, scored with the medications: product, vital signs
   before and at 15 minutes, bedside checks, reaction, signs and actions; key `scoring.checks|signs|actions` narrow the
-  chips that count). `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
+  chips that count, `avoidSigns`/`avoidActions` cost a point). I&O output route "Blood loss (weighed)". `tools/check-ehr.js` now runs every scenario in `index.json`: pages at each time point, every checkpoint
   question with its key, and the answer key scoring 100%.
 
 ## Pending setup (user's side; check the README "Administrators" section)

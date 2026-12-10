@@ -52,10 +52,10 @@ scenario = {
     'timePoints': [
         {'id': 'tp1', **at(2, '0800'), 'title': 'Start of shift',
          'brief': 'You have received the shift report and are at the bedside for your first assessment. The 0600 results are back.'},
-        {'id': 'tp2', **at(2, '1100'), 'title': 'A change in the client',
-         'brief': 'The client’s call light comes on at 1100. The results of the 1030 blood work are back.'},
+        {'id': 'tp2', **at(2, '1110'), 'title': 'A change in the client',
+         'brief': 'The client’s call light came on at 1100 and you went to the bedside with the primary nurse. The results of the 1030 blood work are back. It is now 1110.'},
         {'id': 'tp3', **at(2, '1200'), 'title': 'Blood products', 'requires': ['sbar'],
-         'brief': 'The primary nurse called the provider at 1110. You started the platelets with the primary nurse at 1140; it is now 1200.'},
+         'brief': 'The provider was called at 1110 and gave telephone orders at 1115. You started the platelets with the primary nurse at 1140; it is now 1200.'},
         {'id': 'tp4', **at(2, '1400'), 'title': 'Reassessment',
          'brief': 'The cryoprecipitate and plasma have been given. The repeat blood work from 1330 is back. You reassess the client.'},
         {'id': 'tp5', **at(2, '1845'), 'title': 'End of shift',

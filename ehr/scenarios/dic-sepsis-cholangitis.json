@@ -33,9 +33,9 @@
   {
    "id": "tp2",
    "day": 2,
-   "time": "1100",
+   "time": "1110",
    "title": "A change in the client",
-   "brief": "The client’s call light comes on at 1100. The results of the 1030 blood work are back."
+   "brief": "The client’s call light came on at 1100 and you went to the bedside with the primary nurse. The results of the 1030 blood work are back. It is now 1110."
   },
   {
    "id": "tp3",
@@ -45,7 +45,7 @@
    "requires": [
     "sbar"
    ],
-   "brief": "The primary nurse called the provider at 1110. You started the platelets with the primary nurse at 1140; it is now 1200."
+   "brief": "The provider was called at 1110 and gave telephone orders at 1115. You started the platelets with the primary nurse at 1140; it is now 1200."
   },
   {
    "id": "tp4",

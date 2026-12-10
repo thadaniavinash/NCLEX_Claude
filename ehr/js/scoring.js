@@ -256,7 +256,7 @@ const SCORE_CHECKS = {
     out.push({ label: 'Reaction', key: key.reaction, mine: d.reaction || 'not recorded', ok: !!e && d.reaction === key.reaction });
     if (key.reaction === 'Suspected reaction') {
       out.push(...chipChecks({ expect: { 'Signs': sc.signs || key.signs || [] }, avoid: { 'Signs': sc.avoidSigns || [] } }, { 'Signs': d.signs || [] }));
-      out.push(...chipChecks({ expect: { 'Actions': sc.actions || key.actions || [] } }, { 'Actions': d.actions || [] }));
+      out.push(...chipChecks({ expect: { 'Actions': sc.actions || key.actions || [] }, avoid: { 'Actions': sc.avoidActions || [] } }, { 'Actions': d.actions || [] }));
     }
     return out;
   },

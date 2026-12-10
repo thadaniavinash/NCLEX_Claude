@@ -37,7 +37,7 @@ const O2_DEVICES = [
   ['High-flow nasal cannula', 'High-flow']
 ];
 
-const IO_ROUTES = { intake: ['Oral', 'Tube feeding', 'IV (not on a pump)'], output: ['Urine', 'Emesis', 'Stool', 'Drain'] };
+const IO_ROUTES = { intake: ['Oral', 'Tube feeding', 'IV (not on a pump)'], output: ['Urine', 'Emesis', 'Stool', 'Drain', 'Blood loss (weighed)'] };
 
 const LINE_FINDINGS = ['No redness', 'No swelling', 'No pain at the site', 'Flushes easily', 'Dressing dry and intact', 'Redness', 'Swelling', 'Pain at the site', 'Leaking', 'Dressing loose or wet'];
 

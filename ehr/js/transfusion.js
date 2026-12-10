@@ -44,7 +44,7 @@ function txReadVitals(f, prefix) {
 }
 function txVitalsText(v) {
   if (!v) return '';
-  return [v.t != null && `T ${v.t}° C`, v.p != null && `P ${v.p} beats/min`, v.rr != null && `RR ${v.rr} breaths/min`,
+  return [v.t != null && `T ${Number(v.t).toFixed(1)}° C`, v.p != null && `P ${v.p} beats/min`, v.rr != null && `RR ${v.rr} breaths/min`,
     v.sbp != null && `BP ${v.sbp}/${v.dbp} mm Hg`, v.spo2 != null && `SpO₂ ${v.spo2}%`].filter(Boolean).join(', ');
 }
 function transfusionLines(o) {
