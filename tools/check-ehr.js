@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
 
 const BASE = (process.argv[2] || 'http://localhost:8765').replace(/\/$/, '');
 const ROOT = path.join(__dirname, '..');
-const SECTIONS = ['assignment', 'summary', 'bedside', 'provider', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'data', 'careplan', 'teaching', 'handoff', 'finish', 'debrief'];
+const SECTIONS = ['assignment', 'worklist', 'summary', 'bedside', 'provider', 'history', 'nursing', 'vitals', 'orders', 'mar', 'tracking', 'lines', 'data', 'careplan', 'teaching', 'handoff', 'finish', 'debrief'];
 const { perfectAtTp } = require('./ehr-perfect-student.js');
 let failures = 0;
 let passes = 0;
@@ -150,7 +150,8 @@ async function advanceSelf(page) {
         // The chart only grows. Notes, vital signs and bedside findings never change once shown;
         // in the other sections an entry can change (an order's status, a lab row gains a column)
         // but the number of entries never goes down. The Summary shows only what is new.
-        if (['summary', 'assignment'].includes(s)) continue;
+        if (s === 'worklist' && tp > 0) check(/Still open from earlier/.test(t) && /Chart a late entry/.test(t), `worklist lists the open tasks of earlier time points at time point ${tp}`);
+        if (['summary', 'assignment', 'worklist'].includes(s)) continue;
         const lines = await page.$$eval('#ehr-main tr, #ehr-main li, #ehr-main .note, #ehr-main .doc-pick', els => els.map(e => e.textContent.replace(/\s+/g, ' ').trim()).filter(Boolean));
         const prev = seen[s];
         if (prev) {
@@ -407,7 +408,7 @@ async function advanceSelf(page) {
       check((await page.evaluate(() => taskDone({ type: 'ack' }, 2))), 'acknowledging completes the task');
       check(/acknowledged/.test(await text(page, '#ehr-main')), 'the Orders page shows the acknowledgement');
       // Insulin: glucose first, then the dose from the scale.
-      await go(page, 'tracking');
+      await go(page, 'vitals');
       await openForm('glucose');
       await fill({ value: '13.6' });
       check(await ok(), 'glucose charted');

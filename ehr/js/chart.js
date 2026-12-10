@@ -236,7 +236,7 @@ function newSince(scenario, from, to) {
   (scenario.carePlanEvaluations || []).filter(inWindow).forEach(e => add('careplan', `Care plan evaluated: ${e.status.toLowerCase()} (${e.by})`, e));
   (scenario.interprofessional || []).filter(inWindow).forEach(e => add('careplan', `Interprofessional plan: ${e.discipline}`, e));
   (scenario.teaching || []).filter(inWindow).forEach(e => add('teaching', `Teaching: ${e.topic} (${e.by})`, e));
-  (scenario.handoffs || []).filter(inWindow).forEach(e => add('handoff', `Handoff report (${e.by})`, e));
+  (scenario.handoffs || []).filter(inWindow).forEach(e => add('handoff', `Hand-off report (${e.by})`, e));
   (scenario.bannerChanges || []).filter(inWindow).forEach(c => add('summary', `${c.field === 'isolation' ? 'Isolation' : c.field}: ${c.value}`, c));
   return out.sort((a, b) => byTime(a.when, b.when));
 }

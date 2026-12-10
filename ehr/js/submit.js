@@ -69,7 +69,7 @@ function finishPage() {
   const more = [];
   if (c.open.length) more.push(`<li><span class="task-check" aria-hidden="true"></span><span>${c.open.length} ${c.open.length === 1 ? 'order' : 'orders'} not acknowledged</span><a class="btn btn-quiet" href="#/orders">Orders</a></li>`);
   c.drafts.forEach(t => more.push(`<li><span class="task-check" aria-hidden="true"></span><span>Unsaved form: ${escapeHTML(CHART_TYPES[t].label)} (not in the chart until you save it)</span>${chartButton(t, 'Open')}</li>`));
-  return `${pageHead('Finish the shift', 'End-of-shift checklist and your submission file')}
+  return `${pageHead('Submit my shift', 'End-of-shift checklist and your submission file')}
     ${last ? '' : `<div class="notice notice-warn">The shift runs until ${escapeHTML(s.timePoints[s.timePoints.length - 1].time)}; the chart is at ${escapeHTML(s.timePoints[clock.tp].time)}. ${clock.mode === 'class' ? 'Your instructor moves the class on. Make your file when your instructor asks for it.' : 'You can make your file now, but it will not have the rest of the shift.'}</div>`}
     <section class="card"><div class="card-head"><h2>Checklist</h2><span class="ehr-subtle">${done} of ${n.total} tasks done${n.late ? ` · ${n.late} late` : ''}</span></div>
       ${checklistHTML(c)}
@@ -244,13 +244,13 @@ function scoreTilesHTML(result, opts = {}) {
 
 function debriefPage() {
   if (!debriefAllowed()) {
-    return `${pageHead('Debrief', 'Your charting next to the primary nurse’s (the answer key)')}<section class="card"><p>${clock.scenario.debrief === 'never' ? 'Your instructor goes over the answer key with you after the shift.' : 'The debrief compares your charting with the primary nurse’s charting (the answer key), task by task, with your scores. It opens after you make your submission file in Finish the shift.'}</p><div class="link-row"><a class="btn btn-primary" href="#/finish">Finish the shift</a></div></section>`;
+    return `${pageHead('Debrief', 'Your charting next to the primary nurse’s (the answer key)')}<section class="card"><p>${clock.scenario.debrief === 'never' ? 'Your instructor goes over the answer key with you after the shift.' : 'The debrief compares your charting with the primary nurse’s charting (the answer key), task by task, with your scores. It opens after you make your submission file in Submit my shift.'}</p><div class="link-row"><a class="btn btn-primary" href="#/finish">Submit my shift</a></div></section>`;
   }
   const result = scoreShift();
   const hideCp = checkpointMode() === 'exam';
   const n = result.counts;
   return `${pageHead('Debrief', 'Your charting next to the primary nurse’s (the answer key)')}
-    ${changedSinceSubmission() ? '<div class="notice notice-warn">You changed your charting after making your file. The debrief shows your charting now; make a new file in Finish the shift.</div>' : ''}
+    ${changedSinceSubmission() ? '<div class="notice notice-warn">You changed your charting after making your file. The debrief shows your charting now; make a new file in Submit my shift.</div>' : ''}
     <section class="card"><div class="card-head"><h2>Your scores</h2><span class="ehr-subtle">${n.onTime + n.late} of ${n.total} tasks done${n.late ? ` · ${n.late} late` : ''}</span></div>
       ${scoreTilesHTML(result, { hideCheckpoint: hideCp })}
       <p class="ehr-subtle">Each task: 1 point for charting it on time (½ if late), plus 1 point for each detail that matches the answer key (✓). A detail marked · is for comparing only. A marked assessment finding that the bedside does not support costs a point (✗).</p></section>

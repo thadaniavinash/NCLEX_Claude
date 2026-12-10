@@ -73,14 +73,14 @@ const RISK_TOOLS = {
 // Each kind of entry: its name, the chart page it shows on, and its form.
 const CHART_TYPES = {
   vitals: { label: 'Vital signs', section: 'vitals' },
-  assessment: { label: 'Assessment', section: 'nursing' },
+  assessment: { label: 'Assessment', section: 'vitals' },
   note: { label: 'Nursing note', section: 'nursing' },
   io: { label: 'Intake or output', section: 'tracking' },
-  glucose: { label: 'Point-of-care glucose', section: 'tracking' },
-  line: { label: 'IV site check', section: 'tracking' },
-  respiratory: { label: 'Respiratory care', section: 'tracking' },
-  'risk-morse': { label: 'Fall risk (Morse)', section: 'tracking' },
-  'risk-braden': { label: 'Pressure injury risk (Braden)', section: 'tracking' },
+  glucose: { label: 'Point-of-care glucose', section: 'vitals' },
+  line: { label: 'IV site check', section: 'lines' },
+  respiratory: { label: 'Respiratory care', section: 'vitals' },
+  'risk-morse': { label: 'Fall risk (Morse)', section: 'vitals' },
+  'risk-braden': { label: 'Pressure injury risk (Braden)', section: 'vitals' },
   sbar: { label: 'SBAR call to the provider', section: 'nursing' },
   mar: { label: 'Medication', section: 'mar', noForm: true },      // meds.js
   ack: { label: 'Order acknowledged', section: 'orders', noForm: true } // meds.js

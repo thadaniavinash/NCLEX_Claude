@@ -93,7 +93,7 @@ Object.assign(CHART_TYPES, {
     intro: 'Add what the team does for one problem, or refer the client to another discipline and say why.' },
   teaching: { label: 'Teaching record', section: 'teaching',
     intro: 'Record what you taught, to whom, how, and how you know it was understood.' },
-  handoff: { label: 'Handoff report', section: 'handoff' }
+  handoff: { label: 'Hand-off report', section: 'handoff' }
 });
 
 Object.assign(FORM_EXT, {
@@ -290,7 +290,7 @@ function teachingPage() {
   const s = chartScenario();
   const list = shown(s.teaching, nowMin()).reverse();
   const row = (k, v) => v && v.length ? `<dt>${k}</dt><dd>${escapeHTML(Array.isArray(v) ? v.join(', ') : v)}</dd>` : '';
-  return `${pageHead('Teaching', 'What the client and family have been taught', chartButton('teaching', 'Record teaching', true))}
+  return `${pageHead('Patient education', 'What the client and family have been taught', chartButton('teaching', 'Record teaching', true))}
     <section class="card"><div class="card-head"><h2>A teaching record</h2></div>
       <dl class="cp-fields">
         <dt>Learners and readiness</dt><dd>Who you taught, and whether they could learn then (alert, in pain, tired, worried, language).</dd>
@@ -319,7 +319,7 @@ function handoffPage() {
         <dt>${k === 'ISBAR' ? 'Read-back' : 'Synthesis'}</dt><dd>${h.synthesis ? (k === 'ISBAR' ? 'The receiving nurse repeated back the key points.' : 'The receiving nurse summarized the report back.') : '<span class="flag-abn">Not confirmed</span>'}</dd>
       </dl></section>`;
   };
-  return `${pageHead('Handoff', `The shift ends at ${escapeHTML(s.shift.end)} · report format: ${key}`, chartButton('handoff', 'Give the handoff report', true))}
+  return `${pageHead('Hand-off report', `The shift ends at ${escapeHTML(s.shift.end)} · report format: ${key}`, chartButton('handoff', 'Give the hand-off report', true))}
     <section class="card"><div class="card-head"><h2>${key}</h2></div>
       <dl class="cp-fields">${HANDOFF_FORMATS[key].guide.map(([t, d]) => `<dt>${escapeHTML(t)}</dt><dd>${escapeHTML(d)}</dd>`).join('')}</dl></section>
     ${list.map(report).join('')}

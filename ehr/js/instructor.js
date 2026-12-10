@@ -62,7 +62,7 @@ function renderInstructor() {
         </div>
       </section>
       ${mode === 'self' ? selfPacedPanel() : classPacedPanel()}
-      <section class="card"><h2>After the shift</h2><p>Students make a submission file (PDF) with “Finish the shift” and hand it in, for example on the course site. Open the files on the review page to score them against the answer key and rate the written work.</p>
+      <section class="card"><h2>After the shift</h2><p>Students make a submission file (PDF) with “Submit my shift” and hand it in, for example on the course site. Open the files on the review page to score them against the answer key and rate the written work.</p>
         <div class="link-row"><a class="btn btn-quiet" href="?review=1">Review submissions</a></div></section>
       <section class="card"><h2>Time points</h2><ol class="new-list">${s.timePoints.map(tp => `<li><strong>${escapeHTML(tp.time)}</strong> · ${escapeHTML(tp.title)}: ${escapeHTML(tp.brief)}</li>`).join('')}</ol></section>
     </main>`;

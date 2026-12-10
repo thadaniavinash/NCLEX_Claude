@@ -275,8 +275,25 @@ button, input, select, textarea { font: inherit; color: inherit; }
   min-height: 40px; padding: 0 10px; border-radius: 8px; text-decoration: none;
   color: var(--text); font-size: 14px;
 }
-.ehr-nav a:hover { background: var(--surface-sunken); }
+.ehr-nav a:hover, .ehr-nav-btn:hover { background: var(--surface-sunken); }
 .ehr-nav a[aria-current="page"] { background: var(--surface-selected); color: var(--brand-text-strong); font-weight: 600; }
+.ehr-nav-group { display: flex; flex-direction: column; gap: 2px; }
+.ehr-nav-group + .ehr-nav-group { margin-top: 12px; }
+.ehr-nav-btn {
+  display: flex; align-items: center; min-height: 40px; padding: 0 10px; border-radius: 8px; border: 0; background: transparent;
+  color: var(--text); font: inherit; font-size: 14px; text-align: left; cursor: pointer;
+}
+.ehr-badge.ehr-badge-todo { background: var(--surface-selected); color: var(--brand-text-strong); }
+/* Chart review: tabs above Summary, Orders, Results, Provider notes, Admission history */
+.review-tabs { display: flex; gap: 2px; overflow-x: auto; border-bottom: 1px solid var(--border); margin-bottom: -6px; }
+.review-tabs a {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; white-space: nowrap;
+  text-decoration: none; color: var(--text-secondary); font-weight: 600; font-size: 14px; border-bottom: 3px solid transparent; margin-bottom: -1px;
+}
+.review-tabs a:hover { color: var(--text); background: var(--surface-sunken); }
+.review-tabs a[aria-current="page"] { color: var(--brand-text-strong); border-bottom-color: var(--brand); }
+.inline-h2 { display: inline; font-size: inherit; margin: 0; }
+details > summary .inline-h2 { font-size: 17px; }
 .ehr-badge {
   font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 999px;
   background: var(--danger-bg); color: var(--danger-text); white-space: nowrap; flex: 0 0 auto;
@@ -398,7 +415,9 @@ dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
     padding: 8px; gap: 4px; position: sticky; top: 0; z-index: 5;
   }
   .ehr-nav-title { display: none; }
-  .ehr-nav a { white-space: nowrap; flex: none; }
+  .ehr-nav-group { flex-direction: row; gap: 4px; }
+  .ehr-nav-group + .ehr-nav-group { margin-top: 0; padding-left: 4px; border-left: 1px solid var(--border); }
+  .ehr-nav a, .ehr-nav-btn { white-space: nowrap; flex: none; }
   .ehr-main { padding: 18px 14px 40px; }
   .grid-2, .choice-grid { grid-template-columns: minmax(0, 1fr); }
   .note { grid-template-columns: minmax(0, 1fr); }
@@ -592,3 +611,8 @@ body.cp-open:not(.cp-minimized) #app { margin-right: var(--cp-width); }
 .tx-head { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; justify-content: space-between; }
 .tx-alert .tx-head strong { color: var(--danger-text); }
 .tx-vitals { grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); }
+
+/* Worklist rows with a time column */
+.task-list li > span.wl-time { flex: 0 0 auto; font-variant-numeric: tabular-nums; color: var(--text-muted); font-size: 13px; min-width: 38px; }
+.task-list li > span.wl-time + span { flex: 1 1 auto; font-weight: 600; }
+.task-list li.is-done > span.wl-time + span { font-weight: 500; color: var(--text-muted); }

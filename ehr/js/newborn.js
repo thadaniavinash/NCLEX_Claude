@@ -8,7 +8,7 @@
    checks], comment }.
    Key entries' "scoring" (optional): { expect: { Feeding: [...], Findings: [...], Phototherapy: [...] },
    avoid: {...} } ("A|B" = either), plus exact checks of the weight, voids, stools and jaundice when the key has them.
-   Shown on Patient tracking; scored under Assessment and charting (scoring.js). */
+   Shown on the Intake and output page; scored under Assessment and charting (scoring.js). */
 
 const NEWBORN_FEED_METHODS = ['Breastfeeding', 'Breastfeeding plus a supplement', 'Expressed breast milk by bottle', 'Formula by bottle', 'No feed since the last record'];
 const NEWBORN_FEEDING = ['Good latch', 'Audible swallowing', 'Sleepy, hard to wake for feeds', 'Weak suck', 'Fed for less than 10 minutes', 'Spit-up'];
@@ -79,7 +79,7 @@ Object.assign(FORM_EXT, {
   }
 });
 
-// The newborn care card on the Patient tracking page.
+// The newborn care card on the Intake and output page.
 function newbornCard() {
   const s = chartScenario();
   const list = shown(s.newbornCare, nowMin()).reverse();

@@ -134,7 +134,7 @@ function reviewListHTML(problems) {
   return `<div class="ehr-page-head"><div><h1>Review submissions</h1><span class="ehr-muted">Open your students’ submission files to score them against the answer key</span></div>
       ${review.subs.length ? `<div class="page-actions"><button type="button" class="btn btn-primary" data-review="csv">Download results (CSV)</button><button type="button" class="btn btn-quiet" data-review="clear">Clear the list</button></div>` : ''}</div>
     <section class="card review-drop" id="review-drop">
-      <p><strong>Drop submission files here</strong>, or choose them. Students make them with “Finish the shift”; backup files (.json) work too.</p>
+      <p><strong>Drop submission files here</strong>, or choose them. Students make them with “Submit my shift”; backup files (.json) work too.</p>
       <label class="btn btn-primary file-btn">Choose files<input type="file" multiple accept=".pdf,application/pdf,.json,application/json" data-review="files"></label>
       <p class="ehr-subtle">The files are read in this browser and never uploaded. Your ratings are saved in this browser, so opening the same files again brings them back.</p>
       ${problems && problems.length ? `<div class="notice notice-warn" role="alert">${problems.map(escapeHTML).join('<br>')}</div>` : ''}

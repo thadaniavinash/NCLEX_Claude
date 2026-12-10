@@ -418,9 +418,10 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
 - Files (Stage 6 adds `scoring.js`, `pdf.js`, `submit.js` after checkpoints.js and `review.js` after instructor.js): `ehr/index.html`, `ehr/ehr.css` (tokens copied from style.css lines 11–192; `tools/check-ehr.js` fails if they
   differ), `ehr/js/` loaded in order `config.js` (constants, helpers, theme), `../js/auth.js` (shared admin sign-in),
   `chart.js` (time model, banner, vital flags, order status, MAR state, I&O, labs, "new since"), `clock.js`
-  (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `meds.js` (MAR, orders, SBAR), `views.js` (top bar, banner, menu, ten pages:
-  Assignment, Summary, At the bedside, Provider charts, Nursing documentation, Vital signs, Orders, MAR, Patient
-  tracking, Patient data), `instructor.js` (`?case=<id>&run=1`: mode choice, link + QR, class clock, projector view,
+  (progress storage, time points, unlock codes, class session REST), `charting.js` (student charting), `meds.js` (MAR, orders, SBAR), `views.js` (top bar, banner, menu, pages:
+  Assignment, Worklist, Chart review (tabs Summary, Orders, Results `data`, Provider notes `provider`, Admission history
+  `history`), At the bedside, Vital signs and assessments `vitals` (also assessments, glucose, respiratory, risk scores),
+  Intake and output `tracking`, Lines and drains `lines`, Nursing notes `nursing`, MAR), `instructor.js` (`?case=<id>&run=1`: mode choice, link + QR, class clock, projector view,
   unlock code, auto-advance timer), `main.js`. Pages are `#/<section>`.
 - Addresses: `ehr/` landing (join a class, scenarios); `?case=<id>` self-paced; `?class=<CODE>` (with or without
   `case`) class-paced; `?case=<id>&run=1` instructor page (admin or localhost).
@@ -439,6 +440,14 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
 - First scenario: `pneumonia-day-shift` (NURS 1021, community-acquired pneumonia → early sepsis, day 2 0800–1400,
   `draft: true` + `authorReview`): needs clinician review (values, orders, correction-insulin scale, timeline).
 - Checks: `node tools/check-ehr.js` (expected: 0 failures).
+- Menu (user decision, Dec 2026, mock-up artifact Tyha9zXb6xK3FQnCyLVrZH, layout B): vendor-neutral EHR terms, no look or
+  wording taken from one product (Epic, Meditech Expanse and Oracle Health are all used by graduates' hospitals); grouped by
+  the shift (`NAV_GROUPS` in views.js): Start (Assignment, Worklist), Review the chart (Chart review, At the bedside),
+  Document care, Plan and communicate (Care plan, Patient education, Call the provider (SBAR), Hand-off report), End of
+  shift (Submit my shift, Debrief). Section ids (page addresses) never change. Worklist (`#/worklist`): tasks due now,
+  tasks still open from earlier time points ("Chart a late entry"), done; the Summary's card is "Worklist · due at HHMM".
+  Still to come (steps 3–5): Summary cards, "+ Document" menu, "Same idea, other systems" page, learning-tips switch,
+  re-recorded video.
 - Walkthrough video (Dec 2026, user request): `ehr/tutorial/` (player page: Pause, speeds 0.5×–2×, chapters; `walkthrough.mp4`, about
   30 MB, 20 min, the sickle cell scenario charted by clicking and typing, narrated with an offline Kokoro voice), linked from the
   EHR start page ("New here? Watch how it works"). Every re-recording adds another 30 MB to git history: replace it only when needed.
