@@ -439,6 +439,9 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
 - First scenario: `pneumonia-day-shift` (NURS 1021, community-acquired pneumonia → early sepsis, day 2 0800–1400,
   `draft: true` + `authorReview`): needs clinician review (values, orders, correction-insulin scale, timeline).
 - Checks: `node tools/check-ehr.js` (expected: 0 failures).
+- Walkthrough video (Dec 2026, user request): `ehr/tutorial/` (player page: Pause, speeds 0.5×–2×, chapters; `walkthrough.mp4`, about
+  30 MB, 20 min, the sickle cell scenario charted by clicking and typing, narrated with an offline Kokoro voice), linked from the
+  EHR start page ("New here? Watch how it works"). Every re-recording adds another 30 MB to git history: replace it only when needed.
 - Blood disorders scenarios (Stage 8, user request Dec 2026: hemophilia, DIC, aplastic anemia, anemia of CKD,
   megaloblastic, iron deficiency, thalassemia, sickle cell, hemolytic disease of the newborn; each a separate scenario,
   the anemias set against each other as differential diagnoses). Plan: `drafts/ehr_blood_disorders_plan.md` (a different

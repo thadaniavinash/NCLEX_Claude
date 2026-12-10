@@ -132,6 +132,8 @@ async function renderLanding() {
     <header class="ehr-top"><span class="ehr-brand"><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR</span></span></span></header>
     <main class="page-narrow" id="ehr-main">
       <h1>Simulated EHR</h1>
+      <section class="card"><h2>New here? Watch how it works</h2><p>A narrated walkthrough of one full shift: reading the chart, charting, medications, the call to the provider, the checkpoints and finishing the shift (about 20 minutes, with speed controls and chapters).</p>
+        <div class="link-row"><a class="btn btn-quiet" href="tutorial/">Watch the walkthrough</a></div></section>
       <section class="card"><h2>Join a class</h2><p>Type the class code your instructor shows.</p>
         <form class="link-row" id="join-form"><input name="code" class="code-input" aria-label="Class code" autocomplete="off" maxlength="8" required style="flex:0 1 200px;padding:9px 10px;border:1px solid var(--border);border-radius:8px"><button class="btn btn-primary">Join</button></form>
         <p class="ehr-subtle" id="join-error" role="alert"></p></section>

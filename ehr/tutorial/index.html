@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use the simulated EHR · Clinical Judgment Lab</title>
+<style>
+/* VOICE: calm, clear, welcoming; a classroom orientation video.
+   IDEA: the app's own top bar and chart sidebar: the video is the chart, chapters are the shift's times.
+   PICTURE: the video itself, large, at the top.
+   COLOUR and TYPE: the app's navy brand bar, white surfaces, one blue accent; Inter.
+   LAYOUT: navy bar, video with controls under it, chapter list beside (below on narrow screens). */
+:root{color-scheme:light dark;--bg:light-dark(#eef2f6,#0d1520);--surface:light-dark(#fff,#16202d);--ink:light-dark(#14202e,#e6edf5);--muted:light-dark(#516072,#9fb0c3);--line:light-dark(#d7dee7,#2a3847);--brand:#0b2a4a;--accent:light-dark(#0b5cad,#6cb2ff);--accent-bg:light-dark(#e3eefb,#1c3350)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+header{background:var(--brand);color:#fff;padding:14px max(4vw,16px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}header a{color:#fff;text-decoration:none}header b{font-size:17px;display:block}header span{font-size:13px;opacity:.8}header .back{font-size:15px;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:9px 14px}header .back:hover{background:rgba(255,255,255,.12)}
+main{max-width:1320px;margin:0 auto;padding:clamp(16px,3vw,32px) max(4vw,16px);display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
+h1{font-size:clamp(24px,3vw,34px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.lede{color:var(--muted);margin:0 0 16px;max-width:70ch}
+.player{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+button{font:inherit;font-size:15px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 14px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#play{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600;min-width:112px}
+.speeds{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.speeds span{font-size:14px;color:var(--muted);margin-right:2px}
+.speeds button{padding:0 12px;font-variant-numeric:tabular-nums}
+.speeds button[aria-pressed=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent);font-weight:700}
+.time{margin-left:auto;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+aside{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+aside h2{font-size:15px;margin:2px 4px 8px}
+ol{list-style:none;margin:0;padding:0}
+ol button{width:100%;display:grid;grid-template-columns:52px 1fr;gap:8px;text-align:left;border:0;border-radius:8px;padding:8px 8px;align-items:center;line-height:1.3}
+ol button:hover{background:var(--bg)}
+ol button.on{background:var(--accent-bg);color:var(--accent);font-weight:600}
+ol .t{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.keys{font-size:13px;color:var(--muted);margin:12px 4px 0}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}.time{margin-left:0}}
+</style>
+</head>
+<body>
+<header><a href="../"><b>Clinical Judgment Lab</b><span>Simulated EHR</span></a><a class="back" href="../">Back to the scenarios</a></header>
+<main>
+<section>
+<h1>How to use the simulated EHR</h1>
+<p class="lede">About 20 minutes. A narrated walkthrough of one full day shift with a client who has sickle cell disease: reading the chart, charting, medications, the call to the provider, the checkpoints, and finishing the shift. Use the speed buttons to slow it down or speed it up, and the chapters to jump to a part.</p>
+<div class="player">
+<video id="v" src="walkthrough.mp4" preload="metadata" playsinline></video>
+<div class="bar">
+<button id="play" type="button">▶ Play</button>
+<div class="speeds" role="group" aria-label="Playback speed"><span>Speed</span></div>
+<div class="time" id="time">0:00 / 0:00</div>
+</div>
+</div>
+</section>
+<aside>
+<h2>Chapters</h2>
+<ol id="ch"></ol>
+<p class="keys">Keyboard: Space plays or pauses; ← and → move 5 seconds.</p>
+</aside>
+</main>
+<script>
+{
+const CH = [[0.0, "Welcome"], [19.4, "Opening a scenario"], [30.7, "Finding your way around the chart"], [46.3, "At the bedside, provider charts and results"], [71.8, "0800 · Acknowledging orders"], [80.2, "0800 · Vital signs and assessment"], [139.4, "0800 · Risk scores, IV site, intake and output"], [197.7, "0800 · Giving and holding medications"], [243.6, "0800 · Nursing note and care plan"], [355.0, "0800 · Clinical judgment checkpoint"], [403.2, "Moving to the next time"], [413.2, "1030 · A change in the client"], [488.4, "1030 · SBAR call and read-back"], [586.4, "1230 · Charting and a PRN medication"], [707.9, "1600 · Care plan and transfusion record"], [927.8, "1845 · Evaluation, team plan and teaching"], [1067.7, "1845 · Handoff report and last checkpoint"], [1174.3, "Finishing the shift"], [1187.2, "Debrief and scores"]];
+const v = document.getElementById('v'), play = document.getElementById('play'), time = document.getElementById('time');
+const fmt = s => { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+const speeds = [0.5, 0.75, 1, 1.5, 2];
+const sg = document.querySelector('.speeds');
+sg.insertAdjacentHTML('beforeend', speeds.map(r => `<button type="button" data-r="${r}" aria-pressed="${r === 1}">${r}×</button>`).join(''));
+sg.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; v.playbackRate = +b.dataset.r; });
+v.addEventListener('ratechange', () => sg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.r === v.playbackRate)));
+const toggle = () => { if (v.paused) v.play().catch(() => {}); else v.pause(); };
+play.addEventListener('click', toggle);
+v.addEventListener('click', toggle);
+const sync = () => { play.textContent = v.paused ? '▶ Play' : '❚❚ Pause'; play.setAttribute('aria-label', v.paused ? 'Play' : 'Pause'); };
+v.addEventListener('play', sync); v.addEventListener('pause', sync); v.addEventListener('ended', sync);
+const ol = document.getElementById('ch');
+ol.innerHTML = CH.map((c, i) => `<li><button type="button" data-i="${i}"><span class="t">${fmt(c[0])}</span><span>${c[1]}</span></button></li>`).join('');
+ol.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; v.currentTime = CH[+b.dataset.i][0]; v.play().catch(() => {}); });
+const tick = () => {
+  time.textContent = fmt(v.currentTime) + ' / ' + fmt(v.duration);
+  let on = 0; CH.forEach((c, i) => { if (v.currentTime >= c[0] - 0.2) on = i; });
+  ol.querySelectorAll('button').forEach((b, i) => b.classList.toggle('on', i === on));
+};
+v.addEventListener('timeupdate', tick); v.addEventListener('loadedmetadata', tick);
+document.addEventListener('keydown', e => {
+  if (e.target.closest('button') && (e.key === ' ' || e.key === 'Enter')) return;
+  if (e.key === ' ') { e.preventDefault(); toggle(); }
+  if (e.key === 'ArrowRight') v.currentTime = Math.min(v.duration || 0, v.currentTime + 5);
+  if (e.key === 'ArrowLeft') v.currentTime = Math.max(0, v.currentTime - 5);
+});
+}
+</script>
+</body>
+</html>
