@@ -235,7 +235,7 @@ function blankEhrScenario(id, title, course) {
     patient: { initials: '', age: null, sex: '', mrn: '', codeStatus: 'Full code', allergies: [], isolation: 'None', diet: '', heightCm: null, weightKg: null, room: '', admitted: { day: 1, time: '1900' }, diagnosis: '', attending: '' },
     bannerChanges: [], bedside: [], providerNotes: [], nursingNotes: [], assessments: [], vitals: [], orders: [], mar: [],
     labs: [], imaging: [], micro: [], infusions: [], io: [], glucose: [], weights: [], lines: [], respiratory: [], riskScores: [],
-    carePlanProblems: [], teachingTopics: [], carePlans: [], carePlanEvaluations: [], interprofessional: [], teaching: [], handoffs: [], transfusions: [],
+    carePlanProblems: [], teachingTopics: [], carePlans: [], carePlanEvaluations: [], interprofessional: [], teaching: [], handoffs: [], transfusions: [], newbornCare: [],
     checkpoints: []
   };
 }
@@ -434,7 +434,7 @@ function openEhrEditor(id) {
 // Lists whose entries can be answer-key entries (task: "<time point id>"), as in ehr/js/charting.js
 // (KEY_LISTS + FORM_EXT sections); MAR administrations and IV-site checks are nested.
 const EHR_KEY_LISTS = ['vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'respiratory',
-  'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'transfusions'];
+  'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'transfusions', 'newbornCare'];
 
 // [{ section, index, sub, subIndex, entry, label }] for every entry with a task.
 function ehrKeyEntries(s) {

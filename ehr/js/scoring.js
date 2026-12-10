@@ -98,6 +98,7 @@ function entryLines(type, o) {
   if (t === 'teaching') return [['Topic', o.topic], ['Learners', list(o.learners)], ['Readiness', list(o.readiness)], ['Barriers', o.barriers], ['Methods', list(o.methods)],
     ['What was taught', o.content], ['Response', list(o.response)], ['Learner said or did', o.evaluation], ['Follow-up', o.followUp]];
   if (t === 'transfusion') return transfusionLines(o);
+  if (t === 'newborn') return newbornLines(o);
   if (t === 'handoff') {
     const fmt = HANDOFF_FORMATS[reportFormat(o)];
     return [['Format', `${reportFormat(o)} · to the ${String(o.to || 'evening nurse').toLowerCase()}`], o.severity ? ['Illness severity', o.severity] : null,
@@ -258,6 +259,21 @@ const SCORE_CHECKS = {
       out.push(...chipChecks({ expect: { 'Signs': sc.signs || key.signs || [] }, avoid: { 'Signs': sc.avoidSigns || [] } }, { 'Signs': d.signs || [] }));
       out.push(...chipChecks({ expect: { 'Actions': sc.actions || key.actions || [] }, avoid: { 'Actions': sc.avoidActions || [] } }, { 'Actions': d.actions || [] }));
     }
+    return out;
+  },
+  newborn(key, e) {
+    const d = e ? e.data : {};
+    const sc = key.scoring || {};
+    const out = [];
+    const exact = (label, k, unit) => { if (key[k] == null || key[k] === '') return; out.push({ label, key: `${key[k]}${unit}`, mine: d[k] != null && d[k] !== '' ? `${d[k]}${unit}` : 'not recorded', ok: !!e && String(d[k]) === String(key[k]) }); };
+    exact('Weight', 'weight', ' g');
+    exact('Feeding', 'feedMethod', '');
+    exact('Wet diapers', 'voids', '');
+    exact('Stools', 'stools', '');
+    exact('Jaundice reaches', 'jaundice', '');
+    const ex = sc.expect || {}, av = sc.avoid || {};
+    const mine = { Feeding: d.feeding || [], Findings: d.findings || [], Phototherapy: d.photo || [] };
+    out.push(...chipChecks({ expect: { Feeding: ex.Feeding || [], Findings: ex.Findings || [], Phototherapy: ex.Phototherapy || [] }, avoid: av }, mine));
     return out;
   },
   handoff(key, e) {

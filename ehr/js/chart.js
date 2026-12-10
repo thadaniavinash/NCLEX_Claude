@@ -67,8 +67,18 @@ const VITAL_FLAGS = {
   spo2: v => v < 92
 };
 
+// Newborn ranges (axillary temperature), used when the scenario's patient has "newborn: true".
+const NEWBORN_VITAL_FLAGS = {
+  t: v => v >= 37.5 || v < 36.5,
+  p: v => v > 160 || v < 100,
+  rr: v => v > 60 || v < 30,
+  spo2: v => v < 95
+};
+
 function vitalFlag(key, value) {
-  return value != null && VITAL_FLAGS[key] ? VITAL_FLAGS[key](value) : false;
+  const s = typeof clock !== 'undefined' && clock.scenario;
+  const flags = s && s.patient && s.patient.newborn ? NEWBORN_VITAL_FLAGS : VITAL_FLAGS;
+  return value != null && flags[key] ? flags[key](value) : false;
 }
 
 function latestVital(scenario, now, key) {

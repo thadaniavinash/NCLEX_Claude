@@ -240,7 +240,7 @@ function tasksAt(tpIndex) {
   checkpointsAt(tpIndex).forEach(cp => out.push({ type: `checkpoint:${cp.id}`, label: `Checkpoint: ${cp.title}` }));
   const acks = ackTargetsAt(tpIndex);
   if (acks.length) out.push({ type: 'ack', label: `Acknowledge new orders (${acks.length})` });
-  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'mar', 'transfusion', 'checkpoint', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
+  const rank = t => { const i = ['ack', 'vitals', 'assessment', 'risk-morse', 'risk-braden', 'line', 'io', 'glucose', 'newborn', 'mar', 'transfusion', 'checkpoint', 'sbar', 'respiratory', 'note', 'careplan', 'cp-eval', 'ipcp', 'teaching', 'handoff'].indexOf(t.type.split(':')[0]); return i < 0 ? 99 : i; };
   return out.sort((a, b) => rank(a) - rank(b));
 }
 
@@ -307,11 +307,11 @@ const FORMS = {
       ${num('t', 'Temperature', 'step="0.1" min="30" max="43.5"', '° C')}
       ${num('p', 'Pulse', 'step="1" min="20" max="250"', 'beats/min')}
       ${num('rr', 'Respirations', 'step="1" min="4" max="70"', 'breaths/min')}
-      <div class="field"><span class="field-label">Blood pressure <span class="ehr-subtle">(mm Hg)</span></span>
+      <div class="field"${isNewborn() ? ' hidden' : ''}><span class="field-label">Blood pressure <span class="ehr-subtle">(mm Hg)</span></span>
         <div class="bp-pair"><input name="sbp" type="number" inputmode="numeric" min="40" max="280" aria-label="Systolic"><span>/</span><input name="dbp" type="number" inputmode="numeric" min="20" max="180" aria-label="Diastolic"></div>
         <span class="ehr-subtle" data-out="map"></span></div>
       ${num('spo2', 'SpO₂', 'step="1" min="50" max="100"', '%')}
-      ${num('pain', 'Pain', 'step="1" min="0" max="10"', '0–10')}
+      ${isNewborn() ? '' : num('pain', 'Pain', 'step="1" min="0" max="10"', '0–10')}
       <label class="field"><span class="field-label">Oxygen</span><select name="o2device">${O2_DEVICES.map(d => `<option>${d[0]}</option>`).join('')}</select></label>
       ${num('o2flow', 'Oxygen flow', 'step="0.5" min="0.5" max="60"', 'L/min')}
     </div>`;

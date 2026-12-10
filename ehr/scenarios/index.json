@@ -10,5 +10,6 @@
   {"id": "thalassemia-transfusion-day", "file": "thalassemia-transfusion-day.json"},
   {"id": "iron-deficiency-gi-bleed", "file": "iron-deficiency-gi-bleed.json"},
   {"id": "sickle-cell-aplastic-crisis", "file": "sickle-cell-aplastic-crisis.json"},
-  {"id": "megaloblastic-anemia-alcohol", "file": "megaloblastic-anemia-alcohol.json"}
+  {"id": "megaloblastic-anemia-alcohol", "file": "megaloblastic-anemia-alcohol.json"},
+  {"id": "hdn-abo-phototherapy", "file": "hdn-abo-phototherapy.json"}
 ]

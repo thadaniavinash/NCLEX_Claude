@@ -22,7 +22,7 @@ MORSE_BANDS = [[0, 24, 'Low risk'], [25, 44, 'Moderate risk'], [45, 125, 'High r
 BRADEN_BANDS = [[6, 9, 'Very high risk'], [10, 12, 'High risk'], [13, 14, 'Moderate risk'], [15, 18, 'Mild risk'], [19, 23, 'No risk']]
 
 SECTIONS = ('vitals', 'assessments', 'nursingNotes', 'riskScores', 'io', 'glucose', 'carePlans', 'carePlanEvaluations',
-            'interprofessional', 'teaching', 'handoffs', 'transfusions')
+            'interprofessional', 'teaching', 'handoffs', 'transfusions', 'newbornCare')
 
 
 def at(day, time):

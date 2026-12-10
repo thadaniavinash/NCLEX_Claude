@@ -27,8 +27,8 @@ const EHR_ASSESSMENT_CHIPS = [
 ];
 const EHR_LINE_FINDINGS = ['No redness', 'No swelling', 'No pain at the site', 'Flushes easily', 'Dressing dry and intact', 'Redness', 'Swelling', 'Pain at the site', 'Leaking', 'Dressing loose or wet'];
 const EHR_DISCIPLINES = ['Nursing', 'Provider', 'Respiratory therapy', 'Pharmacy', 'Dietitian', 'Physiotherapy', 'Occupational therapy',
-  'Diabetes nurse educator', 'Social work', 'Spiritual care', 'Infection prevention and control'];
-const EHR_TEACH_LEARNERS = ['Client', 'Spouse or partner', 'Other family member'];
+  'Diabetes nurse educator', 'Social work', 'Spiritual care', 'Infection prevention and control', 'Lactation consultant'];
+const EHR_TEACH_LEARNERS = ['Client', 'Spouse or partner', 'Parent', 'Other family member'];
 const EHR_TEACH_METHODS = ['Explanation', 'Demonstration', 'Return demonstration', 'Written handout', 'Video', 'Teach-back'];
 
 // Chart sections: [key, label, what it is].
@@ -55,6 +55,7 @@ const EHR_SECTIONS = [
   ['interprofessional', 'Interprofessional plan', 'Entries by other disciplines, and referrals.'],
   ['teaching', 'Teaching', 'Teaching records: topic, learners, readiness, methods, content, response.'],
   ['transfusions', 'Blood transfusions', 'Transfusion records: product, checks, vital signs before and at 15 minutes (pre, at15), reaction, signs, actions.'],
+  ['newbornCare', 'Newborn care', 'Newborn records (patient.newborn: true): weight in grams, feeding, wet diapers and stools, jaundice, findings, phototherapy checks.'],
   ['handoffs', 'Handoff reports', 'ISBAR or I-PASS reports; the end-of-shift report is usually an answer key.'],
   ['bannerChanges', 'Banner changes', 'Changes to the client banner from a time (field: isolation, codeStatus, diet, …).']
 ];
@@ -85,6 +86,7 @@ const EHR_TEMPLATES = {
   teaching: { by: 'Primary nurse', topic: '', learners: ['Client'], readiness: [], barriers: '', methods: ['Explanation', 'Teach-back'], content: '', response: [], evaluation: '', followUp: '' },
   handoffs: { by: 'Primary nurse', format: 'ISBAR', to: 'Evening nurse', identify: '', situation: '', background: '', assessment: '', recommendation: '' },
   transfusions: { by: 'Primary nurse', product: 'Packed red blood cells', unitNo: '', checks: [], start: '', pre: { t: null, p: null, rr: null, sbp: null, dbp: null, spo2: null }, at15: null, rate: '', volume: null, reaction: 'No reaction', signs: [], actions: [], comment: '' },
+  newbornCare: { by: 'Primary nurse', weight: null, feedMethod: 'Breastfeeding', feedMinutes: null, feedMl: null, feeding: [], voids: null, stools: null, stoolColour: '', jaundice: '', findings: [], photo: [], comment: '' },
   bannerChanges: { field: 'isolation', value: '' }
 };
 // Nested lists: what a new item starts with.
@@ -98,7 +100,7 @@ const EHR_SUB_TEMPLATES = {
 // Sections whose entries have their own id (made unique on add / duplicate).
 const EHR_ID_PREFIX = { providerNotes: 'pn', orders: 'o', mar: 'm', carePlans: 'cp' };
 const EHR_TIMED = new Set(['bedside', 'providerNotes', 'nursingNotes', 'assessments', 'vitals', 'io', 'glucose', 'weights', 'respiratory',
-  'riskScores', 'orders', 'imaging', 'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'transfusions', 'bannerChanges']);
+  'riskScores', 'orders', 'imaging', 'carePlans', 'carePlanEvaluations', 'interprofessional', 'teaching', 'handoffs', 'transfusions', 'newbornCare', 'bannerChanges']);
 
 const EHR_FIELD_LABELS = {
   by: 'Charted by', role: 'Who', task: 'Answer key', text: 'Text', title: 'Title', t: 'Temperature (° C)', p: 'Pulse (beats/min)',
@@ -537,7 +539,7 @@ function ehrEntrySummary(section, e) {
     orders: () => `${e.id ? `${e.id}: ` : ''}${e.text}`, mar: () => `${e.name} ${e.dose} ${e.route} (${e.kind}) · ${(e.admin || []).length} administrations`,
     infusions: () => e.name, labs: () => `${e.name} · ${(e.results || []).map(r => r.value).join(', ')}`, micro: () => e.title, imaging: () => e.title,
     carePlans: () => `${e.problem} (priority ${e.priority})`, carePlanEvaluations: () => `${e.plan}: ${e.status}`, interprofessional: () => `${e.discipline}: ${e.problem || ''}`,
-    teaching: () => e.topic, transfusions: () => `${e.product}${e.reaction === 'Suspected reaction' ? ': suspected reaction' : ''}`, handoffs: () => `${e.format || 'ISBAR'} to ${e.to || ''}`, bannerChanges: () => `${e.field}: ${e.value}`
+    teaching: () => e.topic, transfusions: () => `${e.product}${e.reaction === 'Suspected reaction' ? ': suspected reaction' : ''}`, handoffs: () => `${e.format || 'ISBAR'} to ${e.to || ''}`, newbornCare: () => [e.feedMethod, e.jaundice && `jaundice to ${e.jaundice}`].filter(Boolean).join(' · '), bannerChanges: () => `${e.field}: ${e.value}`
   }[section];
   const text = plain(pick ? pick() : '');
   return text.length > 140 ? `${text.slice(0, 137)}…` : text;

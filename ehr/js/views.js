@@ -165,14 +165,14 @@ function renderBanner() {
   const field = (label, value, cls) => `<div><dt>${label}</dt><dd${cls ? ` class="${cls}"` : ''}>${escapeHTML(value)}</dd></div>`;
   const initials = p.initials.replace(/[^A-Z]/g, '');
   const isolated = p.isolation && !/^None/.test(p.isolation);
-  const hw = [p.heightCm != null ? `${p.heightCm} cm` : '', p.weightKg != null ? `${p.weightKg} kg` : ''].filter(Boolean).join(' · ') || '—';
+  const hw = [p.heightCm != null ? `${p.heightCm} cm` : '', p.weightKg != null ? (p.newborn ? `${Math.round(p.weightKg * 1000)} g` : `${p.weightKg} kg`) : ''].filter(Boolean).join(' · ') || '—';
   const banner = document.getElementById('ehr-banner');
   banner.classList.toggle('expanded', !!view.bannerOpen);
   banner.innerHTML = `
     <div class="ehr-patient">
       <div class="ehr-avatar" aria-hidden="true">${escapeHTML(initials)}</div>
       <div class="ehr-patient-id"><div class="ehr-patient-name">${escapeHTML(p.initials)}</div>
-      <div class="ehr-patient-sub">${p.age != null ? `${p.age} years · ` : ''}${escapeHTML(p.sex)} · MRN ${escapeHTML(p.mrn)}</div>
+      <div class="ehr-patient-sub">${p.ageText ? `${escapeHTML(p.ageText)} · ` : p.age != null ? `${p.age} years · ` : ''}${escapeHTML(p.sex)} · MRN ${escapeHTML(p.mrn)}</div>
       <div class="ehr-banner-compact"><span${hasAllergy ? ' class="ehr-allergy"' : ''}>${escapeHTML(allergies)}</span>${escapeHTML(p.codeStatus ? ` · ${p.codeStatus}` : '')}${isolated ? ` · <span class="ehr-isolation">${escapeHTML(p.isolation)}</span>` : ''}</div></div>
       <button type="button" class="ehr-banner-toggle" aria-expanded="${!!view.bannerOpen}" aria-controls="ehr-banner-fields">${view.bannerOpen ? 'Less' : 'Details'}</button>
     </div>
@@ -441,7 +441,9 @@ const PAGE_RENDERERS = {
     const scores = shown(s.riskScores, now).reverse();
     const lines = (s.lines || []).filter(l => minutesOf(l.inserted) <= now);
     const resp = shown(s.respiratory, now).reverse();
-    return `${pageHead('Patient tracking', '', `${chartButton('io', 'Intake or output', true)}${chartButton('glucose', 'Glucose')}${chartButton('line', 'IV site')}${chartButton('respiratory', 'Respiratory')}${chartButton('risk-morse', 'Fall risk')}${chartButton('risk-braden', 'Braden')}`)}
+    const nb = 'newbornCare' in clock.scenario || work.entries.some(e => e.type === 'newborn');
+    return `${pageHead('Patient tracking', '', `${nb ? chartButton('newborn', 'Newborn care', true) : ''}${chartButton('io', 'Intake or output', !nb)}${chartButton('glucose', 'Glucose')}${chartButton('line', 'IV site')}${chartButton('respiratory', 'Respiratory')}${nb ? '' : `${chartButton('risk-morse', 'Fall risk')}${chartButton('risk-braden', 'Braden')}`}`)}
+      ${nb ? newbornCard() : ''}
       <section class="card"><div class="card-head"><h2>Intake and output · this shift (from ${escapeHTML(s.shift.start)})</h2></div>
         <div class="table-wrap"><table class="ehr-table">
           <thead><tr><th scope="col" style="width:14%">Time</th><th scope="col">Entry</th><th scope="col" style="width:14%">Intake (mL)</th><th scope="col" style="width:14%">Output (mL)</th><th scope="col" style="width:18%">Charted by</th></tr></thead>
