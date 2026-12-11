@@ -452,8 +452,8 @@ key, scoring, end-of-shift checklist, submission PDF with embedded data, instruc
   has them). Menu foot: "Learning tips" switch (`PAGE_TIPS`, one RN-focused tip per page under the page head; localStorage
   `cjl_ehr_tips`, default on) and "Same idea, other systems" (`#/systems`, `OTHER_SYSTEMS`: our page names beside the usual
   Epic / MEDITECH Expanse / Oracle Health terms, with the caveat that names vary by hospital build). The studio's section
-  labels match (Patient education, Hand-off reports, Lines and drains). Still to come: re-recorded video (after the user
-  approves the layout).
+  labels match (Patient education, Hand-off reports, Lines and drains). The walkthrough video was re-recorded with this
+  layout (Dec 2026, 20:07; chapter "Worklist, Document menu and learning tips").
 - Walkthrough video (Dec 2026, user request): `ehr/tutorial/` (player page: Pause, speeds 0.5×–2×, chapters; `walkthrough.mp4`, about
   30 MB, 20 min, the sickle cell scenario charted by clicking and typing, narrated with an offline Kokoro voice), linked from the
   EHR start page ("New here? Watch how it works"). Every re-recording adds another 30 MB to git history: replace it only when needed.
