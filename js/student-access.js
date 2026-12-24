@@ -41,11 +41,16 @@ async function loadAccessSettings(force) {
   accessState.loading = (async () => {
     try { Object.assign(accessState, await readSettingsRow()); }
     catch (e) { Object.assign(accessState, { status: 'unreachable', settings: Platform.normalise(null), rev: null }); }
-    try { accessState.labs = await Platform.loadLabs(); } catch (e) { accessState.labs = null; }
     accessState.loaded = true;
     accessState.loading = null;
   })();
   return accessState.loading;
+}
+
+// The list of labs comes from the labs site, so only the pages that show it wait for it.
+async function loadAccessLabs() {
+  if (accessState.labs) return;
+  try { accessState.labs = await Platform.loadLabs(); } catch (e) { accessState.labs = null; }
 }
 
 function canSaveAccess() {
@@ -135,9 +140,9 @@ function accessAppNote(id) {
 
 async function renderAccessPage() {
   const box = document.getElementById('access-content');
-  if (!accessState.loaded || !ehrStudio.loaded) {
+  if (!accessState.loaded || !ehrStudio.loaded || !accessState.labs) {
     box.innerHTML = '<p class="app-card-sub">Loading…</p>';
-    await Promise.all([loadAccessSettings(), loadEhrScenarios()]);
+    await Promise.all([loadAccessSettings(), loadAccessLabs(), loadEhrScenarios()]);
   }
   const apps = accessState.settings.apps;
   const nameOf = id => Platform.APPS.find(a => a.id === id).name;
@@ -224,7 +229,7 @@ async function onAccessClick(e) {
 
 async function renderLabsPage() {
   const box = document.getElementById('labs-content');
-  if (!accessState.loaded) { box.innerHTML = '<p class="app-card-sub">Loading…</p>'; await loadAccessSettings(); }
+  if (!accessState.loaded || !accessState.labs) { box.innerHTML = '<p class="app-card-sub">Loading…</p>'; await Promise.all([loadAccessSettings(), loadAccessLabs()]); }
   if (!accessState.labs) {
     box.innerHTML = `${accessNotice()}<div class="ehrs-notice" role="note">The list of labs can’t be read from the labs site right now. Check your connection and reload this page.</div>`;
     return;

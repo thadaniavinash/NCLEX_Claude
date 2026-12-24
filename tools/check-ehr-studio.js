@@ -98,7 +98,7 @@ async function simulate(route) {
 
   const openList = async () => {
     await page.goto(`${BASE}/index.html?studio&page=ehr&x=${Date.now()}`);
-    await page.waitForSelector('#ehr-content .ehrs-table, #ehr-content .app-card-sub', { timeout: 15000 });
+    await page.waitForSelector('#ehr-content .ehrs-toolbar', { timeout: 15000 });
     await page.waitForFunction(() => ehrStudio.loaded);
   };
   const editorData = () => page.evaluate(() => JSON.parse(JSON.stringify(ehrEd.data)));
