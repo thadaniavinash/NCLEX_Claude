@@ -27,7 +27,7 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
   Question bank); the exam player, the editor and the sign-in page fill the window. Routing: `switchView` / `SHELL_VIEWS`
   in `main.js`.
 - `js/` (plain scripts sharing one global scope, loaded in this order; `main.js` last):
-  `state.js` (constants, state, IndexedDB), `utils.js` (toast, escapeHTML, nurses' notes formatting,
+  `platform.js` (what students can see, codes; shared with the other sites, see "Platform"), `state.js` (constants, state, IndexedDB), `utils.js` (toast, escapeHTML, nurses' notes formatting,
   shuffleArray), `data.js` (sanitizing, format migrations, load, readiness rule, saving),
   `auth.js` (Supabase Auth admin sign-in), `dashboard.js` (authoring tables, admin login UI),
   `session-builder.js`, `rich-text.js` (text box extras), `table-tools.js` (table toolbar, templates,
@@ -194,6 +194,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - `node tools/check.js`: every question renders, its answer key scores full marks, the editor's
   open-and-save changes nothing, no case screen drops chart content. Expected: 0 failures, 3 known incomplete items. (Since the September
   2026 content sync it also reports 2 stand-alone items whose chart tab the editor changes on save.)
+- `node tools/check-access.js`: Student access, codes, what each site shows (see "Platform").
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -253,6 +254,37 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - Show the user mock-ups and screenshots in light mode only (their preferred theme); dark mode is still
   checked, just not sent.
 
+## Platform: landing page, student access, one studio (Dec 2026)
+
+User request: switch each app on or off on a landing page, a second page with only a code box, individual links for every
+lab, and one authoring site for everything. Plan and mock-ups approved by the user (canvas Mo2VWGeeUL7ULmpFLoFcTx).
+- **Three repositories, one platform**: `thadaniavinash.github.io` (the students' front door: `/` landing page, `/open/`
+  code-only page, `/studio/` forwards to `../NCLEX_Claude/?studio`; its own wording of each app in `index.html`),
+  this one (NCLEX prep, EHR, studio, database) and `anatomy-physiology-virtual-labs` (labs, LabRef; its old home page
+  forwards to the landing page). The original NCLEX and 3D_Muscle_Labelling sites are not linked. Push to `main` in each.
+- `js/platform.js` is loaded by all three (the others as `/NCLEX_Claude/js/platform.js`): settings, rules, codes, what a
+  typed code or link opens (`resolve`). **Change it with care: the other sites use the live file at once.**
+- Settings: table `site_settings`, key `platform` (`supabase/005_site_settings.sql`; the user runs it): `apps` (order + on),
+  `labs` (hidden, title, description per lab id), `ehrHidden` (built-in scenario files not listed). Off = hidden, not
+  locked: codes and links always work. Database unreachable: students see only the code box. Nothing saved yet: the
+  landing page shows Virtual labs and Lab values, and no start page closes (`appsChosen`). An app switched off closes its
+  own start page (Practise, `ehr/`, `labs/`, `lab-values/`) and leaves the other sites' menus. The "NCLEX prep" switch
+  replaced the old `STUDENT_PORTAL_OPEN` constant (`studentPortalOpen` in js/state.js is set from it at start-up).
+- Studio pages (`js/student-access.js`): `./?studio&page=access` (switches, order: the first app on opens first, preview,
+  addresses with Copy/QR), `page=labs` (show/hide, edit title and description, share), `page=values` (share the list or one
+  test). The EHR scenarios list has a Shown switch for every scenario, built-in files included, and Share. Changes save at
+  once (`saveAccessChange`: newest settings + one change, `rev` check).
+- One Share dialog (`js/share-link.js`): code, link, QR. New links go through the front door
+  (`thadaniavinash.github.io/?code=C-7KD4M&mode=test`); older links (`?case=`, `?standalone=`, `ehr/?case=`, `?test=`) still work.
+- Codes: `C-` `Q-` (js/short-codes.js), `L-` labs, `E-` EHR scenarios, `V-` lab values (id `lab-values` = the whole list),
+  all hashed from ids, nothing stored. EHR class codes (6 characters) never start with C, Q, E or V.
+- Labs: `labs/labs.json` in the labs repository is the one list (landing page, labs page, studio). A new lab = its folder +
+  an entry there + a picture in `labs/images/`.
+- Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
+  and no description on the landing page; each app described as a whole.
+- Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's
+  files plus links to the two other repositories) it also checks the landing page, code-only page, labs and LabRef.
+
 ## Front door (November 2026; user chose direction B "Study desk" + A's sign-in page)
 
 - **Name**: "Clinical Judgment Lab", tagline "NCLEX-RN® case study practice" (`APP_NAME`, `APP_TAGLINE`,
@@ -266,7 +298,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   `resumableAttempts`/`resumeSavedAttempt`), "Open a case study or question" (code or link, Practice / Exam
   conditions), Start practising (One case study, 10 stand-alone, Build a session; disabled with a note while
   the portal is closed), "On this device" (sessions, average, score by clinical judgment step, Export).
-  The old closed card (`#closed-view`) is gone: with `STUDENT_PORTAL_OPEN = false`, Practise shows "Opens
+  The old closed card (`#closed-view`) is gone: while the NCLEX prep switch is off, Practise shows "Opens
   later" and `switchView('student')` lands on Home. Results and the paused page have a Home button.
 - **Short codes** (js/short-codes.js): `C-` (case study) or `Q-` (stand-alone) + 5 characters hashed from the
   id (alphabet without 0 1 I L O), so codes never change and nothing is stored. Typing is forgiving (case,
@@ -510,6 +542,7 @@ Until these are done, anyone with the public key can still write the database:
 4. Add the `SUPABASE_SECRET_KEY` repository secret (needed by the workflow's add/upload after step 3).
 6. Run `supabase/003_ehr_class_sessions.sql` (simulated EHR class clock; after step 3).
 7. Run `supabase/004_ehr_scenarios.sql` (EHR scenarios written in the studio; after step 3).
+8. Run `supabase/005_site_settings.sql` (the switches in Student access; after step 3).
 5. Done (25 Nov 2026, user): Supabase Authentication → URL Configuration, Redirect URLs
    `https://thadaniavinash.github.io/NCLEX_Claude/**` (for "Forgot password?", which returns to `?studio`).
 The old hard-coded admin password is still in git history; the user was told to change it if reused.
@@ -717,11 +750,11 @@ link session have no "Back to Practise" (Try again, My progress, Review). Practi
 "Continue your … session" banner (`#portal-resume`). Quit while reviewing answers returns to the results.
 Sessions launched from the studio or the preview are never saved or recorded.
 **The student portal is closed to students** (user decision, October 2026, until the bank is large enough):
-`STUDENT_PORTAL_OPEN = false` in js/state.js. Students who open the site's address (or the Practise menu,
+set by the NCLEX prep switch in Student access since Dec 2026 (see "Platform"). Students who open the site's address (or the Practise menu,
 `?mode=test`, an unknown link) get `#closed-view` ("The practice site is not open yet"; My progress if they
 have results); shared links work as usual. The author sees the portal when signed in (or on localhost),
 with a "Preview" note; the studio's "Student portal" link refuses while signed out. This is a soft gate:
-the content itself is public (cases-data.js, readable database). Set the constant to true to go live.
+the content itself is public (cases-data.js, readable database). Switch NCLEX prep on to go live.
 The full student flow (two pathways, plan + mock-up at the student-flow artifact) is deferred until the bank
 is larger (user decision).
 Suggested next: the guided student flow (C), inside the Practise page of the frame, once the bank is larger; the student view of

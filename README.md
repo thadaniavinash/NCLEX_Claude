@@ -50,6 +50,8 @@ One-time setup (Supabase dashboard of this project):
 7. **SQL Editor** (for EHR scenarios written in the studio): run `supabase/004_ehr_scenarios.sql` after
    step 3. It creates `ehr_scenarios` (one row per scenario; anyone can read, only admins can change).
    Until then the studio's "EHR scenarios" page can open, preview and download scenarios but not save them.
+8. **SQL Editor** (for the switches in Student access): run `supabase/005_site_settings.sql` after step 3. Until then
+   the landing page shows Virtual labs and Lab values, and the switches are read only.
 
 Addresses: the practice site is `https://thadaniavinash.github.io/NCLEX_Claude/`; the studio is
 `https://thadaniavinash.github.io/NCLEX_Claude/studio/` (it opens `?studio`; the older `?author=1`

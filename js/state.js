@@ -21,15 +21,10 @@ const PATHOPHYSIOLOGY_DISORDERS = [
   "Urinary Disorders"
 ];
 
-// Where students open this app (links the studio shares always point here, also when the author works on
-// localhost or a copy of the files).
-const STUDENT_SITE_URL = 'https://thadaniavinash.github.io/NCLEX_Claude/';
-
-// The student portal (Practise page) is closed until the bank is large enough (user decision, October
-// 2026). While false, students get only the links the author shares (?case= / ?standalone=); the site's
-// home page says it is not open yet. The author still sees the portal when signed in to the studio
-// (or on localhost). Set to true to open the site to everyone.
-const STUDENT_PORTAL_OPEN = false;
+// Whether students may use the Practise page. Set at start-up from the studio's "NCLEX prep" switch
+// (Student access; js/platform.js). While false, students get only what the author shares by code or link.
+// The author always sees Practise when signed in to the studio (or on localhost).
+let studentPortalOpen = false;
 
 // The site's name (user decision, November 2026: no trademark in the name; NCLEX® and NCLEX-RN® are
 // NCSBN's registered marks, so they appear only descriptively, in the tagline, with the notice).

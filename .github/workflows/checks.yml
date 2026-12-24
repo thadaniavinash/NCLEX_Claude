@@ -37,6 +37,8 @@ jobs:
         run: node tools/check-ehr.js
       - name: EHR scenario authoring
         run: node tools/check-ehr-studio.js
+      - name: What students can see
+        run: node tools/check-access.js
       - name: Sign-in and saving
         run: node tools/check-saving.js
       - name: Every question in the bank

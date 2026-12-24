@@ -33,7 +33,7 @@ function renderAuthorPreviewNote(el) {
   const on = isAuthorPreview();
   el.classList.toggle('hidden', !on);
   if (!on) { el.innerHTML = ''; return; }
-  el.innerHTML = `<span><strong>Preview as a student.</strong> You are ${isAdminLoggedIn ? 'signed in as the author' : 'on your own computer'}, so nothing you do here is kept: sessions and progress last only until you close this tab.${STUDENT_PORTAL_OPEN ? '' : ' Students see this site without Practise until you open the question bank.'}</span>`;
+  el.innerHTML = `<span><strong>Preview as a student.</strong> You are ${isAdminLoggedIn ? 'signed in as the author' : 'on your own computer'}, so nothing you do here is kept: sessions and progress last only until you close this tab.${studentPortalOpen ? '' : ' Students see this site without Practise until you switch on NCLEX prep (Student access).'}</span>`;
 }
 
 // The sidebar's Practise entry says when it is not open yet.
@@ -131,6 +131,12 @@ function openFromHome() {
   const input = document.getElementById('home-open-input');
   const text = input.value.trim();
   if (!text) { showHomeOpenMessage('Type a code such as C-7KD4M, or paste the link your instructor shared.'); input.focus(); return; }
+  // Codes of the other apps (labs, EHR, lab values) open there.
+  const other = Platform.parseCode(text);
+  if (other && 'LEV'.includes(other.letter)) {
+    Platform.resolve(text).then(r => { if (r.url) window.location.assign(r.url); else showHomeOpenMessage(r.error); });
+    return;
+  }
   const req = parseOpenRequest(text);
   if (req.unknown.length) {
     const what = req.unknown.map(u => u.length > 40 ? `${u.slice(0, 40)}…` : u).join(', ');

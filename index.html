@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=20261224182014">
+  <link rel="stylesheet" href="style.css?v=20261224232105">
 </head>
 <body>
 
@@ -76,8 +76,11 @@
       </div>
       <div class="app-nav studio-only">
         <button type="button" class="app-nav-item" data-nav="overview"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Overview</span></button>
+        <button type="button" class="app-nav-item" data-nav="access"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>Student access</span></button>
         <button type="button" class="app-nav-item" data-nav="dashboard"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><span>Question bank</span></button>
         <button type="button" class="app-nav-item" data-nav="ehr"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 13h3"/><path d="M8 16h6"/><path d="M15 13h1"/></svg><span>EHR scenarios</span></button>
+        <button type="button" class="app-nav-item" data-nav="labs"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M7.5 15h9"/></svg><span>Virtual labs</span></button>
+        <button type="button" class="app-nav-item" data-nav="values"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8"/><path d="M8 12h8"/><path d="M8 16h5"/></svg><span>Lab values</span></button>
       </div>
       <!-- The studio is reached only by its own link (?author=1); students see no way in. -->
       <p class="app-sidebar-note student-only">Free practice for nursing students. Nothing to install.</p>
@@ -94,7 +97,7 @@
     <!-- Student Portal Main Workspace (Scrollable) -->
     <div class="student-portal-scroll-area">
       <div class="student-portal-container">
-        <!-- Only the author sees this page while the portal is closed (STUDENT_PORTAL_OPEN in js/state.js) -->
+        <!-- Only the author sees this page while the portal is closed (studentPortalOpen in js/state.js) -->
         <div id="portal-preview-note" class="portal-preview-note hidden" role="note"></div>
         <!-- Unfinished session saved in this browser (js/attempts.js) -->
         <div id="portal-resume" class="portal-resume hidden" role="region" aria-label="Unfinished session"></div>
@@ -587,6 +590,36 @@
   <div id="ehredit-view" class="view app-page">
     <div class="app-page-inner ehrs-ed-page">
       <div id="ehredit-content" class="app-page-body"></div>
+    </div>
+  </div>
+
+  <div id="access-view" class="view app-page">
+    <div class="app-page-inner">
+      <div class="app-page-head">
+        <h1>Student access</h1>
+        <p>Choose what students see on the landing page. Codes and links you share keep working even when an app is off. The first app in the list opens first.</p>
+      </div>
+      <div id="access-content" class="app-page-body"></div>
+    </div>
+  </div>
+
+  <div id="labs-view" class="view app-page">
+    <div class="app-page-inner">
+      <div class="app-page-head">
+        <h1>Virtual labs</h1>
+        <p>Show or hide each lab, change how it is described, and share it by code. The simulation itself is not edited here.</p>
+      </div>
+      <div id="labs-content" class="app-page-body"></div>
+    </div>
+  </div>
+
+  <div id="values-view" class="view app-page">
+    <div class="app-page-inner">
+      <div class="app-page-head">
+        <h1>Lab values</h1>
+        <p>Share the whole reference list, or open it at one test. The values follow the Medical Council of Canada list and are not edited here.</p>
+      </div>
+      <div id="values-content" class="app-page-body"></div>
     </div>
   </div>
 
@@ -1420,38 +1453,40 @@
   <div id="toast-container" class="toast-container"></div>
 
   <!-- JS Dependencies -->
-  <script src="cases-data.js?v=20261224182014"></script>
-  <script src="js/state.js?v=20261224182014"></script>
-  <script src="js/utils.js?v=20261224182014"></script>
-  <script src="js/data.js?v=20261224182014"></script>
-  <script src="js/auth.js?v=20261224182014"></script>
-  <script src="js/dashboard.js?v=20261224182014"></script>
-  <script src="js/session-builder.js?v=20261224182014"></script>
-  <script src="js/rich-text.js?v=20261224182014"></script>
-  <script src="js/table-tools.js?v=20261224182014"></script>
-  <script src="js/lab-ranges.js?v=20261224182014"></script>
-  <script src="js/notes-editor.js?v=20261224182014"></script>
-  <script src="js/cloze-editor.js?v=20261224182014"></script>
-  <script src="js/chart-continuity.js?v=20261224182014"></script>
-  <script src="js/editor-preview.js?v=20261224182014"></script>
-  <script src="js/embed-checkpoint.js?v=20261224182014"></script>
-  <script src="js/highlight-editor.js?v=20261224182014"></script>
-  <script src="js/editor-header.js?v=20261224182014"></script>
-  <script src="js/editor.js?v=20261224182014"></script>
-  <script src="js/player.js?v=20261224182014"></script>
-  <script src="js/scoring.js?v=20261224182014"></script>
-  <script src="js/results.js?v=20261224182014"></script>
-  <script src="js/progress.js?v=20261224182014"></script>
-  <script src="js/attempts.js?v=20261224182014"></script>
-  <script src="js/short-codes.js?v=20261224182014"></script>
-  <script src="js/share-link.js?v=20261224182014"></script>
-  <script src="js/account.js?v=20261224182014"></script>
-  <script src="js/home.js?v=20261224182014"></script>
-  <script src="js/overview.js?v=20261224182014"></script>
-  <script src="js/ehr-studio.js?v=20261224182014"></script>
-  <script src="js/ehr-scenario-editor.js?v=20261224182014"></script>
-  <script src="js/calculator.js?v=20261224182014"></script>
-  <script src="js/router.js?v=20261224182014"></script>
-  <script src="js/main.js?v=20261224182014"></script>
+  <script src="cases-data.js?v=20261224232105"></script>
+  <script src="js/platform.js?v=20261224232105"></script>
+  <script src="js/state.js?v=20261224232105"></script>
+  <script src="js/utils.js?v=20261224232105"></script>
+  <script src="js/data.js?v=20261224232105"></script>
+  <script src="js/auth.js?v=20261224232105"></script>
+  <script src="js/dashboard.js?v=20261224232105"></script>
+  <script src="js/session-builder.js?v=20261224232105"></script>
+  <script src="js/rich-text.js?v=20261224232105"></script>
+  <script src="js/table-tools.js?v=20261224232105"></script>
+  <script src="js/lab-ranges.js?v=20261224232105"></script>
+  <script src="js/notes-editor.js?v=20261224232105"></script>
+  <script src="js/cloze-editor.js?v=20261224232105"></script>
+  <script src="js/chart-continuity.js?v=20261224232105"></script>
+  <script src="js/editor-preview.js?v=20261224232105"></script>
+  <script src="js/embed-checkpoint.js?v=20261224232105"></script>
+  <script src="js/highlight-editor.js?v=20261224232105"></script>
+  <script src="js/editor-header.js?v=20261224232105"></script>
+  <script src="js/editor.js?v=20261224232105"></script>
+  <script src="js/player.js?v=20261224232105"></script>
+  <script src="js/scoring.js?v=20261224232105"></script>
+  <script src="js/results.js?v=20261224232105"></script>
+  <script src="js/progress.js?v=20261224232105"></script>
+  <script src="js/attempts.js?v=20261224232105"></script>
+  <script src="js/short-codes.js?v=20261224232105"></script>
+  <script src="js/share-link.js?v=20261224232105"></script>
+  <script src="js/account.js?v=20261224232105"></script>
+  <script src="js/home.js?v=20261224232105"></script>
+  <script src="js/overview.js?v=20261224232105"></script>
+  <script src="js/ehr-studio.js?v=20261224232105"></script>
+  <script src="js/ehr-scenario-editor.js?v=20261224232105"></script>
+  <script src="js/student-access.js?v=20261224232105"></script>
+  <script src="js/calculator.js?v=20261224232105"></script>
+  <script src="js/router.js?v=20261224232105"></script>
+  <script src="js/main.js?v=20261224232105"></script>
 </body>
 </html>

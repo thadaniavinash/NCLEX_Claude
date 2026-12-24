@@ -18,7 +18,8 @@ async function initApp() {
   initAppShell();
   initAccount();
 
-  await loadAllData();
+  const [, access] = await Promise.all([loadAllData(), Platform.load()]);
+  studentPortalOpen = Platform.startPageOpen(access, 'nclex');
   initDashboardEvents();
   initSessionBuilder();
   initEditorEvents();
@@ -30,6 +31,7 @@ async function initApp() {
   initProgressEvents();
   initOverviewEvents();
   initEhrStudioEvents();
+  initStudentAccessEvents();
   initCalculator();
   makeCalculatorDraggable();
   
@@ -109,18 +111,18 @@ if (document.readyState === 'loading') {
 
 // Screens inside the app frame (top bar + sidebar) and the area whose navigation they show.
 // The exam player and the editor fill the whole window instead.
-const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio' };
+const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
 
-// Whether this visitor may use the Practise page (see STUDENT_PORTAL_OPEN in js/state.js).
+// Whether this visitor may use the Practise page (see studentPortalOpen in js/state.js).
 function studentPortalOpenForViewer() {
-  return STUDENT_PORTAL_OPEN || isAdminLoggedIn || isLocalServerHost();
+  return studentPortalOpen || isAdminLoggedIn || isLocalServerHost();
 }
 
 function switchView(viewId) {
   // Practise (the session builder) is closed to students for now: they stay on Home.
   if (viewId === 'student' && !studentPortalOpenForViewer()) viewId = 'home';
   // The studio needs the author signed in (except on the local server): show the sign-in page.
-  if (['overview', 'dashboard', 'ehr', 'ehredit'].includes(viewId) && studioNeedsSignIn()) {
+  if (SHELL_VIEWS[viewId] === 'studio' && studioNeedsSignIn()) {
     signinReturnView = viewId;
     if (currentShellView() !== 'signin') { openSignIn(viewId); return; }
     viewId = 'signin';
@@ -161,6 +163,12 @@ function switchView(viewId) {
     renderEhrScenarios();
   } else if (viewId === 'ehredit') {
     renderEhrEditorPage();
+  } else if (viewId === 'access') {
+    renderAccessPage();
+  } else if (viewId === 'labs') {
+    renderLabsPage();
+  } else if (viewId === 'values') {
+    renderValuesPage();
   }
 }
 

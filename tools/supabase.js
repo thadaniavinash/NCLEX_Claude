@@ -212,6 +212,16 @@ async function download() {
               `(${changed} added or edited in the database, ${removed} removed).`);
   writeItemFiles(merged);
   await writeEhrScenarioFiles();
+  await writeSiteSettingsFile();
+}
+
+// What students can see (table site_settings, supabase/005_site_settings.sql) -> backup/site-settings.json.
+async function writeSiteSettingsFile() {
+  const res = await fetch(`${NEW_URL}/rest/v1/site_settings?select=key,value&order=key`, { headers: headers(NEW_KEY) });
+  if (!res.ok) { console.log(`Site settings: not backed up (${res.status}; has supabase/005_site_settings.sql been run?).`); return; }
+  const rows = await res.json();
+  if (rows.length) fs.writeFileSync(path.join(REPO_DIR, 'backup', 'site-settings.json'), JSON.stringify(rows, null, 2) + '\n', 'utf8');
+  console.log(`Site settings: ${rows.length} row(s).`);
 }
 
 // Simulated EHR scenarios written in the studio (table ehr_scenarios, supabase/004_ehr_scenarios.sql):

@@ -7,6 +7,7 @@
      studio          ./?studio           Overview   (./?author=1 and ./?studio=1 still work)
                      ./?studio&page=bank Question bank
                      ./?studio&page=ehr  EHR scenarios (&edit=<id>: the scenario editor)
+                     ./?studio&page=access, labs, values   Student access, Virtual labs, Lab values
    The sign-in page keeps the address of the studio page it leads to.
    The exam player, the editor, results and the paused page keep the address they were opened from but
    get their own history entry, so Back leaves them for the page underneath (the player saves the
@@ -23,7 +24,10 @@ const ROUTED_VIEWS = {
   overview: 'studio',
   dashboard: 'studio&page=bank',
   ehr: 'studio&page=ehr',
-  ehredit: 'studio&page=ehr'
+  ehredit: 'studio&page=ehr',
+  access: 'studio&page=access',
+  labs: 'studio&page=labs',
+  values: 'studio&page=values'
 };
 const OVERLAY_VIEWS = ['player', 'editor', 'results', 'paused', 'signin', 'link'];
 
@@ -52,6 +56,7 @@ function viewFromUrl(search) {
       if (params.get('edit') && typeof ehrStudio !== 'undefined') { ehrStudio.editId = params.get('edit'); return 'ehredit'; }
       return 'ehr';
     }
+    if (['access', 'labs', 'values'].includes(page)) return page;
     return page === 'bank' ? 'dashboard' : 'overview';
   }
   if (page === 'progress') return 'progress';

@@ -101,10 +101,15 @@ function classUnlockCode(classCode, scenarioId, tpIndex) {
   return codeFromNumber(hashString(`${classCode.toUpperCase()}|${scenarioId}|${tpIndex}|unlock`), 4);
 }
 
+// Never starts with C, Q, E or V: with those letters it would look like an item code (js/platform.js).
 function newClassCode() {
   const bytes = new Uint32Array(1);
-  crypto.getRandomValues(bytes);
-  return codeFromNumber(bytes[0], 6);
+  let code;
+  do {
+    crypto.getRandomValues(bytes);
+    code = codeFromNumber(bytes[0], 6);
+  } while ('CQEV'.includes(code[0]));
+  return code;
 }
 
 function normaliseCode(text) {

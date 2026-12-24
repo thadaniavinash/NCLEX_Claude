@@ -242,9 +242,18 @@ function blankEhrScenario(id, title, course) {
 
 /* ---------- List page ---------- */
 
+// Listed on the EHR's start page: studio scenarios by their own `published`, built-in files unless the author
+// hid them (site settings, js/platform.js).
+function ehrEntryShown(entry) {
+  return entry.source === 'file' ? !accessState.settings.ehrHidden.includes(entry.id) : entry.published;
+}
+
+function canToggleEhrEntry(entry) {
+  return entry.source === 'file' ? canSaveAccess() : canSaveEhrScenarios();
+}
+
 function ehrStatusTag(entry) {
-  if (entry.source === 'file') return '<span class="ehrs-tag">Built-in file</span>';
-  return entry.published ? '<span class="ehrs-tag ok">Shown to students</span>' : '<span class="ehrs-tag warn">Hidden from students</span>';
+  return ehrEntryShown(entry) ? '<span class="ehrs-tag ok">Shown to students</span>' : '<span class="ehrs-tag warn">Hidden from students</span>';
 }
 
 async function renderEhrScenarios() {
@@ -252,7 +261,9 @@ async function renderEhrScenarios() {
   if (!box) return;
   if (!ehrStudio.loaded) {
     box.innerHTML = '<p class="app-card-sub">Loading scenarios…</p>';
-    await loadEhrScenarios();
+    await Promise.all([loadEhrScenarios(), loadAccessSettings()]);
+  } else if (!accessState.loaded) {
+    await loadAccessSettings();
   }
   const entries = ehrScenarioEntries();
   const reason = ehrReadOnlyReason();
@@ -262,22 +273,23 @@ async function renderEhrScenarios() {
     const tps = (s.timePoints || []).length;
     const cps = (s.checkpoints || []).length;
     const keyCount = ehrKeyEntries(s).length;
-    const edited = e.updatedAt ? `edited ${ehrEsc(relativeTime(e.updatedAt))}` : (e.source === 'file' ? `ehr/scenarios/${ehrEsc(ehrStudio.files.find(f => f.id === e.id).file)}` : '');
+    const edited = e.updatedAt ? `edited ${ehrEsc(relativeTime(e.updatedAt))}` : (e.source === 'file' ? 'Built-in file' : '');
     const draftNote = drafts[e.id] ? '<span class="ehrs-tag warn">Unsaved changes in this browser</span>' : '';
     return `<tr>
       <th scope="row"><button type="button" class="ehrs-title-btn" data-ehr-action="edit" data-id="${ehrEsc(e.id)}">${ehrEsc(s.title || e.id)}</button>
         <span class="ehrs-sub">${ehrEsc(s.course || '')}${s.topic ? ` · ${ehrEsc(s.topic)}` : ''}</span>
         <span class="ehrs-sub">${ehrEsc(s.summary || '')}</span></th>
       <td>${tps} time point${tps === 1 ? '' : 's'}<span class="ehrs-sub">${keyCount} answer-key entr${keyCount === 1 ? 'y' : 'ies'} · ${cps} checkpoint${cps === 1 ? '' : 's'}</span></td>
+      <td>${accessSwitch('ehr', e.id, ehrEntryShown(e), `Show ${s.title || e.id} to students`, canToggleEhrEntry(e))}</td>
       <td>${ehrStatusTag(e)} ${draftNote}${e.replacesFile ? '<span class="ehrs-sub">Replaces the built-in file</span>' : ''}<span class="ehrs-sub">${edited}</span></td>
       <td class="ehrs-actions">
         <button type="button" class="app-btn small primary" data-ehr-action="edit" data-id="${ehrEsc(e.id)}">Edit</button>
-        <a class="app-btn small" href="${ehrEsc(ehrSiteUrl(e.id))}" target="_blank" rel="noopener">Open in the EHR</a>
+        <button type="button" class="app-btn small" data-ehr-action="share" data-id="${ehrEsc(e.id)}">Share</button>
         <details class="ehrs-more"><summary class="app-btn small" aria-label="More actions for ${ehrEsc(s.title || e.id)}">⋯</summary>
           <div class="ehrs-menu" role="menu">
+            <a role="menuitem" href="${ehrEsc(ehrSiteUrl(e.id))}" target="_blank" rel="noopener">Open in the EHR</a>
             <a role="menuitem" href="${ehrEsc(ehrSiteUrl(e.id, '&run=1'))}" target="_blank" rel="noopener">Run with a class</a>
             <button type="button" role="menuitem" data-ehr-action="duplicate" data-id="${ehrEsc(e.id)}">Duplicate</button>
-            ${e.source === 'db' ? `<button type="button" role="menuitem" data-ehr-action="toggle-published" data-id="${ehrEsc(e.id)}" ${canSaveEhrScenarios() ? '' : 'disabled'}>${e.published ? 'Hide from students' : 'Show to students'}</button>` : ''}
             <button type="button" role="menuitem" data-ehr-action="download" data-id="${ehrEsc(e.id)}">Download JSON</button>
             ${e.source === 'db' ? `<button type="button" role="menuitem" class="danger" data-ehr-action="delete" data-id="${ehrEsc(e.id)}" ${canSaveEhrScenarios() ? '' : 'disabled'}>Delete…</button>` : ''}
           </div></details>
@@ -308,10 +320,10 @@ async function renderEhrScenarios() {
     </section>` : ''}
     <section class="app-card">
       ${entries.length ? `<table class="ehrs-table">
-        <thead><tr><th scope="col">Scenario</th><th scope="col">Content</th><th scope="col">Status</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+        <thead><tr><th scope="col">Scenario</th><th scope="col">Content</th><th scope="col">Shown</th><th scope="col">Status</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
         <tbody>${rows}</tbody></table>` : '<p class="app-card-sub">No scenarios yet. Start with “New scenario”.</p>'}
     </section>
-    <p class="ehrs-help">Students open scenarios at the EHR site (…/ehr/): from its start page (scenarios shown to students), from a link (any scenario, shown or hidden), or with a class code when you run it with a class. Their work stays in their own browser. Built-in files come with the site; “Edit” on one makes a studio copy with the same id, which then replaces the file.</p>`;
+    <p class="ehrs-help">Students open scenarios at the EHR site (…/ehr/): from its start page (scenarios shown to students), from a link (any scenario, shown or hidden), or with a class code when you run it with a class. Their work stays in their own browser. Built-in files come with the site; “Edit” on one makes a studio copy, which then replaces the file. Whether the list is open at all is set in <button type="button" class="ehrs-link" data-nav-to="access">Student access</button>.</p>`;
   if (ehrStudio.creating) { const t = box.querySelector('#ehr-new-form [name=title]'); if (t) t.focus(); }
 }
 
@@ -319,7 +331,28 @@ function closeEhrMenus(except) {
   document.querySelectorAll('#ehr-view details.ehrs-more[open]').forEach(d => { if (d !== except) d.open = false; });
 }
 
+// The switch in the list. A built-in file is hidden in the site settings; a studio scenario has its own column.
+async function toggleEhrShown(id) {
+  const entry = ehrEntryById(id);
+  if (!entry || !canToggleEhrEntry(entry)) return;
+  const show = !ehrEntryShown(entry);
+  let saved;
+  if (entry.source === 'file') {
+    saved = await saveAccessChange(s => { s.ehrHidden = s.ehrHidden.filter(x => x !== id).concat(show ? [] : [id]); });
+  } else {
+    const result = await saveEhrScenarioRow({ id, data: entry.data, published: show, rev: entry.rev });
+    saved = result.ok;
+    if (saved) rememberEhrRow(result.row); else showToast(ehrSaveFailureText(result), 'error');
+  }
+  if (saved) showToast(show ? 'Shown to students in the list of scenarios.' : 'Hidden from the list of scenarios (codes and links still open it).');
+  await renderEhrScenarios();
+  const again = document.querySelector(`#ehr-view [data-access="ehr"][data-id="${CSS.escape(id)}"]`);
+  if (again) again.focus();
+}
+
 async function onEhrListClick(e) {
+  const sw = e.target.closest('[data-access="ehr"]');
+  if (sw) { sw.disabled = true; toggleEhrShown(sw.dataset.id); return; }
   const btn = e.target.closest('[data-ehr-action]');
   const more = e.target.closest('details.ehrs-more');
   closeEhrMenus(more);
@@ -340,12 +373,9 @@ async function onEhrListClick(e) {
     startNewEhrScenario(data);
     return;
   }
-  if (action === 'toggle-published') {
-    btn.disabled = true;
-    const result = await saveEhrScenarioRow({ id, data: entry.data, published: !entry.published, rev: entry.rev });
-    if (result.ok) { rememberEhrRow(result.row); showToast(result.row.published ? 'Shown to students on the EHR’s start page.' : 'Hidden from the EHR’s start page (links still open it).'); }
-    else showToast(ehrSaveFailureText(result), 'error');
-    renderEhrScenarios();
+  if (action === 'share') {
+    openShareDialog(null, { title: entry.data.title || id, kind: 'EHR scenario', code: Platform.code('E', id),
+      note: `${ehrEntryShown(entry) ? 'Also in the list of scenarios.' : 'Hidden from the list of scenarios. Only students with the code or link can open it.'} Each student moves through the shift at their own pace; to move the class together, use “Run with a class” in the ⋯ menu.` });
     return;
   }
   if (action === 'delete') {

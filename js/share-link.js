@@ -1,23 +1,18 @@
-/* Studio only: "Share with students" for one case study or stand-alone question. Gives its short code
-   (js/short-codes.js, typed by students on the Home page) and two links, one
-   for Practice (feedback and rationale after each question) and one for Exam conditions (&mode=test:
-   no going back, results at the end), each with Copy and a QR code to show on the projector.
+/* Studio only: "Share with students", the same dialog for everything on the platform: a case study or
+   stand-alone question, an EHR scenario, a virtual lab, a lab value. It gives the short code (js/platform.js,
+   typed on the landing page) and the link, with Copy and a QR code to show on the projector. Case studies and
+   questions have two links: Practice (feedback and rationale after each question) and Exam conditions
+   (&mode=test: no going back, results at the end).
 
-   Links always point at the published app (STUDENT_SITE_URL in js/state.js) and open the item even when
-   it is hidden from the student portal (draft or unfinished): main.js opens any item named in a link.
-   Students see nothing of this; the dialog is reached from the Question bank and the editor. */
+   Links go through the landing page (thadaniavinash.github.io/?code=...) and open the item even when it is
+   hidden from students or its app is switched off. Links shared earlier (?case=, ?standalone=) still work.
+   Students see nothing of this. */
 
-let shareDialogItem = null;
+let shareDialog = null; // { title, kind, code, links: [{ mode, name, badge, text, url }], ... }
 let shareQrMode = null;
 
-function studentSiteBase() {
-  const { hostname, origin, pathname } = window.location;
-  return hostname.endsWith('github.io') ? origin + pathname : STUDENT_SITE_URL;
-}
-
 function studentLink(item, mode) {
-  const param = item.isStandalone ? 'standalone' : 'case';
-  return `${studentSiteBase()}?${param}=${encodeURIComponent(item.id)}${mode === 'test' ? '&mode=test' : ''}`;
+  return Platform.shareUrl(itemShortCode(item), mode);
 }
 
 // The QR library is only needed here, so it loads the first time a code is shown.
@@ -56,16 +51,32 @@ function shareStatusHTML(item, fromEditor) {
     notes.push({ tone: 'warn', text: 'The database could not be reached, so this is the backup copy. The link works for items saved in the database.' });
   }
   notes.push(isReadyForStudents(item)
-    ? { tone: 'info', text: 'Also listed in the student portal (Practise page).' }
-    : { tone: 'info', text: 'Hidden from the student portal. Only students with the link can open it.' });
+    ? { tone: 'info', text: 'Also in the practice sessions students build (when NCLEX prep is switched on).' }
+    : { tone: 'info', text: 'Hidden from practice sessions. Only students with the code or link can open it.' });
   return notes.map(n => `<p class="share-note ${n.tone}">${escapeHTML(n.text)}</p>`).join('');
 }
 
+// `item`: a case study or question; otherwise null and opts says what is shared:
+//   { title, kind, code, note }      something with a code
+//   { address, name }                a page of the site: its QR code only
 function openShareDialog(item, opts = {}) {
   closeShareDialog();
-  shareDialogItem = item;
   shareQrMode = null;
-  const kind = item.isStandalone ? 'Stand-alone question' : 'Case study';
+  const d = shareDialog = item ? {
+    title: item.title || 'Untitled', kind: item.isStandalone ? 'Stand-alone question' : 'Case study', code: itemShortCode(item),
+    notes: shareStatusHTML(item, opts.fromEditor),
+    codeText: 'Students type it on the landing page, and it opens in Practice mode. Several question codes typed together open as one session, which is the way to share a set of stand-alone questions.',
+    links: SHARE_MODES.map(m => ({ ...m, url: studentLink(item, m.mode) })),
+    foot: 'Each student\'s answers are saved on their own device, so a refresh or a closed tab does not lose them. Nothing is sent to you.'
+  } : opts.address ? {
+    title: opts.name, kind: opts.address.replace(/^https:\/\/|\/$/g, ''), notes: '',
+    links: [{ mode: 'link', name: 'Address', badge: '', text: 'Students open this page and choose or type what to do.', url: opts.address }]
+  } : {
+    title: opts.title, kind: opts.kind, code: opts.code,
+    notes: opts.note ? `<p class="share-note info">${escapeHTML(opts.note)}</p>` : '',
+    codeText: 'Students type it on the landing page.',
+    links: [{ mode: 'link', name: 'Link', badge: '', text: 'Opens it directly.', url: Platform.shareUrl(opts.code) }]
+  };
   const backdrop = document.createElement('div');
   backdrop.id = 'share-dialog';
   backdrop.className = 'share-backdrop';
@@ -74,26 +85,26 @@ function openShareDialog(item, opts = {}) {
       <div class="share-head">
         <div>
           <h2 id="share-title">Share with students</h2>
-          <p class="share-item"><strong>${escapeHTML(item.title || 'Untitled')}</strong> · ${kind}</p>
+          <p class="share-item"><strong>${escapeHTML(d.title)}</strong> · ${escapeHTML(d.kind)}</p>
         </div>
         <button type="button" class="share-close" data-share-close aria-label="Close">&times;</button>
       </div>
-      <div class="share-notes">${shareStatusHTML(item, opts.fromEditor)}</div>
-      <section class="share-code" aria-label="Code">
+      ${d.notes ? `<div class="share-notes">${d.notes}</div>` : ''}
+      ${d.code ? `<section class="share-code" aria-label="Code">
         <div>
           <span class="share-code-label">Code</span>
-          <span class="share-code-value" id="share-code-value">${escapeHTML(itemShortCode(item))}</span>
+          <span class="share-code-value" id="share-code-value">${escapeHTML(d.code)}</span>
         </div>
-        <p>Students type it on the Home page (Practice or Exam conditions is their choice there). Several codes typed together open as one session, which is the way to share a set of stand-alone questions.</p>
+        <p>${d.codeText}</p>
         <button type="button" class="app-btn small" data-share-copy="code">Copy</button>
-      </section>
-      <div class="share-options">
-        ${SHARE_MODES.map(m => `
+      </section>` : ''}
+      <div class="share-options${d.links.length === 1 ? ' one' : ''}">
+        ${d.links.map(m => `
           <section class="share-option" data-share-mode="${m.mode}">
-            <div class="share-option-head"><strong>${m.name}</strong><span class="share-badge">${m.badge}</span></div>
+            <div class="share-option-head"><strong>${m.name}</strong>${m.badge ? `<span class="share-badge">${m.badge}</span>` : ''}</div>
             <p>${m.text}</p>
             <div class="share-link-row">
-              <input type="text" readonly value="${escapeHTML(studentLink(item, m.mode))}" aria-label="${m.name} link" id="share-link-${m.mode}">
+              <input type="text" readonly value="${escapeHTML(m.url)}" aria-label="${m.name === 'Link' || m.name === 'Address' ? m.name : `${m.name} link`}" id="share-link-${m.mode}">
               <button type="button" class="app-btn primary small" data-share-copy="${m.mode}">Copy</button>
             </div>
             <button type="button" class="share-qr-btn" data-share-qr="${m.mode}" aria-pressed="false">Show QR code</button>
@@ -106,22 +117,28 @@ function openShareDialog(item, opts = {}) {
           <button type="button" class="app-btn small" data-share-qr-large aria-pressed="false">Larger for the projector</button>
         </div>
       </div>
-      <p class="share-foot">Each student's answers are saved on their own device, so a refresh or a closed tab does not lose them. Nothing is sent to you.</p>
+      ${d.foot ? `<p class="share-foot">${d.foot}</p>` : ''}
     </div>`;
   document.body.appendChild(backdrop);
   backdrop.addEventListener('click', onShareDialogClick);
-  backdrop.querySelector('[data-share-copy="review"]').focus();
+  backdrop.querySelector('.share-link-row [data-share-copy]').focus();
+  if (opts.address) showShareQr('link');
 }
 
 function closeShareDialog() {
   const d = document.getElementById('share-dialog');
   if (d) d.remove();
-  shareDialogItem = null;
+  shareDialog = null;
 }
 
-async function copyShareLink(mode, button) {
+function copyShareLink(mode, button) {
   const input = document.getElementById(`share-link-${mode}`);
-  const text = mode === 'code' ? itemShortCode(shareDialogItem) : input.value;
+  const text = mode === 'code' ? shareDialog.code : input.value;
+  copyText(text, button, input);
+}
+
+// Copies `text` and says so on the button; `input` is selected when the browser refuses.
+async function copyText(text, button, input) {
   let copied = false;
   try {
     await navigator.clipboard.writeText(text);
@@ -133,7 +150,7 @@ async function copyShareLink(mode, button) {
       try { copied = document.execCommand('copy'); } catch (err) { copied = false; }
     }
   }
-  button.textContent = copied ? 'Copied' : 'Select and copy';
+  button.textContent = copied ? 'Copied' : input ? 'Select and copy' : 'Not copied';
   setTimeout(() => { if (button.isConnected) button.textContent = 'Copy'; }, 2000);
 }
 
@@ -146,8 +163,8 @@ async function showShareQr(mode) {
   });
   if (shareQrMode === mode) { shareQrMode = null; panel.classList.add('hidden'); return; }
   shareQrMode = mode;
-  const url = studentLink(shareDialogItem, mode);
-  const name = SHARE_MODES.find(m => m.mode === mode).name;
+  const link = shareDialog.links.find(l => l.mode === mode);
+  const url = link.url;
   const box = document.getElementById('share-qr-code');
   panel.classList.remove('hidden');
   box.textContent = 'Loading…';
@@ -156,12 +173,13 @@ async function showShareQr(mode) {
     const qr = qrcode(0, 'M');
     qr.addData(url);
     qr.make();
-    box.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 16, scalable: true, title: `QR code for the ${name} link` });
+    if (!box.isConnected) return;
+    box.innerHTML = qr.createSvgTag({ cellSize: 4, margin: 16, scalable: true, title: `QR code for ${url}` });
   } catch (e) {
     box.textContent = 'The QR code could not be made. Copy the link instead.';
   }
   document.getElementById('share-qr-caption').innerHTML =
-    `<strong>${name} link</strong><br>Students scan it with their phone camera. It opens ${escapeHTML(shareDialogItem.title || 'the item')}${mode === 'test' ? ' under exam conditions' : ''}.`;
+    `<strong>${mode === 'link' ? 'QR code' : `${link.name} link`}</strong><br>Students scan it with their phone camera. It opens ${escapeHTML(shareDialog.title)}${mode === 'test' ? ' under exam conditions' : ''}.`;
 }
 
 function onShareDialogClick(e) {
