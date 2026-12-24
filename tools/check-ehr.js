@@ -153,6 +153,7 @@ async function advanceSelf(page) {
         // but the number of entries never goes down. The Summary shows only what is new.
         if (s === 'worklist' && tp > 0) check(/Still open from earlier/.test(t) && /Chart a late entry/.test(t), `worklist lists the open tasks of earlier time points at time point ${tp}`);
         if (s === 'summary') check(/Vital signs/.test(t) && /Lab results/.test(t) && /Problems this admission/.test(t), `summary shows the vital signs, lab and problem cards at time point ${tp}`);
+        if (tp === 0 && s === 'assignment') check(await page.$('#ehr-main a[href="tutorial/"][target="_blank"]') !== null, 'the Assignment page links to the walkthrough video');
         if (tp === 0 && s === 'vitals') check(/Learning tip/.test(t), 'pages show a learning tip while tips are on');
         if (tp === 0 && s === 'systems') check(/MEDITECH Expanse/.test(t) && /Oracle Health/.test(t), 'the other-systems page lists the other EHRs');
         if (['summary', 'assignment', 'worklist', 'systems'].includes(s)) continue;

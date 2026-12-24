@@ -499,6 +499,9 @@ const PAGE_RENDERERS = {
       : 'You move the chart time yourself with “Go to …” in the top bar, when you are ready.';
     return `${pageHead('Assignment', `${escapeHTML(s.course)} · ${escapeHTML(s.topic || '')}`)}
       <section class="card">${s.brief.map(p => `<p>${escapeHTML(p)}</p>`).join('')}</section>
+      <section class="card"><div class="card-head"><h2>How to use this EHR</h2></div>
+        <p>A narrated walkthrough of one full shift: reading the chart, charting, medications, the call to the provider, the checkpoints and submitting your shift (about 20 minutes, with speed controls and chapters). It opens in a new tab, so your chart stays open here.</p>
+        <div class="link-row"><a class="btn btn-quiet" href="tutorial/" target="_blank" rel="noopener">Watch the walkthrough</a></div></section>
       <section class="card"><div class="card-head"><h2>What to chart</h2></div>
         <ul class="task-list">${s.timePoints.slice(0, clock.tp + 1).map((tp, i) => {
           const tasks = tasksAt(i);
