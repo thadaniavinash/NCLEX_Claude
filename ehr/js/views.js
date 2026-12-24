@@ -505,7 +505,8 @@ const PAGE_RENDERERS = {
       <section class="card"><div class="card-head"><h2>What to chart</h2></div>
         <ul class="task-list">${s.timePoints.slice(0, clock.tp + 1).map((tp, i) => {
           const tasks = tasksAt(i);
-          return tasks.length ? `<li><strong>${escapeHTML(tp.time)}</strong> · ${tasks.map(t => `${taskDone(t, i) ? '✓ ' : ''}${escapeHTML(t.label)}`).join(', ')}</li>` : '';
+          // Tasks separated by a dot, not commas: a label may end in its own punctuation ("…falling?").
+          return tasks.length ? `<li class="chart-plan"><span class="wl-time">${escapeHTML(tp.time)}</span><span>${tasks.map(t => `<span class="chart-plan-task">${taskDone(t, i) ? '✓ ' : ''}${escapeHTML(t.label)}</span>`).join('<span class="chart-plan-sep" aria-hidden="true"> · </span>')}</span></li>` : '';
         }).join('')}</ul>
         <p class="ehr-subtle">Later time points add more. ✓ = charted.</p></section>
       <section class="card"><div class="card-head"><h2>Time points</h2></div><ol class="new-list">${steps}</ol><p class="ehr-subtle">${modeText}</p></section>
