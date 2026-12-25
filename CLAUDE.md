@@ -207,7 +207,12 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 Every case study, stand-alone question and EHR scenario was read against medical-surgical references and the CNO RN
 competencies. Obvious errors were fixed with `drafts/accuracy_review_patch.json` (workflow `patch`; 97 items, each with an
 `authorReview` note listing its changes) and in the EHR generators (11 scenarios, `version` raised, `authorReview` extended).
-Nuanced points were sent to the user as questions and **not** changed; don't change them without an answer. Rules when
+The user then approved all the suggestions on the nuanced points except finishing "Lower Extremity Fracture" (kept for now):
+`drafts/accuracy_review_patch2.json` (39 items: changed keys and charts, the DKA case NURS 1017 Unit 11 Case Study 1
+rewritten in our own words, client and family names removed from the 23 cases that still had them, "Adapted from" on edited
+NCSBN/Maryland items), `drafts/accuracy_review_remove.json` (3 duplicate stand-alones deleted), and the studio copy of the
+pneumonia scenario replaced with the built-in version (new workflow action `ehr-replace <file>`: refuses unless the copy is
+already in `backup/ehr/`). Still to do unit by unit: fragment-style notes and he/she in the older NURS 1017 and Maryland cases. Rules when
 writing: a note never mentions a time later than its own; urine totals match the hourly output; one red cell unit raises Hb
 by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and °F pairs match; the rationale agrees with the key.
 

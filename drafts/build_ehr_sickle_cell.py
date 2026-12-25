@@ -33,12 +33,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'sickle-cell-aplastic-crisis',
-    'version': 3,
+    'version': 4,
     'title': 'Sickle cell disease: aplastic crisis',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: sickle cell disease',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff). Accuracy review (25 Dec 2026): the 0700 shift report no longer mentions the hydroxyurea hold ordered at 0720. Please decide whether pregnant staff should be kept from this room: CDC guidance advises counselling and droplet precautions rather than routine exclusion; many hospitals still reassign them.',
+    'authorReview': 'New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff). Accuracy review (25 Dec 2026): the 0700 shift report no longer mentions the hydroxyurea hold ordered at 0720. Pregnant staff are still kept out of the room, now “according to hospital policy”: CDC guidance does not routinely exclude them.',
     'summary': 'A 24-year-old with sickle cell disease is in a pain crisis, and the hemoglobin keeps falling with almost no new red cells.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -132,7 +132,7 @@ scenario = {
         ]},
         {'id': 'heme2', **at(2, '1500'), 'type': 'Consultation', 'author': HEME, 'sections': [
             ['Impression', 'Transient aplastic crisis, most likely parvovirus B19 (child with erythema infectiosum last week), on top of a pain crisis. Bilirubin and LDH near baseline, so no hyperhemolysis.'],
-            ['Plan', 'Transfuse as ordered; CBC and reticulocytes daily (recovery expected in 7–10 days). Hold hydroxyurea until reticulocytes recover. Droplet precautions for 7 days. Pregnant staff and visitors should not enter.'],
+            ['Plan', 'Transfuse as ordered; CBC and reticulocytes daily (recovery expected in 7–10 days). Hold hydroxyurea until reticulocytes recover. Droplet precautions for 7 days. Pregnant visitors should not enter; pregnant staff follow hospital policy.'],
         ]},
     ],
 
@@ -344,7 +344,7 @@ scenario = {
          'plan': 'CBC and reticulocytes daily; transfuse for symptoms; restart hydroxyurea when the reticulocytes recover.'},
         {**at(2, '1830'), 'by': PRIMARY, 'role': 'student', 'discipline': 'Infection prevention and control', 'communication': 'Discussed by telephone',
          'problem': 'Parvovirus B19 (PCR detected) in an aplastic crisis; a pregnant relative wants to visit.', 'goal': 'No spread to staff, other clients or pregnant visitors.',
-         'plan': 'Droplet precautions for 7 days; private room; pregnant staff not assigned; pregnant visitors asked not to enter; sign on the door.'},
+         'plan': 'Droplet precautions for 7 days; private room; pregnant staff assigned according to hospital policy; pregnant visitors asked not to enter; sign on the door.'},
     ],
     'teaching': [
         {**at(2, '1700'), 'by': PRIMARY, 'role': 'student', 'topic': 'Parvovirus B19: protecting others',
@@ -362,7 +362,7 @@ scenario = {
          'situation': '24-year-old with HbSS in a pain crisis and a transient aplastic crisis from parvovirus B19, on droplet precautions; transfused 2 units today.',
          'background': 'Hb fell from a baseline of 86 g/L to 54 g/L at 1045 with reticulocytes 0.3%–0.4%; the child had a “slapped cheek” rash last week. At 1020: P 134 beats/min, SpO₂ 92%, dizzy and short of breath on exertion; chest clear, x-ray clear. Two phenotype-matched units 1130–1600, no reactions. Parvovirus PCR and IgM positive. Hydroxyurea on hold. Sulfa allergy.',
          'assessment': 'At 1830: P 96 beats/min, BP 114/68 mm Hg, SpO₂ 97% on room air, T 37.3° C, RR 18 breaths/min. Pain 3/10 (hydromorphone last at 1500). Hb 74 g/L at 1700. Breath sounds clear; incentive spirometer 1250 mL. Walking to the bathroom with help without dizziness.',
-         'recommendation': 'Droplet precautions; no pregnant staff or visitors.\nHydromorphone 1.5 mg IV every 2 hours as needed; reassess in 30 minutes; watch sedation and RR.\nIncentive spirometry every 2 hours while awake; call for T 38.5° C or higher, chest pain, crackles or SpO₂ below 95%.\nCBC and reticulocytes at 0600.',
+         'recommendation': 'Droplet precautions; no pregnant visitors; pregnant staff follow hospital policy.\nHydromorphone 1.5 mg IV every 2 hours as needed; reassess in 30 minutes; watch sedation and RR.\nIncentive spirometry every 2 hours while awake; call for T 38.5° C or higher, chest pain, crackles or SpO₂ below 95%.\nCBC and reticulocytes at 0600.',
          'synthesis': True},
     ],
 
@@ -430,7 +430,7 @@ scenario = {
                  {'text': 'Check vital signs 15 minutes after the start of each unit', 'correctIndex': 0},
                  {'text': 'Continue the incentive spirometer every 2 hours while awake', 'correctIndex': 0},
              ]},
-             'explanation': '<b>Indicated:</b> parvovirus B19 spreads by respiratory droplets, and a client in an aplastic crisis has a high viral load, so droplet precautions (a mask within 2 metres, a private room) apply for about 7 days. Infection in pregnancy can cause severe fetal anemia and hydrops, so pregnant visitors and staff should not enter. A transfusion reaction is most likely in the first 15 minutes. Incentive spirometry helps prevent acute chest syndrome while pain and opioids limit deep breathing.<br><br><b>Not indicated:</b> an airborne (negative-pressure) room is for tuberculosis, measles and varicella. Pregnant staff are not assigned whatever the client’s age.',
+             'explanation': '<b>Indicated:</b> parvovirus B19 spreads by respiratory droplets, and a client in an aplastic crisis has a high viral load, so droplet precautions (a mask within 2 metres, a private room) apply for about 7 days. Infection in pregnancy can cause severe fetal anemia and hydrops, so pregnant visitors should not enter; pregnant staff follow hospital policy (many hospitals reassign them). A transfusion reaction is most likely in the first 15 minutes. Incentive spirometry helps prevent acute chest syndrome while pain and opioids limit deep breathing.<br><br><b>Not indicated:</b> an airborne (negative-pressure) room is for tuberculosis, measles and varicella. Pregnant staff are not assigned whatever the client’s age.',
          }}]},
         {'id': 'cj4', 'tp': 'tp5', 'title': 'End of shift',
          'intro': 'Compare the client now with the findings at 1025, before you give the handoff report.',

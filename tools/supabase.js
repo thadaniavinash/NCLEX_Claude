@@ -12,6 +12,8 @@
 //   node tools/supabase.js remove <list.json> remove the listed items ([{row, id, title}]; refused as a whole if
 //                                            an item is missing or its title differs). The next `download`
 //                                            keeps their last version in backup/deleted/.
+//   node tools/supabase.js ehr-replace <file.json>  replace a studio copy of an EHR scenario (same id, must already be in
+//                                            the table) with a file from ehr/scenarios; `published` is kept
 //
 // Needs Node 18+ (global fetch). Writes use the SUPABASE_SECRET_KEY environment variable when
 // it is set (required once supabase/002_admin_logins.sql restricts saving to admins); reads use
@@ -381,7 +383,36 @@ async function remove() {
   console.log(`Removed ${drop.cases.size + drop.standalone.size} items; read back, nothing else changed. Run "download" to keep their last version in backup/deleted/.`);
 }
 
-const commands = { ping, check, 'compare-original': compareOriginal, upload, download, add, patch, remove };
+async function ehrReplace() {
+  const file = process.argv[3];
+  if (!file) throw new Error('Usage: node tools/supabase.js ehr-replace <ehr/scenarios/id.json>');
+  const data = JSON.parse(fs.readFileSync(path.resolve(REPO_DIR, file), 'utf8'));
+  const url = `${NEW_URL}/rest/v1/ehr_scenarios?id=eq.${encodeURIComponent(data.id)}`;
+  const read = async () => {
+    const res = await fetch(`${url}&select=id,data,published,rev`, { headers: headers(NEW_KEY) });
+    if (!res.ok) throw new Error(`Reading ehr_scenarios failed (${res.status}): ${await res.text()}`);
+    return (await res.json())[0];
+  };
+  const row = await read();
+  if (!row) throw new Error(`No studio copy of "${data.id}" in the database; the file in the repo is already what students see.`);
+  if (same(row.data, data)) { console.log('The studio copy already matches the file.'); return; }
+  // The version being replaced must have been backed up (workflow "download"), so nothing is lost.
+  const backupFile = path.join(REPO_DIR, 'backup', 'ehr', `${data.id}.json`);
+  const backup = fs.existsSync(backupFile) ? JSON.parse(fs.readFileSync(backupFile, 'utf8')) : null;
+  if (!backup || !same(backup.data, row.data)) throw new Error('The studio copy is not in backup/ehr yet. Run "download" first.');
+  const res = await fetch(`${url}&rev=eq.${row.rev}`, {
+    method: 'PATCH',
+    headers: { ...headers(WRITE_KEY), 'Content-Type': 'application/json', Prefer: 'return=representation' },
+    body: JSON.stringify({ data })
+  });
+  if (!res.ok) throw new Error(`Saving failed (${res.status}): ${await res.text()}`);
+  if (!(await res.json()).length) throw new Error('Nothing was saved: the scenario changed meanwhile, or this key may not write.');
+  const stored = await read();
+  if (!same(stored.data, data) || stored.published !== row.published) throw new Error('The stored scenario does not match the file.');
+  console.log(`Replaced "${data.id}" (version ${row.data.version} -> ${data.version}); read back identical, published: ${stored.published}.`);
+}
+
+const commands = { 'ehr-replace': ehrReplace, ping, check, 'compare-original': compareOriginal, upload, download, add, patch, remove };
 const command = commands[process.argv[2]];
 if (!command) {
   console.error(`Usage: node tools/supabase.js <${Object.keys(commands).join('|')}>`);

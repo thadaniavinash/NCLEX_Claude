@@ -35,12 +35,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'dic-hemolytic-transfusion-reaction',
-    'version': 2,
+    'version': 3,
     'title': 'DIC after a hemolytic transfusion reaction',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: disseminated intravascular coagulation',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints. Accuracy review (25 Dec 2026): the dark red urine is charted at 0918, the time of the note.',
+    'authorReview': 'New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints. Accuracy review (25 Dec 2026): the dark red urine is charted at 0918, the time of the note; the blood loss during surgery is 1200 mL (it was 650), which fits the fall in hemoglobin from 128 to 74 g/L.',
     'summary': 'The day after a hip replacement, a 58-year-old client receives red cells of the wrong group because of a mislabelled sample; an acute hemolytic reaction leads to DIC.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -119,7 +119,7 @@ scenario = {
     'providerNotes': [
         {'id': 'op', **at(1, '1130'), 'type': 'Operative note', 'author': ORTHO, 'sections': [
             ['Procedure', 'Elective right total hip arthroplasty (posterior approach) at 0900 under spinal anesthesia.'],
-            ['Blood loss', '650 mL. Tranexamic acid given. Preoperative Hb 128 g/L.'],
+            ['Blood loss', '1200 mL. Tranexamic acid given. Preoperative Hb 128 g/L.'],
             ['Plan', 'Hip precautions; physiotherapy from Day 2; enoxaparin 40 mg daily from Day 2 at 0800; CBC on Day 2.'],
         ]},
         {'id': 'prog1', **at(2, '0730'), 'type': 'Progress note', 'author': ORTHO, 'sections': [
