@@ -328,6 +328,32 @@ window.NCLEX_CASES = [
               "title": "Orders",
               "content": "<p><b>1050</b></p><p>1. {Check capillary blood glucose every hour}</p><p>2. {Start regular insulin by continuous IV infusion at 0.1 units/kg/h}</p><p>3. {Keep the client NPO}</p><p>4. {Give 0.9% sodium chloride 1000 mL IV over 1 hour|correct}</p><p>5. {Start 0.9% sodium chloride 250 mL/h IV after the bolus}</p><p>6. {Give dextrose 50% IV if the glucose falls below 4.0 mmol/L}</p>"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "Check capillary blood glucose every hour",
+              "reason": "A glucose value was obtained a few minutes ago."
+            },
+            {
+              "phrase": "Start regular insulin by continuous IV infusion at 0.1 units/kg/h",
+              "reason": "Essential, but given after fluids are running and the potassium has been checked."
+            },
+            {
+              "phrase": "Keep the client NPO",
+              "reason": "Protects a drowsy, vomiting client from aspiration, but does not correct the shock."
+            },
+            {
+              "phrase": "Give 0.9% sodium chloride 1000 mL IV over 1 hour",
+              "reason": "P 132 beats/min and BP 86/54 mm Hg suggest hypovolemic shock: rapid isotonic fluid restores the circulation first."
+            },
+            {
+              "phrase": "Start 0.9% sodium chloride 250 mL/h IV after the bolus",
+              "reason": "Continues after the bolus."
+            },
+            {
+              "phrase": "Give dextrose 50% IV if the glucose falls below 4.0 mmol/L",
+              "reason": "Needed only if hypoglycemia occurs."
+            }
           ]
         },
         "leftContent": {
@@ -436,10 +462,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 11 (Endocrine Disorders)",
     "description": "A 22-year-old client with weeks of thirst and frequent urination who arrives vomiting and drowsy in diabetic ketoacidosis, from recognition through fluid resuscitation and insulin therapy to sick-day teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T04:55:11.531Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.",
-      "flaggedAt": "2026-12-25"
+      "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -1544,7 +1570,49 @@ window.NCLEX_CASES = [
               "content": "Client reports {nausea,|correct} {loss of appetite,|correct} {vomiting, fever, and constipation for the past 2 weeks|correct} and {abdominal pain rated 7/10 on the Numerical Rating Scale for 1 week. Client states, “The abdominal pain started after my 7-year-old child accidentally kicked me in the stomach.”|correct} {Client plays soccer with the child once a week.} {Vital signs: T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 98% on room air.|correct} {No significant past medical or surgical history.} {Body mass index (BMI) of 32.} {Drinks alcohol only during social occasions, usually 3 beverages.} {Smokes cigarettes during social occasions.}"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "nausea,",
+              "reason": "A common symptom of appendicitis and other acute abdominal conditions."
+            },
+            {
+              "phrase": "loss of appetite,",
+              "reason": "Often comes with acute abdominal inflammation, and adds to the risk of dehydration."
+            },
+            {
+              "phrase": "vomiting, fever, and constipation for the past 2 weeks",
+              "reason": "Two weeks of symptoms suggest an acute abdominal process and a risk of dehydration."
+            },
+            {
+              "phrase": "abdominal pain rated 7/10 on the Numerical Rating Scale for 1 week. Client states, “The abdominal pain started after my 7-year-old child accidentally kicked me in the stomach.”",
+              "reason": "Severe pain lasting a week is out of proportion to one minor kick and needs assessment."
+            },
+            {
+              "phrase": "Client plays soccer with the child once a week.",
+              "reason": "Background information."
+            },
+            {
+              "phrase": "Vital signs: T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 98% on room air.",
+              "reason": "The fever points to infection or inflammation; the rest of the set is read together with it."
+            },
+            {
+              "phrase": "No significant past medical or surgical history.",
+              "reason": "Baseline information, not an acute finding."
+            },
+            {
+              "phrase": "Body mass index (BMI) of 32.",
+              "reason": "A long-term health risk, not an acute finding."
+            },
+            {
+              "phrase": "Drinks alcohol only during social occasions, usually 3 beverages.",
+              "reason": "Lifestyle information, not an acute finding."
+            },
+            {
+              "phrase": "Smokes cigarettes during social occasions.",
+              "reason": "Lifestyle information, not an acute finding."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -1914,10 +1982,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study 1: a 41-year-old male client with a ruptured appendix, from recognize cues through evaluate outcomes.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -11161,7 +11229,45 @@ window.NCLEX_CASES = [
               "content": "0305: Client is {tearful and repeatedly asking about his dog.} {Oriented to person only; unsure of the time or place.|correct} Reports headache and nausea. {Voice is hoarse and he has a frequent cough|correct}{producing black-tinged sputum.|correct} {Nasal hairs and eyebrows singed; soot around the nose and mouth.|correct} Face reddened and dry without blisters. {Expiratory wheezes heard bilaterally.|correct} Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; {rates chest pain 9/10.} {Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched.} {Wearing a wedding ring on the right hand and a metal watch on the right wrist.} Right radial pulse 2+; capillary refill 3 seconds."
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "tearful and repeatedly asking about his dog.",
+              "reason": "An expected emotional response; support is given once the client is stable."
+            },
+            {
+              "phrase": "Oriented to person only; unsure of the time or place.",
+              "reason": "New confusion after smoke exposure suggests cerebral hypoxia from carbon monoxide or poor gas exchange."
+            },
+            {
+              "phrase": "Voice is hoarse and he has a frequent cough",
+              "reason": "Heat and smoke injure the larynx, and swelling can progress to airway obstruction within hours."
+            },
+            {
+              "phrase": "producing black-tinged sputum.",
+              "reason": "Soot in the sputum shows that smoke was inhaled below the vocal cords."
+            },
+            {
+              "phrase": "Nasal hairs and eyebrows singed; soot around the nose and mouth.",
+              "reason": "Classic external signs of smoke and heat inhalation."
+            },
+            {
+              "phrase": "Expiratory wheezes heard bilaterally.",
+              "reason": "Bronchospasm and lower-airway irritation from inhaled smoke."
+            },
+            {
+              "phrase": "rates chest pain 9/10.",
+              "reason": "Comes from the painful partial-thickness burn of the chest; it needs treatment but is not an airway sign."
+            },
+            {
+              "phrase": "Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched.",
+              "reason": "A circulation concern (compartment syndrome), not an airway concern."
+            },
+            {
+              "phrase": "Wearing a wedding ring on the right hand and a metal watch on the right wrist.",
+              "reason": "Must come off before swelling starts, but does not signal airway risk."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -11871,10 +11977,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 5 (Integumentary Disorders and Burns)",
     "description": "A 46-year-old male client with flame burns and suspected inhalation injury, from the emergency department through fluid resuscitation and early burn-centre recovery.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -12595,7 +12701,49 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Finding</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Temperature</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{37.0° C}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Skin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{All lesions crusted; no new lesions outside the left forehead, scalp, and nose}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{3/10 with scheduled acetaminophen}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Left eye</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Less redness; visual acuity unchanged from ophthalmology baseline}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Serum creatinine</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{163 µmol/L; admission 78 µmol/L|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Intake / output (24 h)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Intake 1,600 mL / urine output 380 mL|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Capillary glucose (before lunch)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{7.4 mmol/L}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Client statement</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{“Once the scabs are gone, any burning that's left doesn't mean anything, so I won't bother anyone about it.”|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Client statement</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{“After I recover, I should ask my doctor about the two-dose shingles vaccine.”}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Client statement</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{“I'll keep washing my hands and I won't rub my eye.”}</td></tr></tbody></table>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "37.0° C",
+              "reason": "Afebrile: expected progress."
+            },
+            {
+              "phrase": "All lesions crusted; no new lesions outside the left forehead, scalp, and nose",
+              "reason": "The rash has not spread, and crusted lesions are no longer infectious."
+            },
+            {
+              "phrase": "3/10 with scheduled acetaminophen",
+              "reason": "Pain is controlled."
+            },
+            {
+              "phrase": "Less redness; visual acuity unchanged from ophthalmology baseline",
+              "reason": "The eye is stable."
+            },
+            {
+              "phrase": "163 µmol/L; admission 78 µmol/L",
+              "reason": "More than doubled since admission: suggests acute kidney injury related to acyclovir."
+            },
+            {
+              "phrase": "Intake 1,600 mL / urine output 380 mL",
+              "reason": "Oliguria despite adequate intake supports kidney injury."
+            },
+            {
+              "phrase": "7.4 mmol/L",
+              "reason": "Acceptable for a client with diabetes who is taking prednisone."
+            },
+            {
+              "phrase": "“Once the scabs are gone, any burning that's left doesn't mean anything, so I won't bother anyone about it.”",
+              "reason": "Pain that persists after the rash heals may be postherpetic neuralgia and should be reported."
+            },
+            {
+              "phrase": "“After I recover, I should ask my doctor about the two-dose shingles vaccine.”",
+              "reason": "Accurate: the vaccine is recommended after recovery."
+            },
+            {
+              "phrase": "“I'll keep washing my hands and I won't rub my eye.”",
+              "reason": "Accurate: hand hygiene and not touching the eye help prevent spread."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -12637,10 +12785,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 5 (Integumentary Disorders and Burns)",
     "description": "A 72-year-old immunosuppressed female client with herpes zoster involving the left forehead, scalp, and eye, from the primary care clinic through hospitalization and discharge planning.",
     "availability": "all",
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.",
-      "flaggedAt": "2026-12-25"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -12703,7 +12851,65 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Finding</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Temperature</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{35.6° C|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Heart rate</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{116/min|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blood pressure</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{96/58 mm Hg lying; 80/50 mm Hg standing, with dizziness|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Respiratory rate / SpO2</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{18/min / 97% room air}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine output</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{100 mL of dark amber urine in the past 8 hours|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Skin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Bright erythema with scaling and peeling over approximately 90% of the body, including palms and soles|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Nails</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Pitting and ridging of several fingernails}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{3.1 mmol/L (3.5&ndash;5.0)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Magnesium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{0.62 mmol/L (0.70&ndash;1.00)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{132 µmol/L; 84 µmol/L three months ago|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{26 g/L (35&ndash;50 g/L)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ESR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{48 mm/h (0&ndash;20)}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{124 g/L (135&ndash;175)}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ALT</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{34 U/L (7&ndash;56)}</td></tr></tbody></table>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "35.6° C",
+              "reason": "Inflamed skin over most of the body loses heat: impaired thermoregulation."
+            },
+            {
+              "phrase": "116/min",
+              "reason": "Tachycardia from fluid lost through the damaged skin."
+            },
+            {
+              "phrase": "96/58 mm Hg lying; 80/50 mm Hg standing, with dizziness",
+              "reason": "Low blood pressure with an orthostatic drop: hemodynamic instability from fluid loss."
+            },
+            {
+              "phrase": "18/min / 97% room air",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "100 mL of dark amber urine in the past 8 hours",
+              "reason": "Oliguria from hypovolemia: about 0.14 mL/kg/h."
+            },
+            {
+              "phrase": "Bright erythema with scaling and peeling over approximately 90% of the body, including palms and soles",
+              "reason": "Meets the definition of erythroderma, a life-threatening condition."
+            },
+            {
+              "phrase": "Pitting and ridging of several fingernails",
+              "reason": "A long-standing finding of nail psoriasis."
+            },
+            {
+              "phrase": "3.1 mmol/L (3.5–5.0)",
+              "reason": "Low potassium raises the risk of dysrhythmias."
+            },
+            {
+              "phrase": "0.62 mmol/L (0.70–1.00)",
+              "reason": "Low magnesium raises the risk of dysrhythmias."
+            },
+            {
+              "phrase": "132 µmol/L; 84 µmol/L three months ago",
+              "reason": "The rise suggests acute kidney injury from hypovolemia."
+            },
+            {
+              "phrase": "26 g/L (35–50 g/L)",
+              "reason": "Protein is lost through the shedding, inflamed skin; low albumin contributes to edema."
+            },
+            {
+              "phrase": "48 mm/h (0–20)",
+              "reason": "Expected with psoriatic inflammation; monitor."
+            },
+            {
+              "phrase": "124 g/L (135–175)",
+              "reason": "Mild anemia, not immediately dangerous."
+            },
+            {
+              "phrase": "34 U/L (7–56)",
+              "reason": "Normal, and a useful baseline before systemic therapy."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -13283,10 +13489,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 5 (Integumentary Disorders and Burns)",
     "description": "A 54-year-old male client with 20 years of plaque psoriasis who progresses to generalized exfoliative dermatitis (erythroderma) after stopping methotrexate, from the emergency department through biologic therapy and discharge planning.",
     "availability": "all",
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.",
-      "flaggedAt": "2026-12-25"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -14077,7 +14283,29 @@ window.NCLEX_CASES = [
               "content": "<p><b>Orders</b></p><p><b>1215:</b></p><ul><li>{insert an indwelling urethral catheter}</li><li>{vancomycin 1 g, IV, every 12 hours|correct}</li><li>{computed tomography (CT) scan of the chest}</li><li>{0.9% sodium chloride (normal saline) 500 mL, IV, once|correct}</li><li>{laboratory tests: blood culture and sensitivity (C &amp; S), complete blood count (CBC), arterial blood gas (ABG)|correct}</li></ul>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "insert an indwelling urethral catheter",
+              "reason": "Reasonable, but not as time-critical as cultures, antibiotics and fluids."
+            },
+            {
+              "phrase": "vancomycin 1 g, IV, every 12 hours",
+              "reason": "Antibiotics are given promptly when sepsis is likely, after the cultures are drawn."
+            },
+            {
+              "phrase": "computed tomography (CT) scan of the chest",
+              "reason": "Reasonable, but it does not come before cultures, antibiotics and fluids."
+            },
+            {
+              "phrase": "0.9% sodium chloride (normal saline) 500 mL, IV, once",
+              "reason": "Fluid treats the hypotension."
+            },
+            {
+              "phrase": "laboratory tests: blood culture and sensitivity (C & S), complete blood count (CBC), arterial blood gas (ABG)",
+              "reason": "Cultures are drawn before the antibiotic, and the results guide care."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -14176,10 +14404,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 78-year-old female client with pneumonia and a history of atrial fibrillation, presenting with fever, cough, and confusion, progressing toward septic shock, from recognize cues through evaluate outcomes.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -14568,17 +14796,47 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+          "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
           "preamble": "The nurse has reviewed the Progress Notes from 0800.",
           "explanation": "Declining to use the incentive spirometer because of left-sided chest pain, combined with maximal PCA use every hour and continued nausea and vomiting, indicates worsening status: poorly controlled pain that prevents deep breathing raises the risk of atelectasis and pneumonia, and ongoing nausea/vomiting despite heavy analgesic use is not the expected postoperative trajectory by day 3. Ambulating with minimal assistance, clear bilateral breath sounds, an appropriately functioning (tidaling) chest tube drainage system, adequate urine output, and a clean, dry, intact incision without erythema, edema, or drainage are all reassuring, expected findings that do not indicate worsening.",
           "highlightTabs": [
             {
               "id": "ht_case2_s6",
               "title": "Progress Notes",
-              "content": "Client is postoperative day 3 after a splenectomy and is able to ambulate in the corridor 3 or 4 times daily with minimal assistance. Client has clear breath sounds bilaterally. Left-sided chest tube in place attached to a closed-chest drainage system. Tidaling in the water-seal chamber noted on drainage system. {Client declines to use the incentive spirometer, stating it causes left-sided chest pain. Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.|correct} Adequate urine output. Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage."
+              "content": "Client is postoperative day 3 after a splenectomy and is {able to ambulate in the corridor 3 or 4 times daily with minimal assistance}. {Client has clear breath sounds bilaterally.} Left-sided chest tube in place attached to a closed-chest drainage system. {Tidaling in the water-seal chamber noted on drainage system.} {Client declines to use the incentive spirometer, stating it causes left-sided chest pain.|correct} {Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.|correct} {Adequate urine output.} {Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage.}"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "able to ambulate in the corridor 3 or 4 times daily with minimal assistance",
+              "reason": "Expected progress on postoperative day 3."
+            },
+            {
+              "phrase": "Client has clear breath sounds bilaterally.",
+              "reason": "The lungs are clear: reassuring."
+            },
+            {
+              "phrase": "Tidaling in the water-seal chamber noted on drainage system.",
+              "reason": "Tidaling with breathing shows that the chest tube is working."
+            },
+            {
+              "phrase": "Client declines to use the incentive spirometer, stating it causes left-sided chest pain.",
+              "reason": "Pain is preventing deep breathing, which raises the risk of atelectasis and pneumonia."
+            },
+            {
+              "phrase": "Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.",
+              "reason": "Pain is still poorly controlled, and nausea and vomiting are not expected to continue by day 3."
+            },
+            {
+              "phrase": "Adequate urine output.",
+              "reason": "Adequate output is reassuring."
+            },
+            {
+              "phrase": "Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage.",
+              "reason": "No sign of wound infection."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -14615,10 +14873,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 17-year-old male client with a splenic laceration and left-sided hemothorax from blunt trauma, from recognize cues through evaluate outcomes.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: the single correct phrase is now two correct answers (the incentive spirometer; the PCA use with nausea and vomiting), and five wrong choices were added (ambulation, breath sounds, tidaling, urine output, incision). The question is now worth 2 points instead of 1. The wording of the note is unchanged. Credit line: “Adapted from”.\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -16579,7 +16837,49 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Category</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Orders</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Nursing</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Insert urinary catheter}<br>{Suction endotracheal tube as needed}<br>{Titrate oxygen to keep pulse oximetry reading at or above 95%}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Medications</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Start IV of 0.9% sodium chloride at 75 mL/hr|correct}<br>{Piperacillin-tazobactam 4.5 g IVPB every 6 hours}<br>{Midazolam 2&ndash;4 mg IV push every 1 hour as needed for agitation|correct}<br>{Acetaminophen 650 mg per rectum every 8 hours as needed for T &gt; 38.2° C}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Monitoring</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Perform 12-lead ECG}<br>{Call for chest X-ray|correct}<br>{Blood gas in 30 minutes}</td></tr></tbody></table>"
             }
           ],
-          "maxCorrectSelections": 3
+          "maxCorrectSelections": 3,
+          "highlightReasons": [
+            {
+              "phrase": "Insert urinary catheter",
+              "reason": "Can be placed after the other treatments."
+            },
+            {
+              "phrase": "Suction endotracheal tube as needed",
+              "reason": "There is no indication that suctioning is needed now."
+            },
+            {
+              "phrase": "Titrate oxygen to keep pulse oximetry reading at or above 95%",
+              "reason": "The reading is already above 95%, so no adjustment is needed."
+            },
+            {
+              "phrase": "Start IV of 0.9% sodium chloride at 75 mL/hr",
+              "reason": "Venous access is needed right away so that medications can be given."
+            },
+            {
+              "phrase": "Piperacillin-tazobactam 4.5 g IVPB every 6 hours",
+              "reason": "Given next, once there is venous access."
+            },
+            {
+              "phrase": "Midazolam 2–4 mg IV push every 1 hour as needed for agitation",
+              "reason": "Sedation reduces agitation and the risk of self-extubation."
+            },
+            {
+              "phrase": "Acetaminophen 650 mg per rectum every 8 hours as needed for T > 38.2° C",
+              "reason": "Given only as needed for a fever."
+            },
+            {
+              "phrase": "Perform 12-lead ECG",
+              "reason": "Can be done next."
+            },
+            {
+              "phrase": "Call for chest X-ray",
+              "reason": "Confirms the position of the endotracheal tube after intubation."
+            },
+            {
+              "phrase": "Blood gas in 30 minutes",
+              "reason": "Not due yet."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -16683,10 +16983,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County. Acute respiratory failure (medical-surgical): a 78-year-old client in the ICU with pneumonia progresses to intubation and mechanical ventilation.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -20491,7 +20791,29 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with {epigastric pain|correct}, {nausea and vomiting|correct}. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. {VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
-          "maxCorrectSelections": 2
+          "maxCorrectSelections": 2,
+          "highlightReasons": [
+            {
+              "phrase": "epigastric pain",
+              "reason": "New, acute pain that needs assessment now."
+            },
+            {
+              "phrase": "nausea and vomiting",
+              "reason": "New, acute symptoms that need assessment now."
+            },
+            {
+              "phrase": "intermittent chest pain",
+              "reason": "There is no chest pain now. A cardiac cause is still ruled out with an ECG and troponin."
+            },
+            {
+              "phrase": "chronic cough",
+              "reason": "A long-standing symptom, not an acute change."
+            },
+            {
+              "phrase": "VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg",
+              "reason": "Within normal limits."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -20790,10 +21112,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Gastroesophageal reflux disease: a 47-year-old client in the emergency department with epigastric pain and vomiting; focused assessment, treatment, and lifestyle teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -22469,7 +22791,41 @@ window.NCLEX_CASES = [
               "content": "<p>1. {VS, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
             }
           ],
-          "maxCorrectSelections": 3
+          "maxCorrectSelections": 3,
+          "highlightReasons": [
+            {
+              "phrase": "VS, pulse oximetry, and neuro assessment every 4 hours and as needed",
+              "reason": "Routine monitoring, carried out as scheduled."
+            },
+            {
+              "phrase": "Low-sodium diet",
+              "reason": "Carried out as ordered, but not urgent."
+            },
+            {
+              "phrase": "Record weight and abdominal girth daily",
+              "reason": "Routine monitoring, carried out as scheduled."
+            },
+            {
+              "phrase": "Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater",
+              "reason": "Improves oxygenation to the ordered target."
+            },
+            {
+              "phrase": "IV normal saline at 30 mL/hr",
+              "reason": "Not one of the immediate priorities."
+            },
+            {
+              "phrase": "Lactulose 30 mL PO every 4 hours × 3 doses",
+              "reason": "The first dose starts to lower the ammonia level."
+            },
+            {
+              "phrase": "Furosemide 20 mg IV",
+              "reason": "Promotes prompt diuresis of the excess fluid."
+            },
+            {
+              "phrase": "Spironolactone 100 mg PO daily",
+              "reason": "A daily medication, given as scheduled."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -22580,10 +22936,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: Mary DiBartolo, Salisbury University. Liver failure: a 67-year-old client with alcohol use disorder, cirrhosis, ascites, and hepatic encephalopathy; priorities, orders, and response to lactulose and diuretics.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -22890,7 +23246,29 @@ window.NCLEX_CASES = [
               "content": "<p>{Administer 500 mL 0.9% sodium chloride IV bolus|correct}</p><p>{Administer oxygen to keep oxygen saturation above 94%|correct}</p><p>{Obtain blood for hemoglobin and hematocrit}</p><p>{Notify primary care provider promptly with laboratory results}</p><p>{Administer blood component if hemoglobin is below 70 g/L}</p>"
             }
           ],
-          "maxCorrectSelections": 2
+          "maxCorrectSelections": 2,
+          "highlightReasons": [
+            {
+              "phrase": "Administer 500 mL 0.9% sodium chloride IV bolus",
+              "reason": "Treats the hypovolemia."
+            },
+            {
+              "phrase": "Administer oxygen to keep oxygen saturation above 94%",
+              "reason": "Improves oxygen delivery while blood volume is low."
+            },
+            {
+              "phrase": "Obtain blood for hemoglobin and hematocrit",
+              "reason": "Follows after fluid and oxygen are started."
+            },
+            {
+              "phrase": "Notify primary care provider promptly with laboratory results",
+              "reason": "Follows once the results are available."
+            },
+            {
+              "phrase": "Administer blood component if hemoglobin is below 70 g/L",
+              "reason": "Depends on the hemoglobin result."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -22986,10 +23364,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 9 (Reproductive Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Prostate cancer with prostatectomy: a 55-year-old client develops hemorrhagic shock after a robotic-assisted laparoscopic prostatectomy; recognition, actions, and evaluation.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -23483,6 +23861,44 @@ window.NCLEX_CASES = [
               "title": "Nurses' Notes",
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A {26-year-old female} of Latin descent presents to the emergency department with {lightheadedness|correct}, {generalized weakness of the left lower and upper extremities|correct}, and a {sudden headache|correct} after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and {self-administered 500 mg of acetaminophen for pain}, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally {drinks 3&ndash;4 glasses of wine a week}, and {vapes with e-cigarettes daily}.<br>Continuous cardiac monitoring initiated per protocol. {Heart rate 112 beats/min|correct}, {blood pressure 160/100 mm Hg|correct}. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p>"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "26-year-old female",
+              "reason": "Background information."
+            },
+            {
+              "phrase": "lightheadedness",
+              "reason": "Suggests poor cerebral perfusion."
+            },
+            {
+              "phrase": "generalized weakness of the left lower and upper extremities",
+              "reason": "Sudden one-sided weakness is a stroke warning sign."
+            },
+            {
+              "phrase": "sudden headache",
+              "reason": "A sudden headache can be a sign of stroke, including bleeding in the brain."
+            },
+            {
+              "phrase": "self-administered 500 mg of acetaminophen for pain",
+              "reason": "Background information about self-care for the pain."
+            },
+            {
+              "phrase": "drinks 3–4 glasses of wine a week",
+              "reason": "Lifestyle information, not an acute finding."
+            },
+            {
+              "phrase": "vapes with e-cigarettes daily",
+              "reason": "A long-term risk factor, not an acute finding."
+            },
+            {
+              "phrase": "Heart rate 112 beats/min",
+              "reason": "Tachycardia: part of the acute change."
+            },
+            {
+              "phrase": "blood pressure 160/100 mm Hg",
+              "reason": "High blood pressure with sudden neurological changes needs immediate follow-up."
+            }
           ]
         },
         "leftContent": {
@@ -23872,10 +24288,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: DeNiece Bennett, University of Maryland School of Nursing. Stroke: a 26-year-old client on a combined hormonal contraceptive with an acute ischemic stroke; risk factors, alteplase screening and post-thrombolysis care, and teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nHeart rate changed from 99 to 112 beats/min, so it is truly abnormal (it is keyed on screen 1).\nUnexplained labs normalized: Hct 0.40 L/L, platelets 250 × 10⁹/L, PT 11 seconds.\nDischarge apixaban (no atrial fibrillation) replaced by antiplatelet therapy (aspirin).\nScreen 6: the physical-therapist statement is now \"I will not need any more therapy\" (no understanding).\nThe CS19 bow-tie (stand-alone, still hidden) keys oxygen with no SpO₂ charted; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nHeart rate changed from 99 to 112 beats/min, so it is truly abnormal (it is keyed on screen 1).\nUnexplained labs normalized: Hct 0.40 L/L, platelets 250 × 10⁹/L, PT 11 seconds.\nDischarge apixaban (no atrial fibrillation) replaced by antiplatelet therapy (aspirin).\nScreen 6: the physical-therapist statement is now \"I will not need any more therapy\" (no understanding).\nThe CS19 bow-tie (stand-alone, still hidden) keys oxygen with no SpO₂ charted; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -24642,7 +25058,37 @@ window.NCLEX_CASES = [
               "content": "<p>1. {Admit to the hospital}</p><p>2. {Apply cooling blanket and ice packs}</p><p>3. {Acetaminophen 1 g PO &times; 1 dose now}</p><p>4. {Artificial tears (drops) to both eyes}</p><p>5. {Humidified oxygen at 2 L/min via nasal cannula|correct}</p><p>6. {12-lead ECG|correct}</p><p>7. {0.9% sodium chloride 1000 mL IV bolus}</p>"
             }
           ],
-          "maxCorrectSelections": 2
+          "maxCorrectSelections": 2,
+          "highlightReasons": [
+            {
+              "phrase": "Admit to the hospital",
+              "reason": "Follows once urgent care has started."
+            },
+            {
+              "phrase": "Apply cooling blanket and ice packs",
+              "reason": "Started after the ECG."
+            },
+            {
+              "phrase": "Acetaminophen 1 g PO × 1 dose now",
+              "reason": "Given after cooling is started, because it takes longer to work."
+            },
+            {
+              "phrase": "Artificial tears (drops) to both eyes",
+              "reason": "A comfort measure, given after the other interventions."
+            },
+            {
+              "phrase": "Humidified oxygen at 2 L/min via nasal cannula",
+              "reason": "The client is tachypneic and short of breath: breathing comes first."
+            },
+            {
+              "phrase": "12-lead ECG",
+              "reason": "Palpitations need a check for a life-threatening rhythm."
+            },
+            {
+              "phrase": "0.9% sodium chloride 1000 mL IV bolus",
+              "reason": "Started after the ECG."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -24760,10 +25206,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 11 (Endocrine Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (updated April 23, 2023); Author: Suzana Jarquin, Frederick Community College. Thyroid storm: a 32-year-old client with hyperthyroidism, fever, and tachycardia; recognizing thyroid storm, priority orders, and evaluating the response to treatment.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -25402,7 +25848,61 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. {Right thigh swollen and deformed, with the right leg shortened and externally rotated.|correct} {Skin over the right thigh intact.} {Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.} {Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.|correct} {Reports numbness over the outer aspect of the left upper arm.|correct} {Left radial pulse 2+.} {Abrasions on the left forearm and left knee.} {Skin pale, cool, and diaphoretic.|correct} Vital signs: {T 36.6° C}, {P 116 beats/min|correct}, {RR 22 breaths/min}, {BP 100/62 mm Hg|correct}, {SpO₂ 97% on room air}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "Right thigh swollen and deformed, with the right leg shortened and externally rotated.",
+              "reason": "The classic picture of a displaced femoral shaft fracture: the limb must be immobilized."
+            },
+            {
+              "phrase": "Skin over the right thigh intact.",
+              "reason": "A closed fracture: no open wound over the bone."
+            },
+            {
+              "phrase": "Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.",
+              "reason": "Blood flow below the fracture is intact."
+            },
+            {
+              "phrase": "Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.",
+              "reason": "The shoulder joint is dislocated and is reduced as soon as possible."
+            },
+            {
+              "phrase": "Reports numbness over the outer aspect of the left upper arm.",
+              "reason": "Suggests injury to the axillary nerve."
+            },
+            {
+              "phrase": "Left radial pulse 2+.",
+              "reason": "Blood flow to the left arm is intact."
+            },
+            {
+              "phrase": "Abrasions on the left forearm and left knee.",
+              "reason": "Need cleaning, but are not urgent."
+            },
+            {
+              "phrase": "Skin pale, cool, and diaphoretic.",
+              "reason": "An early sign of hypovolemic shock."
+            },
+            {
+              "phrase": "T 36.6° C",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "P 116 beats/min",
+              "reason": "Tachycardia: an early sign of blood loss into the thigh."
+            },
+            {
+              "phrase": "RR 22 breaths/min",
+              "reason": "Slightly fast, which is expected with pain."
+            },
+            {
+              "phrase": "BP 100/62 mm Hg",
+              "reason": "Low for an injured client in pain: suggests blood loss."
+            },
+            {
+              "phrase": "SpO₂ 97% on room air",
+              "reason": "Within normal limits."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -25824,9 +26324,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "22-year-old male client after a motorcycle collision with a closed comminuted femur fracture and an anterior shoulder dislocation (after earlier subluxations); fracture types, dislocation vs subluxation, fat embolism syndrome on Day 3, the five stages of bone healing, and delayed union at 6 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.",
-      "flaggedAt": "2026-10-14"
-    }
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    },
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782400000003",
@@ -26409,7 +26910,45 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: {menopause at age 44|correct}; {takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica|correct}; {takes amlodipine for hypertension}. {Weight 48 kg, height 158 cm (BMI 19.2).|correct} {Smokes 10 cigarettes per day.|correct} {Drinks 1 glass of wine on weekends.} {Avoids milk and cheese because “dairy upsets my stomach.”|correct} {Walks her dog for 30 minutes every day.} {Her mother fractured her hip at age 75.|correct} Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "menopause at age 44",
+              "reason": "Early menopause (before 45) means more years of rapid bone loss without estrogen."
+            },
+            {
+              "phrase": "takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica",
+              "reason": "Long-term glucocorticoids suppress bone formation and increase resorption."
+            },
+            {
+              "phrase": "takes amlodipine for hypertension",
+              "reason": "Not a risk factor for osteoporosis."
+            },
+            {
+              "phrase": "Weight 48 kg, height 158 cm (BMI 19.2).",
+              "reason": "Low body weight puts less load on the bones."
+            },
+            {
+              "phrase": "Smokes 10 cigarettes per day.",
+              "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
+            },
+            {
+              "phrase": "Drinks 1 glass of wine on weekends.",
+              "reason": "Risk rises with 3 or more drinks a day."
+            },
+            {
+              "phrase": "Avoids milk and cheese because “dairy upsets my stomach.”",
+              "reason": "Without other sources of calcium, the body takes calcium from bone."
+            },
+            {
+              "phrase": "Walks her dog for 30 minutes every day.",
+              "reason": "Weight-bearing exercise protects bone."
+            },
+            {
+              "phrase": "Her mother fractured her hip at age 75.",
+              "reason": "A hip fracture in a parent is a strong family risk factor."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -26900,9 +27439,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "72-year-old female client with a T12 vertebral compression fracture after lifting a bag of soil; osteoporosis risk factors (early menopause, long-term prednisone, low weight, smoking, low calcium intake, parental hip fracture), T-scores and pathophysiology, red flags for cord compression, safe mobilization and fall prevention, alendronate and calcium teaching, and evaluation at 3 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).",
-      "flaggedAt": "2026-10-14"
-    }
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    },
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782400000005",
@@ -27468,7 +28008,45 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}, worse by the end of the day. {Morning stiffness in the knee lasting about 15 minutes.|correct} {Grating (crepitus) felt and heard when the right knee bends.|correct} {Hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {Weight 102 kg, BMI 33.|correct} {MCP joints and wrists not swollen or warm.} {Temperature 36.7° C.} {Reports good appetite with no weight loss.} Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. {Takes ramipril 10 mg daily for hypertension.} Lives with his wife in a two-storey house.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "right knee pain that worsens with walking and climbing stairs and eases with rest",
+              "reason": "Damaged joint surfaces hurt under load and ease with rest."
+            },
+            {
+              "phrase": "Morning stiffness in the knee lasting about 15 minutes.",
+              "reason": "Short morning stiffness (usually under 30 minutes) is typical of osteoarthritis."
+            },
+            {
+              "phrase": "Grating (crepitus) felt and heard when the right knee bends.",
+              "reason": "Roughened cartilage and bone surfaces grate against each other."
+            },
+            {
+              "phrase": "Hard, bony enlargements on the end joints (DIP) of both index fingers.",
+              "reason": "Heberden nodes: bony growths on the end finger joints."
+            },
+            {
+              "phrase": "Weight 102 kg, BMI 33.",
+              "reason": "Obesity adds load to weight-bearing joints."
+            },
+            {
+              "phrase": "MCP joints and wrists not swollen or warm.",
+              "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
+            },
+            {
+              "phrase": "Temperature 36.7° C.",
+              "reason": "Normal: argues against a systemic inflammatory arthritis."
+            },
+            {
+              "phrase": "Reports good appetite with no weight loss.",
+              "reason": "Argues against a systemic inflammatory arthritis."
+            },
+            {
+              "phrase": "Takes ramipril 10 mg daily for hypertension.",
+              "reason": "Treats hypertension; not related to osteoarthritis."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -27933,10 +28511,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "68-year-old male client, a retired carpenter with obesity, with osteoarthritis of the right knee and Heberden nodes; cartilage loss, bone remodeling and secondary synovitis, acetaminophen overuse and fall risk, self-management teaching, and nursing care and evaluation after a total knee arthroplasty.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.",
-      "flaggedAt": "2026-10-14"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-10-14T22:42:50.340Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782400000007",
@@ -29602,7 +30180,73 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">{T 37.1° C}, {P 114 beats/min, irregularly irregular|correct}, {RR 18 breaths/min, even and unlabored}, {BP 198/108 mm Hg|correct}, {SpO₂ 96% on room air}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "went to bed feeling fine at 2200 last night",
+              "reason": "Would set the last known well time only if the client had woken up with the deficits."
+            },
+            {
+              "phrase": "woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly",
+              "reason": "Sets the last known well at 0800, which decides whether thrombolysis is still possible."
+            },
+            {
+              "phrase": "Speech is halting, effortful, and non-fluent, though he follows 1-step commands",
+              "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
+            },
+            {
+              "phrase": "Flattening of the right nasolabial fold with an asymmetrical smile",
+              "reason": "Right facial droop: a sudden focal deficit."
+            },
+            {
+              "phrase": "Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)",
+              "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
+            },
+            {
+              "phrase": "Left upper and lower extremities have full strength (5/5)",
+              "reason": "Normal strength on the unaffected side."
+            },
+            {
+              "phrase": "Cough is weak when clearing his throat",
+              "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
+            },
+            {
+              "phrase": "gastroesophageal reflux disease (GERD)",
+              "reason": "Not related to the stroke or to eligibility."
+            },
+            {
+              "phrase": "Laparoscopic cholecystectomy 8 years ago",
+              "reason": "Surgery 8 years ago does not affect eligibility."
+            },
+            {
+              "phrase": "Retired accountant",
+              "reason": "Background information."
+            },
+            {
+              "phrase": "stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs",
+              "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+            },
+            {
+              "phrase": "T 37.1° C",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "P 114 beats/min, irregularly irregular",
+              "reason": "Suggests atrial fibrillation, a common source of clots that travel to the brain."
+            },
+            {
+              "phrase": "RR 18 breaths/min, even and unlabored",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "BP 198/108 mm Hg",
+              "reason": "Must be below 185/110 mm Hg before thrombolysis can start."
+            },
+            {
+              "phrase": "SpO₂ 96% on room air",
+              "reason": "Within an acceptable range."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -30074,10 +30718,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "68-year-old male client with atrial fibrillation who stopped apixaban presents with sudden expressive aphasia and right-sided weakness (left MCA ischemic stroke); thrombolysis eligibility, BP control, care during alteplase, symptomatic intracerebral hemorrhage during the infusion, and rehabilitation safety (dysphagia, hemianopsia, aphasia, transfers).",
     "authorReview": {
-      "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.",
-      "flaggedAt": "2026-12-25"
+      "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000002",
@@ -30106,7 +30750,69 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">{T 36.8° C}, {P 88 beats/min}, {RR 16 breaths/min}, {BP 128/76 mm Hg}, {SpO₂ 98% on room air}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "“knocked out for about a minute”",
+              "reason": "Even a brief loss of consciousness after a head injury needs assessment for a brain injury."
+            },
+            {
+              "phrase": "alert",
+              "reason": "Reassuring, and part of the baseline."
+            },
+            {
+              "phrase": "Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall",
+              "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
+            },
+            {
+              "phrase": "headache rated 6/10 with nausea",
+              "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+            },
+            {
+              "phrase": "vomited once in the ambulance",
+              "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+            },
+            {
+              "phrase": "4-cm boggy swelling with an abrasion over the right temporal area",
+              "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
+            },
+            {
+              "phrase": "No drainage from the nose or ears",
+              "reason": "No sign of a basal skull fracture or CSF leak."
+            },
+            {
+              "phrase": "Pupils equal, 3 mm, briskly reactive",
+              "reason": "Normal pupils: baseline for later checks."
+            },
+            {
+              "phrase": "Moves all extremities with equal strength",
+              "reason": "Normal: baseline for later checks."
+            },
+            {
+              "phrase": "14 (E4 V4 M6)",
+              "reason": "Below 15: the client is confused."
+            },
+            {
+              "phrase": "T 36.8° C",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "P 88 beats/min",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "RR 16 breaths/min",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "BP 128/76 mm Hg",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "SpO₂ 98% on room air",
+              "reason": "Within normal limits."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -30604,10 +31310,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "19-year-old male client who fell from a longboard without a helmet: recognizing a head injury, early and late signs of increased ICP during neurological checks (epidural hematoma with a lucid interval), the nurse's response to deterioration, nursing care to prevent secondary brain injury after craniotomy (positioning, suctioning, fever, sedation and hypertonic saline monitoring), and discharge teaching on medication effects, graded return to activity and TBI prevention.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.",
-      "flaggedAt": "2026-12-25"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:55:11.531Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000003",
@@ -31217,7 +31923,61 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">{T 37.0° C}, {P 92 beats/min}, {RR 18 breaths/min}, {BP 142/86 mm Hg}, {SpO₂ 97% on room air}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "suddenly stopped talking and stared straight ahead",
+              "reason": "A feature of the seizure."
+            },
+            {
+              "phrase": "smacking her lips",
+              "reason": "A feature of the seizure."
+            },
+            {
+              "phrase": "Bit her tongue",
+              "reason": "A feature of the seizure."
+            },
+            {
+              "phrase": "incontinent of urine",
+              "reason": "A feature of the seizure."
+            },
+            {
+              "phrase": "headaches that are worst when she wakes up and when she coughs or bends over",
+              "reason": "Lying flat, coughing and bending all raise the pressure in the head."
+            },
+            {
+              "phrase": "vomited on waking twice this week without feeling nauseated",
+              "reason": "Pressure on the vomiting centre causes vomiting without nausea."
+            },
+            {
+              "phrase": "bilateral papilledema",
+              "reason": "Swollen optic discs are a reliable sign of sustained raised pressure."
+            },
+            {
+              "phrase": "Point-of-care glucose 6.1 mmol/L",
+              "reason": "Normal: rules out hypoglycemia as the cause of the seizure."
+            },
+            {
+              "phrase": "T 37.0° C",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "P 92 beats/min",
+              "reason": "No bradycardia, so this is not Cushing's triad."
+            },
+            {
+              "phrase": "RR 18 breaths/min",
+              "reason": "Regular rate within normal limits."
+            },
+            {
+              "phrase": "BP 142/86 mm Hg",
+              "reason": "Slightly high, but not the wide pulse pressure of Cushing's triad."
+            },
+            {
+              "phrase": "SpO₂ 97% on room air",
+              "reason": "Within normal limits."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -31741,10 +32501,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "57-year-old female client with a first seizure in adulthood from a glioblastoma: recognizing signs of increased ICP, focal deficits and seizure features, documenting the seizure type, vasogenic edema and dexamethasone adverse effects, a care plan that keeps her safe and prevents rises in ICP, status epilepticus after craniotomy, and corticosteroid effects at discharge.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.",
-      "flaggedAt": "2026-12-25"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000005",
@@ -31773,7 +32533,57 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">{T 36.4° C}, {P 48 beats/min|correct}, {RR 26 breaths/min, shallow|correct}, {BP 82/48 mm Hg|correct}, {SpO₂ 93% on room air|correct}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "Friends pulled him out of the water, keeping his head in line with his body",
+              "reason": "Correct: keeping the head in line protects the spinal cord."
+            },
+            {
+              "phrase": "Alert and oriented × 4",
+              "reason": "Reassuring."
+            },
+            {
+              "phrase": "Breathing is diaphragmatic: the abdomen rises while the chest barely moves",
+              "reason": "The chest muscles are paralyzed and the diaphragm is doing all the work."
+            },
+            {
+              "phrase": "speaks in short sentences",
+              "reason": "A sign that breathing is limited."
+            },
+            {
+              "phrase": "weak cough",
+              "reason": "Without strong abdominal and chest muscles, secretions cannot be cleared."
+            },
+            {
+              "phrase": "Skin warm, dry and pink below the injury",
+              "reason": "Fits neurogenic shock, but is not a separate problem to act on."
+            },
+            {
+              "phrase": "3-cm abrasion on the forehead",
+              "reason": "Needs no immediate action."
+            },
+            {
+              "phrase": "T 36.4° C",
+              "reason": "Needs no immediate action."
+            },
+            {
+              "phrase": "P 48 beats/min",
+              "reason": "Bradycardia with hypotension after a cervical injury suggests neurogenic shock."
+            },
+            {
+              "phrase": "RR 26 breaths/min, shallow",
+              "reason": "Fast, shallow breathing can lead to respiratory failure."
+            },
+            {
+              "phrase": "BP 82/48 mm Hg",
+              "reason": "Low pressure reduces blood flow to the injured spinal cord."
+            },
+            {
+              "phrase": "SpO₂ 93% on room air",
+              "reason": "Oxygenation is falling because ventilation is weak."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -32274,10 +33084,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "22-year-old male client with a complete C6 spinal cord injury after diving into shallow water: recognizing breathing problems and neurogenic shock, spinal vs neurogenic vs hypovolemic shock, respiratory priority, nursing care after fusion (logrolling, suctioning, skin, bladder, vasopressor and anticoagulant monitoring), autonomic dysreflexia in rehabilitation, and teaching on prevention and lifelong self-care.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.",
-      "flaggedAt": "2026-11-02"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-11-02T16:03:45.623Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000006",
@@ -32893,7 +33703,69 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">{T 36.8° C}, {P 92 beats/min, irregular|correct}, {RR 16 breaths/min}, {BP 172/96 mm Hg|correct}, {SpO₂ 97% on room air}.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "her right hand suddenly went numb and weak and she dropped her toothbrush",
+              "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
+            },
+            {
+              "phrase": "her words came out jumbled for about 15 minutes",
+              "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
+            },
+            {
+              "phrase": "Alert and oriented × 4",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "speech clear",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "smile symmetrical",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "hand grips equal and strong",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "stopped taking her amlodipine 2 months ago because of ankle swelling",
+              "reason": "Untreated hypertension, and a teaching need about reporting side effects."
+            },
+            {
+              "phrase": "Smokes 1 pack of cigarettes per day",
+              "reason": "A modifiable stroke risk factor."
+            },
+            {
+              "phrase": "capillary glucose 7.8 mmol/L",
+              "reason": "Rules out hypoglycemia as the cause of the episode."
+            },
+            {
+              "phrase": "Brought her grandson to the clinic for his immunizations",
+              "reason": "Background information."
+            },
+            {
+              "phrase": "T 36.8° C",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "P 92 beats/min, irregular",
+              "reason": "May be atrial fibrillation, a common source of clots that travel to the brain."
+            },
+            {
+              "phrase": "RR 16 breaths/min",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "BP 172/96 mm Hg",
+              "reason": "Uncontrolled hypertension is the most important modifiable stroke risk factor."
+            },
+            {
+              "phrase": "SpO₂ 97% on room air",
+              "reason": "Within normal limits."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -33343,9 +34215,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "64-year-old female client at a community health clinic who reports a resolved episode of right-hand weakness and jumbled speech: recognizing a TIA, modifiable and non-modifiable stroke risk factors, same-day emergency referral, FAST teaching, anticoagulant and antihypertensive teaching, and evaluation of secondary prevention.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.",
-      "flaggedAt": "2026-11-02"
-    }
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    },
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000008",
@@ -33863,7 +34736,41 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}. Has been {studying for final exams, sleeping about 4 hours a night for the past week|correct}. {Drank 5 beers at a friend's party last night|correct}. {Skipped breakfast and lunch today|correct}. {Had a coffee before going to the library}. The library has {ordinary overhead lighting}. {Exercises at the campus gym 3 times a week}. Before today, her last seizure was 14 months ago. Now alert and oriented; {sore tongue with a small bite on the right side}; muscles ache.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "ran out of levetiracetam 3 days ago and has not had time to refill it",
+              "reason": "Missed medication is the most common cause of a breakthrough seizure."
+            },
+            {
+              "phrase": "studying for final exams, sleeping about 4 hours a night for the past week",
+              "reason": "Lack of sleep is one of the strongest seizure triggers."
+            },
+            {
+              "phrase": "Drank 5 beers at a friend's party last night",
+              "reason": "Alcohol, and the withdrawal period the next day, lower the seizure threshold."
+            },
+            {
+              "phrase": "Skipped breakfast and lunch today",
+              "reason": "Low blood glucose and missed routines can trigger seizures."
+            },
+            {
+              "phrase": "Had a coffee before going to the library",
+              "reason": "A usual amount of coffee is not a likely trigger."
+            },
+            {
+              "phrase": "ordinary overhead lighting",
+              "reason": "Only flashing or flickering light affects people with photosensitive epilepsy."
+            },
+            {
+              "phrase": "Exercises at the campus gym 3 times a week",
+              "reason": "Regular exercise is not a trigger."
+            },
+            {
+              "phrase": "sore tongue with a small bite on the right side",
+              "reason": "A result of the seizure, not a cause."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -34295,10 +35202,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "20-year-old university student with epilepsy admitted after a breakthrough tonic-clonic seizure: seizure triggers (missed medication, sleep loss, alcohol, missed meals), describing and classifying seizures from witness accounts, seizure precautions, care during and after a seizure (bow-tie), documentation, and self-management teaching.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.",
-      "flaggedAt": "2026-12-25T22:00:00.000Z"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:03:18.411Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782410000010",
@@ -34765,7 +35672,45 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has {started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”|correct}, and has {fallen twice at home|correct}. She has {urgency and has wet herself several times; now wears pads|correct}. She has become {slower to answer and less interested in her usual activities, and forgets appointments|correct}. Client is alert and oriented × 3. {Wears hearing aids in both ears}. {Had cataract surgery 3 years ago}. {No tremor at rest}. {Reports no headache}. Timed Up and Go test: {28 seconds|correct} (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”",
+              "reason": "A wide-based, “magnetic” gait is part of the normal pressure hydrocephalus triad."
+            },
+            {
+              "phrase": "fallen twice at home",
+              "reason": "Falls show that the gait problem is a safety risk."
+            },
+            {
+              "phrase": "urgency and has wet herself several times; now wears pads",
+              "reason": "New urinary incontinence is part of the triad."
+            },
+            {
+              "phrase": "slower to answer and less interested in her usual activities, and forgets appointments",
+              "reason": "Slowed thinking and forgetfulness are part of the triad."
+            },
+            {
+              "phrase": "Wears hearing aids in both ears",
+              "reason": "Part of the history; the nurse checks that they are working."
+            },
+            {
+              "phrase": "Had cataract surgery 3 years ago",
+              "reason": "Part of the history."
+            },
+            {
+              "phrase": "No tremor at rest",
+              "reason": "Makes Parkinson disease less likely."
+            },
+            {
+              "phrase": "Reports no headache",
+              "reason": "Makes a raised-pressure problem less likely."
+            },
+            {
+              "phrase": "28 seconds",
+              "reason": "A slow Timed Up and Go means a high risk of falls."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -35182,10 +36127,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "74-year-old female client with normal pressure hydrocephalus: recognizing the gait, continence and thinking changes, telling them apart from Alzheimer and Parkinson disease, the types of hydrocephalus, falls and continence priorities, care after a ventriculoperitoneal shunt, recognizing shunt malfunction at home after an MRI, and teaching about a programmable valve.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (falls, continence, shunt care and teaching); covers the hydrocephalus learning outcome.\n- Clinician review: shunt positioning orders, the MRI and programmable-valve scenario, Timed Up and Go cut-off (12 seconds).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Drowsiness, headache and vomiting resolved overnight.” → “Drowsiness, headache and vomiting are resolving.”.",
-      "flaggedAt": "2026-12-25"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (falls, continence, shunt care and teaching); covers the hydrocephalus learning outcome.\n- Clinician review: shunt positioning orders, the MRI and programmable-valve scenario, Timed Up and Go cut-off (12 seconds).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Drowsiness, headache and vomiting resolved overnight.” → “Drowsiness, headache and vomiting are resolving.”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1782370000005",
@@ -36767,7 +37712,53 @@ window.NCLEX_CASES = [
               "content": "<p><b>Neurological:</b> {The client is alert and oriented × 4.}</p><p><b>Musculoskeletal:</b> {The right knee is swollen, warm and tense.|correct} {The client holds the right knee flexed at about 30° and cannot extend it fully.|correct} {The right knee circumference is 42 cm; the left knee circumference is 37 cm.|correct}</p><p><b>Neurovascular, right foot:</b> {Pedal pulses are 2+.} {Capillary refill is less than 2 seconds.} {Sensation is intact.}</p><p><b>Pain:</b> {The client rates the right knee pain at 8/10.|correct}</p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "This is the third bleed into the right knee this year.",
+              "reason": "Repeated bleeds make this a target joint, which can lead to hemophilic arthropathy."
+            },
+            {
+              "phrase": "The client has missed the last two prophylactic factor VIII infusions during university examinations.",
+              "reason": "Without the infusions there was almost no factor VIII to prevent bleeding."
+            },
+            {
+              "phrase": "The client took ibuprofen 400 mg PO twice at home today for the pain.",
+              "reason": "Ibuprofen inhibits platelet function and adds to the bleeding."
+            },
+            {
+              "phrase": "The client is alert and oriented × 4.",
+              "reason": "Alert and oriented: reassuring."
+            },
+            {
+              "phrase": "The right knee is swollen, warm and tense.",
+              "reason": "Signs of acute bleeding into the joint (hemarthrosis)."
+            },
+            {
+              "phrase": "The client holds the right knee flexed at about 30° and cannot extend it fully.",
+              "reason": "The client holds the knee bent because blood fills the joint space."
+            },
+            {
+              "phrase": "The right knee circumference is 42 cm; the left knee circumference is 37 cm.",
+              "reason": "The 5 cm difference shows how much the joint is swollen."
+            },
+            {
+              "phrase": "Pedal pulses are 2+.",
+              "reason": "Blood flow below the knee is intact."
+            },
+            {
+              "phrase": "Capillary refill is less than 2 seconds.",
+              "reason": "Blood flow below the knee is intact."
+            },
+            {
+              "phrase": "Sensation is intact.",
+              "reason": "Nerve function below the knee is intact."
+            },
+            {
+              "phrase": "The client rates the right knee pain at 8/10.",
+              "reason": "Severe pain comes from the pressure of blood in the joint."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -37232,10 +38223,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 1 (Blood Disorders)",
     "description": "22-year-old male with severe hemophilia A and an acute knee hemarthrosis after missed prophylaxis, then a minor head injury: coagulation tests (PT/INR, aPTT, mixing study, factor assays), hemophilia A versus B, factor replacement.",
     "authorReview": {
-      "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Hemophilia, Jul 2025). Please review: fibrinogen (2.0–4.0 g/L) and factor VIII/IX activity (50%–150%) reference ranges (not in the MCC list); factor VIII doses (50 units/kg, then 25 units/kg every 12 hours); ice for hemarthrosis (standard nursing teaching; some guidelines are less firm).",
-      "flaggedAt": "2026-11-24"
+      "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Hemophilia, Jul 2025). Please review: fibrinogen (2.0–4.0 g/L) and factor VIII/IX activity (50%–150%) reference ranges (not in the MCC list); factor VIII doses (50 units/kg, then 25 units/kg every 12 hours); ice for hemarthrosis (standard nursing teaching; some guidelines are less firm).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-11-25T02:01:14.202Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1786010000003",
@@ -38209,7 +39200,49 @@ window.NCLEX_CASES = [
               "content": "<p><b>Client report:</b> {The client states, “I have far more energy,” and climbs stairs at work without stopping.|correct} {The client no longer craves ice.|correct} {The legs are no longer restless at night.|correct} {Menstrual periods are still heavy, with clots; the gynecology visit is next week.}</p><p><b>Assessment:</b> {The corners of the mouth have healed.|correct} {The fingernails are still thin and spoon-shaped.} {The heart rate is 82 beats/min.|correct}</p><p><b>Laboratory results:</b> {Hemoglobin is 121 g/L|correct} and {ferritin is 142 µg/L.|correct} {MCV is 79 fL.}</p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "The client states, “I have far more energy,” and climbs stairs at work without stopping.",
+              "reason": "Shows better oxygen delivery."
+            },
+            {
+              "phrase": "The client no longer craves ice.",
+              "reason": "Pica resolves as iron is replaced."
+            },
+            {
+              "phrase": "The legs are no longer restless at night.",
+              "reason": "Restless legs resolve as iron is replaced."
+            },
+            {
+              "phrase": "Menstrual periods are still heavy, with clots; the gynecology visit is next week.",
+              "reason": "This is the cause of the anemia, which iron does not treat."
+            },
+            {
+              "phrase": "The corners of the mouth have healed.",
+              "reason": "Angular cheilitis resolves as iron is replaced."
+            },
+            {
+              "phrase": "The fingernails are still thin and spoon-shaped.",
+              "reason": "Nails take months to grow out, so this does not show an effect yet."
+            },
+            {
+              "phrase": "The heart rate is 82 beats/min.",
+              "reason": "Down from 108 beats/min: better oxygen delivery."
+            },
+            {
+              "phrase": "Hemoglobin is 121 g/L",
+              "reason": "Up from 86 g/L."
+            },
+            {
+              "phrase": "ferritin is 142 µg/L.",
+              "reason": "Up from 4 µg/L: the iron stores are refilled."
+            },
+            {
+              "phrase": "MCV is 79 fL.",
+              "reason": "Still slightly low: cells made before treatment are still circulating."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -38251,10 +39284,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 1 (Blood Disorders)",
     "description": "34-year-old female with fatigue, pica and koilonychia from heavy menstrual bleeding (fibroids) and a vegan diet: iron deficiency anemia, iron studies compared with thalassemia trait and anemia of chronic disease, oral iron teaching and IV iron sucrose.",
     "authorReview": {
-      "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).\n\nNote times: the blood draw is now its own Day 1 1015 entry (it was inside the 0930 note).",
-      "flaggedAt": "2026-12-25T22:00:00.000Z"
+      "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).\n\nNote times: the blood draw is now its own Day 1 1015 entry (it was inside the 0930 note).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:03:18.411Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1786010000005",
@@ -39383,7 +40416,57 @@ window.NCLEX_CASES = [
               "content": "<p><b>Skin:</b> {The skin is pale with a slight yellow tinge.|correct}</p><p><b>Mouth:</b> {The tongue is red, smooth and burning.|correct}</p><p><b>Neurological:</b> {Vibration sense is absent at both great toes, and the client cannot tell whether the toes are moved up or down.|correct} {The Romberg test is positive.|correct} {Pain and temperature sensation in the feet are intact.}</p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "The client has fallen twice in the past month, both times at night.",
+              "reason": "Loss of position sense makes falls more likely in the dark."
+            },
+            {
+              "phrase": "The client reports feeling tired for several months.",
+              "reason": "Anemia reduces oxygen delivery."
+            },
+            {
+              "phrase": "The client reports numbness and tingling in both feet for 4 months, “like wearing thick socks.”",
+              "reason": "Damage to the peripheral nerves and spinal cord, in a stocking distribution."
+            },
+            {
+              "phrase": "The client feels unsteady when walking in the dark.",
+              "reason": "In the dark, vision cannot make up for lost position sense."
+            },
+            {
+              "phrase": "that the client has become forgetful and irritable.",
+              "reason": "B12 deficiency can cause changes in memory and mood."
+            },
+            {
+              "phrase": "The client eats meat, eggs and dairy products daily.",
+              "reason": "Supplies B12, so the cause is poor absorption, not intake."
+            },
+            {
+              "phrase": "The client denies black or bloody stools.",
+              "reason": "Makes blood loss unlikely."
+            },
+            {
+              "phrase": "The skin is pale with a slight yellow tinge.",
+              "reason": "Pallor from anemia with mild jaundice from destroyed red cell precursors."
+            },
+            {
+              "phrase": "The tongue is red, smooth and burning.",
+              "reason": "Tongue cells divide quickly and need B12 to make DNA."
+            },
+            {
+              "phrase": "Vibration sense is absent at both great toes, and the client cannot tell whether the toes are moved up or down.",
+              "reason": "The dorsal columns of the spinal cord carry vibration and position sense."
+            },
+            {
+              "phrase": "The Romberg test is positive.",
+              "reason": "Shows loss of position sense."
+            },
+            {
+              "phrase": "Pain and temperature sensation in the feet are intact.",
+              "reason": "Pain and temperature sensation are usually spared in B12 deficiency."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -39857,10 +40940,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 1 (Blood Disorders)",
     "description": "61-year-old female with pernicious anemia (plus metformin and omeprazole) presenting with falls, paresthesias and glossitis: megaloblastic anemia, vitamin B12 versus folate deficiency (methylmalonic acid, homocysteine), IM cyanocobalamin and why folate alone is unsafe.",
     "authorReview": {
-      "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 2); checked against Merck Manual Professional (Vitamin B12 Deficiency, Jun 2026; Folate Deficiency, Nov 2026; Megaloblastic Macrocytic Anemias, Mar 2025). Please review: methylmalonic acid (< 0.40 µmol/L) and homocysteine (5–15 µmol/L) reference ranges (not in the MCC list); the cyanocobalamin schedule (daily × 7, weekly × 4, then monthly; Merck gives 1 mg IM 1–4 times a week, then monthly); outpatient gastroscopy at diagnosis of pernicious anemia.",
-      "flaggedAt": "2026-11-24"
+      "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 2); checked against Merck Manual Professional (Vitamin B12 Deficiency, Jun 2026; Folate Deficiency, Nov 2026; Megaloblastic Macrocytic Anemias, Mar 2025). Please review: methylmalonic acid (< 0.40 µmol/L) and homocysteine (5–15 µmol/L) reference ranges (not in the MCC list); the cyanocobalamin schedule (daily × 7, weekly × 4, then monthly; Merck gives 1 mg IM 1–4 times a week, then monthly); outpatient gastroscopy at diagnosis of pernicious anemia.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-11-25T02:01:14.202Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   },
   {
     "id": "case_1786010000008",
@@ -41001,7 +42084,41 @@ window.NCLEX_CASES = [
               "content": "<p><b>Maternal history:</b> The client's blood group is O, Rh-negative. The client's first child was born 3 years ago at home in another country, and the client did not receive Rho(D) immune globulin. The prenatal antibody screen in this pregnancy was positive for anti-D, with a titer of 1:64. The father's blood group is Rh-positive.</p><p><b>Birth:</b> Born at 37 weeks by vaginal delivery.</p>"
             }
           ],
-          "maxCorrectSelections": null
+          "maxCorrectSelections": null,
+          "highlightReasons": [
+            {
+              "phrase": "The skin of the face, chest and abdomen is yellow, and the sclerae are yellow.",
+              "reason": "Jaundice in the first 24 hours is pathologic until proven otherwise."
+            },
+            {
+              "phrase": "The skin and mucous membranes are pale under the jaundice.",
+              "reason": "Pallor reflects anemia from the destruction of red cells."
+            },
+            {
+              "phrase": "The hands and feet are slightly bluish, and the trunk is pink.",
+              "reason": "Acrocyanosis: expected in the first day."
+            },
+            {
+              "phrase": "Small white papules on a red base are present over the chest.",
+              "reason": "Erythema toxicum: a harmless newborn rash."
+            },
+            {
+              "phrase": "A bluish-grey patch is present over the lower back.",
+              "reason": "Congenital dermal melanocytosis: a harmless birthmark."
+            },
+            {
+              "phrase": "The head is slightly elongated from molding.",
+              "reason": "Molding: expected after a vaginal birth."
+            },
+            {
+              "phrase": "The liver edge is palpable 3 cm below the right costal margin, and the spleen tip is palpable.",
+              "reason": "The liver and spleen enlarge as they remove damaged red cells and make new ones."
+            },
+            {
+              "phrase": "The newborn is sleepy, needed waking for the last feed, and took only 10 mL of formula with a weak suck.",
+              "reason": "Can be early signs of bilirubin affecting the brain."
+            }
+          ]
         },
         "leftContent": {
           "tabs": [
@@ -41499,10 +42616,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 1 (Blood Disorders)",
     "description": "Newborn with Rh(D) hemolytic disease (mother sensitized after her first birth without Rho(D) immune globulin): early jaundice, anemia, rising bilirubin, phototherapy, signs of bilirubin encephalopathy, exchange transfusion and prevention.",
     "authorReview": {
-      "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “Late-preterm birth (37 weeks)” → “Early-term birth (37 weeks)”.",
-      "flaggedAt": "2026-12-25"
+      "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “Late-preterm birth (37 weeks)” → “Early-term birth (37 weeks)”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z"
   }
 ];
 
@@ -41843,15 +42960,41 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "The nurse is reviewing the wound clinic assessment note for a client with diabetes mellitus. Click to highlight the <b>3 findings</b> in the clinical note that indicate the dangerous development of <b>wet gangrene</b> requiring urgent surgical consultation.",
           "type": "highlight",
-          "highlightText": "Client presents for scheduled foot check. Right second toe displays dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage. {The adjacent third toe is swollen, tense, and oozing malodorous purulent fluid|correct}. {Crepitus is palpated along the dorsal forefoot with audible subcutaneous bubbling|correct}. Temperature is 36.6° C, heart rate 74 beats/min. {Surrounding metatarsal skin is hot, violaceous, and rapidly extending red streaks are observed ascending the ankle|correct}. Capillary refill in left foot is 2 seconds.",
+          "highlightText": "Client presents for scheduled foot check. {Right second toe displays dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is swollen, tense, and oozing malodorous purulent fluid|correct}. {Crepitus is palpated along the dorsal forefoot with audible subcutaneous bubbling|correct}. {Temperature is 36.6° C, heart rate 74 beats/min}. {Surrounding metatarsal skin is hot, violaceous, and rapidly extending red streaks are observed ascending the ankle|correct}. {Capillary refill in left foot is 2 seconds}.",
           "maxCorrectSelections": 3,
           "preamble": "The wound care nurse is assessing a chronic diabetic ischemic foot ulcer for signs of acute infectious gangrene.",
-          "explanation": "Dry gangrene is characterized by slow coagulative necrosis where tissue becomes dry, shriveled, dark brown/black with a clear line of demarcation from healthy tissue, usually without bacterial superinfection. In contrast, wet gangrene (liquefactive necrosis superinfected with pathogenic, gas-forming bacteria such as Clostridium or mixed anaerobes) features rapid spread, edema, foul-smelling purulence, hot spreading erythema/lymphangitis, and subcutaneous crepitus (gas in tissues). Wet gangrene is an immediate surgical emergency due to high risk of sepsis and limb loss.",
+          "explanation": "Dry gangrene is characterized by slow coagulative necrosis where tissue becomes dry, shriveled, dark brown/black with a clear line of demarcation from healthy tissue, usually without bacterial superinfection. In contrast, wet gangrene (liquefactive necrosis superinfected with pathogenic, gas-forming bacteria such as Clostridium or mixed anaerobes) features rapid spread, edema, foul-smelling purulence, hot spreading erythema/lymphangitis, and subcutaneous crepitus (gas in tissues). Wet gangrene is an immediate surgical emergency due to high risk of sepsis and limb loss.<br><br><b>Not signs of wet gangrene:</b> the dry, shriveled right second toe with a clear line of demarcation and no drainage is dry gangrene. The normal temperature and heart rate do not point to wet gangrene; they also do not rule it out, because a client with diabetes may have a severe foot infection without a fever. Capillary refill of 2 seconds in the left foot is normal.",
           "highlightTabs": [
             {
               "id": "ht_standalone_1783010000006_1",
               "title": "Nurses' Notes",
-              "content": "Client presents for scheduled foot check. Right second toe displays dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage. {The adjacent third toe is swollen, tense, and oozing malodorous purulent fluid|correct}. {Crepitus is palpated along the dorsal forefoot with audible subcutaneous bubbling|correct}. Temperature is 36.6° C, heart rate 74 beats/min. {Surrounding metatarsal skin is hot, violaceous, and rapidly extending red streaks are observed ascending the ankle|correct}. Capillary refill in left foot is 2 seconds."
+              "content": "Client presents for scheduled foot check. {Right second toe displays dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is swollen, tense, and oozing malodorous purulent fluid|correct}. {Crepitus is palpated along the dorsal forefoot with audible subcutaneous bubbling|correct}. {Temperature is 36.6° C, heart rate 74 beats/min}. {Surrounding metatarsal skin is hot, violaceous, and rapidly extending red streaks are observed ascending the ankle|correct}. {Capillary refill in left foot is 2 seconds}."
+            }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "Right second toe displays dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage",
+              "reason": "Dry gangrene: dry, shriveled tissue with a clear border and no drainage."
+            },
+            {
+              "phrase": "The adjacent third toe is swollen, tense, and oozing malodorous purulent fluid",
+              "reason": "Swelling with foul-smelling pus shows infected, dying tissue."
+            },
+            {
+              "phrase": "Crepitus is palpated along the dorsal forefoot with audible subcutaneous bubbling",
+              "reason": "Crepitus means that bacteria are producing gas in the tissues."
+            },
+            {
+              "phrase": "Temperature is 36.6° C, heart rate 74 beats/min",
+              "reason": "Normal, although a client with diabetes may have a severe foot infection without a fever."
+            },
+            {
+              "phrase": "Surrounding metatarsal skin is hot, violaceous, and rapidly extending red streaks are observed ascending the ankle",
+              "reason": "Hot, discoloured skin with spreading red streaks shows that the infection is moving up the limb."
+            },
+            {
+              "phrase": "Capillary refill in left foot is 2 seconds",
+              "reason": "Normal capillary refill."
             }
           ]
         },
@@ -41867,7 +43010,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "updatedAt": "2026-10-01T23:05:05.131Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "authorReview": {
+      "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThree wrong choices were added (the dry toe, the temperature and heart rate, the capillary refill); every choice was correct before. The rationale now explains them. The wording of the note is unchanged.\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    }
   },
   {
     "id": "standalone_1783010000007",
@@ -42475,6 +43622,36 @@ window.NCLEX_STANDALONE = [
               "title": "Nurses' Notes",
               "content": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.} {Urine human chorionic gonadotropin pregnancy test is negative.}"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "dense acetowhite epithelium with coarse punctation and mosaic capillary patterns",
+              "reason": "Colposcopic signs of high-grade dysplasia."
+            },
+            {
+              "phrase": "marked cellular pleomorphism with prominent loss of architectural polarity",
+              "reason": "The cells vary in size and shape and have lost their normal order."
+            },
+            {
+              "phrase": "hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio",
+              "reason": "Large, dark nuclei are a hallmark of dysplasia."
+            },
+            {
+              "phrase": "frequent atypical mitotic figures extending above the basal cell layer",
+              "reason": "Abnormal cell division above the basal layer shows uncontrolled growth."
+            },
+            {
+              "phrase": "The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.",
+              "reason": "The absence of symptoms says nothing about the cells."
+            },
+            {
+              "phrase": "Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "Urine human chorionic gonadotropin pregnancy test is negative.",
+              "reason": "Not related to dysplasia."
+            }
           ]
         },
         "leftContent": {
@@ -42489,7 +43666,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "updatedAt": "2026-10-01T23:05:05.131Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "authorReview": {
+      "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    }
   },
   {
     "id": "standalone_1783020000008",
@@ -43031,6 +44212,36 @@ window.NCLEX_STANDALONE = [
               "title": "Nurses' Notes",
               "content": "A 6-month-old infant is evaluated for developmental regression, head lag, and persistent rash. The mother states the infant was born at home with no newborn metabolic blood spot screening performed. On exam, the nurse notes {a distinctive musty, mousy odor emanating from the infant's urine and skin|correct}. Physical inspection reveals fair skin, blonde hair, and blue eyes significantly lighter than the biological parents, consistent with {impaired melanin synthesis secondary to severe tyrosine deficiency|correct}. Neurologic evaluation reveals {infantile spasms, microcephaly, and profound regression of developmental milestones|correct}. Diagnostic metabolic laboratory testing demonstrates {plasma phenylalanine concentration markedly elevated at 1420 µmol/L due to phenylalanine hydroxylase deficiency|correct}. {Complete blood count reveals hemoglobin 121 g/L and platelet count 280 × 10⁹/L.} {Serum sodium is 139 mmol/L and potassium is 4.3 mmol/L.} {Abdominal ultrasound demonstrates normal hepatic and splenic size.}"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "a distinctive musty, mousy odor emanating from the infant's urine and skin",
+              "reason": "Phenylalanine by-products are excreted in urine and sweat."
+            },
+            {
+              "phrase": "impaired melanin synthesis secondary to severe tyrosine deficiency",
+              "reason": "Tyrosine is needed to make melanin, which explains fair skin and hair."
+            },
+            {
+              "phrase": "infantile spasms, microcephaly, and profound regression of developmental milestones",
+              "reason": "High phenylalanine is toxic to the developing brain."
+            },
+            {
+              "phrase": "plasma phenylalanine concentration markedly elevated at 1420 µmol/L due to phenylalanine hydroxylase deficiency",
+              "reason": "The missing enzyme lets phenylalanine build up (normal is below 120 µmol/L)."
+            },
+            {
+              "phrase": "Complete blood count reveals hemoglobin 121 g/L and platelet count 280 × 10⁹/L.",
+              "reason": "Not specific to PKU."
+            },
+            {
+              "phrase": "Serum sodium is 139 mmol/L and potassium is 4.3 mmol/L.",
+              "reason": "Within normal limits; not specific to PKU."
+            },
+            {
+              "phrase": "Abdominal ultrasound demonstrates normal hepatic and splenic size.",
+              "reason": "Normal; not specific to PKU."
+            }
           ]
         },
         "leftContent": {
@@ -43045,10 +44256,10 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.",
-      "flaggedAt": "2026-12-25"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {
@@ -43544,6 +44755,36 @@ window.NCLEX_STANDALONE = [
               "title": "Nurses' Notes",
               "content": "A 62-year-old client presents for routine annual review. Review of systems reveals {a persistent change in bowel habits over 2 months with ribbon-like stools and alternating constipation|correct}. The client also reports {a non-healing shallow ulcer on the lower lip that has bled repeatedly for 7 weeks|correct}. On physical examination of the left breast, the nurse palpates {a firm, non-tender, immobile 2-cm thickening and lump in the upper outer quadrant|correct}. In addition, the client mentions {a nagging, dry hoarseness and coughing that has persisted for over 3 months without an antecedent viral infection|correct}. {Blood pressure is 126/78 mm Hg, heart rate is 74 beats/min, and oxygen saturation is 98% on room air.} {Urine dipstick is negative for protein and glucose.} {Bilateral visual acuity is 20/20 with corrective lenses.}"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "a persistent change in bowel habits over 2 months with ribbon-like stools and alternating constipation",
+              "reason": "C: change in bowel or bladder habits."
+            },
+            {
+              "phrase": "a non-healing shallow ulcer on the lower lip that has bled repeatedly for 7 weeks",
+              "reason": "A: a sore that does not heal."
+            },
+            {
+              "phrase": "a firm, non-tender, immobile 2-cm thickening and lump in the upper outer quadrant",
+              "reason": "T: thickening or lump in the breast or elsewhere."
+            },
+            {
+              "phrase": "a nagging, dry hoarseness and coughing that has persisted for over 3 months without an antecedent viral infection",
+              "reason": "N: nagging cough or hoarseness."
+            },
+            {
+              "phrase": "Blood pressure is 126/78 mm Hg, heart rate is 74 beats/min, and oxygen saturation is 98% on room air.",
+              "reason": "Normal findings."
+            },
+            {
+              "phrase": "Urine dipstick is negative for protein and glucose.",
+              "reason": "Normal findings."
+            },
+            {
+              "phrase": "Bilateral visual acuity is 20/20 with corrective lenses.",
+              "reason": "Normal findings."
+            }
           ]
         },
         "leftContent": {
@@ -43558,7 +44799,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "updatedAt": "2026-10-01T23:05:05.131Z"
+    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "authorReview": {
+      "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
+    }
   },
   {
     "id": "standalone_1783040000007",
@@ -44167,6 +45412,40 @@ window.NCLEX_STANDALONE = [
               "title": "Nurses' Notes",
               "content": "A 48-year-old fair-skinned client with extensive recreational sun exposure presents for evaluation of an abnormal back lesion. Visual inspection of the left infrascapular region reveals a pigmented lesion with {marked asymmetry between the superior and inferior hemispheres|correct}. Dermatoscopic examination identifies {irregular, notched, and scalloped peripheral borders|correct}. The internal lesion displays {prominent color variegation containing shades of jet black, deep brown, pink, and focal bluish-white depigmentation|correct}. Caliper measurement records {a maximal cross-sectional diameter of 9 millimeters|correct}. {The client notes the lesion was previously uniform and small but grew and changed over the last 4 months|correct}. {The surrounding skin shows numerous non-dysplastic ephelides (freckles).} {Blood pressure is 120/80 mm Hg, and heart rate is 68 beats/min.} {Review of systems is negative for bone pain, cough, or weight loss.}"
             }
+          ],
+          "highlightReasons": [
+            {
+              "phrase": "marked asymmetry between the superior and inferior hemispheres",
+              "reason": "A: asymmetry."
+            },
+            {
+              "phrase": "irregular, notched, and scalloped peripheral borders",
+              "reason": "B: border irregularity."
+            },
+            {
+              "phrase": "prominent color variegation containing shades of jet black, deep brown, pink, and focal bluish-white depigmentation",
+              "reason": "C: colour variegation."
+            },
+            {
+              "phrase": "a maximal cross-sectional diameter of 9 millimeters",
+              "reason": "D: diameter greater than 6 mm."
+            },
+            {
+              "phrase": "The client notes the lesion was previously uniform and small but grew and changed over the last 4 months",
+              "reason": "E: evolving in size, shape or colour."
+            },
+            {
+              "phrase": "The surrounding skin shows numerous non-dysplastic ephelides (freckles).",
+              "reason": "Freckles without dysplasia are harmless."
+            },
+            {
+              "phrase": "Blood pressure is 120/80 mm Hg, and heart rate is 68 beats/min.",
+              "reason": "Within normal limits."
+            },
+            {
+              "phrase": "Review of systems is negative for bone pain, cough, or weight loss.",
+              "reason": "No symptoms of spread; not one of the ABCDE criteria."
+            }
           ]
         },
         "leftContent": {
@@ -44181,10 +45460,10 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-25T20:38:50.065Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.",
-      "flaggedAt": "2026-12-25"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+      "flaggedAt": "2026-12-25T23:00:00.000Z"
     }
   },
   {

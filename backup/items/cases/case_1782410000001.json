@@ -30,7 +30,73 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">{T 37.1° C}, {P 114 beats/min, irregularly irregular|correct}, {RR 18 breaths/min, even and unlabored}, {BP 198/108 mm Hg|correct}, {SpO₂ 96% on room air}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "went to bed feeling fine at 2200 last night",
+            "reason": "Would set the last known well time only if the client had woken up with the deficits."
+          },
+          {
+            "phrase": "woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly",
+            "reason": "Sets the last known well at 0800, which decides whether thrombolysis is still possible."
+          },
+          {
+            "phrase": "Speech is halting, effortful, and non-fluent, though he follows 1-step commands",
+            "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
+          },
+          {
+            "phrase": "Flattening of the right nasolabial fold with an asymmetrical smile",
+            "reason": "Right facial droop: a sudden focal deficit."
+          },
+          {
+            "phrase": "Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)",
+            "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
+          },
+          {
+            "phrase": "Left upper and lower extremities have full strength (5/5)",
+            "reason": "Normal strength on the unaffected side."
+          },
+          {
+            "phrase": "Cough is weak when clearing his throat",
+            "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
+          },
+          {
+            "phrase": "gastroesophageal reflux disease (GERD)",
+            "reason": "Not related to the stroke or to eligibility."
+          },
+          {
+            "phrase": "Laparoscopic cholecystectomy 8 years ago",
+            "reason": "Surgery 8 years ago does not affect eligibility."
+          },
+          {
+            "phrase": "Retired accountant",
+            "reason": "Background information."
+          },
+          {
+            "phrase": "stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs",
+            "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+          },
+          {
+            "phrase": "T 37.1° C",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "P 114 beats/min, irregularly irregular",
+            "reason": "Suggests atrial fibrillation, a common source of clots that travel to the brain."
+          },
+          {
+            "phrase": "RR 18 breaths/min, even and unlabored",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "BP 198/108 mm Hg",
+            "reason": "Must be below 185/110 mm Hg before thrombolysis can start."
+          },
+          {
+            "phrase": "SpO₂ 96% on room air",
+            "reason": "Within an acceptable range."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -502,8 +568,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "68-year-old male client with atrial fibrillation who stopped apixaban presents with sudden expressive aphasia and right-sided weakness (left MCA ischemic stroke); thrombolysis eligibility, BP control, care during alteplase, symptomatic intracerebral hemorrhage during the infusion, and rehabilitation safety (dysphagia, hemianopsia, aphasia, transfers).",
   "authorReview": {
-    "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T04:36:02.397Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

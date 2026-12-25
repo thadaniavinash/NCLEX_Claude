@@ -451,7 +451,49 @@
             "content": "<p><b>Client report:</b> {The client states, “I have far more energy,” and climbs stairs at work without stopping.|correct} {The client no longer craves ice.|correct} {The legs are no longer restless at night.|correct} {Menstrual periods are still heavy, with clots; the gynecology visit is next week.}</p><p><b>Assessment:</b> {The corners of the mouth have healed.|correct} {The fingernails are still thin and spoon-shaped.} {The heart rate is 82 beats/min.|correct}</p><p><b>Laboratory results:</b> {Hemoglobin is 121 g/L|correct} and {ferritin is 142 µg/L.|correct} {MCV is 79 fL.}</p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "The client states, “I have far more energy,” and climbs stairs at work without stopping.",
+            "reason": "Shows better oxygen delivery."
+          },
+          {
+            "phrase": "The client no longer craves ice.",
+            "reason": "Pica resolves as iron is replaced."
+          },
+          {
+            "phrase": "The legs are no longer restless at night.",
+            "reason": "Restless legs resolve as iron is replaced."
+          },
+          {
+            "phrase": "Menstrual periods are still heavy, with clots; the gynecology visit is next week.",
+            "reason": "This is the cause of the anemia, which iron does not treat."
+          },
+          {
+            "phrase": "The corners of the mouth have healed.",
+            "reason": "Angular cheilitis resolves as iron is replaced."
+          },
+          {
+            "phrase": "The fingernails are still thin and spoon-shaped.",
+            "reason": "Nails take months to grow out, so this does not show an effect yet."
+          },
+          {
+            "phrase": "The heart rate is 82 beats/min.",
+            "reason": "Down from 108 beats/min: better oxygen delivery."
+          },
+          {
+            "phrase": "Hemoglobin is 121 g/L",
+            "reason": "Up from 86 g/L."
+          },
+          {
+            "phrase": "ferritin is 142 µg/L.",
+            "reason": "Up from 4 µg/L: the iron stores are refilled."
+          },
+          {
+            "phrase": "MCV is 79 fL.",
+            "reason": "Still slightly low: cells made before treatment are still circulating."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -493,8 +535,8 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "34-year-old female with fatigue, pica and koilonychia from heavy menstrual bleeding (fibroids) and a vegan diet: iron deficiency anemia, iron studies compared with thalassemia trait and anemia of chronic disease, oral iron teaching and IV iron sucrose.",
   "authorReview": {
-    "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).\n\nNote times: the blood draw is now its own Day 1 1015 entry (it was inside the 0930 note).",
-    "flaggedAt": "2026-12-25T22:00:00.000Z"
+    "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).\n\nNote times: the blood draw is now its own Day 1 1015 entry (it was inside the 0930 note).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:03:18.411Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

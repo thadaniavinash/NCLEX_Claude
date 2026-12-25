@@ -302,7 +302,29 @@
             "content": "<p>{Administer 500 mL 0.9% sodium chloride IV bolus|correct}</p><p>{Administer oxygen to keep oxygen saturation above 94%|correct}</p><p>{Obtain blood for hemoglobin and hematocrit}</p><p>{Notify primary care provider promptly with laboratory results}</p><p>{Administer blood component if hemoglobin is below 70 g/L}</p>"
           }
         ],
-        "maxCorrectSelections": 2
+        "maxCorrectSelections": 2,
+        "highlightReasons": [
+          {
+            "phrase": "Administer 500 mL 0.9% sodium chloride IV bolus",
+            "reason": "Treats the hypovolemia."
+          },
+          {
+            "phrase": "Administer oxygen to keep oxygen saturation above 94%",
+            "reason": "Improves oxygen delivery while blood volume is low."
+          },
+          {
+            "phrase": "Obtain blood for hemoglobin and hematocrit",
+            "reason": "Follows after fluid and oxygen are started."
+          },
+          {
+            "phrase": "Notify primary care provider promptly with laboratory results",
+            "reason": "Follows once the results are available."
+          },
+          {
+            "phrase": "Administer blood component if hemoglobin is below 70 g/L",
+            "reason": "Depends on the hemoglobin result."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -398,9 +420,9 @@
   "disorder": "Unit 9 (Reproductive Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Prostate cancer with prostatectomy: a 55-year-old client develops hemorrhagic shock after a robotic-assisted laparoscopic prostatectomy; recognition, actions, and evaluation.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

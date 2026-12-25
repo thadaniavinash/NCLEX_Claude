@@ -23,6 +23,36 @@
             "title": "Nurses' Notes",
             "content": "A 6-month-old infant is evaluated for developmental regression, head lag, and persistent rash. The mother states the infant was born at home with no newborn metabolic blood spot screening performed. On exam, the nurse notes {a distinctive musty, mousy odor emanating from the infant's urine and skin|correct}. Physical inspection reveals fair skin, blonde hair, and blue eyes significantly lighter than the biological parents, consistent with {impaired melanin synthesis secondary to severe tyrosine deficiency|correct}. Neurologic evaluation reveals {infantile spasms, microcephaly, and profound regression of developmental milestones|correct}. Diagnostic metabolic laboratory testing demonstrates {plasma phenylalanine concentration markedly elevated at 1420 µmol/L due to phenylalanine hydroxylase deficiency|correct}. {Complete blood count reveals hemoglobin 121 g/L and platelet count 280 × 10⁹/L.} {Serum sodium is 139 mmol/L and potassium is 4.3 mmol/L.} {Abdominal ultrasound demonstrates normal hepatic and splenic size.}"
           }
+        ],
+        "highlightReasons": [
+          {
+            "phrase": "a distinctive musty, mousy odor emanating from the infant's urine and skin",
+            "reason": "Phenylalanine by-products are excreted in urine and sweat."
+          },
+          {
+            "phrase": "impaired melanin synthesis secondary to severe tyrosine deficiency",
+            "reason": "Tyrosine is needed to make melanin, which explains fair skin and hair."
+          },
+          {
+            "phrase": "infantile spasms, microcephaly, and profound regression of developmental milestones",
+            "reason": "High phenylalanine is toxic to the developing brain."
+          },
+          {
+            "phrase": "plasma phenylalanine concentration markedly elevated at 1420 µmol/L due to phenylalanine hydroxylase deficiency",
+            "reason": "The missing enzyme lets phenylalanine build up (normal is below 120 µmol/L)."
+          },
+          {
+            "phrase": "Complete blood count reveals hemoglobin 121 g/L and platelet count 280 × 10⁹/L.",
+            "reason": "Not specific to PKU."
+          },
+          {
+            "phrase": "Serum sodium is 139 mmol/L and potassium is 4.3 mmol/L.",
+            "reason": "Within normal limits; not specific to PKU."
+          },
+          {
+            "phrase": "Abdominal ultrasound demonstrates normal hepatic and splenic size.",
+            "reason": "Normal; not specific to PKU."
+          }
         ]
       },
       "leftContent": {
@@ -37,9 +67,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

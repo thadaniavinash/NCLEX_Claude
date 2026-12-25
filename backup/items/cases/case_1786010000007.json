@@ -26,7 +26,57 @@
             "content": "<p><b>Skin:</b> {The skin is pale with a slight yellow tinge.|correct}</p><p><b>Mouth:</b> {The tongue is red, smooth and burning.|correct}</p><p><b>Neurological:</b> {Vibration sense is absent at both great toes, and the client cannot tell whether the toes are moved up or down.|correct} {The Romberg test is positive.|correct} {Pain and temperature sensation in the feet are intact.}</p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "The client has fallen twice in the past month, both times at night.",
+            "reason": "Loss of position sense makes falls more likely in the dark."
+          },
+          {
+            "phrase": "The client reports feeling tired for several months.",
+            "reason": "Anemia reduces oxygen delivery."
+          },
+          {
+            "phrase": "The client reports numbness and tingling in both feet for 4 months, “like wearing thick socks.”",
+            "reason": "Damage to the peripheral nerves and spinal cord, in a stocking distribution."
+          },
+          {
+            "phrase": "The client feels unsteady when walking in the dark.",
+            "reason": "In the dark, vision cannot make up for lost position sense."
+          },
+          {
+            "phrase": "that the client has become forgetful and irritable.",
+            "reason": "B12 deficiency can cause changes in memory and mood."
+          },
+          {
+            "phrase": "The client eats meat, eggs and dairy products daily.",
+            "reason": "Supplies B12, so the cause is poor absorption, not intake."
+          },
+          {
+            "phrase": "The client denies black or bloody stools.",
+            "reason": "Makes blood loss unlikely."
+          },
+          {
+            "phrase": "The skin is pale with a slight yellow tinge.",
+            "reason": "Pallor from anemia with mild jaundice from destroyed red cell precursors."
+          },
+          {
+            "phrase": "The tongue is red, smooth and burning.",
+            "reason": "Tongue cells divide quickly and need B12 to make DNA."
+          },
+          {
+            "phrase": "Vibration sense is absent at both great toes, and the client cannot tell whether the toes are moved up or down.",
+            "reason": "The dorsal columns of the spinal cord carry vibration and position sense."
+          },
+          {
+            "phrase": "The Romberg test is positive.",
+            "reason": "Shows loss of position sense."
+          },
+          {
+            "phrase": "Pain and temperature sensation in the feet are intact.",
+            "reason": "Pain and temperature sensation are usually spared in B12 deficiency."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -500,8 +550,8 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "61-year-old female with pernicious anemia (plus metformin and omeprazole) presenting with falls, paresthesias and glossitis: megaloblastic anemia, vitamin B12 versus folate deficiency (methylmalonic acid, homocysteine), IM cyanocobalamin and why folate alone is unsafe.",
   "authorReview": {
-    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 2); checked against Merck Manual Professional (Vitamin B12 Deficiency, Jun 2026; Folate Deficiency, Nov 2026; Megaloblastic Macrocytic Anemias, Mar 2025). Please review: methylmalonic acid (< 0.40 µmol/L) and homocysteine (5–15 µmol/L) reference ranges (not in the MCC list); the cyanocobalamin schedule (daily × 7, weekly × 4, then monthly; Merck gives 1 mg IM 1–4 times a week, then monthly); outpatient gastroscopy at diagnosis of pernicious anemia.",
-    "flaggedAt": "2026-11-24"
+    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 2); checked against Merck Manual Professional (Vitamin B12 Deficiency, Jun 2026; Folate Deficiency, Nov 2026; Megaloblastic Macrocytic Anemias, Mar 2025). Please review: methylmalonic acid (< 0.40 µmol/L) and homocysteine (5–15 µmol/L) reference ranges (not in the MCC list); the cyanocobalamin schedule (daily × 7, weekly × 4, then monthly; Merck gives 1 mg IM 1–4 times a week, then monthly); outpatient gastroscopy at diagnosis of pernicious anemia.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-11-25T02:01:14.202Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

@@ -26,7 +26,53 @@
             "content": "<p><b>Neurological:</b> {The client is alert and oriented × 4.}</p><p><b>Musculoskeletal:</b> {The right knee is swollen, warm and tense.|correct} {The client holds the right knee flexed at about 30° and cannot extend it fully.|correct} {The right knee circumference is 42 cm; the left knee circumference is 37 cm.|correct}</p><p><b>Neurovascular, right foot:</b> {Pedal pulses are 2+.} {Capillary refill is less than 2 seconds.} {Sensation is intact.}</p><p><b>Pain:</b> {The client rates the right knee pain at 8/10.|correct}</p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "This is the third bleed into the right knee this year.",
+            "reason": "Repeated bleeds make this a target joint, which can lead to hemophilic arthropathy."
+          },
+          {
+            "phrase": "The client has missed the last two prophylactic factor VIII infusions during university examinations.",
+            "reason": "Without the infusions there was almost no factor VIII to prevent bleeding."
+          },
+          {
+            "phrase": "The client took ibuprofen 400 mg PO twice at home today for the pain.",
+            "reason": "Ibuprofen inhibits platelet function and adds to the bleeding."
+          },
+          {
+            "phrase": "The client is alert and oriented × 4.",
+            "reason": "Alert and oriented: reassuring."
+          },
+          {
+            "phrase": "The right knee is swollen, warm and tense.",
+            "reason": "Signs of acute bleeding into the joint (hemarthrosis)."
+          },
+          {
+            "phrase": "The client holds the right knee flexed at about 30° and cannot extend it fully.",
+            "reason": "The client holds the knee bent because blood fills the joint space."
+          },
+          {
+            "phrase": "The right knee circumference is 42 cm; the left knee circumference is 37 cm.",
+            "reason": "The 5 cm difference shows how much the joint is swollen."
+          },
+          {
+            "phrase": "Pedal pulses are 2+.",
+            "reason": "Blood flow below the knee is intact."
+          },
+          {
+            "phrase": "Capillary refill is less than 2 seconds.",
+            "reason": "Blood flow below the knee is intact."
+          },
+          {
+            "phrase": "Sensation is intact.",
+            "reason": "Nerve function below the knee is intact."
+          },
+          {
+            "phrase": "The client rates the right knee pain at 8/10.",
+            "reason": "Severe pain comes from the pressure of blood in the joint."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -491,8 +537,8 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "22-year-old male with severe hemophilia A and an acute knee hemarthrosis after missed prophylaxis, then a minor head injury: coagulation tests (PT/INR, aPTT, mixing study, factor assays), hemophilia A versus B, factor replacement.",
   "authorReview": {
-    "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Hemophilia, Jul 2025). Please review: fibrinogen (2.0–4.0 g/L) and factor VIII/IX activity (50%–150%) reference ranges (not in the MCC list); factor VIII doses (50 units/kg, then 25 units/kg every 12 hours); ice for hemarthrosis (standard nursing teaching; some guidelines are less firm).",
-    "flaggedAt": "2026-11-24"
+    "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Hemophilia, Jul 2025). Please review: fibrinogen (2.0–4.0 g/L) and factor VIII/IX activity (50%–150%) reference ranges (not in the MCC list); factor VIII doses (50 units/kg, then 25 units/kg every 12 hours); ice for hemarthrosis (standard nursing teaching; some guidelines are less firm).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-11-25T02:01:14.202Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

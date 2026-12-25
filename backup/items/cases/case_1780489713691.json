@@ -327,6 +327,32 @@
             "title": "Orders",
             "content": "<p><b>1050</b></p><p>1. {Check capillary blood glucose every hour}</p><p>2. {Start regular insulin by continuous IV infusion at 0.1 units/kg/h}</p><p>3. {Keep the client NPO}</p><p>4. {Give 0.9% sodium chloride 1000 mL IV over 1 hour|correct}</p><p>5. {Start 0.9% sodium chloride 250 mL/h IV after the bolus}</p><p>6. {Give dextrose 50% IV if the glucose falls below 4.0 mmol/L}</p>"
           }
+        ],
+        "highlightReasons": [
+          {
+            "phrase": "Check capillary blood glucose every hour",
+            "reason": "A glucose value was obtained a few minutes ago."
+          },
+          {
+            "phrase": "Start regular insulin by continuous IV infusion at 0.1 units/kg/h",
+            "reason": "Essential, but given after fluids are running and the potassium has been checked."
+          },
+          {
+            "phrase": "Keep the client NPO",
+            "reason": "Protects a drowsy, vomiting client from aspiration, but does not correct the shock."
+          },
+          {
+            "phrase": "Give 0.9% sodium chloride 1000 mL IV over 1 hour",
+            "reason": "P 132 beats/min and BP 86/54 mm Hg suggest hypovolemic shock: rapid isotonic fluid restores the circulation first."
+          },
+          {
+            "phrase": "Start 0.9% sodium chloride 250 mL/h IV after the bolus",
+            "reason": "Continues after the bolus."
+          },
+          {
+            "phrase": "Give dextrose 50% IV if the glucose falls below 4.0 mmol/L",
+            "reason": "Needed only if hypoglycemia occurs."
+          }
         ]
       },
       "leftContent": {
@@ -435,9 +461,9 @@
   "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "A 22-year-old client with weeks of thirst and frequent urination who arrives vomiting and drowsy in diabetic ketoacidosis, from recognition through fluid resuscitation and insulin therapy to sick-day teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.",
-    "flaggedAt": "2026-12-25"
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

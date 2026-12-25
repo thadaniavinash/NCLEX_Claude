@@ -26,7 +26,41 @@
             "content": "<p><b>Maternal history:</b> The client's blood group is O, Rh-negative. The client's first child was born 3 years ago at home in another country, and the client did not receive Rho(D) immune globulin. The prenatal antibody screen in this pregnancy was positive for anti-D, with a titer of 1:64. The father's blood group is Rh-positive.</p><p><b>Birth:</b> Born at 37 weeks by vaginal delivery.</p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "The skin of the face, chest and abdomen is yellow, and the sclerae are yellow.",
+            "reason": "Jaundice in the first 24 hours is pathologic until proven otherwise."
+          },
+          {
+            "phrase": "The skin and mucous membranes are pale under the jaundice.",
+            "reason": "Pallor reflects anemia from the destruction of red cells."
+          },
+          {
+            "phrase": "The hands and feet are slightly bluish, and the trunk is pink.",
+            "reason": "Acrocyanosis: expected in the first day."
+          },
+          {
+            "phrase": "Small white papules on a red base are present over the chest.",
+            "reason": "Erythema toxicum: a harmless newborn rash."
+          },
+          {
+            "phrase": "A bluish-grey patch is present over the lower back.",
+            "reason": "Congenital dermal melanocytosis: a harmless birthmark."
+          },
+          {
+            "phrase": "The head is slightly elongated from molding.",
+            "reason": "Molding: expected after a vaginal birth."
+          },
+          {
+            "phrase": "The liver edge is palpable 3 cm below the right costal margin, and the spleen tip is palpable.",
+            "reason": "The liver and spleen enlarge as they remove damaged red cells and make new ones."
+          },
+          {
+            "phrase": "The newborn is sleepy, needed waking for the last feed, and took only 10 mL of formula with a weak suck.",
+            "reason": "Can be early signs of bilirubin affecting the brain."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -524,8 +558,8 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "Newborn with Rh(D) hemolytic disease (mother sensitized after her first birth without Rho(D) immune globulin): early jaundice, anemia, rising bilirubin, phototherapy, signs of bilirubin encephalopathy, exchange transfusion and prevention.",
   "authorReview": {
-    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “Late-preterm birth (37 weeks)” → “Early-term birth (37 weeks)”.",
-    "flaggedAt": "2026-12-25"
+    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “Late-preterm birth (37 weeks)” → “Early-term birth (37 weeks)”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T04:36:02.397Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

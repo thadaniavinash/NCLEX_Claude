@@ -20,7 +20,41 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}. Has been {studying for final exams, sleeping about 4 hours a night for the past week|correct}. {Drank 5 beers at a friend's party last night|correct}. {Skipped breakfast and lunch today|correct}. {Had a coffee before going to the library}. The library has {ordinary overhead lighting}. {Exercises at the campus gym 3 times a week}. Before today, her last seizure was 14 months ago. Now alert and oriented; {sore tongue with a small bite on the right side}; muscles ache.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "ran out of levetiracetam 3 days ago and has not had time to refill it",
+            "reason": "Missed medication is the most common cause of a breakthrough seizure."
+          },
+          {
+            "phrase": "studying for final exams, sleeping about 4 hours a night for the past week",
+            "reason": "Lack of sleep is one of the strongest seizure triggers."
+          },
+          {
+            "phrase": "Drank 5 beers at a friend's party last night",
+            "reason": "Alcohol, and the withdrawal period the next day, lower the seizure threshold."
+          },
+          {
+            "phrase": "Skipped breakfast and lunch today",
+            "reason": "Low blood glucose and missed routines can trigger seizures."
+          },
+          {
+            "phrase": "Had a coffee before going to the library",
+            "reason": "A usual amount of coffee is not a likely trigger."
+          },
+          {
+            "phrase": "ordinary overhead lighting",
+            "reason": "Only flashing or flickering light affects people with photosensitive epilepsy."
+          },
+          {
+            "phrase": "Exercises at the campus gym 3 times a week",
+            "reason": "Regular exercise is not a trigger."
+          },
+          {
+            "phrase": "sore tongue with a small bite on the right side",
+            "reason": "A result of the seizure, not a cause."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -452,8 +486,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "20-year-old university student with epilepsy admitted after a breakthrough tonic-clonic seizure: seizure triggers (missed medication, sleep loss, alcohol, missed meals), describing and classifying seizures from witness accounts, seizure precautions, care during and after a seizure (bow-tie), documentation, and self-management teaching.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.",
-    "flaggedAt": "2026-12-25T22:00:00.000Z"
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:03:18.411Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

@@ -20,7 +20,45 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: {menopause at age 44|correct}; {takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica|correct}; {takes amlodipine for hypertension}. {Weight 48 kg, height 158 cm (BMI 19.2).|correct} {Smokes 10 cigarettes per day.|correct} {Drinks 1 glass of wine on weekends.} {Avoids milk and cheese because “dairy upsets my stomach.”|correct} {Walks her dog for 30 minutes every day.} {Her mother fractured her hip at age 75.|correct} Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "menopause at age 44",
+            "reason": "Early menopause (before 45) means more years of rapid bone loss without estrogen."
+          },
+          {
+            "phrase": "takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica",
+            "reason": "Long-term glucocorticoids suppress bone formation and increase resorption."
+          },
+          {
+            "phrase": "takes amlodipine for hypertension",
+            "reason": "Not a risk factor for osteoporosis."
+          },
+          {
+            "phrase": "Weight 48 kg, height 158 cm (BMI 19.2).",
+            "reason": "Low body weight puts less load on the bones."
+          },
+          {
+            "phrase": "Smokes 10 cigarettes per day.",
+            "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
+          },
+          {
+            "phrase": "Drinks 1 glass of wine on weekends.",
+            "reason": "Risk rises with 3 or more drinks a day."
+          },
+          {
+            "phrase": "Avoids milk and cheese because “dairy upsets my stomach.”",
+            "reason": "Without other sources of calcium, the body takes calcium from bone."
+          },
+          {
+            "phrase": "Walks her dog for 30 minutes every day.",
+            "reason": "Weight-bearing exercise protects bone."
+          },
+          {
+            "phrase": "Her mother fractured her hip at age 75.",
+            "reason": "A hip fracture in a parent is a strong family risk factor."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -511,7 +549,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "72-year-old female client with a T12 vertebral compression fracture after lifting a bag of soil; osteoporosis risk factors (early menopause, long-term prednisone, low weight, smoking, low calcium intake, parental hip fracture), T-scores and pathophysiology, red flags for cord compression, safe mobilization and fall prevention, alendronate and calcium teaching, and evaluation at 3 months.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).",
-    "flaggedAt": "2026-10-14"
-  }
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
+  },
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

@@ -58,7 +58,65 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Finding</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Temperature</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{35.6° C|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Heart rate</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{116/min|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blood pressure</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{96/58 mm Hg lying; 80/50 mm Hg standing, with dizziness|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Respiratory rate / SpO2</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{18/min / 97% room air}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine output</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{100 mL of dark amber urine in the past 8 hours|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Skin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Bright erythema with scaling and peeling over approximately 90% of the body, including palms and soles|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Nails</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{Pitting and ridging of several fingernails}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{3.1 mmol/L (3.5&ndash;5.0)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Magnesium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{0.62 mmol/L (0.70&ndash;1.00)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{132 µmol/L; 84 µmol/L three months ago|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{26 g/L (35&ndash;50 g/L)|correct}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ESR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{48 mm/h (0&ndash;20)}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{124 g/L (135&ndash;175)}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ALT</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">{34 U/L (7&ndash;56)}</td></tr></tbody></table>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "35.6° C",
+            "reason": "Inflamed skin over most of the body loses heat: impaired thermoregulation."
+          },
+          {
+            "phrase": "116/min",
+            "reason": "Tachycardia from fluid lost through the damaged skin."
+          },
+          {
+            "phrase": "96/58 mm Hg lying; 80/50 mm Hg standing, with dizziness",
+            "reason": "Low blood pressure with an orthostatic drop: hemodynamic instability from fluid loss."
+          },
+          {
+            "phrase": "18/min / 97% room air",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "100 mL of dark amber urine in the past 8 hours",
+            "reason": "Oliguria from hypovolemia: about 0.14 mL/kg/h."
+          },
+          {
+            "phrase": "Bright erythema with scaling and peeling over approximately 90% of the body, including palms and soles",
+            "reason": "Meets the definition of erythroderma, a life-threatening condition."
+          },
+          {
+            "phrase": "Pitting and ridging of several fingernails",
+            "reason": "A long-standing finding of nail psoriasis."
+          },
+          {
+            "phrase": "3.1 mmol/L (3.5–5.0)",
+            "reason": "Low potassium raises the risk of dysrhythmias."
+          },
+          {
+            "phrase": "0.62 mmol/L (0.70–1.00)",
+            "reason": "Low magnesium raises the risk of dysrhythmias."
+          },
+          {
+            "phrase": "132 µmol/L; 84 µmol/L three months ago",
+            "reason": "The rise suggests acute kidney injury from hypovolemia."
+          },
+          {
+            "phrase": "26 g/L (35–50 g/L)",
+            "reason": "Protein is lost through the shedding, inflamed skin; low albumin contributes to edema."
+          },
+          {
+            "phrase": "48 mm/h (0–20)",
+            "reason": "Expected with psoriatic inflammation; monitor."
+          },
+          {
+            "phrase": "124 g/L (135–175)",
+            "reason": "Mild anemia, not immediately dangerous."
+          },
+          {
+            "phrase": "34 U/L (7–56)",
+            "reason": "Normal, and a useful baseline before systemic therapy."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -638,9 +696,9 @@
   "disorder": "Unit 5 (Integumentary Disorders and Burns)",
   "description": "A 54-year-old male client with 20 years of plaque psoriasis who progresses to generalized exfoliative dermatitis (erythroderma) after stopping methotrexate, from the emergency department through biologic therapy and discharge planning.",
   "availability": "all",
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

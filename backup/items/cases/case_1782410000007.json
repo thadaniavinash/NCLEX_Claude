@@ -25,7 +25,69 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">{T 36.8° C}, {P 92 beats/min, irregular|correct}, {RR 16 breaths/min}, {BP 172/96 mm Hg|correct}, {SpO₂ 97% on room air}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "her right hand suddenly went numb and weak and she dropped her toothbrush",
+            "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
+          },
+          {
+            "phrase": "her words came out jumbled for about 15 minutes",
+            "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
+          },
+          {
+            "phrase": "Alert and oriented × 4",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "speech clear",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "smile symmetrical",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "hand grips equal and strong",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "stopped taking her amlodipine 2 months ago because of ankle swelling",
+            "reason": "Untreated hypertension, and a teaching need about reporting side effects."
+          },
+          {
+            "phrase": "Smokes 1 pack of cigarettes per day",
+            "reason": "A modifiable stroke risk factor."
+          },
+          {
+            "phrase": "capillary glucose 7.8 mmol/L",
+            "reason": "Rules out hypoglycemia as the cause of the episode."
+          },
+          {
+            "phrase": "Brought her grandson to the clinic for his immunizations",
+            "reason": "Background information."
+          },
+          {
+            "phrase": "T 36.8° C",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "P 92 beats/min, irregular",
+            "reason": "May be atrial fibrillation, a common source of clots that travel to the brain."
+          },
+          {
+            "phrase": "RR 16 breaths/min",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "BP 172/96 mm Hg",
+            "reason": "Uncontrolled hypertension is the most important modifiable stroke risk factor."
+          },
+          {
+            "phrase": "SpO₂ 97% on room air",
+            "reason": "Within normal limits."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -475,7 +537,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "64-year-old female client at a community health clinic who reports a resolved episode of right-hand weakness and jumbled speech: recognizing a TIA, modifiable and non-modifiable stroke risk factors, same-day emergency referral, FAST teaching, anticoagulant and antihypertensive teaching, and evaluation of secondary prevention.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.",
-    "flaggedAt": "2026-11-02"
-  }
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
+  },
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

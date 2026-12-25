@@ -23,6 +23,36 @@
             "title": "Nurses' Notes",
             "content": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.} {Urine human chorionic gonadotropin pregnancy test is negative.}"
           }
+        ],
+        "highlightReasons": [
+          {
+            "phrase": "dense acetowhite epithelium with coarse punctation and mosaic capillary patterns",
+            "reason": "Colposcopic signs of high-grade dysplasia."
+          },
+          {
+            "phrase": "marked cellular pleomorphism with prominent loss of architectural polarity",
+            "reason": "The cells vary in size and shape and have lost their normal order."
+          },
+          {
+            "phrase": "hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio",
+            "reason": "Large, dark nuclei are a hallmark of dysplasia."
+          },
+          {
+            "phrase": "frequent atypical mitotic figures extending above the basal cell layer",
+            "reason": "Abnormal cell division above the basal layer shows uncontrolled growth."
+          },
+          {
+            "phrase": "The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.",
+            "reason": "The absence of symptoms says nothing about the cells."
+          },
+          {
+            "phrase": "Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "Urine human chorionic gonadotropin pregnancy test is negative.",
+            "reason": "Not related to dysplasia."
+          }
         ]
       },
       "leftContent": {
@@ -37,5 +67,9 @@
       }
     }
   ],
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "authorReview": {
+    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
+  }
 }

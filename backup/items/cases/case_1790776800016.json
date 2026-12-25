@@ -384,7 +384,41 @@
             "content": "<p>1. {VS, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
           }
         ],
-        "maxCorrectSelections": 3
+        "maxCorrectSelections": 3,
+        "highlightReasons": [
+          {
+            "phrase": "VS, pulse oximetry, and neuro assessment every 4 hours and as needed",
+            "reason": "Routine monitoring, carried out as scheduled."
+          },
+          {
+            "phrase": "Low-sodium diet",
+            "reason": "Carried out as ordered, but not urgent."
+          },
+          {
+            "phrase": "Record weight and abdominal girth daily",
+            "reason": "Routine monitoring, carried out as scheduled."
+          },
+          {
+            "phrase": "Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater",
+            "reason": "Improves oxygenation to the ordered target."
+          },
+          {
+            "phrase": "IV normal saline at 30 mL/hr",
+            "reason": "Not one of the immediate priorities."
+          },
+          {
+            "phrase": "Lactulose 30 mL PO every 4 hours × 3 doses",
+            "reason": "The first dose starts to lower the ammonia level."
+          },
+          {
+            "phrase": "Furosemide 20 mg IV",
+            "reason": "Promotes prompt diuresis of the excess fluid."
+          },
+          {
+            "phrase": "Spironolactone 100 mg PO daily",
+            "reason": "A daily medication, given as scheduled."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -495,9 +529,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: Mary DiBartolo, Salisbury University. Liver failure: a 67-year-old client with alcohol use disorder, cirrhosis, ascites, and hepatic encephalopathy; priorities, orders, and response to lactulose and diuretics.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

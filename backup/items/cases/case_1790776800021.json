@@ -279,7 +279,37 @@
             "content": "<p>1. {Admit to the hospital}</p><p>2. {Apply cooling blanket and ice packs}</p><p>3. {Acetaminophen 1 g PO &times; 1 dose now}</p><p>4. {Artificial tears (drops) to both eyes}</p><p>5. {Humidified oxygen at 2 L/min via nasal cannula|correct}</p><p>6. {12-lead ECG|correct}</p><p>7. {0.9% sodium chloride 1000 mL IV bolus}</p>"
           }
         ],
-        "maxCorrectSelections": 2
+        "maxCorrectSelections": 2,
+        "highlightReasons": [
+          {
+            "phrase": "Admit to the hospital",
+            "reason": "Follows once urgent care has started."
+          },
+          {
+            "phrase": "Apply cooling blanket and ice packs",
+            "reason": "Started after the ECG."
+          },
+          {
+            "phrase": "Acetaminophen 1 g PO × 1 dose now",
+            "reason": "Given after cooling is started, because it takes longer to work."
+          },
+          {
+            "phrase": "Artificial tears (drops) to both eyes",
+            "reason": "A comfort measure, given after the other interventions."
+          },
+          {
+            "phrase": "Humidified oxygen at 2 L/min via nasal cannula",
+            "reason": "The client is tachypneic and short of breath: breathing comes first."
+          },
+          {
+            "phrase": "12-lead ECG",
+            "reason": "Palpitations need a check for a life-threatening rhythm."
+          },
+          {
+            "phrase": "0.9% sodium chloride 1000 mL IV bolus",
+            "reason": "Started after the ECG."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -397,9 +427,9 @@
   "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (updated April 23, 2023); Author: Suzana Jarquin, Frederick Community College. Thyroid storm: a 32-year-old client with hyperthyroidism, fever, and tachycardia; recognizing thyroid storm, priority orders, and evaluating the response to treatment.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

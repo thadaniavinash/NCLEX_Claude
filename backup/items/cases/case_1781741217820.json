@@ -42,7 +42,49 @@
             "content": "Client reports {nausea,|correct} {loss of appetite,|correct} {vomiting, fever, and constipation for the past 2 weeks|correct} and {abdominal pain rated 7/10 on the Numerical Rating Scale for 1 week. Client states, “The abdominal pain started after my 7-year-old child accidentally kicked me in the stomach.”|correct} {Client plays soccer with the child once a week.} {Vital signs: T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 98% on room air.|correct} {No significant past medical or surgical history.} {Body mass index (BMI) of 32.} {Drinks alcohol only during social occasions, usually 3 beverages.} {Smokes cigarettes during social occasions.}"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "nausea,",
+            "reason": "A common symptom of appendicitis and other acute abdominal conditions."
+          },
+          {
+            "phrase": "loss of appetite,",
+            "reason": "Often comes with acute abdominal inflammation, and adds to the risk of dehydration."
+          },
+          {
+            "phrase": "vomiting, fever, and constipation for the past 2 weeks",
+            "reason": "Two weeks of symptoms suggest an acute abdominal process and a risk of dehydration."
+          },
+          {
+            "phrase": "abdominal pain rated 7/10 on the Numerical Rating Scale for 1 week. Client states, “The abdominal pain started after my 7-year-old child accidentally kicked me in the stomach.”",
+            "reason": "Severe pain lasting a week is out of proportion to one minor kick and needs assessment."
+          },
+          {
+            "phrase": "Client plays soccer with the child once a week.",
+            "reason": "Background information."
+          },
+          {
+            "phrase": "Vital signs: T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 98% on room air.",
+            "reason": "The fever points to infection or inflammation; the rest of the set is read together with it."
+          },
+          {
+            "phrase": "No significant past medical or surgical history.",
+            "reason": "Baseline information, not an acute finding."
+          },
+          {
+            "phrase": "Body mass index (BMI) of 32.",
+            "reason": "A long-term health risk, not an acute finding."
+          },
+          {
+            "phrase": "Drinks alcohol only during social occasions, usually 3 beverages.",
+            "reason": "Lifestyle information, not an acute finding."
+          },
+          {
+            "phrase": "Smokes cigarettes during social occasions.",
+            "reason": "Lifestyle information, not an acute finding."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -412,9 +454,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study 1: a 41-year-old male client with a ruptured appendix, from recognize cues through evaluate outcomes.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

@@ -310,7 +310,29 @@
             "content": "<p><b>Orders</b></p><p><b>1215:</b></p><ul><li>{insert an indwelling urethral catheter}</li><li>{vancomycin 1 g, IV, every 12 hours|correct}</li><li>{computed tomography (CT) scan of the chest}</li><li>{0.9% sodium chloride (normal saline) 500 mL, IV, once|correct}</li><li>{laboratory tests: blood culture and sensitivity (C &amp; S), complete blood count (CBC), arterial blood gas (ABG)|correct}</li></ul>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "insert an indwelling urethral catheter",
+            "reason": "Reasonable, but not as time-critical as cultures, antibiotics and fluids."
+          },
+          {
+            "phrase": "vancomycin 1 g, IV, every 12 hours",
+            "reason": "Antibiotics are given promptly when sepsis is likely, after the cultures are drawn."
+          },
+          {
+            "phrase": "computed tomography (CT) scan of the chest",
+            "reason": "Reasonable, but it does not come before cultures, antibiotics and fluids."
+          },
+          {
+            "phrase": "0.9% sodium chloride (normal saline) 500 mL, IV, once",
+            "reason": "Fluid treats the hypotension."
+          },
+          {
+            "phrase": "laboratory tests: blood culture and sensitivity (C & S), complete blood count (CBC), arterial blood gas (ABG)",
+            "reason": "Cultures are drawn before the antibiotic, and the results guide care."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -409,9 +431,9 @@
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 78-year-old female client with pneumonia and a history of atrial fibrillation, presenting with fever, cough, and confusion, progressing toward septic shock, from recognize cues through evaluate outcomes.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

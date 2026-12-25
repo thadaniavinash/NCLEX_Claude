@@ -384,17 +384,47 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has reviewed the Progress Notes from 0800.",
         "explanation": "Declining to use the incentive spirometer because of left-sided chest pain, combined with maximal PCA use every hour and continued nausea and vomiting, indicates worsening status: poorly controlled pain that prevents deep breathing raises the risk of atelectasis and pneumonia, and ongoing nausea/vomiting despite heavy analgesic use is not the expected postoperative trajectory by day 3. Ambulating with minimal assistance, clear bilateral breath sounds, an appropriately functioning (tidaling) chest tube drainage system, adequate urine output, and a clean, dry, intact incision without erythema, edema, or drainage are all reassuring, expected findings that do not indicate worsening.",
         "highlightTabs": [
           {
             "id": "ht_case2_s6",
             "title": "Progress Notes",
-            "content": "Client is postoperative day 3 after a splenectomy and is able to ambulate in the corridor 3 or 4 times daily with minimal assistance. Client has clear breath sounds bilaterally. Left-sided chest tube in place attached to a closed-chest drainage system. Tidaling in the water-seal chamber noted on drainage system. {Client declines to use the incentive spirometer, stating it causes left-sided chest pain. Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.|correct} Adequate urine output. Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage."
+            "content": "Client is postoperative day 3 after a splenectomy and is {able to ambulate in the corridor 3 or 4 times daily with minimal assistance}. {Client has clear breath sounds bilaterally.} Left-sided chest tube in place attached to a closed-chest drainage system. {Tidaling in the water-seal chamber noted on drainage system.} {Client declines to use the incentive spirometer, stating it causes left-sided chest pain.|correct} {Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.|correct} {Adequate urine output.} {Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage.}"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "able to ambulate in the corridor 3 or 4 times daily with minimal assistance",
+            "reason": "Expected progress on postoperative day 3."
+          },
+          {
+            "phrase": "Client has clear breath sounds bilaterally.",
+            "reason": "The lungs are clear: reassuring."
+          },
+          {
+            "phrase": "Tidaling in the water-seal chamber noted on drainage system.",
+            "reason": "Tidaling with breathing shows that the chest tube is working."
+          },
+          {
+            "phrase": "Client declines to use the incentive spirometer, stating it causes left-sided chest pain.",
+            "reason": "Pain is preventing deep breathing, which raises the risk of atelectasis and pneumonia."
+          },
+          {
+            "phrase": "Client is using prescribed patient-controlled analgesia (PCA) device maximally every hour and continues to have intermittent nausea and vomiting.",
+            "reason": "Pain is still poorly controlled, and nausea and vomiting are not expected to continue by day 3."
+          },
+          {
+            "phrase": "Adequate urine output.",
+            "reason": "Adequate output is reassuring."
+          },
+          {
+            "phrase": "Abdominal surgical incision site with dressing clean, dry, and intact with no erythema, edema, or drainage.",
+            "reason": "No sign of wound infection."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -431,9 +461,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 17-year-old male client with a splenic laceration and left-sided hemothorax from blunt trauma, from recognize cues through evaluate outcomes.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: the single correct phrase is now two correct answers (the incentive spirometer; the PCA use with nausea and vomiting), and five wrong choices were added (ambulation, breath sounds, tidaling, urine output, incision). The question is now worth 2 points instead of 1. The wording of the note is unchanged. Credit line: “Adapted from”.\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

@@ -25,7 +25,69 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">{T 36.8° C}, {P 88 beats/min}, {RR 16 breaths/min}, {BP 128/76 mm Hg}, {SpO₂ 98% on room air}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "“knocked out for about a minute”",
+            "reason": "Even a brief loss of consciousness after a head injury needs assessment for a brain injury."
+          },
+          {
+            "phrase": "alert",
+            "reason": "Reassuring, and part of the baseline."
+          },
+          {
+            "phrase": "Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall",
+            "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
+          },
+          {
+            "phrase": "headache rated 6/10 with nausea",
+            "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+          },
+          {
+            "phrase": "vomited once in the ambulance",
+            "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+          },
+          {
+            "phrase": "4-cm boggy swelling with an abrasion over the right temporal area",
+            "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
+          },
+          {
+            "phrase": "No drainage from the nose or ears",
+            "reason": "No sign of a basal skull fracture or CSF leak."
+          },
+          {
+            "phrase": "Pupils equal, 3 mm, briskly reactive",
+            "reason": "Normal pupils: baseline for later checks."
+          },
+          {
+            "phrase": "Moves all extremities with equal strength",
+            "reason": "Normal: baseline for later checks."
+          },
+          {
+            "phrase": "14 (E4 V4 M6)",
+            "reason": "Below 15: the client is confused."
+          },
+          {
+            "phrase": "T 36.8° C",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "P 88 beats/min",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "RR 16 breaths/min",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "BP 128/76 mm Hg",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "SpO₂ 98% on room air",
+            "reason": "Within normal limits."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -523,8 +585,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "19-year-old male client who fell from a longboard without a helmet: recognizing a head injury, early and late signs of increased ICP during neurological checks (epidural hematoma with a lucid interval), the nurse's response to deterioration, nursing care to prevent secondary brain injury after craniotomy (positioning, suctioning, fever, sedation and hypertonic saline monitoring), and discharge teaching on medication effects, graded return to activity and TBI prevention.",
   "authorReview": {
-    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.",
-    "flaggedAt": "2026-12-25"
+    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T04:55:11.531Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

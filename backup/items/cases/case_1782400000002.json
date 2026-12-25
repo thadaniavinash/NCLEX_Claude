@@ -20,7 +20,61 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. {Right thigh swollen and deformed, with the right leg shortened and externally rotated.|correct} {Skin over the right thigh intact.} {Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.} {Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.|correct} {Reports numbness over the outer aspect of the left upper arm.|correct} {Left radial pulse 2+.} {Abrasions on the left forearm and left knee.} {Skin pale, cool, and diaphoretic.|correct} Vital signs: {T 36.6° C}, {P 116 beats/min|correct}, {RR 22 breaths/min}, {BP 100/62 mm Hg|correct}, {SpO₂ 97% on room air}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "Right thigh swollen and deformed, with the right leg shortened and externally rotated.",
+            "reason": "The classic picture of a displaced femoral shaft fracture: the limb must be immobilized."
+          },
+          {
+            "phrase": "Skin over the right thigh intact.",
+            "reason": "A closed fracture: no open wound over the bone."
+          },
+          {
+            "phrase": "Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.",
+            "reason": "Blood flow below the fracture is intact."
+          },
+          {
+            "phrase": "Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.",
+            "reason": "The shoulder joint is dislocated and is reduced as soon as possible."
+          },
+          {
+            "phrase": "Reports numbness over the outer aspect of the left upper arm.",
+            "reason": "Suggests injury to the axillary nerve."
+          },
+          {
+            "phrase": "Left radial pulse 2+.",
+            "reason": "Blood flow to the left arm is intact."
+          },
+          {
+            "phrase": "Abrasions on the left forearm and left knee.",
+            "reason": "Need cleaning, but are not urgent."
+          },
+          {
+            "phrase": "Skin pale, cool, and diaphoretic.",
+            "reason": "An early sign of hypovolemic shock."
+          },
+          {
+            "phrase": "T 36.6° C",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "P 116 beats/min",
+            "reason": "Tachycardia: an early sign of blood loss into the thigh."
+          },
+          {
+            "phrase": "RR 22 breaths/min",
+            "reason": "Slightly fast, which is expected with pain."
+          },
+          {
+            "phrase": "BP 100/62 mm Hg",
+            "reason": "Low for an injured client in pain: suggests blood loss."
+          },
+          {
+            "phrase": "SpO₂ 97% on room air",
+            "reason": "Within normal limits."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -442,7 +496,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "22-year-old male client after a motorcycle collision with a closed comminuted femur fracture and an anterior shoulder dislocation (after earlier subluxations); fracture types, dislocation vs subluxation, fat embolism syndrome on Day 3, the five stages of bone healing, and delayed union at 6 months.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.",
-    "flaggedAt": "2026-10-14"
-  }
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
+  },
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

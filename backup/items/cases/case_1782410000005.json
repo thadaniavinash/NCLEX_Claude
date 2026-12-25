@@ -25,7 +25,57 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">{T 36.4° C}, {P 48 beats/min|correct}, {RR 26 breaths/min, shallow|correct}, {BP 82/48 mm Hg|correct}, {SpO₂ 93% on room air|correct}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "Friends pulled him out of the water, keeping his head in line with his body",
+            "reason": "Correct: keeping the head in line protects the spinal cord."
+          },
+          {
+            "phrase": "Alert and oriented × 4",
+            "reason": "Reassuring."
+          },
+          {
+            "phrase": "Breathing is diaphragmatic: the abdomen rises while the chest barely moves",
+            "reason": "The chest muscles are paralyzed and the diaphragm is doing all the work."
+          },
+          {
+            "phrase": "speaks in short sentences",
+            "reason": "A sign that breathing is limited."
+          },
+          {
+            "phrase": "weak cough",
+            "reason": "Without strong abdominal and chest muscles, secretions cannot be cleared."
+          },
+          {
+            "phrase": "Skin warm, dry and pink below the injury",
+            "reason": "Fits neurogenic shock, but is not a separate problem to act on."
+          },
+          {
+            "phrase": "3-cm abrasion on the forehead",
+            "reason": "Needs no immediate action."
+          },
+          {
+            "phrase": "T 36.4° C",
+            "reason": "Needs no immediate action."
+          },
+          {
+            "phrase": "P 48 beats/min",
+            "reason": "Bradycardia with hypotension after a cervical injury suggests neurogenic shock."
+          },
+          {
+            "phrase": "RR 26 breaths/min, shallow",
+            "reason": "Fast, shallow breathing can lead to respiratory failure."
+          },
+          {
+            "phrase": "BP 82/48 mm Hg",
+            "reason": "Low pressure reduces blood flow to the injured spinal cord."
+          },
+          {
+            "phrase": "SpO₂ 93% on room air",
+            "reason": "Oxygenation is falling because ventilation is weak."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -526,8 +576,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "22-year-old male client with a complete C6 spinal cord injury after diving into shallow water: recognizing breathing problems and neurogenic shock, spinal vs neurogenic vs hypovolemic shock, respiratory priority, nursing care after fusion (logrolling, suctioning, skin, bladder, vasopressor and anticoagulant monitoring), autonomic dysreflexia in rehabilitation, and teaching on prevention and lifelong self-care.",
   "authorReview": {
-    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.",
-    "flaggedAt": "2026-11-02"
+    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-11-02T16:03:45.623Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

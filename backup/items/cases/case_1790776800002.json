@@ -275,7 +275,49 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Category</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Orders</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Nursing</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Insert urinary catheter}<br>{Suction endotracheal tube as needed}<br>{Titrate oxygen to keep pulse oximetry reading at or above 95%}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Medications</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Start IV of 0.9% sodium chloride at 75 mL/hr|correct}<br>{Piperacillin-tazobactam 4.5 g IVPB every 6 hours}<br>{Midazolam 2&ndash;4 mg IV push every 1 hour as needed for agitation|correct}<br>{Acetaminophen 650 mg per rectum every 8 hours as needed for T &gt; 38.2° C}</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Monitoring</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">{Perform 12-lead ECG}<br>{Call for chest X-ray|correct}<br>{Blood gas in 30 minutes}</td></tr></tbody></table>"
           }
         ],
-        "maxCorrectSelections": 3
+        "maxCorrectSelections": 3,
+        "highlightReasons": [
+          {
+            "phrase": "Insert urinary catheter",
+            "reason": "Can be placed after the other treatments."
+          },
+          {
+            "phrase": "Suction endotracheal tube as needed",
+            "reason": "There is no indication that suctioning is needed now."
+          },
+          {
+            "phrase": "Titrate oxygen to keep pulse oximetry reading at or above 95%",
+            "reason": "The reading is already above 95%, so no adjustment is needed."
+          },
+          {
+            "phrase": "Start IV of 0.9% sodium chloride at 75 mL/hr",
+            "reason": "Venous access is needed right away so that medications can be given."
+          },
+          {
+            "phrase": "Piperacillin-tazobactam 4.5 g IVPB every 6 hours",
+            "reason": "Given next, once there is venous access."
+          },
+          {
+            "phrase": "Midazolam 2–4 mg IV push every 1 hour as needed for agitation",
+            "reason": "Sedation reduces agitation and the risk of self-extubation."
+          },
+          {
+            "phrase": "Acetaminophen 650 mg per rectum every 8 hours as needed for T > 38.2° C",
+            "reason": "Given only as needed for a fever."
+          },
+          {
+            "phrase": "Perform 12-lead ECG",
+            "reason": "Can be done next."
+          },
+          {
+            "phrase": "Call for chest X-ray",
+            "reason": "Confirms the position of the endotracheal tube after intubation."
+          },
+          {
+            "phrase": "Blood gas in 30 minutes",
+            "reason": "Not due yet."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -379,9 +421,9 @@
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County. Acute respiratory failure (medical-surgical): a 78-year-old client in the ICU with pneumonia progresses to intubation and mechanical ventilation.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

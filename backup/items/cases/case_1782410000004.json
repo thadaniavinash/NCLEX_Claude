@@ -25,7 +25,61 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">{T 37.0° C}, {P 92 beats/min}, {RR 18 breaths/min}, {BP 142/86 mm Hg}, {SpO₂ 97% on room air}.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "suddenly stopped talking and stared straight ahead",
+            "reason": "A feature of the seizure."
+          },
+          {
+            "phrase": "smacking her lips",
+            "reason": "A feature of the seizure."
+          },
+          {
+            "phrase": "Bit her tongue",
+            "reason": "A feature of the seizure."
+          },
+          {
+            "phrase": "incontinent of urine",
+            "reason": "A feature of the seizure."
+          },
+          {
+            "phrase": "headaches that are worst when she wakes up and when she coughs or bends over",
+            "reason": "Lying flat, coughing and bending all raise the pressure in the head."
+          },
+          {
+            "phrase": "vomited on waking twice this week without feeling nauseated",
+            "reason": "Pressure on the vomiting centre causes vomiting without nausea."
+          },
+          {
+            "phrase": "bilateral papilledema",
+            "reason": "Swollen optic discs are a reliable sign of sustained raised pressure."
+          },
+          {
+            "phrase": "Point-of-care glucose 6.1 mmol/L",
+            "reason": "Normal: rules out hypoglycemia as the cause of the seizure."
+          },
+          {
+            "phrase": "T 37.0° C",
+            "reason": "Within normal limits."
+          },
+          {
+            "phrase": "P 92 beats/min",
+            "reason": "No bradycardia, so this is not Cushing's triad."
+          },
+          {
+            "phrase": "RR 18 breaths/min",
+            "reason": "Regular rate within normal limits."
+          },
+          {
+            "phrase": "BP 142/86 mm Hg",
+            "reason": "Slightly high, but not the wide pulse pressure of Cushing's triad."
+          },
+          {
+            "phrase": "SpO₂ 97% on room air",
+            "reason": "Within normal limits."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -549,8 +603,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "57-year-old female client with a first seizure in adulthood from a glioblastoma: recognizing signs of increased ICP, focal deficits and seizure features, documenting the seizure type, vasogenic edema and dexamethasone adverse effects, a care plan that keeps her safe and prevents rises in ICP, status epilepticus after craniotomy, and corticosteroid effects at discharge.",
   "authorReview": {
-    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-12-25T04:36:02.397Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }

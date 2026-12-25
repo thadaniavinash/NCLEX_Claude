@@ -42,7 +42,45 @@
             "content": "0305: Client is {tearful and repeatedly asking about his dog.} {Oriented to person only; unsure of the time or place.|correct} Reports headache and nausea. {Voice is hoarse and he has a frequent cough|correct}{producing black-tinged sputum.|correct} {Nasal hairs and eyebrows singed; soot around the nose and mouth.|correct} Face reddened and dry without blisters. {Expiratory wheezes heard bilaterally.|correct} Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; {rates chest pain 9/10.} {Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched.} {Wearing a wedding ring on the right hand and a metal watch on the right wrist.} Right radial pulse 2+; capillary refill 3 seconds."
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "tearful and repeatedly asking about his dog.",
+            "reason": "An expected emotional response; support is given once the client is stable."
+          },
+          {
+            "phrase": "Oriented to person only; unsure of the time or place.",
+            "reason": "New confusion after smoke exposure suggests cerebral hypoxia from carbon monoxide or poor gas exchange."
+          },
+          {
+            "phrase": "Voice is hoarse and he has a frequent cough",
+            "reason": "Heat and smoke injure the larynx, and swelling can progress to airway obstruction within hours."
+          },
+          {
+            "phrase": "producing black-tinged sputum.",
+            "reason": "Soot in the sputum shows that smoke was inhaled below the vocal cords."
+          },
+          {
+            "phrase": "Nasal hairs and eyebrows singed; soot around the nose and mouth.",
+            "reason": "Classic external signs of smoke and heat inhalation."
+          },
+          {
+            "phrase": "Expiratory wheezes heard bilaterally.",
+            "reason": "Bronchospasm and lower-airway irritation from inhaled smoke."
+          },
+          {
+            "phrase": "rates chest pain 9/10.",
+            "reason": "Comes from the painful partial-thickness burn of the chest; it needs treatment but is not an airway sign."
+          },
+          {
+            "phrase": "Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched.",
+            "reason": "A circulation concern (compartment syndrome), not an airway concern."
+          },
+          {
+            "phrase": "Wearing a wedding ring on the right hand and a metal watch on the right wrist.",
+            "reason": "Must come off before swelling starts, but does not signal airway risk."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -752,9 +790,9 @@
   "disorder": "Unit 5 (Integumentary Disorders and Burns)",
   "description": "A 46-year-old male client with flame burns and suspected inhalation injury, from the emergency department through fluid resuscitation and early burn-centre recovery.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-25T20:38:50.065Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   }
 }

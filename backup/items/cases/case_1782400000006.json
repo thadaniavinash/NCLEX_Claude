@@ -20,7 +20,45 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}, worse by the end of the day. {Morning stiffness in the knee lasting about 15 minutes.|correct} {Grating (crepitus) felt and heard when the right knee bends.|correct} {Hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {Weight 102 kg, BMI 33.|correct} {MCP joints and wrists not swollen or warm.} {Temperature 36.7° C.} {Reports good appetite with no weight loss.} Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. {Takes ramipril 10 mg daily for hypertension.} Lives with his wife in a two-storey house.</span></p>"
           }
         ],
-        "maxCorrectSelections": null
+        "maxCorrectSelections": null,
+        "highlightReasons": [
+          {
+            "phrase": "right knee pain that worsens with walking and climbing stairs and eases with rest",
+            "reason": "Damaged joint surfaces hurt under load and ease with rest."
+          },
+          {
+            "phrase": "Morning stiffness in the knee lasting about 15 minutes.",
+            "reason": "Short morning stiffness (usually under 30 minutes) is typical of osteoarthritis."
+          },
+          {
+            "phrase": "Grating (crepitus) felt and heard when the right knee bends.",
+            "reason": "Roughened cartilage and bone surfaces grate against each other."
+          },
+          {
+            "phrase": "Hard, bony enlargements on the end joints (DIP) of both index fingers.",
+            "reason": "Heberden nodes: bony growths on the end finger joints."
+          },
+          {
+            "phrase": "Weight 102 kg, BMI 33.",
+            "reason": "Obesity adds load to weight-bearing joints."
+          },
+          {
+            "phrase": "MCP joints and wrists not swollen or warm.",
+            "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
+          },
+          {
+            "phrase": "Temperature 36.7° C.",
+            "reason": "Normal: argues against a systemic inflammatory arthritis."
+          },
+          {
+            "phrase": "Reports good appetite with no weight loss.",
+            "reason": "Argues against a systemic inflammatory arthritis."
+          },
+          {
+            "phrase": "Takes ramipril 10 mg daily for hypertension.",
+            "reason": "Treats hypertension; not related to osteoarthritis."
+          }
+        ]
       },
       "leftContent": {
         "tabs": [
@@ -485,8 +523,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "68-year-old male client, a retired carpenter with obesity, with osteoarthritis of the right knee and Heberden nodes; cartilage loss, bone remodeling and secondary synovitis, acetaminophen overuse and fall risk, self-management teaching, and nursing care and evaluation after a total knee arthroplasty.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.",
-    "flaggedAt": "2026-10-14"
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
+    "flaggedAt": "2026-12-25T23:00:00.000Z"
   },
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-25T20:38:50.065Z"
 }
