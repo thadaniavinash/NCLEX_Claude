@@ -24,6 +24,7 @@ const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
 const { execSync } = require('child_process');
+const { nextBaseline } = require('./review-baseline.js');
 
 const NEW_URL = 'https://wgnrcopjkylviiyllsgz.supabase.co';
 const NEW_KEY = 'sb_publishable_yHZHAVA7OjJajQJfJ8zFAw_q2ld1l6M';
@@ -258,10 +259,15 @@ async function writeEhrScenarioFiles() {
 // to the whole-bank cases-data.js, so each case has its own file and history. An item no longer in the
 // database is moved to backup/deleted/ rather than removed.
 const ITEMS_DIR = path.join(REPO_DIR, 'backup', 'items');
+// What each item with a review note looked like before it (tools/review-baseline.js), for the studio's To review page.
+const BEFORE_DIR = path.join(REPO_DIR, 'backup', 'before');
+const readJSON = file => (fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null);
 const DELETED_DIR = path.join(REPO_DIR, 'backup', 'deleted');
 
 function writeItemFiles(bank) {
   let written = 0, moved = 0;
+  fs.mkdirSync(BEFORE_DIR, { recursive: true });
+  const keepBefore = new Set();
   for (const [row, items] of [['cases', bank.cases], ['standalone', bank.standalone]]) {
     const dir = path.join(ITEMS_DIR, row);
     fs.mkdirSync(dir, { recursive: true });
@@ -271,6 +277,13 @@ function writeItemFiles(bank) {
       const file = path.join(dir, `${safeId}.json`);
       keep.add(path.basename(file));
       const text = JSON.stringify(item, null, 2) + '\n';
+      const beforeFile = path.join(BEFORE_DIR, `${safeId}.json`);
+      const oldBefore = readJSON(beforeFile);
+      const before = nextBaseline(readJSON(file), item, oldBefore);
+      if (before) {
+        keepBefore.add(path.basename(beforeFile));
+        if (!oldBefore || !same(before, oldBefore)) fs.writeFileSync(beforeFile, JSON.stringify(before, null, 2) + '\n', 'utf8');
+      }
       if (!fs.existsSync(file) || fs.readFileSync(file, 'utf8') !== text) { fs.writeFileSync(file, text, 'utf8'); written++; }
     }
     for (const name of fs.readdirSync(dir)) {
@@ -281,6 +294,8 @@ function writeItemFiles(bank) {
       moved++;
     }
   }
+  // Reviewed or deleted items need no comparison any more (their versions stay in git history).
+  for (const name of fs.readdirSync(BEFORE_DIR)) if (name.endsWith('.json') && !keepBefore.has(name)) fs.unlinkSync(path.join(BEFORE_DIR, name));
   console.log(`Item files: ${written} written or updated in backup/items${moved ? `, ${moved} moved to backup/deleted` : ''}.`);
 }
 

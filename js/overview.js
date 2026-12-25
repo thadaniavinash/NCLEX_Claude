@@ -55,7 +55,9 @@ function renderOverview() {
         <td class="bar"><span class="meter" role="img" aria-label="${n} questions"><span class="meter-fill" style="width:${Math.round(n / typeMax * 100)}%"></span></span></td>
         <td class="num">${n}</td></tr>`).join('');
 
+  const toReview = itemsToReview().length;
   box.innerHTML = `
+    ${toReview ? `<div class="ehrs-notice info" role="note">${toReview === 1 ? '1 item was' : `${toReview} items were`} changed or added for you and not checked yet. <button type="button" class="app-btn small" data-nav-to="review">Review ${toReview === 1 ? 'it' : 'them'}</button></div>` : ''}
     <div class="stat-grid">${tiles.map(t => `
       <div class="stat-tile${t.tone ? ' tone-' + t.tone : ''}"><span class="stat-label">${t.label}</span><span class="stat-value">${t.value}</span><span class="stat-sub">${t.sub}</span></div>`).join('')}
     </div>

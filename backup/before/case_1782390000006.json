@@ -1,0 +1,756 @@
+{
+  "id": "case_1782390000006",
+  "unit": "Unit 5 (Integumentary Disorders and Burns)",
+  "title": "NURS 1017 Unit 5 Case Study 6",
+  "topic": "Unit 5 (Integumentary Disorders and Burns)",
+  "course": "NURS 1017",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "The nurse reviews the Nurses’ Notes. <b>Highlight</b> the findings that indicate the client is at risk for airway compromise or impaired gas exchange.",
+        "type": "highlight",
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 1 &mdash; Emergency Department, 0305.",
+        "explanation": "<p><b>Highlight these five findings:</b> oriented to person only; hoarse voice with a frequent cough; black-tinged sputum; singed nasal hairs and eyebrows with soot around the nose and mouth; and expiratory wheezes.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-inhalation-cues.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-inhalation-cues.svg\" alt=\"Diagram of a head, larynx, trachea and lungs with the inhalation injury findings labelled\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Smoke inhalation injury: D.R.'s findings from the face down to the lungs.</figcaption></figure><p><b>Why these findings</b></p><ul><li><b>Hoarse voice and frequent cough:</b> heat and smoke injure the larynx. Swelling there can progress within hours to stridor and complete airway obstruction, so hoarseness is a red-flag finding.</li><li><b>Black-tinged (carbonaceous) sputum:</b> soot in the sputum shows that smoke was inhaled below the vocal cords.</li><li><b>Singed nasal hairs and eyebrows; soot around the nose and mouth:</b> classic external signs of smoke and heat inhalation, especially after being trapped in an enclosed, smoke-filled room.</li><li><b>Expiratory wheezes:</b> bronchospasm and lower-airway irritation from inhaled smoke and chemicals.</li><li><b>Oriented to person only:</b> new confusion after smoke exposure suggests cerebral hypoxia from carbon monoxide (CO) and/or impaired gas exchange. It belongs to both Breathing and Disability in the ABCDE sequence.</li></ul><p>The headache and nausea in the same note are early signs of CO poisoning, explored in the next question.</p><p><b>Why the other phrases are not signs of airway compromise</b></p><ul><li><b>Tearful, asking about his dog:</b> an expected emotional response. He will need support once he is stable.</li><li><b>Chest pain 9/10:</b> comes from the partial-thickness (second-degree) burn of the anterior trunk, which is very painful because nerve endings are exposed. It needs treatment, but it is not a sign of airway compromise.</li><li><b>Circumferential full-thickness burn of the right arm:</b> a circulation concern (risk of compartment syndrome). A circumferential full-thickness burn of the <i>chest</i> could restrict breathing; one of the arm cannot.</li><li><b>Ring and watch on the burned arm:</b> they must come off before swelling starts, but they do not signal airway risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/burn-partial-thickness-hand.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/burn-partial-thickness-hand.jpg\" alt=\"Photograph of a partial-thickness burn with a blister on the back of a hand\" style=\"max-width: 100%; max-height: 320px; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A partial-thickness (second-degree) burn: red, moist and blistered, and very painful, like D.R.'s chest and abdomen. Photo: Kronoman, <a href=\"https://commons.wikimedia.org/wiki/File:Hand2ndburn.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>.</figcaption></figure>",
+        "highlightTabs": [
+          {
+            "id": "c1_ht1",
+            "title": "Nurses' Notes",
+            "content": "0305: Client is {tearful and repeatedly asking about his dog.} {Oriented to person only; unsure of the time or place.|correct} Reports headache and nausea. {Voice is hoarse and he has a frequent cough|correct}{producing black-tinged sputum.|correct} {Nasal hairs and eyebrows singed; soot around the nose and mouth.|correct} Face reddened and dry without blisters. {Expiratory wheezes heard bilaterally.|correct} Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; {rates chest pain 9/10.} {Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched.} {Wearing a wedding ring on the right hand and a metal watch on the right wrist.} Right radial pulse 2+; capillary refill 3 seconds."
+          }
+        ],
+        "maxCorrectSelections": null
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": ""
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    },
+    {
+      "step": 2,
+      "question": {
+        "stem": "For each assessment finding, click to specify whether it is consistent with <b>upper airway (inhalation) injury</b>, <b>carbon monoxide poisoning</b>, or <b>hypovolemia related to the burn injury</b>. Each finding may support more than one condition.",
+        "type": "matrix_mr",
+        "matrix": {
+          "rows": [
+            {
+              "text": "Hoarse voice",
+              "correctIndices": [
+                0
+              ]
+            },
+            {
+              "text": "Singed nasal hairs",
+              "correctIndices": [
+                0
+              ]
+            },
+            {
+              "text": "Headache and nausea",
+              "correctIndices": [
+                1
+              ]
+            },
+            {
+              "text": "Oriented to person only",
+              "correctIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "text": "SpO2 98% despite new confusion",
+              "correctIndices": [
+                1
+              ]
+            },
+            {
+              "text": "HR 122 beats/min with BP 104/66 mm Hg",
+              "correctIndices": [
+                2
+              ]
+            },
+            {
+              "text": "Hematocrit 0.53 L/L (53%)",
+              "correctIndices": [
+                2
+              ]
+            }
+          ],
+          "columns": [
+            "Upper airway (inhalation) injury",
+            "Carbon monoxide poisoning",
+            "Hypovolemia related to burn"
+          ],
+          "firstColumnHeader": "Finding / Action"
+        },
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 1 &mdash; Emergency Department, 0305. The nurse has reviewed the Nurses' Notes from 0305.",
+        "explanation": "<p><b>Correct answers</b></p><ul><li>Hoarse voice: upper airway (inhalation) injury</li><li>Singed nasal hairs: upper airway (inhalation) injury</li><li>Headache and nausea: carbon monoxide poisoning</li><li>Oriented to person only: upper airway (inhalation) injury <b>and</b> carbon monoxide poisoning</li><li>SpO<sub>2</sub> 98% despite new confusion: carbon monoxide poisoning</li><li>HR 122 beats/min with BP 104/66 mm Hg: hypovolemia related to the burn</li><li>Hematocrit 0.53 L/L (53%): hypovolemia related to the burn</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-co-pulse-ox.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-co-pulse-ox.svg\" alt=\"Diagram comparing oxyhemoglobin and carboxyhemoglobin, and a pulse oximeter reading with co-oximetry\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why a normal pulse oximeter reading does not rule out carbon monoxide poisoning.</figcaption></figure><p><b>Why</b></p><ul><li><b>Hoarse voice and singed nasal hairs:</b> direct evidence that hot gas and smoke reached the airway; swelling of the larynx causes the hoarseness.</li><li><b>Headache and nausea:</b> early, nonspecific symptoms of CO toxicity. CO binds hemoglobin about 200 times more tightly than oxygen, so less oxygen reaches the tissues.</li><li><b>Oriented to person only:</b> both apply. Confusion can come from hypoxemia caused by airway and lung injury, and from tissue hypoxia caused by CO.</li><li><b>SpO<sub>2</sub> 98%:</b> falsely reassuring. A standard pulse oximeter cannot tell carboxyhemoglobin from oxyhemoglobin and counts both as saturated. The carboxyhemoglobin (COHb) level on the blood gas drawn at 0320 (pending) is needed.</li><li><b>HR 122 beats/min with BP 104/66 mm Hg:</b> burns over 20% TBSA trigger a systemic inflammatory response. Plasma leaks out of the capillaries, intravascular volume falls, and hypovolemic (burn) shock can follow. Tachycardia with a narrowing pulse pressure is compensation. Pain and anxiety contribute, but with a burn this large, volume loss is the main cause.</li><li><b>Hematocrit 53%:</b> hemoconcentration. Plasma leaves the vessels while red cells stay, so the hematocrit rises as intravascular volume falls. Hemoglobin and hematocrit are monitored for fluid status.</li></ul><p style=\"font-size: 12px; color: #64748b;\"><i>Beyond the chapter: CO physiology and pulse oximetry are standard content.</i></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0305:</span><span class=\"nurse-note-text\">Client is tearful and repeatedly asking about his dog. Oriented to person only; unsure of the time or place. Reports headache and nausea. Voice is hoarse and he has a frequent cough producing black-tinged sputum. Nasal hairs and eyebrows singed; soot around the nose and mouth. Face reddened and dry without blisters. Expiratory wheezes heard bilaterally. Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; rates chest pain 9/10. Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched. Wearing a wedding ring on the right hand and a metal watch on the right wrist. Right radial pulse 2+; capillary refill 3 seconds.</span></p>"
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    },
+    {
+      "step": 3,
+      "question": {
+        "stem": "Complete the following sentences by choosing from the lists of options.",
+        "type": "dropdown_cloze",
+        "cloze": {
+          "text": "The client is at highest risk for [[drop0]] as evidenced by [[drop1]]. Once this is addressed, the nurse should next focus on the client's risk for [[drop2]] as evidenced by [[drop3]].",
+          "dropdowns": [
+            {
+              "options": [
+                {
+                  "text": "wound infection",
+                  "correct": false
+                },
+                {
+                  "text": "compartment syndrome of the right arm",
+                  "correct": false
+                },
+                {
+                  "text": "airway obstruction from upper airway edema",
+                  "correct": true
+                },
+                {
+                  "text": "hypothermia",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "the WBC of 11.2 × 10⁹/L",
+                  "correct": false
+                },
+                {
+                  "text": "the hoarse voice and black-tinged sputum",
+                  "correct": true
+                },
+                {
+                  "text": "the circumferential full-thickness burn of the right arm",
+                  "correct": false
+                },
+                {
+                  "text": "the temperature of 36.3° C",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "acute pain",
+                  "correct": false
+                },
+                {
+                  "text": "impaired skin integrity",
+                  "correct": false
+                },
+                {
+                  "text": "disturbed body image",
+                  "correct": false
+                },
+                {
+                  "text": "hypovolemic shock",
+                  "correct": true
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "the blistered anterior trunk",
+                  "correct": false
+                },
+                {
+                  "text": "the potassium of 5.3 mmol/L",
+                  "correct": false
+                },
+                {
+                  "text": "HR 122 beats/min, BP 104/66 mm Hg, and hematocrit 0.53 L/L",
+                  "correct": true
+                },
+                {
+                  "text": "the pain rating of 9/10",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            }
+          ],
+          "scoreGroups": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ]
+        },
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 1 &mdash; Emergency Department, 0305.",
+        "explanation": "<p><b>Correct answer:</b> The client is at highest risk for <b>airway obstruction from upper airway edema</b> as evidenced by <b>the hoarse voice and black-tinged sputum</b>. Once this is addressed, the nurse should next focus on the client's risk for <b>hypovolemic shock</b> as evidenced by <b>HR 122 beats/min, BP 104/66 mm Hg, and hematocrit 0.53 L/L</b>.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-abcde.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-abcde.svg\" alt=\"ABCDE table applied to this client&#x27;s findings\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">ABCDE applied to D.R.: the airway comes first, circulation (burn shock) second.</figcaption></figure><p><b>Why</b></p><ul><li><b>Airway first:</b> the nurse prioritizes with ABCDE; for burns, airway, breathing and circulation come first, followed by fluid resuscitation. After smoke inhalation, impaired gas exchange takes priority over impaired skin integrity. Upper-airway edema worsens over hours, so recognizing it early allows a controlled intubation before the airway is lost.</li><li><b>Circulation next:</b> with about 27% TBSA of partial- and full-thickness burns, large fluid shifts are expected. Tachycardia, a low-normal blood pressure and hemoconcentration show the volume loss; IV access and fluid resuscitation are the top priorities after the airway.</li></ul><p><b>Why the other choices are lower priority</b></p><ul><li><b>Wound infection</b> develops over days, not in the first hours.</li><li><b>Hypothermia</b> (Exposure in ABCDE) is a real risk, but it is managed after airway, breathing and circulation.</li><li><b>Compartment syndrome of the right arm</b> threatens a limb and needs frequent checks, but a threat to the airway threatens life.</li><li><b>Impaired skin integrity, acute pain and disturbed body image</b> are real needs, but none outranks the airway or circulation. Impaired skin integrity is the usual priority for smaller burns; it is displaced when the airway, breathing or circulation is at risk.</li><li><b>The other evidence</b> (temperature 36.3° C, WBC 11.2 × 10<sup>9</sup>/L, blistered trunk, pain 9/10, potassium 5.3 mmol/L from cell damage) needs monitoring but does not point to the most urgent risk.</li></ul>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0305:</span><span class=\"nurse-note-text\">Client is tearful and repeatedly asking about his dog. Oriented to person only; unsure of the time or place. Reports headache and nausea. Voice is hoarse and he has a frequent cough producing black-tinged sputum. Nasal hairs and eyebrows singed; soot around the nose and mouth. Face reddened and dry without blisters. Expiratory wheezes heard bilaterally. Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; rates chest pain 9/10. Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched. Wearing a wedding ring on the right hand and a metal watch on the right wrist. Right radial pulse 2+; capillary refill 3 seconds.</span></p>"
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    },
+    {
+      "step": 4,
+      "question": {
+        "stem": "The nurse plans the client's fluid resuscitation. Use the Nurses’ Notes (Phase 1), the Rule of Nines, and the provider's orders. Complete the following sentences by choosing from the lists of options.",
+        "type": "dropdown_cloze",
+        "cloze": {
+          "text": "The percentage of TBSA to include in the fluid resuscitation calculation is [[drop0]]. The total volume of Ringer's lactate prescribed for the first 24 hours is [[drop1]]. Half of this volume, [[drop2]], is to be infused over the first 8 hours, timed from [[drop3]]. The nurse will titrate the infusion as prescribed to maintain a urine output of at least [[drop4]].",
+          "dropdowns": [
+            {
+              "options": [
+                {
+                  "text": "18%",
+                  "correct": false
+                },
+                {
+                  "text": "27%",
+                  "correct": true
+                },
+                {
+                  "text": "31.5%",
+                  "correct": false
+                },
+                {
+                  "text": "36%",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "4,320 mL",
+                  "correct": false
+                },
+                {
+                  "text": "8,640 mL",
+                  "correct": true
+                },
+                {
+                  "text": "10,080 mL",
+                  "correct": false
+                },
+                {
+                  "text": "11,520 mL",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "2,160 mL",
+                  "correct": false
+                },
+                {
+                  "text": "4,320 mL",
+                  "correct": true
+                },
+                {
+                  "text": "5,040 mL",
+                  "correct": false
+                },
+                {
+                  "text": "5,760 mL",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "the time the IV was started",
+                  "correct": false
+                },
+                {
+                  "text": "0300 (arrival in the ED)",
+                  "correct": false
+                },
+                {
+                  "text": "0215 (time of injury)",
+                  "correct": true
+                },
+                {
+                  "text": "the time the order was written",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            },
+            {
+              "options": [
+                {
+                  "text": "20 mL/h",
+                  "correct": false
+                },
+                {
+                  "text": "40 mL/h",
+                  "correct": true
+                },
+                {
+                  "text": "100 mL/h",
+                  "correct": false
+                },
+                {
+                  "text": "160 mL/h",
+                  "correct": false
+                }
+              ],
+              "placeholder": "Select..."
+            }
+          ]
+        },
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 2 &mdash; Emergency Department, 0340. The nurse has reviewed the Nurses' Notes from 0340, the Laboratory Results from 0335, and the Provider Orders from 0340.",
+        "explanation": "<p><b>Correct answer:</b> 27%; 8,640 mL; 4,320 mL; timed from 0215 (time of injury); at least 40 mL/h.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-rule-of-nines.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-rule-of-nines.svg\" alt=\"Rule of Nines body chart, front and back, with this client&#x27;s burns shaded\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Rule of Nines: only the partial- and full-thickness burns count.</figcaption></figure><p><b>Step 1: the percentage of TBSA</b></p><ul><li>Anterior trunk (chest and abdomen) 18% + the whole right arm, front 4.5% and back 4.5% = <b>27%</b>.</li><li>The face is a superficial (first-degree) burn: red, dry, no blisters. Superficial burns are <b>not</b> counted in resuscitation calculations; adding the face gives the 31.5% distractor, and 18% leaves out the arm.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-burn-depth.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-burn-depth.svg\" alt=\"Cross-section of skin showing superficial, partial-thickness and full-thickness burn depths\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Burn depth decides what counts: D.R.'s face, chest and abdomen, and right arm.</figcaption></figure><p><b>Step 2: the volumes and the clock</b></p><ul><li><b>8,640 mL:</b> Parkland formula, 4 mL × 80 kg × 27 = 8,640 mL of Ringer's lactate over 24 hours.</li><li><b>4,320 mL:</b> half is given in the first 8 hours; the other 4,320 mL over the next 16 hours.</li><li><b>Timed from 0215:</b> the 8-hour clock starts at the time of the burn, not at arrival, when the IV is started or when the order is written. The first half must be in by 1015; because time has already passed, the hourly rate must make up for it.</li><li><b>At least 40 mL/h:</b> the adult target is about 0.5 mL/kg/h (0.5 × 80 kg). Urine output is the key guide for titrating the infusion. Output well above 1 mL/kg/h (for example 100 to 160 mL/h) suggests over-resuscitation, which worsens edema.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-parkland-timeline.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-parkland-timeline.svg\" alt=\"Timeline from 0215 showing 4,320 mL in the first 8 hours and 4,320 mL over the next 16 hours\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The first half is due by 1015, 8 hours after the burn, whatever time the infusion starts.</figcaption></figure><p style=\"font-size: 12px; color: #64748b;\"><i>Beyond the chapter: the Parkland formula and urine-output targets are standard burn-care practice (Parkland/Baxter; American Burn Association guidance, where current protocols often start at 2 to 4 mL/kg/%TBSA and titrate to urine output). The Rule of Nines is from the chapter.</i></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0335</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.30</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.38–7.46</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">32–45 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 mm Hg (on non-rebreather)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">83–116 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>-</sup></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">21–32 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Carboxyhemoglobin (COHb)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">19%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Less than 3% (non-smoker)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0305:</span><span class=\"nurse-note-text\">Client is tearful and repeatedly asking about his dog. Oriented to person only; unsure of the time or place. Reports headache and nausea. Voice is hoarse and he has a frequent cough producing black-tinged sputum. Nasal hairs and eyebrows singed; soot around the nose and mouth. Face reddened and dry without blisters. Expiratory wheezes heard bilaterally. Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; rates chest pain 9/10. Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched. Wearing a wedding ring on the right hand and a metal watch on the right wrist. Right radial pulse 2+; capillary refill 3 seconds.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0340:</span><span class=\"nurse-note-text\">Client's voice is more hoarse and a high-pitched inspiratory sound is now audible at rest. Oxygen changed to a non-rebreather mask. The provider, respiratory therapist, and anesthesia are preparing for endotracheal intubation. Right hand: fingers cool and pale, capillary refill 5 seconds, right radial pulse faint (1+); client reports numbness and tingling in the right fingers; right forearm feels tense on palpation. Two large-bore IV catheters inserted in unburned skin of the left arm.</span></p>"
+          },
+          {
+            "id": "c1_orders",
+            "title": "Provider Orders",
+            "content": "<p><b>0340:</b></p><ul><li>Oxygen 100% via non-rebreather mask until airway secured</li><li>Ringer's lactate (lactated Ringer's) per Parkland formula: 4 mL &times; kg &times; %TBSA (partial- and full-thickness burns only); titrate to urine output</li><li>Insert indwelling urinary catheter; hourly urine output</li><li>NPO; nasogastric tube to low intermittent suction</li><li>Morphine 2&ndash;4 mg IV every 1 hour PRN pain</li><li>Tetanus toxoid IM</li><li>Chest x-ray; 12-lead ECG</li><li>Arrange transfer to regional burn centre</li></ul>"
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    },
+    {
+      "step": 5,
+      "question": {
+        "stem": "For each nursing action, click to specify whether it is <b>indicated</b>, <b>contraindicated</b>, or <b>nonessential</b> for the client at this time.",
+        "type": "matrix_mc",
+        "matrix": {
+          "rows": [
+            {
+              "text": "Notify the provider immediately about the right-hand findings",
+              "correctIndex": 0
+            },
+            {
+              "text": "Remove the wedding ring and watch from the right hand and wrist",
+              "correctIndex": 0
+            },
+            {
+              "text": "Elevate the right arm on pillows above the level of the heart",
+              "correctIndex": 0
+            },
+            {
+              "text": "Apply a snug elastic compression wrap to the right arm to limit swelling",
+              "correctIndex": 1
+            },
+            {
+              "text": "Continue 100% oxygen via non-rebreather mask until the airway is secured",
+              "correctIndex": 0
+            },
+            {
+              "text": "Administer the prescribed morphine intramuscularly into the unburned thigh",
+              "correctIndex": 1
+            },
+            {
+              "text": "Apply ice packs to the blistered chest to relieve pain",
+              "correctIndex": 1
+            },
+            {
+              "text": "Offer small sips of an electrolyte drink to replace fluid losses",
+              "correctIndex": 1
+            },
+            {
+              "text": "Teach active range-of-motion exercises for the right hand",
+              "correctIndex": 2
+            },
+            {
+              "text": "Cover the burns with clean, dry dressings or sheets and keep the room warm",
+              "correctIndex": 0
+            }
+          ],
+          "columns": [
+            "Indicated",
+            "Contraindicated",
+            "Nonessential"
+          ],
+          "firstColumnHeader": "Finding / Action"
+        },
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 2 &mdash; Emergency Department, 0340.",
+        "explanation": "<p><b>Correct answers</b></p><ul><li><b>Indicated:</b> notify the provider immediately about the right-hand findings; remove the ring and watch; elevate the right arm above the heart; continue 100% oxygen by non-rebreather mask; cover the burns with clean, dry dressings or sheets and keep the room warm.</li><li><b>Contraindicated:</b> a snug elastic compression wrap; morphine intramuscularly; ice packs on the chest; sips of an electrolyte drink.</li><li><b>Nonessential:</b> teaching active range-of-motion exercises for the right hand.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u5c6-escharotomy.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u5c6-escharotomy.svg\" alt=\"Cross-sections of a burned arm showing stiff eschar, swelling underneath, and escharotomy incisions\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A circumferential full-thickness burn: the stiff eschar cannot stretch as the tissue swells.</figcaption></figure><p><b>Why</b></p><ul><li><b>Notify the provider (indicated):</b> cool, pale fingers, capillary refill of 5 seconds, a faint pulse, numbness and tingling, and a tense forearm under a circumferential full-thickness burn signal impending compartment syndrome. The expected treatment is an escharotomy, an incision through the inelastic eschar.</li><li><b>Remove the ring and watch (indicated):</b> clothing and jewelry near the burn are removed; once edema develops, a ring or watch acts as a tourniquet.</li><li><b>Elevate the arm (indicated):</b> elevation above heart level limits edema formation.</li><li><b>Compression wrap (contraindicated):</b> anything constricting raises the compartment pressure that is already compromising perfusion.</li><li><b>100% oxygen (indicated):</b> the COHb of 19% confirms CO poisoning. High-flow oxygen shortens the half-life of carboxyhemoglobin (from about 4 to 6 hours on room air to about 1 to 1½ hours) and continues until the airway is secured and the COHb falls.</li><li><b>IM morphine (contraindicated):</b> during burn shock, muscle perfusion is poor, so IM absorption is unreliable: little early relief, then possible delayed, excessive absorption once perfusion returns. Opioids are given IV, as ordered.</li><li><b>Ice packs (contraindicated):</b> ice causes vasoconstriction that can deepen the injury, and over a 27% TBSA burn it promotes hypothermia. Burns are cooled with room-temperature water or saline to stop the burning process, not with ice.</li><li><b>Electrolyte drink (contraindicated):</b> the client is NPO with a nasogastric tube ordered; intubation is imminent, and large burns commonly cause paralytic ileus. Resuscitation is IV.</li><li><b>Range-of-motion teaching (nonessential now):</b> important later, when physical and occupational therapy prevent contractures, but not during an airway emergency with a compromised arm.</li><li><b>Clean, dry coverage and a warm room (indicated):</b> protects the wounds from contamination and limits heat loss; hypothermia is a complication of severe burns.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/burn-full-thickness-foot.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/burn-full-thickness-foot.jpg\" alt=\"Photograph of a full-thickness burn with dry, leathery, yellow-white eschar\" style=\"max-width: 100%; max-height: 320px; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A full-thickness (third-degree) burn: dry, leathery eschar that does not blanch and has no sensation. Around a whole limb, this stiff eschar acts like a tourniquet as the tissue beneath swells. Photo: Craig0927, <a href=\"https://commons.wikimedia.org/wiki/File:8-day-old-3rd-degree-burn.jpg\" target=\"_blank\" rel=\"noopener\">Wikimedia Commons</a>, public domain.</figcaption></figure><p style=\"font-size: 12px; color: #64748b;\"><i>Beyond the chapter: limb elevation, the CO half-life figures and IM absorption in shock are standard content.</i></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0335</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.30</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.38–7.46</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">32–45 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 mm Hg (on non-rebreather)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">83–116 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>-</sup></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">21–32 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Carboxyhemoglobin (COHb)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">19%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Less than 3% (non-smoker)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0305:</span><span class=\"nurse-note-text\">Client is tearful and repeatedly asking about his dog. Oriented to person only; unsure of the time or place. Reports headache and nausea. Voice is hoarse and he has a frequent cough producing black-tinged sputum. Nasal hairs and eyebrows singed; soot around the nose and mouth. Face reddened and dry without blisters. Expiratory wheezes heard bilaterally. Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; rates chest pain 9/10. Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched. Wearing a wedding ring on the right hand and a metal watch on the right wrist. Right radial pulse 2+; capillary refill 3 seconds.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0340:</span><span class=\"nurse-note-text\">Client's voice is more hoarse and a high-pitched inspiratory sound is now audible at rest. Oxygen changed to a non-rebreather mask. The provider, respiratory therapist, and anesthesia are preparing for endotracheal intubation. Right hand: fingers cool and pale, capillary refill 5 seconds, right radial pulse faint (1+); client reports numbness and tingling in the right fingers; right forearm feels tense on palpation. Two large-bore IV catheters inserted in unburned skin of the left arm.</span></p>"
+          },
+          {
+            "id": "c1_orders",
+            "title": "Provider Orders",
+            "content": "<p><b>0340:</b></p><ul><li>Oxygen 100% via non-rebreather mask until airway secured</li><li>Ringer's lactate (lactated Ringer's) per Parkland formula: 4 mL &times; kg &times; %TBSA (partial- and full-thickness burns only); titrate to urine output</li><li>Insert indwelling urinary catheter; hourly urine output</li><li>NPO; nasogastric tube to low intermittent suction</li><li>Morphine 2&ndash;4 mg IV every 1 hour PRN pain</li><li>Tetanus toxoid IM</li><li>Chest x-ray; 12-lead ECG</li><li>Arrange transfer to regional burn centre</li></ul>"
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    },
+    {
+      "step": 6,
+      "question": {
+        "stem": "For each finding on post-injury day 5, click to specify whether it indicates that the plan of care has been <b>effective</b> or <b>not effective</b>.",
+        "type": "matrix_mc",
+        "matrix": {
+          "rows": [
+            {
+              "text": "Urine output averaging 55 mL/h over the past 24 hours",
+              "correctIndex": 0
+            },
+            {
+              "text": "Right hand warm, capillary refill 2 seconds, right radial pulse 2+",
+              "correctIndex": 0
+            },
+            {
+              "text": "SpO2 96% on O2 2 L/min nasal cannula; lungs clear; speaks in full sentences",
+              "correctIndex": 0
+            },
+            {
+              "text": "Pain rated 3/10 during a dressing change after IV morphine 30 minutes beforehand",
+              "correctIndex": 0
+            },
+            {
+              "text": "Green-yellow, foul-smelling drainage from the chest wound; redness extending 2 cm beyond the wound edge",
+              "correctIndex": 1
+            },
+            {
+              "text": "Temperature 38.9° C; WBC 17.4 × 10⁹/L",
+              "correctIndex": 1
+            }
+          ],
+          "columns": [
+            "Effective",
+            "Not effective"
+          ],
+          "firstColumnHeader": "Finding / Action"
+        },
+        "options": [
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          },
+          {
+            "text": "",
+            "correct": false
+          }
+        ],
+        "footnote": "Adapted from OpenStax <i>Medical-Surgical Nursing</i> (2024), Chapter 14 &mdash; Integumentary System (CC BY-NC-SA 4.0). This derivative work is licensed CC BY-NC-SA 4.0.",
+        "preamble": "Phase 3 &mdash; Regional Burn Centre, Post-injury Day 5. The nurse has reviewed the Progress Notes from Post-injury Day 5.",
+        "explanation": "<p><b>Correct answers</b></p><ul><li><b>Effective:</b> urine output averaging 55 mL/h; right hand warm with capillary refill of 2 seconds and pulse 2+; SpO<sub>2</sub> 96% on 2 L/min with clear lungs and full sentences; pain 3/10 during the dressing change.</li><li><b>Not effective:</b> green-yellow, foul-smelling drainage with redness 2 cm beyond the wound edge; temperature 38.9° C with WBC 17.4 × 10<sup>9</sup>/L.</li></ul><p><b>Why</b></p><ul><li><b>Urine output 55 mL/h:</b> above the 40 mL/h (0.5 mL/kg/h) target, showing adequate renal perfusion after resuscitation.</li><li><b>Warm hand, brisk refill, palpable pulse:</b> meets the outcome of no signs of compartment syndrome (no swelling, no decreased pulses) after the escharotomy.</li><li><b>SpO<sub>2</sub> 96%, clear lungs, full sentences:</b> gas exchange and airway patency are restored after extubation.</li><li><b>Pain 3/10 during the dressing change:</b> analgesia given at least 30 minutes before burn care keeps pain tolerable before, during and after dressing changes.</li><li><b>Purulent, foul drainage with spreading redness:</b> yellow or green, foul-smelling drainage and increasing erythema are signs of burn-wound infection. The nurse notifies the provider (a wound culture and antimicrobials are likely).</li><li><b>Fever with WBC 17.4 × 10<sup>9</sup>/L:</b> the goal is a WBC within the normal range. Fever and leukocytosis with a purulent wound suggest infection and possible sepsis, so the nurse escalates promptly.</li></ul>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "c1_hp",
+            "title": "History and Physical",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">History and Physical:</span><span class=\"nurse-note-text\">46-year-old male brought in by EMS after a house fire that began at approximately 0215. Firefighters found him in a smoke-filled bedroom. Medical history: hypertension (lisinopril 10 mg daily). No known drug allergies. Tetanus immunization status unknown. Stated weight 80 kg.</span></p>"
+          },
+          {
+            "id": "c1_vs",
+            "title": "Vital Signs",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0305</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.3° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">122 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>SpO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on O<sub>2</sub> 4 L/min nasal cannula (applied by EMS)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9/10 (chest)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0320</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">171 g/L (17.1 g/dL)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">135&ndash;175 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.53 L/L (53%)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.38–0.50 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>WBC</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">11.2 &times; 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–10.5 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">137 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">136–146 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.5–5.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>ABG with carboxyhemoglobin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Drawn &mdash; pending</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"></td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Test</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0335</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.30</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.38–7.46</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">32–45 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 mm Hg (on non-rebreather)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">83–116 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>-</sup></b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">21–32 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Carboxyhemoglobin (COHb)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">19%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Less than 3% (non-smoker)</td></tr></tbody></table>"
+          },
+          {
+            "id": "c1_notes",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0305:</span><span class=\"nurse-note-text\">Client is tearful and repeatedly asking about his dog. Oriented to person only; unsure of the time or place. Reports headache and nausea. Voice is hoarse and he has a frequent cough producing black-tinged sputum. Nasal hairs and eyebrows singed; soot around the nose and mouth. Face reddened and dry without blisters. Expiratory wheezes heard bilaterally. Anterior chest and abdomen bright red and moist with intact blisters of varying size; blanches with pressure; rates chest pain 9/10. Entire right arm, circumferentially from shoulder to wrist, is waxy white and tan, dry, leathery, and nonblanchable; no pain when touched. Wearing a wedding ring on the right hand and a metal watch on the right wrist. Right radial pulse 2+; capillary refill 3 seconds.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0340:</span><span class=\"nurse-note-text\">Client's voice is more hoarse and a high-pitched inspiratory sound is now audible at rest. Oxygen changed to a non-rebreather mask. The provider, respiratory therapist, and anesthesia are preparing for endotracheal intubation. Right hand: fingers cool and pale, capillary refill 5 seconds, right radial pulse faint (1+); client reports numbness and tingling in the right fingers; right forearm feels tense on palpation. Two large-bore IV catheters inserted in unburned skin of the left arm.</span></p>"
+          },
+          {
+            "id": "c1_orders",
+            "title": "Provider Orders",
+            "content": "<p><b>0340:</b></p><ul><li>Oxygen 100% via non-rebreather mask until airway secured</li><li>Ringer's lactate (lactated Ringer's) per Parkland formula: 4 mL &times; kg &times; %TBSA (partial- and full-thickness burns only); titrate to urine output</li><li>Insert indwelling urinary catheter; hourly urine output</li><li>NPO; nasogastric tube to low intermittent suction</li><li>Morphine 2&ndash;4 mg IV every 1 hour PRN pain</li><li>Tetanus toxoid IM</li><li>Chest x-ray; 12-lead ECG</li><li>Arrange transfer to regional burn centre</li></ul>"
+          },
+          {
+            "id": "c1_notes3",
+            "title": "Progress Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Post-injury Day 5:</span><span class=\"nurse-note-text\">Right-arm escharotomy was performed on arrival at the burn centre. Client was extubated on day 3. Morphine IV given 30 minutes before each dressing change. Silver sulfadiazine and nonadherent dressings applied to the anterior trunk twice daily. Today's assessment findings are shown below.</span></p><p>Urine output averaging 55 mL/h over the past 24 hours. Right hand warm, capillary refill 2 seconds, right radial pulse 2+. SpO2 96% on O2 2 L/min nasal cannula; lungs clear; speaks in full sentences. Pain rated 3/10 during a dressing change after IV morphine 30 minutes beforehand. Green-yellow, foul-smelling drainage from the chest wound; redness extending 2 cm beyond the wound edge. Temperature 38.9° C; WBC 17.4 × 10⁹/L.</p>"
+          }
+        ],
+        "intro": "The nurse is caring for a 46-year-old male client brought to the ED after a house fire, with suspected inhalation injury."
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Integumentary Disorders and Burns)",
+  "description": "A 46-year-old male client with flame burns and suspected inhalation injury, from the emergency department through fluid resuscitation and early burn-centre recovery.",
+  "availability": "all",
+  "updatedAt": "2026-11-26T22:13:42.945Z"
+}

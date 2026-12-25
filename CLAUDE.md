@@ -195,6 +195,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   open-and-save changes nothing, no case screen drops chart content. Expected: 0 failures, 3 known incomplete items. (Since the September
   2026 content sync it also reports 2 stand-alone items whose chart tab the editor changes on save.)
 - `node tools/check-access.js`: Student access, codes, what each site shows (see "Platform").
+- `node tools/check-review.js`: To review page, comparisons, which version is kept as "before".
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -577,7 +578,7 @@ The old hard-coded admin password is still in git history; the user was told to 
     remain, mostly overriding inline styles from content and JS, so they go away only once those inline
     styles become classes. The editor is still written dark-first (see "Design system").
 11. Accessibility: almost no ARIA labels; drag-and-drop questions lack keyboard support.
-12. Done (Dec 2026): `.github/workflows/checks.yml` runs check-ehr, check-ehr-studio, check-saving and check.js
+12. Done (Dec 2026): `.github/workflows/checks.yml` runs check-ehr, check-ehr-studio, check-review, check-saving and check.js
     on every push to main (not for backup/, drafts/ or Markdown-only changes) and on pull requests.
 13. Done (Dec 2026): both workflows use checkout/setup-node v5 on Node 24.
 
@@ -668,6 +669,18 @@ Done (authoring, September 2026):
   popover lists the note and has "Mark as reviewed" (removes it; save to keep). Students never see it
   (`authorReviewNote` in data.js; not used by the player). Like all content, it is in the public data.
 - Bowtie option fields grow to show long text.
+- Review tools (Dec 2026, user request): studio page **To review** (`./?studio&page=review`, `js/review.js`; count in the menu,
+  notice on Overview) lists every item with an `authorReview` note: filters by kind and unit, "See changes", Edit, "Mark as
+  reviewed" for one or for all ticked items, Undo. Marking removes the note only (`updatedAt` is not touched, so students'
+  unfinished sessions survive) and first takes in what was saved elsewhere (`refreshBankRow`); items changed meanwhile keep
+  their note. `js/compare.js` shows Before | Now per screen with the changed words marked; a chart change repeated on later
+  screens is shown once. The "before" version is `backup/before/<id>.json`: the last version without a note, or the first
+  version of an item added with one (`tools/review-baseline.js`, written by the workflow's `download`, so run `download` after
+  every `patch`; new notes should keep the old note's text in front of theirs unless the item was reviewed). The Review tag in the Question bank and the editor's review
+  popover ("See what changed") use the same comparison.
+- Studio copies of built-in EHR scenarios carry `builtInVersion` (the file version they came from). When the file's `version` is higher,
+  the EHR scenarios page says the copy is out of date: See the differences, Use the built-in version (old copy downloaded
+  first), Keep my copy (`ehrOutdatedCopy` in `js/ehr-studio.js`). So always raise a scenario's `version` when its file changes.
 - Answer options (select all, multiple choice, select N, trend) and ordered-response steps are text boxes that
   grow to show the whole text (October 2026). Enter goes to the next option/step or adds one after the last;
   Backspace in an empty one removes it; line breaks become spaces (they are shown as plain text). An option's

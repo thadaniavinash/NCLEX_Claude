@@ -1327,6 +1327,8 @@ async function ehrSave(force) {
     s.version = (before.version || 1) + 1;
     bumped = true;
   }
+  // Which version of the built-in file this copy started from (ehrOutdatedCopy in ehr-studio.js).
+  if (before && s.builtInVersion == null && ehrStudio.files.some(f => f.id === s.id)) s.builtInVersion = before.version || 1;
   ehrEd.saving = true;
   ehrEd.status = null;
   ehrUpdateStatus();

@@ -93,6 +93,16 @@ function ehrScenarioEntries() {
   return list.sort((a, b) => String(a.data.title || a.id).localeCompare(String(b.data.title || b.id)));
 }
 
+// A studio copy hides the built-in file with the same id. When the file has been updated since the copy was
+// made, returns { from, file } (the version the copy started from, the newer file).
+function ehrOutdatedCopy(entry) {
+  if (entry.source !== 'db') return null;
+  const file = ehrStudio.files.find(f => f.id === entry.id);
+  if (!file) return null;
+  const from = entry.data.builtInVersion || entry.data.version || 1;
+  return (file.data.version || 1) > from ? { from, file: file.data } : null;
+}
+
 function ehrEntryById(id) {
   if (ehrStudio.newScenario && ehrStudio.newScenario.data.id === id) {
     return { id, data: ehrStudio.newScenario.data, source: 'new', published: ehrStudio.newScenario.published, rev: null, updatedAt: null, replacesFile: false };
@@ -296,10 +306,19 @@ async function renderEhrScenarios() {
       </td></tr>`;
   }).join('');
 
+  const outdated = entries.map(e => ({ e, old: ehrOutdatedCopy(e) })).filter(x => x.old).map(({ e, old }) => {
+    const off = canSaveEhrScenarios() ? '' : 'disabled';
+    const act = (action, label) => `<button type="button" class="app-btn small" data-ehr-action="${action}" data-id="${ehrEsc(e.id)}" ${action === 'compare' ? '' : off}>${label}</button>`;
+    return `<div class="ehrs-notice" role="note"><strong>${ehrEsc(e.data.title || e.id)}: your studio copy is out of date.</strong>
+      It was made from version ${ehrEsc(old.from)} of the built-in scenario, which is now at version ${ehrEsc(old.file.version)}. ${ehrEntryShown(e) ? 'Students still get your copy.' : 'Links and codes still open your copy.'}
+      <span class="ehrs-row ehrs-outdated">${act('compare', 'See the differences')}${act('use-built-in', 'Use the built-in version')}${act('keep-copy', 'Keep my copy')}</span></div>`;
+  }).join('');
+
   const courses = Object.keys(CURRICULUM_COURSES).concat(['Others']);
   const copyChoices = entries.map(e => `<option value="${ehrEsc(e.id)}">Copy of “${ehrEsc(e.data.title || e.id)}”</option>`).join('');
   box.innerHTML = `
     ${reason ? `<div class="ehrs-notice" role="note">${ehrEsc(reason)}</div>` : ''}
+    ${outdated}
     <div class="ehrs-toolbar">
       <button type="button" class="app-btn primary" data-ehr-action="new">New scenario</button>
       <label class="app-btn" for="ehr-import-input">Import JSON</label>
@@ -370,12 +389,46 @@ async function onEhrListClick(e) {
     data.id = ehrUniqueId(`${entry.id}-copy`);
     data.title = `${entry.data.title || entry.id} (copy)`;
     data.version = 1;
+    delete data.builtInVersion;
     startNewEhrScenario(data);
     return;
   }
   if (action === 'share') {
     openShareDialog(null, { title: entry.data.title || id, kind: 'EHR scenario', code: Platform.code('E', id),
       note: `${ehrEntryShown(entry) ? 'Also in the list of scenarios.' : 'Hidden from the list of scenarios. Only students with the code or link can open it.'} Each student moves through the shift at their own pace; to move the class together, use “Run with a class” in the ⋯ menu.` });
+    return;
+  }
+  if (action === 'compare') {
+    const old = ehrOutdatedCopy(entry);
+    if (old) openCompareDialog(entry.data.title || id, compareHTML(compareScenarios(entry.data, old.file), ['Your studio copy', `Built-in version ${old.file.version}`]),
+      'What the built-in scenario has that your copy does not, and the other way round.');
+    return;
+  }
+  if (action === 'use-built-in' || action === 'keep-copy') {
+    const old = ehrOutdatedCopy(entry);
+    if (!old) return;
+    if (action === 'use-built-in' && btn.dataset.confirm !== '1') {
+      btn.dataset.confirm = '1';
+      btn.textContent = 'Replace my copy: click again (it is downloaded first)';
+      return;
+    }
+    const data = ehrCopy(action === 'use-built-in' ? old.file : entry.data);
+    data.builtInVersion = old.file.version || 1;
+    if (action === 'use-built-in') {
+      if (readEhrDrafts()[id]) { showToast('This scenario has unsaved changes in this browser. Open it and save or discard them first.', 'error'); return; }
+      downloadEhrScenarioJSON(entry.data);
+      // Students' saved work belongs to a version number: never go back to one the copy has used.
+      data.version = Math.max(old.file.version || 1, (entry.data.version || 1) + 1);
+    }
+    btn.disabled = true;
+    const result = await saveEhrScenarioRow({ id, data, published: entry.published, rev: entry.rev });
+    if (result.ok) {
+      rememberEhrRow(result.row);
+      showToast(action === 'use-built-in' ? 'Your copy now matches the built-in scenario. The old copy was downloaded to your computer.' : 'Kept. You will be told again when the built-in scenario changes next.');
+    } else {
+      showToast(ehrSaveFailureText(result), 'error');
+    }
+    renderEhrScenarios();
     return;
   }
   if (action === 'delete') {
@@ -416,6 +469,7 @@ function onEhrNewSubmit(e) {
     data.title = title;
     data.course = form.course.value;
     data.version = 1;
+    delete data.builtInVersion;
   } else {
     data = blankEhrScenario(null, title, form.course.value);
   }

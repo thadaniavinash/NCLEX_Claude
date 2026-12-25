@@ -30,6 +30,7 @@ async function initApp() {
   initShareDialog();
   initProgressEvents();
   initOverviewEvents();
+  initReviewPage();
   initEhrStudioEvents();
   initStudentAccessEvents();
   initCalculator();
@@ -111,7 +112,7 @@ if (document.readyState === 'loading') {
 
 // Screens inside the app frame (top bar + sidebar) and the area whose navigation they show.
 // The exam player and the editor fill the whole window instead.
-const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
+const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', review: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
 
 // Whether this visitor may use the Practise page (see studentPortalOpen in js/state.js).
 function studentPortalOpenForViewer() {
@@ -147,6 +148,7 @@ function switchView(viewId) {
   if (typeof renderAccountButton === 'function') renderAccountButton();
   if (viewId !== 'signin') document.title = `${APP_NAME} · ${APP_TAGLINE}`;
   recordViewInHistory(viewId);
+  if (area === 'studio') refreshReviewCount();
 
   if (viewId === 'dashboard') {
     renderDashboard();
@@ -159,6 +161,8 @@ function switchView(viewId) {
     renderProgressView();
   } else if (viewId === 'overview') {
     renderOverview();
+  } else if (viewId === 'review') {
+    renderReviewPage();
   } else if (viewId === 'ehr') {
     renderEhrScenarios();
   } else if (viewId === 'ehredit') {

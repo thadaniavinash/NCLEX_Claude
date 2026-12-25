@@ -278,6 +278,34 @@ async function simulate(route) {
   await page.waitForTimeout(300);
   check('second click: copy downloaded, row deleted', /heart-failure-evening/.test(download.suggestedFilename()) && !db.rows.some(r => r.id === 'heart-failure-evening'));
 
+  // 14b. A studio copy older than the built-in scenario: notice, comparison, keep, replace.
+  const pn = db.rows.find(r => r.id === 'pneumonia-day-shift');
+  check('a studio copy remembers the built-in version it came from', pn.data.builtInVersion === PNEUMONIA.version, String(pn.data.builtInVersion));
+  await openList();
+  check('up-to-date copy: no notice', !(await page.isVisible('[data-ehr-action="use-built-in"]')));
+  pn.data.builtInVersion = PNEUMONIA.version - 1;
+  pn.rev += 1;
+  await openList();
+  check('older copy: notice shown', /studio copy is out of date/.test(await page.textContent('#ehr-content')));
+  await page.click('[data-ehr-action="compare"]');
+  const diff = await page.textContent('#compare-dialog');
+  check('the comparison shows the changed title and topic', /\(studio\)/.test(diff) && /Draft topic/.test(diff) && !/builtInVersion/.test(diff));
+  await page.click('[data-compare-close]');
+  await page.click('[data-ehr-action="keep-copy"]');
+  await page.waitForTimeout(300);
+  check('"Keep my copy": content kept, notice gone', /\(studio\)/.test(pn.data.title) && pn.data.builtInVersion === PNEUMONIA.version && !(await page.isVisible('[data-ehr-action="keep-copy"]')));
+  pn.data.builtInVersion = PNEUMONIA.version - 1;
+  pn.rev += 1;
+  const usedVersion = pn.data.version;
+  await openList();
+  await page.click('[data-ehr-action="use-built-in"]');
+  check('"Use the built-in version": first click only asks', /\(studio\)/.test(pn.data.title));
+  const [oldCopy] = await Promise.all([page.waitForEvent('download'), page.click('[data-ehr-action="use-built-in"]')]);
+  await page.waitForTimeout(300);
+  check('second click: old copy downloaded, built-in content saved with a higher version', /pneumonia/.test(oldCopy.suggestedFilename())
+    && JSON.stringify({ ...pn.data, version: 0, builtInVersion: 0 }) === JSON.stringify({ ...PNEUMONIA, version: 0, builtInVersion: 0 })
+    && pn.data.version === usedVersion + 1 && !(await page.isVisible('[data-ehr-action="use-built-in"]')));
+
   // 15. A non-admin token cannot write.
   const res = await page.evaluate(async () => {
     storeAuthSession({ access_token: 'student-token', refresh_token: 'r', expires_at: Date.now() + 3600e3 });

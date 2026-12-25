@@ -6,6 +6,7 @@
                      ./?page=practise    Practise (session builder)
      studio          ./?studio           Overview   (./?author=1 and ./?studio=1 still work)
                      ./?studio&page=bank Question bank
+                     ./?studio&page=review To review (items with a note to the author)
                      ./?studio&page=ehr  EHR scenarios (&edit=<id>: the scenario editor)
                      ./?studio&page=access, labs, values   Student access, Virtual labs, Lab values
    The sign-in page keeps the address of the studio page it leads to.
@@ -23,6 +24,7 @@ const ROUTED_VIEWS = {
   student: 'page=practise',
   overview: 'studio',
   dashboard: 'studio&page=bank',
+  review: 'studio&page=review',
   ehr: 'studio&page=ehr',
   ehredit: 'studio&page=ehr',
   access: 'studio&page=access',
@@ -56,7 +58,7 @@ function viewFromUrl(search) {
       if (params.get('edit') && typeof ehrStudio !== 'undefined') { ehrStudio.editId = params.get('edit'); return 'ehredit'; }
       return 'ehr';
     }
-    if (['access', 'labs', 'values'].includes(page)) return page;
+    if (['review', 'access', 'labs', 'values'].includes(page)) return page;
     return page === 'bank' ? 'dashboard' : 'overview';
   }
   if (page === 'progress') return 'progress';

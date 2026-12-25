@@ -41,5 +41,7 @@ jobs:
         run: node tools/check-access.js
       - name: Sign-in and saving
         run: node tools/check-saving.js
+      - name: Review page and comparisons
+        run: node tools/check-review.js
       - name: Every question in the bank
         run: node tools/check.js

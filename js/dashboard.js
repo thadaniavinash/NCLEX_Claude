@@ -239,7 +239,7 @@ function readinessBadge(item) {
 function reviewBadge(item) {
   const note = authorReviewNote(item);
   if (!note) return '';
-  return `<span class="status-pill review-item" title="${escapeHTML('To check: ' + note)}">Review</span>`;
+  return `<button type="button" class="status-pill review-item" data-review-open="${escapeHTML(item.id)}" title="${escapeHTML('See what changed. To check: ' + note)}">Review</button>`;
 }
 
 function readinessReasons(item) {

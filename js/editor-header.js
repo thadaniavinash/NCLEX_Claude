@@ -177,12 +177,10 @@ function renderReviewPopover() {
   const pop = document.getElementById('editor-review-pop');
   const note = authorReviewNote(currentCase);
   const when = currentCase.authorReview && currentCase.authorReview.flaggedAt;
-  const lines = note.split(/\n+/).map(l => l.replace(/^[-•]\s*/, '').trim()).filter(Boolean);
-  const intro = lines.length > 1 && /:$/.test(lines[0]) ? lines.shift() : '';
   pop.innerHTML = `<p class="review-pop-head">To check before you rely on it</p>
-    ${intro ? `<p class="review-pop-intro">${escapeHTML(intro)}</p>` : ''}
-    <ul class="review-pop-list">${lines.map(l => `<li>${escapeHTML(l)}</li>`).join('')}</ul>
+    <div class="review-pop-list">${reviewNoteHTML(note)}</div>
     <p class="ready-pop-note">Only you see this note (in the studio); students never do.${when ? ` Added ${escapeHTML(String(when).slice(0, 10))}.` : ''}</p>
+    <button type="button" class="review-pop-done" data-review-action="changes">See what changed</button>
     <button type="button" class="review-pop-done" data-review-action="done">Mark as reviewed</button>`;
 }
 
@@ -288,7 +286,13 @@ function initEditorHeader() {
   const reviewBtn = document.getElementById('editor-review-btn');
   const reviewPop = document.getElementById('editor-review-pop');
   reviewBtn.addEventListener('click', () => setReviewPopover(reviewPop.classList.contains('hidden')));
-  reviewPop.addEventListener('click', e => {
+  reviewPop.addEventListener('click', async e => {
+    if (e.target.closest('[data-review-action="changes"]')) {
+      const item = buildPreviewItem(); // with the edits that are not saved yet
+      setReviewPopover(false);
+      openCompareDialog(item.title || 'What changed', await itemChangesHTML(item), 'The version before the review note, beside the one open in the editor (unsaved edits included).');
+      return;
+    }
     if (!e.target.closest('[data-review-action="done"]')) return;
     delete currentCase.authorReview;
     setEditorDirty(true);
