@@ -1,0 +1,241 @@
+[
+ {
+  "row": "cases",
+  "id": "case_1782410000009",
+  "path": [
+   "screens",
+   5,
+   "question",
+   "preamble"
+  ],
+  "before": "The nurse has reviewed the Nurses' Notes from Day 2 0614 and Day 3 1000.",
+  "after": "The nurse has reviewed the Nurses' Notes from Day 2 0614, 0630 and 0715 and Day 3 1000."
+ },
+ {
+  "row": "cases",
+  "id": "case_1782410000009",
+  "path": [
+   "screens",
+   5,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">Seizure stopped at 0609 (2 minutes). Turned to her left side; oral suction for saliva; oxygen 2 L/min by nasal cannula; SpO₂ 96%. Postictal: drowsy, oriented to person only at 0630, oriented × 4 at 0715. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">No further seizures. Pharmacist arranged a 3-month supply and automatic refills. Discharge today. The nurse reviews the teaching with the client; her roommate is present.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">Seizure stopped at 0609 (2 minutes). Turned to her left side; oral suction for saliva; oxygen 2 L/min by nasal cannula; SpO₂ 96%. Postictal and drowsy. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0630:</span><span class=\"nurse-note-text\">The client is drowsy and oriented to person only.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0715:</span><span class=\"nurse-note-text\">The client is oriented × 4.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">No further seizures. Pharmacist arranged a 3-month supply and automatic refills. Discharge today. The nurse reviews the teaching with the client; her roommate is present.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1782410000009",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.",
+   "flaggedAt": "2026-11-02"
+  },
+  "after": {
+   "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.",
+   "flaggedAt": "2026-12-25T22:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   0,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   1,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   2,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   3,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   4,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 4 1000:</span><span class=\"nurse-note-text\">The client reports stopping the iron tablets after 10 days because of nausea and constipation. Menstrual periods remain heavy, and the gynecology appointment is in 6 weeks. Today's hemoglobin is 88 g/L. The nurse practitioner prescribed iron sucrose 200 mg IV over 15 minutes once a week for 5 doses, starting today in the clinic.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 4 1000:</span><span class=\"nurse-note-text\">The client reports stopping the iron tablets after 10 days because of nausea and constipation. Menstrual periods remain heavy, and the gynecology appointment is in 6 weeks. Today's hemoglobin is 88 g/L. The nurse practitioner prescribed iron sucrose 200 mg IV over 15 minutes once a week for 5 doses, starting today in the clinic.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "screens",
+   5,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed. Blood work was drawn at 1015.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 4 1000:</span><span class=\"nurse-note-text\">The client reports stopping the iron tablets after 10 days because of nausea and constipation. Menstrual periods remain heavy, and the gynecology appointment is in 6 weeks. Today's hemoglobin is 88 g/L. The nurse practitioner prescribed iron sucrose 200 mg IV over 15 minutes once a week for 5 doses, starting today in the clinic.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">The client received all 5 doses of iron sucrose without reaction and returns for follow-up. The follow-up assessment was completed.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client presents to the clinic reporting increasing tiredness over the past 4 months. The client states, “I am exhausted all the time.” The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1015:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1100:</span><span class=\"nurse-note-text\">The client returned to review the laboratory results with the nurse practitioner. The client states that a sister has been diagnosed with thalassemia trait and asks whether the client could have the same condition.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1130:</span><span class=\"nurse-note-text\">A pelvic ultrasound done last month for heavy periods showed two uterine fibroids. The client works 12-hour shifts as a warehouse supervisor, which involves climbing stairs and ladders. The client reports feeling dizzy on standing twice this week. Orthostatic vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1145:</span><span class=\"nurse-note-text\">The nurse practitioner prescribed ferrous sulfate 300 mg (60 mg elemental iron) PO every other day and made a referral to gynecology. The client asked how to take the tablets and which foods will help.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 4 1000:</span><span class=\"nurse-note-text\">The client reports stopping the iron tablets after 10 days because of nausea and constipation. Menstrual periods remain heavy, and the gynecology appointment is in 6 weeks. Today's hemoglobin is 88 g/L. The nurse practitioner prescribed iron sucrose 200 mg IV over 15 minutes once a week for 5 doses, starting today in the clinic.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">The client received all 5 doses of iron sucrose without reaction and returns for follow-up. The follow-up assessment was completed.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000004",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).",
+   "flaggedAt": "2026-11-24"
+  },
+  "after": {
+   "note": "New case written by Claude on 24 Nov 2026 (NURS 1021 Unit 1, batch 1); checked against Merck Manual Professional (Iron Deficiency Anemia, Mar 2025). Please review: ferrous sulfate 300 mg (60 mg elemental) every other day (Merck's alternate-day dosing; many Canadian prescribers still use daily dosing); iron sucrose 200 mg IV weekly × 5 and the 30-minute observation (check against your agency's policy).\n\nNote times: the blood draw is now its own Day 1 1015 entry (it was inside the 0930 note).",
+   "flaggedAt": "2026-12-25T22:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   0,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   1,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   2,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   3,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   4,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The client reports breathing more easily and now sleeps flat. Ankle edema is 1+, and the pulse is regular. The client will go home on deferiprone three times a day and deferoxamine by subcutaneous pump overnight 5 nights a week. The client states, “I want to do it properly this time.”</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The client reports breathing more easily and now sleeps flat. Ankle edema is 1+, and the pulse is regular. The client will go home on deferiprone three times a day and deferoxamine by subcutaneous pump overnight 5 nights a week. The client states, “I want to do it properly this time.”</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "screens",
+   5,
+   "leftContent",
+   "tabs",
+   0,
+   "content"
+  ],
+  "before": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed. Blood work was drawn at 0845.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The client reports breathing more easily and now sleeps flat. Ankle edema is 1+, and the pulse is regular. The client will go home on deferiprone three times a day and deferoxamine by subcutaneous pump overnight 5 nights a week. The client states, “I want to do it properly this time.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 6 1000:</span><span class=\"nurse-note-text\">The client attends a clinic visit and reports taking deferiprone daily and using the pump 5 nights a week with no missed doses. The client walks 30 minutes without breathlessness, and there is no ankle edema. The repeat cardiac MRI shows a T2* of 11 ms. The client reports a sore throat since yesterday and denies fever.</span></p>",
+  "after": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0830:</span><span class=\"nurse-note-text\">The client arrived at the hematology day unit for a scheduled red blood cell transfusion and reports increasing tiredness and new shortness of breath over the past 2 weeks. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\">Blood work was drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The laboratory results were reviewed with the hematologist, and an echocardiogram and cardiac MRI were booked for this afternoon. The client's partner, who was told years ago of having thalassemia trait, asks whether their future children could have thalassemia.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\">The cardiac MRI shows severe myocardial iron loading (T2* 7 ms; severe if below 10 ms), and the echocardiogram shows a left ventricular ejection fraction of 45%. The hematologist plans admission for intensified chelation and a slower transfusion.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit. The implanted port was accessed, and orders were received.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The client reports breathing more easily and now sleeps flat. Ankle edema is 1+, and the pulse is regular. The client will go home on deferiprone three times a day and deferoxamine by subcutaneous pump overnight 5 nights a week. The client states, “I want to do it properly this time.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 6 1000:</span><span class=\"nurse-note-text\">The client attends a clinic visit and reports taking deferiprone daily and using the pump 5 nights a week with no missed doses. The client walks 30 minutes without breathlessness, and there is no ankle edema. The repeat cardiac MRI shows a T2* of 11 ms. The client reports a sore throat since yesterday and denies fever.</span></p>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786010000008",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Thalassemias, Apr 2026). Please review (from standard references, not the Merck page): chelation regimen (deferoxamine IV/SC, deferiprone 25 mg/kg three times a day with weekly ANC); cardiac T2* thresholds (< 10 ms severe); pre-transfusion Hb goal 95–105 g/L (TIF; Merck says about 90–100 g/L); vitamin C advice; BNP (pg/mL, as MCC prints it).",
+   "flaggedAt": "2026-11-24"
+  },
+  "after": {
+   "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Thalassemias, Apr 2026). Please review (from standard references, not the Merck page): chelation regimen (deferoxamine IV/SC, deferiprone 25 mg/kg three times a day with weekly ANC); cardiac T2* thresholds (< 10 ms severe); pre-transfusion Hb goal 95–105 g/L (TIF; Merck says about 90–100 g/L); vitamin C advice; BNP (pg/mL, as MCC prints it).\n\nNote times: the blood draw is now its own Day 1 0845 entry (it was inside the 0830 note).",
+   "flaggedAt": "2026-12-25T22:00:00.000Z"
+  }
+ }
+]
