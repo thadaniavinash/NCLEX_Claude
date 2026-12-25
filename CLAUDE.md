@@ -217,7 +217,8 @@ The user then approved all the suggestions on the nuanced points except finishin
 rewritten in our own words, client and family names removed from the 23 cases that still had them, "Adapted from" on edited
 NCSBN/Maryland items), `drafts/accuracy_review_remove.json` (3 duplicate stand-alones deleted), and the studio copy of the
 pneumonia scenario replaced with the built-in version (new workflow action `ehr-replace <file>`: refuses unless the copy is
-already in `backup/ehr/`). Still to do unit by unit: fragment-style notes and he/she in the older NURS 1017 and Maryland cases. Rules when
+already in `backup/ehr/`). Fragment-style notes and he/she in the older cases are being rewritten unit by unit: NURS 1017 Unit 1 done
+(`drafts/build_1017_unit1_charting_fixes.py` → `drafts/1017_unit1_charting_patch.json`); still to do: the other older NURS 1017 units and the Maryland cases. Rules when
 writing: a note never mentions a time later than its own; urine totals match the hourly output; one red cell unit raises Hb
 by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and °F pairs match; the rationale agrees with the key.
 
