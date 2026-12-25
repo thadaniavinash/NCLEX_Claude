@@ -97,7 +97,7 @@ const patch = [], shown = new Map();
   if (patch.length === n) return;
   const old = item.authorReview;
   const entry = { row, id: item.id, path: ['authorReview'], after: { note: old && old.note ? `${old.note}\n\n${NOTE}` : NOTE, flaggedAt } };
-  if (old) entry.before = old;
+  entry.before = old || null; // the patch tool reads a missing field as null
   patch.push(entry);
 }));
 PLACES.forEach((p, i) => { if (!used.has(i)) console.log('not used:', p.join(' | ')); });

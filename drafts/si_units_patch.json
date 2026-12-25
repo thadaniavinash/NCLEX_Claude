@@ -1610,7 +1610,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "cases",
@@ -4426,7 +4427,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4574,7 +4576,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4613,7 +4616,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4693,7 +4697,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4788,7 +4793,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4813,7 +4819,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4850,7 +4857,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4875,7 +4883,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -4941,7 +4950,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -5024,7 +5034,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -5106,7 +5117,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -5189,7 +5201,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -5214,7 +5227,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
@@ -5239,7 +5253,8 @@
   "after": {
    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
    "flaggedAt": "2026-12-25T21:00:00.000Z"
-  }
+  },
+  "before": null
  },
  {
   "row": "standalone",
