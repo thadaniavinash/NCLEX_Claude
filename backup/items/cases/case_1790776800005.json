@@ -74,7 +74,7 @@
     {
       "step": 2,
       "question": {
-        "stem": "For each client finding, click to specify whether the finding is consistent with compartment syndrome, inhalation injury, or distributive shock. Each finding may support more than one condition.",
+        "stem": "For each client finding, click to specify whether the finding is consistent with compartment syndrome, inhalation injury, or burn shock (distributive and hypovolemic). Each finding may support more than one condition.",
         "type": "matrix_mr",
         "matrix": {
           "rows": [
@@ -119,11 +119,11 @@
           "columns": [
             "Compartment Syndrome",
             "Inhalation Injury",
-            "Distributive Shock"
+            "Burn Shock (Distributive and Hypovolemic)"
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Burns (2nd &amp; 3rd degree)&rdquo; medical-surgical faculty case study (Stacy McGrath, EdD, MSN, RN, Salisbury University, September 1, 2022; updated May 16, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Burns (2nd &amp; 3rd degree)&rdquo; medical-surgical faculty case study (Stacy McGrath, EdD, MSN, RN, Salisbury University, September 1, 2022; updated May 16, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
         "explanation": "A client progressing into shock from burn injuries has a low blood pressure and an elevated heart rate and respiratory rate. Fluid shifts cause peripheral edema, and as the client becomes hypovolemic the urine output declines.<br>Clients with compartment syndrome have pain and peripheral edema. Clients with burns can develop airway obstruction at any point after the event from smoke or inhalation injury, which manifests as tachypnea, dyspnea, or changes in breath sounds."
       },
@@ -167,7 +167,7 @@
                   "correct": false
                 },
                 {
-                  "text": "distributive shock",
+                  "text": "burn shock (distributive and hypovolemic)",
                   "correct": true
                 }
               ],
@@ -192,9 +192,9 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Burns (2nd &amp; 3rd degree)&rdquo; medical-surgical faculty case study (Stacy McGrath, EdD, MSN, RN, Salisbury University, September 1, 2022; updated May 16, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Burns (2nd &amp; 3rd degree)&rdquo; medical-surgical faculty case study (Stacy McGrath, EdD, MSN, RN, Salisbury University, September 1, 2022; updated May 16, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
-        "explanation": "Clients with major burns can go into shock because of massive fluid shifts. Signs of distributive shock include an increased heart rate and respiratory rate and a decreased blood pressure, so the priority is to increase fluids.<br>While the respiratory rate is increasing, the pulse oximetry reading is not decreasing on low-flow oxygen. Edema is seen with compartment syndrome, but the pain is typically severe and there would be other neurovascular findings."
+        "explanation": "Clients with major burns can go into shock because of massive fluid shifts. Burn shock is both distributive and hypovolemic: leaking capillaries let plasma move into the tissues. Signs include an increased heart rate and respiratory rate and a decreased blood pressure, so the priority is to increase fluids.<br>While the respiratory rate is increasing, the pulse oximetry reading is not decreasing on low-flow oxygen. Edema is seen with compartment syndrome, but the pain is typically severe and there would be other neurovascular findings."
       },
       "leftContent": {
         "tabs": [
@@ -440,5 +440,9 @@
   "disorder": "Unit 5 (Integumentary Disorders and Burns)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (updated May 16, 2023); Author: Stacy McGrath, Salisbury University. Burns: a 55-year-old client with 2nd- and 3rd-degree burns develops burn shock during fluid resuscitation and then signs of upper airway edema.",
   "availability": "all",
-  "updatedAt": "2026-10-14T23:13:46.384Z"
+  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "authorReview": {
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nScreens 2 and 3: “distributive shock” is now “burn shock (distributive and hypovolemic)”, as in the Merck Manual. Credit line: “Adapted from”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

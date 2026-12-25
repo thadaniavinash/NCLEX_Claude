@@ -303,7 +303,7 @@
             "correct": false
           },
           {
-            "text": "Mark the surgical site.",
+            "text": "Verify that the surgeon has marked the surgical site.",
             "correct": true
           },
           {
@@ -327,9 +327,9 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has reviewed the Nurses' Notes from 1030.",
-        "explanation": "Marking the surgical site, performing a medication reconciliation, inserting a peripheral VAD, and assessing the client's previous experience with surgery and anesthesia are all standard nursing pre-operative preparation tasks. Providing ice chips is inappropriate because the client needs to be NPO before surgery. Obtaining consent and informing the client about the risks and benefits of the surgery are the surgeon's/prescriber's responsibility, not the nurse's, and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of consenting, and a substitute decision-maker (usually a parent) consents if not. Asking the client's parents to leave while the plan of care is discussed is inappropriate for a minor client; parents/guardians should be included in care planning discussions, not excluded."
+        "explanation": "Verifying that the surgeon has marked the surgical site, performing a medication reconciliation, inserting a peripheral VAD, and assessing the client's previous experience with surgery and anesthesia are all standard nursing pre-operative preparation tasks. Providing ice chips is inappropriate because the client needs to be NPO before surgery. Obtaining consent and informing the client about the risks and benefits of the surgery are the surgeon's/prescriber's responsibility, not the nurse's, and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of consenting, and a substitute decision-maker (usually a parent) consents if not. Asking the client's parents to leave while the plan of care is discussed is inappropriate for a minor client; parents/guardians should be included in care planning discussions, not excluded. The surgeon marks the site, with the client taking part; the nurse checks that this was done as part of the surgical safety checklist."
       },
       "leftContent": {
         "tabs": [
@@ -431,9 +431,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 17-year-old male client with a splenic laceration and left-sided hemothorax from blunt trauma, from recognize cues through evaluate outcomes.",
   "availability": "all",
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T04:55:11.531Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.",
     "flaggedAt": "2026-12-25"
   }
 }

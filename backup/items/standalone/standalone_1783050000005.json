@@ -22,7 +22,7 @@
             "correct": true
           },
           {
-            "text": "Loosen any constrictive outer dressings and maintain the burned limb elevated at or slightly above heart level",
+            "text": "Loosen any constrictive outer dressings and maintain the burned limb at heart level",
             "correct": true
           },
           {
@@ -67,7 +67,7 @@
           }
         ],
         "preamble": "The burn care unit nurse is assessing an admitted client 8 hours into fluid resuscitation for extensive circumferential forearm burns.",
-        "explanation": "Full-thickness circumferential burns create a rigid, inelastic leather-like eschar. As vigorous fluid resuscitation progresses, profound interstitial edema develops within the non-yielding osteofascial compartment. When interstitial pressure exceeds capillary perfusion pressure, burn-induced compartment syndrome develops, causing microvascular collapse, tissue ischemia, necrosis of deep nerves and muscles, and eventual limb loss. The nurse must immediately recognize early neurovascular signs (loss of Doppler pulses, paresthesia, severe disproportionate pain, pallor, cold skin), notify the surgical team, prepare for emergency bedside escharotomy (incising the eschar to release constriction), loosen any dressings, and position the limb elevated. Monitoring involves hourly Doppler arterial assessments and distal neurovascular checks."
+        "explanation": "Full-thickness circumferential burns create a rigid, inelastic leather-like eschar. As vigorous fluid resuscitation progresses, profound interstitial edema develops within the non-yielding osteofascial compartment. When interstitial pressure exceeds capillary perfusion pressure, burn-induced compartment syndrome develops, causing microvascular collapse, tissue ischemia, necrosis of deep nerves and muscles, and eventual limb loss. The nurse must immediately recognize early neurovascular signs (loss of Doppler pulses, paresthesia, severe disproportionate pain, pallor, cold skin), notify the surgical team, prepare for emergency bedside escharotomy (incising the eschar to release constriction), loosen any dressings, and keep the limb at heart level (raising it higher lowers the arterial flow to tissue that is already short of blood). Monitoring involves hourly Doppler arterial assessments and distal neurovascular checks."
       },
       "leftContent": {
         "intro": "A 42-year-old client with deep partial- and full-thickness circumferential burns to the right upper extremity is receiving crystalloid resuscitation.",
@@ -80,5 +80,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "authorReview": {
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nAction changed to “at heart level”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

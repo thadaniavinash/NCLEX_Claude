@@ -376,7 +376,7 @@
         "type": "highlight_2",
         "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "At 1430, the provider assesses the client, reviews the chart, and writes orders.",
-        "explanation": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.",
+        "explanation": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.<br><br><b>Note:</b> the key follows the faculty authors. In practice, the nurse would clarify the IV furosemide and the normal saline with the provider before giving them: a diuretic can worsen hepatic encephalopathy by lowering the blood volume and the potassium, and saline adds sodium in a client with ascites.",
         "highlightTabs": [
           {
             "id": "ht_umd16",
@@ -495,9 +495,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: Mary DiBartolo, Salisbury University. Liver failure: a 67-year-old client with alcohol use disorder, cirrhosis, ascites, and hepatic encephalopathy; priorities, orders, and response to lactulose and diuretics.",
   "availability": "all",
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T04:55:11.531Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.",
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.",
     "flaggedAt": "2026-12-25"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "pneumonia-day-shift",
   "published": true,
-  "updated_at": "2026-12-10T00:47:02.991439+00:00",
+  "updated_at": "2026-12-25T04:56:04.83801+00:00",
   "data": {
     "id": "pneumonia-day-shift",
     "io": [
@@ -1439,7 +1439,7 @@
       "codeStatus": "Full code"
     },
     "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
-    "version": 4,
+    "version": 5,
     "weights": [
       {
         "by": "Evening nurse",
@@ -2269,6 +2269,63 @@
               "preamble": "",
               "explanation": "The SpO₂ is 89% on 2 L/min with accessory muscle use. Breathing comes first, and an existing order allows oxygen up to 4 L/min to keep the SpO₂ at 92–96%, so the nurse increases the oxygen right away (and raises the head of the bed). The nurse then calls the provider with an SBAR report: the new low blood pressure needs the provider’s orders, but calling does not correct the hypoxemia in the meantime.<br><br>Pushing 500 mL of oral fluid on a client who is short of breath is not safe or effective treatment for low blood pressure. Blood cultures were drawn before the first antibiotic dose; more are not ordered and would not come before oxygenation."
             }
+          },
+          {
+            "step": 1,
+            "question": {
+              "stem": "For each clinical manifestation, specify the condition or conditions it is associated with. Each manifestation may be associated with more than one condition.",
+              "type": "matrix_mr",
+              "matrix": {
+                "rows": [
+                  {
+                    "text": "Fever with a cough of thick, rust-coloured sputum",
+                    "correctIndices": [
+                      0
+                    ]
+                  },
+                  {
+                    "text": "Crackles on auscultation",
+                    "correctIndices": [
+                      0,
+                      2
+                    ]
+                  },
+                  {
+                    "text": "Low blood pressure, a fast pulse and a lactate above 2 mmol/L",
+                    "correctIndices": [
+                      1
+                    ]
+                  },
+                  {
+                    "text": "New confusion in an older adult",
+                    "correctIndices": [
+                      0,
+                      1
+                    ]
+                  },
+                  {
+                    "text": "Sharp chest pain on deep breathing",
+                    "correctIndices": [
+                      0
+                    ]
+                  },
+                  {
+                    "text": "Distended neck veins and swollen ankles",
+                    "correctIndices": [
+                      2
+                    ]
+                  }
+                ],
+                "columns": [
+                  "Bacterial pneumonia",
+                  "Sepsis",
+                  "Heart failure"
+                ],
+                "firstColumnHeader": "Clinical manifestation"
+              },
+              "preamble": "",
+              "explanation": "<b>Bacterial pneumonia:</b> bacteria fill the alveoli with fluid, white cells and blood (consolidation): fever, a productive cough (rust-coloured with pneumococcus), crackles, and sharp pleuritic pain when the inflamed pleura rubs on breathing. In older adults, new confusion may be the first or only sign.<br><br><b>Sepsis:</b> the body’s response to the infection injures its own tissues: the vessels dilate and leak, so the blood pressure falls and the pulse rises; poorly perfused tissue makes lactate; the brain is poorly perfused (new confusion).<br><br><b>Heart failure:</b> the heart cannot move the blood forward, so it backs up into the lungs (crackles, shortness of breath) and the veins (distended neck veins, ankle edema). Crackles alone do not tell infection from fluid; the nurse looks at the whole picture, which is why fluid boluses are given with the lungs checked during and after."
+            }
           }
         ]
       },
@@ -2322,6 +2379,41 @@
               },
               "preamble": "",
               "explanation": "<b>Indicated:</b> the nurse watches for the response to the fluid bolus and for fluid overload. Blood pressure, pulse and SpO₂ during and after the bolus show whether perfusion improves; listening to the lungs detects new crackles (fluid overload), a risk in a 68-year-old receiving 1000 mL in an hour. Hourly urine output shows kidney perfusion (the provider asked to be called for less than 46 mL/h for 2 hours). New confusion or restlessness is an early sign of poor brain perfusion or worse hypoxemia.<br><br><b>Not indicated:</b> lying flat makes breathing harder for a client with pneumonia and low SpO₂; the head of the bed stays raised. Lisinopril is on hold until the provider reassesses the client, whatever the blood pressure. Oral fluids are not restricted: the client is dehydrated, and the provider has not ordered a restriction."
+            }
+          },
+          {
+            "step": 4,
+            "question": {
+              "stem": "The nurse works with an unregulated care provider (UCP) for the rest of the shift. Which tasks are appropriate to assign to the UCP? <b>Select all that apply.</b>",
+              "type": "select_all",
+              "options": [
+                {
+                  "text": "Measure the urine output every hour and tell the nurse the amount",
+                  "correct": true
+                },
+                {
+                  "text": "Listen to the lungs during the fluid bolus",
+                  "correct": false
+                },
+                {
+                  "text": "Help the client change position and sit up for meals",
+                  "correct": true
+                },
+                {
+                  "text": "Decide whether the client is becoming confused",
+                  "correct": false
+                },
+                {
+                  "text": "Record the client’s oral fluid intake",
+                  "correct": true
+                },
+                {
+                  "text": "Increase the oxygen if the SpO₂ falls below 92%",
+                  "correct": false
+                }
+              ],
+              "preamble": "",
+              "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, measuring and reporting the urine output, repositioning and recording oral intake can be assigned. Listening to the lungs during a bolus (for fluid overload), judging a change in mental status and adjusting oxygen are assessments and decisions that stay with the nurse; the UCP reports what the UCP sees, such as new restlessness or a low reading on the monitor."
             }
           }
         ]
@@ -2378,6 +2470,45 @@
               "preamble": "",
               "explanation": "<b>Improved:</b> the blood pressure, the falling lactate and the larger amount of lighter urine show that perfusion has improved with the fluids. The SpO₂ is higher on less oxygen than at its lowest (4 L/min after 1100, now 3 L/min), and the fever is settling with antibiotics and acetaminophen.<br><br><b>No change:</b> the productive cough with rust-coloured sputum is expected to last for days with pneumococcal pneumonia; it has not changed during the shift. The client has stayed alert and oriented all day, which is reassuring: there was no confusion to improve.<br><br>None of the findings has worsened. The client is improving but is still on oxygen and IV antibiotics, with a positive blood culture pending identification, so the evening nurse keeps watching closely."
             }
+          },
+          {
+            "step": 4,
+            "question": {
+              "stem": "Before discharge teaching, the client asks, “Why did I get pneumonia, and how do I keep from getting it again?” Which statements should the nurse include in the response? <b>Select all that apply.</b>",
+              "type": "select_all",
+              "options": [
+                {
+                  "text": "“Pneumonia happens when germs reach the air sacs of the lungs faster than the lungs can clear them.”",
+                  "correct": true
+                },
+                {
+                  "text": "“Pneumonia is caused by going out in the cold with wet hair.”",
+                  "correct": false
+                },
+                {
+                  "text": "“High blood glucose weakens the white cells that fight infection, so keeping your diabetes in range helps protect you.”",
+                  "correct": true
+                },
+                {
+                  "text": "“Your years of smoking damaged the tiny hairs that sweep germs out of the airways, so staying smoke-free matters.”",
+                  "correct": true
+                },
+                {
+                  "text": "“Once the antibiotics are finished, you are immune to pneumonia.”",
+                  "correct": false
+                },
+                {
+                  "text": "“The pneumococcal vaccine and the yearly flu vaccine lower your risk.”",
+                  "correct": true
+                },
+                {
+                  "text": "“You can stop the antibiotics as soon as the fever is gone.”",
+                  "correct": false
+                }
+              ],
+              "preamble": "",
+              "explanation": "Teaching that explains <i>why</i> (the pathogenesis and the client’s own risk factors) helps the client act on it. Pneumonia develops when microorganisms reach the alveoli and overcome the lung’s defences: the cough reflex, the mucus and cilia that sweep germs out, and the white cells. This client has two risk factors that weaken those defences: diabetes (high glucose impairs white cell function) and a 30 pack-year smoking history (damaged cilia). Age over 65 is a third. Vaccines (pneumococcal, influenza) prevent the most common causes, and the client’s pneumococcal vaccine status is unknown.<br><br>Cold or wet hair does not cause pneumonia. One episode does not give immunity. Stopping antibiotics early lets the infection return and encourages resistant bacteria."
+            }
           }
         ]
       }
@@ -2418,7 +2549,7 @@
         "time": "1700"
       }
     ],
-    "authorReview": "New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use.",
+    "authorReview": "New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use. RN-focus revision (Dec 2026): a delegation question (what to assign to a UCP during the bolus) was added to the 1130 checkpoint.",
     "nursingNotes": [
       {
         "by": "Evening nurse",

@@ -20,7 +20,7 @@
             "correct": false
           },
           {
-            "text": "Ensure that the client has a peripheral venous access device (VAD) that is 24-gauge or larger.",
+            "text": "Ensure that the client has a peripheral venous access device (VAD) that is 22-gauge or larger.",
             "correct": true
           },
           {
@@ -28,9 +28,9 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is preparing to administer a unit of packed red blood cells (PRBCs) to a client.",
-        "explanation": "Blood is administered through a VAD of at least 24-gauge (that is, 24-gauge or a larger-bore catheter such as 22, 20, or 18-gauge) to allow safe infusion of the product (Option 3). Blood administration sets must be primed with 0.9% sodium chloride only, never lactated Ringer's solution (Option 2), because the calcium in Ringer's solution can cause the blood product to clot. Room number is never an acceptable client identifier for verifying a blood product against the client's identification band (Option 4); a full name and a unique identifier such as a medical record number must be used instead. Assessing recent urine output (Option 1) is not a required immediate pre-transfusion action; it is more relevant to monitoring after the transfusion begins."
+        "explanation": "Blood is administered through a VAD that is 22-gauge or larger (20- or 18-gauge is usual in adults, and larger when blood is needed quickly) so that the unit can be infused within 4 hours without damaging the cells (Option 3). Blood administration sets must be primed with 0.9% sodium chloride only, never lactated Ringer's solution (Option 2), because the calcium in Ringer's solution can cause the blood product to clot. Room number is never an acceptable client identifier for verifying a blood product against the client's identification band (Option 4); a full name and a unique identifier such as a medical record number must be used instead. Assessing recent urine output (Option 1) is not a required immediate pre-transfusion action; it is more relevant to monitoring after the transfusion begins."
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 1 (Blood Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "authorReview": {
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\n“24-gauge or larger” is now “22-gauge or larger”; rationale updated. Credit line: “Adapted from”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

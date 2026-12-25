@@ -65,16 +65,27 @@
             }
           ]
         },
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
-        "preamble": "The home-health nurse is caring for a 2-month-old client.",
-        "explanation": "Across 3 weekly visits, the client's weight has trended steadily downward despite frequent (6 to 8 times daily) breastfeeding on demand, now totaling a 12.5% weight loss, alongside worsening lethargy -- this is failure to thrive from inadequate caloric intake. Because breastfeeding on demand makes true intake volumes difficult to quantify, the physician would first have the parent complete a feeding log to objectively track how much and how often the client is feeding. At the same time, fortifying the breast milk (adding measured calories per ounce) increases caloric density while preserving the benefits of breastfeeding, a less drastic first step than replacing breastfeeding with formula altogether. Feeding the client formula for 2 weeks is a bigger change in feeding method than this trend supports as a first step, since fortifying breast milk has not yet been tried. Increasing the parent's own caloric intake does not directly address the infant's documented weight loss. Consulting a pediatric surgeon for gastrostomy tube placement is a far more invasive intervention reserved for failure to thrive that does not respond to less invasive measures, not an appropriate next step after only 3 visits."
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "preamble": "The nurse has reviewed the Nurses' Notes from 3 weekly home visits.",
+        "explanation": "Over 2 weeks the client gained only 100 g. A 2-month-old is expected to gain about 150 to 210 g a <b>week</b>, so this is poor weight gain (failure to thrive) from too little energy intake. The client is alert and hydrated, so treatment can start at home with close follow-up.<br><br><b>Complete a feeding log:</b> with breastfeeding on demand, it is hard to know how much the client takes. A log of the time, length and number of feeds and of wet diapers shows the pattern.<br><br><b>Fortify the breast milk:</b> adding measured calories to expressed milk raises the energy intake and keeps the benefits of breast milk.<br><br><b>Not first steps:</b> replacing breast milk with formula for 2 weeks is a bigger change than needed before fortified milk has been tried, and it can lower the milk supply. Raising the parent’s own caloric intake does not directly correct the client’s intake. A gastrostomy tube is an invasive step, considered only when simpler measures fail."
       },
       "leftContent": {
-        "tabs": [],
-        "intro": ""
+        "tabs": [
+          {
+            "id": "nn_visits",
+            "title": "Nurses' Notes",
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The client weighs 4,800 g. The parent reports breastfeeding on demand, 6 to 8 times a day. The client is alert and has a strong suck.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 2 1000:</span><span class=\"nurse-note-text\">The client weighs 4,860 g, a gain of 60 g. The parent reports that the client falls asleep after 5 to 10 minutes at the breast. The client is alert, and the mucous membranes are moist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 3 1000:</span><span class=\"nurse-note-text\">The client weighs 4,900 g, a gain of 40 g since the last visit. Feeding is unchanged, with 5 wet diapers a day. The client is alert and has no vomiting or fever. The physician was notified.</span></p>"
+          }
+        ],
+        "intro": "The home-health nurse is caring for a 2-month-old client."
       }
     }
   ],
   "disorder": "Others",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "authorReview": {
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nNotes from 3 visits were added (please check the values). The weight now rises too slowly (+100 g in 2 weeks) instead of falling by 12.5%, because a loss that large would need same-day medical assessment, not home measures. The lethargy was removed. Credit line: “Adapted from”.",
+    "flaggedAt": "2026-12-25"
+  }
 }
