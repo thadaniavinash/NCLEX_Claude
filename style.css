@@ -8277,5 +8277,5 @@ html[data-theme="dark"] .preset-chip.highlight { background: var(--surface-selec
 .author-scenario-id.card-id-badge, html:not([data-theme="dark"]) .author-scenario-id.card-id-badge { color: var(--text-muted); }
 .pool-row-sub { color: var(--text-subtle) !important; }
 .ehrs-check { min-height: 26px; }
-.ehrs-check input[type="checkbox"], .ehrs-check input[type="radio"] { width: 18px; height: 18px; flex: none; }
+.ehrs-check input[type="checkbox"], .ehrs-check input[type="radio"] { width: 18px; height: 18px; flex: none; position: relative; top: 4px; }
 .rich-editor-toolbar .toolbar-btn { min-width: 26px; min-height: 26px; }
