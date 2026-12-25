@@ -14,7 +14,7 @@
         "type": "multiple_choice",
         "options": [
           {
-            "text": "Client states, 'I have felt short of breath for the past three days.'",
+            "text": "The client states, “I have felt short of breath for the past three days.”",
             "correct": false
           },
           {
@@ -22,11 +22,11 @@
             "correct": true
           },
           {
-            "text": "Client describes a sharp, stabbing retrosternal chest pain rated 7 out of 10",
+            "text": "The client describes a sharp, stabbing retrosternal chest pain rated 7 out of 10",
             "correct": false
           },
           {
-            "text": "Client reports feeling dizzy, fatigued, and nauseated after walking",
+            "text": "The client reports feeling dizzy, fatigued, and nauseated after walking",
             "correct": false
           }
         ],
@@ -39,15 +39,15 @@
           {
             "id": "tab_u1_2_triage",
             "title": "Triage Intake",
-            "content": "<p><strong>Chief Complaint:</strong> Client reports severe shortness of breath and pleuritic chest soreness.<br><strong>Triage Vitals:</strong> T 37.8° C, P 108 beats/min, RR 26 breaths/min, BP 142/86 mm Hg, SpO2 89% on room air.<br><strong>Physical Assessment:</strong> Tachypneic with intercostal retractions; coarse expiratory wheezes audible bilaterally.</p>"
+            "content": "<p><b>Reason for visit:</b> The client reports severe shortness of breath and chest soreness that is worse with breathing.</p><p><b>Vital signs:</b> T 37.8° C, P 108 beats/min, RR 26 breaths/min, BP 142/86 mm Hg, SpO<sub>2</sub> 89% on room air</p><p><b>Physical assessment:</b> The client is breathing rapidly, with intercostal retractions. Coarse expiratory wheezes are heard on both sides.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T22:05:12.111Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe triage notes and the answer choices are in full sentences; the facts are the same.",
+    "flaggedAt": "2026-12-25T23:30:00.000Z"
   }
 }

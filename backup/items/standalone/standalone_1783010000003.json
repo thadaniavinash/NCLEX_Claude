@@ -85,12 +85,12 @@
         "explanation": "The client presents with acute mesenteric ischemia, characterized by sudden, severe abdominal pain disproportionate to early physical exam findings, progressing to intestinal infarction, coagulative necrosis, and wet gangrene. Priority nursing actions include keeping the client strictly NPO with NG tube decompression to rest the bowel and infusing aggressive isotonic crystalloids to treat profound intravascular volume loss from third-spacing. Essential parameters to monitor include serial serum lactate (a primary marker of ischemic bowel necrosis and tissue hypoperfusion) and continuous surveillance for peritonitis (rigidity, rebound tenderness indicating transmural perforation)."
       },
       "leftContent": {
-        "intro": "A 76-year-old client with a history of atrial fibrillation and peripheral vascular disease presents with agonizing diffuse periumbilical abdominal pain that began suddenly 4 hours ago.",
+        "intro": "A 76-year-old client with a history of atrial fibrillation and peripheral vascular disease has severe, diffuse periumbilical abdominal pain that began suddenly 4 hours ago.",
         "tabs": [
           {
             "id": "tab_u1_3_notes",
             "title": "Nurses' Notes",
-            "content": "<p><strong>1400:</strong> Client writhing on stretcher in excruciating 10/10 abdominal pain. Abdomen is mildly distended, but soft with minimal tenderness on palpation, representing pain severely out of proportion to physical examination. Skin is pale, diaphoresis noted. Occult blood positive in dark liquid stool. Vital signs: BP 92/58 mm Hg, HR 124 beats/min (atrial fibrillation), RR 28 breaths/min, T 38.3° C.</p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1400:</span><span class=\"nurse-note-text\">The client is writhing on the stretcher and rates the abdominal pain as 10/10. The abdomen is mildly distended but soft, with minimal tenderness on palpation; the pain is severely out of proportion to the physical findings. The skin is pale and diaphoretic. The client passed dark liquid stool that tested positive for occult blood. Vital signs: T 38.3° C, HR 124 beats/min (atrial fibrillation), RR 28 breaths/min, BP 92/58 mm Hg.</span></p>"
           },
           {
             "id": "tab_u1_3_labs",
@@ -101,9 +101,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T22:05:12.111Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 76-year-old” → “A 76-year-old”.\nChanged: “21,400 /mm³” → “21.4 × 10⁹/L”.\nChanged: “4,500–11,000 /mm³” → “3.5–10.5 × 10⁹/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 76-year-old” → “A 76-year-old”.\nChanged: “21,400 /mm³” → “21.4 × 10⁹/L”.\nChanged: “4,500–11,000 /mm³” → “3.5–10.5 × 10⁹/L”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe 1400 nurses' note is in full sentences; the findings are the same.",
+    "flaggedAt": "2026-12-25T23:30:00.000Z"
   }
 }

@@ -47,7 +47,7 @@
           {
             "id": "tab_u1_7_vitals",
             "title": "Vital Signs Trend",
-            "content": "<table class='nclex-editor-table'><thead><tr><th></th><th>0800</th><th>1100</th><th>1400</th></tr></thead><tbody><tr><td>Blood Pressure (mm Hg)</td><td>110/68 (MAP 82)</td><td>94/56 (MAP 69)</td><td>78/44 (MAP 55)</td></tr><tr><td>Heart Rate (bpm)</td><td>98 beats/min</td><td>116 beats/min</td><td>132 beats/min</td></tr><tr><td>Respiratory Rate (/min)</td><td>20 breaths/min</td><td>24 breaths/min</td><td>30 breaths/min</td></tr><tr><td>Hourly Urine Output</td><td>45 mL/hr</td><td>28 mL/hr</td><td>12 mL/hr</td></tr></tbody></table>"
+            "content": "<table class='nclex-editor-table'><thead><tr><th></th><th>0800</th><th>1100</th><th>1400</th></tr></thead><tbody><tr><td>Blood Pressure</td><td>110/68 mm Hg (MAP 82)</td><td>94/56 mm Hg (MAP 69)</td><td>78/44 mm Hg (MAP 55)</td></tr><tr><td>Heart Rate</td><td>98 beats/min</td><td>116 beats/min</td><td>132 beats/min</td></tr><tr><td>Respiratory Rate</td><td>20 breaths/min</td><td>24 breaths/min</td><td>30 breaths/min</td></tr><tr><td>Hourly Urine Output</td><td>45 mL/hr</td><td>28 mL/hr</td><td>12 mL/hr</td></tr></tbody></table>"
           },
           {
             "id": "tab_u1_7_labs",
@@ -58,9 +58,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T22:05:12.111Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “21 mEq/L” → “21 mmol/L”.\nChanged: “17 mEq/L” → “17 mmol/L”.\nChanged: “13 mEq/L” → “13 mmol/L”.\nChanged: “4.2 mEq/L” → “4.2 mmol/L”.\nChanged: “4.8 mEq/L” → “4.8 mmol/L”.\nChanged: “5.4 mEq/L” → “5.4 mmol/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “21 mEq/L” → “21 mmol/L”.\nChanged: “17 mEq/L” → “17 mmol/L”.\nChanged: “13 mEq/L” → “13 mmol/L”.\nChanged: “4.2 mEq/L” → “4.2 mmol/L”.\nChanged: “4.8 mEq/L” → “4.8 mmol/L”.\nChanged: “5.4 mEq/L” → “5.4 mmol/L”.\n\nCharting by Claude, 25 Dec 2026; please check:\nIn the Vital Signs Trend, the units are now only beside the values (blood pressure in mm Hg).",
+    "flaggedAt": "2026-12-25T23:30:00.000Z"
   }
 }
