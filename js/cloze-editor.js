@@ -109,7 +109,7 @@ function renderClozeSentenceEditor(q, box) {
     let i = 0;
     const student = (c.text || '').replace(/\[\[d(?:r)?op\d+\]\]/gi, () => {
       const dd = c.dropdowns[i++] || {};
-      return `<select disabled class="cloze-preview-select"><option>${escapeHTML(dd.placeholder || 'Select...')}</option></select>`;
+      return `<select disabled class="cloze-preview-select" aria-label="Drop-down"><option>${escapeHTML(dd.placeholder || 'Select...')}</option></select>`;
     });
     i = 0;
     const key = (c.text || '').replace(/\[\[d(?:r)?op\d+\]\]/gi, () => {

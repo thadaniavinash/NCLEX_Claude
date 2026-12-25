@@ -6,6 +6,7 @@ function showToast(message, type = 'success') {
   if (!container) return;
   const toast = document.createElement('div');
   toast.className = `toast ${type}`;
+  if (type === 'error') toast.setAttribute('role', 'alert');
   toast.innerHTML = `<span>${message}</span>`;
   container.appendChild(toast);
   

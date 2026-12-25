@@ -24,7 +24,7 @@
   --text: #1e293b;
   --text-secondary: #334155;
   --text-muted: #475569;
-  --text-subtle: #64748b;
+  --text-subtle: #55657a;
   --text-faint: #94a3b8;
   --brand-text: #025287;
   --brand-text-strong: #002f5c;
@@ -64,7 +64,7 @@
   --bowtie-head-bg: #e9f1f7;
 
   /* Focus and touch */
-  --focus-ring: #4ba3e3;
+  --focus-ring: #1f7fc0;
   --touch-target: 44px;
 
   /* Type scale */
@@ -201,6 +201,9 @@ p { margin: 0; }
 a { color: var(--brand-text); }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { * { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+.skip-link { position: fixed; top: 8px; left: 8px; z-index: 100; transform: translateY(-200%); padding: 10px 16px; border: 2px solid var(--brand); border-radius: 8px; background: var(--surface); color: var(--brand-text); font: inherit; font-weight: 600; }
+.skip-link:focus { transform: none; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 [hidden] { display: none !important; }
 

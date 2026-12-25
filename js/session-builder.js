@@ -875,7 +875,6 @@ function applyTheme(theme) {
   document.documentElement.dataset.theme = theme;
   const next = theme === 'dark' ? 'light' : 'dark';
   document.querySelectorAll('[data-theme-toggle]').forEach(btn => {
-    btn.setAttribute('aria-label', `Switch to ${next} mode`);
     btn.title = `Switch to ${next} mode`;
   });
 }

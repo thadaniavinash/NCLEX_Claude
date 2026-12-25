@@ -69,7 +69,7 @@ function reviewRowHTML(item) {
       <div class="rv-actions">
         <button type="button" class="app-btn small" data-review-act="changes" data-id="${id}" aria-expanded="${open}">${open ? 'Hide changes' : 'See changes'}</button>
         <button type="button" class="app-btn small" data-review-act="open" data-id="${id}">${editable ? 'Edit' : 'Preview'}</button>
-        ${editable ? `<button type="button" class="app-btn small" data-review-act="done" data-id="${id}" aria-label="Mark ${title} as reviewed">Mark as reviewed</button>` : ''}
+        ${editable ? `<button type="button" class="app-btn small" data-review-act="done" data-id="${id}" aria-label="Mark as reviewed: ${title}">Mark as reviewed</button>` : ''}
       </div>
     </div>
     <div class="rv-changes" ${open ? '' : 'hidden'}></div>

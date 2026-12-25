@@ -134,6 +134,7 @@ async function startChart(scenario, mode, classCode) {
   renderChartShell();
   renderChart();
   window.addEventListener('hashchange', onHashChange);
+  if (window.ResizeObserver) new ResizeObserver(() => A11y.scrollBoxes('#ehr-main .table-wrap')).observe(document.getElementById('ehr-main'));
   if (mode === 'class') startClassPolling();
 }
 

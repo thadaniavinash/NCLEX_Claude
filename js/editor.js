@@ -561,10 +561,7 @@ function renderStepsSidebar() {
   currentCase.screens.forEach((step, idx) => {
     const item = document.createElement('div');
     item.className = `step-nav-item ${idx === currentStepIndex ? 'active' : ''}`;
-    item.setAttribute('role', 'button');
-    item.tabIndex = 0;
     item.title = `${namedSteps ? CLINICAL_JUDGMENT_STEPS[idx] : 'Screen ' + (idx + 1)}: ${typeLabelFor(step)}`;
-    if (idx === currentStepIndex) item.setAttribute('aria-current', 'step');
     // Readiness as last saved (the open screen is checked again when you leave it).
     const problem = screenProblem(step.question);
     const typeLabel = step.question && step.question.type ? getQuestionTypeLabel(step.question.type) : 'No question';
@@ -592,12 +589,11 @@ function renderStepsSidebar() {
         renderEditorStep(idx);
       }
     });
-    item.addEventListener('keydown', (e) => {
-      if ((e.key === 'Enter' || e.key === ' ') && e.target === item) {
-        e.preventDefault();
-        item.click();
-      }
-    });
+    // The name is the button; Delete beside it is another one.
+    const name = item.querySelector('.step-nav-text');
+    A11y.actAsButton(name);
+    name.dataset.step = idx;
+    if (idx === currentStepIndex) name.setAttribute('aria-current', 'step');
     
     stepsList.appendChild(item);
   });
@@ -678,7 +674,8 @@ function renderEditorTabs(tabs) {
     const tabEl = document.createElement('div');
     tabEl.className = `tab-editor-item ${t.id === activeTabId ? 'active' : ''}`;
     tabEl.setAttribute('data-id', t.id);
-    tabEl.innerHTML = `<span>${escapeHTML(t.title)}</span>`;
+    tabEl.innerHTML = `<span data-chart-tab="${escapeHTML(t.id)}" aria-pressed="${t.id === activeTabId}">${escapeHTML(t.title)}</span>`;
+    A11y.actAsButton(tabEl.firstChild);
     // The active tab can be moved left or right (on the screen where it first appears).
     if (t.id === activeTabId && tabs.length > 1) {
       const i = tabs.indexOf(t);

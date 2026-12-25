@@ -32,7 +32,7 @@
   --text: #1e293b;
   --text-secondary: #334155;
   --text-muted: #475569;
-  --text-subtle: #64748b;
+  --text-subtle: #55657a;
   --text-faint: #94a3b8;
   --brand-text: #025287;
   --brand-text-strong: #002f5c;
@@ -72,7 +72,7 @@
   --bowtie-head-bg: #e9f1f7;
 
   /* Focus and touch */
-  --focus-ring: #4ba3e3;
+  --focus-ring: #1f7fc0;
   --touch-target: 44px;
 
   /* Type scale */
@@ -212,6 +212,9 @@ html, body {
   outline: 3px solid var(--focus-ring);
   outline-offset: 2px;
 }
+
+/* The exam player keeps its own fixed colours (see the note at the top). */
+.theme-locked-light { --text-subtle: #64748b; --focus-ring: #4ba3e3; }
 
 /* View toggle framework */
 .view {
@@ -460,10 +463,11 @@ html:not([data-theme="dark"]) #editor-view .step-nav-status.ready { color: #0596
 html:not([data-theme="dark"]) #editor-view .step-nav-status.needs-work { color: #b45309; }
 html:not([data-theme="dark"]) #editor-view .step-nav-item.active .step-nav-status { color: #ffffff; }
 
-.step-nav-item:focus-visible {
-  outline: 2px solid var(--nclex-sky);
+.step-nav-item:has(.step-nav-text:focus-visible) {
+  outline: 2px solid var(--focus-ring);
   outline-offset: 2px;
 }
+.step-nav-text:focus-visible { outline: none; }
 
 .step-nav-item:hover .btn-step-delete,
 .step-nav-item:focus-within .btn-step-delete {
@@ -3181,7 +3185,7 @@ html:not([data-theme="dark"]) .card-id-badge:hover {
 }
 
 .quantity-card.is-empty {
-  opacity: 0.6;
+  border-style: dashed;
 }
 
 .quantity-card {
@@ -3555,11 +3559,11 @@ html:not([data-theme="dark"]) .card-id-badge:hover {
 }
 
 #student-view .tutor-perk {
-  color: var(--success);
+  color: var(--success-text);
 }
 
 #student-view .exam-perk {
-  color: var(--warning);
+  color: var(--warning-text);
 }
 
 /* Presets */
@@ -7085,10 +7089,10 @@ label.meta-chip::after { content: '\25BE'; font-size: 10px; opacity: .7; }
 .editor-actions button:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
 #editor-preview-btn[aria-pressed="true"] { background: var(--surface); box-shadow: inset 0 0 0 1px var(--border-strong); }
 /* Save is grey while there is nothing new to save (it still works), and stands out when there is. */
-#editor-save-btn { color: var(--text-faint); }
+#editor-save-btn { color: var(--text-subtle); }
 #editor-save-btn.has-changes { background: var(--surface); color: var(--text); box-shadow: 0 1px 2px rgba(0, 0, 0, .08); }
 #editor-save-btn.has-changes::after { content: ''; width: 7px; height: 7px; border-radius: 50%; background: var(--warning); }
-.editor-actions .editor-launch { background: #16a34a; color: #fff; margin-left: 3px; }
+.editor-actions .editor-launch { background: #15803d; color: #fff; margin-left: 3px; }
 .editor-actions .editor-launch:hover { background: #15803d; }
 
 .editor-modal-overlay { position: fixed; inset: 0; z-index: 1000; background: rgba(15, 23, 42, .45); display: grid; place-items: center; padding: var(--space-4); }
@@ -7673,7 +7677,7 @@ input.home-open-input[aria-invalid="true"] { border-color: var(--danger-border);
 }
 
 .home-foot strong { color: var(--text-muted); }
-.home-tm { font-size: var(--fs-xs); color: var(--text-faint); max-width: 90ch; }
+.home-tm { font-size: var(--fs-xs); color: var(--text-subtle); max-width: 90ch; }
 
 @media (max-width: 980px) {
   .home-grid { grid-template-columns: minmax(0, 1fr); }
@@ -7805,7 +7809,7 @@ input.home-open-input[aria-invalid="true"] { border-color: var(--danger-border);
 
 .signin-foot a { color: var(--brand-text); font-weight: 600; text-decoration: none; }
 .signin-foot a:hover { text-decoration: underline; }
-.signin-tm { font-size: var(--fs-xs); line-height: 1.45; color: var(--text-faint); }
+.signin-tm { font-size: var(--fs-xs); line-height: 1.45; color: var(--text-subtle); }
 
 @media (max-width: 760px) {
   .signin-page.active { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
@@ -8245,3 +8249,27 @@ button.status-pill.review-item:hover { background: var(--surface-selected); }
 .hl-reasons-missing { font-weight: 500; color: var(--text-muted); }
 .hl-reason { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--space-3); padding: var(--space-2) 0; border-top: 1px solid var(--border); font-size: var(--fs-body-sm); }
 .hl-reason textarea { width: 100%; box-sizing: border-box; padding: 6px 8px; border: 1px solid var(--border-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--text); font: inherit; resize: vertical; }
+
+/* ================= KEYBOARD USE AND READABILITY (js/a11y.js; everything except the exam player) ================= */
+.skip-link { position: fixed; top: 8px; left: 8px; z-index: 5000; transform: translateY(-200%); padding: 10px 16px; border: 2px solid var(--brand); border-radius: var(--radius-md); background: var(--surface); color: var(--brand-text); font: inherit; font-weight: 600; }
+.skip-link:focus { transform: none; }
+h1[tabindex="-1"]:focus, h2[tabindex="-1"]:focus, .view[tabindex="-1"]:focus, .editor-popover[tabindex="-1"]:focus { outline: none; }
+.app-shell :is(input, select, textarea):focus-visible,
+#editor-view :is(input, select, textarea, [contenteditable="true"]):focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+button.card-id-badge { text-align: left; }
+.editor-crumb-link { min-height: 24px; }
+/* Sky blue is too pale for words on white and for white words on it. */
+html:not([data-theme="dark"]) #editor-view { --brand-sky: #166da9; --nclex-sky: #166da9; }
+#editor-view .step-nav-item.active, #editor-view [data-notes-mode].active, #editor-view [data-preview-mode].active,
+#editor-view [data-notes-mode][aria-pressed="true"], #editor-view [data-preview-mode][aria-pressed="true"] { background-color: #166da9; }
+#editor-view .btn-danger { background-color: #dc2626; }
+@media (prefers-reduced-motion: reduce) {
+  body *:not(#player-view, #player-view *) { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+html:not([data-theme="dark"]) #editor-view .sidebar-section-title { color: var(--text-subtle); }
+#editor-view .step-nav-item.active .step-nav-meta { opacity: 1; }
+html[data-theme="dark"] .preset-chip.highlight { background: var(--surface-selected); }
+/* The buttons of a row stay in view when the table is wider than the window. */
+.author-table-container .pv-table tr > :last-child:not([colspan]) { position: sticky; right: 0; background-color: var(--surface); }
+.author-table-container .pv-table thead tr > :last-child:not([colspan]) { background-color: var(--surface-muted); }
+@media (max-width: 1500px) { .author-table-container .pv-table :is(th, td) { padding-left: 12px; padding-right: 12px; } }

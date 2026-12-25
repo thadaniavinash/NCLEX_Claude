@@ -937,7 +937,7 @@ function ehrCheckTab(problems) {
 function ehrJsonTab() {
   return `<section class="app-card"><h2 class="app-card-title">The whole scenario as JSON</h2>
     <p class="app-card-sub">For changes the forms don’t offer. “Apply” replaces the scenario in the editor (save afterwards); nothing changes while the JSON is not valid.</p>
-    <textarea id="ehrs-json" class="ehrs-code" rows="30" spellcheck="false">${ehrEsc(JSON.stringify(ehrEd.data, null, 2))}</textarea>
+    <textarea id="ehrs-json" aria-label="The scenario as JSON" class="ehrs-code" rows="30" spellcheck="false">${ehrEsc(JSON.stringify(ehrEd.data, null, 2))}</textarea>
     <p class="ehrs-sub" id="ehrs-json-msg" role="status"></p>
     <div class="ehrs-row"><button type="button" class="app-btn primary" data-ehr-ed="json-apply">Apply</button><button type="button" class="app-btn" data-ehr-ed="download">Download JSON</button></div></section>`;
 }

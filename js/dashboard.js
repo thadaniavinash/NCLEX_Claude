@@ -86,6 +86,9 @@ function switchAuthorTab(tab) {
   const standaloneTableView = document.getElementById('author-standalone-table-view');
   const createLabel = document.getElementById('create-btn-label');
 
+  if (tabCases) tabCases.setAttribute('aria-pressed', String(tab === 'cases'));
+  if (tabStandalone) tabStandalone.setAttribute('aria-pressed', String(tab !== 'cases'));
+
   if (tab === 'cases') {
     if (tabCases) tabCases.classList.add('active');
     if (tabStandalone) tabStandalone.classList.remove('active');
@@ -337,7 +340,7 @@ function renderAuthorTable(kind) {
         <div class="author-scenario-title">${escapeHTML(title)}</div>
         <div class="author-scenario-desc">${escapeHTML(item.description || 'No description.')}</div>
         ${readinessReasons(item)}
-        <span class="author-scenario-id card-id-badge" data-id="${escapeHTML(item.id)}" title="Share with students: practice or exam link and QR code"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px; margin-right:3px;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>ID: ${escapeHTML(item.id)}</span>
+        <button type="button" tabindex="-1" class="author-scenario-id card-id-badge" data-id="${escapeHTML(item.id)}" title="Share with students: practice or exam link and QR code"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px; margin-right:3px;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>ID: ${escapeHTML(item.id)}</button>
       </td>
       <td>${courseBadge}</td>
       <td>${unitBadge}</td>
@@ -346,9 +349,9 @@ function renderAuthorTable(kind) {
       <td class="author-edited-cell">${item.updatedAt ? `<time datetime="${escapeHTML(item.updatedAt)}" title="${escapeHTML(new Date(item.updatedAt).toLocaleString())}">${escapeHTML(relativeTime(item.updatedAt))}</time>` : '<span class="author-edited-unknown" title="Edited before edit dates were recorded">&mdash;</span>'}</td>
       <td class="author-actions-cell">
         <div class="author-actions-wrapper">
-          ${editable ? `<button class="btn-author-edit" type="button">Edit</button>` : ''}
-          <button class="btn-author-launch" type="button">${editable ? 'Launch' : 'Preview'}</button>
-          <button class="btn-author-share" type="button" title="Practice or exam link and QR code for students">Share</button>
+          ${editable ? `<button class="btn-author-edit" type="button" aria-label="Edit ${escapeHTML(title)}">Edit</button>` : ''}
+          <button class="btn-author-launch" type="button" aria-label="${editable ? 'Launch' : 'Preview'} ${escapeHTML(title)}">${editable ? 'Launch' : 'Preview'}</button>
+          <button class="btn-author-share" type="button" aria-label="Share ${escapeHTML(title)}" title="Practice or exam link and QR code for students">Share</button>
           <button class="btn-author-more" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="More actions for ${escapeHTML(title)}" title="More actions">&#8943;</button>
         </div>
       </td>
@@ -445,10 +448,11 @@ function openAuthorRowMenu(button, kind, item) {
     btn.setAttribute('role', 'menuitem');
     btn.className = action.danger ? 'danger' : '';
     btn.textContent = action.label;
-    btn.addEventListener('click', () => { closeAuthorRowMenu(); action.run(); });
+    btn.addEventListener('click', () => { closeAuthorRowMenu(); button.focus({ preventScroll: true }); action.run(); });
     menu.appendChild(btn);
   });
   document.body.appendChild(menu);
+  A11y.menuKeys(menu);
 
   const rect = button.getBoundingClientRect();
   const menuHeight = menu.offsetHeight;
@@ -456,14 +460,17 @@ function openAuthorRowMenu(button, kind, item) {
   menu.style.top = `${Math.max(8, top)}px`;
   menu.style.left = `${Math.max(8, rect.right - menu.offsetWidth)}px`;
   button.setAttribute('aria-expanded', 'true');
-  menu.querySelector('button').focus();
+  menu.querySelector('button').focus({ preventScroll: true });
 }
 
 document.addEventListener('click', (e) => {
   if (!e.target.closest('#author-row-menu')) closeAuthorRowMenu();
 });
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape' && document.getElementById('author-row-menu')) closeAuthorRowMenu();
+  if ((e.key !== 'Escape' && e.key !== 'Tab') || !document.getElementById('author-row-menu')) return;
+  const opener = document.querySelector('.btn-author-more[aria-expanded="true"]');
+  closeAuthorRowMenu();
+  if (opener) opener.focus({ preventScroll: true });
 });
 window.addEventListener('resize', closeAuthorRowMenu);
 document.addEventListener('scroll', closeAuthorRowMenu, true);

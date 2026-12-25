@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=20261225203338">
+  <link rel="stylesheet" href="style.css?v=20261225212851">
 </head>
 <body>
 
@@ -30,8 +30,9 @@
        Top bar + sidebar (bottom tabs on phones). data-area="student" shows the student portal's
        navigation, data-area="studio" the authoring studio's; see switchView in js/main.js. -->
   <div id="app-shell" class="app-shell" data-area="student">
+    <button type="button" class="skip-link" id="skip-link">Skip to the page</button>
     <header class="app-topbar">
-      <a class="app-brand" href="./" data-brand-home aria-label="Clinical Judgment Lab: home">
+      <a class="app-brand" href="./" data-brand-home>
         <span class="app-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span>
         <span class="app-brand-text">
           <span class="app-brand-name" data-app-name>Clinical Judgment Lab</span>
@@ -209,8 +210,8 @@
                       <span class="quantity-avail" id="cases-avail-text">Avail: 0 (Max 3)</span>
                     </div>
                     <div class="quantity-input-row">
-                      <input type="range" id="generator-cases-slider" min="0" max="3" value="1" class="quantity-slider">
-                      <input type="number" id="generator-cases-input" min="0" max="3" value="1" class="quantity-number-input">
+                      <input type="range" id="generator-cases-slider" aria-label="Number of case studies" min="0" max="3" value="1" class="quantity-slider">
+                      <input type="number" id="generator-cases-input" aria-label="Number of case studies" min="0" max="3" value="1" class="quantity-number-input">
                     </div>
                     <div class="quantity-note" id="cases-questions-note">1 Case Study = 6 Questions</div>
                   </div>
@@ -225,8 +226,8 @@
                       <span class="quantity-avail" id="standalone-avail-text">Avail: 0 (Max 67)</span>
                     </div>
                     <div class="quantity-input-row">
-                      <input type="range" id="generator-standalone-slider" min="0" max="67" value="4" class="quantity-slider">
-                      <input type="number" id="generator-standalone-input" min="0" max="67" value="4" class="quantity-number-input">
+                      <input type="range" id="generator-standalone-slider" aria-label="Number of stand-alone questions" min="0" max="67" value="4" class="quantity-slider">
+                      <input type="number" id="generator-standalone-input" aria-label="Number of stand-alone questions" min="0" max="67" value="4" class="quantity-number-input">
                     </div>
                     <div class="quantity-note" id="standalone-questions-note">4 Stand-alone Questions</div>
                   </div>
@@ -414,13 +415,13 @@
           
           <!-- Tabs & Primary Action Header -->
           <div class="author-tabs-header">
-            <div class="author-tabs-left">
-              <button id="author-tab-cases" class="author-tab-btn active" type="button">
+            <div class="author-tabs-left" role="group" aria-label="Show">
+              <button id="author-tab-cases" aria-pressed="true" class="author-tab-btn active" type="button">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
                 <span>Unfolding Case Studies</span>
                 <span id="author-tab-cases-badge" class="author-tab-pill blue">0</span>
               </button>
-              <button id="author-tab-standalone" class="author-tab-btn" type="button">
+              <button id="author-tab-standalone" aria-pressed="false" class="author-tab-btn" type="button">
                 <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
                 <span>Stand-alone Questions</span>
                 <span id="author-tab-standalone-badge" class="author-tab-pill grey">0</span>
@@ -726,7 +727,7 @@
     <div class="results-container">
       <header class="results-header">
         <div id="results-icon" class="results-icon" aria-hidden="true"></div>
-        <h2 id="results-heading">Session complete</h2>
+        <h2 id="results-heading" aria-level="1">Session complete</h2>
         <p id="results-case-title">Cardiovascular Case Study 1</p>
         <p id="results-message" class="results-message"></p>
         <p id="results-time" class="results-time hidden"></p>
@@ -794,15 +795,15 @@
           <button type="button" id="editor-desc-btn" class="meta-chip meta-chip-btn" aria-haspopup="dialog">&#9998; Description</button>
           <div class="editor-ready-wrap">
             <button type="button" id="editor-ready-btn" class="meta-chip meta-chip-btn ready-chip" aria-haspopup="dialog" aria-expanded="false" aria-controls="editor-ready-pop"></button>
-            <div id="editor-ready-pop" class="editor-popover hidden" role="dialog" aria-label="Readiness for students"></div>
+            <div id="editor-ready-pop" class="editor-popover hidden" tabindex="-1" role="dialog" aria-label="Readiness for students"></div>
           </div>
           <div class="editor-checks-wrap hidden" id="editor-checks-wrap">
             <button type="button" id="editor-checks-btn" class="meta-chip meta-chip-btn checks-chip" aria-haspopup="dialog" aria-expanded="false" aria-controls="editor-checks-pop">Things to check</button>
-            <div id="editor-checks-pop" class="editor-popover hidden" role="dialog" aria-label="Things to check"></div>
+            <div id="editor-checks-pop" class="editor-popover hidden" tabindex="-1" role="dialog" aria-label="Things to check"></div>
           </div>
           <div class="editor-review-wrap hidden" id="editor-review-wrap">
             <button type="button" id="editor-review-btn" class="meta-chip meta-chip-btn review-chip" aria-haspopup="dialog" aria-expanded="false" aria-controls="editor-review-pop">&#9873; Needs your review</button>
-            <div id="editor-review-pop" class="editor-popover hidden" role="dialog" aria-label="Your review note"></div>
+            <div id="editor-review-pop" class="editor-popover hidden" tabindex="-1" role="dialog" aria-label="Your review note"></div>
           </div>
         </div>
       </div>
@@ -964,7 +965,7 @@
         </section>
 
         <!-- Drag to share the width between the chart and the question (js/editor.js initEditorPaneDivider) -->
-        <div id="editor-pane-divider" class="editor-pane-divider" role="separator" aria-orientation="vertical" aria-label="Resize the chart and question panels" tabindex="0" title="Drag to give the chart or the question more room (double-click to reset)"></div>
+        <div id="editor-pane-divider" class="editor-pane-divider" role="separator" aria-orientation="vertical" aria-valuenow="50" aria-valuemin="30" aria-valuemax="75" aria-label="Resize the chart and question panels" tabindex="0" title="Drag to give the chart or the question more room (double-click to reset)"></div>
 
         <!-- Right Side: Question Configurator -->
         <section class="editor-pane pane-right">
@@ -1522,48 +1523,49 @@
   </dialog>
 
   <!-- Notification Toasts -->
-  <div id="toast-container" class="toast-container"></div>
+  <div id="toast-container" class="toast-container" role="status" aria-live="polite"></div>
 
   <!-- JS Dependencies -->
-  <script src="cases-data.js?v=20261225203338"></script>
-  <script src="js/platform.js?v=20261225203338"></script>
-  <script src="js/state.js?v=20261225203338"></script>
-  <script src="js/utils.js?v=20261225203338"></script>
-  <script src="js/data.js?v=20261225203338"></script>
-  <script src="js/auth.js?v=20261225203338"></script>
-  <script src="js/dashboard.js?v=20261225203338"></script>
-  <script src="js/session-builder.js?v=20261225203338"></script>
-  <script src="js/rich-text.js?v=20261225203338"></script>
-  <script src="js/table-tools.js?v=20261225203338"></script>
-  <script src="js/lab-ranges.js?v=20261225203338"></script>
-  <script src="js/notes-editor.js?v=20261225203338"></script>
-  <script src="js/cloze-editor.js?v=20261225203338"></script>
-  <script src="js/chart-continuity.js?v=20261225203338"></script>
-  <script src="js/editor-preview.js?v=20261225203338"></script>
-  <script src="js/embed-checkpoint.js?v=20261225203338"></script>
-  <script src="js/highlight-editor.js?v=20261225203338"></script>
-  <script src="js/editor-header.js?v=20261225203338"></script>
-  <script src="js/editor.js?v=20261225203338"></script>
-  <script src="js/player.js?v=20261225203338"></script>
-  <script src="js/scoring.js?v=20261225203338"></script>
-  <script src="js/exam-timer.js?v=20261225203338"></script>
-  <script src="js/report-problem.js?v=20261225203338"></script>
-  <script src="js/results.js?v=20261225203338"></script>
-  <script src="js/progress.js?v=20261225203338"></script>
-  <script src="js/attempts.js?v=20261225203338"></script>
-  <script src="js/short-codes.js?v=20261225203338"></script>
-  <script src="js/share-link.js?v=20261225203338"></script>
-  <script src="js/account.js?v=20261225203338"></script>
-  <script src="js/home.js?v=20261225203338"></script>
-  <script src="js/overview.js?v=20261225203338"></script>
-  <script src="js/compare.js?v=20261225203338"></script>
-  <script src="js/content-checks.js?v=20261225203338"></script>
-  <script src="js/review.js?v=20261225203338"></script>
-  <script src="js/ehr-studio.js?v=20261225203338"></script>
-  <script src="js/ehr-scenario-editor.js?v=20261225203338"></script>
-  <script src="js/student-access.js?v=20261225203338"></script>
-  <script src="js/calculator.js?v=20261225203338"></script>
-  <script src="js/router.js?v=20261225203338"></script>
-  <script src="js/main.js?v=20261225203338"></script>
+  <script src="cases-data.js?v=20261225212851"></script>
+  <script src="js/platform.js?v=20261225212851"></script>
+  <script src="js/state.js?v=20261225212851"></script>
+  <script src="js/utils.js?v=20261225212851"></script>
+  <script src="js/a11y.js?v=20261225212851"></script>
+  <script src="js/data.js?v=20261225212851"></script>
+  <script src="js/auth.js?v=20261225212851"></script>
+  <script src="js/dashboard.js?v=20261225212851"></script>
+  <script src="js/session-builder.js?v=20261225212851"></script>
+  <script src="js/rich-text.js?v=20261225212851"></script>
+  <script src="js/table-tools.js?v=20261225212851"></script>
+  <script src="js/lab-ranges.js?v=20261225212851"></script>
+  <script src="js/notes-editor.js?v=20261225212851"></script>
+  <script src="js/cloze-editor.js?v=20261225212851"></script>
+  <script src="js/chart-continuity.js?v=20261225212851"></script>
+  <script src="js/editor-preview.js?v=20261225212851"></script>
+  <script src="js/embed-checkpoint.js?v=20261225212851"></script>
+  <script src="js/highlight-editor.js?v=20261225212851"></script>
+  <script src="js/editor-header.js?v=20261225212851"></script>
+  <script src="js/editor.js?v=20261225212851"></script>
+  <script src="js/player.js?v=20261225212851"></script>
+  <script src="js/scoring.js?v=20261225212851"></script>
+  <script src="js/exam-timer.js?v=20261225212851"></script>
+  <script src="js/report-problem.js?v=20261225212851"></script>
+  <script src="js/results.js?v=20261225212851"></script>
+  <script src="js/progress.js?v=20261225212851"></script>
+  <script src="js/attempts.js?v=20261225212851"></script>
+  <script src="js/short-codes.js?v=20261225212851"></script>
+  <script src="js/share-link.js?v=20261225212851"></script>
+  <script src="js/account.js?v=20261225212851"></script>
+  <script src="js/home.js?v=20261225212851"></script>
+  <script src="js/overview.js?v=20261225212851"></script>
+  <script src="js/compare.js?v=20261225212851"></script>
+  <script src="js/content-checks.js?v=20261225212851"></script>
+  <script src="js/review.js?v=20261225212851"></script>
+  <script src="js/ehr-studio.js?v=20261225212851"></script>
+  <script src="js/ehr-scenario-editor.js?v=20261225212851"></script>
+  <script src="js/student-access.js?v=20261225212851"></script>
+  <script src="js/calculator.js?v=20261225212851"></script>
+  <script src="js/router.js?v=20261225212851"></script>
+  <script src="js/main.js?v=20261225212851"></script>
 </body>
 </html>

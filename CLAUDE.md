@@ -198,6 +198,8 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - `node tools/check-review.js`: To review page, comparisons, which version is kept as "before".
 - `node tools/check-warnings.js`: content warnings (rules, studio pages), and the list for the current bank.
 - `node tools/check-student.js`: exam timer (simulated time), highlight feedback and reasons, Report a problem, the Share dialog's time limit.
+- `node tools/check-accessibility.js`: every page and dialog outside the exam player with axe-core (`npm install axe-core`, or `AXE=<axe.min.js>`), plus keyboard use:
+  nothing mouse-only, visible focus, dialogs, keyboard-only journeys. Second address as in check-access.js; `ONLY=Editor` runs a part. About 1 minute.
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -579,8 +581,8 @@ The old hard-coded admin password is still in git history; the user was told to 
 10. CSS: unused classes removed and colours/type moved to tokens (design-system pass); 126 `!important`
     remain, mostly overriding inline styles from content and JS, so they go away only once those inline
     styles become classes. The editor is still written dark-first (see "Design system").
-11. Accessibility: almost no ARIA labels; drag-and-drop questions lack keyboard support.
-12. Done (Dec 2026): `.github/workflows/checks.yml` runs, side by side, check-ehr, check-ehr-studio, check-access, check-review, check-warnings, check-saving, check-student and check.js
+11. Done (Dec 2026): accessibility outside the exam player (see "Accessibility"). Drag-and-drop questions stay mouse-only by user decision.
+12. Done (Dec 2026): `.github/workflows/checks.yml` runs, side by side, check-ehr, check-ehr-studio, check-access, check-review, check-warnings, check-saving, check-student, check-accessibility and check.js
     on every push to main (not for backup/, drafts/ or Markdown-only changes) and on pull requests.
 13. Done (Dec 2026): both workflows use checkout/setup-node v5 on Node 24.
 
@@ -817,6 +819,15 @@ highlight questions (clearer marking and feedback; mock-up discussed, deferred b
   "Lower Extremity Fracture"), which also gave Unit 1 Stand-alone 6 and NURS 1021 Unit 6 Case Study 2 screen 6 their wrong choices.
 - **Report a problem** (`js/report-problem.js`, user chose option A): link under the feedback of every question, never during an exam; the student copies a
   message ("C-HVMJS, screen 6: ...") and sends it to the instructor. Nothing is sent or stored by the site.
+
+### Accessibility (Dec 2026; everything except the exam player)
+
+- `js/a11y.js` (loaded by the practice site and the EHR): the focus survives a redraw after a keyboard click, Tab stays inside `[aria-modal="true"]` pop-ups,
+  opening a page moves the focus to its heading, `A11y.menuKeys(menu)`, `A11y.actAsButton(el)`, `A11y.rememberFocus()` for dialogs, `A11y.scrollBoxes()`.
+  Page names in the browser tab: `VIEW_TITLES` in main.js (add one for a new page). "Skip to the page" / "Skip to the chart" is the first Tab stop.
+- New work: real `<button>`s; a label on every field and icon button that contains the visible words; text at least 4.5:1 (never `--brand-sky` or
+  `--text-faint` for words); a new page or dialog gets a line in `SCENES` in `tools/check-accessibility.js`.
+- The player keeps its old colours through `.theme-locked-light` (own `--text-subtle` and `--focus-ring`), so token changes do not reach it.
 
 ### Design system (how to style new work)
 

@@ -32,6 +32,7 @@ jobs:
           - { name: Review page and comparisons, script: check-review.js }
           - { name: Content warnings, script: check-warnings.js }
           - { name: Exam timer and feedback, script: check-student.js }
+          - { name: Keyboard and screen reader, script: check-accessibility.js }
           - { name: Every question in the bank, script: check.js }
     steps:
       - uses: actions/checkout@v5
@@ -40,7 +41,7 @@ jobs:
           node-version: 24
       - name: Install Playwright and Chromium
         run: |
-          npm install --no-save --no-package-lock playwright
+          npm install --no-save --no-package-lock playwright axe-core
           npx playwright install --with-deps chromium
       - name: Serve the site
         run: |

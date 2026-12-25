@@ -365,7 +365,13 @@ function renderHighlightConfigurator(q, box) {
     const head = wrapper.querySelector(`.tab-editor-item[data-id="${CSS.escape(activeTab.id)}"] span`);
     if (head) head.textContent = e.target.value;
   });
-  wrapper.querySelectorAll('#highlight-editor-tabs-list .tab-editor-item').forEach(item => item.addEventListener('click', () => switchTo(item.dataset.id)));
+  wrapper.querySelectorAll('#highlight-editor-tabs-list .tab-editor-item').forEach(item => {
+    const name = item.querySelector('span');
+    name.dataset.passageTab = item.dataset.id;
+    name.setAttribute('aria-pressed', String(item.dataset.id === activeTab.id));
+    A11y.actAsButton(name);
+    item.addEventListener('click', () => switchTo(item.dataset.id));
+  });
 
   document.getElementById('add-highlight-tab-btn').addEventListener('click', () => {
     highlightEditorFlush(q);

@@ -46,9 +46,9 @@ function tpLabel(tp) { return `Day ${tp.day} · ${tp.time}`; }
 function renderChartShell() {
   const s = clock.scenario;
   document.getElementById('app').innerHTML = `
-    <a class="visually-hidden" href="#ehr-main">Skip to the chart</a>
+    <button type="button" class="skip-link" id="ehr-skip">Skip to the chart</button>
     <header class="ehr-top">
-      <a class="ehr-brand" href="./" aria-label="${EHR_APP_NAME}: all scenarios">
+      <a class="ehr-brand" href="./" title="All scenarios">
         <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="#166da9"></rect><path d="M13 7v12M7 13h12" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg>
         <span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR</span></span>
       </a>
@@ -61,6 +61,7 @@ function renderChartShell() {
       <main class="ehr-main" id="ehr-main" tabindex="-1"></main>
     </div>
     <dialog id="ehr-dialog" aria-labelledby="ehr-dialog-title"></dialog>`;
+  document.getElementById('ehr-skip').addEventListener('click', () => document.getElementById('ehr-main').focus());
   document.getElementById('ehr-clock').addEventListener('click', onClockClick);
   document.getElementById('ehr-main').addEventListener('click', onMainClick);
   document.getElementById('ehr-nav').addEventListener('click', e => {
@@ -143,7 +144,16 @@ function openDialog(html, onSubmit, opts = {}) {
       if (keepOpen) ev.preventDefault();
     }
   });
-  if (!dlg.open) dlg.showModal();
+  if (!dlg.open) {
+    // Saving draws the page again, so the button that opened the form is a new one by the time the form closes.
+    const back = A11y.rememberFocus();
+    dlg.addEventListener('close', () => setTimeout(() => {
+      if (dlg.open || (document.activeElement && document.activeElement !== document.body)) return;
+      back();
+      if (document.activeElement === document.body) document.getElementById('ehr-main').focus({ preventScroll: true });
+    }, 60), { once: true });
+    dlg.showModal();
+  }
   const first = dlg.querySelector('input:not([type="checkbox"]):not([type="radio"]), select, button[value="ok"]');
   if (first) first.focus();
 }
@@ -312,6 +322,7 @@ function renderSection() {
   const tip = tipHTML(view.section);
   const head = main.querySelector('.ehr-page-head');
   if (tip && head) head.insertAdjacentHTML('afterend', tip);
+  A11y.scrollBoxes('#ehr-main .table-wrap');
   document.title = `${sectionLabel(view.section)} · ${clock.scenario.title} · ${EHR_APP_NAME}`;
 }
 

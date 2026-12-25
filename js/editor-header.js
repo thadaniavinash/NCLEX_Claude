@@ -191,8 +191,10 @@ function setReviewPopover(open) {
   const btn = document.getElementById('editor-review-btn');
   if (!pop || !btn) return;
   if (open) renderReviewPopover();
+  const wasOpen = !pop.classList.contains('hidden');
   pop.classList.toggle('hidden', !open);
   btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open && !wasOpen) pop.focus({ preventScroll: true });
 }
 
 function setReadyPopover(open) {
@@ -200,8 +202,10 @@ function setReadyPopover(open) {
   const btn = document.getElementById('editor-ready-btn');
   if (!pop || !btn) return;
   if (open) renderReadyPopover();
+  const wasOpen = !pop.classList.contains('hidden');
   pop.classList.toggle('hidden', !open);
   btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  if (open && !wasOpen) pop.focus({ preventScroll: true });
 }
 
 function setEditorMoreMenu(open) {
@@ -249,16 +253,10 @@ function initEditorHeader() {
   moreMenu.addEventListener('click', e => {
     if (!e.target.closest('button')) return;
     setEditorMoreMenu(false);
+    if (!e.target.closest('#editor-shortcuts-btn')) moreBtn.focus();
     if (e.target.closest('[data-theme-toggle]')) setTimeout(refreshEditorHeader);
   });
-  moreMenu.addEventListener('keydown', e => {
-    const items = Array.from(moreMenu.querySelectorAll('button'));
-    const i = items.indexOf(document.activeElement);
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      e.preventDefault();
-      items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus();
-    }
-  });
+  A11y.menuKeys(moreMenu);
   document.getElementById('editor-copy-link-btn').addEventListener('click', () => {
     if (!currentCase) return;
     copyStudentLink(currentCase.isStandalone ? 'standalone' : 'cases', currentCase, { fromEditor: true });

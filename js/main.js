@@ -118,6 +118,9 @@ if (document.readyState === 'loading') {
 // The exam player and the editor fill the whole window instead.
 const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', review: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
 
+// The page's name in the browser tab (Home keeps the site's name and tagline).
+const VIEW_TITLES = { student: 'Practise', progress: 'My progress', results: 'Results', overview: 'Overview', review: 'To review', dashboard: 'Question bank', ehr: 'EHR scenarios', ehredit: 'Edit an EHR scenario', access: 'Student access', labs: 'Virtual labs', values: 'Lab values', editor: 'Edit' };
+
 // Whether this visitor may use the Practise page (see studentPortalOpen in js/state.js).
 function studentPortalOpenForViewer() {
   return studentPortalOpen || isAdminLoggedIn || isLocalServerHost();
@@ -150,7 +153,7 @@ function switchView(viewId) {
     if (targetView && area) targetView.scrollTop = 0;
   }
   if (typeof renderAccountButton === 'function') renderAccountButton();
-  if (viewId !== 'signin') document.title = `${APP_NAME} · ${APP_TAGLINE}`;
+  if (viewId !== 'signin') document.title = VIEW_TITLES[viewId] ? `${VIEW_TITLES[viewId]} · ${APP_NAME}` : `${APP_NAME} · ${APP_TAGLINE}`;
   recordViewInHistory(viewId);
   examTimerOnView(viewId);
   if (area === 'studio') refreshReviewCount();
@@ -179,9 +182,15 @@ function switchView(viewId) {
   } else if (viewId === 'values') {
     renderValuesPage();
   }
+  A11y.pageShown(viewId, targetView, VIEW_TITLES[viewId]);
 }
 
 function initAppShell() {
+  document.getElementById('skip-link').addEventListener('click', () => {
+    const view = document.querySelector('.view.active');
+    const heading = view && (view.querySelector('h1') || view);
+    if (heading) { heading.tabIndex = -1; heading.focus(); }
+  });
   // Buttons and links that open another page of the app (data-nav-to="progress", "overview", ...).
   document.addEventListener('click', e => {
     const nav = e.target.closest('[data-nav-to]');

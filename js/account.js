@@ -15,7 +15,6 @@ function setAppIdentityText() {
   document.querySelectorAll('[data-app-name]').forEach(el => { el.textContent = APP_NAME; });
   document.querySelectorAll('[data-app-tagline]').forEach(el => { el.textContent = APP_TAGLINE; });
   document.querySelectorAll('[data-trademark]').forEach(el => { el.textContent = TRADEMARK_NOTICE; });
-  document.querySelectorAll('[data-brand-home]').forEach(a => { if (a.classList.contains('app-brand')) a.setAttribute('aria-label', `${APP_NAME}: home`); });
 }
 
 /* ---- Top bar account button ---- */
@@ -236,12 +235,7 @@ function initAccount() {
     if (item) onAccountMenuAction(item.dataset.accountAction);
     else if (e.target.closest('[data-theme-toggle]')) setAccountMenuOpen(false);
   });
-  menu.addEventListener('keydown', e => {
-    const items = [...menu.querySelectorAll('[role="menuitem"]')].filter(b => b.offsetParent !== null);
-    const i = items.indexOf(document.activeElement);
-    if (e.key === 'ArrowDown') { e.preventDefault(); items[(i + 1) % items.length].focus(); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); items[(i - 1 + items.length) % items.length].focus(); }
-  });
+  A11y.menuKeys(menu);
   document.addEventListener('click', e => {
     if (!menu.classList.contains('hidden') && !e.target.closest('.account')) setAccountMenuOpen(false);
   });

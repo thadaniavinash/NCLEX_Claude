@@ -88,6 +88,7 @@ function shareStatusHTML(item, fromEditor) {
 //   { address, name }                a page of the site: its QR code only
 function openShareDialog(item, opts = {}) {
   closeShareDialog();
+  shareFocusBack = A11y.rememberFocus();
   shareQrMode = null;
   const d = shareDialog = item ? {
     item, title: item.title || 'Untitled', kind: item.isStandalone ? 'Stand-alone question' : 'Case study', code: itemShortCode(item),
@@ -153,10 +154,13 @@ function openShareDialog(item, opts = {}) {
   if (opts.address) showShareQr('link');
 }
 
+let shareFocusBack = null; // puts the focus back on the Share button
 function closeShareDialog() {
   const d = document.getElementById('share-dialog');
   if (d) d.remove();
   shareDialog = null;
+  if (d && shareFocusBack) shareFocusBack();
+  shareFocusBack = null;
 }
 
 function copyShareLink(mode, button) {
