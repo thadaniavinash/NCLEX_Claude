@@ -189,7 +189,11 @@ async function runScene(browser, [name, address, prepare, opts = {}], theme) {
     if (opts.journey) { await context.close(); if (failures === before) { passed++; if (!process.env.QUIET) console.log(`ok    ${scene}`); } return; }
     await page.addScriptTag({ content: axeSource });
     if (process.env.SHOTS) await page.screenshot({ path: path.join(process.env.SHOTS, `${scene.replace(/[^\w]+/g, '-')}.png`) });
+    // A tall, wide window for the scan: axe cannot judge the colours of text that is scrolled away or partly covered.
+    if (!opts.dialog) await page.setViewportSize({ width: 1700, height: 3000 }); // (a menu closes when the window changes)
+    await page.waitForTimeout(100);
     await scan(page, scene, opts.only, theme === 'dark'); // only the colours differ in dark
+    if (!opts.dialog) await page.setViewportSize({ width: 1400, height: 900 });
     if (theme === 'light') {
       if (opts.dialog) await dialogBehaviour(page, scene, opts);
       else {
