@@ -11,8 +11,8 @@ const check = (name, ok, detail = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} 
 
 // [text, number of warnings expected]
 const UNITS = [['glucose 180 mg/dL', 1], ['Hb 7.2 g/dL', 1], ['potassium 5.1 mEq/L', 1], ['WBC 8,400 /mm3', 1], ['weighs 154 lb', 1], ['a fever of 101.1° F', 1], ['gained 2-3 lbs', 1],
-  ['T 38.4° C (101.1° F)', 0], ['T 101.1° F (38.4° C)', 0], ['lifting (> 4.5 kg [10 lb])', 0], ['10 pounds [4.5 kg]', 0], ['BP 120/80 mm Hg', 0], ['BNP 640 pg/mL', 0],
-  ['glucose 10 mmol/L (180 mg/dL)', 0], ['500 mg orally', 0], ['WBC 9 × 10⁹/L', 0], ['walked 20 feeders', 0], ['ALT 30 U/L', 0]];
+  ['T 38.4° C (101.1° F)', 1], ['T 101.1° F (38.4° C)', 1], ['T 38.4° C', 0], ['weight 70 kg (154 lb)', 0], ['weight 154 lb (70 kg)', 1], ['height 175 cm (5 ft 9 in)', 0], ['a 3.6-kg (8-lb) gain', 0], ['an 8-lb gain', 1], ['12 in (30 cm)', 1], ['pain 5/10 in the leg', 0], ['2 in the morning', 0], ['3 miles (4.8 km)', 1], ['lifting (> 4.5 kg [10 lb])', 0], ['10 pounds [4.5 kg]', 1], ['BP 120/80 mm Hg', 0], ['BNP 640 pg/mL', 0],
+  ['glucose 10 mmol/L (180 mg/dL)', 1], ['500 mg orally', 0], ['WBC 9 × 10⁹/L', 0], ['walked 20 feeders', 0], ['ALT 30 U/L', 0]];
 const PAIRS = [['38.4° C (101.1° F)', 0], ['38.4° C (103.1° F)', 1], ['T 103.4° F (39.7° C)', 0], ['100° F (37.8° C)', 0], ['70 kg (154 lb)', 0], ['70 kg (145 lb)', 1], ['4.5 kg [10 lb]', 0],
   ['10 pounds [4.5 kg]', 0], ['175.3 cm (69 in)', 0], ['165 cm (69 in)', 1], ['73.5 kg (162 lb)', 0]];
 const TIMES = [[['0930: Blood work was drawn at 1015.'], 1], [['0930: Blood work was drawn at 0900.'], 0], [['0930: Surgery is scheduled for 1100.', 'The next dose is due at 1300.'], 0],
@@ -46,7 +46,7 @@ const TIMES = [[['0930: Blood work was drawn at 1015.'], 1], [['0930: Blood work
     copy.checksOk = undefined;
     copy.screens[0].question.options.reverse();
     copy.screens[0].question.stem += ' Select every answer.';
-    copy.screens[0].question.explanation = 'The temperature was 38.0° C (104.0° F).';
+    copy.screens[0].question.explanation = 'The client weighs 70 kg (145 lb).';
     standaloneQuestions.push(copy);
     resetContentChecks();
     return { of: src.id, list: itemWarnings(copy).map(w => [w.kind, w.other]), back: itemWarnings(src).some(w => w.other === copy.id) };
@@ -68,7 +68,7 @@ const TIMES = [[['0930: Blood work was drawn at 1015.'], 1], [['0930: Blood work
   await page.click('[data-check-reset]');
   check('"Show again" brings it back', await page.$$eval('#editor-checks-pop li', l => l.length) === n);
   await page.keyboard.press('Escape');
-  await page.evaluate(() => { const el = document.getElementById('question-explanation-input'); el.innerHTML = 'The temperature was 40.0° C (104.0° F).'; el.dispatchEvent(new Event('input', { bubbles: true })); });
+  await page.evaluate(() => { const el = document.getElementById('question-explanation-input'); el.innerHTML = 'The client weighs 70 kg (154 lb).'; el.dispatchEvent(new Event('input', { bubbles: true })); });
   await page.waitForTimeout(600);
   check('correcting the text removes its warning (before saving)', await page.evaluate(() => !editorWarnings.some(w => w.kind === 'convert') && editorWarnings.length === 1));
   check('students never see it', await page.evaluate(() => { startPlayer(currentCase); return !/to check|Not a problem/.test(document.getElementById('player-view').textContent); }));

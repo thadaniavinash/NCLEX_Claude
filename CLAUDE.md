@@ -679,8 +679,13 @@ Done (authoring, September 2026):
   version of an item added with one (`tools/review-baseline.js`, written by the workflow's `download`, so run `download` after
   every `patch`; new notes should keep the old note's text in front of theirs unless the item was reviewed). The Review tag in the Question bank and the editor's review
   popover ("See what changed") use the same comparison.
+- **SI units only, in both apps (user decision, 25 Dec 2026).** No °F anywhere (not even in brackets), no conventional laboratory units,
+  no imperial lengths. Only weight and height may add pounds or feet/inches, in brackets after the SI value: "70 kg (154 lb)",
+  "175 cm (5 ft 9 in)". Laboratory units follow the lab app (`js/lab-ranges.js`): hematocrit in L/L, serum osmolality mmol/kg, RF kIU/L, BNP pg/mL.
+  This replaces every earlier "°F may stay beside °C" note, NCSBN and Maryland items included. The bank was converted with
+  `drafts/build_si_units.js` → `drafts/si_units_patch.json` (70 items); the older generators in `drafts/` still hold the old wording.
 - Content warnings (Dec 2026, user request; `js/content-checks.js`): "Things to check" for slips the readiness rule does not cover:
-  conventional or imperial units with no SI value beside them, °C/°F, kg/lb and cm/in pairs that do not match (rounding allowed),
+  anything but SI units (see the rule above), kg/lb and cm/in pairs that do not match (rounding allowed),
   a timed note that mentions a later time (planned times are fine), and questions nearly the same as one in another item (three-word
   runs, template wording ignored, from 40% alike). Shown as a chip in the editor (unsaved edits count), a "Check (n)" tag and Status
   filter in the Question bank, and a card on Overview; the EHR editor's Check tab lists units and conversions. They never hide an item. "Not a
@@ -740,8 +745,8 @@ Done (authoring, September 2026):
   turns `10<sup>9</sup>` into 10⁹). Ranges without a unit (pH, INR, specific gravity) or without a number
   ("Negative") add nothing; vital-sign rows keep their vital units.
   The whole bank was brought to the same format (1 Oct 2026, `drafts/build_vitals_units.py` →
-  `drafts/vitals_units_patch.json`, workflow `patch`): every temperature in any field is written "38.2° C" /
-  "101.2° F" (NCLEX style), and vital-sign rows of chart tables carry beats/min, breaths/min, mm Hg and %
+  `drafts/vitals_units_patch.json`, workflow `patch`): every temperature in any field is written "38.2° C"
+  (NCLEX style), and vital-sign rows of chart tables carry beats/min, breaths/min, mm Hg and %
   ("bpm" and "mmHg" replaced). The same script also writes units in running text everywhere (notes,
   rationales, stems, options, passages): "mm Hg", "bpm"/"N/min" → beats/min or breaths/min by the label
   before it, and labelled values without a unit get one ("P 92, RR 22, BP 152/86" → "P 92 beats/min,
@@ -751,7 +756,7 @@ Done (authoring, September 2026):
   line, Ctrl+Enter (or + Add entry) the next entry. Chart tabs can be moved left/right with the ‹ ›
   arrows on the active tab, only on the screen where the tab first appears; later screens take the same
   order for the tabs they share (`moveActiveTab` in editor.js, `applyTabOrderToLaterScreens` in
-  chart-continuity.js). The symbols menu offers "° C" / "° F" (and the plain °).
+  chart-continuity.js). The symbols menu offers "° C" (and the plain °).
   **No markers for new entries (user decision): on the NCLEX nothing new is highlighted; the nurse reads
   the whole chart.**
 - More room for chart text: narrower screen list (152px); a drag handle between the chart and question

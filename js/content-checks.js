@@ -1,7 +1,7 @@
 /* Studio: gentle content warnings on case studies and stand-alone questions ("Things to check").
 
    itemWarnings(item) looks for slips the readiness rule (itemProblems in data.js) does not cover:
-     units    a value in a conventional unit (mg/dL, mEq/L, lb, °F ...) with no SI value beside it
+     units    anything but SI units (mg/dL, mEq/L, °F, inches ...); only weight and height may add lb or ft/in in brackets
      convert  °C/°F, kg/lb or cm/in pairs that do not match
      later    a timed note that mentions a time later than its own
      twin     a question that is nearly the same as one in another item
@@ -12,23 +12,20 @@
 /* ---------- Rules on one line of text ---------- */
 
 const CHECK_NUM = String.raw`(\d[\d,]*(?:\.\d+)?)`;
-// Units with no place in SI-only content. mm Hg, U/L, pg/mL (BNP) and the like are kept as the Medical Council of Canada prints them.
-const CHECK_CONVENTIONAL = String.raw`(?:mg|g|ng|[µμ]g|mcg)\/dL|mEq(?:\/L)?|\/\s?mm(?:³|\^?3)|cells\/mm(?:³|\^?3)|\/\s?[µμ]L|lbs?|pounds?|ounces?|oz|inch(?:es)?|feet|ft|° ?F|degrees F(?:ahrenheit)?`;
-const CHECK_SI_NEAR = /(mmol|µmol|μmol|nmol|pmol|g|mg|µg|μg|ng)\/L|[×x] ?10|\bk?g\b|\b(?:cm|mm|m|mL|L)\b|° ?C/;
+// SI units only (user decision, December 2026). mm Hg, U/L, pg/mL (BNP) and the like are kept as the Medical Council of Canada prints them.
+// °F, conventional laboratory units and imperial lengths are never used, not even in brackets.
+const CHECK_CONVENTIONAL = String.raw`(?:mg|g|ng|[µμ]g|mcg)\/dL|mEq(?:\/L)?|\/\s?mm(?:³|\^?3)|cells\/mm(?:³|\^?3)|° ?F|degrees F(?:ahrenheit)?|miles?|yards?|ounces?|oz|lbs?|pounds?|inch(?:es)?|feet|ft|in(?=\s*[()\[\].,;]|\s+(?:away|above|below|long|wide|tall|high|deep|from|apart|in front)\b)`;
+// Weight and height may give pounds or feet/inches in brackets after the SI value: "70 kg (154 lb)", "175 cm (5 ft 9 in)".
+const CHECK_IN_BRACKETS = [[/^(?:lbs?|pounds?|ounces?|oz)$/, /\d[\s-]?k?g\s*[(\[][^)\]]*$/], [/^(?:inch(?:es)?|in|feet|ft)$/, /\d\s?c?m\s*[(\[][^)\]]*$/]];
 
 const checkNumber = s => parseFloat(String(s).replace(/,/g, ''));
 
-// The conventional value is fine when the SI value stands right beside it: "4.5 kg [10 lb]", "10 lb (4.5 kg)".
 function checkUnits(line) {
   const out = [];
-  const re = new RegExp(String.raw`${CHECK_NUM}(?:\s?[-–]\s?\d[\d,.]*)?\s?(${CHECK_CONVENTIONAL})(?![\p{L}/])`, 'gu');
+  const re = new RegExp(String.raw`${CHECK_NUM}(?:\s?(?:[-–]|to)\s?\d[\d,.]*)?[\s-]?(${CHECK_CONVENTIONAL})(?![\p{L}/])`, 'gu');
   for (const m of line.matchAll(re)) {
-    const before = line.slice(Math.max(0, m.index - 28), m.index);
-    const after = line.slice(m.index + m[0].length, m.index + m[0].length + 28);
-    const inBrackets = /[(\[][^)\]]*$/.test(before) && CHECK_SI_NEAR.test(before);
-    const thenBrackets = /^\s*[(\[\/]/.test(after) && CHECK_SI_NEAR.test(after.split(/[)\]]/)[0]);
-    const slash = /\/\s*$/.test(before) && CHECK_SI_NEAR.test(before);
-    if (!inBrackets && !thenBrackets && !slash) out.push({ quote: m[0].trim(), at: m.index });
+    const before = line.slice(Math.max(0, m.index - 40), m.index);
+    if (!CHECK_IN_BRACKETS.some(([unit, si]) => unit.test(m[2]) && si.test(before))) out.push({ quote: m[0].trim(), at: m.index });
   }
   return out;
 }
@@ -173,7 +170,7 @@ function checkItemText(item) {
     const base = { screen: Number(m[1]), where: s.label };
     const key = (kind, quote) => `${kind}|${quote.toLowerCase().slice(0, 160)}`;
     s.lines.forEach(line => {
-      checkUnits(line).forEach(x => add({ ...base, kind: 'units', key: key('units', x.quote), quote: x.quote, text: `“${x.quote}” has no SI value beside it.` }));
+      checkUnits(line).forEach(x => add({ ...base, kind: 'units', key: key('units', x.quote), quote: x.quote, text: `“${x.quote}” is not an SI unit${/^[\d\s.,–-]*(?:to [\d.]+)?\s?-?(?:lb|pound|oz|ounce)/.test(x.quote) ? " (pounds only in brackets after kg)" : ""}.` }));
       checkPairs(line).forEach(x => add({ ...base, kind: 'convert', key: key('convert', x.quote), quote: x.quote, text: `“${x.quote}” does not match: ${x.detail}.` }));
     });
     if (s.key.includes('|tab:')) {
@@ -326,7 +323,7 @@ function initContentChecks() {
 function scenarioTextWarnings(scenario) {
   const seen = new Set(), out = [];
   cmpScenarioSections(scenario).forEach(s => s.lines.forEach(line => [
-    ...checkUnits(line).map(x => `“${x.quote}” has no SI value beside it`),
+    ...checkUnits(line).map(x => `“${x.quote}” is not an SI unit`),
     ...checkPairs(line).map(x => `“${x.quote}” does not match: ${x.detail}`)
   ].forEach(t => { const text = `${s.group}${s.label ? `, ${s.label}` : ''}: ${t}.`; if (!seen.has(text)) { seen.add(text); out.push({ text, tab: /^cp:/.test(s.key) ? 'checkpoints' : 'chart' }); } })));
   return out;
