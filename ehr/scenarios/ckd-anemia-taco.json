@@ -1,11 +1,11 @@
 {
  "id": "ckd-anemia-taco",
- "version": 2,
+ "version": 3,
  "title": "Anemia of chronic kidney disease, circulatory overload",
  "course": "NURS 1021",
  "topic": "Blood disorders: anemia of chronic kidney disease",
  "draft": true,
- "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each.",
+ "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each. Accuracy review (25 Dec 2026): the teaching now says darbepoetin is given every 2 weeks at dialysis; one note was retimed.",
  "summary": "A 67-year-old on hemodialysis with anemia of chronic kidney disease becomes breathless during a red cell transfusion on a non-dialysis day.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -271,7 +271,7 @@
   },
   {
    "day": 2,
-   "time": "1100",
+   "time": "1115",
    "by": "Primary nurse",
    "text": "Blood bank notified at 1045; bag and blood set returned. Chest X-ray done at the bedside at 1110. Dialysis unit booked for 1230."
   },
@@ -1699,7 +1699,7 @@
     "Demonstration",
     "Teach-back"
    ],
-   "content": "The kidneys no longer remove fluid, so everything taken in stays until dialysis; why the transfusion caused breathlessness; 1 L of fluid a day, including soup, ice and jelly; less salt reduces thirst; weigh every morning and call the dialysis unit for a gain of more than 2 kg or breathlessness lying down; why darbepoetin at every second dialysis matters for the hemoglobin.",
+   "content": "The kidneys no longer remove fluid, so everything taken in stays until dialysis; why the transfusion caused breathlessness; 1 L of fluid a day, including soup, ice and jelly; less salt reduces thirst; weigh every morning and call the dialysis unit for a gain of more than 2 kg or breathlessness lying down; why the darbepoetin injection every 2 weeks at dialysis matters for the hemoglobin.",
    "response": [
     "Teach-back correct"
    ],

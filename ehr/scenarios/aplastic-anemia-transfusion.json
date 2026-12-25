@@ -1,11 +1,11 @@
 {
  "id": "aplastic-anemia-transfusion",
- "version": 2,
+ "version": 3,
  "title": "Aplastic anemia, transfusion reaction",
  "course": "NURS 1021",
  "topic": "Blood disorders: aplastic anemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint.",
+ "authorReview": "New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint. Accuracy review (25 Dec 2026): the bleeding goal is now evaluated as partly met (the nosebleed took 70 minutes to stop), and the 0000 note no longer mentions 0500.",
  "summary": "A 22-year-old with severe aplastic anemia, waiting for a stem cell transplant, has a febrile reaction to a red cell transfusion and later a nosebleed with a platelet count of 9.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -125,7 +125,7 @@
     "Monitor: P 108 beats/min, BP 120/70 mm Hg, SpO₂ 98% on room air. Oral temperature 37.6° C. Respirations 20 breaths/min.",
     "Alert and oriented, anxious. New petechiae on the upper arms where the blood pressure cuff sits. Gums ooze slightly when touched. No headache; pupils equal and reactive.",
     "The second unit finished at 1415 without a reaction (before: T 37.5° C, P 98 beats/min, BP 116/66 mm Hg; at 15 minutes: T 37.5° C, P 98 beats/min, BP 116/68 mm Hg).",
-    "Cefepime 2 g IV is due at 1400; it was delayed by the transfusion."
+    "Cefepime 2 g IV was due at 1400 and has not been given yet. The second lumen of the PICC is free."
    ]
   },
   {
@@ -258,7 +258,7 @@
    "day": 2,
    "time": "0000",
    "by": "Night nurse",
-   "text": "T 38.4° C; acetaminophen 650 mg PO given. Shower with chlorhexidine at 0500. No bleeding."
+   "text": "T 38.4° C; acetaminophen 650 mg PO given. No bleeding."
   },
   {
    "day": 2,
@@ -1679,8 +1679,8 @@
    "time": "1830",
    "by": "Primary nurse",
    "role": "student",
-   "status": "Met",
-   "text": "The nosebleed stopped at 1530 after 70 minutes of pressure and platelets; no bleeding since. Gums no longer ooze; no new bruises or petechiae. Platelets 38 × 10⁹/L at 1615.",
+   "status": "Partly met",
+   "text": "The nosebleed stopped at 1530 after 70 minutes of pressure and platelets (the goal was 30 minutes); no bleeding since. Gums no longer ooze; no new bruises or petechiae. Platelets 38 × 10⁹/L at 1615.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"

@@ -33,12 +33,12 @@ ALL_CHECKS = ['Consent signed', 'Order checked', 'Two-person check at the bedsid
 
 scenario = {
     'id': 'aplastic-anemia-transfusion',
-    'version': 2,
+    'version': 3,
     'title': 'Aplastic anemia, transfusion reaction',
     'course': 'NURS 1021',
     'topic': 'Blood disorders: aplastic anemia',
     'draft': True,
-    'authorReview': 'New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint.',
+    'authorReview': 'New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint. Accuracy review (25 Dec 2026): the bleeding goal is now evaluated as partly met (the nosebleed took 70 minutes to stop), and the 0000 note no longer mentions 0500.',
     'summary': 'A 22-year-old with severe aplastic anemia, waiting for a stem cell transplant, has a febrile reaction to a red cell transfusion and later a nosebleed with a platelet count of 9.',
     'handoffFormat': 'ISBAR',
     'debrief': 'after-submit',
@@ -98,7 +98,7 @@ scenario = {
             'Monitor: P 108 beats/min, BP 120/70 mm Hg, SpO₂ 98% on room air. Oral temperature 37.6° C. Respirations 20 breaths/min.',
             'Alert and oriented, anxious. New petechiae on the upper arms where the blood pressure cuff sits. Gums ooze slightly when touched. No headache; pupils equal and reactive.',
             'The second unit finished at 1415 without a reaction (before: T 37.5° C, P 98 beats/min, BP 116/66 mm Hg; at 15 minutes: T 37.5° C, P 98 beats/min, BP 116/68 mm Hg).',
-            'Cefepime 2 g IV is due at 1400; it was delayed by the transfusion.',
+            'Cefepime 2 g IV was due at 1400 and has not been given yet. The second lumen of the PICC is free.',
         ]},
         {**at(2, '1700'), 'text': [
             'The client’s older sibling (the stem cell donor) is visiting and asks how to keep the client safe from infection, and what to do about nosebleeds at home. The client is awake and wants to be part of it.',
@@ -139,7 +139,7 @@ scenario = {
 
     'nursingNotes': [
         {**at(1, '2200'), 'by': EVENING, 'text': 'Admitted at 2130 to a single room with neutropenic precautions. T 38.6° C. Blood cultures drawn from the PICC and a peripheral vein at 2140; cefepime started at 2150 (within 1 hour of arrival).'},
-        {**at(2, '0000'), 'by': NIGHT, 'text': 'T 38.4° C; acetaminophen 650 mg PO given. Shower with chlorhexidine at 0500. No bleeding.'},
+        {**at(2, '0000'), 'by': NIGHT, 'text': 'T 38.4° C; acetaminophen 650 mg PO given. No bleeding.'},
         {**at(2, '0700'), 'by': NIGHT, 'title': 'Shift report', 'text': 'Situation: 22-year-old in 8A-02 with severe aplastic anemia, admitted with a fever while neutropenic. Background: waiting for a transplant from a sibling in 3 weeks; red cells every 2 weeks; PICC in the right arm. Assessment: T 37.4° C this morning after 38.6° C; P 104 beats/min; pale and tired; petechiae on the legs. Neutrophils 0.3, Hb 68, platelets 14 at 0600. Recommendation: red cells ordered for this morning, irradiated; cefepime due at 1400; platelets if below 10 or bleeding.'},
         {**at(2, '0830'), 'by': PRIMARY, 'role': 'student', 'text': 'The client reports fatigue and shortness of breath on the stairs; no pain. T 37.4° C, P 104 beats/min, BP 112/64 mm Hg, SpO₂ 98% on room air. Pale skin and conjunctivae; soft systolic murmur. Petechiae on both lower legs, a 3 cm bruise on the left thigh, no oral sores or gum bleeding. PICC site clean, both lumens flush. Neutropenic precautions and hand hygiene reviewed. Consent for red cells signed.'},
         {**at(2, '0922'), 'by': PRIMARY, 'role': 'student', 'text': 'At 0920, 20 minutes into the red cells (about 60 mL given): rigors, T 38.8° C (37.4° C before), P 118 beats/min, BP 118/68 mm Hg, RR 20 breaths/min, SpO₂ 98%. No back pain, chest tightness, shortness of breath, hives or dark urine. Transfusion stopped at 0921; 0.9% sodium chloride with new tubing; label and identity rechecked: they match. Warm blankets. Provider and blood bank to be called.'},
@@ -324,8 +324,8 @@ scenario = {
          ]},
     ],
     'carePlanEvaluations': [
-        {'plan': 'cp-bleed', **at(2, '1830'), 'by': PRIMARY, 'role': 'student', 'status': 'Met',
-         'text': 'The nosebleed stopped at 1530 after 70 minutes of pressure and platelets; no bleeding since. Gums no longer ooze; no new bruises or petechiae. Platelets 38 × 10⁹/L at 1615.',
+        {'plan': 'cp-bleed', **at(2, '1830'), 'by': PRIMARY, 'role': 'student', 'status': 'Partly met',
+         'text': 'The nosebleed stopped at 1530 after 70 minutes of pressure and platelets (the goal was 30 minutes); no bleeding since. Gums no longer ooze; no new bruises or petechiae. Platelets 38 × 10⁹/L at 1615.',
          'next': 'Continue the plan', 'revision': ''},
     ],
     'interprofessional': [

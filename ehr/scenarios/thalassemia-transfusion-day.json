@@ -1,11 +1,11 @@
 {
  "id": "thalassemia-transfusion-day",
- "version": 2,
+ "version": 3,
  "title": "Beta-thalassemia major, transfusion day",
  "course": "NURS 1021",
  "topic": "Blood disorders: thalassemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale.",
+ "authorReview": "New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale. Accuracy review (25 Dec 2026): two notes no longer mention times later than the note.",
  "summary": "A 19-year-old with beta-thalassemia major gets hives during the monthly red cell transfusion; the cardiac MRI shows iron in the heart.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -240,7 +240,7 @@
    "day": 1,
    "time": "1600",
    "by": "Evening nurse",
-   "text": "Back from the cardiac MRI and echocardiogram. Endocrine blood tests drawn. The client went out for supper with friends and returned at 2000."
+   "text": "Back from the cardiac MRI and echocardiogram. Endocrine blood tests drawn. The client is going out for supper with friends and will be back by 2000."
   },
   {
    "day": 2,
@@ -285,7 +285,7 @@
   },
   {
    "day": 2,
-   "time": "1300",
+   "time": "1315",
    "by": "Primary nurse",
    "text": "First unit completed at 1250 without further hives. Second unit started at 1310 at 150 mL/h after the bedside check."
   },

@@ -1,11 +1,11 @@
 {
  "id": "sickle-cell-aplastic-crisis",
- "version": 2,
+ "version": 3,
  "title": "Sickle cell disease: aplastic crisis",
  "course": "NURS 1021",
  "topic": "Blood disorders: sickle cell disease",
  "draft": true,
- "authorReview": "New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff).",
+ "authorReview": "New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff). Accuracy review (25 Dec 2026): the 0700 shift report no longer mentions the hydroxyurea hold ordered at 0720. Please decide whether pregnant staff should be kept from this room: CDC guidance advises counselling and droplet precautions rather than routine exclusion; many hospitals still reassign them.",
  "summary": "A 24-year-old with sickle cell disease is in a pain crisis, and the hemoglobin keeps falling with almost no new red cells.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -258,7 +258,7 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 24-year-old in 5A-04 with HbSS and a pain crisis in the back and thighs. Background: admitted yesterday at 1600; baseline Hb about 86 g/L; on hydroxyurea and folic acid; sulfa allergy. Assessment: pain 7–8/10, hydromorphone 1.5 mg IV at 0200 and 0600; P 110 beats/min, SpO₂ 95% on room air, T 37.6° C; Hb 61 g/L at 0600, reticulocytes 0.4%. Recommendation: hematology to see the client; hydroxyurea on hold; keep up the incentive spirometer and fluids."
+   "text": "Situation: 24-year-old in 5A-04 with HbSS and a pain crisis in the back and thighs. Background: admitted yesterday at 1600; baseline Hb about 86 g/L; on hydroxyurea and folic acid; sulfa allergy. Assessment: pain 7–8/10, hydromorphone 1.5 mg IV at 0200 and 0600; P 110 beats/min, SpO₂ 95% on room air, T 37.6° C; Hb 61 g/L at 0600, reticulocytes 0.4%. Recommendation: hematology to see the client; ask hematology about the hydroxyurea before the 0800 dose; keep up the incentive spirometer and fluids."
   },
   {
    "day": 2,

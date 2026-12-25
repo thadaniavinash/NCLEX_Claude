@@ -1,11 +1,11 @@
 {
  "id": "iron-deficiency-gi-bleed",
- "version": 2,
+ "version": 3,
  "title": "Iron deficiency anemia from GI blood loss",
  "course": "NURS 1021",
  "topic": "Blood disorders: iron deficiency anemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added after the endoscopy.",
+ "authorReview": "New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added after the endoscopy. Accuracy review (25 Dec 2026): the hemoglobin after the second unit is now 75 g/L (64 before it; one unit raises it by about 10 g/L), it was 84.",
  "summary": "A 72-year-old who takes naproxen every day is admitted with black stools and an Hb of 68 g/L, and bleeds again on the morning of the endoscopy.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -139,7 +139,7 @@
     "The client is awake and sitting up and says, “I feel much stronger. Can I have something to eat?” Swallowing sips of water without coughing since 1430.",
     "Monitor: P 90 beats/min, BP 122/72 mm Hg (standing 1 minute: P 98 beats/min, BP 116/70 mm Hg, no dizziness), SpO₂ 97% on room air. Oral temperature 36.7° C. Respirations 16 breaths/min.",
     "Alert and oriented. Pale but warm. Abdomen soft, not tender. No stool since 1015.",
-    "Hb 84 g/L at 1500 after 2 units."
+    "Hb 75 g/L at 1500 after 2 units."
    ]
   },
   {
@@ -283,7 +283,7 @@
   },
   {
    "day": 2,
-   "time": "1100",
+   "time": "1120",
    "by": "Primary nurse",
    "text": "Second IV (18 G, right forearm) at 1040. 500 mL bolus 1040–1100. Pantoprazole 80 mg IV at 1045, infusion 8 mg/h from 1050. Second red cell unit started at 1100 after the bedside check. To endoscopy at 1120 with the nurse."
   },
@@ -307,7 +307,7 @@
    "by": "Primary nurse",
    "role": "student",
    "title": "Reassessment",
-   "text": "Lying P 90 beats/min, BP 122/72 mm Hg; standing P 98 beats/min, BP 116/70 mm Hg, no dizziness. T 36.7° C, SpO₂ 97% on room air. Alert. Abdomen soft, not tender; no stool since 1015. Tolerating clear fluids. Hb 84 g/L at 1500.",
+   "text": "Lying P 90 beats/min, BP 122/72 mm Hg; standing P 98 beats/min, BP 116/70 mm Hg, no dizziness. T 36.7° C, SpO₂ 97% on room air. Alert. Abdomen soft, not tender; no stool since 1015. Tolerating clear fluids. Hb 75 g/L at 1500.",
    "task": "tp4"
   }
  ],
@@ -1075,7 +1075,7 @@
     {
      "day": 2,
      "time": "1500",
-     "value": "84",
+     "value": "75",
      "flag": "L"
     }
    ]
@@ -1718,7 +1718,7 @@
    "by": "Primary nurse",
    "role": "student",
    "status": "Partly met",
-   "text": "A near-fall at 1015 when the client got up alone during a rebleed (no injury). Since then the client has called before every move. No dizziness standing at 1600 (BP 116/70 mm Hg, P 98 beats/min); Hb 84 g/L.",
+   "text": "A near-fall at 1015 when the client got up alone during a rebleed (no injury). Since then the client has called before every move. No dizziness standing at 1600 (BP 116/70 mm Hg, P 98 beats/min); Hb 75 g/L.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"
@@ -1809,7 +1809,7 @@
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 6B-10: R. D., MRN 0027 6619.",
    "situation": "72-year-old with iron deficiency anemia from an NSAID gastric ulcer, who rebled at 1015 and had endoscopic treatment at 1130; stable since.",
    "background": "Naproxen twice daily and aspirin for a year. Hb 68 g/L, ferritin 6 µg/L on admission. At 1015 near-faint on the bathroom floor after a large maroon stool, BP 88/52 mm Hg, no injury. Given a bolus, 2 units of red cells (no reactions), pantoprazole 80 mg then 8 mg/h. Endoscopy: 12 mm antral ulcer with a visible vessel, epinephrine and clips. Ferric derisomaltose 1000 mg IV at 1800, no reaction. Aspirin and ramipril held. Codeine allergy.",
-   "assessment": "At 1830: P 86 beats/min, BP 124/74 mm Hg, SpO₂ 97% on room air, T 36.8° C. Not dizzy standing at 1600. Abdomen soft; no stool since 1015. Tolerating a soft diet. Hb 84 g/L at 1500.",
+   "assessment": "At 1830: P 86 beats/min, BP 124/74 mm Hg, SpO₂ 97% on room air, T 36.8° C. Not dizzy standing at 1600. Abdomen soft; no stool since 1015. Tolerating a soft diet. Hb 75 g/L at 1500.",
    "recommendation": "Vital signs every 4 hours; call for P above 115 beats/min, SBP below 95 mm Hg, black or maroon stool, vomiting blood, or severe abdominal pain or fever (perforation).\nPantoprazole infusion 8 mg/h for 72 hours.\nUp with help only; commode at the bedside.\nCBC at 0600. Physiotherapy tomorrow; aspirin decision by the medical team.",
    "synthesis": true,
    "task": "tp5"
@@ -2139,7 +2139,7 @@
          "correctIndex": 0
         },
         {
-         "text": "Hb 84 g/L (64 g/L at 1040)",
+         "text": "Hb 75 g/L (64 g/L at 1040)",
          "correctIndex": 0
         },
         {

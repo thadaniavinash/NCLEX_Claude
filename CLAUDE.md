@@ -202,6 +202,15 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - In earlier sessions this container could not reach `*.supabase.co` (proxy) or github.io; reach the
   database through the GitHub Actions workflow (trigger via the GitHub MCP tools, read job logs).
 
+## Accuracy review (25 Dec 2026, user request)
+
+Every case study, stand-alone question and EHR scenario was read against medical-surgical references and the CNO RN
+competencies. Obvious errors were fixed with `drafts/accuracy_review_patch.json` (workflow `patch`; 97 items, each with an
+`authorReview` note listing its changes) and in the EHR generators (11 scenarios, `version` raised, `authorReview` extended).
+Nuanced points were sent to the user as questions and **not** changed; don't change them without an answer. Rules when
+writing: a note never mentions a time later than its own; urine totals match the hourly output; one red cell unit raises Hb
+by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and °F pairs match; the rationale agrees with the key.
+
 ## User decisions so far
 
 - Keep `files/ECG1.jpg`. The incomplete items (two empty "New Case Study", empty "New Stand-alone

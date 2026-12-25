@@ -1,11 +1,11 @@
 {
  "id": "dic-hemolytic-transfusion-reaction",
- "version": 1,
+ "version": 2,
  "title": "DIC after a hemolytic transfusion reaction",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints.",
+ "authorReview": "New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints. Accuracy review (25 Dec 2026): the dark red urine is charted at 0918, the time of the note.",
  "summary": "The day after a hip replacement, a 58-year-old client receives red cells of the wrong group because of a mislabelled sample; an acute hemolytic reaction leads to DIC.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -105,7 +105,7 @@
     "Before the transfusion (0855): T 37.0° C, P 96 beats/min, RR 18 breaths/min, BP 118/70 mm Hg, SpO₂ 97% on room air.",
     "At 0915 the client is shivering and says, “My back hurts, my chest feels tight, and I feel like something terrible is happening.” About 30 mL has run in.",
     "At 0915: T 38.9° C, P 128 beats/min, RR 26 breaths/min, BP 88/50 mm Hg, SpO₂ 92% on room air. Flushed face; skin clammy.",
-    "The primary nurse stopped the transfusion at 0916, disconnected the blood set, and hung 0.9% sodium chloride with new tubing; you stayed with the client, raised the head of the bed slightly and applied oxygen at 2 L/min. The client voided 80 mL of dark red urine at 0920.",
+    "The primary nurse stopped the transfusion at 0916, disconnected the blood set, and hung 0.9% sodium chloride with new tubing; you stayed with the client, raised the head of the bed slightly and applied oxygen at 2 L/min. The client voided 80 mL of dark red urine at 0918.",
     "The label and the client’s identity were checked again at 0918: they match. The bag and blood set were sealed for the blood bank."
    ]
   },
@@ -293,7 +293,7 @@
    "time": "0918",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 0915, 15 minutes into the red cells (about 30 mL given): chills, back pain, chest tightness, a sense of doom; T 38.9° C, P 128 beats/min, BP 88/50 mm Hg, RR 26 breaths/min, SpO₂ 92%. Transfusion stopped at 0916; 0.9% sodium chloride with new tubing; oxygen 2 L/min; label and identity rechecked: they match. Dark red urine 80 mL at 0920. Provider and blood bank to be called.",
+   "text": "At 0915, 15 minutes into the red cells (about 30 mL given): chills, back pain, chest tightness, a sense of doom; T 38.9° C, P 128 beats/min, BP 88/50 mm Hg, RR 26 breaths/min, SpO₂ 92%. Transfusion stopped at 0916; 0.9% sodium chloride with new tubing; oxygen 2 L/min; label and identity rechecked: they match. Dark red urine 80 mL at 0918. Provider and blood bank to be called.",
    "task": "tp2"
   },
   {
@@ -1458,7 +1458,7 @@
   },
   {
    "day": 2,
-   "time": "0920",
+   "time": "0918",
    "by": "Primary nurse",
    "role": "student",
    "kind": "output",
@@ -1780,7 +1780,7 @@
     "Raised the head of the bed",
     "Gave oxygen"
    ],
-   "comment": "Stopped at 0916 after about 30 mL. Label and identity match. Dark red urine 80 mL at 0920.",
+   "comment": "Stopped at 0916 after about 30 mL. Label and identity match. Dark red urine 80 mL at 0918.",
    "scoring": {
     "checks": [
      "Consent signed",

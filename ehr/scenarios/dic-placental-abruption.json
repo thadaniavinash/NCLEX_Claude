@@ -1,11 +1,11 @@
 {
  "id": "dic-placental-abruption",
- "version": 2,
+ "version": 3,
  "title": "DIC after placental abruption",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 2 of 4: obstetric). Please review: the laboratory trend (fibrinogen 3.1 before surgery → 1.9 → 1.2 → 2.4 g/L; platelets 196 → 112 → 74 → 96), the quantitative blood loss (1400 mL at the cesarean, 650 mL from 1015 to 1030), the telephone orders at 1035 (massive hemorrhage protocol: red cells 2 units, cryoprecipitate 10 units, frozen plasma 4 units, platelets 1 dose; oxytocin increased; misoprostol 800 mcg sublingual; ketorolac discontinued; enoxaparin on hold), that tranexamic acid is not ordered (more than 3 hours after birth), the labetalol 0800 dose with a hold parameter, the transfusion record for red cell unit 1 in the answer key (start 1050, vital signs at 1048 and 1105), the care plans, the social work referral, the teaching, and the four checkpoints. RN-focus revision (Dec 2026): the methylergonovine row was replaced by reporting a uterus that does not stay firm (the rationale notes the nurse would question methylergonovine in hypertension).",
+ "authorReview": "New scenario (blood disorders, DIC 2 of 4: obstetric). Please review: the laboratory trend (fibrinogen 3.1 before surgery → 1.9 → 1.2 → 2.4 g/L; platelets 196 → 112 → 74 → 96), the quantitative blood loss (1400 mL at the cesarean, 650 mL from 1015 to 1030), the telephone orders at 1035 (massive hemorrhage protocol: red cells 2 units, cryoprecipitate 10 units, frozen plasma 4 units, platelets 1 dose; oxytocin increased; misoprostol 800 mcg sublingual; ketorolac discontinued; enoxaparin on hold), that tranexamic acid is not ordered (more than 3 hours after birth), the labetalol 0800 dose with a hold parameter, the transfusion record for red cell unit 1 in the answer key (start 1050, vital signs at 1048 and 1105), the care plans, the social work referral, the teaching, and the four checkpoints. RN-focus revision (Dec 2026): the methylergonovine row was replaced by reporting a uterus that does not stay firm (the rationale notes the nurse would question methylergonovine in hypertension). Accuracy review (25 Dec 2026): ketorolac starts at 0600 (it was charted before the order was written); urine volumes match the hourly output; the 2200 note no longer mentions the newborn before the birth.",
  "summary": "The morning after an emergency cesarean for a placental abruption, a 31-year-old client bleeds heavily from a relaxed uterus with blood that does not clot.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -160,7 +160,7 @@
     "The client is resting and pumping breast milk for the newborn with help from the partner.",
     "Monitor: P 94 beats/min, BP 120/76 mm Hg, SpO₂ 98% on room air. Oral temperature 37.2° C. Respirations 16 breaths/min.",
     "Fundus firm, 1 cm below the umbilicus. Lochia light to moderate, no large clots; one pad since 1400. Incision dressing dry. Urine 55–60 mL/h. No new bruising or petechiae.",
-    "Urine in the catheter bag at 1800: 280 mL since 1400."
+    "Urine in the catheter bag at 1800: 230 mL since 1400."
    ]
   }
  ],
@@ -296,7 +296,7 @@
    "day": 1,
    "time": "2200",
    "by": "Labour and birth nurse",
-   "text": "Taken to the operating room at 2200 for an emergency cesarean birth. The partner is with the newborn in the NICU."
+   "text": "Taken to the operating room at 2200 for an emergency cesarean birth. The partner is waiting near the operating room."
   },
   {
    "day": 2,
@@ -900,7 +900,7 @@
    "day": 2,
    "time": "0100",
    "type": "Medication",
-   "text": "Ketorolac 15 mg IV every 6 hours for 24 hours (0000, 0600, 1200, 1800).",
+   "text": "Ketorolac 15 mg IV every 6 hours for 24 hours, starting at 0600 (0600, 1200, 1800, 0000).",
    "changes": [
     {
      "day": 2,
@@ -1210,19 +1210,11 @@
    "route": "IV",
    "kind": "scheduled",
    "times": [
-    "0000",
     "0600",
     "1200",
     "1800"
    ],
    "admin": [
-    {
-     "day": 2,
-     "time": "0000",
-     "by": "Night nurse",
-     "status": "Given",
-     "for": "0000"
-    },
     {
      "day": 2,
      "time": "0600",
@@ -1642,7 +1634,7 @@
    "by": "Primary nurse",
    "kind": "output",
    "route": "Urine",
-   "amount": 155,
+   "amount": 190,
    "note": "Since 0800"
   },
   {
@@ -1652,7 +1644,7 @@
    "role": "student",
    "kind": "output",
    "route": "Urine",
-   "amount": 280,
+   "amount": 230,
    "note": "Since 1400, clear yellow",
    "task": "tp5"
   }
