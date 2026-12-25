@@ -47,10 +47,15 @@
           {
             "id": "tab_u3_2_clin",
             "title": "Endocrine Evaluation",
-            "content": "<p><strong>Height:</strong> 138 cm (< 1st percentile). <strong>Weight:</strong> 42 kg (15th percentile).<br><strong>Physical Exam:</strong> Tanner stage 1 breasts and pubic hair; low-set ears; webbed neck; high-arched palate; carrying angle of elbows increased (cubitus valgus).<br><strong>Serum FSH:</strong> 72 mIU/mL (markedly elevated due to lack of ovarian negative feedback).<br><strong>Serum Estradiol:</strong> < 10 pg/mL (undetectable/low).</p>"
+            "content": "<p><strong>Height:</strong> 138 cm (< 1st percentile). <strong>Weight:</strong> 42 kg (15th percentile).<br><strong>Physical Exam:</strong> Tanner stage 1 breasts and pubic hair; low-set ears; webbed neck; high-arched palate; carrying angle of elbows increased (cubitus valgus).<br><strong>Serum FSH:</strong> 72 IU/L (markedly elevated due to lack of ovarian negative feedback).<br><strong>Serum Estradiol:</strong> < 37 pmol/L (undetectable/low).</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “< 10 pg/mL” → “< 37 pmol/L”.\nChanged: “72 mIU/mL” → “72 IU/L”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -28,7 +28,7 @@
             "correct": false
           },
           {
-            "text": "Blood glucose 6.54 mmol/L (118 mg/dL)",
+            "text": "Blood glucose 6.5 mmol/L",
             "correct": false
           },
           {
@@ -53,7 +53,7 @@
           }
         ],
         "preamble": "The nurse reviews the Nurses' Notes from 0825, the Health History and the Physical Assessment for a 71-year-old client admitted to the emergency department.",
-        "explanation": "The client presented to the ED with a painful, red, warm, and swollen right lower leg (Options 7, 8). The pain prevents the client from ambulating without pain (Option 3). All of these findings are of immediate concern to the nurse because the client could be experiencing a postoperative complication that could become life-threatening. The client's blood pressure is elevated (Option 2), which is also of immediate concern and needs to be addressed. The SpO2 of 96% is normal (95% and greater) and the blood glucose of 6.54 mmol/L (118 mg/dL) is within expected limits for this client and would not be of concern to the nurse. The client's history of diabetes mellitus and hypercholesterolemia are also not concerning at this time because they are being effectively managed. The client's history of DVT would be considered as a factor that could influence the treatment plan, but is not of immediate concern to the nurse. Although normal pedal pulses would be 2+ rather than 1+, the client is an older adult who has type 2 diabetes. Older adults often develop arteriosclerosis/atherosclerosis as physiological changes associated with aging. These arterial changes cause narrowing and decreased blood flow, resulting in diminished distal pulse strength. Peripheral arterial disease is a common vascular complication of diabetes that results in decreased circulation to distal extremities. Pedal pulses are 1+ bilaterally, indicating that the client's right lower leg swelling is not affecting perfusion at this time. Therefore, diminished pedal pulses are not of immediate concern to the nurse."
+        "explanation": "The client presented to the ED with a painful, red, warm, and swollen right lower leg (Options 7, 8). The pain prevents the client from ambulating without pain (Option 3). All of these findings are of immediate concern to the nurse because the client could be experiencing a postoperative complication that could become life-threatening. The client's blood pressure is elevated (Option 2), which is also of immediate concern and needs to be addressed. The SpO2 of 96% is normal (95% and greater) and the blood glucose of 6.5 mmol/L is within expected limits for this client and would not be of concern to the nurse. The client's history of diabetes mellitus and hypercholesterolemia are also not concerning at this time because they are being effectively managed. The client's history of DVT would be considered as a factor that could influence the treatment plan, but is not of immediate concern to the nurse. Although normal pedal pulses would be 2+ rather than 1+, the client is an older adult who has type 2 diabetes. Older adults often develop arteriosclerosis/atherosclerosis as physiological changes associated with aging. These arterial changes cause narrowing and decreased blood flow, resulting in diminished distal pulse strength. Peripheral arterial disease is a common vascular complication of diabetes that results in decreased circulation to distal extremities. Pedal pulses are 1+ bilaterally, indicating that the client's right lower leg swelling is not affecting perfusion at this time. Therefore, diminished pedal pulses are not of immediate concern to the nurse."
       },
       "leftContent": {
         "tabs": [
@@ -70,7 +70,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -171,7 +171,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -244,7 +244,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -295,7 +295,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -353,7 +353,7 @@
           }
         ],
         "preamble": "The nurse on the medical unit is preparing to perform the initial shift assessment for the client receiving continuous IV heparin infusion for right lower leg DVT. The nurse has reviewed the Nurses' Notes from 0700.",
-        "explanation": "The client has shortness of breath and a low SpO2, for which the nurse would raise the head of the client's bed and immediately start oxygen therapy, along with continuous pulse oximetry monitoring to track the client's oxygenation closely. Lung sounds need to be monitored frequently, at least every 30 to 60 minutes; therefore, a respiratory assessment only every shift is insufficient and is not an appropriate action. Incentive spirometry (IS) is used to expand the lungs and prevent alveolar collapse; this client has one or more clots in a pulmonary blood vessel and would not likely benefit from the IS. The client's blood pressure markedly decreased, causing the heart rate to increase. An IV crystalloid such as lactated Ringer's solution would help increase blood volume and the client's blood pressure; if the BP continues to decrease, a vasopressor such as dobutamine may be ordered. Vital signs are monitored frequently, at least hourly, and the client needs to be prepared for a CT scan or CT angiogram to confirm the PE. Although the nurse does not need to perform a formal neurological assessment every 4 hours, the client's level of consciousness needs to be monitored due to the decreasing blood pressure and possible hemoptysis (cough with blood-streaked sputum) that can occur in some clients who have a PE. Providing reassurance to the client will assist in managing anxiety and will aid in promoting recovery. This item is flagged for clinician review: continuous pulse oximetry monitoring was not explicitly addressed in the original rationale and is included here as a reasonable extension of “immediately start oxygen therapy” for a client with a new, significant desaturation."
+        "explanation": "The client has shortness of breath and a low SpO2, for which the nurse would raise the head of the client's bed and immediately start oxygen therapy, along with continuous pulse oximetry monitoring to track the client's oxygenation closely. Lung sounds need to be monitored frequently, at least every 30 to 60 minutes; therefore, a respiratory assessment only every shift is insufficient and is not an appropriate action. Incentive spirometry (IS) is used to expand the lungs and prevent alveolar collapse; this client has one or more clots in a pulmonary blood vessel and would not likely benefit from the IS. The client's blood pressure markedly decreased, causing the heart rate to increase. An IV crystalloid such as lactated Ringer's solution would help increase blood volume and the client's blood pressure; if the BP continues to decrease, a vasopressor such as norepinephrine may be ordered. Vital signs are monitored frequently, at least hourly, and the client needs to be prepared for a CT scan or CT angiogram to confirm the PE. Although the nurse does not need to perform a formal neurological assessment every 4 hours, the client's level of consciousness needs to be monitored due to the decreasing blood pressure and possible hemoptysis (cough with blood-streaked sputum) that can occur in some clients who have a PE. Providing reassurance to the client will assist in managing anxiety and will aid in promoting recovery."
       },
       "leftContent": {
         "tabs": [
@@ -370,7 +370,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -440,7 +440,7 @@
             "correct": false
           }
         ],
-        "preamble": "The nurse is assigned to care for a 71-year-old client who was admitted to the medical unit 3 days ago for DVT of the lower right leg. Two days ago, the client experienced a submassive pulmonary embolus, causing chest discomfort, shortness of breath, and hypotension; it was confirmed by imaging and treated immediately. Before assessing the client, the nurse reviews the nurses’ notes from the last shift, and then compares the client’s current findings with findings 2 days ago. The nurse has reviewed the Nurses' Notes from 0645.",
+        "preamble": "The nurse is assigned to care for a 71-year-old client who was admitted to the medical unit 3 days ago for DVT of the lower right leg. Two days ago, the client experienced a pulmonary embolus, causing chest discomfort, shortness of breath, and hypotension; it was confirmed by imaging and treated immediately. Before assessing the client, the nurse reviews the nurses’ notes from the last shift, and then compares the client’s current findings with findings 2 days ago. The nurse has reviewed the Nurses' Notes from 0645.",
         "explanation": "All of the current assessment findings indicate that the client's condition has improved except the report of feeling very anxious. Anxiety is a common problem for clients experiencing shortness of breath or breathlessness, which creates fear. Fearful situations then trigger a sympathetic response, which can worsen breathing problems. Currently the client is experiencing only occasional shortness of breath and no chest discomfort. Current vital signs are all within normal range, demonstrating that the client's condition has improved."
       },
       "leftContent": {
@@ -458,7 +458,7 @@
           {
             "id": "pa_dvt_pe",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.54 mmol/L (118 mg/dL).</p>"
+            "content": "<p><b>Neurological:</b> The client is alert and oriented × 3.</p><p><b>Peripheral vascular:</b> The right lower leg is red, warm and swollen. Pedal pulses are 1+ in both feet, and both feet are cool.</p><p><b>Abdomen:</b> The abdominal incision is approximated and healing, with no redness or drainage.</p><p><b>Vital signs:</b> T 36.7° C (98° F), HR 80 beats/min, RR 18 breaths/min, BP 178/92 mm Hg, SpO<sub>2</sub> 96% on room air. Blood glucose 6.5 mmol/L.</p>"
           }
         ],
         "intro": "The nurse is caring for a 71-year-old client with a right lower leg deep vein thrombosis (DVT)."
@@ -468,5 +468,9 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "A 71-year-old client develops a right lower leg deep vein thrombosis (DVT) that progresses to a submassive pulmonary embolism, from recognize cues through evaluate outcomes.",
   "availability": "all",
-  "updatedAt": "2026-11-25T02:01:14.202Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 5: “a vasopressor such as dobutamine may be ordered” → “a vasopressor such as norepinephrine may be ordered”.\nScreen 5: “. This item is flagged for clinician review: continuous pulse oximetry monitoring was not explicitly addressed in the …” → removed.\nScreen 6: “experienced a submassive pulmonary embolus” → “experienced a pulmonary embolus”.\nConventional units removed or converted: SI units only.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -51,7 +51,7 @@
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -70,7 +70,7 @@
     {
       "step": 2,
       "question": {
-        "stem": "For each assessment finding, click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection.",
+        "stem": "For each assessment finding, click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom).",
         "type": "matrix_mc",
         "matrix": {
           "rows": [
@@ -132,21 +132,21 @@
             }
           ],
           "columns": [
-            "Risk Factor",
-            "Not a Risk Factor"
+            "Associated",
+            "Not associated"
           ],
           "firstColumnHeader": "Assessment Finding"
         },
         "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
-        "explanation": "Asia is a high-risk area for tuberculosis, and living in close quarters with others (extended travel with a tour group) is a risk factor, as are the elevated temperature, cough, and complaints of chest pain.<br>Being overweight, the home medication list, and the blood pressure are not risk factors for tuberculosis infection."
+        "explanation": "Asia is a high-risk area for tuberculosis, and living in close quarters with others (extended travel with a tour group) is a risk factor. The elevated temperature, cough, and chest pain are signs and symptoms of tuberculosis.<br>Being overweight, the home medication list, and the blood pressure are not associated with tuberculosis infection."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -206,7 +206,7 @@
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -306,7 +306,7 @@
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -405,7 +405,7 @@
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -484,7 +484,7 @@
           {
             "id": "nn_1790769567553",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
           },
           {
             "id": "meds_1790769567553",
@@ -519,9 +519,9 @@
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University. Tuberculosis (medical-surgical): contact tracing, diagnosis, infection control, medication teaching, and 4-week follow-up.",
   "availability": "all",
-  "updatedAt": "2026-11-26T22:13:42.945Z",
+  "updatedAt": "2026-12-25T04:36:02.397Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.",
-    "flaggedAt": "2026-10-14"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Complains of pain in chest of 4/10 on coughing.” → “Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases.”.\nScreen 2: “click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection” → “click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom)”.\nScreen 2: columns are now “Associated / Not associated”, because fever, cough and chest pain are signs and symptoms, not risk factors.",
+    "flaggedAt": "2026-12-25"
   }
 }

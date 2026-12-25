@@ -34,7 +34,7 @@
         "explanation": "A clinical sign is an objective finding that can be directly observed, measured, or verified by the healthcare provider through physical examination, diagnostic tools, or laboratory measurement (e.g., auscultated wheezes, blood pressure, fever). Subjective symptoms are personal perceptions or sensations verbalized exclusively by the client (e.g., dyspnea, nausea, fatigue, pain intensity)."
       },
       "leftContent": {
-        "intro": "An 64-year-old client presents to the emergency department accompanied by a spouse, reporting worsening respiratory difficulty over the last 72 hours.",
+        "intro": "A 64-year-old client presents to the emergency department accompanied by a spouse, reporting worsening respiratory difficulty over the last 72 hours.",
         "tabs": [
           {
             "id": "tab_u1_2_triage",
@@ -45,5 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

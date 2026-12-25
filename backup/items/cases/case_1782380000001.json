@@ -34,12 +34,12 @@
             "correct": true
           },
           {
-            "text": "Unintended weight loss of 6 kg (13.2 lb) over the past 8 weeks accompanied by deep bone ache",
+            "text": "Unintended weight loss of 6 kg (13.2 lb) over the past 2 months",
             "correct": true
           }
         ],
         "preamble": "",
-        "explanation": "Malignant neoplasms characteristically exhibit poorly demarcated, irregular borders, rapid infiltrative growth invading surrounding structural tissue (fixation to chest wall/pectoralis fascia), lymphatic invasion causing lymphedema/peau d'orange, and regional lymph node metastasis (firm, fixed axillary nodes). Systemic symptoms like significant unintentional weight loss and deep bone pain reflect advanced malignant progression and potential bony metastasis. Conversely, smooth, well-circumscribed, mobile, encapsulated masses that grow slowly over years without local invasion are classic hallmarks of benign neoplasms (such as a uterine leiomyoma)."
+        "explanation": "Malignant neoplasms characteristically exhibit poorly demarcated, irregular borders, rapid infiltrative growth invading surrounding structural tissue (fixation to chest wall/pectoralis fascia), lymphatic invasion causing lymphedema/peau d'orange, and regional lymph node metastasis (firm, fixed axillary nodes). Significant unintentional weight loss is a systemic warning sign of malignancy. Conversely, smooth, well-circumscribed, mobile, encapsulated masses that grow slowly over years without local invasion are classic hallmarks of benign neoplasms (such as a uterine leiomyoma)."
       },
       "leftContent": {
         "intro": "The nurse in a comprehensive women's health and oncology center is conducting an intake assessment for Eleanor Vance, a 46-year-old female presenting for evaluation of two distinct lesions: a long-standing uterine mass and a newly discovered right breast lump.",
@@ -145,7 +145,7 @@
         "type": "dropdown_cloze",
         "options": [],
         "preamble": "The nurse has reviewed the Nurses' Notes from 1300 and the Surgical Consult Plan.",
-        "explanation": "Carcinomas arise from epithelial tissue; an adenocarcinoma specifically arises from glandular epithelial tissue (such as mammary ducts and lobules). In modern oncologic surgery, a sentinel lymph node biopsy (SLNB) uses radiotracer or isosulfan blue dye to identify and biopsy the first draining lymph node(s) receiving lymphatic flow from the primary tumor bed. If the sentinel node is negative for malignant cells, the remaining downstream axillary lymph nodes are statistically free of metastasis, sparing the client an extensive complete axillary node dissection and dramatically reducing the lifelong risk of upper extremity lymphedema, nerve damage, and chronic arm pain.",
+        "explanation": "Carcinomas arise from epithelial tissue; an adenocarcinoma specifically arises from glandular epithelial tissue (such as mammary ducts and lobules). In modern oncologic surgery, a sentinel lymph node biopsy (SLNB) uses radiotracer or isosulfan blue dye to identify and biopsy the first draining lymph node(s) receiving lymphatic flow from the primary tumor bed. If the sentinel node is negative for malignant cells, the remaining downstream axillary lymph nodes are very likely to be free of metastasis, sparing the client an extensive complete axillary node dissection and dramatically reducing the lifelong risk of upper extremity lymphedema, nerve damage, and chronic arm pain.",
         "cloze": {
           "text": "The client's breast malignancy is an adenocarcinoma, indicating a malignant tumor derived from [[drop0]] tissue. To accurately determine regional lymphatic spread while minimizing surgical morbidity, the nurse anticipates the surgical team will perform a [[drop1]]. If the histological evaluation of the first draining lymph node shows no malignant cells, the nurse understands that [[drop2]].",
           "dropdowns": [
@@ -395,7 +395,7 @@
         "type": "dropdown_cloze",
         "options": [],
         "preamble": "Postoperative recovery in the surgical day-stay unit (1400). The nurse has reviewed the Nurses' Notes from 1400 and the Operative &amp; Pathology Summary.",
-        "explanation": "1. Pathology Evaluation: A finding of pT2N0 (tumor > 2 cm but <= 5 cm, with negative sentinel nodes) confirms that malignant cells have not invaded the regional lymphatic basin, placing the patient in a localized stage with a favorable prognosis and sparing full axillary clearance.<br>2. Isosulfan Blue Elimination: Green or blue-tinted urine is an expected physiological finding caused by renal excretion of the lymphatic mapping dye.<br>3. Lymphedema Surveillance: Early symptoms of lymphedema include fullness, heaviness, tightness, and mild edema of the arm. Early detection allows prompt referral for specialized decongestive therapy and compressive garments to prevent permanent fibrotic changes.",
+        "explanation": "1. Pathology Evaluation: A finding of pT2N0 (tumor > 2 cm but <= 5 cm, with negative sentinel nodes) confirms that malignant cells have not invaded the regional lymphatic basin, placing the client in a localized stage with a favorable prognosis and sparing full axillary clearance.<br>2. Isosulfan Blue Elimination: Green or blue-tinted urine is an expected physiological finding caused by renal excretion of the lymphatic mapping dye.<br>3. Lymphedema Surveillance: Early symptoms of lymphedema include fullness, heaviness, tightness, and mild edema of the arm. Early detection allows prompt referral for specialized decongestive therapy and compressive garments to prevent permanent fibrotic changes.",
         "cloze": {
           "text": "The intraoperative surgical pathology report confirms negative margins on the primary tumor and 0 of 2 sentinel nodes containing metastases (pT2N0), which indicates [[drop0]]. In evaluating the client's postoperative voiding, the nurse recognizes that greenish-blue urine is [[drop1]]. Prior to discharge home, the nurse instructs Eleanor that if she notices sudden swelling, tautness, or a sensation of heaviness in the right arm, she should [[drop2]].",
           "dropdowns": [
@@ -491,11 +491,15 @@
           {
             "id": "or_6",
             "title": "Operative & Pathology Summary",
-            "content": "<div style=\"margin-bottom:8px;\"><b>Procedure:</b> Right partial mastectomy (lumpectomy) with sentinel lymph node biopsy &times; 2.</div><div><b>Pathology:</b> Moderately differentiated invasive ductal adenocarcinoma (Grade 2). Tumor size: 2.8 cm (pT2). Margins: Negative. Sentinel Lymph Nodes: 2 identified (1 blue, 1 hot), both negative for metastatic carcinoma (pN0). Pathologic Stage: Stage IIA (pT2N0M0).</div>"
+            "content": "<div style=\"margin-bottom:8px;\"><b>Procedure:</b> Right partial mastectomy (lumpectomy) with sentinel lymph node biopsy &times; 2.</div><div><b>Pathology:</b> Poorly differentiated invasive ductal carcinoma (Grade 3). Tumor size: 2.8 cm (pT2). Margins: Negative. Sentinel Lymph Nodes: 2 identified (1 blue, 1 hot), both negative for metastatic carcinoma (pN0). Pathologic Stage: Stage IIA (pT2N0M0).</div>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “over the past 8 weeks accompanied by deep bone ache” → “over the past 2 months”.\nScreen 1: “Systemic symptoms like significant unintentional weight loss and deep bone pain reflect advanced malignant progression and …” → “Significant unintentional weight loss is a systemic warning sign of malignancy.”.\nScreen 3: “are statistically free of metastasis” → “are very likely to be free of metastasis”.\nScreen 6: “Moderately differentiated invasive ductal adenocarcinoma (Grade 2)” → “Poorly differentiated invasive ductal carcinoma (Grade 3)”.\n“patient” → “client”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

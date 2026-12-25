@@ -8,7 +8,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "Which of the following finding by the nurse are classified as signs?",
+        "stem": "Which of the following findings are classified as signs? Select all that apply.",
         "type": "select_all",
         "options": [
           {
@@ -32,7 +32,7 @@
             "correct": true
           }
         ],
-        "preamble": "Which of the following finding by the nurse are classified as signs?",
+        "preamble": "Which of the following findings are classified as signs? Select all that apply.",
         "explanation": "Signs are clinical manifestations that can be objectively measured by the nurse. Symptoms are clinical manifestations that can only be described by the client (and cannot be objectively measured by the nurse)."
       },
       "leftContent": {
@@ -264,7 +264,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "Primary prevention is the elimination of risk factors for the develop of the disease/condition. Secondary prevention is the early detection/screening of the disease/condition. Tertiary prevention is any nursing/medical intervention once the disease/condition develops."
+        "explanation": "Primary prevention is the elimination of risk factors for the development of the disease/condition. Secondary prevention is the early detection/screening of the disease/condition. Tertiary prevention is any nursing/medical intervention once the disease/condition develops."
       },
       "leftContent": {
         "tabs": [
@@ -290,7 +290,7 @@
     {
       "step": 5,
       "question": {
-        "stem": "What interventions should the nurse implement now. <b>Select all that apply.</b>",
+        "stem": "What interventions should the nurse implement now? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
@@ -319,7 +319,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "These interventions implement surveillance, prevention, early assessment, patient education, and communication within agency/public-health policies. The nurse should not claim an unconfirmed cause or stop monitoring after a single client starts to improve."
+        "explanation": "These interventions implement surveillance, prevention, early assessment, client education, and communication within agency/public-health policies. The nurse should not claim an unconfirmed cause or stop monitoring after a single client starts to improve."
       },
       "leftContent": {
         "tabs": [
@@ -406,5 +406,9 @@
   "disorder": "Unit 1 (Introduction to Pathophysiology)",
   "description": "A case study for formative review of NURS 1017 Unit 1",
   "availability": "all",
-  "updatedAt": "2026-10-14T19:10:07.127Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Which of the following finding by the nurse are classified as signs?” → “Which of the following findings are classified as signs? Select all that apply.”.\nScreen 4: “for the develop of” → “for the development of”.\nScreen 5: “implement now. Select” → “implement now? Select”.\n“patient” → “client”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

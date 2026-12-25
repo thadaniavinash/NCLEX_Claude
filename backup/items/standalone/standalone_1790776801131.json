@@ -13,7 +13,7 @@
         "type": "bowtie",
         "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
-        "explanation": "A nagging cough, pink-tinged sputum, and orthopnea are symptoms of worsening heart failure. Appropriate actions are an IV diuretic and a fluid restriction, and weight and lung sounds show whether the interventions are effective.<br>There is no indication of infection, so IV antibiotics and WBC monitoring are not appropriate. Normal saline is contraindicated because of the fluid overload. A Foley catheter is not indicated because the client is voiding. The pulse oximetry reading and heart sounds are stable.",
+        "explanation": "A nagging cough, pink-tinged sputum, and orthopnea are symptoms of worsening heart failure. Appropriate actions are an IV diuretic and a fluid restriction, and weight and lung sounds show whether the interventions are effective.<br>There is no indication of infection, so IV antibiotics and WBC monitoring are not appropriate. Normal saline is contraindicated because of the fluid overload. A indwelling urinary catheter is not indicated because the client is voiding. The pulse oximetry reading and heart sounds are stable.",
         "bowtieParams": [
           {
             "text": "WBC count",
@@ -42,7 +42,7 @@
             "correct": true
           },
           {
-            "text": "Place Foley catheter",
+            "text": "Place indwelling urinary catheter",
             "correct": false
           },
           {
@@ -109,5 +109,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS13 (heart failure).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-10-01T22:51:17.988Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Foley catheter” → “indwelling urinary catheter”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -14,11 +14,11 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Asymmetrical, darkly pigmented lesion measuring 8 mm on the upper back with irregular, notched borders and variegated shades of black, brown, and pink",
+            "text": "Asymmetrical, darkly pigmented lesion measuring 8 mm on the upper back with irregular, notched borders and variegated shades of tan, brown, black, and bluish-red",
             "correct": true
           },
           {
-            "text": "Client report that the pigmented back lesion has doubled in size and become itchy and prone to bleeding over the past 3 months",
+            "text": "Spouse's report that the pigmented back lesion has darkened and expanded since it was first noticed 4 months ago",
             "correct": true
           },
           {
@@ -337,7 +337,7 @@
               ]
             },
             {
-              "text": "Advise Harold to avoid heavy lifting (> 10 lb) and strenuous torso twisting for 2 weeks to prevent surgical wound dehiscence on the back",
+              "text": "Advise Harold to avoid heavy lifting (> 4.5 kg [10 lb]) and strenuous torso twisting for 2 weeks to prevent surgical wound dehiscence on the back",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -493,5 +493,9 @@
       }
     }
   ],
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “variegated shades of black, brown, and pink” → “variegated shades of tan, brown, black, and bluish-red”.\nScreen 1: “Client report that the pigmented back lesion has doubled in size and become itchy and prone to bleeding over the past 3 months” → “Spouse's report that the pigmented back lesion has darkened and expanded since it was first noticed 4 months ago”.\nScreen 5: “(> 10 lb)” → “(> 4.5 kg [10 lb])”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -414,7 +414,7 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Week 12 1000 and the Vital Signs from Week 12 1000.",
-        "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); his weight is stable; he communicates and takes part in decisions and family life; his wife has regular respite. These match the OpenStax goals for ALS: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches his wife. Non-blanching redness is a stage 1 pressure injury: he needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
+        "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); his weight is stable; he communicates and takes part in decisions and family life; his wife has regular respite. These match the goals of ALS care: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches his wife. Non-blanching redness is a stage 1 pressure injury: he needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
       },
       "leftContent": {
         "tabs": [
@@ -436,7 +436,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "58-year-old male client with ALS cared for at home: recognizing dysphagia, nighttime hypoventilation, weight loss and caregiver strain; linking findings to nursing problems; prioritizing breathing and swallowing; an interprofessional plan (SLP, dietitian, BiPAP, communication device, respite, advance care planning); respiratory distress managed within his advance directive; and evaluation of outcomes.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.",
-    "flaggedAt": "2026-11-02"
-  }
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “These match the OpenStax goals for ALS:” → “These match the goals of ALS care:”.",
+    "flaggedAt": "2026-12-25"
+  },
+  "updatedAt": "2026-12-25T04:36:02.397Z"
 }

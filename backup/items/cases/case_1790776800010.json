@@ -427,7 +427,7 @@
           {
             "id": "pn_umd10",
             "title": "Progress Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1015:</span><span class=\"nurse-note-text\">The client was cleared for discharge home. Heparin was discontinued as ordered, and warfarin was started. Discharge instructions were provided on warfarin therapy, prevention of deep vein thrombosis and risk reduction (health and weight management). The client was able to describe self-management from the discharge teaching, and clarification was provided as needed. The client is to follow up in 1 week. The client was discharged by wheelchair with all belongings.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1015:</span><span class=\"nurse-note-text\">The client was cleared for discharge home. The heparin infusion was discontinued as ordered. Enoxaparin by subcutaneous injection will continue together with warfarin until the INR is in the therapeutic range. Discharge instructions were provided on warfarin therapy, prevention of deep vein thrombosis and risk reduction (health and weight management). The client was able to describe self-management from the discharge teaching, and clarification was provided as needed. The client is to follow up in 1 week. The client was discharged by wheelchair with all belongings.</span></p>"
           }
         ],
         "intro": "The nurse on the medical-surgical unit is caring for a 69-year-old male client with pain and swelling of the right lower extremity."
@@ -437,9 +437,9 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Dawn Leukhardt, College of Southern Maryland. Deep vein thrombosis II: a 69-year-old client with a right leg DVT; heparin protocol, prioritizing orders, and warfarin discharge teaching.",
   "availability": "all",
-  "updatedAt": "2026-11-25T02:01:14.202Z",
+  "updatedAt": "2026-12-25T04:36:02.397Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nPedal pulse is now 2+ (a weak pulse is not a DVT sign); screen 1 is now \"select 3\"; the screen 2 row \"Decreased pedal pulse\" is now \"Fever\" (infection).\nBedrest only until heparin starts; screen 4 keys walking as tolerated once anticoagulated as indicated (CHEST/ASH).\nCompression stockings removed from the orders; screen 4 row is now a sequential compression device on the DVT leg (contraindicated); screen 5 row is now \"Weigh the client\" (immediately).\nWeight 80 kg added for the weight-based heparin.\nScreen 2 row labels were rebuilt from the source rationale (the source table was blank). Please confirm.",
-    "flaggedAt": "2026-10-14"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nPedal pulse is now 2+ (a weak pulse is not a DVT sign); screen 1 is now \"select 3\"; the screen 2 row \"Decreased pedal pulse\" is now \"Fever\" (infection).\nBedrest only until heparin starts; screen 4 keys walking as tolerated once anticoagulated as indicated (CHEST/ASH).\nCompression stockings removed from the orders; screen 4 row is now a sequential compression device on the DVT leg (contraindicated); screen 5 row is now \"Weigh the client\" (immediately).\nWeight 80 kg added for the weight-based heparin.\nScreen 2 row labels were rebuilt from the source rationale (the source table was blank). Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Heparin was discontinued as ordered, and warfarin was started.” → “The heparin infusion was discontinued as ordered. Enoxaparin by subcutaneous injection will continue together with warfarin …”.",
+    "flaggedAt": "2026-12-25"
   }
 }

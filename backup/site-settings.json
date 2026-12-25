@@ -1,0 +1,27 @@
+[
+  {
+    "key": "platform",
+    "value": {
+      "apps": [
+        {
+          "id": "nclex",
+          "on": true
+        },
+        {
+          "id": "labs",
+          "on": true
+        },
+        {
+          "id": "ehr",
+          "on": true
+        },
+        {
+          "id": "values",
+          "on": true
+        }
+      ],
+      "labs": {},
+      "ehrHidden": []
+    }
+  }
+]

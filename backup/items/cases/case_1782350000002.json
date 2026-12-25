@@ -156,7 +156,7 @@
     {
       "step": 3,
       "question": {
-        "stem": "For each clinical occurrence in Evelyn's case, click to match it with its correct pathophysiological classification.",
+        "stem": "For each actual or possible occurrence in Evelyn's case, click to match it with its correct pathophysiological classification.",
         "type": "matrix_mc",
         "matrix": {
           "rows": [
@@ -424,5 +424,9 @@
   "disorder": "Unit 1 (Introduction to Pathophysiology)",
   "description": "A case study for formative review of NURS 1017 Unit 1",
   "availability": "all",
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “For each clinical occurrence in Evelyn's case” → “For each actual or possible occurrence in Evelyn's case”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -10,7 +10,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "A client with 35% TBSA severe burns enters the acute rehabilitation phase 5 days post-injury. The nurse notes an elevated core body temperature of 38.3° C (101.0° F) without identifiable infection, tachycardia, and a resting energy expenditure 180% of normal baseline. Which pathophysiologic mechanism accounts for this persistent hypermetabolic state?",
+        "stem": "A client with 35% TBSA severe burns is in the acute phase 5 days post-injury. The nurse notes an elevated core body temperature of 38.3° C (101.0° F) without identifiable infection, tachycardia, and a resting energy expenditure 185% of normal baseline. Which pathophysiologic mechanism accounts for this persistent hypermetabolic state?",
         "type": "multiple_choice",
         "options": [
           {
@@ -45,5 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “enters the acute rehabilitation phase 5 days post-injury” → “is in the acute phase 5 days post-injury”.\nChanged: “180% of normal baseline” → “185% of normal baseline”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

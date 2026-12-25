@@ -16,7 +16,7 @@
             "correct": false
           },
           {
-            "text": "David's father died suddenly at age 38 from an acute ascending aortic dissection and had tall stature with pectus excavatum",
+            "text": "David's father died suddenly at age 38 from a ruptured thoracic aortic aneurysm and was very tall with severe scoliosis",
             "correct": true
           },
           {
@@ -37,7 +37,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "Mendelian single-gene disorders follow predictable inheritance patterns (autosomal dominant, autosomal recessive, or X-linked): (Option 5) Hemophilia A is an X-linked recessive bleeding disorder caused by deficiency of factor VIII; Maya's brother being affected means their mother is an obligate or probable carrier, placing Maya at 50% risk of being a carrier. (Option 2) Sudden aortic dissection in a tall relative with pectus excavatum strongly suggests Marfan syndrome (an autosomal dominant connective tissue disorder caused by FBN1 mutations). (Option 6) Cystic Fibrosis is an autosomal recessive disorder caused by CFTR mutations; cousins affected indicates carrier risk in parental lineages. (Option 3) David's physical findings (tall, arm span > height, joint laxity, aortic murmur) are phenotypic features of Marfan syndrome requiring immediate cardiovascular investigation. Primary hypertension and type 2 diabetes are multifactorial/polygenic disorders, not Mendelian single-gene disorders. Seasonal allergies are immune-mediated environmental responses."
+        "explanation": "Mendelian single-gene disorders follow predictable inheritance patterns (autosomal dominant, autosomal recessive, or X-linked): (Option 5) Hemophilia A is an X-linked recessive bleeding disorder caused by deficiency of factor VIII; Maya's brother being affected means their mother is an obligate or probable carrier, placing Maya at 50% risk of being a carrier. (Option 2) Sudden death from a ruptured thoracic aortic aneurysm in a tall relative with scoliosis strongly suggests Marfan syndrome (an autosomal dominant connective tissue disorder caused by FBN1 mutations). (Option 6) Cystic Fibrosis is an autosomal recessive disorder caused by CFTR mutations; cousins affected indicates carrier risk in parental lineages. (Option 3) David's physical findings (tall, arm span > height, joint laxity, aortic murmur) are phenotypic features of Marfan syndrome requiring immediate cardiovascular investigation. Primary hypertension and type 2 diabetes are multifactorial/polygenic disorders, not Mendelian single-gene disorders. Seasonal allergies are immune-mediated environmental responses."
       },
       "leftContent": {
         "tabs": [
@@ -227,7 +227,7 @@
           {
             "id": "ps_3",
             "title": "Punnett Probability Reference",
-            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% uninfected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
+            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% unaffected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
           }
         ],
         "intro": "The nurse conducts a dedicated counseling session using visual Punnett square diagrams to guide Maya and David through the genetic inheritance probabilities."
@@ -291,7 +291,7 @@
           {
             "id": "ps_3",
             "title": "Punnett Probability Reference",
-            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% uninfected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
+            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% unaffected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
           },
           {
             "id": "cp_4",
@@ -383,7 +383,7 @@
           {
             "id": "ps_3",
             "title": "Punnett Probability Reference",
-            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% uninfected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
+            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% unaffected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
           },
           {
             "id": "cp_4",
@@ -491,7 +491,7 @@
           {
             "id": "ps_3",
             "title": "Punnett Probability Reference",
-            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% uninfected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
+            "content": "<div style=\"border:1px solid #ccd8e0; border-radius:6px; padding:12px; background:#f8fafc;\"><h4 style=\"margin-top:0; color:#025287;\">Mendelian Risk Summary:</h4><ul style=\"line-height:1.6;\"><li><b>Autosomal Recessive (Carrier x Carrier):</b> 25% affected (homozygous), 50% carrier (heterozygous), 25% unaffected non-carrier.</li><li><b>Autosomal Dominant (Affected Heterozygote x Unaffected):</b> 50% affected, 50% unaffected; equal risk for males and females.</li><li><b>X-Linked Recessive (Carrier Mother x Normal Father):</b> 50% of sons affected; 50% of daughters are carriers; no sons receive father's X.</li></ul></div>"
           },
           {
             "id": "cp_4",
@@ -505,5 +505,9 @@
   ],
   "disorder": "Unit 3 (Genetic and Developmental Disorders)",
   "description": "Young couple presenting for preconception genetic counseling and health assessment with complex family history of Cystic Fibrosis (autosomal recessive), Marfan syndrome (autosomal dominant), and Hemophilia A (X-linked recessive).",
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “uninfected non-carrier” → “unaffected non-carrier”.\nScreen 1: “David's father died suddenly at age 38 from an acute ascending aortic dissection and had tall stature with pectus excavatum” → “David's father died suddenly at age 38 from a ruptured thoracic aortic aneurysm and was very tall with severe scoliosis”.\nScreen 1: “Sudden aortic dissection in a tall relative with pectus excavatum” → “Sudden death from a ruptured thoracic aortic aneurysm in a tall relative with scoliosis”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

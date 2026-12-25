@@ -52,11 +52,15 @@
           {
             "id": "tab_u1_7_labs",
             "title": "Laboratory Trend",
-            "content": "<table class='nclex-editor-table'><thead><tr><th>Analyte</th><th>0800</th><th>1100</th><th>1400</th></tr></thead><tbody><tr><td>Serum Lactate</td><td>2.4 mmol/L</td><td>4.1 mmol/L</td><td>6.2 mmol/L</td></tr><tr><td>Arterial pH</td><td>7.36</td><td>7.29</td><td>7.21</td></tr><tr><td>Serum Bicarbonate</td><td>21 mEq/L</td><td>17 mEq/L</td><td>13 mEq/L</td></tr><tr><td>Serum Potassium</td><td>4.2 mEq/L</td><td>4.8 mEq/L</td><td>5.4 mEq/L</td></tr></tbody></table>"
+            "content": "<table class='nclex-editor-table'><thead><tr><th>Analyte</th><th>0800</th><th>1100</th><th>1400</th></tr></thead><tbody><tr><td>Serum Lactate</td><td>2.4 mmol/L</td><td>4.1 mmol/L</td><td>6.2 mmol/L</td></tr><tr><td>Arterial pH</td><td>7.36</td><td>7.29</td><td>7.21</td></tr><tr><td>Serum Bicarbonate</td><td>21 mmol/L</td><td>17 mmol/L</td><td>13 mmol/L</td></tr><tr><td>Serum Potassium</td><td>4.2 mmol/L</td><td>4.8 mmol/L</td><td>5.4 mmol/L</td></tr></tbody></table>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “21 mEq/L” → “21 mmol/L”.\nChanged: “17 mEq/L” → “17 mmol/L”.\nChanged: “13 mEq/L” → “13 mmol/L”.\nChanged: “4.2 mEq/L” → “4.2 mmol/L”.\nChanged: “4.8 mEq/L” → “4.8 mmol/L”.\nChanged: “5.4 mEq/L” → “5.4 mmol/L”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

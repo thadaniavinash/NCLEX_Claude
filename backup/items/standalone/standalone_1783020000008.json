@@ -31,7 +31,7 @@
           }
         ],
         "preamble": "The transplant clinic nurse is assessing longitudinal recovery data for a 38-year-old living donor following unilateral donor nephrectomy.",
-        "explanation": "When one kidney is surgically removed, the remaining solitary kidney undergoes compensatory hypertrophy. Because mature nephrons cannot multiply by hyperplasia, existing proximal and distal tubular epithelial cells and glomeruli enlarge in individual cell size, protein mass, and functional surface area to handle the entire cardiac output and metabolic filtration load. Over 6 months, this adaptive hypertrophy restores total renal function to approximately 75–85% of baseline bilateral capacity, reflected in the stabilization of GFR and serum creatinine."
+        "explanation": "When one kidney is surgically removed, the remaining solitary kidney undergoes compensatory hypertrophy. Because mature nephrons cannot multiply by hyperplasia, existing proximal and distal tubular epithelial cells and glomeruli enlarge in individual cell size, protein mass, and functional surface area to handle the filtration load that both kidneys shared. Over 6 months, this adaptive hypertrophy restores total renal function to approximately 75–85% of baseline bilateral capacity, reflected in the stabilization of GFR and serum creatinine."
       },
       "leftContent": {
         "intro": "A 38-year-old client underwent an uncomplicated left laparoscopic donor nephrectomy 6 months ago to donate a kidney to a sibling. The nurse reviews serial recovery data.",
@@ -39,10 +39,15 @@
           {
             "id": "tab_u2_8_trend",
             "title": "Renal Function & Ultrasound Trend",
-            "content": "<table class='nclex-editor-table'><thead><tr><th>Parameter</th><th>Baseline (Pre-op)</th><th>Post-op Day 2</th><th>Month 1</th><th>Month 6</th></tr></thead><tbody><tr><td>Serum Creatinine</td><td>0.8 mg/dL</td><td>1.6 mg/dL</td><td>1.2 mg/dL</td><td>1.0 mg/dL</td></tr><tr><td>eGFR</td><td>110 mL/min/1.73m²</td><td>55 mL/min/1.73m²</td><td>72 mL/min/1.73m²</td><td>88 mL/min/1.73m²</td></tr><tr><td>Right Kidney Length (US)</td><td>11.2 cm</td><td>11.2 cm</td><td>12.1 cm</td><td>12.9 cm</td></tr><tr><td>Right Kidney Volume (US)</td><td>145 cm³</td><td>146 cm³</td><td>172 cm³</td><td>198 cm³</td></tr></tbody></table>"
+            "content": "<table class='nclex-editor-table'><thead><tr><th>Parameter</th><th>Baseline (Pre-op)</th><th>Post-op Day 2</th><th>Month 1</th><th>Month 6</th></tr></thead><tbody><tr><td>Serum Creatinine</td><td>71 µmol/L</td><td>141 µmol/L</td><td>106 µmol/L</td><td>88 µmol/L</td></tr><tr><td>eGFR</td><td>110 mL/min/1.73m²</td><td>55 mL/min/1.73m²</td><td>72 mL/min/1.73m²</td><td>88 mL/min/1.73m²</td></tr><tr><td>Right Kidney Length (US)</td><td>11.2 cm</td><td>11.2 cm</td><td>12.1 cm</td><td>12.9 cm</td></tr><tr><td>Right Kidney Volume (US)</td><td>145 cm³</td><td>146 cm³</td><td>172 cm³</td><td>198 cm³</td></tr></tbody></table>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “0.8 mg/dL” → “71 µmol/L”.\nChanged: “1.6 mg/dL” → “141 µmol/L”.\nChanged: “1.2 mg/dL” → “106 µmol/L”.\nChanged: “1.0 mg/dL” → “88 µmol/L”.\nChanged: “to handle the entire cardiac output and metabolic filtration load” → “to handle the filtration load that both kidneys shared”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

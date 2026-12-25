@@ -26,7 +26,7 @@
             "correct": true
           },
           {
-            "text": "Painless, superficial ulcerations on the hard palate and buccal mucosa",
+            "text": "Painless, superficial ulcerations on the hard palate",
             "correct": true
           },
           {
@@ -34,7 +34,7 @@
             "correct": false
           },
           {
-            "text": "Marked photosensitivity with acute flare of facial erythema, burning, and malaise following 30 minutes of direct sunlight exposure",
+            "text": "Marked photosensitivity with acute flare of facial erythema, burning, and malaise after a day outdoors at the beach",
             "correct": true
           }
         ],
@@ -140,7 +140,7 @@
         "type": "dropdown_cloze",
         "options": [],
         "preamble": "The nurse has reviewed the Nurses' Notes from 1300.",
-        "explanation": "1. Type III Hypersensitivity: In SLE, autoantibodies against nuclear antigens (ANA, anti-dsDNA) form antigen-antibody complexes. These circulating immune complexes deposit in capillary basement membranes of skin, glomeruli, joints, and serosa, activating complement (consuming C3/C4) and recruiting neutrophils that cause tissue injury.<br>2. Photosensitivity: UV radiation damages keratinocytes, prompting apoptosis and cellular blebbing that displays nuclear debris at the cell surface. This provides a surge of autoantigens that binds autoantibodies, triggering severe cutaneous inflammation (malar flare) and systemic disease exacerbations.<br>3. Renal Priority: Lupus nephritis occurs in up to 50% of SLE patients and is a leading cause of morbidity/mortality. Proteinuria and hematuria signal glomerular immune complex deposition, requiring immediate nephrology surveillance.",
+        "explanation": "1. Type III Hypersensitivity: In SLE, autoantibodies against nuclear antigens (ANA, anti-dsDNA) form antigen-antibody complexes. These circulating immune complexes deposit in capillary basement membranes of skin, glomeruli, joints, and serosa, activating complement (consuming C3/C4) and recruiting neutrophils that cause tissue injury.<br>2. Photosensitivity: UV radiation damages keratinocytes, prompting apoptosis and cellular blebbing that displays nuclear debris at the cell surface. This provides a surge of autoantigens that binds autoantibodies, triggering severe cutaneous inflammation (malar flare) and systemic disease exacerbations.<br>3. Renal Priority: Lupus nephritis occurs in up to 50% of people with SLE and is a leading cause of morbidity/mortality. Proteinuria and hematuria signal glomerular immune complex deposition, requiring immediate nephrology surveillance.",
         "cloze": {
           "text": "The client's malar rash and systemic symptoms are driven by [[drop0]], which trigger complement activation and microvascular tissue damage. Because ultraviolet (UV) radiation induces epidermal keratinocyte apoptosis and exposes intracellular nuclear autoantigens, sunlight acts as [[drop1]]. The presence of proteinuria and hematuria on Maya's urinalysis indicates that the nurse must prioritize ongoing monitoring for [[drop2]].",
           "dropdowns": [
@@ -467,5 +467,9 @@
       }
     }
   ],
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “on the hard palate and buccal mucosa” → “on the hard palate”.\nScreen 1: “following 30 minutes of direct sunlight exposure” → “after a day outdoors at the beach”.\n“patient” → “client”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

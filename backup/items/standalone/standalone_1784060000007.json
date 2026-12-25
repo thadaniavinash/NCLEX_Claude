@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is reviewing the client’s assessment data to prepare the client’s plan of care.",
-        "explanation": "Thick, yellow drainage and erythematous, flaking skin at the gastrostomy tube site, together with fever, marked tachycardia (P 171), and early signs of poor perfusion (weak peripheral pulses, cool extremities, capillary refill of 3 seconds), indicate an infection of the gastrostomy tube site that is causing early systemic compromise, not simply the expected appearance of a healing site. This is not refeeding syndrome, which results from electrolyte shifts (hypophosphatemia, hypokalemia, hypomagnesemia) after reintroducing nutrition to a malnourished client and is not suggested by any finding here. The nurse should request an intravenous fluid bolus to support perfusion given the signs of early shock, and request a wound consultation given the infected, draining, loose tube site, which needs specialized evaluation beyond routine dressing care. The nurse should monitor skin integrity to track the infected site and vital signs every 30 minutes to closely track the client’s hemodynamic status while systemic compromise is a concern. Changing the site dressing is reasonable general care but is a lower-priority action than addressing perfusion and obtaining specialized wound input; obtaining an electrocardiogram is more relevant if refeeding syndrome were suspected, which it is not here; and reassuring the parent that the findings are a normal progression of healing is incorrect, since the findings described are abnormal. This item is flagged for clinician review: reasonable practice could also prioritize changing the saturated dressing among the top 2 actions.",
+        "explanation": "Thick, yellow drainage and erythematous, flaking skin at the gastrostomy tube site, together with fever, marked tachycardia (P 171), and early signs of poor perfusion (weak peripheral pulses, cool extremities, capillary refill of 3 seconds), indicate an infection of the gastrostomy tube site that is causing early systemic compromise, not simply the expected appearance of a healing site. This is not refeeding syndrome, which results from electrolyte shifts (hypophosphatemia, hypokalemia, hypomagnesemia) after reintroducing nutrition to a malnourished client and is not suggested by any finding here. The nurse should request an intravenous fluid bolus to support perfusion given the signs of early shock, and request a wound consultation given the infected, draining, loose tube site, which needs specialized evaluation beyond routine dressing care. The nurse should monitor skin integrity to track the infected site and vital signs every 30 minutes to closely track the client’s hemodynamic status while systemic compromise is a concern. Changing the site dressing is reasonable general care but is a lower-priority action than addressing perfusion and obtaining specialized wound input; obtaining an electrocardiogram is more relevant if refeeding syndrome were suspected, which it is not here; and reassuring the parent that the findings are a normal progression of healing is incorrect, since the findings described are abnormal",
         "bowtieParams": [
           {
             "text": "stool output",
@@ -118,5 +118,9 @@
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "isStandalone": true,
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “. This item is flagged for clinician review: reasonable practice could also prioritize changing the saturated dressing among …” → removed.",
+    "flaggedAt": "2026-12-25"
+  }
 }

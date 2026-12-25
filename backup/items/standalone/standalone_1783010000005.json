@@ -17,7 +17,7 @@
           "Arterial occlusion stops microvascular blood flow, causing cellular hypoxia and depletion of ATP stores",
           "Membrane pumps fail, leading to intracellular sodium, water, and calcium accumulation",
           "Surgical embolectomy restores blood and oxygen delivery into the previously ischemic vascular bed",
-          "Restored oxygen reacts with accumulated xanthine oxidase metabolites to generate massive toxic reactive oxygen species (free radicals)",
+          "Restored oxygen reacts with accumulated hypoxanthine (through xanthine oxidase) to generate massive toxic reactive oxygen species (free radicals)",
           "Free radical lipid peroxidation damages cell membranes, triggering microvascular swelling and reperfusion tissue injury"
         ],
         "preamble": "The vascular progressive care nurse is reviewing the cellular mechanisms of reperfusion injury.",
@@ -29,10 +29,15 @@
           {
             "id": "tab_u1_5_op",
             "title": "Operative Summary",
-            "content": "<p><strong>Procedure:</strong> Right femoral cutdown with Fogarty balloon thrombectomy. Large occlusive saddle thrombus extracted. Prompt return of strong brisk arterial pulsatile backbleeding. Right foot warmed and recolored pink with brisk capillary refill within 10 minutes post-restoration.</p>"
+            "content": "<p><strong>Procedure:</strong> Right femoral cutdown with Fogarty balloon thrombectomy. Large occlusive thrombus extracted. Prompt return of strong brisk arterial pulsatile backbleeding. Right foot warmed and recolored pink with brisk capillary refill within 10 minutes post-restoration.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Large occlusive saddle thrombus” → “Large occlusive thrombus”.\nChanged: “accumulated xanthine oxidase metabolites” → “accumulated hypoxanthine (through xanthine oxidase)”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

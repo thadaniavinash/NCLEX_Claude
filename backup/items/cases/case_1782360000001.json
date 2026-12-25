@@ -8,7 +8,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews Arthur's history, physical assessment, and diagnostic reports. Which of the following findings reflect <b>cellular adaptation</b> in response to chronic environmental stress or increased workload? <b>Select all that apply.</b>",
+        "stem": "The nurse reviews Arthur's history and considers what diagnostic tests may show. Which of the following findings would reflect <b>cellular adaptation</b> in response to chronic environmental stress or increased workload? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
@@ -340,7 +340,7 @@
           "firstColumnHeader": "Nursing Action / Client Instruction"
         },
         "options": [],
-        "preamble": "The nurse conducts a targeted patient education and discharge counseling session with Arthur.",
+        "preamble": "The nurse conducts a targeted client education and discharge counseling session with Arthur.",
         "explanation": "1. Contraindicated: Acid suppression in Barrett's esophagus must be maintained continuously as prescribed; chemical acid exposure continues to cause DNA damage even if sensory nerve endings become desensitized.<br>2. Indicated: Progressive dysphagia, weight loss, or hematemesis are alarm signs suggesting esophageal stricture or adenocarcinoma progression, warranting immediate medical evaluation.<br>3. Indicated: Nocturnal head-of-bed elevation utilizes gravity to prevent retrograde acid flow and pooling in the esophagus.<br>4. Non-Essential: Weekly CT scans deliver unnecessary radiation and are non-essential; annual low-dose chest CT is the standard screening protocol for high-risk smokers.<br>5. Contraindicated: While metaplasia is an adaptive response that is initially non-malignant, persistent chronic injury causes genetic mutations leading to pre-malignant dysplasia and potential progression to adenocarcinoma."
       },
       "leftContent": {
@@ -370,7 +370,7 @@
         "stem": "The nurse evaluates Arthur's clinical status at the 12-month follow-up visit. Complete the following sentence by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "At Arthur's 12-month follow-up, successful smoking cessation has allowed his bronchial mucosa to reverse squamous metaplasia and regenerate normal [[drop0]] epithelium. Strict blood pressure control has arrested further progression of [[drop1]]. A repeat endoscopy revealing regression of low-grade dysplasia and stabilization of mucosal architecture confirms that early cellular adaptations and dysplasia are [[drop2]] when the initiating chronic stressor is eliminated.",
+          "text": "At Arthur's 12-month follow-up, successful smoking cessation has allowed his bronchial mucosa to reverse squamous metaplasia and regenerate normal [[drop0]] epithelium. Strict blood pressure control has arrested further progression of [[drop1]]. A repeat endoscopy showing no dysplastic progression and stable mucosal architecture supports the principle that early cellular adaptations and dysplasia are [[drop2]] when the initiating chronic stressor is eliminated.",
           "dropdowns": [
             {
               "options": [
@@ -453,5 +453,9 @@
   ],
   "disorder": "Unit 2 (Cellular Basis of Disease)",
   "description": "58-year-old male with chronic GERD, smoking, and hypertension presenting with Barrett's metaplasia, bronchial squamous metaplasia, and left ventricular hypertrophy.",
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The nurse reviews Arthur's history, physical assessment, and diagnostic reports. Which of the following findings reflect” → “The nurse reviews Arthur's history and considers what diagnostic tests may show. Which of the following findings would reflect”.\nScreen 6: “A repeat endoscopy revealing regression of low-grade dysplasia and stabilization of mucosal architecture confirms that” → “A repeat endoscopy showing no dysplastic progression and stable mucosal architecture supports the principle that”.\n“patient” → “client”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

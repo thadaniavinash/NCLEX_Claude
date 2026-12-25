@@ -12,7 +12,7 @@
         "type": "multiple_choice",
         "options": [
           {
-            "text": "Instruct the client to lie on her left side.",
+            "text": "Instruct the client to lie on the left side.",
             "correct": false
           },
           {
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Others",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “lie on her left side” → “lie on the left side”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

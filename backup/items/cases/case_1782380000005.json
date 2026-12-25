@@ -26,11 +26,11 @@
             "correct": true
           },
           {
-            "text": "Serum sodium level of 116 mmol/L with low serum osmolality (242 mOsm/kg)",
+            "text": "Serum sodium level of 116 mmol/L ",
             "correct": true
           },
           {
-            "text": "Inappropriately concentrated urine with high urine specific gravity (1.032) and elevated urine sodium (> 40 mmol/L)",
+            "text": "Inappropriately concentrated urine with high specific gravity and elevated urine sodium",
             "correct": true
           },
           {
@@ -237,7 +237,7 @@
     {
       "step": 4,
       "question": {
-        "stem": "The nurse is formulating the comprehensive nursing care plan for Raymond. Which nursing interventions are appropriate for managing paraneoplastic SIADH and patient safety? <b>Select all that apply.</b>",
+        "stem": "The nurse is formulating the comprehensive nursing care plan for Raymond. Which nursing interventions are appropriate for managing paraneoplastic SIADH and client safety? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
@@ -342,7 +342,7 @@
               ]
             },
             {
-              "text": "Perform continuous invasive intracranial pressure bolt monitoring in an asymptomatic client with sodium of 132 mmol/L",
+              "text": "Perform continuous invasive intracranial pressure bolt monitoring in a client whose sodium is rising safely and whose GCS is 15",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -384,7 +384,7 @@
         "preamble": "Discharge evaluation on Day 3. The nurse has reviewed the Nurses' Notes from 1300 (Day 3).",
         "explanation": "1. Paraneoplastic Resolution: Paraneoplastic symptoms originate from ectopic tumor secretion. While fluid restriction and hypertonic saline manage acute life-threatening hyponatremia, definitive long-term resolution requires systemic antineoplastic therapy (chemotherapy/radiation) to destroy the neoplastic cells producing the hormone.<br>2. Home Fluid Restriction: Adherence to strict fluid measurement (1,000 mL/day including liquids, ice, and soups) prevents recurrence of dilutional hyponatremia and cerebral edema.<br>3. Leukocoria / Children's Signs: The 'whitish appearance in pupil of the eye' (the 'D' in CHILDREN) is the classic sign of retinoblastoma, a childhood retinal malignancy caused by inactivation of both copies of the Rb tumor suppressor gene.",
         "cloze": {
-          "text": "The nurse confirms the family understands the definitive cure for paraneoplastic SIADH when they state that the sodium imbalance will resolve primarily by [[drop0]]. In reviewing home fluid management, the nurse verifies comprehension when the spouse explains that Raymond's daily fluid intake must [[drop1]]. When educating on pediatric cancer warning signs (CHILDREN acronym), the nurse reinforces that any child displaying an unexplained whitish pupil reflection (leukocoria) requires immediate evaluation for [[drop2]].",
+          "text": "The nurse confirms the family understands the definitive treatment of paraneoplastic SIADH when they state that the sodium imbalance will resolve primarily by [[drop0]]. In reviewing home fluid management, the nurse verifies comprehension when the spouse explains that Raymond's daily fluid intake must [[drop1]]. When educating on pediatric cancer warning signs (CHILDREN acronym), the nurse reinforces that any child displaying an unexplained whitish pupil reflection (leukocoria) requires immediate evaluation for [[drop2]].",
           "dropdowns": [
             {
               "placeholder": "Select...",
@@ -402,7 +402,7 @@
                   "correct": false
                 },
                 {
-                  "text": "treating the underlying small cell lung cancer with chemotherapy to eradicate the hormone-secreting tumor cells",
+                  "text": "treating the underlying small cell lung cancer with chemotherapy to destroy the hormone-secreting tumor cells",
                   "correct": true
                 }
               ]
@@ -474,5 +474,9 @@
       }
     }
   ],
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “with low serum osmolality (242 mOsm/kg)” → removed.\nScreen 1: “high urine specific gravity (1.032) and elevated urine sodium (> 40 mmol/L)” → “high specific gravity and elevated urine sodium”.\nScreen 5: “in an asymptomatic client with sodium of 132 mmol/L” → “in a client whose sodium is rising safely and whose GCS is 15”.\nScreen 6: “the definitive cure for paraneoplastic SIADH” → “the definitive treatment of paraneoplastic SIADH”.\nScreen 6: “to eradicate the hormone-secreting tumor cells” → “to destroy the hormone-secreting tumor cells”.\n“patient” → “client”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

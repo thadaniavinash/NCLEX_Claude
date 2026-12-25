@@ -28,7 +28,7 @@
             "correct": true
           },
           {
-            "text": "Pain that suddenly increases develops over a period of 24 h.",
+            "text": "Joint pain that develops suddenly, within 24 hours",
             "correct": false
           },
           {
@@ -49,7 +49,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Characteristic clinical manifestations of rheumatoid arthritis:</b><br><br><b>Prolonged morning stiffness:</b> stiffness lasting more than 1 hour after rest is typical of inflammatory arthritis. Fluid and inflammatory mediators build up in the inflamed synovium overnight. In osteoarthritis, stiffness usually lasts less than 30 minutes.<br><br><b>Symmetric small-joint swelling:</b> rheumatoid arthritis (RA) classically involves the same small joints on both sides (MCP, PIP, wrists). Warmth and tenderness show active synovitis.<br><br><b>Boggy joints:</b> a soft, spongy feel comes from thickened, inflamed synovium and joint fluid. Osteoarthritis joints feel hard and bony.<br><br><b>Systemic signs:</b> fatigue, low-grade fever and weight loss reflect circulating inflammatory cytokines (TNF-α, IL-6). RA is a systemic disease, not only a joint disease.<br><br><b>Rheumatoid nodule:</b> a firm, nontender nodule over a pressure point such as the olecranon is an extra-articular feature of RA, seen mostly in seropositive disease.<br><br><b>Not cues:</b> crepitus and pain after activity in one weight-bearing joint (the right knee) after an old injury point to osteoarthritis. The mother's knee arthritis in her 70s is most likely osteoarthritis. Joint pain that develops suddenly is more suggestive of infectious arthritis. The blood pressure reflects her treated hypertension."
+        "explanation": "<b>Characteristic clinical manifestations of rheumatoid arthritis:</b><br><br><b>Prolonged morning stiffness:</b> stiffness lasting more than 1 hour after rest is typical of inflammatory arthritis. Fluid and inflammatory mediators build up in the inflamed synovium overnight. In osteoarthritis, stiffness usually lasts less than 30 minutes.<br><br><b>Symmetric small-joint swelling:</b> rheumatoid arthritis (RA) classically involves the same small joints on both sides (MCP, PIP, wrists). Warmth and tenderness show active synovitis.<br><br><b>Boggy joints:</b> a soft, spongy feel comes from thickened, inflamed synovium and joint fluid. Osteoarthritis joints feel hard and bony.<br><br><b>Systemic signs:</b> fatigue, low-grade fever and weight loss reflect circulating inflammatory cytokines (TNF-α, IL-6). RA is a systemic disease, not only a joint disease.<br><br><b>Rheumatoid nodule:</b> a firm, nontender nodule over a pressure point such as the olecranon is an extra-articular feature of RA, seen mostly in seropositive disease.<br><br><b>Not consistent with RA:</b> crepitus and pain after activity in one weight-bearing joint (the right knee) after an old injury point to osteoarthritis. The mother's knee arthritis in her 70s is most likely osteoarthritis. Joint pain that develops suddenly is more suggestive of infectious arthritis. The blood pressure reflects her treated hypertension."
       },
       "leftContent": {
         "tabs": [
@@ -606,5 +606,9 @@
   ],
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "54-year-old female client with symmetric hand and wrist synovitis diagnosed as seropositive rheumatoid arthritis (with osteoarthritis of the right knee), compared with osteoarthritis and osteomyelitis; methotrexate teaching, methotrexate toxicity with febrile neutropenia after daily dosing, and evaluation at 6 months including osteoporosis.",
-  "updatedAt": "2026-10-14T23:01:41.888Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Pain that suddenly increases develops over a period of 24 h.” → “Joint pain that develops suddenly, within 24 hours”.\nScreen 1: “Not cues:” → “Not consistent with RA:”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

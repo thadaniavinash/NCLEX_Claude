@@ -47,11 +47,15 @@
           {
             "id": "tab_u1_1_labs",
             "title": "Laboratory Results",
-            "content": "<table class='nclex-editor-table'><thead><tr><th>Test</th><th>Result</th><th>Reference Range</th></tr></thead><tbody><tr><td>Arterial Lactate</td><td><strong>5.8 mmol/L</strong></td><td>0.5–2.2 mmol/L</td></tr><tr><td>Arterial pH</td><td><strong>7.24</strong></td><td>7.38–7.46</td></tr><tr><td>Serum Bicarbonate</td><td><strong>15 mmol/L</strong></td><td>21–32 mmol/L</td></tr><tr><td>Base Deficit</td><td><strong>-9 mEq/L</strong></td><td>-2 to +2 mEq/L</td></tr></tbody></table>"
+            "content": "<table class='nclex-editor-table'><thead><tr><th>Test</th><th>Result</th><th>Reference Range</th></tr></thead><tbody><tr><td>Arterial Lactate</td><td><strong>5.8 mmol/L</strong></td><td>0.5–2.2 mmol/L</td></tr><tr><td>Arterial pH</td><td><strong>7.24</strong></td><td>7.38–7.46</td></tr><tr><td>Serum Bicarbonate</td><td><strong>15 mmol/L</strong></td><td>21–32 mmol/L</td></tr><tr><td>Base Excess</td><td><strong>-9 mmol/L</strong></td><td>-2 to +2 mmol/L</td></tr></tbody></table>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Base Deficit” → “Base Excess”.\nChanged: “-9 mEq/L” → “-9 mmol/L”.\nChanged: “-2 to +2 mEq/L” → “-2 to +2 mmol/L”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

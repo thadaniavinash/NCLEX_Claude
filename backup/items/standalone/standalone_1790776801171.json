@@ -88,7 +88,7 @@
           {
             "id": "nn_umd17b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Irrigation rate increased.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Ketorolac 30 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
           },
           {
             "id": "vs_umd17b",
@@ -109,5 +109,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS17 (prostatectomy).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.” → “Indwelling urinary catheter draining light red urine.”.\nChanged: “Irrigation rate increased.” → “Catheter patency checked.”.\nChanged: “Ketorolac 30 mg IV push given.” → “Morphine 2 mg IV push given.”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

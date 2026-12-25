@@ -6,7 +6,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse is caring for a client with a medical diagnosis of acute pancreatitis, The nurse is monitoring the client for paralytic ileus. Which of the following assessment findings is consistent with paralytic ileus?",
+        "stem": "The nurse is caring for a client with a medical diagnosis of acute pancreatitis. The nurse is monitoring the client for paralytic ileus. Which of the following assessment findings is consistent with paralytic ileus?",
         "type": "multiple_choice",
         "options": [
           {
@@ -27,7 +27,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "One of the complications of acute pancreatitis is paralytic ileus which is a form of mechanical obstruction of the intestine. Inability to pass flatus/gas is a clinical manifestation of paralytic ileus. Fecal incontinence may be caused by diarrhea or constipation along with muscle or nerve damage. Rapid onset of acute stabbing pain in right lower quadrant of the abdomen suggests acute pancreatitis. Pain Pain that radiates from the epigastric region of the abdomen to the back is an expected assessment finding in acute pancreatitis but is not indicative of paralytic ileus."
+        "explanation": "One of the complications of acute pancreatitis is paralytic ileus which is a functional (non-mechanical) obstruction of the intestine: peristalsis stops, although nothing blocks the bowel. Inability to pass flatus/gas is a clinical manifestation of paralytic ileus. Fecal incontinence may be caused by diarrhea or constipation along with muscle or nerve damage. Rapid onset of acute stabbing pain in the right lower quadrant of the abdomen suggests appendicitis. Pain that radiates from the epigastric region of the abdomen to the back is an expected assessment finding in acute pancreatitis but is not indicative of paralytic ileus."
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,10 @@
   "availability": "all",
   "isStandalone": true,
   "course": "Others",
-  "unit": "Others"
+  "unit": "Others",
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “acute pancreatitis, The nurse is” → “acute pancreatitis. The nurse is”.\nChanged: “Rapid onset of acute stabbing pain in right lower quadrant of the abdomen suggests acute pancreatitis.” → “Rapid onset of acute stabbing pain in the right lower quadrant of the abdomen suggests appendicitis.”.\nChanged: “is a form of mechanical obstruction of the intestine” → “is a functional (non-mechanical) obstruction of the intestine: peristalsis stops, although nothing blocks the bowel”.\nChanged: “Pain Pain that” → “Pain that”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

@@ -10,7 +10,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse is reviewing surgical pathology reports for two clients with newly excised subcutaneous nodules. Which histological and biological characteristic distinguishes a <b>malignant</b> neoplasm from a benign neoplasm?",
+        "stem": "The nurse is reviewing surgical pathology reports for two clients with newly excised masses. Which histological and biological characteristic distinguishes a <b>malignant</b> neoplasm from a benign neoplasm?",
         "type": "multiple_choice",
         "options": [
           {
@@ -44,5 +44,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “newly excised subcutaneous nodules” → “newly excised masses”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

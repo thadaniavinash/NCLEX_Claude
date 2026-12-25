@@ -218,7 +218,7 @@
           ]
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 2300 and the Laboratory Results.",
-        "explanation": "<b>Rate of rise:</b> 176 to 224 µmol/L in 6 hours is 48 µmol/L, or 8 µmol/L per hour. A rise faster than about 5 µmol/L per hour in the first 24 hours is a red flag for hemolysis.<br><br><b>Meaning:</b> physiologic jaundice begins after 24 hours and rises slowly; breastfeeding jaundice appears in the first week with poor intake (this newborn is formula-fed); bile duct obstruction raises <b>conjugated</b> bilirubin, which is normal here.<br><br><b>Priority:</b> unconjugated bilirubin is fat-soluble; when it exceeds the binding capacity of albumin it crosses the blood-brain barrier and deposits in the basal ganglia and brainstem. Early signs are lethargy and poor feeding, progressing to high-pitched cry, hypotonia then hypertonia and arching, seizures and permanent damage (kernicterus: cerebral palsy, hearing loss). Late-preterm birth (37 weeks) and hemolysis increase the risk."
+        "explanation": "<b>Rate of rise:</b> 176 to 224 µmol/L in 6 hours is 48 µmol/L, or 8 µmol/L per hour. A rise faster than about 5 µmol/L per hour in the first 24 hours is a red flag for hemolysis.<br><br><b>Meaning:</b> physiologic jaundice begins after 24 hours and rises slowly; breastfeeding jaundice appears in the first week with poor intake (this newborn is formula-fed); bile duct obstruction raises <b>conjugated</b> bilirubin, which is normal here.<br><br><b>Priority:</b> unconjugated bilirubin is fat-soluble; when it exceeds the binding capacity of albumin it crosses the blood-brain barrier and deposits in the basal ganglia and brainstem. Early signs are lethargy and poor feeding, progressing to high-pitched cry, hypotonia then hypertonia and arching, seizures and permanent damage (kernicterus: cerebral palsy, hearing loss). Early-term birth (37 weeks) and hemolysis increase the risk."
       },
       "leftContent": {
         "tabs": [
@@ -524,8 +524,8 @@
   "disorder": "Unit 1 (Blood Disorders)",
   "description": "Newborn with Rh(D) hemolytic disease (mother sensitized after her first birth without Rho(D) immune globulin): early jaundice, anemia, rising bilirubin, phototherapy, signs of bilirubin encephalopathy, exchange transfusion and prevention.",
   "authorReview": {
-    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.",
-    "flaggedAt": "2026-11-24"
+    "note": "New case written by Claude on 25 Nov 2026 (NURS 1021 Unit 1, batch 3); checked against Merck Manual Professional (Hemolytic Disease of the Fetus and Neonate, Apr 2024; Neonatal Hyperbilirubinemia, Nov 2026). Please review: newborn reference ranges (hemoglobin 140–220 g/L, reticulocytes 3%–7%, glucose ≥ 2.6 mmol/L, vital signs); bilirubin values against the hour-specific phototherapy/exchange chart your program uses (no thresholds are quoted in the case); phototherapy nursing points (standard practice); this is a maternal-newborn topic within a med-surg unit.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 3: “Late-preterm birth (37 weeks)” → “Early-term birth (37 weeks)”.",
+    "flaggedAt": "2026-12-25"
   },
-  "updatedAt": "2026-11-25T02:01:14.202Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z"
 }

@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is reviewing the client’s assessment data to prepare the client’s plan of care.",
-        "explanation": "<b>Condition Most Likely Experiencing</b><br>Ischemic stroke: The client exhibits classic signs of a stroke (likely in the left hemisphere), including right-sided ptosis, facial drooping, right-sided hemiparesis, and expressive aphasia. The irregular apical pulse of 126 beats/min strongly suggests atrial fibrillation, which is a major risk factor for embolic ischemic strokes.<br><br><b>Actions to Take</b><br>Administer oxygen at 2 L/min via nasal cannula: The client's pulse oximetry reading is 90% on room air, indicating mild hypoxia that needs to be corrected to prevent further brain tissue ischemia.<br>Insert a peripheral venous access device (VAD): Establishing IV access is a critical immediate step for suspected stroke patients to facilitate emergency lab draws, CT contrast administration, and potential thrombolytic therapy (e.g., tPA) or other medications.<br><br><b>Parameters to Monitor</b><br>Neurologic status: Continuous neuro assessments (such as the NIH Stroke Scale) are vital to track the progression or resolution of the client's deficits and to monitor for potential complications like increased intracranial pressure.<br>Electrocardiogram (ECG) rhythm: Because the client presented with an irregular, tachycardic apical pulse (126 beats/min), continuous ECG monitoring is necessary to evaluate the rhythm (likely atrial fibrillation) and guide rate/rhythm control interventions.",
+        "explanation": "<b>Condition Most Likely Experiencing</b><br>Ischemic stroke: The client exhibits classic signs of a stroke (likely in the left hemisphere), including right-sided ptosis, facial drooping, right-sided hemiparesis, and expressive aphasia. The irregular apical pulse of 126 beats/min strongly suggests atrial fibrillation, which is a major risk factor for embolic ischemic strokes.<br><br><b>Actions to Take</b><br>Administer oxygen at 2 L/min via nasal cannula: The client's pulse oximetry reading is 90% on room air, indicating mild hypoxia that needs to be corrected to prevent further brain tissue ischemia.<br>Insert a peripheral venous access device (VAD): Establishing IV access is a critical immediate step for suspected clients with suspected stroke to facilitate emergency lab draws, CT contrast administration, and potential thrombolytic therapy (e.g., tPA) or other medications.<br><br><b>Parameters to Monitor</b><br>Neurologic status: Continuous neuro assessments (such as the NIH Stroke Scale) are vital to track the progression or resolution of the client's deficits and to monitor for potential complications like increased intracranial pressure.<br>Electrocardiogram (ECG) rhythm: Because the client presented with an irregular, tachycardic apical pulse (126 beats/min), continuous ECG monitoring is necessary to evaluate the rhythm (likely atrial fibrillation) and guide rate/rhythm control interventions.",
         "bowtieParams": [
           {
             "text": "urine output",
@@ -127,8 +127,12 @@
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
-  "updatedAt": "2026-10-14T12:00:00.000Z",
+  "updatedAt": "2026-12-25T04:36:02.397Z",
   "description": "NCSBN NCLEX-RN Next Generation Exam Preview's own bowtie item-type example: an older adult presents with classic ischemic stroke findings and a history of atrial fibrillation.",
   "availability": "all",
-  "isStandalone": true
+  "isStandalone": true,
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “stroke patients” → “clients with suspected stroke”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

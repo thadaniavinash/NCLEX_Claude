@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is talking with a client who is scheduled for endoscopic retrograde cholangiopancreatography (ERCP) in 2 hours in the outpatient department.",
-        "explanation": "ERCP is performed with sedation, so the client must arrange transportation home and should not drive (Option 1). The client should have a thermometer available at home to monitor for fever, an early sign of post-ERCP complications such as pancreatitis or cholangitis (Option 2). ERCP uses contrast dye, so allergies (particularly to iodine or shellfish) must be identified beforehand (Option 3). ERCP involves passing an endoscope through the mouth and esophagus, so dentures must be identified and removed before the procedure (Option 4). External hemorrhoids (Option 5) are unrelated to ERCP, which examines the upper gastrointestinal tract and biliary system, not the rectum or anus."
+        "explanation": "ERCP is performed with sedation, so the client must arrange transportation home and should not drive (Option 1). The client should have a thermometer available at home to monitor for fever, an early sign of post-ERCP complications such as pancreatitis or cholangitis (Option 2). ERCP uses contrast dye, so allergies (particularly any previous reaction to contrast media) must be identified beforehand (Option 3). ERCP involves passing an endoscope through the mouth and esophagus, so dentures must be identified and removed before the procedure (Option 4). External hemorrhoids (Option 5) are unrelated to ERCP, which examines the upper gastrointestinal tract and biliary system, not the rectum or anus."
       },
       "leftContent": {
         "tabs": [],
@@ -43,5 +43,10 @@
     }
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “(particularly to iodine or shellfish)” → “(particularly any previous reaction to contrast media)”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

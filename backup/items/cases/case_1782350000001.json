@@ -28,7 +28,7 @@
             "correct": true
           },
           {
-            "text": "Epigastric tenderness elicited on abdominal palpation",
+            "text": "Dark circles under the eyes and a clenched jaw",
             "correct": true
           },
           {
@@ -37,7 +37,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "Signs are objective evidence of a disease that can be directly evaluated, observed, or measured by the client or healthcare professionals (such as blood pressure of 154/96 mm Hg, heart rate of 104 beats/min, and epigastric tenderness elicited on physical examination). In contrast, symptoms are subjective evidence of a disease that can only be evaluated, experienced, and described by the client (such as headaches, sensations of epigastric burning pain, and feelings of fatigue or insomnia)."
+        "explanation": "Signs are objective evidence of a disease that can be directly evaluated, observed, or measured by the client or healthcare professionals (such as blood pressure of 154/96 mm Hg, heart rate of 104 beats/min, and visible dark circles under the eyes with a clenched jaw). In contrast, symptoms are subjective evidence of a disease that can only be evaluated, experienced, and described by the client (such as headaches, sensations of epigastric burning pain, and feelings of fatigue or insomnia)."
       },
       "leftContent": {
         "tabs": [
@@ -84,7 +84,7 @@
               ]
             },
             {
-              "text": "Acute escalation to 5–6 espresso shots daily over the past 72 hours",
+              "text": "Acute escalation to 5–6 espresso shots daily over the past 2 weeks",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -256,7 +256,7 @@
               ]
             },
             {
-              "text": "Providing occupational therapy ergonomics and physical therapy exercises to manage Marcus's active tension backache and muscle contraction headaches.",
+              "text": "Providing occupational therapy ergonomics and physical therapy exercises to manage Marcus's neck and shoulder muscle tension and tension-type headaches.",
               "correctIndex": 2,
               "correctIndices": [
                 2
@@ -421,5 +421,9 @@
   "disorder": "Unit 1 (Introduction to Pathophysiology)",
   "description": "A case study for formative review of NURS 1017 Unit 1",
   "availability": "all",
-  "updatedAt": "2026-10-14T19:10:07.127Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Epigastric tenderness elicited on abdominal palpation” → “Dark circles under the eyes and a clenched jaw”.\nScreen 1: “and epigastric tenderness elicited on physical examination” → “and visible dark circles under the eyes with a clenched jaw”.\nScreen 2: “over the past 72 hours” → “over the past 2 weeks”.\nScreen 4: “active tension backache and muscle contraction headaches” → “neck and shoulder muscle tension and tension-type headaches”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

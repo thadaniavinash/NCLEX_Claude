@@ -8,7 +8,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "Which findings require <b>immediate</b> follow-up. <b>Select all that apply.</b>",
+        "stem": "Which findings require <b>immediate</b> follow-up? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
@@ -49,7 +49,7 @@
           }
         ],
         "preamble": "The nurse assesses the client on admission.",
-        "explanation": "The nurse should recognize pertinent objective data (tachypnea, cough, wheezing, tripod position, and speaking in short phrases) and subjective data (shortness of breath and tightness in the chest) indicate respiratory distress associated with bronchoconstriction of the airways. The clients blood pressure and tenderness of chest wall do not require immediate follow-up.",
+        "explanation": "The nurse should recognize pertinent objective data (tachypnea, cough, wheezing, tripod position, and speaking in short phrases) and subjective data (shortness of breath and tightness in the chest) indicate respiratory distress associated with bronchoconstriction of the airways. The client's blood pressure and tenderness of chest wall do not require immediate follow-up.",
         "bowtieParams": [
           {
             "text": "urine output",
@@ -275,7 +275,7 @@
                 },
                 {
                   "text": "sleep apnea",
-                  "correct": true
+                  "correct": false
                 },
                 {
                   "text": "Vital signs",
@@ -287,7 +287,7 @@
                 },
                 {
                   "text": "Expiratory wheezing",
-                  "correct": false
+                  "correct": true
                 }
               ],
               "placeholder": "Select..."
@@ -360,15 +360,15 @@
             "correct": false
           },
           {
-            "text": "Administer albuterol nebulizer treatment every 4 hours as needed",
+            "text": "Administer albuterol nebulizer treatments every 20 minutes for the first hour",
             "correct": true
           },
           {
-            "text": "Administer low-dose aspirin mg by mouth once a day",
+            "text": "Administer low-dose aspirin by mouth once a day",
             "correct": false
           },
           {
-            "text": "Administer solumedrol mg IV Stat once",
+            "text": "Administer methylprednisolone IV STAT once",
             "correct": true
           },
           {
@@ -435,7 +435,7 @@
               ]
             },
             {
-              "text": "Administer solumedrol",
+              "text": "Administer methylprednisolone IV",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -500,7 +500,7 @@
           }
         ],
         "preamble": "The nurse reviews the physician’s orders and considers needed teaching.",
-        "explanation": "When asthma is suspected, the emergent plan of care is giving short-acting Beta 2 agonist (Albuterol), cholinergic antagonist (Ipratropium), oxygen, and corticosteroids to reduce inflammation in the lungs. It is best to teach pursed lip breathing exercises when the patient is sitting upright and feeling relaxed. Pursed lip breathing is a simple technique for slowing down a person’s breathing and getting more air into their lungs. Ineffective inhaler use can lead to asthma exacerbation. Peak flow meters measure peak expiratory flow rate (PEFR), a small device used to monitor lung function. Clients should be instructed to perform three peak flow meter readings regularly at least 2 to 4 times daily, when asthma symptoms are decreased or not present. Once the client is stabilized the nurse can instruct the client how to use albuterol rescue inhalers appropriately."
+        "explanation": "When asthma is suspected, the emergent plan of care is giving short-acting Beta 2 agonist (Albuterol), cholinergic antagonist (Ipratropium), oxygen, and corticosteroids to reduce inflammation in the lungs. It is best to teach pursed lip breathing exercises when the client is sitting upright and feeling relaxed. Pursed lip breathing is a simple technique for slowing down a person’s breathing and getting more air into their lungs. Ineffective inhaler use can lead to asthma exacerbation. Peak flow meters measure peak expiratory flow rate (PEFR), a small device used to monitor lung function. Clients should be instructed to perform three peak flow meter readings regularly at least 2 to 4 times daily, when asthma symptoms are decreased or not present. Once the client is stabilized the nurse can instruct the client how to use albuterol rescue inhalers appropriately."
       },
       "leftContent": {
         "tabs": [
@@ -534,7 +534,7 @@
         "stem": "Complete the following sentence by choosing from the list of options.&nbsp;",
         "type": "dyad",
         "cloze": {
-          "text": "The nurse determines the client's status is[[drop0]]. The nurse should now[[drop1]].",
+          "text": "The nurse determines the client's status is [[drop0]]. The nurse should now [[drop1]].",
           "dropdowns": [
             {
               "options": [
@@ -611,7 +611,7 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The client states that the shortness of breath and chest tightness have resolved. The client speaks in full sentences and sits comfortably. Breath sounds are clear, with no wheezing. RR 18 breaths/min, P 88 beats/min, SpO₂ 98% on room air.</span></p>"
           },
           {
             "id": "tab_1780591977805",
@@ -636,5 +636,9 @@
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Authors: Angela Davis, RN, MS, CM/DN Morgan State University",
   "availability": "all",
-  "updatedAt": "2026-11-26T22:13:42.945Z"
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The clients blood pressure” → “The client's blood pressure”.\nScreen 4: “Administer low-dose aspirin mg by mouth” → “Administer low-dose aspirin by mouth”.\nScreen 4: “Administer solumedrol mg IV Stat once” → “Administer methylprednisolone IV STAT once”.\nScreen 4: “Administer albuterol nebulizer treatment every 4 hours as needed” → “Administer albuterol nebulizer treatments every 20 minutes for the first hour”.\nScreen 5: “Administer solumedrol” → “Administer methylprednisolone IV”.\nScreen 5: “when the patient is” → “when the client is”.\nScreen 6: “client's status is[[drop0]]” → “client's status is [[drop0]]”.\nScreen 6: “should now[[drop1]]” → “should now [[drop1]]”.\nScreen 1: “require immediate follow-up.” → “require immediate follow-up?”.\nScreen 3 answer key corrected: the second drop-down is now “Expiratory wheezing” (it was “sleep apnea”), as the rationale says.\nScreen 6: a 1330 reassessment note was added to the chart, because the question asks for the reassessment and the chart had none (values written by Claude; please check).",
+    "flaggedAt": "2026-12-25"
+  }
 }

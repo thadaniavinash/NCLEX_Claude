@@ -47,10 +47,15 @@
           {
             "id": "tab_u4_2_nutr",
             "title": "Nutritional & Clinical Assessment",
-            "content": "<p><strong>Anthropometrics:</strong> BMI 16.8 kg/m² (down from 23.4); temporal wasting, sunken clavicles, intercostal hollowing.<br><strong>Inflammatory Markers:</strong> C-reactive protein (CRP) 48 mg/L (normal < 5 mg/L); Erythrocyte sedimentation rate (ESR) 76 mm/hr.<br><strong>CBC:</strong> Hemoglobin 8.6 g/dL (normocytic, normochromic); Albumin 2.4 g/dL.</p>"
+            "content": "<p><strong>Anthropometrics:</strong> BMI 18.3 kg/m² (down from 23.4); temporal wasting, sunken clavicles, intercostal hollowing.<br><strong>Inflammatory Markers:</strong> C-reactive protein (CRP) 48 mg/L (normal < 5 mg/L); Erythrocyte sedimentation rate (ESR) 76 mm/hr.<br><strong>CBC:</strong> Hemoglobin 86 g/L (normocytic, normochromic); Albumin 24 g/L.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “BMI 16.8” → “BMI 18.3”.\nChanged: “Hemoglobin 8.6 g/dL” → “Hemoglobin 86 g/L”.\nChanged: “Albumin 2.4 g/dL” → “Albumin 24 g/L”.",
+    "flaggedAt": "2026-12-25"
+  }
 }

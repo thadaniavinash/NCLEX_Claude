@@ -11,7 +11,7 @@
         "options": [
           {
             "text": "Encourage the client to reminisce about happy memories.",
-            "correct": false
+            "correct": true
           },
           {
             "text": "Confront the client when inappropriate or agitated behaviors occur.",
@@ -23,11 +23,11 @@
           },
           {
             "text": "Provide the client with information about activity choices in the morning so the client can make plans for the day.",
-            "correct": true
+            "correct": false
           }
         ],
         "preamble": "The\tnurse\tis\tplanning\tcare\tfor\ta\tclient\twith\tmoderate\tAlzheimer’s\tdisease\t(AD).",
-        "explanation": ""
+        "explanation": "Encouraging the client to reminisce about happy memories (Option 1) is appropriate in moderate Alzheimer's disease (AD): long-term memories often stay accessible longer than recent ones, and sharing them reduces anxiety and supports self-esteem. Confronting the client during inappropriate or agitated behaviour (Option 2) increases distress; the nurse stays calm and redirects. Cholinesterase inhibitors (Option 3) may ease symptoms for a time but do not reverse the course of AD. Planning the day from a list of choices (Option 4) exceeds the planning and decision-making ability of a client with moderate AD; a simple, structured routine works better."
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,10 @@
   "availability": "all",
   "isStandalone": true,
   "course": "Others",
-  "unit": "Others"
+  "unit": "Others",
+  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "authorReview": {
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nAnswer key corrected: “Encourage the client to reminisce about happy memories” (it was the option about planning the day), the same as in Unit 7 Stand-alone 1. A rationale was added.",
+    "flaggedAt": "2026-12-25"
+  }
 }
