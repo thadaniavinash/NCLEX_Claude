@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=20261225194125">
+  <link rel="stylesheet" href="style.css?v=20261225203338">
 </head>
 <body>
 
@@ -729,6 +729,7 @@
         <h2 id="results-heading">Session complete</h2>
         <p id="results-case-title">Cardiovascular Case Study 1</p>
         <p id="results-message" class="results-message"></p>
+        <p id="results-time" class="results-time hidden"></p>
       </header>
 
       <div class="results-summary">
@@ -1099,6 +1100,12 @@
           <span>Practice NCLEX RN Test</span>
         </div>
         <div class="player-header-right-new">
+          <!-- Exam conditions with a time limit (js/exam-timer.js) -->
+          <span id="player-timer" class="player-timer hidden">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <span id="player-timer-text"><span class="player-timer-label">Time remaining </span><span id="player-timer-value"></span></span>
+            <button type="button" id="player-timer-toggle">Hide time</button>
+          </span>
           <svg viewBox="0 0 24 24" width="20" height="20" style="vertical-align: middle; fill: none; stroke: #80afe1; stroke-width: 2.5; stroke-linecap: round; margin-right: 4px;">
             <!-- Top line -->
             <line x1="7" y1="5" x2="17" y2="5" stroke="#ffffff" />
@@ -1138,6 +1145,8 @@
         </div>
       </div>
     </header>
+
+    <div id="player-time-warning" class="player-time-warning hidden" role="status"></div>
 
     <!-- Question Navigator Slide-over Drawer -->
     <div id="question-navigator-drawer" class="question-nav-drawer hidden">
@@ -1314,15 +1323,25 @@
                 <span class="feedback-score-text" id="feedback-score-display">+1 point</span>
               </div>
               <p class="feedback-scoring-note" id="feedback-scoring-note"></p>
+              <!-- Highlight questions: each finding with its reason (js/scoring.js) -->
+              <div id="feedback-findings" class="feedback-findings hidden"></div>
               <div class="feedback-body">
                 <div class="feedback-explanation">
                   <strong>Rationale:</strong>
                   <p id="feedback-explanation-text">Lisinopril is an ACE inhibitor...</p>
                 </div>
               </div>
+              <div class="feedback-foot">
+                <button type="button" id="report-problem-btn" class="report-problem-btn">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4h12l-2 4 2 4H5"/></svg>
+                  Report a problem
+                </button>
+              </div>
             </div>
           </div>
         </section>
+        <!-- After a highlight question is submitted, its feedback fills the blank right panel -->
+        <section id="player-findings-pane" class="player-findings-pane" aria-label="Feedback"></section>
       </main>
     </div>
 
@@ -1466,47 +1485,85 @@
     </div>
   </div>
 
+  <!-- Exam conditions: time limit, and what happens when it runs out (js/exam-timer.js) -->
+  <dialog id="exam-start-dialog" class="player-dialog theme-locked-light" aria-labelledby="exam-start-title">
+    <h2 id="exam-start-title">Exam conditions</h2>
+    <p id="exam-start-text" class="player-dialog-sub"></p>
+    <div id="exam-start-options"></div>
+    <div class="player-dialog-foot">
+      <button type="button" id="exam-start-cancel">Cancel</button>
+      <button type="button" id="exam-start-go" class="primary">Start the clock</button>
+    </div>
+  </dialog>
+
+  <dialog id="time-up-dialog" class="player-dialog theme-locked-light" aria-labelledby="time-up-title">
+    <h2 id="time-up-title">Time is up</h2>
+    <p id="time-up-text"></p>
+    <p class="player-dialog-sub">If you keep going, your results will show which questions you answered after time.</p>
+    <div class="player-dialog-foot">
+      <button type="button" id="time-up-continue">Finish without the clock</button>
+      <button type="button" id="time-up-results" class="primary">See my results</button>
+    </div>
+  </dialog>
+
+  <!-- Report a problem (js/report-problem.js): a message to copy, nothing is sent -->
+  <dialog id="report-dialog" class="player-dialog theme-locked-light" aria-labelledby="report-title">
+    <h2 id="report-title">Report a problem</h2>
+    <p id="report-item" class="player-dialog-sub"></p>
+    <fieldset class="report-kinds"><legend>What is the problem?</legend><div id="report-kinds"></div></fieldset>
+    <label for="report-text" class="report-label">Tell your instructor more</label>
+    <textarea id="report-text" rows="2" maxlength="600"></textarea>
+    <div class="report-preview"><strong>Your message</strong><div id="report-message"></div></div>
+    <p id="report-status" class="report-status" role="status"></p>
+    <div class="player-dialog-foot">
+      <button type="button" id="report-close">Close</button>
+      <button type="button" id="report-copy" class="primary">Copy message</button>
+    </div>
+  </dialog>
+
   <!-- Notification Toasts -->
   <div id="toast-container" class="toast-container"></div>
 
   <!-- JS Dependencies -->
-  <script src="cases-data.js?v=20261225194125"></script>
-  <script src="js/platform.js?v=20261225194125"></script>
-  <script src="js/state.js?v=20261225194125"></script>
-  <script src="js/utils.js?v=20261225194125"></script>
-  <script src="js/data.js?v=20261225194125"></script>
-  <script src="js/auth.js?v=20261225194125"></script>
-  <script src="js/dashboard.js?v=20261225194125"></script>
-  <script src="js/session-builder.js?v=20261225194125"></script>
-  <script src="js/rich-text.js?v=20261225194125"></script>
-  <script src="js/table-tools.js?v=20261225194125"></script>
-  <script src="js/lab-ranges.js?v=20261225194125"></script>
-  <script src="js/notes-editor.js?v=20261225194125"></script>
-  <script src="js/cloze-editor.js?v=20261225194125"></script>
-  <script src="js/chart-continuity.js?v=20261225194125"></script>
-  <script src="js/editor-preview.js?v=20261225194125"></script>
-  <script src="js/embed-checkpoint.js?v=20261225194125"></script>
-  <script src="js/highlight-editor.js?v=20261225194125"></script>
-  <script src="js/editor-header.js?v=20261225194125"></script>
-  <script src="js/editor.js?v=20261225194125"></script>
-  <script src="js/player.js?v=20261225194125"></script>
-  <script src="js/scoring.js?v=20261225194125"></script>
-  <script src="js/results.js?v=20261225194125"></script>
-  <script src="js/progress.js?v=20261225194125"></script>
-  <script src="js/attempts.js?v=20261225194125"></script>
-  <script src="js/short-codes.js?v=20261225194125"></script>
-  <script src="js/share-link.js?v=20261225194125"></script>
-  <script src="js/account.js?v=20261225194125"></script>
-  <script src="js/home.js?v=20261225194125"></script>
-  <script src="js/overview.js?v=20261225194125"></script>
-  <script src="js/compare.js?v=20261225194125"></script>
-  <script src="js/content-checks.js?v=20261225194125"></script>
-  <script src="js/review.js?v=20261225194125"></script>
-  <script src="js/ehr-studio.js?v=20261225194125"></script>
-  <script src="js/ehr-scenario-editor.js?v=20261225194125"></script>
-  <script src="js/student-access.js?v=20261225194125"></script>
-  <script src="js/calculator.js?v=20261225194125"></script>
-  <script src="js/router.js?v=20261225194125"></script>
-  <script src="js/main.js?v=20261225194125"></script>
+  <script src="cases-data.js?v=20261225203338"></script>
+  <script src="js/platform.js?v=20261225203338"></script>
+  <script src="js/state.js?v=20261225203338"></script>
+  <script src="js/utils.js?v=20261225203338"></script>
+  <script src="js/data.js?v=20261225203338"></script>
+  <script src="js/auth.js?v=20261225203338"></script>
+  <script src="js/dashboard.js?v=20261225203338"></script>
+  <script src="js/session-builder.js?v=20261225203338"></script>
+  <script src="js/rich-text.js?v=20261225203338"></script>
+  <script src="js/table-tools.js?v=20261225203338"></script>
+  <script src="js/lab-ranges.js?v=20261225203338"></script>
+  <script src="js/notes-editor.js?v=20261225203338"></script>
+  <script src="js/cloze-editor.js?v=20261225203338"></script>
+  <script src="js/chart-continuity.js?v=20261225203338"></script>
+  <script src="js/editor-preview.js?v=20261225203338"></script>
+  <script src="js/embed-checkpoint.js?v=20261225203338"></script>
+  <script src="js/highlight-editor.js?v=20261225203338"></script>
+  <script src="js/editor-header.js?v=20261225203338"></script>
+  <script src="js/editor.js?v=20261225203338"></script>
+  <script src="js/player.js?v=20261225203338"></script>
+  <script src="js/scoring.js?v=20261225203338"></script>
+  <script src="js/exam-timer.js?v=20261225203338"></script>
+  <script src="js/report-problem.js?v=20261225203338"></script>
+  <script src="js/results.js?v=20261225203338"></script>
+  <script src="js/progress.js?v=20261225203338"></script>
+  <script src="js/attempts.js?v=20261225203338"></script>
+  <script src="js/short-codes.js?v=20261225203338"></script>
+  <script src="js/share-link.js?v=20261225203338"></script>
+  <script src="js/account.js?v=20261225203338"></script>
+  <script src="js/home.js?v=20261225203338"></script>
+  <script src="js/overview.js?v=20261225203338"></script>
+  <script src="js/compare.js?v=20261225203338"></script>
+  <script src="js/content-checks.js?v=20261225203338"></script>
+  <script src="js/review.js?v=20261225203338"></script>
+  <script src="js/ehr-studio.js?v=20261225203338"></script>
+  <script src="js/ehr-scenario-editor.js?v=20261225203338"></script>
+  <script src="js/student-access.js?v=20261225203338"></script>
+  <script src="js/calculator.js?v=20261225203338"></script>
+  <script src="js/router.js?v=20261225203338"></script>
+  <script src="js/main.js?v=20261225203338"></script>
 </body>
 </html>

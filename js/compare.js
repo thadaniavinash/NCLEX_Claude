@@ -58,7 +58,7 @@ const cmpKey = (ok, text) => `${ok ? '✓' : '○'} ${text}`;
 /* ---------- Item -> sections ---------- */
 
 const CMP_QUESTION_KNOWN = new Set(['type', 'preamble', 'stem', 'explanation', 'footnote', 'limit', 'options', 'matrix', 'cloze', 'highlightTabs',
-  'highlightText', 'maxCorrectSelections', 'orderedOptions', 'questionImage']);
+  'highlightText', 'maxCorrectSelections', 'orderedOptions', 'questionImage', 'highlightReasons']);
 
 function cmpAnswerLines(q) {
   const out = [];
@@ -86,6 +86,7 @@ function cmpAnswerLines(q) {
     (q.highlightTabs || []).forEach(t => cmpHtmlLines(t.content).forEach(l => out.push(`${t.title ? `${cmpText(t.title)}: ` : ''}${l}`
       .replace(/\{([^{}|]*)\|correct\}/g, '[✓ $1]').replace(/\{([^{}]*)\}/g, '[○ $1]'))));
   }
+  if (/^highlight/.test(q.type || '')) (q.highlightReasons || []).forEach(r => out.push(`Reason · ${cmpText(r.phrase)}: ${cmpText(r.reason)}`));
   if (q.questionImage) out.push(`[picture: ${cmpImageName(q.questionImage)}]`);
   return out;
 }
@@ -110,7 +111,7 @@ function cmpItemSections(item) {
     add(`${i}|type`, group, 'Question type', q.type ? [getQuestionTypeLabel(q.type)] : [], null);
     part('preamble', 'Text before the question', q.preamble);
     part('stem', 'Question', q.stem);
-    add(`${i}|answers`, group, 'Answers', cmpAnswerLines(q), [q.options, q.cloze, q.highlightTabs, q.orderedOptions].map(v => v || null));
+    add(`${i}|answers`, group, 'Answers', cmpAnswerLines(q), [q.options, q.cloze, q.highlightTabs, q.orderedOptions, q.highlightReasons].map(v => v || null));
     part('explanation', 'Rationale', q.explanation);
     part('footnote', 'Credit line', q.footnote);
     const other = Object.keys(q).filter(k => !CMP_QUESTION_KNOWN.has(k) && !/^bowtie/.test(k) && q[k] != null && q[k] !== '' && !(Array.isArray(q[k]) && !q[k].length));

@@ -17,6 +17,85 @@ function highlightPhrases(q) {
   return phrases;
 }
 
+/* Feedback on highlight questions: the phrases that matter (highlighted, or missed) are numbered in the
+   order of the passage; the same numbers head the list of findings with the short reason for each
+   (question.highlightReasons: [{ phrase, reason }], written in the editor, matched by the phrase's text). */
+const HIGHLIGHT_GROUPS = {
+  missed: { cls: 'show-missed', mark: '○', key: 'Missed', title: n => `You missed ${n}` },
+  chosenIncorrect: { cls: 'show-incorrect', mark: '✕', key: 'Incorrect', title: () => 'Not an answer, but you highlighted it' },
+  chosenCorrect: { cls: 'show-correct', mark: '✓', key: 'Correct', title: (n, all) => `You found ${n} of ${all}` }
+};
+
+function highlightPhraseKey(text) {
+  const el = document.createElement('textarea'); // decodes &ndash; and the like without running any markup
+  el.innerHTML = String(text || '');
+  return el.value.replace(/\s+/g, ' ').trim();
+}
+
+function highlightReasonFor(q, phrase) {
+  const key = highlightPhraseKey(phrase);
+  const found = (q.highlightReasons || []).find(r => highlightPhraseKey(r.phrase) === key);
+  return found ? String(found.reason || '').trim() : '';
+}
+
+// [{ idx, text, reason, group (null: not an answer and not highlighted), n (its number) }] for every phrase.
+function highlightReview(q, stepIdx) {
+  const a = playerAnswers[stepIdx] || {};
+  let n = 0;
+  return highlightPhrases(q).map((h, idx) => {
+    const group = a[idx] === true ? (h.correct ? 'chosenCorrect' : 'chosenIncorrect') : h.correct ? 'missed' : null;
+    return { idx, text: highlightPhraseKey(h.text), reason: highlightReasonFor(q, h.text), group, n: group ? ++n : null };
+  });
+}
+
+function highlightNumber(entry) {
+  const g = HIGHLIGHT_GROUPS[entry.group];
+  const el = document.createElement('span');
+  el.className = `hl-num ${g.cls}`;
+  el.setAttribute('role', 'img');
+  el.setAttribute('aria-label', `${entry.n}, ${g.key.toLowerCase()}`);
+  el.textContent = `${g.mark} ${entry.n}`;
+  return el;
+}
+
+function renderHighlightFindings(q, stepIdx) {
+  const box = document.getElementById('feedback-findings');
+  const on = q.type === 'highlight' || q.type === 'highlight_2';
+  box.classList.toggle('hidden', !on);
+  box.innerHTML = '';
+  if (!on) return;
+  const review = highlightReview(q, stepIdx);
+  const correct = review.filter(r => r.group === 'missed' || r.group === 'chosenCorrect').length;
+  const row = r => {
+    const li = document.createElement('li');
+    if (r.group) li.appendChild(highlightNumber(r));
+    const text = document.createElement('span');
+    const phrase = r.text.charAt(0).toUpperCase() + r.text.slice(1) + (r.reason && !/[.!?”]$/.test(r.text) ? '.' : '');
+    text.innerHTML = `<strong>${escapeHTML(phrase)}</strong>${r.reason ? ` <span class="finding-reason">${escapeHTML(r.reason)}</span>` : ''}`;
+    li.appendChild(text);
+    return li;
+  };
+  Object.entries(HIGHLIGHT_GROUPS).forEach(([group, g]) => {
+    const rows = review.filter(r => r.group === group);
+    if (!rows.length) return;
+    const section = document.createElement('section');
+    section.innerHTML = `<h4 class="${g.cls}">${g.title(rows.length, correct)}</h4>`;
+    const ul = document.createElement('ul');
+    rows.forEach(r => ul.appendChild(row(r)));
+    section.appendChild(ul);
+    box.appendChild(section);
+  });
+  const rest = review.filter(r => !r.group && r.reason);
+  if (rest.length) {
+    const more = document.createElement('details');
+    more.innerHTML = '<summary>Why the other phrases are not answers</summary>';
+    const ul = document.createElement('ul');
+    rest.forEach(r => ul.appendChild(row(r)));
+    more.appendChild(ul);
+    box.appendChild(more);
+  }
+}
+
 // How a question type is scored, with the arithmetic for +/- scored types, shown under the
 // result so a partial score such as 1/5 makes sense to the student.
 function scoringExplanation(q, stepIdx) {
@@ -493,7 +572,7 @@ function handlePlayerGiveUp() {
   revealPlayerFeedback();
 }
 
-// The feedback card (Correct / Partial Correct / Incorrect, score, rationale) sits
+// The feedback card (Correct / Partially correct / Incorrect, score, rationale) sits
 // below the answer options. With long questions on laptop screens it lands below
 // the visible part of the question panel, so after submitting, students saw only
 // the highlighted answers. Scroll just far enough to show the result and the start
@@ -532,6 +611,7 @@ function displayPlayerFeedback(stepIdx) {
   pointsEl.textContent = `Score: ${res.score} / ${res.max} point${res.max !== 1 ? 's' : ''}`;
   const scoringNote = document.getElementById('feedback-scoring-note');
   if (scoringNote) scoringNote.innerHTML = scoringExplanation(step.question, stepIdx);
+  renderHighlightFindings(step.question, stepIdx);
   explText.innerHTML = step.question.explanation || 'No explanation rationale provided.';
   
   badge.className = 'feedback-badge';
@@ -543,6 +623,6 @@ function displayPlayerFeedback(stepIdx) {
     badge.textContent = 'Incorrect';
   } else {
     badge.classList.add('partial');
-    badge.textContent = 'Partial Correct';
+    badge.textContent = 'Partially correct';
   }
 }

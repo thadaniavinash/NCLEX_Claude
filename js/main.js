@@ -25,6 +25,8 @@ async function initApp() {
   initEditorEvents();
   initPlayerEvents();
   initResultsEvents();
+  initExamTimer();
+  initReportProblem();
   initAttemptSaving();
   initHome();
   initShareDialog();
@@ -56,12 +58,13 @@ async function initApp() {
   // 1-2. A case study or question opened from a link the author shared (?case= / ?standalone=, with
   // &mode=test for exam conditions). Hidden items open too: the author decides who gets the link.
   const linkMode = (examMode === 'test' || examMode === 'exam') ? 'test' : 'review';
+  const linkTime = examTimeParam(urlParams.get('time')); // &time=12: minutes allowed under exam conditions
   const findById = (list, id) => list.find(x => x.id === id || x.id.toLowerCase() === id.toLowerCase());
   if (directCaseId) {
     const targetCase = findById(caseStudies, directCaseId);
     if (targetCase) {
       markInitialLinkEntry();
-      startLinkSession(targetCase, linkMode);
+      startLinkSession(targetCase, linkMode, linkTime);
       return;
     }
     console.warn(`Direct launch case ID "${directCaseId}" not found in bank.`);
@@ -71,7 +74,7 @@ async function initApp() {
     const targetQ = findById(standaloneQuestions, directStandaloneId);
     if (targetQ) {
       markInitialLinkEntry();
-      startLinkSession(targetQ, linkMode);
+      startLinkSession(targetQ, linkMode, linkTime);
       return;
     }
     console.warn(`Direct launch question ID "${directStandaloneId}" not found in bank.`);
@@ -83,8 +86,8 @@ async function initApp() {
     const req = parseOpenRequest(codeParam);
     if (req.items.length && !req.unknown.length) {
       markInitialLinkEntry();
-      if (req.items.length === 1) startLinkSession(req.items[0], linkMode);
-      else startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), linkMode);
+      if (req.items.length === 1) startLinkSession(req.items[0], linkMode, linkTime);
+      else startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), linkMode, linkTime);
       return;
     }
     showToast('This code does not match any case study or question. Check it with your instructor.', 'error');
@@ -149,6 +152,7 @@ function switchView(viewId) {
   if (typeof renderAccountButton === 'function') renderAccountButton();
   if (viewId !== 'signin') document.title = `${APP_NAME} · ${APP_TAGLINE}`;
   recordViewInHistory(viewId);
+  examTimerOnView(viewId);
   if (area === 'studio') refreshReviewCount();
 
   if (viewId === 'dashboard') {

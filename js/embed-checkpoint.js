@@ -18,6 +18,7 @@ function postCheckpoint(message) {
 function initCheckpointFrame() {
   document.body.classList.add('preview-frame', 'embed-frame');
   initPlayerEvents();
+  initExamTimer(); // no time limit here, but the player's buttons are shared
   initCalculator();
   makeCalculatorDraggable();
 

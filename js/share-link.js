@@ -11,8 +11,35 @@
 let shareDialog = null; // { title, kind, code, links: [{ mode, name, badge, text, url }], ... }
 let shareQrMode = null;
 
-function studentLink(item, mode) {
-  return Platform.shareUrl(itemShortCode(item), mode);
+function studentLink(item, mode, time) {
+  return Platform.shareUrl(itemShortCode(item), mode, time);
+}
+
+// The Exam link's time limit: the student chooses (nothing in the link), minutes, or none.
+function shareTimeHTML(item) {
+  const { standard, extra } = examMinutes((item.screens || []).length || 1);
+  const options = [['', 'Student chooses'], [standard, minutesText(standard)], [extra, minutesText(extra)], [0, 'No limit']];
+  return `<div class="share-time" role="group" aria-label="Time limit">
+      <span class="share-time-label">Time limit</span>
+      <div class="share-time-options">${options.map(([v, t], i) => `<button type="button" data-share-time="${v}" aria-pressed="${i === 0}">${t}</button>`).join('')}</div>
+      <span class="share-time-hint" id="share-time-hint">${SHARE_TIME_HINT.choose}</span>
+    </div>`;
+}
+
+const SHARE_TIME_HINT = {
+  choose: '2 minutes per question, time and a half, or no limit.',
+  fixed: 'Set in the link and QR code. A code typed by hand lets the student choose.',
+  none: 'Exam conditions without a clock.'
+};
+
+function setShareTime(button) {
+  const time = button.dataset.shareTime;
+  document.querySelectorAll('[data-share-time]').forEach(b => b.setAttribute('aria-pressed', b === button ? 'true' : 'false'));
+  document.getElementById('share-time-hint').textContent = SHARE_TIME_HINT[time === '' ? 'choose' : time === '0' ? 'none' : 'fixed'];
+  const link = shareDialog.links.find(l => l.mode === 'test');
+  link.url = studentLink(shareDialog.item, 'test', time);
+  document.getElementById('share-link-test').value = link.url;
+  if (shareQrMode === 'test') { shareQrMode = null; showShareQr('test'); }
 }
 
 // The QR library is only needed here, so it loads the first time a code is shown.
@@ -63,7 +90,7 @@ function openShareDialog(item, opts = {}) {
   closeShareDialog();
   shareQrMode = null;
   const d = shareDialog = item ? {
-    title: item.title || 'Untitled', kind: item.isStandalone ? 'Stand-alone question' : 'Case study', code: itemShortCode(item),
+    item, title: item.title || 'Untitled', kind: item.isStandalone ? 'Stand-alone question' : 'Case study', code: itemShortCode(item),
     notes: shareStatusHTML(item, opts.fromEditor),
     codeText: 'Students type it on the landing page, and it opens in Practice mode. Several question codes typed together open as one session, which is the way to share a set of stand-alone questions.',
     links: SHARE_MODES.map(m => ({ ...m, url: studentLink(item, m.mode) })),
@@ -103,6 +130,7 @@ function openShareDialog(item, opts = {}) {
           <section class="share-option" data-share-mode="${m.mode}">
             <div class="share-option-head"><strong>${m.name}</strong>${m.badge ? `<span class="share-badge">${m.badge}</span>` : ''}</div>
             <p>${m.text}</p>
+            ${d.item && m.mode === 'test' ? shareTimeHTML(d.item) : ''}
             <div class="share-link-row">
               <input type="text" readonly value="${escapeHTML(m.url)}" aria-label="${m.name === 'Link' || m.name === 'Address' ? m.name : `${m.name} link`}" id="share-link-${m.mode}">
               <button type="button" class="app-btn primary small" data-share-copy="${m.mode}">Copy</button>
@@ -187,6 +215,8 @@ function onShareDialogClick(e) {
   if (t.id === 'share-dialog' || t.closest('[data-share-close]')) { closeShareDialog(); return; }
   const copy = t.closest('[data-share-copy]');
   if (copy) { copyShareLink(copy.dataset.shareCopy, copy); return; }
+  const time = t.closest('[data-share-time]');
+  if (time) { setShareTime(time); return; }
   const qr = t.closest('[data-share-qr]');
   if (qr) { showShareQr(qr.dataset.shareQr); return; }
   const large = t.closest('[data-share-qr-large]');

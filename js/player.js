@@ -198,6 +198,8 @@ function startPlayer(caseStudy, config) {
       allowBacktrack: true
     };
   }
+  sessionConfig.timer = null; // set by askExamTime / restoreExamTimer (js/exam-timer.js)
+  sessionConfig.awaitingTime = false;
 
   // In remediation review, mark all steps as submitted initially
   if (sessionConfig.isRemediation) {
@@ -215,6 +217,7 @@ function startPlayer(caseStudy, config) {
   
   switchView('player');
   renderPlayerStep(0);
+  renderExamClock();
 }
 
 // "Case Study Screen 2 of 6": the position within the screen's own case study, also in a session that
@@ -384,12 +387,25 @@ function renderPlayerStep(stepIdx) {
   
   // Feedback card: only shown in Review Mode (after submit) or in Remediation Review
   const feedbackCard = document.getElementById('player-feedback-card');
-  if (sessionConfig.isRemediation || (sessionConfig.mode === 'review' && isSubmitted)) {
+  const showFeedback = sessionConfig.isRemediation || (sessionConfig.mode === 'review' && isSubmitted);
+  placeFeedbackCard(feedbackCard, step.question.type === 'highlight' && showFeedback);
+  if (showFeedback) {
     feedbackCard.classList.remove('hidden');
     displayPlayerFeedback(stepIdx);
   } else {
     feedbackCard.classList.add('hidden');
   }
+}
+
+// Feedback sits below the question, except for a highlight question: there it fills the right panel,
+// which is blank while the student answers.
+let feedbackCardHome = null;
+function placeFeedbackCard(card, onRight) {
+  if (!feedbackCardHome) feedbackCardHome = card.parentElement;
+  const target = onRight ? document.getElementById('player-findings-pane') : feedbackCardHome;
+  if (card.parentElement !== target) target.appendChild(card);
+  if (onRight) target.scrollTop = 0;
+  document.querySelector('.player-center-split').classList.toggle('findings-right', onRight);
 }
 
 function renderPlayerTabs(tabs) {
@@ -1708,6 +1724,23 @@ function renderPlayerHighlight(q, stepIdx, box, isSubmitted, userAnswers) {
   
   let currentLocalHIdx = 0;
   const savedAnswers = userAnswers || {};
+  const review = isSubmitted ? highlightReview(q, stepIdx) : [];
+
+  // "2 of 3 highlighted" and Clear, under the passage while answering.
+  const tools = document.createElement('div');
+  tools.className = 'highlight-tools';
+  tools.innerHTML = '<span class="highlight-count" role="status"></span><button type="button" class="highlight-clear">Clear</button>';
+  const selectedCount = () => Object.values(playerAnswers[stepIdx] || {}).filter(v => v === true).length;
+  const updateCount = () => {
+    const n = selectedCount();
+    tools.querySelector('.highlight-count').textContent = q.maxCorrectSelections ? `${n} of ${q.maxCorrectSelections} highlighted` : `${n} highlighted`;
+    tools.querySelector('.highlight-clear').disabled = !n;
+  };
+  tools.querySelector('.highlight-clear').addEventListener('click', () => {
+    playerAnswers[stepIdx] = {};
+    box.innerHTML = '';
+    renderPlayerHighlight(q, stepIdx, box, isSubmitted, playerAnswers[stepIdx]);
+  });
   
   function processNode(node) {
     if (node.nodeType === Node.TEXT_NODE) {
@@ -1742,6 +1775,15 @@ function renderPlayerHighlight(q, stepIdx, box, isSubmitted, userAnswers) {
           if (outcome) {
             span.classList.add(outcome.cls);
             span.title = outcome.label;
+            // The number links the phrase to its reason; it stays on the line of the last word.
+            const cut = phrase.trimEnd().lastIndexOf(' ') + 1;
+            const end = document.createElement('span');
+            end.className = 'hl-end';
+            end.textContent = phrase.slice(cut);
+            const num = highlightNumber(review.find(r => r.idx === currentHIdx));
+            end.appendChild(num);
+            span.textContent = phrase.slice(0, cut);
+            span.appendChild(end);
           }
         } else {
           span.addEventListener('click', () => {
@@ -1749,9 +1791,8 @@ function renderPlayerHighlight(q, stepIdx, box, isSubmitted, userAnswers) {
             
             const state = !playerAnswers[stepIdx][currentHIdx];
             if (state && q.maxCorrectSelections) {
-              const selectedCount = Object.values(playerAnswers[stepIdx]).filter(v => v === true).length;
-              if (selectedCount >= q.maxCorrectSelections) {
-                showToast(`You can only select up to ${q.maxCorrectSelections} findings.`, "error");
+              if (selectedCount() >= q.maxCorrectSelections) {
+                showPlayerNotice(`You can highlight ${q.maxCorrectSelections}. Click a highlighted phrase to remove it first.`);
                 return;
               }
             }
@@ -1762,6 +1803,7 @@ function renderPlayerHighlight(q, stepIdx, box, isSubmitted, userAnswers) {
             } else {
               span.classList.remove('selected');
             }
+            updateCount();
           });
         }
         
@@ -1786,6 +1828,13 @@ function renderPlayerHighlight(q, stepIdx, box, isSubmitted, userAnswers) {
   
   contentBox.appendChild(passage);
   container.appendChild(contentBox);
+  if (isSubmitted) {
+    container.insertAdjacentHTML('beforeend', `<div class="highlight-key">${['chosenCorrect', 'chosenIncorrect', 'missed'].map(k =>
+      `<span><span class="hl-num ${HIGHLIGHT_GROUPS[k].cls}" aria-hidden="true">${HIGHLIGHT_GROUPS[k].mark}</span> ${HIGHLIGHT_GROUPS[k].key}</span>`).join('')}</div>`);
+  } else {
+    updateCount();
+    container.appendChild(tools);
+  }
   box.appendChild(container);
 }
 

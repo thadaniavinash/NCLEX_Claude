@@ -77,7 +77,8 @@ function saveCurrentAttempt() {
     total: currentCase.screens.length,
     answers: playerAnswers,
     submitted: submittedAnswers,
-    scores: playerScores
+    scores: playerScores,
+    timer: sessionConfig.timer || undefined
   };
   storeAttempts(data);
 }
@@ -105,27 +106,34 @@ function applyAttempt(attempt) {
   const step = Math.min(Math.max(0, attempt.step || 0), currentCase.screens.length - 1);
   playerMobilePaneStep = null;
   renderPlayerStep(step);
+  restoreExamTimer(attempt);
 }
 
 /* ---- Link sessions ---- */
 
 // Opens an item from a shared link (?case= / ?standalone=, optional &mode=test). Hidden items open too:
-// the author decides who gets the link. Offers to continue a saved attempt.
-function startLinkSession(item, mode) {
-  const config = { mode, isRemediation: false, allowBacktrack: mode !== 'test', source: 'link' };
+// the author decides who gets the link. Offers to continue a saved attempt. `examTime`: the time limit in
+// the link (&time=, js/exam-timer.js).
+function startLinkSession(item, mode, examTime = null) {
+  const config = { mode, isRemediation: false, allowBacktrack: mode !== 'test', source: 'link', examTime };
   const key = linkAttemptKey(item, mode);
   startPlayer(item, Object.assign(config, { attemptKey: key, attemptItems: [{ id: item.id, fp: itemFingerprint(item) }] }));
   const saved = getAttempt(key);
-  if (!saved) return;
-  if (!attemptBankItems(saved)) { clearAttempt(key); return; } // edited since: start fresh
-  if (answeredCount(saved) === 0 && !saved.step) return;
-  showResumeModal(saved, () => applyAttempt(saved), () => { clearAttempt(key); });
+  if (!saved) { askExamTime(); return; }
+  if (!attemptBankItems(saved)) { clearAttempt(key); askExamTime(); return; } // edited since: start fresh
+  if (!attemptStarted(saved)) { askExamTime(); return; }
+  showResumeModal(saved, () => applyAttempt(saved), () => { clearAttempt(key); askExamTime(); });
+}
+
+// Something to continue: an answer, a later question, or an exam whose clock has started.
+function attemptStarted(a) {
+  return answeredCount(a) > 0 || !!a.step || !!(a.timer && a.timer.limit);
 }
 
 // Unfinished sessions on this device that can still be continued, newest first (Home page).
 function resumableAttempts() {
   return Object.values(loadAttempts())
-    .filter(a => a && a.key && (answeredCount(a) > 0 || a.step) && attemptBankItems(a))
+    .filter(a => a && a.key && attemptStarted(a) && attemptBankItems(a))
     .sort((a, b) => String(b.savedAt).localeCompare(String(a.savedAt)));
 }
 
@@ -134,7 +142,7 @@ function resumeSavedAttempt(saved) {
   const items = attemptBankItems(saved);
   if (!items) return false;
   if (saved.key === 'portal') {
-    startCompiledSession(items.filter(i => !i.isStandalone), items.filter(i => i.isStandalone), saved.mode);
+    startCompiledSession(items.filter(i => !i.isStandalone), items.filter(i => i.isStandalone), saved.mode, null, true);
   } else {
     const mode = saved.mode === 'test' ? 'test' : 'review';
     startPlayer(items[0], { mode, isRemediation: false, allowBacktrack: mode !== 'test', source: 'link',
@@ -149,7 +157,8 @@ function showResumeModal(attempt, onContinue, onStartOver) {
   if (!modal) return;
   const n = answeredCount(attempt);
   document.getElementById('resume-modal-text').textContent =
-    `You answered ${n} of ${attempt.total} question${attempt.total === 1 ? '' : 's'} on this device (last saved ${relativeTime(attempt.savedAt)}).`;
+    `You answered ${n} of ${attempt.total} question${attempt.total === 1 ? '' : 's'} on this device (last saved ${relativeTime(attempt.savedAt)}).`
+    + (attempt.timer && attempt.timer.limit && !attempt.timer.off ? ` ${examClockText(attempt.timer.left)} remaining.` : '');
   modal.classList.remove('hidden');
   const yes = document.getElementById('resume-modal-continue-btn');
   const no = document.getElementById('resume-modal-restart-btn');
@@ -182,7 +191,7 @@ function renderPortalResume() {
   document.getElementById('portal-resume-continue').addEventListener('click', () => {
     const cases = items.filter(i => !i.isStandalone);
     const singles = items.filter(i => i.isStandalone);
-    startCompiledSession(cases, singles, saved.mode);
+    startCompiledSession(cases, singles, saved.mode, null, true);
     applyAttempt(saved);
   });
   document.getElementById('portal-resume-discard').addEventListener('click', () => {

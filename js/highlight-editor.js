@@ -70,8 +70,48 @@ function highlightEditorFlush(q) {
   const titleEl = document.getElementById('highlight-tab-title-input');
   if (titleEl) tab.title = titleEl.value;
   const now = highlightFromEditorHTML(el.innerHTML);
+  const before = highlightPhrases(q);
   tab.content = now === st.loadedHTML ? st.originalContent : now;
+  keepHighlightReasons(q, before);
   applyHighlightLimit(q);
+}
+
+/* Short reasons, one per phrase, shown to students after they submit (question.highlightReasons, see
+   js/scoring.js). They belong to the phrase's text: rewording a phrase takes its reason along, and the
+   reason of an unmarked phrase is kept in case it is marked again. */
+function keepHighlightReasons(q, before) {
+  if (!(q.highlightReasons || []).length) return;
+  const after = highlightPhrases(q);
+  if (after.length !== before.length) return;
+  after.forEach((p, i) => {
+    const from = highlightPhraseKey(before[i].text), to = highlightPhraseKey(p.text);
+    if (from === to || after.some(x => highlightPhraseKey(x.text) === from)) return;
+    const entry = q.highlightReasons.find(r => highlightPhraseKey(r.phrase) === from);
+    if (entry && !q.highlightReasons.some(r => highlightPhraseKey(r.phrase) === to)) entry.phrase = to;
+  });
+}
+
+function setHighlightReason(q, phrase, reason) {
+  const key = highlightPhraseKey(phrase);
+  const list = (q.highlightReasons || []).filter(r => highlightPhraseKey(r.phrase) !== key || reason.trim());
+  const entry = list.find(r => highlightPhraseKey(r.phrase) === key);
+  if (entry) entry.reason = reason.trim();
+  else if (reason.trim()) list.push({ phrase: key, reason: reason.trim() });
+  if (list.length) q.highlightReasons = list; else delete q.highlightReasons;
+}
+
+function renderHighlightReasons(q) {
+  const box = document.getElementById('highlight-reasons');
+  if (!box || box.contains(document.activeElement)) return;
+  const phrases = highlightPhrases(q);
+  const missing = phrases.filter(p => !highlightReasonFor(q, p.text)).length;
+  const open = box.querySelector('details') ? box.querySelector('details').open : false;
+  box.innerHTML = phrases.length ? `<details${open ? ' open' : ''}>
+      <summary>Reasons shown after Submit${missing ? ` <span class="hl-reasons-missing">${missing} without one</span>` : ''}</summary>
+      <p class="hl-mark-hint">One short sentence each: why it is an answer, or why it is not. Leave it empty to show only the rationale.</p>
+      ${phrases.map((p, i) => `<label class="hl-reason"><span class="${p.correct ? 'hl-count-correct' : 'hl-count-option'}">${p.correct ? '&#10003; ' : ''}${escapeHTML(highlightPhraseKey(p.text))}</span>
+        <textarea rows="2" data-hl-reason="${i}">${escapeHTML(highlightReasonFor(q, p.text))}</textarea></label>`).join('')}
+    </details>` : '';
 }
 
 // "Students select": the same number as the correct phrases (kept in step), no limit, or a number.
@@ -108,6 +148,7 @@ function highlightWarnings(q) {
 }
 
 function renderHighlightSummary(q) {
+  renderHighlightReasons(q);
   const box = document.getElementById('highlight-summary');
   if (!box) return;
   const phrases = highlightPhrases(q);
@@ -297,6 +338,7 @@ function renderHighlightConfigurator(q, box) {
         <div contenteditable="true" class="rich-text-editor hl-passage" id="highlight-tab-text-input" placeholder="Paste or type the chart text or table here, or copy it from a chart tab above."></div>
       </div>
       <div id="highlight-summary" class="hl-summary" aria-live="polite"></div>
+      <div id="highlight-reasons" class="hl-reasons"></div>
       <div class="hl-footer">
         <button id="delete-highlight-tab-btn" type="button" class="btn btn-danger btn-xs">Delete this tab</button>
         <label class="hl-limit">Students may select
@@ -371,6 +413,12 @@ function renderHighlightConfigurator(q, box) {
   const bar = document.getElementById('highlight-mark-bar');
   bar.addEventListener('mousedown', e => { if (e.target.closest('[data-hl-mark]')) e.preventDefault(); }); // keep the selection
   bar.addEventListener('click', e => { const b = e.target.closest('[data-hl-mark]'); if (b) markHighlightSelection(b.dataset.hlMark); });
+
+  document.getElementById('highlight-reasons').addEventListener('input', e => {
+    const field = e.target.closest('[data-hl-reason]');
+    const phrase = field && highlightPhrases(q)[Number(field.dataset.hlReason)];
+    if (phrase) setHighlightReason(q, phrase.text, field.value);
+  });
 
   let timer = null;
   el.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { highlightEditorFlush(q); renderHighlightSummary(q); }, 250); });

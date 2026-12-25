@@ -150,9 +150,9 @@ function openFromHome() {
   const mode = req.mode || homeOpenMode();
   input.value = '';
   if (req.items.length === 1) {
-    startLinkSession(req.items[0], mode);
+    startLinkSession(req.items[0], mode, req.time);
   } else {
-    startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), mode);
+    startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), mode, req.time);
   }
 }
 

@@ -32,7 +32,7 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
   `auth.js` (Supabase Auth admin sign-in), `dashboard.js` (authoring tables, admin login UI),
   `session-builder.js`, `rich-text.js` (text box extras), `table-tools.js` (table toolbar, templates,
   cell hints), `lab-ranges.js` (MCC reference ranges for lab tables; each entry's `labref` is the test's address in LabRef), `notes-editor.js`, `cloze-editor.js`, `chart-continuity.js` (chart carry-forward rule),
-  `editor-preview.js`, `highlight-editor.js` (highlight passage authoring), `editor-header.js` (editor top bar), `editor.js`, `player.js`, `scoring.js`, `results.js`,
+  `editor-preview.js`, `highlight-editor.js` (highlight passage authoring), `editor-header.js` (editor top bar), `editor.js`, `player.js`, `scoring.js`, `exam-timer.js`, `report-problem.js`, `results.js`,
   `progress.js` (My progress, browser-only results), `attempts.js` (unfinished sessions saved in the browser,
   link sessions), `short-codes.js` (item codes such as `C-7KD4M`), `share-link.js` (studio "Share with
   students" dialog; lazy-loads `js/vendor/qrcode.js`, MIT), `account.js` (top-bar account menu, sign-in page,
@@ -197,6 +197,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - `node tools/check-access.js`: Student access, codes, what each site shows (see "Platform").
 - `node tools/check-review.js`: To review page, comparisons, which version is kept as "before".
 - `node tools/check-warnings.js`: content warnings (rules, studio pages), and the list for the current bank.
+- `node tools/check-student.js`: exam timer (simulated time), highlight feedback and reasons, Report a problem, the Share dialog's time limit.
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -565,7 +566,7 @@ The old hard-coded admin password is still in git history; the user was told to 
 
 ## Remaining code work (from the latest review)
 
-1. Test Mode has no timer (its wording now says "Exam conditions", not "Timed").
+1. Done (Dec 2026): exam conditions have a time limit (see "Exam timer, highlight feedback, Report a problem").
 2. Student results are kept only in each student's browser (My progress); saving them centrally needs
    student accounts + a results table (not permitted yet).
 3. Finish or remove the 5 hidden items (content decisions).
@@ -579,7 +580,7 @@ The old hard-coded admin password is still in git history; the user was told to 
     remain, mostly overriding inline styles from content and JS, so they go away only once those inline
     styles become classes. The editor is still written dark-first (see "Design system").
 11. Accessibility: almost no ARIA labels; drag-and-drop questions lack keyboard support.
-12. Done (Dec 2026): `.github/workflows/checks.yml` runs, side by side, check-ehr, check-ehr-studio, check-access, check-review, check-warnings, check-saving and check.js
+12. Done (Dec 2026): `.github/workflows/checks.yml` runs, side by side, check-ehr, check-ehr-studio, check-access, check-review, check-warnings, check-saving, check-student and check.js
     on every push to main (not for backup/, drafts/ or Markdown-only changes) and on pull requests.
 13. Done (Dec 2026): both workflows use checkout/setup-node v5 on Node 24.
 
@@ -800,6 +801,23 @@ is larger (user decision).
 Suggested next: the guided student flow (C), inside the Practise page of the frame, once the bank is larger; the student view of
 highlight questions (clearer marking and feedback; mock-up discussed, deferred by the user).
 
+### Exam timer, highlight feedback, Report a problem (Dec 2026, user approved the mock-ups; artifact 9f1eab5d-f103-4317-ae5e-737e158c95fc)
+
+- **Exam timer** (`js/exam-timer.js`): every session under exam conditions (link, code, Practise, Try again) first asks for a time: 2 minutes per
+  question, time and a half, or none. The Exam link can set it: `&time=12` (minutes), `&time=0` (none), nothing = the student
+  chooses; the front door, `Platform.resolve` and pasted links pass it on; set in the Share dialog. Clock beside the question number (can be hidden; shown again with
+  5 minutes left, 1 minute for limits under 10 minutes, 30 s under 3). It runs only while the player is on screen; quitting, closing the page or
+  sleep stops it; the time left is saved with the attempt (`timer`). Time up: "See my results" (the answer on screen counts) or
+  "Finish without the clock" (results tag those questions "After time"). No clock in practice, in the EHR checkpoints or when reviewing.
+- **Highlight feedback**: while answering, a count and Clear; after Submit, numbered marks (✓ correct, ✕ incorrect, ○ missed) in the passage and the same
+  numbers in a list grouped missed / incorrect / correct, each with its reason. For `highlight` the feedback fills the blank right panel
+  (`placeFeedbackCard`); `highlight_2` keeps it below. Reasons: `question.highlightReasons: [{phrase, reason}]`, matched by the phrase's text
+  (`highlightReasonFor`), edited under "Reasons shown after Submit" in the highlight editor; optional (without them only the rationale shows). **Write them for
+  every new highlight question.** All existing ones were drafted from the rationales (`drafts/build_highlight_reasons.py`; not
+  "Lower Extremity Fracture"), which also gave Unit 1 Stand-alone 6 and NURS 1021 Unit 6 Case Study 2 screen 6 their wrong choices.
+- **Report a problem** (`js/report-problem.js`, user chose option A): link under the feedback of every question, never during an exam; the student copies a
+  message ("C-HVMJS, screen 6: ...") and sends it to the instructor. Nothing is sent or stored by the site.
+
 ### Design system (how to style new work)
 
 - Tokens are at the top of `style.css`: surfaces (`--surface-page`, `--surface`, `--surface-muted`,
@@ -831,7 +849,7 @@ highlight questions (clearer marking and feedback; mock-up discussed, deferred b
 2. Mobile-friendly player: chart and question as tabs/drawer instead of stacked.
 3. Clearer feedback: per-option ✓/✗ against the student's choice.
 4. Structured rationales ("why correct/incorrect" per option, collapsible).
-5. A real Test Mode timer with warnings and per-question timing.
+5. Done (Dec 2026): exam timer. Per-question timing is not built.
 6. Student progress dashboard (by unit and clinical judgment step, retry missed questions).
 7. Results page broken down by clinical judgment step, with review of wrong answers.
 8. Better chart readability (timestamped notes, trend highlighting, new-tab markers as the case unfolds).

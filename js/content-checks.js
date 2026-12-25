@@ -85,7 +85,7 @@ function checkLaterTimes(lines) {
 
 // Three-word runs of the question and its choices.
 function checkShingles(q) {
-  const text = [cmpText(q.stem), ...cmpAnswerLines({ ...q, limit: 0, maxCorrectSelections: 0 })].join(' ').toLowerCase();
+  const text = [cmpText(q.stem), ...cmpAnswerLines({ ...q, limit: 0, maxCorrectSelections: 0, highlightReasons: null })].join(' ').toLowerCase();
   const words = text.match(/[\p{L}\p{N}]+/gu) || [];
   const set = new Set();
   for (let i = 0; i + 2 < words.length; i++) set.add(`${words[i]} ${words[i + 1]} ${words[i + 2]}`);

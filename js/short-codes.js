@@ -59,11 +59,12 @@ function findItemByShortCode(text) {
 const LINK_ID_PARAMS = ['case', 'caseId', 'cases', 'id', 'standalone', 'question', 'q'];
 
 // What a student typed or pasted into the Home page's "Open" box: one or more codes, or a link.
-// Returns { items, mode (from a link's &mode=test, otherwise null), unknown: [what matched nothing] }.
+// Returns { items, mode and time (from a link's &mode=test&time=12, otherwise null), unknown: [what matched nothing] }.
 function parseOpenRequest(text) {
   const items = [];
   const unknown = [];
   let mode = null;
+  let time = null;
   const add = item => { if (item && !items.includes(item)) items.push(item); };
   const byId = id => findBankItem(id) || caseStudies.concat(standaloneQuestions).find(i => i.id.toLowerCase() === String(id).toLowerCase());
 
@@ -75,12 +76,14 @@ function parseOpenRequest(text) {
       try { url = new URL(token, window.location.href); } catch (e) { url = null; }
       const ids = url ? LINK_ID_PARAMS.flatMap(p => url.searchParams.getAll(p)).flatMap(v => v.split(',')).filter(Boolean) : [];
       if (url && /^(test|exam)$/i.test(url.searchParams.get('mode') || '')) mode = 'test';
-      const found = ids.map(byId).filter(Boolean);
+      if (url) time = examTimeParam(url.searchParams.get('time'));
+      const codes = url ? url.searchParams.getAll('code').flatMap(v => v.split(',')).filter(Boolean) : [];
+      const found = ids.map(byId).concat(codes.map(findItemByShortCode)).filter(Boolean);
       if (found.length) found.forEach(add); else unknown.push(token);
       return;
     }
     const item = findItemByShortCode(token) || (/^(case|standalone)_\d+$/i.test(token) ? byId(token) : null);
     if (item) add(item); else unknown.push(token);
   });
-  return { items, mode, unknown };
+  return { items, mode, time, unknown };
 }

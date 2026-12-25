@@ -628,7 +628,8 @@ function generateAndStartSession() {
 // One session from whole case studies (all their screens, in order) followed by stand-alone questions.
 // Each screen keeps where it came from (caseId/itemId, itemScreen) for My progress. The session is saved
 // in this browser as the student works (js/attempts.js), so the Practise page can offer to continue it.
-function startCompiledSession(selectedCaseStudies, selectedStandalone, mode) {
+// `examTime`: the time limit of a shared exam link; `resuming`: applyAttempt follows and puts the clock back.
+function startCompiledSession(selectedCaseStudies, selectedStandalone, mode, examTime = null, resuming = false) {
   const compiledCase = buildCompiledSession(selectedCaseStudies, selectedStandalone, mode);
   clearAttempt('portal');
   const items = selectedCaseStudies.concat(selectedStandalone).filter(Boolean);
@@ -637,8 +638,10 @@ function startCompiledSession(selectedCaseStudies, selectedStandalone, mode) {
     isRemediation: false,
     allowBacktrack: (mode === 'review'),
     attemptKey: 'portal',
-    attemptItems: items.map(i => ({ id: i.id, fp: itemFingerprint(i) }))
+    attemptItems: items.map(i => ({ id: i.id, fp: itemFingerprint(i) })),
+    examTime
   });
+  if (!resuming) askExamTime();
 }
 
 function buildCompiledSession(selectedCaseStudies, selectedStandalone, mode) {

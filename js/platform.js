@@ -126,9 +126,15 @@ window.Platform = (function () {
     return /^[CQLEV][2-9A-HJKMNP-Z]{5}$/.test(s) ? { letter: s[0], body: s.slice(1) } : null;
   }
 
+  // Exam conditions, with the time limit in minutes when the author set one (0 = none).
+  function examSuffix(mode, time) {
+    if (mode !== 'test') return '';
+    return `&mode=test${/^\d{1,3}$/.test(String(time == null ? '' : time)) ? `&time=${time}` : ''}`;
+  }
+
   // The address the author shares: always the published front door.
-  function shareUrl(codeText, mode) {
-    return `${PUBLIC_HOME}?code=${encodeURIComponent(codeText)}${mode === 'test' ? '&mode=test' : ''}`;
+  function shareUrl(codeText, mode, time) {
+    return `${PUBLIC_HOME}?code=${encodeURIComponent(codeText)}${examSuffix(mode, time)}`;
   }
 
   /* ---------- Virtual labs ---------- */
@@ -157,7 +163,7 @@ window.Platform = (function () {
   const HELP = 'Type a code such as C-7KD4M, or paste the link your instructor gave you.';
 
   // -> { url } to open, or { error } to show.
-  async function resolve(text, mode) {
+  async function resolve(text, mode, time) {
     // "C 7KD4M" and "C - 7KD4M" are one code, not two words.
     const typed = String(text || '').trim().replace(/(^|[\s,;])([CQLEV])\s*[-–]?\s+([A-Z0-9]{5})(?=$|[\s,;])/gi, '$1$2-$3');
     if (!typed) return { error: HELP };
@@ -169,7 +175,7 @@ window.Platform = (function () {
       if (!url || !allowed.includes(url.origin)) return { error: 'This link is not from this site. Check it with your instructor.' };
       const inner = url.searchParams.get('code');
       if (inner && ['/', '/index.html', '/open/', '/open/index.html'].includes(url.pathname)) {
-        return resolve(inner, /^(test|exam)$/i.test(url.searchParams.get('mode') || '') ? 'test' : mode);
+        return resolve(inner, /^(test|exam)$/i.test(url.searchParams.get('mode') || '') ? 'test' : mode, url.searchParams.get('time') || time);
       }
       return { url: url.href };
     }
@@ -179,7 +185,7 @@ window.Platform = (function () {
     if (tokens.length === 1 && !codes[0]) {
       const bare = tokens[0].toUpperCase().replace(/[^A-Z0-9]/g, '');
       if (/^[2-9A-HJKMNP-Z]{6}$/.test(bare)) return { url: `${EHR}?class=${bare}` };
-      if (/^[2-9A-HJKMNP-Z]{5}$/.test(bare)) return { url: `${NCLEX}?code=${bare}${mode === 'test' ? '&mode=test' : ''}` };
+      if (/^[2-9A-HJKMNP-Z]{5}$/.test(bare)) return { url: `${NCLEX}?code=${bare}${examSuffix(mode, time)}` };
     }
     const bad = tokens.filter((t, i) => !codes[i]);
     if (bad.length) {
@@ -187,7 +193,7 @@ window.Platform = (function () {
       return { error: `“${what}” is not a code. Codes look like C-7KD4M and never use 0, 1, I or O. Check it with your instructor.` };
     }
     if (codes.every(c => c.letter === 'C' || c.letter === 'Q')) {
-      return { url: `${NCLEX}?code=${codes.map(c => `${c.letter}-${c.body}`).join(',')}${mode === 'test' ? '&mode=test' : ''}` };
+      return { url: `${NCLEX}?code=${codes.map(c => `${c.letter}-${c.body}`).join(',')}${examSuffix(mode, time)}` };
     }
     if (codes.length > 1) return { error: 'Open one code at a time. Only case study and question codes (C and Q) can be typed together.' };
     const { letter, body } = codes[0];

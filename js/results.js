@@ -3,9 +3,10 @@
 /* ================= RESULTS VIEW (SCOREBOARD) ================= */
 function initResultsEvents() {
   document.getElementById('results-retry-btn').addEventListener('click', () => {
-    const { mode, source, attemptKey, attemptItems } = sessionConfig;
+    const { mode, source, attemptKey, attemptItems, examTime } = sessionConfig;
     if (attemptKey) clearAttempt(attemptKey);
-    startPlayer(currentCase, { mode, isRemediation: false, source, attemptKey, attemptItems });
+    startPlayer(currentCase, { mode, isRemediation: false, source, attemptKey, attemptItems, examTime });
+    askExamTime();
   });
   
   document.getElementById('results-dashboard-btn').addEventListener('click', leaveSession);
@@ -40,11 +41,12 @@ function showPausedLinkSession() {
   document.getElementById('paused-continue-btn').onclick = () => {
     const again = getAttempt(linkAttemptKey(item, mode));
     startPlayer(item, Object.assign({}, sessionConfig, { isRemediation: false, progressRecorded: false, progressSaved: false }));
-    if (again) applyAttempt(again);
+    if (again) applyAttempt(again); else askExamTime();
   };
   document.getElementById('paused-restart-btn').onclick = () => {
     clearAttempt(linkAttemptKey(item, mode));
     startPlayer(item, Object.assign({}, sessionConfig, { isRemediation: false, progressRecorded: false, progressSaved: false }));
+    askExamTime();
   };
   switchView('paused');
 }
@@ -64,6 +66,8 @@ function startRemediationReview(jumpIdx = 0) {
 function loadResultsView() {
   // Screens the student answered themselves (the rest are scored 0 below).
   const answeredSteps = currentCase.screens.map((s, idx) => !!submittedAnswers[idx]);
+  if (sessionConfig.timer) sessionConfig.timer.done = true;
+  renderExamClock();
   currentCase.screens.forEach((s, idx) => {
     if (!submittedAnswers[idx]) {
       submittedAnswers[idx] = true;
@@ -99,6 +103,9 @@ function loadResultsView() {
   if (iconEl) { iconEl.innerHTML = outcome.icon; iconEl.dataset.tone = outcome.tone; }
   document.getElementById('results-heading').textContent = outcome.heading;
   document.getElementById('results-message').textContent = outcome.message;
+  const timeLine = document.getElementById('results-time');
+  timeLine.textContent = examTimeSummary();
+  timeLine.classList.toggle('hidden', !timeLine.textContent);
   document.getElementById('results-score').textContent = `${totalScore} / ${totalMax}`;
   document.getElementById('results-percentage').textContent = `${percent}%`;
   
@@ -130,7 +137,7 @@ function loadResultsView() {
       <span class="breakdown-badge ${badgeClass}">${badgeText}</span>
       <span class="breakdown-item-main">
         <strong>Question ${idx + 1}</strong>
-        <span class="breakdown-context">${escapeHTML(contextLabel)} &bull; ${escapeHTML(typeLabel)}</span>
+        <span class="breakdown-context">${escapeHTML(contextLabel)} &bull; ${escapeHTML(typeLabel)}${answeredAfterTime(idx) ? ' <span class="breakdown-late">After time</span>' : ''}</span>
       </span>
       <span class="breakdown-score">${sc.score} / ${sc.max} pts</span>
       <span class="breakdown-review">Review &rarr;</span>

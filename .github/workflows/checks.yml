@@ -31,6 +31,7 @@ jobs:
           - { name: Sign-in and saving, script: check-saving.js }
           - { name: Review page and comparisons, script: check-review.js }
           - { name: Content warnings, script: check-warnings.js }
+          - { name: Exam timer and feedback, script: check-student.js }
           - { name: Every question in the bank, script: check.js }
     steps:
       - uses: actions/checkout@v5
