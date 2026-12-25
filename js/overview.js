@@ -78,6 +78,8 @@ function renderOverview() {
       </section>
     </div>
 
+    <div id="overview-checks"></div>
+
     <div class="app-grid-2 wide-left">
       <section class="app-card" aria-labelledby="overview-coverage-title">
         <h2 id="overview-coverage-title" class="app-card-title">Coverage by unit</h2>
@@ -97,6 +99,10 @@ function renderOverview() {
         </table>
       </section>
     </div>`;
+  scheduleBankChecks(() => {
+    const slot = document.getElementById('overview-checks');
+    if (slot) slot.innerHTML = overviewChecksHTML();
+  });
 }
 
 function initOverviewEvents() {

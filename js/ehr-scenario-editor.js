@@ -919,6 +919,7 @@ function ehrScenarioProblems(s) {
     });
   });
   if (/\bcues?\b/i.test(JSON.stringify((s.checkpoints || []).map(c => c.questions)))) warn('A checkpoint question or rationale uses the word “cue(s)” (not NCLEX wording).', 'checkpoints');
+  scenarioTextWarnings(s).forEach(w => warn(w.text, w.tab)); // units and conversions (js/content-checks.js)
   return out;
 }
 

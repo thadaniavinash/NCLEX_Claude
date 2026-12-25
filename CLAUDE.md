@@ -196,6 +196,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   2026 content sync it also reports 2 stand-alone items whose chart tab the editor changes on save.)
 - `node tools/check-access.js`: Student access, codes, what each site shows (see "Platform").
 - `node tools/check-review.js`: To review page, comparisons, which version is kept as "before".
+- `node tools/check-warnings.js`: content warnings (rules, studio pages), and the list for the current bank.
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -578,7 +579,7 @@ The old hard-coded admin password is still in git history; the user was told to 
     remain, mostly overriding inline styles from content and JS, so they go away only once those inline
     styles become classes. The editor is still written dark-first (see "Design system").
 11. Accessibility: almost no ARIA labels; drag-and-drop questions lack keyboard support.
-12. Done (Dec 2026): `.github/workflows/checks.yml` runs check-ehr, check-ehr-studio, check-review, check-saving and check.js
+12. Done (Dec 2026): `.github/workflows/checks.yml` runs, side by side, check-ehr, check-ehr-studio, check-access, check-review, check-warnings, check-saving and check.js
     on every push to main (not for backup/, drafts/ or Markdown-only changes) and on pull requests.
 13. Done (Dec 2026): both workflows use checkout/setup-node v5 on Node 24.
 
@@ -678,6 +679,13 @@ Done (authoring, September 2026):
   version of an item added with one (`tools/review-baseline.js`, written by the workflow's `download`, so run `download` after
   every `patch`; new notes should keep the old note's text in front of theirs unless the item was reviewed). The Review tag in the Question bank and the editor's review
   popover ("See what changed") use the same comparison.
+- Content warnings (Dec 2026, user request; `js/content-checks.js`): "Things to check" for slips the readiness rule does not cover:
+  conventional or imperial units with no SI value beside them, °C/°F, kg/lb and cm/in pairs that do not match (rounding allowed),
+  a timed note that mentions a later time (planned times are fine), and questions nearly the same as one in another item (three-word
+  runs, template wording ignored, from 40% alike). Shown as a chip in the editor (unsaved edits count), a "Check (n)" tag and Status
+  filter in the Question bank, and a card on Overview; the EHR editor's Check tab lists units and conversions. They never hide an item. "Not a
+  problem" stores the warning's key in `item.checksOk`. `node tools/check-warnings.js` tests the rules and lists what the bank has now:
+  run it after writing content.
 - Studio copies of built-in EHR scenarios carry `builtInVersion` (the file version they came from). When the file's `version` is higher,
   the EHR scenarios page says the copy is out of date: See the differences, Use the built-in version (old copy downloaded
   first), Keep my copy (`ehrOutdatedCopy` in `js/ehr-studio.js`). So always raise a scenario's `version` when its file changes.

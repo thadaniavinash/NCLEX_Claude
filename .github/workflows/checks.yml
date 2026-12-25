@@ -18,8 +18,20 @@ concurrency:
 
 jobs:
   checks:
+    name: ${{ matrix.check.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        check:
+          - { name: Simulated EHR, script: check-ehr.js }
+          - { name: EHR scenario authoring, script: check-ehr-studio.js }
+          - { name: What students can see, script: check-access.js }
+          - { name: Sign-in and saving, script: check-saving.js }
+          - { name: Review page and comparisons, script: check-review.js }
+          - { name: Content warnings, script: check-warnings.js }
+          - { name: Every question in the bank, script: check.js }
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -33,15 +45,5 @@ jobs:
         run: |
           python3 -m http.server 8765 >/dev/null 2>&1 &
           for i in $(seq 1 20); do curl -sf http://localhost:8765/ >/dev/null && break; sleep 1; done
-      - name: Simulated EHR
-        run: node tools/check-ehr.js
-      - name: EHR scenario authoring
-        run: node tools/check-ehr-studio.js
-      - name: What students can see
-        run: node tools/check-access.js
-      - name: Sign-in and saving
-        run: node tools/check-saving.js
-      - name: Review page and comparisons
-        run: node tools/check-review.js
-      - name: Every question in the bank
-        run: node tools/check.js
+      - name: ${{ matrix.check.name }}
+        run: node tools/${{ matrix.check.script }}

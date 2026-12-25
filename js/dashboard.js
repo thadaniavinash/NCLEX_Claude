@@ -179,6 +179,7 @@ function renderDashboard() {
   renderAuthorTable('cases');
   renderAuthorTable('standalone');
   applyAuthorTableFilters();
+  scheduleBankChecks(showDashboardChecks);
 }
 
 /* ---- Save status (dashboard sub-bar and editor header) ---- */
@@ -341,7 +342,7 @@ function renderAuthorTable(kind) {
       <td>${courseBadge}</td>
       <td>${unitBadge}</td>
       <td>${thirdColumn}</td>
-      <td>${readinessBadge(item)}${reviewBadge(item)}</td>
+      <td>${readinessBadge(item)}${reviewBadge(item)}<span data-checks-for="${escapeHTML(item.id)}"></span></td>
       <td class="author-edited-cell">${item.updatedAt ? `<time datetime="${escapeHTML(item.updatedAt)}" title="${escapeHTML(new Date(item.updatedAt).toLocaleString())}">${escapeHTML(relativeTime(item.updatedAt))}</time>` : '<span class="author-edited-unknown" title="Edited before edit dates were recorded">&mdash;</span>'}</td>
       <td class="author-actions-cell">
         <div class="author-actions-wrapper">
@@ -545,7 +546,8 @@ function applyAuthorTableFilters() {
     const matchesCourse = (authorCourseFilter === 'ALL' || tr.dataset.course === authorCourseFilter);
     const matchesUnit = (authorUnitFilter === 'ALL' || tr.dataset.unit === authorUnitFilter);
     const matchesStatus = authorStatusFilter === 'ALL' || tr.dataset.ready === authorStatusFilter
-      || (authorStatusFilter === 'review' && tr.dataset.review === 'yes');
+      || (authorStatusFilter === 'review' && tr.dataset.review === 'yes')
+      || (authorStatusFilter === 'checks' && tr.dataset.checks === 'yes');
     const matchesType = (authorTypeFilter === 'ALL' || tr.dataset.types.split(' ').includes(authorTypeFilter));
     const matchesSearch = (!authorSearchQuery || tr.dataset.title.includes(authorSearchQuery) || tr.dataset.desc.includes(authorSearchQuery) || rowId.includes(authorSearchQuery));
 

@@ -31,6 +31,7 @@ async function initApp() {
   initProgressEvents();
   initOverviewEvents();
   initReviewPage();
+  initContentChecks();
   initEhrStudioEvents();
   initStudentAccessEvents();
   initCalculator();

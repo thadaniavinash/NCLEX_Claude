@@ -42,6 +42,8 @@ function refreshEditorHeader() {
   refreshMetaChips();
   refreshDescriptionChip();
   refreshReadyChip();
+  setChecksPopover(false);
+  refreshChecksChip();
   refreshReviewChip();
   const themeItem = document.getElementById('editor-theme-toggle-btn');
   if (themeItem) themeItem.textContent = `Switch to ${currentTheme() === 'dark' ? 'light' : 'dark'} theme`;
@@ -137,7 +139,7 @@ function refreshReadyChip() {
 
 function scheduleReadyChip() {
   clearTimeout(readyChipTimer);
-  readyChipTimer = setTimeout(refreshReadyChip, 400);
+  readyChipTimer = setTimeout(() => { refreshReadyChip(); refreshChecksChip(); }, 400);
 }
 
 function renderReadyPopover() {
