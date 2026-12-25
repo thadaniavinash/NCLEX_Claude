@@ -88,7 +88,7 @@
           {
             "id": "nn_umd12b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with epigastric pain and vomiting in the emergency department."
@@ -99,9 +99,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS12 (GERD).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

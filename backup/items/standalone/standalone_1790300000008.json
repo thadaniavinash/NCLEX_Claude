@@ -24,7 +24,7 @@
             "correct": false
           },
           {
-            "text": "The client has an axillary temperature of 99.0° F (37.2° C) and respirations of 24 breaths/min.",
+            "text": "The client has an axillary temperature of 37.2° C and respirations of 24 breaths/min.",
             "correct": false
           }
         ],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Others",
   "isStandalone": true,
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "authorReview": {
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
+  }
 }

@@ -20,7 +20,7 @@
             "correct": true
           },
           {
-            "text": "Apply the tourniquet 9 to 10 in (22.5 to 25 cm) above the venipuncture site.",
+            "text": "Apply the tourniquet 22.5 to 25 cm above the venipuncture site.",
             "correct": false
           },
           {
@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is preparing to insert a peripheral venous access device (VAD) for a client.",
-        "explanation": "Light tapping over the vein promotes venodilation and is a simple, commonly used technique. Repetitive fist clenching (Option 1) is now discouraged by current practice standards because it can artificially alter certain lab values (such as potassium and lactate) if blood is drawn from that site. The tourniquet should be applied closer to the site, typically about 4 to 6 in (10 to 15 cm) above it (Option 3), not 9 to 10 in away. The vein should be selected and palpated before cleansing the site, not after (Option 4), since palpating after cleansing recontaminates the prepared site."
+        "explanation": "Light tapping over the vein promotes venodilation and is a simple, commonly used technique. Repetitive fist clenching (Option 1) is now discouraged by current practice standards because it can artificially alter certain lab values (such as potassium and lactate) if blood is drawn from that site. The tourniquet should be applied closer to the site, typically about 10 to 15 cm above it (Option 3), not 22.5 to 25 cm away. The vein should be selected and palpated before cleansing the site, not after (Option 4), since palpating after cleansing recontaminates the prepared site."
       },
       "leftContent": {
         "tabs": [],
@@ -40,9 +40,9 @@
   ],
   "disorder": "Others",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is a simple, widely endorsed technique with no downside” → “is a simple, commonly used technique”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is a simple, widely endorsed technique with no downside” → “is a simple, commonly used technique”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

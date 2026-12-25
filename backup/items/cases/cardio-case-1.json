@@ -315,7 +315,7 @@
             "correct": true
           },
           {
-            "text": "Contact the physician if you gain more than 0.5 lbs overnight",
+            "text": "Contact the physician if you gain more than 0.2 kg (0.5 lb) overnight",
             "correct": true
           },
           {
@@ -328,7 +328,7 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes from 1200.",
-        "explanation": "Gaining 0.5 lb overnight is normal fluctuation;&nbsp; clients are taught to report 2-3 lbs in 24 hours or 5 lbs in a week. The client should stop smoking entirely, not limiting to 1 cigarette per day. Clients with heart failure require fluid restriction, not increased fluids."
+        "explanation": "Gaining 0.2 kg (0.5 lb) overnight is normal fluctuation;&nbsp; clients are taught to report 1–1.5 kg (2–3 lb) in 24 hours or 2.3 kg (5 lb) in a week. The client should stop smoking entirely, not limiting to 1 cigarette per day. Clients with heart failure require fluid restriction, not increased fluids."
       },
       "leftContent": {
         "tabs": [
@@ -353,11 +353,11 @@
     }
   ],
   "disorder": "Unit 2 (Cardiovascular Disorders)",
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "description": "A 72-year-old male client in the emergency department in respiratory distress from acute heart failure that progresses from the left to the right side, through diagnostics, medications, and discharge teaching.",
   "availability": "all",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nTitle \"NURS 1021 Unit 2 Case Study 1\" and description made up. Please check both.\nScreen 3: the first drop-down had three empty choices; now high-Fowler’s (correct, per the rationale), supine and Trendelenburg.\nScreen 6 rationale no longer numbers its points 1–3 (they looked like option numbers).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “0.02 ng/L” → “12 ng/L”.\n“Foley catheter” → “indwelling urinary catheter”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nVital signs added to the 0730 note (please check the values). Screen 5: metoprolol replaced with furosemide, because starting a beta blocker in acute decompensated heart failure should also be questioned; ramipril replaced with the client’s own lisinopril.",
-    "flaggedAt": "2026-12-25"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nTitle \"NURS 1021 Unit 2 Case Study 1\" and description made up. Please check both.\nScreen 3: the first drop-down had three empty choices; now high-Fowler’s (correct, per the rationale), supine and Trendelenburg.\nScreen 6 rationale no longer numbers its points 1–3 (they looked like option numbers).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “0.02 ng/L” → “12 ng/L”.\n“Foley catheter” → “indwelling urinary catheter”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nVital signs added to the 0730 note (please check the values). Screen 5: metoprolol replaced with furosemide, because starting a beta blocker in acute decompensated heart failure should also be questioned; ramipril replaced with the client’s own lisinopril.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

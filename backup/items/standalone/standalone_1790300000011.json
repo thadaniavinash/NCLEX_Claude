@@ -20,7 +20,7 @@
             "correct": false
           },
           {
-            "text": "with bacterial pneumonia who has bronchial breath sounds auscultated between the scapulae and a temperature of 103.3° F (39.6° C)",
+            "text": "with bacterial pneumonia who has bronchial breath sounds auscultated between the scapulae and a temperature of 39.6° C",
             "correct": true
           },
           {
@@ -40,5 +40,9 @@
   ],
   "disorder": "Others",
   "isStandalone": true,
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "authorReview": {
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
+  }
 }

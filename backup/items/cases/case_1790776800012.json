@@ -18,7 +18,7 @@
           {
             "id": "ht_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with {epigastric pain|correct}, {nausea and vomiting|correct}. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. {VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with {epigastric pain|correct}, {nausea and vomiting|correct}. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. {VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "maxCorrectSelections": 2
@@ -28,7 +28,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -91,7 +91,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -133,7 +133,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -183,7 +183,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           },
           {
             "id": "pn_umd12",
@@ -242,7 +242,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p>"
           },
           {
             "id": "pn_umd12",
@@ -295,7 +295,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C (98.8° F), P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">Client reports pain 1/10. No nausea or vomiting. Potassium replacement started per protocol. Taught client about diet, positioning after eating, and weight management.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">Client reports pain 1/10. No nausea or vomiting. Potassium replacement started per protocol. Taught client about diet, positioning after eating, and weight management.</span></p>"
           },
           {
             "id": "pn_umd12",
@@ -320,9 +320,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Gastroesophageal reflux disease: a 47-year-old client in the emergency department with epigastric pain and vomiting; focused assessment, treatment, and lifestyle teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.",
-    "flaggedAt": "2026-12-25"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

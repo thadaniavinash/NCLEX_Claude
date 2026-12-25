@@ -109,7 +109,7 @@
           {
             "id": "nn_1784060000007",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0800:</span><span class=\"nurse-note-text\">Client admitted with increased irritability and a leaking gastrostomy feeding tube, which was placed 2 weeks ago for failure to thrive. The feeding tube insertion site, which is on the left side of the abdomen, is covered with a dressing that is saturated with old formula. On removal of the dressing, the skin surrounding the feeding tube site is erythematous and flaking, and the feeding tube is loose. At the insertion site, a small amount of thick, yellow drainage is noted. Peripheral pulses are weak. Extremities are cool to the touch. Capillary refill is 3 seconds. Client is intermittently pulling at the tube and scratching at the site. Parent reports giving the client acetaminophen last night before bedtime, but the client was still intermittently waking and irritable throughout the night. Parent attempted to feed the client through the feeding tube 8 hours ago. Vital signs: temporal T 100.6° F (38.1° C), P 171 beats/min, RR 42 breaths/min, BP 74/62 mm Hg, pulse oximetry reading 97% on room air. Parent has a history of a penicillin allergy.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0800:</span><span class=\"nurse-note-text\">Client admitted with increased irritability and a leaking gastrostomy feeding tube, which was placed 2 weeks ago for failure to thrive. The feeding tube insertion site, which is on the left side of the abdomen, is covered with a dressing that is saturated with old formula. On removal of the dressing, the skin surrounding the feeding tube site is erythematous and flaking, and the feeding tube is loose. At the insertion site, a small amount of thick, yellow drainage is noted. Peripheral pulses are weak. Extremities are cool to the touch. Capillary refill is 3 seconds. Client is intermittently pulling at the tube and scratching at the site. Parent reports giving the client acetaminophen last night before bedtime, but the client was still intermittently waking and irritable throughout the night. Parent attempted to feed the client through the feeding tube 8 hours ago. Vital signs: temporal T 38.1° C, P 171 beats/min, RR 42 breaths/min, BP 74/62 mm Hg, pulse oximetry reading 97% on room air. Parent has a history of a penicillin allergy.</span></p>"
           }
         ],
         "intro": "The nurse in the pediatric unit is caring for a 6-month-old client."
@@ -118,9 +118,9 @@
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “. This item is flagged for clinician review: reasonable practice could also prioritize changing the saturated dressing among …” → removed.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nKey: “change the site dressing” is now correct instead of “request a wound consultation”; the rationale was rewritten. Credit line: “Adapted from”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “. This item is flagged for clinician review: reasonable practice could also prioritize changing the saturated dressing among …” → removed.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nKey: “change the site dressing” is now correct instead of “request a wound consultation”; the rationale was rewritten. Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

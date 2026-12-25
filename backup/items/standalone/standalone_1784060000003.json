@@ -20,7 +20,7 @@
             "correct": false
           },
           {
-            "text": "“I should elevate the head of the bed on 6 in (15 cm) blocks.”",
+            "text": "“I should elevate the head of the bed on 15 cm blocks.”",
             "correct": true
           },
           {
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "authorReview": {
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
+  }
 }

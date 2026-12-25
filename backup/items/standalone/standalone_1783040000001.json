@@ -18,7 +18,7 @@
             "correct": true
           },
           {
-            "text": "Profound dilutional hyponatremia with decreased serum osmolality (< 275 mOsm/kg)",
+            "text": "Profound dilutional hyponatremia with decreased serum osmolality (< 275 mmol/kg)",
             "correct": true
           },
           {
@@ -39,7 +39,7 @@
           }
         ],
         "preamble": "The medical oncology nurse is reviewing diagnostic and laboratory findings for a client admitted with new-onset confusion and small cell lung cancer.",
-        "explanation": "Paraneoplastic SIADH occurs when small cell lung neuroendocrine carcinoma cells ectopically synthesize and secrete arginine vasopressin (ADH), independent of normal hypothalamic-pituitary osmotic feedback. Excessive ADH causes continuous water reabsorption in renal collecting ducts, causing intravascular volume expansion, dilutional hyponatremia (< 136 mmol/L), low serum osmolality (< 275 mOsm/kg), and concentrated urine (high urine osmolality > 300 mOsm/kg and high urine sodium > 20–40 mmol/L). Acute hypoosmolar swelling leads to cerebral edema, manifesting as confusion, lethargy, headache, and potential seizures. Dilute polyuria is seen in diabetes insipidus, not SIADH."
+        "explanation": "Paraneoplastic SIADH occurs when small cell lung neuroendocrine carcinoma cells ectopically synthesize and secrete arginine vasopressin (ADH), independent of normal hypothalamic-pituitary osmotic feedback. Excessive ADH causes continuous water reabsorption in renal collecting ducts, causing intravascular volume expansion, dilutional hyponatremia (< 136 mmol/L), low serum osmolality (< 275 mmol/kg), and concentrated urine (high urine osmolality > 300 mOsm/kg and high urine sodium > 20–40 mmol/L). Acute hypoosmolar swelling leads to cerebral edema, manifesting as confusion, lethargy, headache, and potential seizures. Dilute polyuria is seen in diabetes insipidus, not SIADH."
       },
       "leftContent": {
         "intro": "A 61-year-old client with newly diagnosed extensive-stage small cell lung carcinoma is admitted following progressive lethargy, confusion, nausea, and gait instability.",
@@ -47,15 +47,15 @@
           {
             "id": "tab_u4_1_labs",
             "title": "Admission Laboratory Results",
-            "content": "<table class='nclex-editor-table'><thead><tr><th>Test</th><th>Result</th><th>Reference Range</th></tr></thead><tbody><tr><td>Serum Sodium</td><td><strong>118 mmol/L</strong></td><td>136–146 mmol/L</td></tr><tr><td>Serum Osmolality</td><td><strong>245 mOsm/kg</strong></td><td>275–295 mmol/kg</td></tr><tr><td>Urine Osmolality</td><td><strong>580 mOsm/kg</strong></td><td>300–900 mOsm/kg</td></tr><tr><td>Urine Sodium</td><td><strong>62 mmol/L</strong></td><td>20–40 mmol/L</td></tr><tr><td>Serum Potassium</td><td>4.1 mmol/L</td><td>3.5–5.1 mmol/L</td></tr></tbody></table>"
+            "content": "<table class='nclex-editor-table'><thead><tr><th>Test</th><th>Result</th><th>Reference Range</th></tr></thead><tbody><tr><td>Serum Sodium</td><td><strong>118 mmol/L</strong></td><td>136–146 mmol/L</td></tr><tr><td>Serum Osmolality</td><td><strong>245 mmol/kg</strong></td><td>275–295 mmol/kg</td></tr><tr><td>Urine Osmolality</td><td><strong>580 mOsm/kg</strong></td><td>300–900 mOsm/kg</td></tr><tr><td>Urine Sodium</td><td><strong>62 mmol/L</strong></td><td>20–40 mmol/L</td></tr><tr><td>Serum Potassium</td><td>4.1 mmol/L</td><td>3.5–5.1 mmol/L</td></tr></tbody></table>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “62 mEq/L” → “62 mmol/L”.\nChanged: “20–40 mEq/L” → “20–40 mmol/L”.\nChanged: “< 135 mEq/L” → “< 136 mmol/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “62 mEq/L” → “62 mmol/L”.\nChanged: “20–40 mEq/L” → “20–40 mmol/L”.\nChanged: “< 135 mEq/L” → “< 136 mmol/L”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

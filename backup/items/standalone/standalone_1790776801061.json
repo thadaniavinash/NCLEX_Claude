@@ -88,7 +88,7 @@
           {
             "id": "nn_umd06b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 99° F (37.2° C); HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 280 lb (127 kg), BMI 35.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35.</span></p>"
           }
         ],
         "intro": "A 60-year-old male client is admitted to the emergency department with chest pain."
@@ -99,9 +99,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS6 (chest pain, myocardial infarction).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nSpO₂ changed from 93% to 88% on room air, so that oxygen is indicated.",
-    "flaggedAt": "2026-12-25"
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nSpO₂ changed from 93% to 88% on room air, so that oxygen is indicated.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

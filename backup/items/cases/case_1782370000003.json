@@ -311,7 +311,7 @@
           {
             "id": "cp_4",
             "title": "Clinical Pathway",
-            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 10 lbs, Hb 100 g/L).</li></ul>"
+            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 4.5 kg (10 lb), Hb 100 g/L).</li></ul>"
           }
         ],
         "intro": "The nurse collaborates with the neonatal feeding specialist, social worker, and pediatrician to structure the nursing care plan."
@@ -403,7 +403,7 @@
           {
             "id": "cp_4",
             "title": "Clinical Pathway",
-            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 10 lbs, Hb 100 g/L).</li></ul>"
+            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 4.5 kg (10 lb), Hb 100 g/L).</li></ul>"
           }
         ],
         "intro": "The newborn is now about 26 hours old (Day of Life 2). The nurse is administering scheduled therapies and coordinating safety precautions."
@@ -416,7 +416,7 @@
         "type": "dropdown_cloze",
         "options": [],
         "preamble": "Discharge preparation and health promotion teaching on Day of Life 3. The nurse has reviewed the Nurses' Notes from 1400 (DOL 3) and the Interprofessional Discharge Plan.",
-        "explanation": "1. Fetal Alcohol Exposure Education: There is no known safe threshold, dose, or gestational timing for alcohol consumption during pregnancy. Abstinence from alcohol throughout pregnancy and when attempting to conceive is the only proven preventive measure.<br>2. Toxoplasmosis Prevention: Toxoplasma gondii oocysts are shed in feline feces and cysts are found in undercooked meat. Prevention involves having someone else change cat litter, washing hands thoroughly after gardening/soil exposure, and cooking meats to safe internal temperatures (> 66–74° C). No human vaccine exists for toxoplasmosis.<br>3. Cleft Lip Surgical Timing: Cheiloplasty (cleft lip repair) is typically performed at approximately 10 to 12 weeks of age, guided by the traditional 'rule of 10s' (age at least 10 weeks, weight at least 10 pounds [4.5 kg], hemoglobin at least 100 g/L, and WBC < 10,000) to ensure surgical and anesthetic safety. In contrast, cleft palate repair is typically performed later, between 9 and 18 months, before significant speech development.",
+        "explanation": "1. Fetal Alcohol Exposure Education: There is no known safe threshold, dose, or gestational timing for alcohol consumption during pregnancy. Abstinence from alcohol throughout pregnancy and when attempting to conceive is the only proven preventive measure.<br>2. Toxoplasmosis Prevention: Toxoplasma gondii oocysts are shed in feline feces and cysts are found in undercooked meat. Prevention involves having someone else change cat litter, washing hands thoroughly after gardening/soil exposure, and cooking meats to safe internal temperatures (> 66–74° C). No human vaccine exists for toxoplasmosis.<br>3. Cleft Lip Surgical Timing: Cheiloplasty (cleft lip repair) is typically performed at approximately 10 to 12 weeks of age, guided by the traditional 'rule of 10s' (age at least 10 weeks, weight at least 4.5 kg [10 lb], hemoglobin at least 100 g/L, and WBC < 10 × 10⁹/L) to ensure surgical and anesthetic safety. In contrast, cleft palate repair is typically performed later, between 9 and 18 months, before significant speech development.",
         "cloze": {
           "text": "In educating the mother regarding Fetal Alcohol Spectrum Disorders, the nurse emphasizes that safe alcohol consumption during pregnancy is [[drop0]]. Regarding the prevention of congenital toxoplasmosis in future pregnancies, the nurse instructs the mother to [[drop1]]. The nurse explains that surgical reconstruction for the infant's cleft lip is typically planned at around [[drop2]], provided the infant meets physiological growth and stability criteria.",
           "dropdowns": [
@@ -474,7 +474,7 @@
                   "correct": false
                 },
                 {
-                  "text": "10 to 12 weeks of age (adhering to the 'rule of 10s': 10 weeks old, 10 pounds weight, hemoglobin 100 g/L)",
+                  "text": "10 to 12 weeks of age (adhering to the 'rule of 10s': 10 weeks old, 4.5 kg (10 lb) weight, hemoglobin 100 g/L)",
                   "correct": true
                 },
                 {
@@ -511,7 +511,7 @@
           {
             "id": "cp_4",
             "title": "Clinical Pathway",
-            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 10 lbs, Hb 100 g/L).</li></ul>"
+            "content": "<p><b>Interprofessional Care Plan:</b></p><ul><li><b>Neonatal Feeding:</b> Upright positioning, cleft palate bottle, burp q15–30 mL, strict aspiration precautions.</li><li><b>Infection Control / CMV:</b> Standard precautions (CMV shedding in saliva and urine; pregnant healthcare staff must avoid direct urine/saliva contact). IV ganciclovir per protocol.</li><li><b>Hematology:</b> Daily CBC to monitor platelets; avoid IM injections while platelets &lt; 100 &times; 10<sup>9</sup>/L.</li><li><b>Plastic Surgery / Craniofacial:</b> Consult for cleft lip repair timeline (typically rule of 10s: 10 weeks, 4.5 kg (10 lb), Hb 100 g/L).</li></ul>"
           },
           {
             "id": "ds_6",
@@ -525,9 +525,9 @@
   ],
   "disorder": "Unit 3 (Genetic and Developmental Disorders)",
   "description": "Newborn infant presenting with intrauterine growth restriction, microcephaly, smooth philtrum, thin vermilion border, cleft lip, and sensorineural hearing impairment, prompting nursing analysis of teratogenic timing, TORCH infections, FAS, and multifactorial inheritance.",
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “with low nasal bridge” → “with a flat midface”.\nScreen 1: “Unilateral cleft lip extending into the left nasal floor and primary palate” → “Unilateral cleft lip extending to the left nostril sill”.\nAll screens: “with frequent resting and mild nasal regurgitation due to cleft lip defect” → “with frequent resting and milk leaking from the left side of the mouth because of the cleft lip”.\nScreen 4: “characteristic of neonatal alcohol withdrawal and CNS teratogenicity” → “characteristic of the effects of prenatal alcohol exposure on the central nervous system”.\nScreen 5: “is now 36 hours old (Day of Life 2)” → “is now about 26 hours old (Day of Life 2)”.\nScreen 6: “is 72 hours old (DOL 3)” → “is about 56 hours old (DOL 3)”.\nAll screens: “First dose of IV ganciclovir infused” → “IV ganciclovir infused”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “with low nasal bridge” → “with a flat midface”.\nScreen 1: “Unilateral cleft lip extending into the left nasal floor and primary palate” → “Unilateral cleft lip extending to the left nostril sill”.\nAll screens: “with frequent resting and mild nasal regurgitation due to cleft lip defect” → “with frequent resting and milk leaking from the left side of the mouth because of the cleft lip”.\nScreen 4: “characteristic of neonatal alcohol withdrawal and CNS teratogenicity” → “characteristic of the effects of prenatal alcohol exposure on the central nervous system”.\nScreen 5: “is now 36 hours old (Day of Life 2)” → “is now about 26 hours old (Day of Life 2)”.\nScreen 6: “is 72 hours old (DOL 3)” → “is about 56 hours old (DOL 3)”.\nAll screens: “First dose of IV ganciclovir infused” → “IV ganciclovir infused”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }

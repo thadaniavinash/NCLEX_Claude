@@ -363,7 +363,7 @@
         "stem": "The nurse is evaluating the client's recovery on postoperative day 4. Complete the following sentence by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "Following surgical source control of the client's infected gangrene, his WBC count normalized to 8,400 /mm3 and lactate decreased to 1.2 mmol/L, confirming eradication of [[drop0]]. Because necrotic cell death causes plasma membrane rupture and enzymatic leakage, it triggers [[drop1]], creating extensive collateral tissue destruction. In contrast, apoptosis eliminates unwanted or damaged cells through programmed cell condensation and fragmentation into apoptotic bodies, which are cleanly ingested by [[drop2]] without producing an inflammatory reaction.",
+          "text": "Following surgical source control of the client's infected gangrene, his WBC count normalized to 8.4 × 10⁹/L and lactate decreased to 1.2 mmol/L, confirming eradication of [[drop0]]. Because necrotic cell death causes plasma membrane rupture and enzymatic leakage, it triggers [[drop1]], creating extensive collateral tissue destruction. In contrast, apoptosis eliminates unwanted or damaged cells through programmed cell condensation and fragmentation into apoptotic bodies, which are cleanly ingested by [[drop2]] without producing an inflammatory reaction.",
           "dropdowns": [
             {
               "options": [
@@ -446,9 +446,9 @@
   ],
   "disorder": "Unit 2 (Cellular Basis of Disease)",
   "description": "72-year-old male with diabetes and PAD presenting with ischemic dry gangrene progressing to liquefactive wet/gas gangrene with septic shock.",
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-25T19:43:00.400Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “, high fever (38.9° C), and elevated serum lactate (4.2 mmol/L)” → “, and high fever (38.9° C)”.\nScreen 1: “(fever, tachycardia, hypotension, lactic acidosis from tissue hypoperfusion)” → “(fever, tachycardia, hypotension)”.\nScreen 5: “Administer supplemental oxygen to maintain SpO2 ≥ 96% to support tissue oxygenation and inhibit anaerobic Clostridial spore …” → “Give supplemental oxygen as ordered to keep SpO2 within the prescribed target range and support tissue oxygenation”.\nScreen 5: “and creates an oxygen-rich environment toxic to obligate anaerobic Clostridium species” → “when it is titrated to the prescribed SpO2 range”.\nScreen 5: “following surgical revascularization” → “now that perfusion has been restored after septic shock”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “, high fever (38.9° C), and elevated serum lactate (4.2 mmol/L)” → “, and high fever (38.9° C)”.\nScreen 1: “(fever, tachycardia, hypotension, lactic acidosis from tissue hypoperfusion)” → “(fever, tachycardia, hypotension)”.\nScreen 5: “Administer supplemental oxygen to maintain SpO2 ≥ 96% to support tissue oxygenation and inhibit anaerobic Clostridial spore …” → “Give supplemental oxygen as ordered to keep SpO2 within the prescribed target range and support tissue oxygenation”.\nScreen 5: “and creates an oxygen-rich environment toxic to obligate anaerobic Clostridium species” → “when it is titrated to the prescribed SpO2 range”.\nScreen 5: “following surgical revascularization” → “now that perfusion has been restored after septic shock”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-25T21:00:00.000Z"
   }
 }
