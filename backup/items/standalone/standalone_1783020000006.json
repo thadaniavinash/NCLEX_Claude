@@ -23,20 +23,20 @@
         "explanation": "Following somatic death (cessation of respiration and circulation): (1) Algor mortis begins immediately as metabolic heat production ceases and body temperature equilibrates to the ambient environment. (2) Livor mortis develops within 1 to 3 hours as blood settles into dependent microvasculature by gravity. (3) Rigor mortis develops as cellular glycogen and ATP stores are exhausted (typically starting within 2–4 hours, peaking at 12–18 hours); without ATP, actin and myosin cannot detach, causing persistent muscular rigidity. (4) Putrefaction and autolysis occur later (after 24–48 hours) as endogenous lysosomal enzymes and saprophytic intestinal microbes break down body tissues, accompanied by flaccidity."
       },
       "leftContent": {
-        "intro": "A hospice client with end-stage congestive heart failure passes away peacefully in the palliative care unit surrounded by family.",
+        "intro": "A hospice client with end-stage heart failure has died peacefully in the palliative care unit, surrounded by family.",
         "tabs": [
           {
             "id": "tab_u2_6_chart",
             "title": "Clinical Record",
-            "content": "<p><strong>Pronouncement:</strong> Somatic death pronounced at 0415 following absence of apical pulse, respirations, pupillary light reflex, and corneal reflexes.<br><strong>Post-Mortem Protocol:</strong> Family bereavement support facilitated; post-mortem care scheduled in accordance with cultural preferences.</p>"
+            "content": "<p><b>Pronouncement of death:</b> Death was pronounced at 0415. The apical pulse, respirations, pupillary light reflex, and corneal reflexes were absent.</p><p><b>Care after death:</b> Bereavement support was provided to the family. Post-mortem care is scheduled according to the family's cultural preferences.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-26T00:13:52.754Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “04:15” → “0415”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “04:15” → “0415”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Clinical Record are in full sentences; the facts are the same. The record said “cultural preferences”; it now says “the family's cultural preferences”.",
+    "flaggedAt": "2026-12-26T00:15:00.000Z"
   }
 }

@@ -75,10 +75,15 @@
           {
             "id": "tab_u2_4_assess",
             "title": "Physical Therapy Assessment",
-            "content": "<p><strong>Right Lower Extremity:</strong> Severe visible reduction in gastrocnemius and quadriceps bulk compared to left side; right mid-calf circumference 31 cm vs left mid-calf 37 cm; 3/5 motor strength; passive ankle dorsiflexion restricted to neutral (0 degrees). Skin intact without swelling or erythema.</p>"
+            "content": "<p><b>Muscle size:</b> The right gastrocnemius and quadriceps muscles are visibly much smaller than on the left. The mid-calf circumference is 31 cm on the right and 37 cm on the left.</p><p><b>Strength and movement:</b> Muscle strength in the right leg is 3/5. Passive dorsiflexion of the right ankle is limited to neutral (0 degrees).</p><p><b>Skin:</b> The skin of the right leg is intact, with no swelling or erythema.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T00:13:52.754Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe Physical Therapy Assessment is in full sentences under three headings; the findings are the same.",
+    "flaggedAt": "2026-12-26T00:15:00.000Z"
+  }
 }

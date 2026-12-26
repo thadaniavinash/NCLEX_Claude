@@ -38,19 +38,24 @@
             "correct": false
           }
         ],
-        "preamble": "The urology nurse is evaluating a 68-year-old male presenting with progressive lower urinary tract symptoms.",
+        "preamble": "The urology nurse is assessing a 68-year-old male client with progressive lower urinary tract symptoms.",
         "explanation": "BPH is characterized by pathologic hyperplasia—an increase in the total number of cells in the transition (periurethral) zone of the prostate gland, driven predominantly by dihydrotestosterone (DHT) stimulation. As the transitional tissue expands, it compresses the prostatic urethra, leading to mechanical bladder outlet obstruction, urinary hesitancy, diminished stream caliber, nocturia, post-void dribbling, and incomplete bladder emptying with elevated post-void residual volume. BPH is a benign proliferative disorder and does not represent an obligatory malignant lesion."
       },
       "leftContent": {
-        "intro": "A 68-year-old male presents to the outpatient urology clinic reporting progressive difficulty voiding, waking 4 to 5 times per night to urinate, and feeling that his bladder never completely empties.",
+        "intro": "A 68-year-old male client visits the outpatient urology clinic and reports increasing difficulty voiding, waking 4 to 5 times a night to urinate, and a feeling that the bladder never empties completely.",
         "tabs": [
           {
             "id": "tab_u2_2_uro",
             "title": "Urological Assessment",
-            "content": "<p><strong>Digital Rectal Examination:</strong> Symmetrically enlarged, smooth, firm prostate without palpable nodules or induration.<br><strong>Bladder Ultrasound (Post-Void):</strong> Residual urine volume 240 mL (normal < 50 mL).<br><strong>Urinalysis:</strong> Trace leukocytes, negative nitrites, specific gravity 1.018.</p>"
+            "content": "<p><b>Digital rectal examination:</b> The prostate is symmetrically enlarged, smooth, and firm, with no palpable nodules or induration.</p><p><b>Bladder ultrasound after voiding:</b> The residual urine volume is 240 mL (normal: less than 50 mL).</p><p><b>Urinalysis:</b> Leukocytes: trace. Nitrites: negative. Specific gravity: 1.018.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T00:13:52.754Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the assessment are in full sentences, without he/she; the findings are the same.",
+    "flaggedAt": "2026-12-26T00:15:00.000Z"
+  }
 }

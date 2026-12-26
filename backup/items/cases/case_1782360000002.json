@@ -44,7 +44,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -52,7 +62,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Admission (0900)</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Reference Range</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Temperature</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">37.1° C (oral)</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.5 – 37.5° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Heart Rate</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 beats/min, regular</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">60 – 100 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Respiratory Rate</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">12 – 20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blood Pressure</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">108/68 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">90/60 – 120/80 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Oxygen Saturation</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on ambient room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">95 – 100%</td></tr></tbody></table>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     },
     {
@@ -108,7 +118,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -121,7 +141,7 @@
             "content": "<div style=\"padding:6px; font-size:13px; line-height:1.5;\"><p><b>Serum Chemistry & Hepatic Enzymes:</b><br>• AST (Aspartate Aminotransferase): 284 U/L (Reference: 10–40 U/L)<br>• ALT (Alanine Aminotransferase): 142 U/L (Reference: 7–56 U/L) [AST:ALT ratio = 2.0]<br>• Total Bilirubin: 65 µmol/L (Reference: 3–17 µmol/L)<br>• Direct Bilirubin: 41 µmol/L (Reference: 0–5 µmol/L)<br>• Serum Albumin: 27 g/L (Reference: 35–50 g/L)<br>• Serum Lactic Acid: 2.4 mmol/L (Reference: 0.5–2.0 mmol/L)<br>• Serum Sodium: 132 mmol/L (Reference: 136–146 mmol/L)<br>• Blood Alcohol Concentration: 18.5 mmol/L</p><p style=\"margin-top:10px;\"><b>Liver Core Biopsy & Electron Microscopy:</b><br>Biopsy demonstrates diffuse macrovesicular and microvesicular hepatic steatosis with lipid droplets compressing hepatocyte nuclei. Pronounced hydropic swelling (ballooning degeneration) is evident throughout centrilobular zones. Electron microscopy reveals dilated cisternae of the endoplasmic reticulum with detached ribosomes, swollen mitochondria, and plasma membrane surface blebs. Nuclear chromatin is preserved without fragmentation, and the basal lamina is intact. Upregulated ubiquitin-proteasome intermediates and chaperone stress proteins are detected.</p></div>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     },
     {
@@ -203,7 +223,7 @@
           ]
         },
         "options": [],
-        "preamble": "The nurse correlates the client's cellular mechanisms with her reversible clinical state.",
+        "preamble": "The nurse correlates the client's cellular mechanisms with the reversible clinical state.",
         "explanation": "Cellular volume regulation depends on three components: the plasma membrane, the Na+/K+-ATPase exchange pump, and an adequate supply of ATP. Alcohol metabolism produces toxic acetaldehyde and increases the NADH/NAD+ ratio, inhibiting mitochondrial ATP synthesis. Without ATP, the Na+/K+ pump fails; sodium ions accumulate inside the cell, creating an osmotic gradient that pulls water into the cytoplasm (hydropic swelling). At the same time, impaired fatty acid oxidation leads to triglyceride accumulation (steatosis). Because plasma membrane and nuclear structures remain intact, this represents reversible cellular injury. If the toxic insult ceases and cellular ATP production recovers, the pump resumes function, excess water is extruded, lipid droplets are metabolized, and hepatocyte architecture returns to normal."
       },
       "leftContent": {
@@ -211,7 +231,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -224,7 +254,7 @@
             "content": "<div style=\"padding:6px; font-size:13px; line-height:1.5;\"><p><b>Serum Chemistry & Hepatic Enzymes:</b><br>• AST (Aspartate Aminotransferase): 284 U/L (Reference: 10–40 U/L)<br>• ALT (Alanine Aminotransferase): 142 U/L (Reference: 7–56 U/L) [AST:ALT ratio = 2.0]<br>• Total Bilirubin: 65 µmol/L (Reference: 3–17 µmol/L)<br>• Direct Bilirubin: 41 µmol/L (Reference: 0–5 µmol/L)<br>• Serum Albumin: 27 g/L (Reference: 35–50 g/L)<br>• Serum Lactic Acid: 2.4 mmol/L (Reference: 0.5–2.0 mmol/L)<br>• Serum Sodium: 132 mmol/L (Reference: 136–146 mmol/L)<br>• Blood Alcohol Concentration: 18.5 mmol/L</p><p style=\"margin-top:10px;\"><b>Liver Core Biopsy & Electron Microscopy:</b><br>Biopsy demonstrates diffuse macrovesicular and microvesicular hepatic steatosis with lipid droplets compressing hepatocyte nuclei. Pronounced hydropic swelling (ballooning degeneration) is evident throughout centrilobular zones. Electron microscopy reveals dilated cisternae of the endoplasmic reticulum with detached ribosomes, swollen mitochondria, and plasma membrane surface blebs. Nuclear chromatin is preserved without fragmentation, and the basal lamina is intact. Upregulated ubiquitin-proteasome intermediates and chaperone stress proteins are detected.</p></div>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     },
     {
@@ -266,7 +296,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -279,7 +319,7 @@
             "content": "<div style=\"padding:6px; font-size:13px; line-height:1.5;\"><p><b>Serum Chemistry & Hepatic Enzymes:</b><br>• AST (Aspartate Aminotransferase): 284 U/L (Reference: 10–40 U/L)<br>• ALT (Alanine Aminotransferase): 142 U/L (Reference: 7–56 U/L) [AST:ALT ratio = 2.0]<br>• Total Bilirubin: 65 µmol/L (Reference: 3–17 µmol/L)<br>• Direct Bilirubin: 41 µmol/L (Reference: 0–5 µmol/L)<br>• Serum Albumin: 27 g/L (Reference: 35–50 g/L)<br>• Serum Lactic Acid: 2.4 mmol/L (Reference: 0.5–2.0 mmol/L)<br>• Serum Sodium: 132 mmol/L (Reference: 136–146 mmol/L)<br>• Blood Alcohol Concentration: 18.5 mmol/L</p><p style=\"margin-top:10px;\"><b>Liver Core Biopsy & Electron Microscopy:</b><br>Biopsy demonstrates diffuse macrovesicular and microvesicular hepatic steatosis with lipid droplets compressing hepatocyte nuclei. Pronounced hydropic swelling (ballooning degeneration) is evident throughout centrilobular zones. Electron microscopy reveals dilated cisternae of the endoplasmic reticulum with detached ribosomes, swollen mitochondria, and plasma membrane surface blebs. Nuclear chromatin is preserved without fragmentation, and the basal lamina is intact. Upregulated ubiquitin-proteasome intermediates and chaperone stress proteins are detected.</p></div>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     },
     {
@@ -318,7 +358,7 @@
               ]
             },
             {
-              "text": "Place client in reverse Trendelenburg position continuously throughout the shift",
+              "text": "Place the client in reverse Trendelenburg position continuously throughout the shift",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -341,7 +381,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -354,16 +404,16 @@
             "content": "<div style=\"padding:6px; font-size:13px; line-height:1.5;\"><p><b>Serum Chemistry & Hepatic Enzymes:</b><br>• AST (Aspartate Aminotransferase): 284 U/L (Reference: 10–40 U/L)<br>• ALT (Alanine Aminotransferase): 142 U/L (Reference: 7–56 U/L) [AST:ALT ratio = 2.0]<br>• Total Bilirubin: 65 µmol/L (Reference: 3–17 µmol/L)<br>• Direct Bilirubin: 41 µmol/L (Reference: 0–5 µmol/L)<br>• Serum Albumin: 27 g/L (Reference: 35–50 g/L)<br>• Serum Lactic Acid: 2.4 mmol/L (Reference: 0.5–2.0 mmol/L)<br>• Serum Sodium: 132 mmol/L (Reference: 136–146 mmol/L)<br>• Blood Alcohol Concentration: 18.5 mmol/L</p><p style=\"margin-top:10px;\"><b>Liver Core Biopsy & Electron Microscopy:</b><br>Biopsy demonstrates diffuse macrovesicular and microvesicular hepatic steatosis with lipid droplets compressing hepatocyte nuclei. Pronounced hydropic swelling (ballooning degeneration) is evident throughout centrilobular zones. Electron microscopy reveals dilated cisternae of the endoplasmic reticulum with detached ribosomes, swollen mitochondria, and plasma membrane surface blebs. Nuclear chromatin is preserved without fragmentation, and the basal lamina is intact. Upregulated ubiquitin-proteasome intermediates and chaperone stress proteins are detected.</p></div>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     },
     {
       "step": 6,
       "question": {
-        "stem": "The nurse evaluates the client's response to therapy at her 4-week follow-up visit. Complete the following sentence by choosing from the lists of options.",
+        "stem": "The nurse evaluates the client's response to therapy at the 4-week follow-up visit. Complete the following sentence by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "At the client's 4-week outpatient follow-up, repeat hepatic testing demonstrates that her AST has decreased from 284 U/L to 46 U/L and total bilirubin has normalized to 15 µmol/L. These improvements reflect the resolution of [[drop0]]. Because hydropic swelling and fatty liver represent [[drop1]] cellular injury, the restoration of cellular ATP production allowed the [[drop2]] to re-establish ionic gradients, successfully clearing excess intracellular water and accumulated lipid droplets without progression to irreversible necrotic cell death.",
+          "text": "At the client's 4-week outpatient follow-up, repeat hepatic testing demonstrates that the AST has decreased from 284 U/L to 46 U/L and total bilirubin has normalized to 15 µmol/L. These improvements reflect the resolution of [[drop0]]. Because hydropic swelling and fatty liver represent [[drop1]] cellular injury, the restoration of cellular ATP production allowed the [[drop2]] to re-establish ionic gradients, successfully clearing excess intracellular water and accumulated lipid droplets without progression to irreversible necrotic cell death.",
           "dropdowns": [
             {
               "options": [
@@ -419,7 +469,7 @@
           ]
         },
         "options": [],
-        "preamble": "The client returns to the clinic 4 weeks after hospital discharge. She reports complete alcohol abstinence, active participation in a recovery support program, and excellent appetite with balanced nutrition. The nurse has reviewed the Nurses' Notes from the 4-Week Outpatient Follow-up.",
+        "preamble": "The client returns to the clinic 4 weeks after hospital discharge. The client reports drinking no alcohol, taking part in a recovery support program, and having a very good appetite with a balanced diet. The nurse has reviewed the Nurses' Notes from the 4-Week Outpatient Follow-up.",
         "explanation": "This case exemplifies the hallmark clinical course of reversible cellular injury. Once the chemical toxin (alcohol) is eliminated and nutritional cofactors are restored, mitochondrial aerobic respiration recovers, generating the ATP necessary to power the Na+/K+-ATPase pump. Intracellular sodium is actively pumped out against its concentration gradient, followed by water, resolving hydropic swelling. Concurrently, normal lipid synthesis and apolipoprotein transport mechanisms resume, mobilizing intrahepatic fat droplets. The dramatic drop in transaminases reflects restored plasma membrane integrity, confirming full recovery from reversible injury without progression to permanent necrosis or cirrhosis."
       },
       "leftContent": {
@@ -427,7 +477,17 @@
           {
             "id": "nn_1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client, a 46-year-old female, is admitted accompanied by her sister. Her sister reports that the client has consumed 1 to 2 bottles of wine daily for the past 12 years, with intake escalating over the past 6 months following acute personal stress. For the past 4 weeks, her nutritional intake has been severely compromised, subsisting almost entirely on alcohol and processed crackers. Over the past 10 days, she developed progressive right upper quadrant heaviness, scleral icterus, dark amber urine, and generalized weakness. Medical history: no known history of viral hepatitis, biliary disease, or diabetes. Medications: none; denies taking acetaminophen, prescription medications, or intravenous drugs. Physical examination: alert but slow to respond; sclerae and sublingual mucosa visibly jaundiced; firm, smooth, tender hepatomegaly palpable 4 cm below the right costal margin. No asterixis or peripheral edema noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">4-Week Outpatient Follow-up:</span><span class=\"nurse-note-text\">The client arrives accompanied by her sister. She has maintained total abstinence from alcohol for 30 consecutive days. Reports energy has returned, jaundice has completely cleared, and abdominal fullness has resolved. Repeat liver palpation reveals liver edge non-tender and barely palpable at the costal margin. AST is 46 U/L, ALT 38 U/L, total bilirubin 15 µmol/L, and serum albumin has increased to 38 g/L. Repeat liver ultrasound shows marked reduction in hepatic echogenicity and normal liver span.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit, accompanied by a sister. The client is alert but slow to respond, and the sister helped to provide the history. The health history and physical assessment were completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">4-Week Outpatient Follow-up:</span><span class=\"nurse-note-text\">The client returned to the clinic, accompanied by the sister. The client reports drinking no alcohol for 30 days and states that energy has returned. The jaundice has cleared completely, and the client reports that the abdominal fullness has resolved. The liver edge is non-tender and barely palpable at the costal margin. AST is 46 U/L, ALT is 38 U/L, total bilirubin is 15 µmol/L, and serum albumin has increased to 38 g/L. A repeat liver ultrasound shows a marked reduction in hepatic echogenicity and a normal liver span.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> Over the past 10 days, the client has had increasing heaviness in the right upper quadrant, yellowing of the eyes, dark amber urine, and generalized weakness.</p><p><b>Alcohol use:</b> The sister reports that the client has drunk 1 to 2 bottles of wine daily for the past 12 years. The amount has increased over the past 6 months, after a period of acute personal stress.</p><p><b>Nutrition:</b> For the past 4 weeks, the client has eaten very little and has lived almost entirely on alcohol and crackers.</p><p><b>Medical history:</b> The client has no known history of viral hepatitis, biliary disease, or diabetes.</p><p><b>Medications:</b> The client takes no medications and reports no use of acetaminophen, prescription medications, or intravenous drugs.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert but slow to respond. There is no asterixis.</p><p><b>Skin and mucous membranes:</b> The sclerae and the mucosa under the tongue are visibly jaundiced.</p><p><b>Abdomen:</b> The liver is enlarged, firm, smooth, and tender, and is palpable 4 cm below the right costal margin.</p><p><b>Extremities:</b> There is no peripheral edema.</p>"
           },
           {
             "id": "vs_1",
@@ -440,15 +500,15 @@
             "content": "<div style=\"padding:6px; font-size:13px; line-height:1.5;\"><p><b>Serum Chemistry & Hepatic Enzymes:</b><br>• AST (Aspartate Aminotransferase): 284 U/L (Reference: 10–40 U/L)<br>• ALT (Alanine Aminotransferase): 142 U/L (Reference: 7–56 U/L) [AST:ALT ratio = 2.0]<br>• Total Bilirubin: 65 µmol/L (Reference: 3–17 µmol/L)<br>• Direct Bilirubin: 41 µmol/L (Reference: 0–5 µmol/L)<br>• Serum Albumin: 27 g/L (Reference: 35–50 g/L)<br>• Serum Lactic Acid: 2.4 mmol/L (Reference: 0.5–2.0 mmol/L)<br>• Serum Sodium: 132 mmol/L (Reference: 136–146 mmol/L)<br>• Blood Alcohol Concentration: 18.5 mmol/L</p><p style=\"margin-top:10px;\"><b>Liver Core Biopsy & Electron Microscopy:</b><br>Biopsy demonstrates diffuse macrovesicular and microvesicular hepatic steatosis with lipid droplets compressing hepatocyte nuclei. Pronounced hydropic swelling (ballooning degeneration) is evident throughout centrilobular zones. Electron microscopy reveals dilated cisternae of the endoplasmic reticulum with detached ribosomes, swollen mitochondria, and plasma membrane surface blebs. Nuclear chromatin is preserved without fragmentation, and the basal lamina is intact. Upregulated ubiquitin-proteasome intermediates and chaperone stress proteins are detected.</p></div>"
           }
         ],
-        "intro": "The medical-surgical nurse is admitting the client, a 46-year-old female brought to the hospital by her sister due to worsening abdominal distension, profound fatigue, right upper quadrant tenderness, and jaundice."
+        "intro": "The medical-surgical nurse is admitting a 46-year-old female client, who was brought to the hospital by a sister because of worsening abdominal distension, severe fatigue, right upper quadrant tenderness, and jaundice."
       }
     }
   ],
   "disorder": "Unit 2 (Cellular Basis of Disease)",
-  "description": "46-year-old female with chronic alcohol abuse and malnutrition presenting with severe hepatic steatosis, hydropic swelling, and proteasome stress.",
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "description": "46-year-old female with long-term heavy alcohol use and malnutrition presenting with severe hepatic steatosis, hydropic swelling, and proteasome stress.",
+  "updatedAt": "2026-12-26T00:13:52.754Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The nurse reviews Elena's clinical presentation, laboratory results, and liver biopsy findings. Which of the following …” → “The nurse reviews Elena's clinical presentation and considers what a liver biopsy may show. Which of the following findings …”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The nurse reviews Elena's clinical presentation, laboratory results, and liver biopsy findings. Which of the following …” → “The nurse reviews Elena's clinical presentation and considers what a liver biopsy may show. Which of the following findings …”.\nConventional units removed or converted: SI units only.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long 0900 note is now a short note plus Health History and Physical Assessment tabs (on every screen). The 4-week note is in full sentences, and nothing uses he/she. The description says “long-term heavy alcohol use” instead of “chronic alcohol abuse”. The laboratory and biopsy reports are unchanged.",
+    "flaggedAt": "2026-12-26T00:15:00.000Z"
   }
 }

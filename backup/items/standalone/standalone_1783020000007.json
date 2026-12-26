@@ -12,7 +12,7 @@
       "question": {
         "stem": "The nurse is reviewing the colposcopy clinic note for a client with an abnormal Papanicolaou (Pap) test. Click to highlight the <b>four findings</b> in the progress note that specifically indicate disordered cellular architecture, high-grade dysplasia, or pre-invasive neoplastic transformation.",
         "type": "highlight",
-        "highlightText": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.} {Urine human chorionic gonadotropin pregnancy test is negative.}",
+        "highlightText": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vital signs are T 36.8° C, P 72 beats/min, and BP 118/74 mm Hg.} {The urine human chorionic gonadotropin pregnancy test is negative.}",
         "maxCorrectSelections": 4,
         "options": [],
         "preamble": "The women's health clinic nurse is evaluating biopsy findings to guide client education regarding cervical intraepithelial neoplasia.",
@@ -21,7 +21,7 @@
           {
             "id": "ht_standalone_1783020000007_1",
             "title": "Nurses' Notes",
-            "content": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.} {Urine human chorionic gonadotropin pregnancy test is negative.}"
+            "content": "A 32-year-old client returns for colposcopy evaluation following a liquid-based Pap smear revealing high-grade squamous intraepithelial lesion (HSIL). Application of 5% acetic acid solution to the cervix demonstrates {dense acetowhite epithelium with coarse punctation and mosaic capillary patterns|correct} located at the squamocolumnar transformation zone. Directed punch biopsy of the lesion is obtained. Microscopic histological analysis demonstrates {marked cellular pleomorphism with prominent loss of architectural polarity|correct} throughout two-thirds of the epithelial thickness. The pathologist notes {hyperchromatic, enlarged nuclei with elevated nuclear-to-cytoplasmic ratio|correct} along with {frequent atypical mitotic figures extending above the basal cell layer|correct}. The underlying basement membrane is continuous and intact without microinvasion. {The client denies postcoital vaginal bleeding, pelvic pain, or intermenstrual discharge.} {Vital signs are T 36.8° C, P 72 beats/min, and BP 118/74 mm Hg.} {The urine human chorionic gonadotropin pregnancy test is negative.}"
           }
         ],
         "highlightReasons": [
@@ -46,11 +46,11 @@
             "reason": "The absence of symptoms says nothing about the cells."
           },
           {
-            "phrase": "Vitals: T 36.8° C, P 72 beats/min, BP 118/74 mm Hg.",
+            "phrase": "Vital signs are T 36.8° C, P 72 beats/min, and BP 118/74 mm Hg.",
             "reason": "Within normal limits."
           },
           {
-            "phrase": "Urine human chorionic gonadotropin pregnancy test is negative.",
+            "phrase": "The urine human chorionic gonadotropin pregnancy test is negative.",
             "reason": "Not related to dysplasia."
           }
         ]
@@ -61,15 +61,15 @@
           {
             "id": "tab_u2_7_hx",
             "title": "Clinical Summary",
-            "content": "<p><strong>History:</strong> Nulliparous; HPV genotype 16 positive on previous two annual routine screens; Pap smear reported as HSIL.<br><strong>Procedure:</strong> Diagnostic colposcopy with acetic acid application and targeted transformation zone biopsies.</p>"
+            "content": "<p><b>History:</b> The client has never given birth. The last two annual screening tests were positive for HPV genotype 16. The Pap test was reported as high-grade squamous intraepithelial lesion (HSIL).</p><p><b>Procedure:</b> The client is having a diagnostic colposcopy with acetic acid application and targeted biopsies of the transformation zone.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T00:13:52.754Z",
   "authorReview": {
-    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Clinical Summary and two sentences of the highlight passage are in full sentences; the same four phrases are correct. The reasons shown after Submit follow the new wording.",
+    "flaggedAt": "2026-12-26T00:15:00.000Z"
   }
 }
