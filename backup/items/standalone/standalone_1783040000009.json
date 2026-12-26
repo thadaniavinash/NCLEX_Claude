@@ -38,11 +38,16 @@
         "tabs": [
           {
             "id": "tab_u4_9_chart",
-            "title": "Pathophysiology Summary",
-            "content": "<p><strong>Carcinogenesis Stages:</strong><br>1. Initiation: DNA damage / permanent somatic mutation.<br>2. Promotion: Epigenetic stimulation of clonal cell proliferation (reversible upon cessation).<br>3. Progression: Invasive, metastatic malignant transformation with genomic instability.</p>"
+            "title": "Nursing Consultation Note",
+            "content": "<p><b>Reason for visit:</b> The client is 48 years old and is seen for preventive health teaching.</p><p><b>Lifestyle:</b> The client has a 25 pack-year history of cigarette smoking and is discussing smoking cessation.</p><p><b>Learning needs:</b> The client asks how tobacco smoke leads to cancer and whether stopping now would still lower the risk.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T14:22:54.562Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe chart tab listed the three stages of carcinogenesis with their definitions, which gave the answer away. It is now a short nursing consultation note; the stages are still explained in the rationale.",
+    "flaggedAt": "2026-12-26T14:25:00.000Z"
+  }
 }

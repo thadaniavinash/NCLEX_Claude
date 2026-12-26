@@ -23,15 +23,20 @@
         "explanation": "SVC syndrome occurs when an expanding intrathoracic malignancy (e.g., non-small cell lung cancer, small cell lung cancer, or lymphoma) or mediastinal lymphadenopathy compresses the thin-walled superior vena cava. This impedes venous drainage from the upper body into the right heart, driving elevated retrograde venous pressure. This results in classic facial, periorbital, and bilateral upper extremity edema, cyanosis, plethora, and engorged superficial collateral veins on the anterior chest wall. With worsening obstruction, life-threatening laryngeal edema, dyspnea, stridor, and cerebral edema with neurological compromise ensue."
       },
       "leftContent": {
-        "intro": "A 58-year-old client with right upper lobe lung carcinoma presents with progressive collar tightness, facial swelling upon waking, and shortness of breath that worsens when bending forward.",
+        "intro": "A 58-year-old client with carcinoma of the right upper lobe of the lung reports that shirt collars have become tighter, that the face is swollen on waking, and that shortness of breath is worse when bending forward.",
         "tabs": [
           {
             "id": "tab_u4_5_exam",
             "title": "Physical Examination",
-            "content": "<p><strong>Head & Neck:</strong> Symmetrical non-pitting facial plethora; periorbital edema; prominent distended jugular veins without pulsation.<br><strong>Chest:</strong> Tortuous, engorged subcutaneous collateral veins across the anterior thoracic wall.<br><strong>Pemberton's Sign:</strong> Marked facial flushing, stridor, and dizziness upon bilateral elevation of upper extremities for 60 seconds (positive).</p>"
+            "content": "<p><b>Head and neck:</b> The face is red and swollen on both sides, with edema around the eyes. The jugular veins are distended and do not pulsate.</p><p><b>Chest:</b> Dilated, twisted veins are visible under the skin across the anterior chest wall.</p><p><b>Response to raising the arms:</b> When both arms were raised for 60 seconds, the client developed marked facial flushing, stridor, and dizziness (positive Pemberton's sign).</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T14:22:54.562Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Physical Examination tab are in full sentences; the findings are the same. “Non-pitting facial plethora” (plethora is redness, not swelling) is now “red and swollen”.",
+    "flaggedAt": "2026-12-26T14:25:00.000Z"
+  }
 }

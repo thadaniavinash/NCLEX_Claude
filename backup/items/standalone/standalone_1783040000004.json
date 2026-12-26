@@ -75,15 +75,15 @@
           {
             "id": "tab_u4_4_vitals",
             "title": "Vital Signs & CBC",
-            "content": "<p><strong>Vitals:</strong> T 38.8° C, P 118 beats/min, RR 22 breaths/min, BP 94/56 mm Hg, SpO2 97% on room air.<br><strong>CBC:</strong> WBC 0.8 x 10^9/L ; Neutrophils 15% (Absolute Neutrophil Count [ANC] = 0.12 × 10⁹/L); Hemoglobin 91 g/L; Platelets 45 × 10⁹/L.</p>"
+            "content": "<p><b>Vital signs:</b> T 38.8° C, P 118 beats/min, RR 22 breaths/min, BP 94/56 mm Hg, SpO₂ 97% on room air.</p><p><b>Complete blood count:</b> WBC 0.8 × 10⁹/L; neutrophils 15%; absolute neutrophil count (ANC) 0.12 × 10⁹/L; hemoglobin 91 g/L; platelets 45 × 10⁹/L.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T14:22:54.562Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “(800/mcL)” → removed.\nChanged: “= 120/mcL” → “= 0.12 × 10⁹/L”.\nChanged: “Hemoglobin 9.1 g/dL” → “Hemoglobin 91 g/L”.\nChanged: “Platelets 45,000/mcL” → “Platelets 45 × 10⁹/L”.\nChanged: “ANC < 500 cells/mcL” → “ANC < 0.5 × 10⁹/L”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “(800/mcL)” → removed.\nChanged: “= 120/mcL” → “= 0.12 × 10⁹/L”.\nChanged: “Hemoglobin 9.1 g/dL” → “Hemoglobin 91 g/L”.\nChanged: “Platelets 45,000/mcL” → “Platelets 45 × 10⁹/L”.\nChanged: “ANC < 500 cells/mcL” → “ANC < 0.5 × 10⁹/L”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Vital Signs & CBC tab is tidied (“10^9/L” is now 10⁹/L); the values are the same.",
+    "flaggedAt": "2026-12-26T14:25:00.000Z"
   }
 }

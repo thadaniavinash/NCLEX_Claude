@@ -47,15 +47,15 @@
           {
             "id": "tab_u4_2_nutr",
             "title": "Nutritional & Clinical Assessment",
-            "content": "<p><strong>Anthropometrics:</strong> BMI 18.3 kg/m² (down from 23.4); temporal wasting, sunken clavicles, intercostal hollowing.<br><strong>Inflammatory Markers:</strong> C-reactive protein (CRP) 48 mg/L (normal < 5 mg/L); Erythrocyte sedimentation rate (ESR) 76 mm/hr.<br><strong>CBC:</strong> Hemoglobin 86 g/L (normocytic, normochromic); Albumin 24 g/L.</p>"
+            "content": "<p><b>Nutrition:</b> The body mass index (BMI) is 18.3 kg/m². It was 23.4 kg/m² 4 months ago. There is wasting of the temporal muscles, the clavicles are prominent, and the spaces between the ribs are hollow.</p><p><b>Inflammatory markers:</b> C-reactive protein (CRP) 48 mg/L (normal &lt; 5 mg/L); erythrocyte sedimentation rate (ESR) 76 mm/hr.</p><p><b>Other laboratory results:</b> Hemoglobin 86 g/L (normocytic, normochromic); albumin 24 g/L.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-26T14:22:54.562Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “BMI 16.8” → “BMI 18.3”.\nChanged: “Hemoglobin 8.6 g/dL” → “Hemoglobin 86 g/L”.\nChanged: “Albumin 2.4 g/dL” → “Albumin 24 g/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “BMI 16.8” → “BMI 18.3”.\nChanged: “Hemoglobin 8.6 g/dL” → “Hemoglobin 86 g/L”.\nChanged: “Albumin 2.4 g/dL” → “Albumin 24 g/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe assessment is in full sentences; the values are the same. “Sunken clavicles” is now “the clavicles are prominent”, the finding seen in wasting.",
+    "flaggedAt": "2026-12-26T14:25:00.000Z"
   }
 }
