@@ -60,20 +60,20 @@
         ]
       },
       "leftContent": {
-        "intro": "A 48-year-old client with Fitzpatrick skin type II presents after a spouse noticed a rapidly darkening, irregular mole on the mid-back.",
+        "intro": "A 48-year-old client with fair skin (Fitzpatrick type II) is seen because the client's spouse noticed a mole on the back that is quickly becoming darker.",
         "tabs": [
           {
             "id": "tab_u5_7_derm",
             "title": "Dermoscopy Examination",
-            "content": "<p><strong>Lesion Location:</strong> Left infrascapular back.<br><strong>Clinical History:</strong> History of multiple blistering sunburns during adolescence; positive family history of melanoma in a maternal aunt.<br><strong>Biopsy Plan:</strong> Scheduled for full-thickness complete excisional biopsy with 2 mm margins.</p>"
+            "content": "<p><b>Location:</b> The lesion is on the left side of the back, below the scapula.</p><p><b>History:</b> The client had several blistering sunburns during adolescence. A maternal aunt had melanoma.</p><p><b>Plan:</b> A full-thickness excisional biopsy with 2 mm margins is scheduled.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T16:11:03.388Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermoscopy Examination tab are in full sentences. The highlight passage was already in full sentences and is unchanged.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
   }
 }

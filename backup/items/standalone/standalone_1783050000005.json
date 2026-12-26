@@ -75,15 +75,15 @@
           {
             "id": "tab_u5_5_neuro",
             "title": "Neurovascular Assessment",
-            "content": "<p><strong>Hour 8 Post-Injury:</strong> Right hand is pale and cool; right radial pulse is no longer palpable and only faintly audible by ultrasonic Doppler; capillary refill > 4 seconds; client reports intense tingling, numbness in fingers, and severe throbbing deep muscular forearm pain. Forearm is tense and board-like on palpation.</p>"
+            "content": "<p><b>Hour 8 after the injury:</b> The right hand is pale and cool. The right radial pulse can no longer be palpated and is only faintly audible with a Doppler ultrasound. Capillary refill is longer than 4 seconds. The client reports intense tingling and numbness in the fingers and severe, throbbing, deep pain in the forearm. The forearm is tense and hard on palpation.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-26T16:11:03.388Z",
   "authorReview": {
-    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nAction changed to “at heart level”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nAction changed to “at heart level”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Neurovascular Assessment is in full sentences; the findings are the same.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
   }
 }

@@ -39,10 +39,15 @@
           {
             "id": "tab_u5_4_burn",
             "title": "Anatomical Burn Mapping",
-            "content": "<p><strong>Burn Distribution:</strong><br>- Entire right upper extremity (circumferential arm, forearm, hand): 9%<br>- Anterior chest and anterior abdominal wall: 18%<br>- Anterior right thigh, leg, and dorsum of foot: 9%<br>Total calculated burn surface area = 36% TBSA.</p>"
+            "content": "<p><b>Right arm:</b> The arm, forearm, and hand are burned on all sides.</p><p><b>Trunk:</b> The front of the chest and abdomen is burned. The back is not burned.</p><p><b>Right leg:</b> The front of the thigh and lower leg and the top of the foot are burned. The back of the leg is not burned.</p><p><b>Other areas:</b> The head and neck, left arm, left leg, and perineum are not burned.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T16:11:03.388Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe Anatomical Burn Mapping tab listed the percentages and the total (36% TBSA), which gave the answer away. It now describes the burned areas only; the calculation is still in the rationale.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
+  }
 }

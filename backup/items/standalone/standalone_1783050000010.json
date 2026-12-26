@@ -39,15 +39,15 @@
           {
             "id": "tab_u5_10_metab",
             "title": "Metabolic Panel & Vitals",
-            "content": "<p><strong>Vitals:</strong> Core Temperature 38.3° C, Heart Rate 112 beats/min, Blood Pressure 128/78 mm Hg.<br><strong>Indirect Calorimetry:</strong> Resting energy expenditure 3,400 kcal/day (185% of predicted basal metabolic rate).<br><strong>Urinary Nitrogen:</strong> 24-hour urinary urea nitrogen demonstrates severe negative nitrogen balance (-18 g/day).</p>"
+            "content": "<p><b>Vital signs:</b> The core temperature is 38.3° C, P is 112 beats/min, and BP is 128/78 mm Hg.</p><p><b>Indirect calorimetry:</b> The resting energy expenditure is 3,400 kcal/day (185% of the predicted basal metabolic rate).</p><p><b>Nitrogen balance:</b> The 24-hour urine collection shows a nitrogen balance of −18 g/day.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T16:11:03.388Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “enters the acute rehabilitation phase 5 days post-injury” → “is in the acute phase 5 days post-injury”.\nChanged: “180% of normal baseline” → “185% of normal baseline”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “enters the acute rehabilitation phase 5 days post-injury” → “is in the acute phase 5 days post-injury”.\nChanged: “180% of normal baseline” → “185% of normal baseline”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Metabolic Panel tab is in full sentences; the values are the same.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
   }
 }

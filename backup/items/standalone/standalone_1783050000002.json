@@ -42,16 +42,20 @@
         "explanation": "Impetigo is a highly contagious, superficial bacterial skin infection localized to the epidermis, most commonly caused by Staphylococcus aureus and/or Group A Streptococcus (Streptococcus pyogenes). It begins as small erythematous macules that evolve into thin-walled vesicles and pustules. These rupture easily, leaving an exudative red base that dries to form characteristic thick, golden-yellow 'honey-colored' crusts, commonly around the mouth and nares. Pruritus is common, prompting scratching that facilitates autoinoculation to other body sites. Because it is confined to the epidermis above the basement membrane, it resolves without scarring unless secondarily infected. It does not cause fascial necrosis or gas gangrene."
       },
       "leftContent": {
-        "intro": "A 4-year-old child attending daycare presents with a 4-day history of worsening clustered sores around the mouth and anterior nares.",
+        "intro": "A 4-year-old child who attends daycare has had sores around the mouth and nose for 4 days, and they are getting worse.",
         "tabs": [
           {
             "id": "tab_u5_2_derm",
             "title": "Dermatological Exam",
-            "content": "<p><strong>Perioral & Nasal Area:</strong> Multiple erythematous papules and ruptured vesicles covered with confluent, thick, sticky amber/honey-colored crusts; child actively scratches face.<br><strong>Lymph Nodes:</strong> Mild, non-tender bilateral submandibular lymphadenopathy.<br><strong>Systemic:</strong> Temperature 37.1° C; child is alert, energetic, and playful.</p>"
+            "content": "<p><b>Mouth and nose:</b> There are several red papules and ruptured vesicles covered with thick, sticky, amber (honey-coloured) crusts. The child is scratching the face.</p><p><b>Lymph nodes:</b> The submandibular lymph nodes are slightly enlarged on both sides and are not tender.</p><p><b>General condition:</b> T is 37.1° C. The child is alert, energetic, and playful.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-10-01T22:51:17.988Z"
+  "updatedAt": "2026-12-26T16:11:03.388Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermatological Exam tab are in full sentences; the findings are the same.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
+  }
 }

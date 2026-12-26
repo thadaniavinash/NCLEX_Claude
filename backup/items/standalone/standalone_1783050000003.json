@@ -18,7 +18,7 @@
             "correct": false
           },
           {
-            "text": "Predilection for extensor surfaces such as bilateral elbows, knees, and the presacral scalp",
+            "text": "Predilection for extensor surfaces such as the elbows and knees, and for the scalp and sacral area",
             "correct": true
           },
           {
@@ -42,15 +42,20 @@
         "explanation": "Plaque psoriasis (psoriasis vulgaris) is a chronic, immune-mediated inflammatory dermatosis driven by pathogenic dendritic cell and helper T-cell (Th1/Th17) activation. Excessive secretion of IL-17, IL-23, and TNF-alpha stimulates extreme hyperproliferation of epidermal keratinocytes, shortening transit time through the epidermis from the normal 28 days down to just 3–5 days. This defective maturation leads to parakeratosis (nuclei retained in stratum corneum) and accumulation of thick silvery scales on well-demarcated erythematous plaques, characteristically distributed over extensor surfaces (elbows, knees, scalp, lumbosacral). Thinning of the suprapapillary epidermis over dilated dermal capillaries accounts for pinpoint bleeding when scales are peeled away (Auspitz sign). Full-thickness dermal sloughing is characteristic of toxic epidermal necrolysis, not chronic psoriasis."
       },
       "leftContent": {
-        "intro": "A 35-year-old client presents with an 8-month history of itchy, scaly patches over both elbows, anterior knees, and posterior scalp that worsen during stressful periods.",
+        "intro": "A 35-year-old client reports itchy, scaly patches on both elbows, the knees, and the back of the scalp for the past 8 months. The patches get worse during stressful periods.",
         "tabs": [
           {
             "id": "tab_u5_3_skin",
             "title": "Physical Examination",
-            "content": "<p><strong>Integumentary Findings:</strong> Symmetrically distributed, well-circumscribed salmon-pink plaques with overlying thick, micaceous, silvery-white scales over bilateral extensor elbows and patellar regions.<br><strong>Special Tests:</strong> Auspitz sign positive (pinpoint capillary bleeding upon scraping scale); nail pitting and oil drop discoloration noted on multiple fingernails.</p>"
+            "content": "<p><b>Skin:</b> There are well-defined, salmon-pink plaques covered with thick, silvery-white scales on both elbows and both knees. Small points of bleeding appear when a scale is scraped off.</p><p><b>Nails:</b> Several fingernails are pitted and have yellow-brown (oil drop) discoloration.</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T16:11:03.388Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Physical Examination tab are in full sentences. The option “presacral scalp” (no such place) is now “the scalp and sacral area”. The chart describes the pinpoint bleeding without naming the Auspitz sign. The answers are the same.",
+    "flaggedAt": "2026-12-26T15:30:00.000Z"
+  }
 }
