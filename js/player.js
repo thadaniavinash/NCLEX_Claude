@@ -1096,7 +1096,7 @@ function renderPlayerBowtie(q, stepIdx, box, isSubmitted, userAnswers) {
   const params = q.bowtieParams || [];
 
   let html = `
-    <div class="bowtie-diagram-wrapper" style="display:flex; justify-content:space-between; align-items:center; position:relative; min-height:220px; padding:20px; background:var(--surface); border:0px; border-radius:var(--radius-md); box-shadow:none; user-select:none;">
+    <div class="bowtie-diagram-wrapper" style="display:flex; justify-content:space-between; align-items:stretch; position:relative; min-height:220px; padding:20px; background:var(--surface); border:0px; border-radius:var(--radius-md); box-shadow:none; user-select:none;">
       
       <svg style="position:absolute; top:20px; left:20px; width:calc(100% - 40px); height:calc(100% - 40px); pointer-events:none; stroke:var(--border); stroke-width:0.5;" viewBox="0 0 100 100" preserveAspectRatio="none">
         <line x1="30" y1="22.2" x2="35" y2="50" />
@@ -1106,28 +1106,28 @@ function renderPlayerBowtie(q, stepIdx, box, isSubmitted, userAnswers) {
       </svg>
 
       <!-- Left Targets Column -->
-      <div style="display:flex; flex-direction:column; justify-content:space-between; height:180px; width:30%; z-index:1;">
-        <div id="bowtie-target-left1" class="bowtie-target-zone" data-col="1" style="background:var(--bowtie-action-bg); border:1.5px solid var(--bowtie-action-ink); border-radius:4px; height:80px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
+      <div class="bowtie-target-pair" style="width:30%; z-index:1;">
+        <div id="bowtie-target-left1" class="bowtie-target-zone" data-col="1" style="background:var(--bowtie-action-bg); border:1.5px solid var(--bowtie-action-ink); border-radius:4px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
           <span class="placeholder-text" style="color:var(--bowtie-action-ink); font-size:13px; font-weight:500; opacity:0.6;">${escapeHTML(leftPH)}</span>
         </div>
-        <div id="bowtie-target-left2" class="bowtie-target-zone" data-col="1" style="background:var(--bowtie-action-bg); border:1.5px solid var(--bowtie-action-ink); border-radius:4px; height:80px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
+        <div id="bowtie-target-left2" class="bowtie-target-zone" data-col="1" style="background:var(--bowtie-action-bg); border:1.5px solid var(--bowtie-action-ink); border-radius:4px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
           <span class="placeholder-text" style="color:var(--bowtie-action-ink); font-size:13px; font-weight:500; opacity:0.6;">${escapeHTML(leftPH)}</span>
         </div>
       </div>
 
       <!-- Center Target Column -->
-      <div style="display:flex; flex-direction:column; justify-content:center; height:180px; width:30%; z-index:1;">
-        <div id="bowtie-target-center" class="bowtie-target-zone" data-col="2" style="background:var(--bowtie-condition-bg); border:1.5px solid var(--bowtie-condition-ink); border-radius:4px; height:80px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
+      <div style="display:flex; flex-direction:column; justify-content:center; width:30%; z-index:1;">
+        <div id="bowtie-target-center" class="bowtie-target-zone" data-col="2" style="background:var(--bowtie-condition-bg); border:1.5px solid var(--bowtie-condition-ink); border-radius:4px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
           <span class="placeholder-text" style="color:var(--bowtie-condition-ink); font-size:13px; font-weight:500; opacity:0.6;">${escapeHTML(centerPH)}</span>
         </div>
       </div>
 
       <!-- Right Targets Column -->
-      <div style="display:flex; flex-direction:column; justify-content:space-between; height:180px; width:30%; z-index:1;">
-        <div id="bowtie-target-right1" class="bowtie-target-zone" data-col="3" style="background:var(--bowtie-param-bg); border:1.5px solid var(--bowtie-param-ink); border-radius:4px; height:80px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
+      <div class="bowtie-target-pair" style="width:30%; z-index:1;">
+        <div id="bowtie-target-right1" class="bowtie-target-zone" data-col="3" style="background:var(--bowtie-param-bg); border:1.5px solid var(--bowtie-param-ink); border-radius:4px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
           <span class="placeholder-text" style="color:var(--bowtie-param-ink); font-size:13px; font-weight:500; opacity:0.6;">${escapeHTML(rightPH)}</span>
         </div>
-        <div id="bowtie-target-right2" class="bowtie-target-zone" data-col="3" style="background:var(--bowtie-param-bg); border:1.5px solid var(--bowtie-param-ink); border-radius:4px; height:80px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
+        <div id="bowtie-target-right2" class="bowtie-target-zone" data-col="3" style="background:var(--bowtie-param-bg); border:1.5px solid var(--bowtie-param-ink); border-radius:4px; display:flex; align-items:center; justify-content:center; padding:8px; text-align:center; position:relative; transition:all 0.2s;">
           <span class="placeholder-text" style="color:var(--bowtie-param-ink); font-size:13px; font-weight:500; opacity:0.6;">${escapeHTML(rightPH)}</span>
         </div>
       </div>
@@ -1222,32 +1222,21 @@ function renderPlayerBowtie(q, stepIdx, box, isSubmitted, userAnswers) {
       slot.className = 'bowtie-home-slot';
       slot.dataset.col = colNum;
       slot.dataset.idx = idx;
-      slot.style.height = '48px';
       slot.style.background = itemColor;
-      slot.style.border = '1px solid var(--border)';
-      slot.style.borderRadius = '4px';
-      slot.style.display = 'flex';
-      slot.style.alignItems = 'center';
-      slot.style.justifyContent = 'center';
-      slot.style.overflow = 'hidden';
-      
+      // An invisible copy of the text keeps the slot its size while the tile is in the diagram
+      const spacer = document.createElement('div');
+      spacer.className = 'bowtie-slot-spacer';
+      spacer.setAttribute('aria-hidden', 'true');
+      spacer.textContent = opt.text;
+      slot.appendChild(spacer);
+
       const item = document.createElement('div');
       item.className = 'bowtie-drag-item';
       item.draggable = !isSubmitted;
       item.dataset.col = colNum;
       item.dataset.idx = idx;
       item.textContent = opt.text;
-      item.style.width = '100%';
-      item.style.height = '100%';
-      item.style.display = 'flex';
-      item.style.alignItems = 'center';
-      item.style.justifyContent = 'center';
-      item.style.padding = '8px 12px';
       item.style.background = itemColor;
-      item.style.color = '#0f172a';
-      item.style.fontWeight = '500';
-      item.style.fontSize = '12px';
-      item.style.textAlign = 'center';
       item.style.cursor = isSubmitted ? 'default' : 'grab';
       item.style.transition = 'opacity 0.2s';
 

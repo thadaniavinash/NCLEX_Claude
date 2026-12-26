@@ -237,6 +237,41 @@ const check = (name, ok, detail = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} 
   check('rewording a phrase keeps its reason', await p.evaluate(() => { const q = highlightEditorState.q; return highlightReasonFor(q, 'Menstrual periods are still heavy.'); }) === 'A new reason.');
   await p.context().close();
 
+  /* ---- Bow-tie tiles: the whole text shows, in the lists and in the diagram ---- */
+  for (const phone of [false, true]) {
+    p = await open('index.html', { phone });
+    const cut = await p.evaluate(() => {
+      const bad = [];
+      const spills = el => {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const text = range.getBoundingClientRect();
+        const box = el.closest('.bowtie-target-zone, .bowtie-home-slot').getBoundingClientRect();
+        return text.top < box.top - 0.5 || text.bottom > box.bottom + 0.5 || text.left < box.left - 0.5 || text.right > box.right + 0.5;
+      };
+      const box = document.createElement('div');
+      box.className = 'theme-locked-light';
+      box.style.cssText = `position:absolute; top:0; left:0; width:${innerWidth > 768 ? 440 : innerWidth - 32}px`;
+      document.body.appendChild(box);
+      let tiles = 0;
+      [...caseStudies, ...standaloneQuestions].forEach(item => item.screens.forEach((s, i) => {
+        const q = s.question;
+        if (q.type !== 'bowtie') return;
+        const longest = list => list.map(x => x.text).sort((x, y) => y.length - x.length);
+        const a = longest(q.bowtieActions), m = longest(q.bowtieParams);
+        [{}, { action0: a[0], action1: a[1], condition: longest(q.bowtieConditions)[0], param0: m[0], param1: m[1] }].forEach(answers => {
+          box.innerHTML = '';
+          renderPlayerBowtie(q, 0, box, false, answers);
+          box.querySelectorAll('.bowtie-drag-item').forEach(el => { tiles++; if (spills(el)) bad.push(`${item.id} screen ${i + 1}: ${el.textContent}`); });
+        });
+      }));
+      box.remove();
+      return { tiles, bad };
+    });
+    check(`no bow-tie tile cuts off its text (${phone ? 'phone' : 'narrow window'}, ${cut.tiles} tiles)`, cut.tiles > 0 && !cut.bad.length, cut.bad.slice(0, 5));
+    await p.context().close();
+  }
+
   check('no page errors', !errors.length, errors);
   await browser.close();
   console.log(failures ? `\n${failures} failed` : '\nAll passed');

@@ -821,6 +821,9 @@ highlight questions (clearer marking and feedback; mock-up discussed, deferred b
 - **Report a problem** (`js/report-problem.js`, user chose option A): link under the feedback of every question, never during an exam; the student copies a
   message ("C-HVMJS, screen 6: ...") and sends it to the instructor. Nothing is sent or stored by the site.
 
+- **Bow-tie tiles** grow with their text (`.bowtie-home-slot`, `.bowtie-drag-item`, `.bowtie-target-pair` in style.css; never a fixed height). An
+  invisible copy of the text (`.bowtie-slot-spacer`) keeps a slot its size while its tile is in the diagram. `check-student.js` measures every bow-tie in the bank.
+
 ### Accessibility (Dec 2026; everything except the exam player)
 
 - `js/a11y.js` (loaded by the practice site and the EHR): the focus survives a redraw after a keyboard click, Tab stays inside `[aria-modal="true"]` pop-ups,
