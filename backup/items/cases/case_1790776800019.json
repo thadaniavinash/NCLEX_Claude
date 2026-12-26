@@ -11,14 +11,19 @@
       "question": {
         "stem": "Click to highlight the findings that require <b>immediate</b> follow-up.",
         "type": "highlight",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "A disruption of the blood supply to areas of the brain causes a sudden loss of motor function. Like a myocardial infarction, a disruption of blood flow to the brain is a medical emergency that requires immediate intervention. Lightheadedness, weakness of the left lower and upper extremities, a sudden headache, and the raised heart rate (112 beats/min) and blood pressure indicate poor cerebral perfusion and require immediate follow-up.<br>The client&rsquo;s age, the acetaminophen, the alcohol intake, and the vaping are not findings that need immediate follow-up.",
         "highlightTabs": [
           {
-            "id": "ht_umd19",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A {26-year-old female} of Latin descent presents to the emergency department with {lightheadedness|correct}, {generalized weakness of the left lower and upper extremities|correct}, and a {sudden headache|correct} after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and {self-administered 500 mg of acetaminophen for pain}, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally {drinks 3&ndash;4 glasses of wine a week}, and {vapes with e-cigarettes daily}.<br>Continuous cardiac monitoring initiated per protocol. {Heart rate 112 beats/min|correct}, {blood pressure 160/100 mm Hg|correct}. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p>"
+            "id": "hp1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a {26-year-old female} of Latin descent who reports {lightheadedness|correct}, {generalized weakness of the left lower and upper extremities|correct}, and a {sudden headache|correct} after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client {took 500 mg of acetaminophen for pain}, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally {drinks 3–4 glasses of wine a week} and {vapes with e-cigarettes daily}.</p>"
+          },
+          {
+            "id": "hp2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The {heart rate is 112 beats/min|correct}, and the {blood pressure is 160/100 mm Hg|correct}.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           }
         ],
         "highlightReasons": [
@@ -39,7 +44,7 @@
             "reason": "A sudden headache can be a sign of stroke, including bleeding in the brain."
           },
           {
-            "phrase": "self-administered 500 mg of acetaminophen for pain",
+            "phrase": "took 500 mg of acetaminophen for pain",
             "reason": "Background information about self-care for the pain."
           },
           {
@@ -51,11 +56,11 @@
             "reason": "A long-term risk factor, not an acute finding."
           },
           {
-            "phrase": "Heart rate 112 beats/min",
+            "phrase": "heart rate is 112 beats/min",
             "reason": "Tachycardia: part of the acute change."
           },
           {
-            "phrase": "blood pressure 160/100 mm Hg",
+            "phrase": "blood pressure is 160/100 mm Hg",
             "reason": "High blood pressure with sudden neurological changes needs immediate follow-up."
           }
         ]
@@ -65,10 +70,20 @@
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     },
     {
@@ -120,7 +135,7 @@
           ],
           "firstColumnHeader": "Assessment Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Combined hormonal contraceptives contain estrogen, which affects the coagulation system and increases the risk of blood clots, stroke, and heart attack. Vaping delivers nicotine, which further increases the risk of clots, stroke, and heart attack in a person using estrogen. Age, race, and sex are nonmodifiable risk factors; some Hispanic/Latino populations have a higher incidence of stroke and stroke mortality.<br>Physical activity and moderate alcohol consumption are part of a healthy lifestyle that reduces the risk of stroke."
       },
@@ -129,10 +144,20 @@
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     },
     {
@@ -166,7 +191,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Diagnostic Results. The client is diagnosed with an ischemic stroke.",
         "explanation": "An interruption of blood flow to the brain from a thrombotic or embolic event causes an ischemic stroke. The main priority is to restore cerebral perfusion to prevent further neurologic deficits, an altered level of consciousness, or death of brain cells."
       },
@@ -175,7 +200,17 @@
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           },
           {
             "id": "dx_umd19",
@@ -183,7 +218,7 @@
             "content": "<p><b>Head CT:</b> findings consistent with acute ischemic stroke; no intracranial hemorrhage.</p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     },
     {
@@ -229,7 +264,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1130, the Laboratory Results, and the Orders. The nurse reviews the orders and plans to administer alteplase.",
         "explanation": "Alteplase (recombinant tissue plasminogen activator) dissolves the clot once an ischemic stroke is confirmed, and the dose is weight-based. Starting thrombolytic therapy within the treatment window lessens the stroke&rsquo;s severity and improves outcomes. Contraindications include symptom onset outside the treatment window, a major surgical procedure within the last 14 days, current pregnancy, a blood glucose below 2.8 mmol/L, and heparin within the past 48 hours.<br>Travel history, the serum pH and potassium, and the ability to ambulate are not part of the alteplase screening."
       },
@@ -238,7 +273,17 @@
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters placed in the right and left antecubital veins per protocol. Blood work drawn; results returned.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters were placed in the right and left antecubital veins per protocol. Blood was drawn, and the results have been returned.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           },
           {
             "id": "dx_umd19",
@@ -256,7 +301,7 @@
             "content": "<p>Alteplase 0.9 mg/kg (maximum dose 90 mg) IV over 60 minutes, STAT; give 10% of the dose as a bolus.</p><p>Labetalol 20 mg IV bolus over 2 minutes, then 10 mg IV to maintain systolic BP above 140 but below 185 mm Hg and diastolic BP above 80 but below 110 mm Hg.</p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     },
     {
@@ -322,7 +367,7 @@
           ],
           "firstColumnHeader": "Action"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1200.",
         "explanation": "Clients who receive thrombolytic therapy are admitted to an intensive care unit for continuous cardiac monitoring and close observation for bleeding, and oral anticoagulants are withheld for the next 24 hours. Vital signs are checked every 15 minutes for 2 hours, every 30 minutes for the next 6 hours, and then hourly until 24 hours after treatment to detect intracerebral hemorrhage. The client stays NPO until a swallow evaluation is done. The blood glucose is kept at about 7.8&ndash;10 mmol/L while avoiding hypoglycemia; hyperglycemia is associated with poor neurologic outcomes.<br>Insertion of nasogastric tubes, urinary catheters, and arterial lines is delayed for 24 hours. Increasing the PT and INR would raise the risk of bleeding."
       },
@@ -331,7 +376,17 @@
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters placed in the right and left antecubital veins per protocol. Blood work drawn; results returned.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">Weight 75 kg. Alteplase 67.5 mg infused over 60 minutes; 7 mg of the total dose given as a bolus per protocol.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters were placed in the right and left antecubital veins per protocol. Blood was drawn, and the results have been returned.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client weighs 75 kg. Alteplase 67.5 mg IV was started: 7 mg of the total dose was given as a bolus, and the rest is infusing over 60 minutes, per protocol.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           },
           {
             "id": "dx_umd19",
@@ -349,7 +404,7 @@
             "content": "<p>Alteplase 0.9 mg/kg (maximum dose 90 mg) IV over 60 minutes, STAT; give 10% of the dose as a bolus.</p><p>Labetalol 20 mg IV bolus over 2 minutes, then 10 mg IV to maintain systolic BP above 140 but below 185 mm Hg and diastolic BP above 80 but below 110 mm Hg.</p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     },
     {
@@ -408,16 +463,26 @@
           ],
           "firstColumnHeader": "Client Statement"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Stroke&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, RN, University of Maryland School of Nursing, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1230 and the Progress Notes. The client&rsquo;s condition has improved the next day, and the nurse evaluates the client&rsquo;s understanding of the instructions provided.",
-        "explanation": "To prevent a fall, the client calls for help to get out of bed. An ischemic stroke can cause dysphagia, so a speech and swallow evaluation determines whether she needs thickened liquids or pureed foods to prevent aspiration. Because of the bleeding risk, she uses an electric razor and a soft-bristled toothbrush. Combined hormonal contraception increases the risk of stroke, so she should explore alternatives.<br>Rehabilitation (physical, occupational, and speech therapy) usually continues after discharge, so the client will still need therapy at home. The client has no diagnosis of diabetes and is not prescribed insulin; she will take an antiplatelet medication (aspirin)."
+        "explanation": "To prevent a fall, the client calls for help to get out of bed. An ischemic stroke can cause dysphagia, so a speech and swallow evaluation determines whether the client needs thickened liquids or pureed foods to prevent aspiration. Because of the bleeding risk, the client uses an electric razor and a soft-bristled toothbrush. Combined hormonal contraception increases the risk of stroke, so the client should explore alternatives.<br>Rehabilitation (physical, occupational, and speech therapy) usually continues after discharge, so the client will still need therapy at home. The client has no diagnosis of diabetes and is not prescribed insulin; the client will take an antiplatelet medication (aspirin)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd19",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female of Latin descent presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 112 beats/min, blood pressure 160/100 mm Hg. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters placed in the right and left antecubital veins per protocol. Blood work drawn; results returned.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">Weight 75 kg. Alteplase 67.5 mg infused over 60 minutes; 7 mg of the total dose given as a bolus per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1230:</span><span class=\"nurse-note-text\">Transferred to the critical care unit.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters were placed in the right and left antecubital veins per protocol. Blood was drawn, and the results have been returned.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client weighs 75 kg. Alteplase 67.5 mg IV was started: 7 mg of the total dose was given as a bolus, and the rest is infusing over 60 minutes, per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1230:</span><span class=\"nurse-note-text\">The client was transferred to the critical care unit.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 26-year-old female of Latin descent who reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> The heart rate is 112 beats/min, and the blood pressure is 160/100 mm Hg.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
           },
           {
             "id": "dx_umd19",
@@ -437,19 +502,19 @@
           {
             "id": "pn_umd19",
             "title": "Progress Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Awake, alert, and oriented to person, place, and time. Heart rate 98 beats/min, sinus rhythm; blood pressure 128/86 mm Hg; afebrile. Bleeding and fall precautions continued. Instructed to use the call bell for assistance with ambulation. Stroke education provided and expected outcomes after a stroke reviewed. Health risk factors, signs and symptoms, early interventions, follow-up care, and antiplatelet therapy (aspirin) at discharge discussed. Advised of a speech and swallow test to evaluate oropharyngeal motor function. Educated on the adverse effects of alteplase and the increased risk of bleeding.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client is awake, alert, and oriented to person, place, and time. The heart rate is 98 beats/min in sinus rhythm, the blood pressure is 128/86 mm Hg, and the client is afebrile. Bleeding and fall precautions were continued. The client was instructed to use the call bell for help with walking. The nurse provided stroke education and reviewed the expected outcomes after a stroke, health risk factors, signs and symptoms, early interventions, follow-up care, and antiplatelet therapy (aspirin) at discharge. The nurse informed the client about the speech and swallow test, which evaluates oropharyngeal motor function. The nurse also taught the client about the adverse effects of alteplase and the increased risk of bleeding.</span></p>"
           }
         ],
-        "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+        "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
       }
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: DeNiece Bennett, University of Maryland School of Nursing. Stroke: a 26-year-old client on a combined hormonal contraceptive with an acute ischemic stroke; risk factors, alteplase screening and post-thrombolysis care, and teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T19:13:01.709Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nHeart rate changed from 99 to 112 beats/min, so it is truly abnormal (it is keyed on screen 1).\nUnexplained labs normalized: Hct 0.40 L/L, platelets 250 × 10⁹/L, PT 11 seconds.\nDischarge apixaban (no atrial fibrillation) replaced by antiplatelet therapy (aspirin).\nScreen 6: the physical-therapist statement is now \"I will not need any more therapy\" (no understanding).\nThe CS19 bow-tie (stand-alone, still hidden) keys oxygen with no SpO₂ charted; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nHeart rate changed from 99 to 112 beats/min, so it is truly abnormal (it is keyed on screen 1).\nUnexplained labs normalized: Hct 0.40 L/L, platelets 250 × 10⁹/L, PT 11 seconds.\nDischarge apixaban (no atrial fibrillation) replaced by antiplatelet therapy (aspirin).\nScreen 6: the physical-therapist statement is now \"I will not need any more therapy\" (no understanding).\nThe CS19 bow-tie (stand-alone, still hidden) keys oxygen with no SpO₂ charted; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons. The 1200 note now says that the alteplase was started and is infusing: it said “infused over 60 minutes”, but the transfer at 1230 comes before the hour is up. She/her was removed. The other facts and the answers are the same. The credit line now says “Adapted from”.",
+    "flaggedAt": "2026-12-26T19:11:00.000Z"
   }
 }

@@ -54,7 +54,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "All of the findings are concerning, but the physiological findings of dyspnea, tachycardia, palpitations, and fever take precedence over the less acute findings of hunger, thirst, eye protrusion, and hyperactive bowel sounds. Anxiety is acute but not physiological.<br>The pulse strength is within normal limits. Hyperactive bowel sounds are not a normal finding but do not take priority over the most urgent findings."
       },
@@ -63,7 +63,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -71,7 +81,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">137 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">152/98 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">92% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0/10</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     },
     {
@@ -130,7 +140,7 @@
           ],
           "firstColumnHeader": "Assessment Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Fever, eye protrusion, palpitations, dyspnea, and increased anxiety are abnormal findings that help determine whether the client is experiencing a thyroid problem.<br>The lung sounds are clear, so this finding is unremarkable and does not help identify this endocrine disorder."
       },
@@ -139,7 +149,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -147,7 +167,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">137 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">152/98 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">92% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0/10</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     },
     {
@@ -185,7 +205,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client&rsquo;s clinical manifestations indicate a hypermetabolic state. With a history of hyperthyroidism and increasing anxiety, restlessness, fatigue, tachycardia, dyspnea, and hyperpyrexia, the client is most likely experiencing a thyroid storm."
       },
@@ -194,7 +214,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -202,7 +232,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">137 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">152/98 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">92% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0/10</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     },
     {
@@ -244,7 +274,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The client receives a working diagnosis of thyroid storm.",
         "explanation": "Humidified oxygen is given to treat the client&rsquo;s dyspnea. The hyperthermia must be treated: the nurse anticipates acetaminophen and a cooling blanket to lower the body temperature more rapidly. The client has palpitations and tachycardia, so a 12-lead ECG is needed to assess the cardiac rate and rhythm. An antithyroid medication such as methimazole is an expected therapy for thyroid storm, and a beta-blocker (propranolol) controls the tachycardia and other adrenergic effects.<br>Acetylsalicylic acid displaces thyroid hormones from their binding proteins and can worsen the hypermetabolic state. Levothyroxine would increase thyroid hormone levels."
       },
@@ -253,7 +283,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -261,7 +301,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">137 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">152/98 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">92% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0/10</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     },
     {
@@ -269,7 +309,7 @@
       "question": {
         "stem": "Click to highlight the <b>2</b> orders the nurse should implement <b>first</b>.",
         "type": "highlight_2",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0910, the Vital Signs, and the Orders.",
         "explanation": "The client&rsquo;s airway, breathing, and circulation require priority intervention. Because the client is tachypneic and short of breath with palpitations, oxygen is started to support oxygenation of the heart while cardiac events are ruled out, and a 12-lead ECG is obtained to detect any life-threatening abnormality in cardiac conduction, rate, or rhythm.<br>The cooling blanket and fluid bolus can be started after the ECG. The acetaminophen can be given after the cooling blanket is applied because it takes longer to work. Artificial tears are a comfort measure given after the other interventions.",
         "highlightTabs": [
@@ -316,7 +356,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0910:</span><span class=\"nurse-note-text\">Assessed by the provider. IV line established; ordered blood work collected and sent to the laboratory. Vital signs reassessed; fever is increasing.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0910:</span><span class=\"nurse-note-text\">The provider assessed the client. An IV line was established, and the ordered blood work was collected and sent to the laboratory. Vital signs were reassessed, and the fever is increasing.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -329,7 +379,7 @@
             "content": "<p>1. Admit to the hospital</p><p>2. Apply cooling blanket and ice packs</p><p>3. Acetaminophen 1 g PO &times; 1 dose now</p><p>4. Artificial tears (drops) to both eyes</p><p>5. Humidified oxygen at 2 L/min via nasal cannula</p><p>6. 12-lead ECG</p><p>7. 0.9% sodium chloride 1000 mL IV bolus</p>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     },
     {
@@ -388,7 +438,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0930, 1000, and 1100, the Vital Signs from 1000 and 1100, the Orders, the Diagnostic Results, and the Laboratory Results. The nurse administered the oral acetaminophen and methimazole, placed the client on oxygen, and instituted cooling measures, and now reassesses the client.",
         "explanation": "The temperature, heart rate, and respiratory rate have all improved with humidified oxygen, acetaminophen, and cooling measures.<br>The client remains anxious because of the hypermetabolic state, and oxygenation has improved, from 92% on room air to 97% on 2 L/min of oxygen. The client has reported no pain."
       },
@@ -397,7 +447,17 @@
           {
             "id": "nn_umd21",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0910:</span><span class=\"nurse-note-text\">Assessed by the provider. IV line established; ordered blood work collected and sent to the laboratory. Vital signs reassessed; fever is increasing.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">Oxygen at 2 L/min applied. ECG obtained. Fluid bolus started. Acetaminophen given. Cooling blanket applied.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Thyroid studies returned with critically elevated serum T3 and T4. Orders received for oral methimazole and propranolol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Reassessed after cooling measures and administration of oral methimazole, propranolol, and acetaminophen as ordered. Sitting up on the stretcher; remains alert and cooperative but still very anxious.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0910:</span><span class=\"nurse-note-text\">The provider assessed the client. An IV line was established, and the ordered blood work was collected and sent to the laboratory. Vital signs were reassessed, and the fever is increasing.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">Oxygen was applied at 2 L/min. An ECG was obtained. The fluid bolus was started. Acetaminophen was given, and the cooling blanket was applied.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The thyroid studies show critically elevated serum T3 and T4. Orders were received for oral methimazole and propranolol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was reassessed after cooling measures and after oral methimazole, propranolol, and acetaminophen were given as ordered. The client is sitting up on the stretcher and remains alert and cooperative but still very anxious.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 32-year-old female who reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
           },
           {
             "id": "vs_umd21",
@@ -420,16 +480,16 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0910</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cells (WBC)</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">13 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">142 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroid-stimulating hormone (TSH)</b><br>0.45&ndash;4.5 mU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">&lt; 0.01 mU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Triiodothyronine (T3), total</b><br>1.2&ndash;3.1 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.1 nmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroxine (T4), total</b><br>57&ndash;148 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">270 nmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+        "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
       }
     }
   ],
   "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (updated April 23, 2023); Author: Suzana Jarquin, Frederick Community College. Thyroid storm: a 32-year-old client with hyperthyroidism, fever, and tachycardia; recognizing thyroid storm, priority orders, and evaluating the response to treatment.",
   "availability": "all",
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T19:13:01.709Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 97% to 92% (0900, 0910) so oxygen is indicated; screen 6 now keys oxygenation as Improved.\nTSH changed from 0.27 to < 0.01 mU/L (suppressed, as expected in thyroid storm).\nPropranolol 60 mg PO every 4 hours added to the orders and as a correct option on screen 4.\nScreen 5 key (oxygen and the ECG first) still comes from the source rationale (its highlighting was unreadable). Please confirm.\nMethimazole kept (propylthiouracil is often preferred in thyroid storm).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “about 4 kg (8 lb)” → “about 4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The introduction now says that the nurse is caring for the client. The facts and answers are the same. The credit line now says “Adapted from”.",
+    "flaggedAt": "2026-12-26T19:11:00.000Z"
   }
 }

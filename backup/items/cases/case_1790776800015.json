@@ -46,16 +46,26 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
-        "explanation": "Because the client has type 2 diabetes, the nurse follows up on signs that the diabetes may be out of control: the deep, rapid respirations and fruity breath odor, and the change in mental status. The low blood pressure and tachycardia (circulation) can indicate severe hypovolemia.<br>The lung sounds are clear, the pupils are equal and reactive, and the temperature is only slightly elevated. His medications include empagliflozin, an SGLT2 inhibitor that increases the risk of ketoacidosis in type 2 diabetes; it is important background, but it is not a finding that needs follow-up first."
+        "explanation": "Because the client has type 2 diabetes, the nurse follows up on signs that the diabetes may be out of control: the deep, rapid respirations and fruity breath odor, and the change in mental status. The low blood pressure and tachycardia (circulation) can indicate severe hypovolemia.<br>The lung sounds are clear, the pupils are equal and reactive, and the temperature is only slightly elevated. The client's medications include empagliflozin, an SGLT2 inhibitor that increases the risk of ketoacidosis in type 2 diabetes; it is important background, but it is not a finding that needs follow-up first."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -68,7 +78,7 @@
             "content": "<p>Empagliflozin 10 mg PO daily</p><p>Sitagliptin/metformin 50 mg/1000 mg PO twice daily</p><p>Valsartan 160 mg PO daily</p>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     },
     {
@@ -114,7 +124,7 @@
           ],
           "firstColumnHeader": "Laboratory Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1215 and the Laboratory Results. The nurse starts an IV and reviews the laboratory results.",
         "explanation": "Blood glucose in diabetic ketoacidosis ranges widely (about 14&ndash;44 mmol/L), whereas in HHS it is typically above 33 mmol/L. A low pH and ketones in the urine are seen with DKA and are typically absent in HHS.<br>Both conditions cause dehydration, which elevates the creatinine."
       },
@@ -123,7 +133,17 @@
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Capillary glucose 24.4 mmol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -141,7 +161,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">25 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L; Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">168 &micro;mol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">24.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Ketones, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3.4 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     },
     {
@@ -171,7 +191,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The priority is to restore volume so the client has adequate perfusion. Once the volume is improved, insulin therapy begins and brings the glucose down slowly.<br>The acidosis is monitored to see whether it is worsening; sodium bicarbonate is not given unless the pH is below 6.9."
       },
@@ -180,7 +200,17 @@
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Capillary glucose 24.4 mmol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -198,7 +228,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">25 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L; Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">168 &micro;mol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">24.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Ketones, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3.4 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     },
     {
@@ -258,7 +288,7 @@
           ],
           "firstColumnHeader": "Nursing Intervention"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The client is diagnosed with ketoacidosis, and the nurse begins to plan care.",
         "explanation": "IV potassium is indicated: the potassium is already low, and insulin therapy moves potassium into the cells. ECG monitoring is indicated because acidosis and potassium shifts cause dysrhythmias.<br>The deep, rapid (Kussmaul) respirations are the body&rsquo;s compensation for the metabolic acidosis, so pursed-lip breathing to slow the breathing is contraindicated. DKA is treated with IV regular insulin, which can be titrated; subcutaneous insulin glargine is not needed now (some protocols add it early, before the infusion is stopped). The client is voiding, so output can be measured with a urinal; an indwelling catheter is not needed now and adds infection risk.<br>The A1C reflects glucose control over months and does not guide acute treatment, so it is nonessential now."
       },
@@ -267,7 +297,17 @@
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Capillary glucose 24.4 mmol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -285,7 +325,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">25 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L; Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">168 &micro;mol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">24.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Ketones, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3.4 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     },
     {
@@ -315,16 +355,26 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Orders.",
-        "explanation": "Insulin therapy can cause hypokalemia; insulin is typically held if the potassium falls below 3.3 mmol/L. Dextrose is added to the IV fluids as glucose levels fall to prevent hypoglycemia while the ketosis resolves. The client can eat once the respiratory status is stable and he feels like eating. During the initial fluid resuscitation, the nurse monitors for fluid overload.<br>The client weighs 93 kg, so the ordered starting rate (0.1 units/kg/hr) is 9.3 units/hr, not 0.9 units/hr."
+        "explanation": "Insulin therapy can cause hypokalemia; insulin is typically held if the potassium falls below 3.3 mmol/L. Dextrose is added to the IV fluids as glucose levels fall to prevent hypoglycemia while the ketosis resolves. The client can eat once the respiratory status is stable and the client feels like eating. During the initial fluid resuscitation, the nurse monitors for fluid overload.<br>The client weighs 93 kg, so the ordered starting rate (0.1 units/kg/hr) is 9.3 units/hr, not 0.9 units/hr."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Capillary glucose 24.4 mmol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -347,7 +397,7 @@
             "content": "<p>Admit to ICU with a diagnosis of ketoacidosis.</p><p>Give 1000 mL 0.9% sodium chloride IV bolus over 30 minutes.</p><p>Then start 0.9% sodium chloride with 20 mmol/L KCl at 125 mL/hr.</p><p>Start regular insulin infusion at 0.1 units/kg/hr after the fluid bolus.</p><p>Fingerstick blood glucose hourly; titrate insulin infusion per ICU protocol.</p><p>Electrolytes every 2 hours.</p><p>Continuous cardiac monitoring.</p>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     },
     {
@@ -381,7 +431,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1230, 1300, and 1330 and the Vital Signs from 1300 and 1330. The nurse reassesses the client after the fluid bolus and the start of the insulin infusion.",
         "explanation": "Treatment of DKA corrects the dehydration, the glucose, the electrolyte imbalances, and the acidosis. As the fluid volume is restored, the blood pressure rises and the heart rate falls, and as the cells are rehydrated and glucose moves into them, the neurological status improves.<br>Pain was not a problem, and the breath sounds were clear from the start. The blood glucose has not yet begun to decrease."
       },
@@ -390,7 +440,17 @@
           {
             "id": "nn_umd15",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Capillary glucose 24.4 mmol/L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1230:</span><span class=\"nurse-note-text\">Transferred to ICU. IV fluid bolus given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1300:</span><span class=\"nurse-note-text\">Maintenance IV fluids and insulin infusion started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Capillary glucose 24.2 mmol/L. Awake, alert, oriented to person and place, talking in full sentences. Denies pain. Breath sounds clear. Voided 300 mL of clear urine.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1230:</span><span class=\"nurse-note-text\">The client was transferred to the ICU. The IV fluid bolus was given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1300:</span><span class=\"nurse-note-text\">The maintenance IV fluids and the insulin infusion were started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The capillary glucose is 24.2 mmol/L. The client is awake, alert, and oriented to person and place and is talking in full sentences. The client reports no pain. Breath sounds are clear. The client voided 300 mL of clear urine.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 and completed the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15",
@@ -413,16 +473,16 @@
             "content": "<p>Admit to ICU with a diagnosis of ketoacidosis.</p><p>Give 1000 mL 0.9% sodium chloride IV bolus over 30 minutes.</p><p>Then start 0.9% sodium chloride with 20 mmol/L KCl at 125 mL/hr.</p><p>Start regular insulin infusion at 0.1 units/kg/hr after the fluid bolus.</p><p>Fingerstick blood glucose hourly; titrate insulin infusion per ICU protocol.</p><p>Electrolytes every 2 hours.</p><p>Continuous cardiac monitoring.</p>"
           }
         ],
-        "intro": "A 73-year-old male client with a history of type 2 diabetes presents to the emergency department with a change in mental status."
+        "intro": "The nurse in the emergency department is caring for a 73-year-old male client with a history of type 2 diabetes who has a change in mental status."
       }
     }
   ],
   "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: DeNiece Bennett, University of Maryland School of Nursing. Type 2 diabetes and ketoacidosis: a 73-year-old client on an SGLT2 inhibitor with DKA; DKA vs HHS, priorities, insulin and potassium management, and response.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:13:01.709Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: insulin glargine and the indwelling catheter are now \"Nonessential\" (were contraindicated).\nPulse oximetry is now normal on room air and no oxygen is started (the 89% was unexplained with clear lungs).\nSitagliptin/metformin changed to twice daily; screen 1 rationale mentions empagliflozin as a DKA risk.\nThe corrected blood gas (PaCO₂ 25, HCO₃⁻ 10), the KCl concentration (20 mmol/L) and the changed key \"pursed-lip breathing = contraindicated\" from the conversion still need your confirmation.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: insulin glargine and the indwelling catheter are now \"Nonessential\" (were contraindicated).\nPulse oximetry is now normal on room air and no oxygen is started (the 89% was unexplained with clear lungs).\nSitagliptin/metformin changed to twice daily; screen 1 rationale mentions empagliflozin as a DKA risk.\nThe corrected blood gas (PaCO₂ 25, HCO₃⁻ 10), the KCl concentration (20 mmol/L) and the changed key \"pursed-lip breathing = contraindicated\" from the conversion still need your confirmation.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, and the introduction now says that the nurse is caring for the client. The facts and answers are the same. The credit line now says “Adapted from”.",
+    "flaggedAt": "2026-12-26T19:11:00.000Z"
   }
 }
