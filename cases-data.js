@@ -16854,7 +16854,7 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "Lung assessment (crackles, distress), vital signs (P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, and a pulse oximetry reading of 88% on oxygen), and heart sounds (risk of S3 due to heart failure secondary to MI and hypertension) all require immediate follow-up. Client orientation is normal and peripheral perfusion (pedal pulses/capillary refill) is not the primary acute concern compared to airway/breathing/cardiovascular status."
+          "explanation": "Lung assessment (crackles, distress), vital signs (P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, and a pulse oximetry reading of 88% on oxygen), and heart sounds (an S3, which is consistent with heart failure in a client with a previous MI and hypertension) all require immediate follow-up. The client is alert and oriented, and the pedal pulses (2+) and capillary refill (less than 3 seconds) are normal, so these findings do not require follow-up."
         },
         "leftContent": {
           "tabs": [
@@ -16871,7 +16871,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             }
           ],
           "intro": "The nurse is caring for a 72-year-old male client in the emergency department (ED)."
@@ -16933,7 +16933,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             }
           ],
           "intro": "The nurse is caring for a 72-year-old male client in the emergency department (ED)."
@@ -17005,7 +17005,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             }
           ],
           "intro": "The nurse is caring for a 72-year-old male client in the emergency department (ED)."
@@ -17075,7 +17075,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             }
           ],
           "intro": "The nurse is caring for a 72-year-old male client in the emergency department (ED)."
@@ -17122,7 +17122,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             },
             {
               "id": "tab_1790765578456",
@@ -17187,7 +17187,7 @@ window.NCLEX_CASES = [
             {
               "id": "pa_nn_1",
               "title": "Physical Assessment",
-              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. There is 1+ pitting edema in both ankles.</p>"
+              "content": "<p><b>Vital signs:</b> T 36.8° C, P 112 beats/min, RR 30 breaths/min, BP 178/102 mm Hg, pulse oximetry reading 88% on 6 L/min of oxygen by face mask.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Respirations are shallow and labored, and the client has difficulty completing sentences. Bilateral crackles are heard in the lower lung bases.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia. An S3 heart sound is heard. Pedal pulses are 2+ bilaterally, and capillary refill is less than 3 seconds. There is 1+ pitting edema in both ankles.</p>"
             },
             {
               "id": "tab_1790765578456",
@@ -17200,12 +17200,12 @@ window.NCLEX_CASES = [
       }
     ],
     "disorder": "Unit 2 (Cardiovascular Disorders)",
-    "updatedAt": "2026-12-26T19:17:48.899Z",
+    "updatedAt": "2026-12-26T19:21:05.282Z",
     "description": "A 72-year-old male client in the emergency department in respiratory distress from acute heart failure that progresses from the left to the right side, through diagnostics, medications, and discharge teaching.",
     "availability": "all",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nTitle \"NURS 1021 Unit 2 Case Study 1\" and description made up. Please check both.\nScreen 3: the first drop-down had three empty choices; now high-Fowler’s (correct, per the rationale), supine and Trendelenburg.\nScreen 6 rationale no longer numbers its points 1–3 (they looked like option numbers).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “0.02 ng/L” → “12 ng/L”.\n“Foley catheter” → “indwelling urinary catheter”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nVital signs added to the 0730 note (please check the values). Screen 5: metoprolol replaced with furosemide, because starting a beta blocker in acute decompensated heart failure should also be questioned; ramipril replaced with the client’s own lisinopril.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note and the History and Physical are now a short note plus Health History and Physical Assessment tabs; the other notes are in full sentences, and he/his was removed. The other facts and the answers are the same.\nTo decide: screen 1 asks about pedal pulses, capillary refill, orientation, and heart sounds, but the chart records none of them (heart sounds is a correct answer). I did not make up findings.",
-      "flaggedAt": "2026-12-26T19:16:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nTitle \"NURS 1021 Unit 2 Case Study 1\" and description made up. Please check both.\nScreen 3: the first drop-down had three empty choices; now high-Fowler’s (correct, per the rationale), supine and Trendelenburg.\nScreen 6 rationale no longer numbers its points 1–3 (they looked like option numbers).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “0.02 ng/L” → “12 ng/L”.\n“Foley catheter” → “indwelling urinary catheter”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nVital signs added to the 0730 note (please check the values). Screen 5: metoprolol replaced with furosemide, because starting a beta blocker in acute decompensated heart failure should also be questioned; ramipril replaced with the client’s own lisinopril.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note and the History and Physical are now a short note plus Health History and Physical Assessment tabs; the other notes are in full sentences, and he/his was removed. The other facts and the answers are the same.\nTo decide: screen 1 asks about pedal pulses, capillary refill, orientation, and heart sounds, but the chart records none of them (heart sounds is a correct answer). I did not make up findings.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe findings that screen 1 asks about were added to the Physical Assessment tab, as you approved: alert and oriented to person, place, and time; an S3; pedal pulses 2+ bilaterally; capillary refill less than 3 seconds. The screen 1 rationale now refers to them. This settles the “To decide” point above. The answers are the same.",
+      "flaggedAt": "2026-12-26T19:20:00.000Z"
     }
   },
   {
