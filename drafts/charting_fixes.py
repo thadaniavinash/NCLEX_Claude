@@ -61,10 +61,11 @@ class Fixer:
             s["leftContent"]["intro"] = text
 
     def notes_tab(self, iid, tab_id, entries, docs=()):
-        """entries: [(first screen, label, text)]; docs: [(tab id, title, [paragraphs])] placed after the notes."""
+        """entries: [(first screen, label, text)]; docs: [(tab id, title, [paragraphs])] placed after the notes.
+        tab_id None: the tab titled Nurses' Notes (older cases give it another id on each screen)."""
         for n, s in enumerate(self.item[iid]["screens"]):
             tabs = s["leftContent"]["tabs"]
-            i = next(k for k, t in enumerate(tabs) if t["id"] == tab_id)
+            i = next(k for k, t in enumerate(tabs) if t["id"] == tab_id or (tab_id is None and t["title"] == "Nurses' Notes"))
             new = [(label, text) for first, label, text in entries if n >= first]
             old_labels = re.findall(r'nurse-note-time">(.*?):</span>', tabs[i]["content"])
             assert old_labels == [label for label, _ in new], (iid, n, old_labels)
