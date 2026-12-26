@@ -42,20 +42,20 @@
         "explanation": "Turner syndrome (complete or partial monosomy X, 45,X) occurs due to meiotic nondisjunction or loss of a sex chromosome. Classic manifestations include short stature (due to SHOX gene haploinsufficiency), gonadal dysgenesis with fibrotic 'streak ovaries' resulting in absent estrogen production, primary amenorrhea, lack of secondary sexual characteristics, webbed neck, low posterior hairline, broad shield-shaped chest with widely spaced nipples, lymphedema of hands/feet in infancy, and congenital cardiovascular malformations (most commonly bicuspid aortic valve and coarctation of the aorta). Excessive tall stature and precocious puberty do not occur."
       },
       "leftContent": {
-        "intro": "A 14-year-old female presents to the endocrinology clinic with short stature (height at the 1st percentile) and failure to enter puberty. Her mother notes no breast budding and no menarche.",
+        "intro": "A 14-year-old female client is seen at the endocrinology clinic for short stature and delayed puberty. The mother reports that the client has had no breast development and no menstrual periods.",
         "tabs": [
           {
             "id": "tab_u3_2_clin",
             "title": "Endocrine Evaluation",
-            "content": "<p><strong>Height:</strong> 138 cm (< 1st percentile). <strong>Weight:</strong> 42 kg (15th percentile).<br><strong>Physical Exam:</strong> Tanner stage 1 breasts and pubic hair; low-set ears; webbed neck; high-arched palate; carrying angle of elbows increased (cubitus valgus).<br><strong>Serum FSH:</strong> 72 IU/L (markedly elevated due to lack of ovarian negative feedback).<br><strong>Serum Estradiol:</strong> < 37 pmol/L (undetectable/low).</p>"
+            "content": "<p><b>Growth:</b> Height is 138 cm (&lt; 1st percentile), and weight is 42 kg (15th percentile).</p><p><b>Physical examination:</b> Breast development and pubic hair are Tanner stage 1. The ears are low-set, the neck is webbed, and the palate is high-arched. The carrying angle of the elbows is increased (cubitus valgus).</p><p><b>Serum FSH:</b> 72 IU/L (markedly elevated)</p><p><b>Serum estradiol:</b> &lt; 37 pmol/L (low)</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-26T13:35:14.598Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “< 10 pg/mL” → “< 37 pmol/L”.\nChanged: “72 mIU/mL” → “72 IU/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “< 10 pg/mL” → “< 37 pmol/L”.\nChanged: “72 mIU/mL” → “72 IU/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Endocrine Evaluation are in full sentences. The height is given once (the introduction said “1st percentile” and the chart “< 1st percentile”), and the explanation of the high FSH was taken out of the chart.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

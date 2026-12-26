@@ -29,15 +29,15 @@
           {
             "id": "tab_u3_6_labs",
             "title": "Admission Assessment",
-            "content": "<p><strong>Vitals:</strong> T 38.6° C, P 112 beats/min, RR 24 breaths/min, BP 114/72 mm Hg, SpO2 91% on room air.<br><strong>Pain Score:</strong> 9/10 excruciating deep bone pain.<br><strong>CBC:</strong> Hemoglobin 68 g/L (baseline 85), Hematocrit 0.21 L/L, Reticulocyte count 14%, Total Bilirubin 65 µmol/L.</p>"
+            "content": "<p><b>Vital signs:</b> T 38.6° C, P 112 beats/min, RR 24 breaths/min, BP 114/72 mm Hg, SpO₂ 91% on room air.</p><p><b>Pain:</b> The client reports deep bone pain and rates it 9/10.</p><p><b>Laboratory results:</b> Hemoglobin 68 g/L (baseline 85 g/L), hematocrit 0.21 L/L, reticulocyte count 14%, total bilirubin 65 µmol/L.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-26T13:35:14.598Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Hemoglobin 6.8 g/dL (baseline 8.5)” → “Hemoglobin 68 g/L (baseline 85)”.\nChanged: “Hematocrit 21%” → “Hematocrit 0.21 L/L”.\nChanged: “Total Bilirubin 3.8 mg/dL” → “Total Bilirubin 65 µmol/L”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Hemoglobin 6.8 g/dL (baseline 8.5)” → “Hemoglobin 68 g/L (baseline 85)”.\nChanged: “Hematocrit 21%” → “Hematocrit 0.21 L/L”.\nChanged: “Total Bilirubin 3.8 mg/dL” → “Total Bilirubin 65 µmol/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Assessment is tidied (the pain is in a full sentence); the values are the same.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

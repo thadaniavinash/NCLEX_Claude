@@ -47,15 +47,15 @@
           {
             "id": "tab_u3_1_diag",
             "title": "Diagnostic Workup",
-            "content": "<p><strong>Sweat Chloride Test (Pilocarpine Iontophoresis):</strong> 78 mmol/L (diagnostic positive: ≥ 60 mmol/L).<br><strong>Fecal Elastase-1:</strong> 42 µg/g stool (severe pancreatic insufficiency: < 100 mcg/g).<br><strong>Chest X-ray:</strong> Bilateral hyperinflation with peribronchial cuffing and mucus plugging.</p>"
+            "content": "<p><strong>Sweat Chloride Test (Pilocarpine Iontophoresis):</strong> 78 mmol/L (diagnostic positive: ≥ 60 mmol/L).<br><strong>Fecal Elastase-1:</strong> 42 µg/g stool (severe pancreatic insufficiency: < 100 µg/g).<br><strong>Chest X-ray:</strong> Bilateral hyperinflation with peribronchial cuffing and mucus plugging.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T13:35:14.598Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nOne unit now matches the other: “100 mcg/g” is written “100 µg/g”. The introduction and the test report are unchanged.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

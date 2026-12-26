@@ -70,20 +70,20 @@
         "explanation": "Marfan syndrome is an autosomal dominant disorder caused by mutations in the FBN1 gene encoding fibrillin-1, a crucial component of microfibrils that support elastic fiber deposition in the connective tissue of the aortic media. Aortic root dilatation, cystic medial necrosis, and ascending aortic aneurysms/dissections are life-threatening complications. In acute aortic dissection/pain, immediate nursing priorities include strict bedrest, pain relief, minimizing sympathetic surge, and administering prescribed intravenous beta-blockers/antihypertensives to lower heart rate and blood pressure (reducing shearing force dP/dt on the aortic wall). Monitoring bilateral limb blood pressures and pulse symmetry is essential to detect branch vessel compromise."
       },
       "leftContent": {
-        "intro": "A 24-year-old male with Marfan syndrome (height 198 cm, arm span exceeding height, pectus excavatum) arrives at the emergency department with sudden-onset, severe, tearing chest pain radiating to his interscapular back.",
+        "intro": "A 24-year-old male client with Marfan syndrome arrives at the emergency department with sudden, severe, tearing chest pain that radiates to the back between the shoulder blades. The client is 198 cm (6 ft 6 in) tall and has pectus excavatum and an arm span that is greater than the height.",
         "tabs": [
           {
             "id": "tab_u3_4_ed",
             "title": "Emergency Presentation",
-            "content": "<p><strong>Vitals:</strong> BP Right Arm 168/96 mm Hg, BP Left Arm 138/82 mm Hg; P 104 beats/min regular; RR 22 breaths/min; SpO2 96% on room air.<br><strong>Cardiovascular:</strong> Decrescendo diastolic murmur audible at right sternal border (aortic insufficiency); right radial pulse full, left radial pulse diminished.<br><strong>Diagnostics Ordered:</strong> Stat emergent CT Angiography of chest and echocardiogram.</p>"
+            "content": "<p><b>Vital signs:</b> BP is 168/96 mm Hg in the right arm and 138/82 mm Hg in the left arm. P is 104 beats/min and regular, RR is 22 breaths/min, and SpO₂ is 96% on room air.</p><p><b>Cardiovascular:</b> A decrescendo diastolic murmur is heard at the right sternal border. The right radial pulse is full, and the left radial pulse is diminished.</p><p><b>Diagnostic tests:</b> A CT angiogram of the chest and an echocardiogram were ordered immediately (stat).</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-26T13:35:14.598Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “height 6 ft 6 in” → “height 198 cm”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “height 6 ft 6 in” → “height 198 cm”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Emergency Presentation tab are in full sentences; the facts are the same. The interpretation of the murmur (“aortic insufficiency”) was taken out of the chart.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

@@ -56,20 +56,20 @@
         ]
       },
       "leftContent": {
-        "intro": "A 6-month-old infant presents with developmental regression and skin rash. The child missed routine newborn screening after an unassisted home birth.",
+        "intro": "A 6-month-old infant is seen for developmental regression and a skin rash. The infant did not have routine newborn screening after an unassisted home birth.",
         "tabs": [
           {
             "id": "tab_u3_7_chart",
             "title": "Pediatric Clinic Note",
-            "content": "<p><strong>History:</strong> Born at 39 weeks; exclusively breastfed; recently began having repetitive jerking seizures and lost head control.<br><strong>Consultation:</strong> Genetics and metabolic disorders team consulted for urgent dietary initiation of phenylalanine-restricted medical formula.</p>"
+            "content": "<p><b>History:</b> The infant was born at 39 weeks of gestation and has been exclusively breastfed. The infant recently began to have repetitive jerking seizures and lost head control.</p><p><b>Consultation:</b> The genetics and metabolic disorders team was consulted to start a phenylalanine-restricted medical formula urgently.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T13:35:14.598Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “hemoglobin 12.1 g/dL and platelet count 280,000/mcL” → “hemoglobin 121 g/L and platelet count 280 × 10⁹/L”.\nChanged: “139 mEq/L” → “139 mmol/L”.\nChanged: “4.3 mEq/L” → “4.3 mmol/L”.\nChanged: “1,420 micromol/L” → “1420 µmol/L”.\nChanged: “> 1,200 micromol/L” → “> 1200 µmol/L”.\nChanged: “profound developmental milestones regression” → “profound regression of developmental milestones”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Pediatric Clinic Note are in full sentences; the facts are the same. The highlight passage is unchanged.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

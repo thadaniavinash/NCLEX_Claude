@@ -42,15 +42,20 @@
         "explanation": "DMD is an X-linked recessive disorder caused by frameshift mutations in the DMD gene, which encodes dystrophin—a critical cytoskeletal structural protein that anchors the intracellular actin cytoskeleton to the extracellular matrix. Without dystrophin, mechanical contraction tears the sarcolemma, causing calcium influx, myofiber necrosis, and replacement of muscle tissue with fibrofatty tissue (pseudohypertrophy, especially of calves). Manifestations include progressive proximal muscle weakness, waddling gait, Gowers' sign, and dramatically elevated serum CK (often 10–100 times normal). DMD affects motor muscle fibers; it is not a sensory neuropathy."
       },
       "leftContent": {
-        "intro": "A 5-year-old boy is referred by his pediatrician after parents reported that he trips frequently, cannot keep up with peers on the playground, and struggles to stand up from sitting on the carpet.",
+        "intro": "A 5-year-old male client is referred by a pediatrician. The parents report that the client trips often, cannot keep up with other children on the playground, and has difficulty standing up after sitting on the carpet.",
         "tabs": [
           {
             "id": "tab_u3_3_assess",
             "title": "Neuromuscular Assessment",
-            "content": "<p><strong>Observation:</strong> Waddling, lordotic gait; when asked to rise from floor, the child turns prone, extends knees, pushes hands off floor, and places hands on thighs sequentially to push torso upright (Gowers' sign).<br><strong>Physical Exam:</strong> Enlarged, firm gastrocnemius muscles bilaterally (calf pseudohypertrophy); proximal pelvic girdle weakness (3/5).<br><strong>Serum Creatine Kinase (CK):</strong> 14,800 U/L (reference 30–200 U/L).</p>"
+            "content": "<p><b>Gait and standing:</b> The gait is waddling and lordotic. When asked to rise from the floor, the client turns prone, extends the knees, pushes the hands off the floor, and then moves the hands up the thighs to push the trunk upright.</p><p><b>Muscles:</b> The gastrocnemius muscles are enlarged and firm bilaterally. The pelvic girdle muscles are weak (3/5).</p><p><b>Serum creatine kinase (CK):</b> 14,800 U/L (reference range: 30–200 U/L)</p>"
           }
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-26T13:35:14.598Z",
+  "authorReview": {
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the assessment are in full sentences. The chart no longer names “Gowers' sign” and “calf pseudohypertrophy”, because both are answers to the question; it describes them instead.",
+    "flaggedAt": "2026-12-26T14:30:00.000Z"
+  }
 }
