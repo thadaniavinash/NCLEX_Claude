@@ -78,11 +78,11 @@ class Fixer:
         """Changes the time label of a note (and its preambles, as swap pairs) before notes_tab()."""
         self.swap(iid, [(f'nurse-note-time">{old}:</span>', f'nurse-note-time">{new}:</span>')] + preambles)
 
-    def passage(self, iid, docs, keep=()):
-        """Rebuilds the highlight passage of screen 1 from docs, [(tab id, title, [html])], where {n:text} marks the text that replaces
+    def passage(self, iid, docs, keep=(), screen=0):
+        """Rebuilds the highlight passage of a screen (index, first by default) from docs, [(tab id, title, [html])], where {n:text} marks the text that replaces
         phrase n of the old passage (counted over all its tabs); its answer and reason stay. keep: titles of old passage tabs left as they
         are, placed last. Returns docs without the marks."""
-        q = self.item[iid]["screens"][0]["question"]
+        q = self.item[iid]["screens"][screen]["question"]
         tabs = q["highlightTabs"]
         old = re.findall(r"\{([^{}|]*)(\|correct)?\}", "".join(t["content"] for t in tabs))
         reasons = {r["phrase"]: r["reason"] for r in q["highlightReasons"]}
