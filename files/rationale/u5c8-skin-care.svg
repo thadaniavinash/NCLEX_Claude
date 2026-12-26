@@ -18,8 +18,8 @@
     <text x="34" y="224" font-weight="bold">Warm room and blankets</text>
     <text x="34" y="241" fill="#475569">monitor temperature often</text>
     <text x="34" y="268" font-weight="bold">Antihistamine at bedtime</text>
-    <text x="34" y="285" fill="#475569">sedating: help him up, as he</text>
-    <text x="34" y="301" fill="#475569">is orthostatic</text>
+    <text x="34" y="285" fill="#475569">sedating: help the client up;</text>
+    <text x="34" y="301" fill="#475569">BP drops on standing</text>
 
     <text x="319" y="104" font-weight="bold">Hot water or scrubbing scale</text>
     <text x="319" y="121" fill="#475569">friction and heat tear the barrier,</text>
@@ -31,6 +31,6 @@
     <text x="319" y="241" fill="#475569">can aggravate erythroderma</text>
     <text x="319" y="268" font-weight="bold">Restricting fluids for edema</text>
     <text x="319" y="285" fill="#475569">the edema is from low albumin;</text>
-    <text x="319" y="301" fill="#475569">he is volume depleted</text>
+    <text x="319" y="301" fill="#475569">the client is volume depleted</text>
   </g>
 </svg>

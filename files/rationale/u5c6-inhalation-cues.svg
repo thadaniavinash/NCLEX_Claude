@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" font-family="Arial, Helvetica, sans-serif">
   <title>Cues of smoke inhalation injury, from the face to the lungs</title>
   <rect width="600" height="500" fill="#ffffff"/>
-  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Reading the airway cues from top to bottom</text>
+  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Reading the airway findings from top to bottom</text>
   <!-- head -->
   <ellipse cx="300" cy="100" rx="52" ry="62" fill="#fde7d7" stroke="#475569" stroke-width="1.5"/>
   <path d="M268 78 q12 -8 24 0 M308 78 q12 -8 24 0" stroke="#57534e" stroke-width="3" fill="none" stroke-dasharray="2 2"/>

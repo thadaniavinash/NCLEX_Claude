@@ -42,5 +42,5 @@
     <text x="424" y="254">admission</text>
   </g>
   <rect x="20" y="308" width="560" height="42" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
-  <text x="300" y="334" text-anchor="middle" font-size="13" fill="#1e293b">J.M.'s screening: IGRA, hepatitis B and C negative, chest x-ray clear. Safe to start.</text>
+  <text x="300" y="334" text-anchor="middle" font-size="13" fill="#1e293b">Client's screening: IGRA, hepatitis B and C negative, chest x-ray clear. Safe to start.</text>
 </svg>

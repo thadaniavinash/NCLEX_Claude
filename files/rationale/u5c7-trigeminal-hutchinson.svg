@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" font-family="Arial, Helvetica, sans-serif">
   <title>Trigeminal nerve dermatomes and the Hutchinson sign</title>
   <rect width="600" height="450" fill="#ffffff"/>
-  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">L.T.'s rash follows V1, the ophthalmic division</text>
+  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">The client's rash follows V1, the ophthalmic division</text>
   <defs>
     <clipPath id="half"><path d="M300 50 A110 160 0 0 1 300 370 Z"/></clipPath>
   </defs>

@@ -6,7 +6,7 @@
       <rect width="6" height="6" fill="#fde2e2"/><line x1="0" y1="0" x2="0" y2="6" stroke="#f3a5a5" stroke-width="2"/>
     </pattern>
   </defs>
-  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Rule of Nines (adult): D.R.'s burns</text>
+  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Rule of Nines (adult): the client's burns</text>
 
   <!-- FRONT -->
   <g stroke="#475569" stroke-width="1.5">

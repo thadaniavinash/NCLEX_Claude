@@ -30,7 +30,7 @@
     <text x="440" y="206" text-anchor="middle" font-size="12" fill="#475569">CO binds about 200× more tightly;</text><text x="440" y="220" text-anchor="middle" font-size="12" fill="#475569">less O₂ reaches the tissues</text>
   </g>
   <!-- comparison bars -->
-  <text x="40" y="260" font-size="14" font-weight="bold" fill="#1e293b">D.R.'s blood at 0335 (COHb 19%)</text>
+  <text x="40" y="260" font-size="14" font-weight="bold" fill="#1e293b">The client's blood at 0335 (COHb 19%)</text>
   <text x="40" y="290" font-size="12.5" fill="#1e293b">Pulse oximeter</text>
   <rect x="160" y="276" width="400" height="22" fill="#e2e8f0"/>
   <rect x="160" y="276" width="392" height="22" fill="#ef4444"/>

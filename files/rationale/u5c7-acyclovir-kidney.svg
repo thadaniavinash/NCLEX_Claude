@@ -20,10 +20,10 @@
   <text x="450" y="161" text-anchor="middle" font-size="12" fill="#475569">flows out in the urine</text>
   <!-- checklist -->
   <rect x="20" y="196" width="560" height="152" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
-  <text x="34" y="220" font-size="14" font-weight="bold" fill="#14532d">Nursing safety bundle for L.T. (acyclovir 600 mg IV every 8 hours)</text>
+  <text x="34" y="220" font-size="14" font-weight="bold" fill="#14532d">Nursing safety bundle (acyclovir 600 mg IV every 8 hours)</text>
   <g font-size="13" fill="#1e293b">
     <text x="40" y="246">✓ Infuse each dose over at least 1 hour (never as a rapid IV push)</text>
-    <text x="40" y="268">✓ Keep her hydrated: 0.9% sodium chloride at 75 mL/h, encourage fluids</text>
+    <text x="40" y="268">✓ Keep the client hydrated: 0.9% sodium chloride at 75 mL/h, encourage fluids</text>
     <text x="40" y="290">✓ Strict intake and output: expect at least 0.5 mL/kg/h (30 mL/h at 60 kg)</text>
     <text x="40" y="312">✓ Serum creatinine daily; baseline 78 µmol/L</text>
     <text x="40" y="334">✓ Report a rising creatinine or falling urine output: the dose may need adjusting</text>
