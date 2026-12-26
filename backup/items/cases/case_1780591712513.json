@@ -124,7 +124,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -132,7 +142,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th placeholder=\"Header 1\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Header 2\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1115</th></tr></thead><tbody><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Temp</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.5° C</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">RR</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">26 breaths/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">B/P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">114/78 mm Hg</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pulse oximetry</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (on room air)</td></tr></tbody></table><p><br></p><br><br>"
           }
         ],
-        "intro": "<p class=\"MsoNormal\"><a name=\"_Hlk106875135\"><span lang=\"EN-US\">The nurse cares for\na 23-year-old male in the Emergency Department who is experiencing acute onset\nof shortness of breath</span></a><span lang=\"EN-US\">.<o:p></o:p></span></p>"
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     },
     {
@@ -223,7 +233,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -231,7 +251,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th placeholder=\"Header 1\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Header 2\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1115</th></tr></thead><tbody><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Temp</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.5° C</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">RR</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">26 breaths/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">B/P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">114/78 mm Hg</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pulse oximetry</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (on room air)</td></tr></tbody></table><p><br></p><br><br>"
           }
         ],
-        "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     },
     {
@@ -324,7 +344,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -342,7 +372,7 @@
             "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
           }
         ],
-        "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     },
     {
@@ -352,7 +382,7 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Administer 2L of oxygen for pulse oximetry < 93% as needed",
+            "text": "Administer oxygen at 2 L/min as needed for a pulse oximetry reading below 93%",
             "correct": true
           },
           {
@@ -392,7 +422,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -410,7 +450,7 @@
             "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
           }
         ],
-        "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     },
     {
@@ -428,7 +468,7 @@
               ]
             },
             {
-              "text": "Administer 2L of oxygen by nasal cannula",
+              "text": "Administer oxygen at 2 L/min by nasal cannula",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -456,7 +496,7 @@
               ]
             },
             {
-              "text": "Instruct client on home meds",
+              "text": "Instruct client on home medications",
               "correctIndex": 0,
               "correctIndices": [
                 2
@@ -507,7 +547,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -525,7 +575,7 @@
             "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
           }
         ],
-        "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     },
     {
@@ -611,7 +661,17 @@
           {
             "id": "nn_1780591712513",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The client states that the shortness of breath and chest tightness have resolved. The client speaks in full sentences and sits comfortably. Breath sounds are clear, with no wheezing. RR 18 breaths/min, P 88 beats/min, SpO₂ 98% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The client states that the shortness of breath and chest tightness have resolved. The client speaks in full sentences and sits comfortably. Breath sounds are clear, with no wheezing. RR 18 breaths/min, P 88 beats/min, pulse oximetry reading 98% on room air.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
           },
           {
             "id": "tab_1780591977805",
@@ -629,16 +689,16 @@
             "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
           }
         ],
-        "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+        "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
       }
     }
   ],
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Authors: Angela Davis, RN, MS, CM/DN Morgan State University",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The clients blood pressure” → “The client's blood pressure”.\nScreen 4: “Administer low-dose aspirin mg by mouth” → “Administer low-dose aspirin by mouth”.\nScreen 4: “Administer solumedrol mg IV Stat once” → “Administer methylprednisolone IV STAT once”.\nScreen 4: “Administer albuterol nebulizer treatment every 4 hours as needed” → “Administer albuterol nebulizer treatments every 20 minutes for the first hour”.\nScreen 5: “Administer solumedrol” → “Administer methylprednisolone IV”.\nScreen 5: “when the patient is” → “when the client is”.\nScreen 6: “client's status is[[drop0]]” → “client's status is [[drop0]]”.\nScreen 6: “should now[[drop1]]” → “should now [[drop1]]”.\nScreen 1: “require immediate follow-up.” → “require immediate follow-up?”.\nScreen 3 answer key corrected: the second drop-down is now “Expiratory wheezing” (it was “sleep apnea”), as the rationale says.\nScreen 6: a 1330 reassessment note was added to the chart, because the question asks for the reassessment and the chart had none (values written by Claude; please check).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The clients blood pressure” → “The client's blood pressure”.\nScreen 4: “Administer low-dose aspirin mg by mouth” → “Administer low-dose aspirin by mouth”.\nScreen 4: “Administer solumedrol mg IV Stat once” → “Administer methylprednisolone IV STAT once”.\nScreen 4: “Administer albuterol nebulizer treatment every 4 hours as needed” → “Administer albuterol nebulizer treatments every 20 minutes for the first hour”.\nScreen 5: “Administer solumedrol” → “Administer methylprednisolone IV”.\nScreen 5: “when the patient is” → “when the client is”.\nScreen 6: “client's status is[[drop0]]” → “client's status is [[drop0]]”.\nScreen 6: “should now[[drop1]]” → “should now [[drop1]]”.\nScreen 1: “require immediate follow-up.” → “require immediate follow-up?”.\nScreen 3 answer key corrected: the second drop-down is now “Expiratory wheezing” (it was “sleep apnea”), as the rationale says.\nScreen 6: a 1330 reassessment note was added to the chart, because the question asks for the reassessment and the chart had none (values written by Claude; please check).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The introduction now says that the nurse is caring for the client. “2L of oxygen” now reads “oxygen at 2 L/min” in the options. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

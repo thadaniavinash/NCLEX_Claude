@@ -42,7 +42,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse assesses the client on admission to the unit.",
         "explanation": "The most concerning findings are the dyspnea, from ascites pressing on the diaphragm and limiting lung expansion, and the decline in neurologic function (drowsy and dozing off and on, oriented to person only, agitated).<br>The BUN is slightly elevated, likely from dehydration. A low serum albumin is expected with cirrhosis and the malnutrition of alcohol use disorder. The blood pressure is only mildly elevated."
       },
@@ -51,7 +51,17 @@
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -142,7 +152,7 @@
           ],
           "firstColumnHeader": "Assessment Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Ascites, a complication of portal hypertension and the low albumin of cirrhosis, increases the abdominal girth, causes bulging flanks and peripheral edema, and can compromise breathing (dyspnea, a low pulse oximetry reading).<br>The deterioration in neurologic status (drowsiness and agitation) results from the increased ammonia level causing hepatic encephalopathy."
       },
@@ -151,7 +161,17 @@
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -224,7 +244,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Hepatic encephalopathy is a common complication of cirrhosis caused by the liver&rsquo;s inability to detoxify protein by-products. The resulting increase in ammonia is toxic to the central nervous system. Abnormal neurologic findings such as confusion, lethargy, dozing off and on, restlessness, and agitation are common indicators."
       },
@@ -233,7 +253,17 @@
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -339,16 +369,26 @@
           ],
           "firstColumnHeader": "Potential Intervention"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from Day 1 1400. The client receives the diagnosis of hepatic encephalopathy.",
-        "explanation": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when he is dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so his liver cannot make enough glucose, and his fasting glucose is already 3.9 mmol/L."
+        "explanation": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so the liver cannot make enough glucose, and the fasting glucose is already 3.9 mmol/L."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -374,20 +414,20 @@
       "question": {
         "stem": "Click to highlight the <b>3</b> orders that the nurse should implement <b>immediately</b>.",
         "type": "highlight_2",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "At 1430, the provider assesses the client, reviews the chart, and writes orders.",
         "explanation": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.<br><br><b>Note:</b> the key follows the faculty authors. In practice, the nurse would clarify the IV furosemide and the normal saline with the provider before giving them: a diuretic can worsen hepatic encephalopathy by lowering the blood volume and the potassium, and saline adds sodium in a client with ascites.",
         "highlightTabs": [
           {
             "id": "ht_umd16",
             "title": "Orders",
-            "content": "<p>1. {VS, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
+            "content": "<p>1. {Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
           }
         ],
         "maxCorrectSelections": 3,
         "highlightReasons": [
           {
-            "phrase": "VS, pulse oximetry, and neuro assessment every 4 hours and as needed",
+            "phrase": "Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed",
             "reason": "Routine monitoring, carried out as scheduled."
           },
           {
@@ -425,7 +465,17 @@
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -490,16 +540,26 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1700 and Day 2 0900, the Vital Signs from Day 1 1800 and Day 2 0800, the Day 2 Laboratory Results, and the Orders. On the second day, the nurse reviews the morning vital signs, urine output, and updated ammonia level.",
-        "explanation": "The client&rsquo;s overall condition has improved. IV furosemide and sodium restriction reduced the ascites (weight and abdominal girth down, no dyspnea, pulse oximetry reading 95% on room air), and the ammonia level and neurologic status improved after the lactulose.<br>Now that the client is alert and oriented, the nurse can explore his readiness to stop drinking. More lactulose is not needed, and restraints are not indicated."
+        "explanation": "The client&rsquo;s overall condition has improved. IV furosemide and sodium restriction reduced the ascites (weight and abdominal girth down, no dyspnea, pulse oximetry reading 95% on room air), and the ammonia level and neurologic status improved after the lactulose.<br>Now that the client is alert and oriented, the nurse can explore the client&rsquo;s readiness to stop drinking. More lactulose is not needed, and restraints are not indicated."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd16",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">Pulse oximetry reading 93% on 4 L/min oxygen. Second dose of lactulose given; 2 large, loose brown stools since the first dose. Alert, coherent, and cooperative with assessment. Urine output 400 mL since 1400.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Pulse oximetry reading 95% on room air; no dyspnea. Alert and oriented &times; 3 with no signs of agitation. Urine clear yellow at 30&ndash;40 mL/hr since 0600. Weight 62.7 kg (138 lb); abdominal girth recorded. Morning medications (propranolol and spironolactone) given. Ammonia level now 42 &micro;mol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The pulse oximetry reading is 93% on 4 L/min of oxygen. The second dose of lactulose was given. The client has had 2 large, loose brown stools since the first dose. The client is alert, coherent, and cooperative with the assessment. Urine output is 400 mL since 1400.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The pulse oximetry reading is 95% on room air, and the client has no dyspnea. The client is alert and oriented to person, place, and time, with no signs of agitation. The urine is clear and yellow at 30–40 mL/hr since 0600. The client weighs 62.7 kg (138 lb), and the abdominal girth was recorded. The morning medications (propranolol and spironolactone) were given. The ammonia level is now 42 µmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16",
@@ -519,7 +579,7 @@
           {
             "id": "ord_umd16",
             "title": "Orders",
-            "content": "<p>1. VS, pulse oximetry, and neuro assessment every 4 hours and as needed</p><p>2. Low-sodium diet</p><p>3. Record weight and abdominal girth daily</p><p>4. Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater</p><p>5. IV normal saline at 30 mL/hr</p><p>6. Lactulose 30 mL PO every 4 hours &times; 3 doses</p><p>7. Furosemide 20 mg IV</p><p>8. Spironolactone 100 mg PO daily</p>"
+            "content": "<p>1. Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed</p><p>2. Low-sodium diet</p><p>3. Record weight and abdominal girth daily</p><p>4. Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater</p><p>5. IV normal saline at 30 mL/hr</p><p>6. Lactulose 30 mL PO every 4 hours &times; 3 doses</p><p>7. Furosemide 20 mg IV</p><p>8. Spironolactone 100 mg PO daily</p>"
           }
         ],
         "intro": "The nurse is caring for a 67-year-old male client with a history of alcohol use disorder and cirrhosis admitted to the medical-surgical unit."
@@ -529,9 +589,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: Mary DiBartolo, Salisbury University. Liver failure: a 67-year-old client with alcohol use disorder, cirrhosis, ascites, and hepatic encephalopathy; priorities, orders, and response to lactulose and diuretics.",
   "availability": "all",
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, and “VS” in the orders (also on screen 5) now reads “Vital signs”. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

@@ -11,14 +11,14 @@
       "question": {
         "stem": "Click to highlight the <b>2</b> findings that require <b>immediate</b> follow-up.",
         "type": "highlight",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client&rsquo;s epigastric pain and nausea and vomiting are acute and should be followed up immediately.<br>The client has no chest pain or shortness of breath now to indicate an immediate cardiac problem, and the vital signs are normal. The cough is chronic, whereas the vomiting and epigastric pain are acute. Because the client has had intermittent chest pain, a cardiac cause is still ruled out with an ECG and troponin, which are ordered at 0415.",
         "highlightTabs": [
           {
-            "id": "ht_umd12",
+            "id": "hp1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with {epigastric pain|correct}, {nausea and vomiting|correct}. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. {VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with {epigastric pain|correct} and {nausea and vomiting|correct}. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: {T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "maxCorrectSelections": 2,
@@ -40,7 +40,7 @@
             "reason": "A long-standing symptom, not an acute change."
           },
           {
-            "phrase": "VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg",
+            "phrase": "T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg",
             "reason": "Within normal limits."
           }
         ]
@@ -50,7 +50,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -104,7 +104,7 @@
           ],
           "firstColumnHeader": "Assessment Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Epigastric pain and vomiting can be seen with all three problems. GERD and cholecystitis can cause chest pain that may mimic a heart attack.<br>GERD may cause a chronic cough after meals or when lying down at night."
       },
@@ -113,7 +113,7 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -146,16 +146,16 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
-        "explanation": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that keeps him awake at night, and a history of intermittent chest pain."
+        "explanation": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that interferes with sleep at night, and a history of intermittent chest pain."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -196,7 +196,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Progress Notes. The provider makes a diagnosis of probable gastroesophageal reflux disease.",
         "explanation": "The client&rsquo;s nausea and vomiting should be treated, and the reflux pain is treated by reducing stomach acid with a proton pump inhibitor (opioids are not used for reflux pain), and the sodium and potassium levels monitored because vomiting can cause electrolyte imbalances. The client should be taught lifestyle changes, including weight management, eating the evening meal early, and not eating before going to bed.<br>The client has no diarrhea, so a stool culture is not needed, and a CBC and abdominal CT scan are not needed to manage probable GERD."
       },
@@ -205,12 +205,12 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           },
           {
             "id": "pn_umd12",
             "title": "Progress Notes",
-            "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+            "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -255,7 +255,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0415, the Orders, and the Laboratory Results. The nurse receives orders.",
         "explanation": "The client should avoid foods and drinks that trigger reflux, typically fatty foods and caffeinated and carbonated beverages. Small meals decrease pressure on the lower esophageal sphincter, and eating close to bedtime should be avoided. Maintaining a healthy weight and sleeping with the head of the bed elevated are recommended.<br>Aspirin is contraindicated because it irritates the lining of the esophagus and stomach. Sleeping on the right side tends to worsen reflux (the left side is preferred)."
       },
@@ -264,12 +264,12 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">An IV line was placed, and 0.9% sodium chloride was started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg were given IV. The 12-lead ECG shows normal sinus rhythm. The troponin is within normal limits. Blood was drawn for laboratory tests.</span></p>"
           },
           {
             "id": "pn_umd12",
             "title": "Progress Notes",
-            "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+            "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
           },
           {
             "id": "ord_umd12",
@@ -308,7 +308,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0445. The nurse educates the client about lifestyle management.",
         "explanation": "The client should avoid foods and drinks that trigger reflux. Common triggers include fatty or fried foods, tomato sauce, alcohol, chocolate, mint, garlic, onion, and caffeine. Nonfat milk is not a trigger."
       },
@@ -317,12 +317,12 @@
           {
             "id": "nn_umd12",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">Client reports pain 1/10. No nausea or vomiting. Potassium replacement started per protocol. Taught client about diet, positioning after eating, and weight management.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">An IV line was placed, and 0.9% sodium chloride was started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg were given IV. The 12-lead ECG shows normal sinus rhythm. The troponin is within normal limits. Blood was drawn for laboratory tests.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">The client rates the pain at 1/10 and reports no nausea or vomiting. Potassium replacement was started per protocol. The client was taught about diet, positioning after eating, and weight management.</span></p>"
           },
           {
             "id": "pn_umd12",
             "title": "Progress Notes",
-            "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+            "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
           },
           {
             "id": "ord_umd12",
@@ -342,9 +342,9 @@
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Gastroesophageal reflux disease: a 47-year-old client in the emergency department with epigastric pain and vomiting; focused assessment, treatment, and lifestyle teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The passage students highlight on screen 1 matches the new note, with the same phrases, answers and reasons. “Him” was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

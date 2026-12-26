@@ -54,7 +54,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Fever, abdominal pain, and an elevated WBC count in the serum and in the dialysate effluent indicate peritonitis, a potentially life-threatening complication of peritoneal dialysis. Erythema and creamy yellow exudate around the catheter exit site indicate a possible exit-site infection, which may be the source of the peritonitis.<br>Although the urea and creatinine are high for a person without kidney failure, they are typical for a client with ESRD on peritoneal dialysis. The blood pressure and heart rate are only slightly elevated, and the respiratory rate is within the normal range for an adult."
       },
@@ -62,8 +62,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -144,7 +149,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "C-reactive protein is an inflammatory marker that rises with infection and inflammation, and an elevated WBC count and neutrophil percentage indicate infection: these support peritonitis.<br>Elevated urea, creatinine, potassium, and phosphate are common in ESRD because the kidneys cannot excrete waste products. The low hemoglobin (anemia) results from the kidneys&rsquo; inability to produce erythropoietin."
       },
@@ -152,8 +157,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -195,7 +205,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The client is diagnosed with peritonitis.",
         "explanation": "About 11% of clients with ESRD who develop peritonitis develop sepsis, the body&rsquo;s dysregulated immune response to an infection. In sepsis, inflammatory mediators impair blood flow to organs such as the brain and heart, which can lead to tissue damage and organ failure. At its most severe, the response causes dangerously low blood pressure (septic shock), with a mortality of about one third."
       },
@@ -203,8 +213,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -292,7 +307,7 @@
           ],
           "firstColumnHeader": "Potential Order"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Microbiology results.",
         "explanation": "<b>Appropriate:</b> Daily weights assess for the hypervolemia of ESRD; inflammation of the peritoneum can reduce the efficacy of peritoneal dialysis. Blood cultures assess for bacteremia, which may require IV antibiotics in addition to intraperitoneal antibiotics. Catheter care treats the infection; the catheter may need to be replaced if the infection does not clear. Gentamicin is a broad-spectrum antibiotic that treats gram-negative bacteria, and intraperitoneal delivery is more effective than IV for peritonitis; the antibiotic is adjusted once sensitivities are known. Epoetin alfa treats the anemia of ESRD. Calcium carbonate, a phosphate binder, is taken with each meal to prevent absorption of phosphate from the gut, which helps keep the calcium level up.<br><b>Not appropriate:</b> IV D5 &frac12; NS with KCl at 120 mL/hr would cause hypervolemia and hyperkalemia in a client who is oliguric or anuric. Empiric treatment of peritoneal dialysis peritonitis covers both gram-positive and gram-negative organisms until cultures return; vancomycin alone does not treat the gram-negative rods seen on the Gram stain. Enoxaparin is cleared by the kidneys, so it accumulates in ESRD and increases the risk of bleeding; when anticoagulation is needed, unfractionated heparin is preferred."
       },
@@ -300,8 +315,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -374,7 +394,7 @@
           ],
           "firstColumnHeader": "Task"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse leads a team that includes a practical nurse (LPN/RPN) and an unlicensed assistive personnel (UAP) and plans the client&rsquo;s care based on the most effective use of the team&rsquo;s skill mix.",
         "explanation": "The UAP provides basic care, such as hygiene, and collects limited data such as vital signs and weights. The practical nurse (LPN/RPN) performs nursing care in routine situations, such as uncomplicated wound and catheter care.<br>The practical nurse cannot implement nonroutine care such as intraperitoneal antibiotics, catheter care teaching, or a dialysate exchange for this client; those tasks are done by the RN."
       },
@@ -382,8 +402,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -462,7 +487,7 @@
           ],
           "firstColumnHeader": "Statement"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse teaches the client about peritoneal dialysis catheter care to help prevent future infections.",
         "explanation": "Hand hygiene and clean gloves, stabilizing the catheter during cleaning, applying the prescribed antibiotic cream at each dressing change, and avoiding petroleum-based products (which can damage the catheter) all show understanding.<br>Crusts or scabs should not be picked off before washing, because this can tear the skin and increase the risk of infection. The exit site is cleaned gently with a liquid antibacterial soap and a clean cloth; vigorous scrubbing with antiseptics can dry and crack the skin. The exit site should not be left open to air; it is covered with sterile gauze, changed each time the site is cleaned."
       },
@@ -470,8 +495,13 @@
         "tabs": [
           {
             "id": "adm_umd11",
-            "title": "Admission Note",
-            "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
           },
           {
             "id": "labs_umd11",
@@ -491,9 +521,9 @@
   "disorder": "Unit 7 (Urinary Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Laura Sessions, Towson University. ESRD and dialysis: a 35-year-old client on peritoneal dialysis with peritonitis; differentiating ESRD and infection, orders, delegation, and catheter-care teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4 row is now \"Vancomycin IV as the only antibiotic\" (not appropriate); rationale explains empiric gram-positive and gram-negative coverage.\nEnoxaparin rationale now says unfractionated heparin is preferred in ESRD.\nDelegation uses \"practical nurse (LPN/RPN)\"; keys follow the source. Please confirm against Ontario scope.\nDialysate reference ranges added (WBC < 100 cells/µL, neutrophils < 50%).\nScreen 6 \"exit site open to air = does not understand\" kept; practice varies once the site is healed. Please confirm with your program.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4 row is now \"Vancomycin IV as the only antibiotic\" (not appropriate); rationale explains empiric gram-positive and gram-negative coverage.\nEnoxaparin rationale now says unfractionated heparin is preferred in ESRD.\nDelegation uses \"practical nurse (LPN/RPN)\"; keys follow the source. Please confirm against Ontario scope.\nDialysate reference ranges added (WBC < 100 cells/µL, neutrophils < 50%).\nScreen 6 \"exit site open to air = does not understand\" kept; practice varies once the site is healed. Please confirm with your program.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now two tabs, Health History and Physical Assessment, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

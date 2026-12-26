@@ -38,7 +38,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse reviews the diagnostic and laboratory findings.",
         "explanation": "Sinus tachycardia with ST-segment elevation on the ECG indicates damage to the cardiac muscle and must be addressed immediately. An elevated troponin T is specific for myocardial injury.<br>Creatine kinase MB can be used as a test for myocardial cell death but is also found in other tissues, so it is not specific to the myocardium. The cholesterol is elevated but is not diagnostic of a myocardial infarction. The platelet and white blood cell counts are normal."
       },
@@ -47,7 +47,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -128,7 +138,7 @@
           ],
           "firstColumnHeader": "Client Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Obesity, elevated cholesterol, and crushing chest pain are associated with all three acute coronary syndromes. Cardiac biomarkers (troponin, CK-MB) are elevated with myocardial infarction (STEMI and NSTEMI) but not with unstable angina.<br>ST elevation indicates significant cardiac damage and is the finding that defines an ST-elevation myocardial infarction (STEMI)."
       },
@@ -137,7 +147,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -197,7 +217,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client&rsquo;s laboratory results and symptoms are congruent with a STEMI. A STEMI occurs when an unstable plaque in the wall of a coronary artery suddenly ruptures and a clot builds up over it. The clot totally blocks the artery, and the blood supply to that part of the heart is lost. It is the plaque that ruptures, not the artery, so the infarction is caused by a blockage of the coronary artery; spasm causes variant (Prinzmetal) angina."
       },
@@ -206,7 +226,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -278,7 +308,7 @@
           ],
           "firstColumnHeader": "Potential Medication"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The client receives a diagnosis of ST-elevation myocardial infarction.",
         "explanation": "Acute care for a STEMI includes pain management, restoring perfusion, and limiting ischemic damage. Analgesics, typically morphine, are given for pain. Ischemia is limited by decreasing myocardial oxygen demand: beta blockers lower the heart rate and blood pressure. Reperfusion therapy can be medical or mechanical; medical therapy is a fibrinolytic to dissolve the clot blocking the artery, and anticoagulants prevent the obstruction from worsening.<br>A fluid bolus would increase the cardiac workload, and there is no evidence of infection requiring antibiotics."
       },
@@ -287,7 +317,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -347,7 +387,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Orders.",
         "explanation": "Tenecteplase is a tissue plasminogen activator that dissolves the clot blocking the coronary artery. When fibrinolysis is the reperfusion strategy for a STEMI, the standard of care is to give it within 30 minutes of arrival (door-to-needle time). Primary PCI within 90 minutes is preferred when a catheterization laboratory is available; this hospital has none, so the fibrinolytic is given within 30 minutes."
       },
@@ -356,7 +396,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -427,7 +477,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1025 and 1030. The nurse reassesses the client after initiating the chest pain protocol and giving tenecteplase.",
         "explanation": "The blood pressure, pulse oximetry reading, and pain level have all improved after oxygen by nasal cannula, nitroglycerin, morphine, and tenecteplase.<br>The heart rate has increased (110 to 120), which could indicate the heart muscle attempting to pump more oxygenated blood to the tissues. The respiratory rate is unchanged."
       },
@@ -436,7 +486,17 @@
           {
             "id": "nn_umd06",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1025:</span><span class=\"nurse-note-text\">Orders received. Tenecteplase given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">VS: T 37.2° C; HR 120 beats/min; RR 22 breaths/min; BP 150/85 mm Hg; pulse oximetry reading 95% on 2 L/min via nasal cannula; pain 6/10.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1025:</span><span class=\"nurse-note-text\">The orders were received. Tenecteplase was given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Vital signs: T 37.2° C, HR 120 beats/min, RR 22 breaths/min, BP 150/85 mm Hg, pulse oximetry reading 95% on 2 L/min of oxygen via nasal cannula, pain 6/10.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
           },
           {
             "id": "dx_umd06",
@@ -461,9 +521,9 @@
   "disorder": "Unit 2 (Cardiovascular Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Kadriyya Clark, Community College of Baltimore County. Chest pain (MI): a 60-year-old client with an anterior STEMI; the nurse interprets the ECG and biomarkers, gives fibrinolytic therapy, and evaluates the response.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 93% to 88%, so starting oxygen fits current ACS guidelines (oxygen when SpO₂ < 90%).\nEnoxaparin written as the fibrinolysis regimen (30 mg IV bolus, then 1 mg/kg SC, maximum 100 mg); drop-down choice updated.\nAdded that the hospital has no catheterization lab, which explains fibrinolysis within 30 minutes.\nScreen 3 key \"blockage\" kept (the source had no key); rationale now explains plaque rupture vs blockage. Please confirm.\nThe CS6 bow-tie (stand-alone, still hidden) still keys oxygen and aspirin wording; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 93% to 88%, so starting oxygen fits current ACS guidelines (oxygen when SpO₂ < 90%).\nEnoxaparin written as the fibrinolysis regimen (30 mg IV bolus, then 1 mg/kg SC, maximum 100 mg); drop-down choice updated.\nAdded that the hospital has no catheterization lab, which explains fibrinolysis within 30 minutes.\nScreen 3 key \"blockage\" kept (the source had no key); rationale now explains plaque rupture vs blockage. Please confirm.\nThe CS6 bow-tie (stand-alone, still hidden) still keys oxygen and aspirin wording; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

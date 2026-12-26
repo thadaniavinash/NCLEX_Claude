@@ -37,7 +37,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse reviews the client&rsquo;s laboratory report.",
         "explanation": "As HIV replicates, the CD4 count declines because the virus destroys CD4 T cells. When the CD4 count falls below 500 cells/&micro;L, the person becomes susceptible to opportunistic infections, and a count below 200 cells/&micro;L means the client&rsquo;s HIV infection has progressed to AIDS. The elevated WBC count indicates that the client has an infection.<br>The hematocrit, platelets, potassium, and sodium are within normal limits."
       },
@@ -46,7 +46,17 @@
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -80,7 +90,7 @@
             "correct": false
           },
           {
-            "text": "Stopped taking his medication",
+            "text": "Stopped taking antiretroviral medications",
             "correct": true
           },
           {
@@ -88,7 +98,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Discontinuing HIV medications allows the viral load to increase. As the viral load increases, the CD4 T-cell count decreases, making the client vulnerable to opportunistic infections; AIDS is diagnosed when the CD4 count falls below 200 cells/&micro;L.<br>Taking antiretroviral medications, the client&rsquo;s age, and the use of over-the-counter medications are not risks for opportunistic infection."
       },
@@ -97,7 +107,17 @@
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -160,7 +180,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse reviews the client&rsquo;s chart.",
         "explanation": "The priority is the client&rsquo;s oxygenation: oxygen should be started immediately. Clients with HIV and a CD4 count below 200 cells/&micro;L are susceptible to opportunistic infections, and the next priority is to treat the infection.<br>The client will need to resume antiretroviral therapy to restore immunity, but that improvement occurs more slowly. The fever needs to be treated, but treating the infection is most important to recovery."
       },
@@ -169,7 +189,17 @@
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -243,16 +273,26 @@
           ],
           "firstColumnHeader": "Potential Order"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Diagnostic Results. The client is diagnosed with <i>Pneumocystis</i> pneumonia (PCP).",
-        "explanation": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work, without insurance, and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP."
+        "explanation": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -311,7 +351,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse teaches the client how to reduce the risk of opportunistic infections.",
         "explanation": "Hand washing is a major strategy to prevent infection, and untreated water carries waterborne diseases. Clients with HIV should be tested routinely for tuberculosis and sexually transmitted infections, and a yearly influenza vaccine is recommended for immunocompromised clients. Regular viral load testing shows how well the treatment is controlling the virus, and a daily antiretroviral regimen preserves immune function and reduces complications.<br>Repeat HIV tests are not needed once the diagnosis is made, and a monthly CBC is not needed."
       },
@@ -320,7 +360,17 @@
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -420,7 +470,7 @@
           ],
           "firstColumnHeader": "Client Statement"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse assesses the client&rsquo;s understanding of the teaching on reducing the risk of opportunistic infections.",
         "explanation": "The statements showing understanding reflect behaviors that control infection and maintain health with HIV: recognizing the meaning of a low CD4 count, avoiding crowds, hand hygiene, safe sex, staying current with vaccinations, good nutrition, and completing the full course of antibiotics.<br>Protective measures such as wearing a mask in crowded settings continue while the CD4 count is low, even when the client feels better. Repeat HIV tests are not needed once HIV has been diagnosed."
       },
@@ -429,7 +479,17 @@
           {
             "id": "nn_umd14",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "labs_umd14",
@@ -449,9 +509,9 @@
   "disorder": "Unit 4 (Inflammation and Immune Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Denyce Watties-Daniels, Coppin State University. HIV with an opportunistic infection: a 25-year-old client who stopped antiretroviral therapy develops Pneumocystis pneumonia; priorities, orders, and prevention teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. “His” was removed from an option on screen 2.\nScreen 4 rationale: “without insurance” removed, because the chart does not say so. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

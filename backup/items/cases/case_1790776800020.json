@@ -49,7 +49,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The nurse assesses the client&rsquo;s airway, breathing, and circulation. The respiratory rate is high and the SpO<sub>2</sub> is low despite oxygen. Absent breath sounds and cyanosis indicate respiratory compromise and require immediate intervention. Pain that increases with inspiration requires further assessment and intervention.<br>The heart rate, blood pressure, and temperature are within normal limits, and the bruising from the seat belt is expected after the collision."
       },
@@ -58,7 +58,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -66,7 +71,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1500</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">138/90 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">89% on 4 L/min nasal cannula</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     },
     {
@@ -148,7 +153,7 @@
           ],
           "firstColumnHeader": "Client Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1530, the Vital Signs, and the Laboratory Results. The nurse reassesses the client.",
         "explanation": "Pulmonary contusion, cardiac tamponade, and pneumothorax may all result from severe chest trauma and may present with labored breathing and chest pain. All can cause tachycardia and hypotension, by different mechanisms: a pulmonary contusion is associated with bleeding that can lead to shock, while a tension pneumothorax and cardiac tamponade decrease cardiac output. Respiratory acidosis with hypoxemia is seen with pulmonary contusion and pneumothorax, but not with cardiac tamponade. Jugular venous distention occurs with both cardiac tamponade and tension pneumothorax, because both obstruct the return of blood to the heart. Asymmetrical chest movement, absent breath sounds, and tracheal deviation are signs of a tension pneumothorax."
       },
@@ -157,7 +162,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -170,7 +180,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     },
     {
@@ -223,7 +233,7 @@
             ]
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client is most likely experiencing a tension pneumothorax, as most evidenced by the respiratory assessment: increasing shortness of breath, hypoxemia, absent breath sounds on the left, and tracheal deviation."
       },
@@ -232,7 +242,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -245,7 +260,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     },
     {
@@ -279,7 +294,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse notifies the provider of the client&rsquo;s condition.",
         "explanation": "The client is most likely experiencing a tension pneumothorax. The nurse prepares for immediate needle decompression to relieve the pressure in the chest. Treatment then includes inserting a chest tube connected to suction through a chest drainage system to re-expand the lung. A tension pneumothorax is a clinical diagnosis: decompression is never delayed for an X-ray, which is done after the chest tube is placed to confirm its position and the re-expansion of the lung. Pain medication is given for the chest tube insertion, but it never delays the decompression.<br>Whether the client needs blood is decided if shock or evidence of internal bleeding persists after the pneumothorax is evacuated. A thoracentesis drains fluid, not air, so it does not treat a pneumothorax."
       },
@@ -288,7 +303,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -301,7 +321,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     },
     {
@@ -367,7 +387,7 @@
           ],
           "firstColumnHeader": "Nursing Action"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1545, the Vital Signs, and the Diagnostic Results. The client is diagnosed with a tension pneumothorax, and the provider has placed a chest tube.",
         "explanation": "The nurse administers pain medication before and after chest tube insertion and as needed. The nurse monitors the water seal chamber for fluctuations (tidaling), which show the system is functioning. Drainage is recorded as output. A chest X-ray in the morning documents re-expansion of the lung.<br>The drainage system is kept below the level of the chest to promote drainage. The client is stuporous and should not ambulate. An occlusive dressing at the insertion site keeps air from leaking around the tube; it is not changed routinely, to avoid air entering the chest cavity."
       },
@@ -376,7 +396,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. Chest tube connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations noted in the water seal chamber. Chest X-ray obtained after the chest tube was placed. 20 mL of light red drainage collected in the drainage chamber. Breath sounds clear on the right. Diminished breath sounds on the left.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. The chest tube was connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations were noted in the water seal chamber. A chest X-ray was obtained after the chest tube was placed. The drainage chamber contains 20 mL of light red drainage. Breath sounds are clear on the right and diminished on the left.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -394,7 +419,7 @@
             "content": "<p><b>Chest X-ray (1545):</b> fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.</p>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     },
     {
@@ -441,7 +466,7 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1600 and the Vital Signs. The nurse reassesses the client.",
         "explanation": "The vital signs, SpO<sub>2</sub> on less oxygen, symmetrical chest movement, and pink lips and fingertips show the client is improving. The nurse continues to monitor the client, including the breath sounds, for improved airflow in the affected lung.<br>A blood gas may not be needed if the client continues to improve. There is no need to check for air leaks, since the system appears to be functioning."
       },
@@ -450,7 +475,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. Chest tube connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations noted in the water seal chamber. Chest X-ray obtained after the chest tube was placed. 20 mL of light red drainage collected in the drainage chamber. Breath sounds clear on the right. Diminished breath sounds on the left.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1600:</span><span class=\"nurse-note-text\">Resting in bed. Chest tube draining a small amount of light red drainage in the collection chamber. Symmetrical chest movement noted. Lips and fingertips are pink.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. The chest tube was connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations were noted in the water seal chamber. A chest X-ray was obtained after the chest tube was placed. The drainage chamber contains 20 mL of light red drainage. Breath sounds are clear on the right and diminished on the left.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1600:</span><span class=\"nurse-note-text\">The client is resting in bed. The chest tube is draining a small amount of light red drainage into the collection chamber. Chest movement is symmetrical. The lips and fingertips are pink.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -468,16 +498,16 @@
             "content": "<p><b>Chest X-ray (1545):</b> fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.</p>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     }
   ],
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Denyce Watties-Daniels, Coppin State University. Tension pneumothorax: a 58-year-old client with rib fractures after a motor vehicle collision; recognizing deterioration, needle decompression and chest tube care.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nChest X-ray moved to after decompression and chest tube; screen 4 option now \"Obtain a chest X-ray after the chest tube is placed\".\nScreen 4: the urinary catheter option is now \"Prepare the client for a thoracentesis\" (not anticipated).\nMuffled heart sounds (a tamponade sign) replaced by jugular venous distention in the chart and the screen 2 grid.\nScreen 5: drainage is measured hourly at first (was every shift); unexplained right-sided crackles removed; 1600 SpO₂ now 97% on 2 L/min.\nScreen 3 uses rationale scoring as in the source. The CS20 bow-tie (stand-alone, still hidden) still keys the chest X-ray as an action; not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “80 mm Hg” → “62 mm Hg”.\nScreen 4: “The nurse administers pain medication before the provider decompresses the chest and inserts the chest tube.” → “Pain medication is given for the chest tube insertion, but it never delays the decompression.”.\nAll screens: “Medicated with morphine. The provider used a 14-gauge needle to decompress the chest and inserted a 28 Fr chest tube” → “The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted”.\nAll screens: “fractures of the left 6th and 7th ribs; large left tension pneumothorax.” → “fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nChest X-ray moved to after decompression and chest tube; screen 4 option now \"Obtain a chest X-ray after the chest tube is placed\".\nScreen 4: the urinary catheter option is now \"Prepare the client for a thoracentesis\" (not anticipated).\nMuffled heart sounds (a tamponade sign) replaced by jugular venous distention in the chart and the screen 2 grid.\nScreen 5: drainage is measured hourly at first (was every shift); unexplained right-sided crackles removed; 1600 SpO₂ now 97% on 2 L/min.\nScreen 3 uses rationale scoring as in the source. The CS20 bow-tie (stand-alone, still hidden) still keys the chest X-ray as an action; not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “80 mm Hg” → “62 mm Hg”.\nScreen 4: “The nurse administers pain medication before the provider decompresses the chest and inserts the chest tube.” → “Pain medication is given for the chest tube insertion, but it never delays the decompression.”.\nAll screens: “Medicated with morphine. The provider used a 14-gauge needle to decompress the chest and inserted a 28 Fr chest tube” → “The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted”.\nAll screens: “fractures of the left 6th and 7th ribs; large left tension pneumothorax.” → “fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab (on every screen); the other notes are in full sentences. The introduction now says that the nurse is caring for the client. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

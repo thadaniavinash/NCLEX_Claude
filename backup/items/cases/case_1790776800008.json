@@ -45,7 +45,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse reviews the client&rsquo;s initial assessment.",
         "explanation": "Impaired gas exchange, shown by tachypnea, accessory muscle use, coarse crackles, and green-tinged sputum, is the priority.<br>The client is afebrile at 37.2° C. A barrel chest reflects long-standing hyperinflation, and the smoking history and medication noncompliance are less acute, nonurgent findings that do not require priority nursing intervention."
       },
@@ -54,7 +54,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -124,7 +134,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
         "explanation": "Clinical manifestations of COPD include dyspnea, cough, an increased anteroposterior diameter (barrel chest), and expiratory wheezing. A barrel chest is not a manifestation of pneumonia, asthma, or pulmonary embolism. Green (purulent) sputum fits a bacterial COPD exacerbation or pneumonia. Digital clubbing is not a feature of COPD itself; it suggests another cause, such as lung cancer.<br>Dyspnea occurs with all four conditions. Wheezing is rare with pulmonary embolism, and the cough is dry or blood-tinged."
       },
@@ -133,7 +143,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -167,7 +187,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
         "explanation": "The client has a known history of COPD (emphysema), is hypoxic, uses accessory muscles to breathe, and reports worsening shortness of breath. Based on these signs, symptoms, and clinical manifestations, the client is most likely experiencing a COPD exacerbation."
       },
@@ -176,7 +196,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -218,7 +248,7 @@
             "correct": true
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse anticipates the provider&rsquo;s orders and considers possible nursing interventions.",
         "explanation": "The client is experiencing a COPD exacerbation. A high-Fowler&rsquo;s position maximizes lung expansion and eases the work of breathing. An incentive spirometer is not effective while the client is in severe respiratory distress; airway clearance is reconsidered once the exacerbation settles. Ipratropium bromide with albuterol and methylprednisolone relieve the airway narrowing and inflammation causing the exacerbation.<br>Uncontrolled high-flow oxygen in a client with COPD can cause carbon dioxide retention (CO<sub>2</sub> narcosis); oxygen is titrated to a target saturation instead. Ondansetron is not indicated because the client has no nausea or vomiting."
       },
@@ -227,7 +257,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -261,7 +301,7 @@
             "correct": false
           }
         ],
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1015 and the Medication Orders. The ipratropium bromide and albuterol treatment is given.",
         "explanation": "IV methylprednisolone is ordered now and will reduce airway inflammation to ease breathing. The antibiotic can be given after the corticosteroid.<br>Albuterol was just given with the ipratropium nebulizer; the client needs to be reassessed to determine whether another PRN dose is needed. The client reports 0/10 pain, so acetaminophen is not needed at this time."
       },
@@ -270,7 +310,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">Client has increasing dyspnea and prefers to sit up in the chair. Requesting &ldquo;rescue inhaler.&rdquo; Provider notified. Oxygen 1 L/min by nasal cannula started, titrated to a pulse oximetry reading of 88&ndash;92%. IV started. Ipratropium bromide and albuterol nebulizer treatment started.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client has increasing dyspnea, prefers to sit up in the chair, and is requesting the “rescue inhaler.” The provider was notified. Oxygen was started at 1 L/min by nasal cannula and titrated to a pulse oximetry reading of 88–92%. An IV line was started. An ipratropium bromide and albuterol nebulizer treatment was started.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -350,7 +400,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1045. The nurse administers the ordered medications and reassesses the client at 1045.",
         "explanation": "The client&rsquo;s respiratory rate, breath sounds (crackles now in the upper and lower fields), heart rate, oxygen saturation, and blood pressure have all declined despite the ordered medications. The client no longer has expiratory wheezing, and the temperature is unchanged.<br>The nurse should promptly alert the provider, as the client&rsquo;s respiratory status is rapidly deteriorating."
       },
@@ -359,7 +409,17 @@
           {
             "id": "nn_umd08",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">Client has increasing dyspnea and prefers to sit up in the chair. Requesting &ldquo;rescue inhaler.&rdquo; Provider notified. Oxygen 1 L/min by nasal cannula started, titrated to a pulse oximetry reading of 88&ndash;92%. IV started. Ipratropium bromide and albuterol nebulizer treatment started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1045:</span><span class=\"nurse-note-text\">Ipratropium bromide and albuterol nebulizer and IV methylprednisolone completed. Assisted client onto the bed and placed in high-Fowler&rsquo;s position. Coarse crackles in bilateral upper and lower lung fields; no expiratory wheezing. Client continues to report &ldquo;severe&rdquo; shortness of breath.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client has increasing dyspnea, prefers to sit up in the chair, and is requesting the “rescue inhaler.” The provider was notified. Oxygen was started at 1 L/min by nasal cannula and titrated to a pulse oximetry reading of 88–92%. An IV line was started. An ipratropium bromide and albuterol nebulizer treatment was started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1045:</span><span class=\"nurse-note-text\">The ipratropium bromide and albuterol nebulizer treatment and the IV methylprednisolone were completed. The client was assisted onto the bed and placed in high-Fowler's position. Coarse crackles are heard in the upper and lower lung fields bilaterally, with no expiratory wheezing. The client continues to report “severe” shortness of breath.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
           },
           {
             "id": "vs_umd08",
@@ -379,9 +439,9 @@
   "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Suzana Jarquin, Frederick Community College. COPD I: a 74-year-old client with a COPD exacerbation in the emergency department; differentiating COPD from other respiratory conditions, priorities, and response to treatment.",
   "availability": "all",
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T19:29:52.568Z",
   "authorReview": {
-    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nDigital clubbing removed from the chart (not a feature of COPD); screen 1 option is now \"Barrel chest appearance\" and the screen 2 row is now \"Green-tinged sputum\" (COPD and pneumonia).\nLow-flow oxygen (1 L/min, target 88–92%) now starts at 1015; the 1045 reading is 88% on 2 L/min.\nScreen 4: incentive spirometer is now NOT included during the acute exacerbation.\nAcetaminophen order changed to every 6 hours as needed for mild pain or fever (the client had no back pain).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Changed by Claude on 14 Oct 2026; please double-check:\nDigital clubbing removed from the chart (not a feature of COPD); screen 1 option is now \"Barrel chest appearance\" and the screen 2 row is now \"Green-tinged sputum\" (COPD and pneumonia).\nLow-flow oxygen (1 L/min, target 88–92%) now starts at 1015; the 1045 reading is 88% on 2 L/min.\nScreen 4: incentive spirometer is now NOT included during the acute exacerbation.\nAcetaminophen order changed to every 6 hours as needed for mild pain or fever (the client had no back pain).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:23:00.000Z"
   }
 }

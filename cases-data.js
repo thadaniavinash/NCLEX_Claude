@@ -594,7 +594,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -602,7 +612,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th placeholder=\"Header 1\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Header 2\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1115</th></tr></thead><tbody><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Temp</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.5° C</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">RR</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">26 breaths/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">B/P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">114/78 mm Hg</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pulse oximetry</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (on room air)</td></tr></tbody></table><p><br></p><br><br>"
             }
           ],
-          "intro": "<p class=\"MsoNormal\"><a name=\"_Hlk106875135\"><span lang=\"EN-US\">The nurse cares for\na 23-year-old male in the Emergency Department who is experiencing acute onset\nof shortness of breath</span></a><span lang=\"EN-US\">.<o:p></o:p></span></p>"
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       },
       {
@@ -693,7 +703,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -701,7 +721,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th placeholder=\"Header 1\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Header 2\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1115</th></tr></thead><tbody><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Temp</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.5° C</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">RR</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">26 breaths/min</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">B/P</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">114/78 mm Hg</td></tr><tr><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pulse oximetry</td><td placeholder=\"Cell\" style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (on room air)</td></tr></tbody></table><p><br></p><br><br>"
             }
           ],
-          "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       },
       {
@@ -794,7 +814,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -812,7 +842,7 @@ window.NCLEX_CASES = [
               "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
             }
           ],
-          "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       },
       {
@@ -822,7 +852,7 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Administer 2L of oxygen for pulse oximetry < 93% as needed",
+              "text": "Administer oxygen at 2 L/min as needed for a pulse oximetry reading below 93%",
               "correct": true
             },
             {
@@ -862,7 +892,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -880,7 +920,7 @@ window.NCLEX_CASES = [
               "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
             }
           ],
-          "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       },
       {
@@ -898,7 +938,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Administer 2L of oxygen by nasal cannula",
+                "text": "Administer oxygen at 2 L/min by nasal cannula",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -926,7 +966,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Instruct client on home meds",
+                "text": "Instruct client on home medications",
                 "correctIndex": 0,
                 "correctIndices": [
                   2
@@ -977,7 +1017,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -995,7 +1045,7 @@ window.NCLEX_CASES = [
               "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
             }
           ],
-          "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       },
       {
@@ -1081,7 +1131,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1780591712513",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Client reports shortness of breath and chest tightness that has progressively worsened for the past 2 to 3 days. He has a history of seasonal allergies, is a non-smoker, and lives at home with his mother who is a current smoker. Denies fever or vomiting. Describes feeling fatigued and has a dry cough at night.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Audible and expiratory wheezing auscultated throughout lung fields bilaterally. Increased respiratory rate noted, capillary refill &lt; 3 seconds, skin warm to touch. Chest wall is symmetrical with no deformity. Client sits upright and leans forward resting his hands on his knees in tripod position and speaks only a few words between breaths. Tenderness on palpation of chest wall. Trachea is midline with no deviation. Labs drawn. CXR ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The client states that the shortness of breath and chest tightness have resolved. The client speaks in full sentences and sits comfortably. Breath sounds are clear, with no wheezing. RR 18 breaths/min, P 88 beats/min, SpO₂ 98% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department. The health history was completed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray was ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The client states that the shortness of breath and chest tightness have resolved. The client speaks in full sentences and sits comfortably. Breath sounds are clear, with no wheezing. RR 18 breaths/min, P 88 beats/min, pulse oximetry reading 98% on room air.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and chest tightness that have progressively worsened over the past 2 to 3 days. The client reports feeling fatigued and having a dry cough at night. The client reports no fever or vomiting.</p><p><b>Medical history:</b> The client has seasonal allergies.</p><p><b>Social history:</b> The client does not smoke. The client lives at home with the client's mother, who currently smokes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> Audible expiratory wheezing is heard throughout the lung fields bilaterally. The respiratory rate is increased. The client sits upright, leaning forward with hands on the knees (tripod position), and speaks only a few words between breaths. The trachea is midline.</p><p><b>Chest wall:</b> The chest wall is symmetrical, with no deformity, and is tender on palpation.</p><p><b>Skin and circulation:</b> The skin is warm to the touch. Capillary refill is less than 3 seconds.</p>"
             },
             {
               "id": "tab_1780591977805",
@@ -1099,17 +1159,17 @@ window.NCLEX_CASES = [
               "content": "Chest-X Ray results show hyperinflation of lungs with flattened bases at the diaphragm."
             }
           ],
-          "intro": "The nurse cares for a 23-year-old male in the Emergency Department who is experiencing acute onset of shortness of breath."
+          "intro": "The nurse in the emergency department is caring for a 23-year-old male client with acute onset of shortness of breath."
         }
       }
     ],
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Authors: Angela Davis, RN, MS, CM/DN Morgan State University",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The clients blood pressure” → “The client's blood pressure”.\nScreen 4: “Administer low-dose aspirin mg by mouth” → “Administer low-dose aspirin by mouth”.\nScreen 4: “Administer solumedrol mg IV Stat once” → “Administer methylprednisolone IV STAT once”.\nScreen 4: “Administer albuterol nebulizer treatment every 4 hours as needed” → “Administer albuterol nebulizer treatments every 20 minutes for the first hour”.\nScreen 5: “Administer solumedrol” → “Administer methylprednisolone IV”.\nScreen 5: “when the patient is” → “when the client is”.\nScreen 6: “client's status is[[drop0]]” → “client's status is [[drop0]]”.\nScreen 6: “should now[[drop1]]” → “should now [[drop1]]”.\nScreen 1: “require immediate follow-up.” → “require immediate follow-up?”.\nScreen 3 answer key corrected: the second drop-down is now “Expiratory wheezing” (it was “sleep apnea”), as the rationale says.\nScreen 6: a 1330 reassessment note was added to the chart, because the question asks for the reassessment and the chart had none (values written by Claude; please check).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “The clients blood pressure” → “The client's blood pressure”.\nScreen 4: “Administer low-dose aspirin mg by mouth” → “Administer low-dose aspirin by mouth”.\nScreen 4: “Administer solumedrol mg IV Stat once” → “Administer methylprednisolone IV STAT once”.\nScreen 4: “Administer albuterol nebulizer treatment every 4 hours as needed” → “Administer albuterol nebulizer treatments every 20 minutes for the first hour”.\nScreen 5: “Administer solumedrol” → “Administer methylprednisolone IV”.\nScreen 5: “when the patient is” → “when the client is”.\nScreen 6: “client's status is[[drop0]]” → “client's status is [[drop0]]”.\nScreen 6: “should now[[drop1]]” → “should now [[drop1]]”.\nScreen 1: “require immediate follow-up.” → “require immediate follow-up?”.\nScreen 3 answer key corrected: the second drop-down is now “Expiratory wheezing” (it was “sleep apnea”), as the rationale says.\nScreen 6: a 1330 reassessment note was added to the chart, because the question asks for the reassessment and the chart had none (values written by Claude; please check).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The introduction now says that the nurse is caring for the client. “2L of oxygen” now reads “oxygen at 2 L/min” in the options. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -17252,7 +17312,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Lung sounds (diminished bilaterally with crackles in the bases), the elevated temperature, and the complaint of chest pain with coughing are all indicative of respiratory alterations consistent with tuberculosis."
         },
@@ -17261,7 +17321,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17347,7 +17407,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Assessment Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Asia is a high-risk area for tuberculosis, and living in close quarters with others (extended travel with a tour group) is a risk factor. The elevated temperature, cough, and chest pain are signs and symptoms of tuberculosis.<br>Being overweight, the home medication list, and the blood pressure are not associated with tuberculosis infection."
         },
@@ -17356,7 +17416,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17407,7 +17467,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses' Notes from 1100 and the Laboratory and Diagnostic Results.",
           "explanation": "In prioritizing the client's needs, airway clearance is not the issue, and there is no evidence of decreased tissue perfusion. There is evidence of mildly altered gas exchange (the borderline low pulse oximetry reading and the auscultated lung congestion), but the risk of spreading the infection to others is the priority concern at this time."
         },
@@ -17416,7 +17476,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17473,7 +17533,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Alert the client's family that she has tuberculosis",
+                "text": "Alert the client's family that the client has tuberculosis",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -17507,7 +17567,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Nursing Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The client is diagnosed with a tuberculosis infection, and orders for new medications are received. The nurse has reviewed the Orders.",
           "explanation": "An N95 respirator protects the nurse from airborne transmission of tuberculosis. Coughing and deep breathing is an important nursing intervention for this client, and the client should be encouraged to wear a face mask around others for at least the first 3 weeks of treatment.<br>While contact tracing would be done for close contacts, the nurse would not reveal the client's identity. The other interventions are not appropriate for this client."
         },
@@ -17516,7 +17576,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17606,7 +17666,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Client Teaching Point"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Teaching about the medication schedule and length of treatment, liver monitoring, energy conservation, and how tuberculosis is (and is not) spread is needed immediately.<br>The cholesterol is high and the A1C is elevated but in the prediabetes range. These should be addressed at the follow-up visit, when the client may be more able to receive information unrelated to the presenting problem.<br>There is no need to collect sputum at home since the antibiotics have already been started."
         },
@@ -17615,7 +17675,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17685,7 +17745,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Progress Notes.",
           "explanation": "The client's symptoms are improving: the chest X-ray has improved, the lung sounds have improved, the temperature is normal, and the WBC count is within normal limits. However, the client is not adhering strictly to the medication schedule and needs medication teaching before being sent home."
         },
@@ -17694,7 +17754,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790769567553",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases. Reports taking an over-the-counter cough medication with limited results.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Chest X-ray and bloodwork done.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
             },
             {
               "id": "meds_1790769567553",
@@ -17714,7 +17774,7 @@ window.NCLEX_CASES = [
             {
               "id": "progress_1790769567553",
               "title": "Progress Notes",
-              "content": "<p>Client returns for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. Reports missing several doses of medication. Continues to have a productive cough and is tired most days. Lung sounds clear with few scattered crackles. Rates pain with the cough at 3/10. VS: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. Repeat WBC 9.0 &times; 10<sup>9</sup>/L. Chest X-ray shows mild pleural effusion in the right base.</p>"
+              "content": "<p>The client returned for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. The client reports missing several doses of medication. The client continues to have a productive cough and reports being tired most days. The client rates pain with the cough at 3/10. The lungs are clear, with a few scattered crackles. Vital signs: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. The repeat WBC count is 9.0 × 10<sup>9</sup>/L. The chest X-ray shows a mild pleural effusion in the right base.</p>"
             },
             {
               "id": "tab_1790891389748",
@@ -17729,10 +17789,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University. Tuberculosis (medical-surgical): contact tracing, diagnosis, infection control, medication teaching, and 4-week follow-up.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Complains of pain in chest of 4/10 on coughing.” → “Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases.”.\nScreen 2: “click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection” → “click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom)”.\nScreen 2: columns are now “Associated / Not associated”, because fever, cough and chest pain are signs and symptoms, not risk factors.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Complains of pain in chest of 4/10 on coughing.” → “Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases.”.\nScreen 2: “click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection” → “click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom)”.\nScreen 2: columns are now “Associated / Not associated”, because fever, cough and chest pain are signs and symptoms, not risk factors.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “She” was removed from an option on screen 4.\nTo decide: screen 2 has the row “Client is overweight” (not associated), but the chart gives no weight or BMI. I did not make one up. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -17787,7 +17847,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client has signs and symptoms of infection and respiratory failure. The most urgent findings are related to respiratory failure: a pH of 7.20 indicating an acidic state, a PaCO<sub>2</sub> above 50 mm Hg, tachypnea (RR 30 breaths/min), and a pulse oximetry reading of 87% on high-flow oxygen. The blood pressure is elevated but is not yet critical. The WBC count, the gram-negative rods in the blood culture and the mildly raised lactate point to infection; they need follow-up and treatment, but the failing gas exchange threatens life first."
         },
@@ -17796,7 +17856,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
@@ -17851,7 +17916,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Bilateral crackles can be associated with both conditions and are common in respiratory illnesses. A pulse oximetry reading of 87% indicates a low level of oxygen in the blood, which can be caused by either condition.<br>A PaCO<sub>2</sub> of 70 mm Hg and a pH of 7.20 indicate respiratory acidosis and are consistent with acute respiratory failure."
         },
@@ -17860,7 +17925,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
@@ -17894,7 +17964,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Acute respiratory failure is characterized by the lungs' inability to oxygenate properly. The client has had a poor response to maximum supplemental oxygen and now needs mechanical ventilation.<br>The respiratory failure was most likely caused by pneumonia; treating the pneumonia should take place next. Aerosols and corticosteroids may be incorporated into the treatment plan but are not as critical as intubation."
         },
@@ -17903,7 +17973,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
@@ -17977,7 +18052,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses' Notes from 0930. The nurse plans care for the client after beginning mechanical ventilation.",
           "explanation": "Most intubated clients require sedation to prevent them from fighting the ventilator. A chest X-ray should be done after intubation to confirm endotracheal tube placement. Antibiotics are indicated to fight infection. The client has tachycardia and an elevated blood pressure, which makes obtaining an ECG important.<br>Suctioning can damage tracheal tissue and should be done as needed, not on a schedule. Amiodarone, an antiarrhythmic, is not indicated because no arrhythmia has been identified. Positioning the client supine is not indicated; semi-Fowler's or prone positioning is best to help with postural drainage."
         },
@@ -17986,7 +18061,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">Client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation, rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. VS: T 37.7° C; HR 110 beats/min; RR 14 breaths/min; BP 180/90 mm Hg; pulse oximetry reading 96% on FiO<sub>2</sub> 60%. Client is restless.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">The client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation: rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. Vital signs: T 37.7° C, HR 110 beats/min, RR 14 breaths/min, BP 180/90 mm Hg, pulse oximetry reading 96% on FiO<sub>2</sub> 60%. The client is restless.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
@@ -18002,7 +18082,7 @@ window.NCLEX_CASES = [
         "question": {
           "stem": "Click to highlight the <b>3</b> orders the nurse should implement <b>first</b>.",
           "type": "highlight_2",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Laboratory Results and receives orders.",
           "explanation": "A chest X-ray is needed after intubation to confirm optimal endotracheal tube placement. The client does not yet have venous access; this should be established immediately so medications can be given. The BP and heart rate are significantly elevated, and the client is agitated; sedation (midazolam) should be given to decrease agitation and the risk of self-extubation.<br>Next, an ECG can be done and antibiotics can be given. The oxygen level is above 95%, so adjustments are not needed, and there is no indication that suctioning is needed. The blood gas is not due yet. The urinary catheter can be placed after other treatments.",
           "highlightTabs": [
@@ -18061,12 +18141,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">Client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation, rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. VS: T 37.7° C; HR 110 beats/min; RR 14 breaths/min; BP 180/90 mm Hg; pulse oximetry reading 96% on FiO<sub>2</sub> 60%. Client is restless.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">The client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation: rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. Vital signs: T 37.7° C, HR 110 beats/min, RR 14 breaths/min, BP 180/90 mm Hg, pulse oximetry reading 96% on FiO<sub>2</sub> 60%. The client is restless.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
               "title": "Laboratory Results",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">96%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">35.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">250 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Magnesium</b><br>0.74–1.03 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.75 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5&ndash;2.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">2.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Blood culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Gram-negative rods</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urine culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">87%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">35.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">250 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Magnesium</b><br>0.74–1.03 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.75 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5&ndash;2.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">2.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Blood culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Gram-negative rods</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urine culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table>"
             }
           ],
           "intro": "The nurse cares for a 78-year-old female client admitted to the medical intensive care unit in respiratory distress."
@@ -18129,7 +18214,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Acute Respiratory Distress&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses' Notes from 1000 and the Orders. The nurse reassesses the client at 1000 and compares the findings to 0930.",
           "explanation": "The heart rate decreased from 110 to 100 and the blood pressure dropped from 180/90 to 150/70; both indicate improvement. The client is drowsy, showing that the agitation has decreased.<br>The temperature and respiratory rate remain unchanged. The pulse oximetry reading has declined slightly (96% to 93%); the nurse should assess the lung sounds to determine if suctioning or ventilator changes are needed."
         },
@@ -18138,12 +18223,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_1790776800002",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Client was admitted to the ICU in respiratory distress after minimal response to high-flow oxygen for a pulse oximetry reading of 83% on room air. Crackles heard bilaterally in lower lobes with diminished breath sounds in right middle lobe; S1 S2 auscultated; bowel sounds positive in all 4 quadrants; skin warm, dry, and intact. VS: T 37.7° C; HR 110 beats/min; RR 30 breaths/min; BP 168/90 mm Hg; pulse oximetry reading 87% on 100% non-rebreather mask; pain 0/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">Client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation, rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. VS: T 37.7° C; HR 110 beats/min; RR 14 breaths/min; BP 180/90 mm Hg; pulse oximetry reading 96% on FiO<sub>2</sub> 60%. Client is restless.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Chest X-ray obtained. IV placed and midazolam given. ECG shows sinus tachycardia. VS: T 37.7° C; HR 100 beats/min; RR 14 breaths/min; BP 150/70 mm Hg; pulse oximetry reading 93% on FiO<sub>2</sub> 60%; drowsy, &minus;1 on sedation scale.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was admitted to the ICU in respiratory distress. The pulse oximetry reading was 83% on room air, and there was minimal response to high-flow oxygen. The physical assessment was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0930:</span><span class=\"nurse-note-text\">The client was intubated with a #6 endotracheal tube and placed on assist-control mechanical ventilation: rate 14, PEEP 5 cm H<sub>2</sub>O, FiO<sub>2</sub> 60%. Vital signs: T 37.7° C, HR 110 beats/min, RR 14 breaths/min, BP 180/90 mm Hg, pulse oximetry reading 96% on FiO<sub>2</sub> 60%. The client is restless.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">A chest X-ray was obtained. An IV line was placed, and midazolam was given. The ECG shows sinus tachycardia. Vital signs: T 37.7° C, HR 100 beats/min, RR 14 breaths/min, BP 150/70 mm Hg, pulse oximetry reading 93% on FiO<sub>2</sub> 60%. The client is drowsy, with a score of −1 on the sedation scale.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.7° C, HR 110 beats/min, RR 30 breaths/min, BP 168/90 mm Hg, pulse oximetry reading 87% on 100% non-rebreather mask, pain 0/10.</p><p><b>Respiratory:</b> Crackles are heard bilaterally in the lower lobes. Breath sounds are diminished in the right middle lobe.</p><p><b>Cardiovascular:</b> S1 and S2 are heard.</p><p><b>Gastrointestinal:</b> Bowel sounds are present in all 4 quadrants.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "labs_1790776800002",
               "title": "Laboratory Results",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">96%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">35.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">250 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Magnesium</b><br>0.74–1.03 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.75 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5&ndash;2.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">2.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Blood culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Gram-negative rods</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urine culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">87%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">35.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">250 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Magnesium</b><br>0.74–1.03 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.75 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5&ndash;2.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">2.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Blood culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Gram-negative rods</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urine culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table>"
             },
             {
               "id": "orders_1790776800002",
@@ -18158,10 +18248,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County. Acute respiratory failure (medical-surgical): a 78-year-old client in the ICU with pneumonia progresses to intubation and mechanical ventilation.",
     "availability": "all",
-    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIV amoxicillin (no IV form) replaced by piperacillin-tazobactam 4.5 g IVPB every 6 hours.\nBlood culture now \"gram-negative rods\" (was cocci).\nSaO₂ changed from 96% to 94% to fit the PaO₂ of 75 mm Hg.\nLactate changed from 4.5 to 2.4 mmol/L (a lactate of 4.5 would have been one of the most urgent findings on screen 1); rationale sentence added.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “70 mm Hg”.\nScreen 1: “PaO₂ 75 mm Hg” → “Magnesium 0.75 mmol/L”.\nAll screens: “75 mm Hg” → “62 mm Hg”.\nAll screens: “28 mmol/L” → “27 mmol/L”.\nScreen 5: “94%” → “96%”.\nScreen 6: “94%” → “96%”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab (on every screen); the other notes are in full sentences. \nLaboratory Results, screens 5 and 6: the 0900 SaO₂ was 96%, although the pulse oximetry reading at 0900 was 87% and the PaO₂ 62 mm Hg. It is now 87%; please check. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -19211,7 +19301,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse reviews the diagnostic and laboratory findings.",
           "explanation": "Sinus tachycardia with ST-segment elevation on the ECG indicates damage to the cardiac muscle and must be addressed immediately. An elevated troponin T is specific for myocardial injury.<br>Creatine kinase MB can be used as a test for myocardial cell death but is also found in other tissues, so it is not specific to the myocardium. The cholesterol is elevated but is not diagnostic of a myocardial infarction. The platelet and white blood cell counts are normal."
         },
@@ -19220,7 +19310,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19301,7 +19401,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Client Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Obesity, elevated cholesterol, and crushing chest pain are associated with all three acute coronary syndromes. Cardiac biomarkers (troponin, CK-MB) are elevated with myocardial infarction (STEMI and NSTEMI) but not with unstable angina.<br>ST elevation indicates significant cardiac damage and is the finding that defines an ST-elevation myocardial infarction (STEMI)."
         },
@@ -19310,7 +19410,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19370,7 +19480,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client&rsquo;s laboratory results and symptoms are congruent with a STEMI. A STEMI occurs when an unstable plaque in the wall of a coronary artery suddenly ruptures and a clot builds up over it. The clot totally blocks the artery, and the blood supply to that part of the heart is lost. It is the plaque that ruptures, not the artery, so the infarction is caused by a blockage of the coronary artery; spasm causes variant (Prinzmetal) angina."
         },
@@ -19379,7 +19489,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19451,7 +19571,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Medication"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The client receives a diagnosis of ST-elevation myocardial infarction.",
           "explanation": "Acute care for a STEMI includes pain management, restoring perfusion, and limiting ischemic damage. Analgesics, typically morphine, are given for pain. Ischemia is limited by decreasing myocardial oxygen demand: beta blockers lower the heart rate and blood pressure. Reperfusion therapy can be medical or mechanical; medical therapy is a fibrinolytic to dissolve the clot blocking the artery, and anticoagulants prevent the obstruction from worsening.<br>A fluid bolus would increase the cardiac workload, and there is no evidence of infection requiring antibiotics."
         },
@@ -19460,7 +19580,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19520,7 +19650,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Orders.",
           "explanation": "Tenecteplase is a tissue plasminogen activator that dissolves the clot blocking the coronary artery. When fibrinolysis is the reperfusion strategy for a STEMI, the standard of care is to give it within 30 minutes of arrival (door-to-needle time). Primary PCI within 90 minutes is preferred when a catheterization laboratory is available; this hospital has none, so the fibrinolytic is given within 30 minutes."
         },
@@ -19529,7 +19659,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19600,7 +19740,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chest Pain (MI)&rdquo; medical-surgical faculty case study (Kadriyya Clark, DNP, RN, CNE, Community College of Baltimore County, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1025 and 1030. The nurse reassesses the client after initiating the chest pain protocol and giving tenecteplase.",
           "explanation": "The blood pressure, pulse oximetry reading, and pain level have all improved after oxygen by nasal cannula, nitroglycerin, morphine, and tenecteplase.<br>The heart rate has increased (110 to 120), which could indicate the heart muscle attempting to pump more oxygenated blood to the tissues. The respiratory rate is unchanged."
         },
@@ -19609,7 +19749,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd06",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan. Started on unit chest pain protocol. Oxygen applied and nitroglycerin given. A peripheral IV line has been placed in the client&rsquo;s left arm. Morphine given. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1025:</span><span class=\"nurse-note-text\">Orders received. Tenecteplase given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">VS: T 37.2° C; HR 120 beats/min; RR 22 breaths/min; BP 150/85 mm Hg; pulse oximetry reading 95% on 2 L/min via nasal cannula; pain 6/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken. The unit chest pain protocol was started. Oxygen was applied, and nitroglycerin was given. A peripheral IV line was placed in the client's left arm. Morphine was given. Blood was drawn for laboratory tests. This hospital has no cardiac catheterization laboratory, so fibrinolysis is the reperfusion plan.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1025:</span><span class=\"nurse-note-text\">The orders were received. Tenecteplase was given.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Vital signs: T 37.2° C, HR 120 beats/min, RR 22 breaths/min, BP 150/85 mm Hg, pulse oximetry reading 95% on 2 L/min of oxygen via nasal cannula, pain 6/10.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             },
             {
               "id": "dx_umd06",
@@ -19634,10 +19784,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 2 (Cardiovascular Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Kadriyya Clark, Community College of Baltimore County. Chest pain (MI): a 60-year-old client with an anterior STEMI; the nurse interprets the ECG and biomarkers, gives fibrinolytic therapy, and evaluates the response.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 93% to 88%, so starting oxygen fits current ACS guidelines (oxygen when SpO₂ < 90%).\nEnoxaparin written as the fibrinolysis regimen (30 mg IV bolus, then 1 mg/kg SC, maximum 100 mg); drop-down choice updated.\nAdded that the hospital has no catheterization lab, which explains fibrinolysis within 30 minutes.\nScreen 3 key \"blockage\" kept (the source had no key); rationale now explains plaque rupture vs blockage. Please confirm.\nThe CS6 bow-tie (stand-alone, still hidden) still keys oxygen and aspirin wording; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nRoom-air SpO₂ changed from 93% to 88%, so starting oxygen fits current ACS guidelines (oxygen when SpO₂ < 90%).\nEnoxaparin written as the fibrinolysis regimen (30 mg IV bolus, then 1 mg/kg SC, maximum 100 mg); drop-down choice updated.\nAdded that the hospital has no catheterization lab, which explains fibrinolysis within 30 minutes.\nScreen 3 key \"blockage\" kept (the source had no key); rationale now explains plaque rupture vs blockage. Please confirm.\nThe CS6 bow-tie (stand-alone, still hidden) still keys oxygen and aspirin wording; not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -20156,7 +20306,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse reviews the client&rsquo;s initial assessment.",
           "explanation": "Impaired gas exchange, shown by tachypnea, accessory muscle use, coarse crackles, and green-tinged sputum, is the priority.<br>The client is afebrile at 37.2° C. A barrel chest reflects long-standing hyperinflation, and the smoking history and medication noncompliance are less acute, nonurgent findings that do not require priority nursing intervention."
         },
@@ -20165,7 +20315,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20235,7 +20395,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "Clinical manifestations of COPD include dyspnea, cough, an increased anteroposterior diameter (barrel chest), and expiratory wheezing. A barrel chest is not a manifestation of pneumonia, asthma, or pulmonary embolism. Green (purulent) sputum fits a bacterial COPD exacerbation or pneumonia. Digital clubbing is not a feature of COPD itself; it suggests another cause, such as lung cancer.<br>Dyspnea occurs with all four conditions. Wheezing is rare with pulmonary embolism, and the cough is dry or blood-tinged."
         },
@@ -20244,7 +20404,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20278,7 +20448,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The client has a known history of COPD (emphysema), is hypoxic, uses accessory muscles to breathe, and reports worsening shortness of breath. Based on these signs, symptoms, and clinical manifestations, the client is most likely experiencing a COPD exacerbation."
         },
@@ -20287,7 +20457,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20329,7 +20509,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse anticipates the provider&rsquo;s orders and considers possible nursing interventions.",
           "explanation": "The client is experiencing a COPD exacerbation. A high-Fowler&rsquo;s position maximizes lung expansion and eases the work of breathing. An incentive spirometer is not effective while the client is in severe respiratory distress; airway clearance is reconsidered once the exacerbation settles. Ipratropium bromide with albuterol and methylprednisolone relieve the airway narrowing and inflammation causing the exacerbation.<br>Uncontrolled high-flow oxygen in a client with COPD can cause carbon dioxide retention (CO<sub>2</sub> narcosis); oxygen is titrated to a target saturation instead. Ondansetron is not indicated because the client has no nausea or vomiting."
         },
@@ -20338,7 +20518,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20372,7 +20562,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1015 and the Medication Orders. The ipratropium bromide and albuterol treatment is given.",
           "explanation": "IV methylprednisolone is ordered now and will reduce airway inflammation to ease breathing. The antibiotic can be given after the corticosteroid.<br>Albuterol was just given with the ipratropium nebulizer; the client needs to be reassessed to determine whether another PRN dose is needed. The client reports 0/10 pain, so acetaminophen is not needed at this time."
         },
@@ -20381,7 +20571,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">Client has increasing dyspnea and prefers to sit up in the chair. Requesting &ldquo;rescue inhaler.&rdquo; Provider notified. Oxygen 1 L/min by nasal cannula started, titrated to a pulse oximetry reading of 88&ndash;92%. IV started. Ipratropium bromide and albuterol nebulizer treatment started.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client has increasing dyspnea, prefers to sit up in the chair, and is requesting the “rescue inhaler.” The provider was notified. Oxygen was started at 1 L/min by nasal cannula and titrated to a pulse oximetry reading of 88–92%. An IV line was started. An ipratropium bromide and albuterol nebulizer treatment was started.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20461,7 +20661,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Chronic Obstructive Pulmonary Disease (COPD I)&rdquo; medical-surgical faculty case study (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1045. The nurse administers the ordered medications and reassesses the client at 1045.",
           "explanation": "The client&rsquo;s respiratory rate, breath sounds (crackles now in the upper and lower fields), heart rate, oxygen saturation, and blood pressure have all declined despite the ordered medications. The client no longer has expiratory wheezing, and the temperature is unchanged.<br>The nurse should promptly alert the provider, as the client&rsquo;s respiratory status is rapidly deteriorating."
         },
@@ -20470,7 +20670,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd08",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client arrives in the emergency department with worsening shortness of breath over the past week, a strong productive cough with green-tinged sputum, and fatigue. History of chronic obstructive pulmonary disease (emphysema); has been using the &ldquo;relief&rdquo; inhaler at home with no relief of symptoms. Lives independently at home and smokes approximately 1 pack of cigarettes per day. Ambulatory, alert and oriented &times; 4. Coarse crackles auscultated in bilateral lower lung fields; barrel chest appearance; using accessory muscles; expiratory wheeze on auscultation. Client states there is &ldquo;less room&rdquo; to take a deep breath.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">Client has increasing dyspnea and prefers to sit up in the chair. Requesting &ldquo;rescue inhaler.&rdquo; Provider notified. Oxygen 1 L/min by nasal cannula started, titrated to a pulse oximetry reading of 88&ndash;92%. IV started. Ipratropium bromide and albuterol nebulizer treatment started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1045:</span><span class=\"nurse-note-text\">Ipratropium bromide and albuterol nebulizer and IV methylprednisolone completed. Assisted client onto the bed and placed in high-Fowler&rsquo;s position. Coarse crackles in bilateral upper and lower lung fields; no expiratory wheezing. Client continues to report &ldquo;severe&rdquo; shortness of breath.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with worsening shortness of breath. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client has increasing dyspnea, prefers to sit up in the chair, and is requesting the “rescue inhaler.” The provider was notified. Oxygen was started at 1 L/min by nasal cannula and titrated to a pulse oximetry reading of 88–92%. An IV line was started. An ipratropium bromide and albuterol nebulizer treatment was started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1045:</span><span class=\"nurse-note-text\">The ipratropium bromide and albuterol nebulizer treatment and the IV methylprednisolone were completed. The client was assisted onto the bed and placed in high-Fowler's position. Coarse crackles are heard in the upper and lower lung fields bilaterally, with no expiratory wheezing. The client continues to report “severe” shortness of breath.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath that has worsened over the past week, a strong productive cough with green-tinged sputum, and fatigue.</p><p><b>Medical history:</b> The client has chronic obstructive pulmonary disease (emphysema).</p><p><b>Medications:</b> The client has been using the “relief” inhaler at home, with no relief of symptoms.</p><p><b>Social history:</b> The client lives independently at home and smokes approximately 1 pack of cigarettes per day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Respiratory:</b> Coarse crackles are heard in the lower lung fields bilaterally, with an expiratory wheeze. The client has a barrel chest and is using accessory muscles. The client states that there is “less room” to take a deep breath.</p><p><b>Mobility:</b> The client is ambulatory.</p>"
             },
             {
               "id": "vs_umd08",
@@ -20490,10 +20700,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Suzana Jarquin, Frederick Community College. COPD I: a 74-year-old client with a COPD exacerbation in the emergency department; differentiating COPD from other respiratory conditions, priorities, and response to treatment.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nDigital clubbing removed from the chart (not a feature of COPD); screen 1 option is now \"Barrel chest appearance\" and the screen 2 row is now \"Green-tinged sputum\" (COPD and pneumonia).\nLow-flow oxygen (1 L/min, target 88–92%) now starts at 1015; the 1045 reading is 88% on 2 L/min.\nScreen 4: incentive spirometer is now NOT included during the acute exacerbation.\nAcetaminophen order changed to every 6 hours as needed for mild pain or fever (the client had no back pain).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nDigital clubbing removed from the chart (not a feature of COPD); screen 1 option is now \"Barrel chest appearance\" and the screen 2 row is now \"Green-tinged sputum\" (COPD and pneumonia).\nLow-flow oxygen (1 L/min, target 88–92%) now starts at 1015; the 1045 reading is 88% on 2 L/min.\nScreen 4: incentive spirometer is now NOT included during the acute exacerbation.\nAcetaminophen order changed to every 6 hours as needed for mild pain or fever (the client had no back pain).\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -20544,7 +20754,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Oxygenation is compromised by the COPD exacerbation, as shown by the pulse oximetry reading of 85%. A productive cough of purulent, rust-colored sputum with a fever indicates bacterial pneumonia, which interferes with gas exchange.<br>The BP and pulse are within normal limits. The PaCO<sub>2</sub> is expected to be slightly elevated with the chronic respiratory acidosis of COPD, with a slightly elevated HCO<sub>3</sub><sup>&minus;</sup> as the compensatory response. Poor appetite is not urgent and will likely improve once the infection resolves."
         },
@@ -20558,7 +20768,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -20639,9 +20859,9 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Assessment Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
-          "explanation": "His job at a chemical factory (inhaled irritants affecting lung function) and his smoking history are risk factors for COPD. The productive cough and low pulse oximetry reading are symptoms of his pneumonia and COPD exacerbation. Clubbing of the fingers is not a feature of COPD itself; it suggests another cause, such as lung cancer or bronchiectasis, and should be reported. The PaCO<sub>2</sub> is elevated because of the chronic respiratory acidosis associated with COPD.<br>Vaccine status relates to his pneumonia risk, and hypertension is not a risk factor for COPD."
+          "explanation": "The client's job at a chemical factory (inhaled irritants affecting lung function) and smoking history are risk factors for COPD. The productive cough and low pulse oximetry reading are symptoms of the pneumonia and COPD exacerbation. Clubbing of the fingers is not a feature of COPD itself; it suggests another cause, such as lung cancer or bronchiectasis, and should be reported. The PaCO<sub>2</sub> is elevated because of the chronic respiratory acidosis associated with COPD.<br>Vaccine status relates to the risk of pneumonia, and hypertension is not a risk factor for COPD."
         },
         "leftContent": {
           "tabs": [
@@ -20653,7 +20873,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -20703,7 +20933,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1315 and the Diagnostic Results. The chest X-ray results return, and the provider is notified of the client&rsquo;s status.",
           "explanation": "The priority is to treat the pneumonia, the source of infection, which will in turn resolve the fever and improve the breathing status and pulse oximetry reading.<br>Nutrition, smoking, and vaccination status can be addressed later, once the client is stable. Although elevated, the temperature is not life-threatening."
         },
@@ -20717,7 +20947,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">Chest X-ray results back. Provider notified of client status. Oxygen increased to 35% via Venturi mask.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">The chest X-ray results were received. The provider was notified of the client's status. Oxygen was increased to 35% via Venturi mask.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -20817,9 +21057,9 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
-          "explanation": "IV corticosteroids reduce inflammation, and acetaminophen reduces the fever from the pneumonia. Pursed-lip breathing and the flutter valve or Acapella increase positive expiratory pressure and help mobilize secretions with vibration. Monitoring the WBC count shows whether the antibiotic treatment is effective.<br>The usual target pulse oximetry range for a client with COPD is 88&ndash;92%. Ampicillin/sulbactam contains a penicillin and is contraindicated by his allergy. A cough suppressant is contraindicated because the goal is to cough up purulent secretions, and restricting fluids would thicken them. Milk products are contraindicated by his allergy."
+          "explanation": "IV corticosteroids reduce inflammation, and acetaminophen reduces the fever from the pneumonia. Pursed-lip breathing and the flutter valve or Acapella increase positive expiratory pressure and help mobilize secretions with vibration. Monitoring the WBC count shows whether the antibiotic treatment is effective.<br>The usual target pulse oximetry range for a client with COPD is 88&ndash;92%. Ampicillin/sulbactam contains a penicillin and is contraindicated by the client's allergy. A cough suppressant is contraindicated because the goal is to cough up purulent secretions, and restricting fluids would thicken them. Milk products are contraindicated by the client's allergy."
         },
         "leftContent": {
           "tabs": [
@@ -20831,7 +21071,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">Chest X-ray results back. Provider notified of client status. Oxygen increased to 35% via Venturi mask. Sputum cultures obtained.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">The chest X-ray results were received. The provider was notified of the client's status. Oxygen was increased to 35% via Venturi mask. Sputum cultures were obtained.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -20886,7 +21136,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1400 and Day 2 0900, the Day 2 Laboratory Results, and the Discharge Orders. The nurse prepares the client for possible discharge.",
           "explanation": "Increased fluids reduce the viscosity and retention of secretions. The flutter valve or Acapella continues to optimize lung expansion and gas exchange and mobilize secretions. Pneumococcal and influenza vaccines prevent future infections and exacerbations. Smaller, more frequent meals optimize nutrition. Smoking cessation is essential.<br>The client should take the entire course of prednisone as prescribed. Oxygen is kept at the lowest flow that maintains a pulse oximetry reading of 88&ndash;92%. Some mild exercise as tolerated is important."
         },
@@ -20900,7 +21150,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">Chest X-ray results back. Provider notified of client status. Oxygen increased to 35% via Venturi mask. Sputum cultures obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">RR 21 breaths/min; pulse oximetry reading now 87%; reports mild SOB with exertion; resting comfortably in bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">T 37.1° C after a dose of acetaminophen, two doses of IV antibiotic, and IV methylprednisolone. RR 18 breaths/min; pulse oximetry reading 92% on 2 L/min oxygen via nasal cannula. ABGs checked this morning. No reports of SOB; up in chair for breakfast. Ate 75% of breakfast. Orders to discharge this afternoon.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">The chest X-ray results were received. The provider was notified of the client's status. Oxygen was increased to 35% via Venturi mask. Sputum cultures were obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The respiratory rate is 21 breaths/min, and the pulse oximetry reading is now 87%. The client reports mild shortness of breath with exertion and is resting comfortably in bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The temperature is 37.1° C after a dose of acetaminophen, two doses of IV antibiotic, and IV methylprednisolone. The respiratory rate is 18 breaths/min, and the pulse oximetry reading is 92% on 2 L/min of oxygen via nasal cannula. Arterial blood gases were checked this morning. The client reports no shortness of breath, is sitting up in the chair, and ate 75% of breakfast. Orders were received to discharge the client this afternoon.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -20984,7 +21244,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Client Statement"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse completes the discharge teaching.",
           "explanation": "Glucocorticoids are best taken in the morning to mimic the diurnal pattern, and with food to decrease GI upset. The client should resume activity as tolerated, use a spacer with metered-dose inhalers to optimize the dose received, continue pursed-lip breathing to prolong expiration and eliminate CO<sub>2</sub>, and avoid crowds during cold and flu season.<br>The client should take every dose of the antibiotic to clear the infection and prevent multidrug-resistant organisms, and should still attempt smoking cessation: it is never too late to quit and benefit."
         },
@@ -20998,7 +21258,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd09",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">Chest X-ray results back. Provider notified of client status. Oxygen increased to 35% via Venturi mask. Sputum cultures obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">RR 21 breaths/min; pulse oximetry reading now 87%; reports mild SOB with exertion; resting comfortably in bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">T 37.1° C after a dose of acetaminophen, two doses of IV antibiotic, and IV methylprednisolone. RR 18 breaths/min; pulse oximetry reading 92% on 2 L/min oxygen via nasal cannula. ABGs checked this morning. No reports of SOB; up in chair for breakfast. Ate 75% of breakfast. Orders to discharge this afternoon.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1315:</span><span class=\"nurse-note-text\">The chest X-ray results were received. The provider was notified of the client's status. Oxygen was increased to 35% via Venturi mask. Sputum cultures were obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The respiratory rate is 21 breaths/min, and the pulse oximetry reading is now 87%. The client reports mild shortness of breath with exertion and is resting comfortably in bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The temperature is 37.1° C after a dose of acetaminophen, two doses of IV antibiotic, and IV methylprednisolone. The respiratory rate is 18 breaths/min, and the pulse oximetry reading is 92% on 2 L/min of oxygen via nasal cannula. Arterial blood gases were checked this morning. The client reports no shortness of breath, is sitting up in the chair, and ate 75% of breakfast. Orders were received to discharge the client this afternoon.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/25 mcg metered-dose inhaler 2 puffs every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09",
@@ -21023,10 +21293,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, January 25, 2023; Author: Mary DiBartolo, Salisbury University. COPD II: a 63-year-old client with a COPD exacerbation and left lower lobe pneumonia; risk factors, priorities, interventions, and discharge teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 2: clubbing is now keyed \"Not associated with COPD\", with an explanation.\nInhaler written as fluticasone/salmeterol 250/50 mcg dry powder inhaler.\nDischarge: levofloxacin 750 mg daily for 5 days; roflumilast started at 250 mcg for 4 weeks.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “56 mm Hg”.\nAll screens: “72 mm Hg” → “52 mm Hg”.\nAll screens: “88 mm Hg” → “64 mm Hg”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe fluticasone/salmeterol dry powder inhaler (contains lactose with milk protein) is now a metered-dose inhaler, because the client is allergic to milk products.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 2: clubbing is now keyed \"Not associated with COPD\", with an explanation.\nInhaler written as fluticasone/salmeterol 250/50 mcg dry powder inhaler.\nDischarge: levofloxacin 750 mg daily for 5 days; roflumilast started at 250 mcg for 4 weeks.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “51 mm Hg” → “56 mm Hg”.\nAll screens: “72 mm Hg” → “52 mm Hg”.\nAll screens: “88 mm Hg” → “64 mm Hg”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe fluticasone/salmeterol dry powder inhaler (contains lactose with milk protein) is now a metered-dose inhaler, because the client is allergic to milk products.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -21045,7 +21315,7 @@ window.NCLEX_CASES = [
           "limit": 3,
           "options": [
             {
-              "text": "Positive motion of R lower extremity",
+              "text": "Positive motion of right lower extremity",
               "correct": false
             },
             {
@@ -21077,11 +21347,11 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Positive sensation of R lower extremity",
+              "text": "Positive sensation of right lower extremity",
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The nurse should recognize signs of a possible deep vein thrombosis: pedal edema, calf pain, and warmth of the right calf. The pedal pulse is normal: DVT obstructs a vein, so it does not usually weaken the arterial pulse.<br>Positive motion and sensation are expected and not concerning. The blood pressure and heart rate are borderline, likely related to the pain, and not a primary concern. The elevation of the extremity and the bedrest order must be followed but are not concerning findings about the client&rsquo;s condition."
         },
@@ -21156,7 +21426,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Assessment Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "Edema and pain are consistent with all three problems. Warmth of the calf may be seen with infection and DVT.<br>Fever suggests infection. A DVT does not usually decrease the pedal pulse, because it blocks a vein, not an artery. Limited range of motion is consistent with a soft tissue injury, but not with DVT."
         },
@@ -21207,7 +21477,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The most likely cause of the client&rsquo;s symptoms is a right leg deep vein thrombosis (DVT). Some symptoms are consistent with other causes, such as a sprain or an infection, but the only diagnosis consistent with all of the client&rsquo;s symptoms is DVT."
         },
@@ -21283,7 +21553,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1010 with the radiology results.",
           "explanation": "The nurse should anticipate anticoagulation therapy, which may include an initial bolus dose of heparin followed by a continuous infusion; heparin requires a baseline PTT and monitoring of the PTT every 6 hours per protocol. Elevation of the right lower extremity is indicated. Current guidelines support walking as tolerated once anticoagulation has started; it does not increase the risk of pulmonary embolism. A sequential compression device is not applied to a leg with an acute DVT, because squeezing the leg could dislodge the thrombus. Massage is contraindicated because it can dislodge the thrombus."
         },
@@ -21374,7 +21644,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Order"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1018 and the Orders.",
           "explanation": "The PT/PTT should be drawn immediately because it is a STAT order and the heparin cannot be started until it is done. Bedrest is implemented immediately, as ordered, and the client is weighed right away because the heparin bolus and infusion are dosed by weight.<br>The heparin bolus and the initial infusion should begin within the hour to prevent extension of the DVT, and monitoring for bleeding begins with the bolus. The right leg should be elevated soon, but it is not the first priority.<br>The PTT is redrawn 6 hours after the infusion starts, per the orders."
         },
@@ -21434,7 +21704,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse has reviewed the Day 3 Orders and the Progress Notes. The client is reassessed on the third day, and discharge orders are received.",
           "explanation": "Because of the bleeding risk, the client should use an electric razor. Warfarin is taken at the same time every day, so the client should contact the provider for instructions if a dose is missed.<br>Alcohol should be avoided because it increases the effect of warfarin and the risk of bleeding. Green leafy vegetables contain vitamin K, which can decrease the effect of warfarin, so the intake should stay consistent rather than increase. The client should maintain a healthy weight and control blood pressure to reduce the risk of another DVT, and when traveling should get up and walk every 1&ndash;2 hours."
         },
@@ -21468,10 +21738,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 1 (Blood Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Dawn Leukhardt, College of Southern Maryland. Deep vein thrombosis II: a 69-year-old client with a right leg DVT; heparin protocol, prioritizing orders, and warfarin discharge teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nPedal pulse is now 2+ (a weak pulse is not a DVT sign); screen 1 is now \"select 3\"; the screen 2 row \"Decreased pedal pulse\" is now \"Fever\" (infection).\nBedrest only until heparin starts; screen 4 keys walking as tolerated once anticoagulated as indicated (CHEST/ASH).\nCompression stockings removed from the orders; screen 4 row is now a sequential compression device on the DVT leg (contraindicated); screen 5 row is now \"Weigh the client\" (immediately).\nWeight 80 kg added for the weight-based heparin.\nScreen 2 row labels were rebuilt from the source rationale (the source table was blank). Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Heparin was discontinued as ordered, and warfarin was started.” → “The heparin infusion was discontinued as ordered. Enoxaparin by subcutaneous injection will continue together with warfarin …”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nPedal pulse is now 2+ (a weak pulse is not a DVT sign); screen 1 is now \"select 3\"; the screen 2 row \"Decreased pedal pulse\" is now \"Fever\" (infection).\nBedrest only until heparin starts; screen 4 keys walking as tolerated once anticoagulated as indicated (CHEST/ASH).\nCompression stockings removed from the orders; screen 4 row is now a sequential compression device on the DVT leg (contraindicated); screen 5 row is now \"Weigh the client\" (immediately).\nWeight 80 kg added for the weight-based heparin.\nScreen 2 row labels were rebuilt from the source rationale (the source table was blank). Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Heparin was discontinued as ordered, and warfarin was started.” → “The heparin infusion was discontinued as ordered. Enoxaparin by subcutaneous injection will continue together with warfarin …”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Nurses' Notes were already in this style. “R lower extremity” is written out as “right lower extremity” in the options of screen 1. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -21530,7 +21800,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Fever, abdominal pain, and an elevated WBC count in the serum and in the dialysate effluent indicate peritonitis, a potentially life-threatening complication of peritoneal dialysis. Erythema and creamy yellow exudate around the catheter exit site indicate a possible exit-site infection, which may be the source of the peritonitis.<br>Although the urea and creatinine are high for a person without kidney failure, they are typical for a client with ESRD on peritoneal dialysis. The blood pressure and heart rate are only slightly elevated, and the respiratory rate is within the normal range for an adult."
         },
@@ -21538,8 +21808,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21620,7 +21895,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "C-reactive protein is an inflammatory marker that rises with infection and inflammation, and an elevated WBC count and neutrophil percentage indicate infection: these support peritonitis.<br>Elevated urea, creatinine, potassium, and phosphate are common in ESRD because the kidneys cannot excrete waste products. The low hemoglobin (anemia) results from the kidneys&rsquo; inability to produce erythropoietin."
         },
@@ -21628,8 +21903,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21671,7 +21951,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The client is diagnosed with peritonitis.",
           "explanation": "About 11% of clients with ESRD who develop peritonitis develop sepsis, the body&rsquo;s dysregulated immune response to an infection. In sepsis, inflammatory mediators impair blood flow to organs such as the brain and heart, which can lead to tissue damage and organ failure. At its most severe, the response causes dangerously low blood pressure (septic shock), with a mortality of about one third."
         },
@@ -21679,8 +21959,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21768,7 +22053,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Order"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Microbiology results.",
           "explanation": "<b>Appropriate:</b> Daily weights assess for the hypervolemia of ESRD; inflammation of the peritoneum can reduce the efficacy of peritoneal dialysis. Blood cultures assess for bacteremia, which may require IV antibiotics in addition to intraperitoneal antibiotics. Catheter care treats the infection; the catheter may need to be replaced if the infection does not clear. Gentamicin is a broad-spectrum antibiotic that treats gram-negative bacteria, and intraperitoneal delivery is more effective than IV for peritonitis; the antibiotic is adjusted once sensitivities are known. Epoetin alfa treats the anemia of ESRD. Calcium carbonate, a phosphate binder, is taken with each meal to prevent absorption of phosphate from the gut, which helps keep the calcium level up.<br><b>Not appropriate:</b> IV D5 &frac12; NS with KCl at 120 mL/hr would cause hypervolemia and hyperkalemia in a client who is oliguric or anuric. Empiric treatment of peritoneal dialysis peritonitis covers both gram-positive and gram-negative organisms until cultures return; vancomycin alone does not treat the gram-negative rods seen on the Gram stain. Enoxaparin is cleared by the kidneys, so it accumulates in ESRD and increases the risk of bleeding; when anticoagulation is needed, unfractionated heparin is preferred."
         },
@@ -21776,8 +22061,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21850,7 +22140,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Task"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse leads a team that includes a practical nurse (LPN/RPN) and an unlicensed assistive personnel (UAP) and plans the client&rsquo;s care based on the most effective use of the team&rsquo;s skill mix.",
           "explanation": "The UAP provides basic care, such as hygiene, and collects limited data such as vital signs and weights. The practical nurse (LPN/RPN) performs nursing care in routine situations, such as uncomplicated wound and catheter care.<br>The practical nurse cannot implement nonroutine care such as intraperitoneal antibiotics, catheter care teaching, or a dialysate exchange for this client; those tasks are done by the RN."
         },
@@ -21858,8 +22148,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21938,7 +22233,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Statement"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse teaches the client about peritoneal dialysis catheter care to help prevent future infections.",
           "explanation": "Hand hygiene and clean gloves, stabilizing the catheter during cleaning, applying the prescribed antibiotic cream at each dressing change, and avoiding petroleum-based products (which can damage the catheter) all show understanding.<br>Crusts or scabs should not be picked off before washing, because this can tear the skin and increase the risk of infection. The exit site is cleaned gently with a liquid antibacterial soap and a clean cloth; vigorous scrubbing with antiseptics can dry and crack the skin. The exit site should not be left open to air; it is covered with sterile gauze, changed each time the site is cleaned."
         },
@@ -21946,8 +22241,13 @@ window.NCLEX_CASES = [
           "tabs": [
             {
               "id": "adm_umd11",
-              "title": "Admission Note",
-              "content": "<p>35-year-old female client diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis started 6 months ago. Developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Current assessment:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg. Weight 66.8 kg (147 lb). No known drug allergies. Periumbilical tenderness with guarding and rebound. Erythema and creamy yellow exudate around the peritoneal dialysis catheter exit site. Dialysate effluent is cloudy yellow. Peritoneal effluent culture obtained. Labs sent.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client developed fever, vomiting, and abdominal pain 1 day ago.</p><p><b>Medical history:</b> The client was diagnosed with chronic glomerulonephritis 5 years ago. Chronic kidney disease progressed to end-stage renal disease (ESRD) over the last year. Automated peritoneal dialysis was started 6 months ago.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 39.1° C, HR 104 beats/min, RR 16 breaths/min, BP 145/87 mm Hg.</p><p><b>Weight:</b> 66.8 kg (147 lb).</p><p><b>Gastrointestinal:</b> There is periumbilical tenderness with guarding and rebound tenderness.</p><p><b>Peritoneal dialysis catheter:</b> There is erythema and creamy yellow exudate around the exit site. The dialysate effluent is cloudy and yellow.</p><p><b>Specimens:</b> A peritoneal effluent culture was obtained. Blood was sent to the laboratory.</p>"
             },
             {
               "id": "labs_umd11",
@@ -21967,10 +22267,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Urinary Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Laura Sessions, Towson University. ESRD and dialysis: a 35-year-old client on peritoneal dialysis with peritonitis; differentiating ESRD and infection, orders, delegation, and catheter-care teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4 row is now \"Vancomycin IV as the only antibiotic\" (not appropriate); rationale explains empiric gram-positive and gram-negative coverage.\nEnoxaparin rationale now says unfractionated heparin is preferred in ESRD.\nDelegation uses \"practical nurse (LPN/RPN)\"; keys follow the source. Please confirm against Ontario scope.\nDialysate reference ranges added (WBC < 100 cells/µL, neutrophils < 50%).\nScreen 6 \"exit site open to air = does not understand\" kept; practice varies once the site is healed. Please confirm with your program.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4 row is now \"Vancomycin IV as the only antibiotic\" (not appropriate); rationale explains empiric gram-positive and gram-negative coverage.\nEnoxaparin rationale now says unfractionated heparin is preferred in ESRD.\nDelegation uses \"practical nurse (LPN/RPN)\"; keys follow the source. Please confirm against Ontario scope.\nDialysate reference ranges added (WBC < 100 cells/µL, neutrophils < 50%).\nScreen 6 \"exit site open to air = does not understand\" kept; practice varies once the site is healed. Please confirm with your program.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now two tabs, Health History and Physical Assessment, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -21986,14 +22286,14 @@ window.NCLEX_CASES = [
         "question": {
           "stem": "Click to highlight the <b>2</b> findings that require <b>immediate</b> follow-up.",
           "type": "highlight",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client&rsquo;s epigastric pain and nausea and vomiting are acute and should be followed up immediately.<br>The client has no chest pain or shortness of breath now to indicate an immediate cardiac problem, and the vital signs are normal. The cough is chronic, whereas the vomiting and epigastric pain are acute. Because the client has had intermittent chest pain, a cardiac cause is still ruled out with an ECG and troponin, which are ordered at 0415.",
           "highlightTabs": [
             {
-              "id": "ht_umd12",
+              "id": "hp1",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with {epigastric pain|correct}, {nausea and vomiting|correct}. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. {VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with {epigastric pain|correct} and {nausea and vomiting|correct}. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, {intermittent chest pain}, and {chronic cough} over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: {T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg}, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
           "maxCorrectSelections": 2,
@@ -22015,7 +22315,7 @@ window.NCLEX_CASES = [
               "reason": "A long-standing symptom, not an acute change."
             },
             {
-              "phrase": "VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg",
+              "phrase": "T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg",
               "reason": "Within normal limits."
             }
           ]
@@ -22025,7 +22325,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
           "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -22079,7 +22379,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Assessment Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Epigastric pain and vomiting can be seen with all three problems. GERD and cholecystitis can cause chest pain that may mimic a heart attack.<br>GERD may cause a chronic cough after meals or when lying down at night."
         },
@@ -22088,7 +22388,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
           "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -22121,16 +22421,16 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
-          "explanation": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that keeps him awake at night, and a history of intermittent chest pain."
+          "explanation": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that interferes with sleep at night, and a history of intermittent chest pain."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
           "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -22171,7 +22471,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Progress Notes. The provider makes a diagnosis of probable gastroesophageal reflux disease.",
           "explanation": "The client&rsquo;s nausea and vomiting should be treated, and the reflux pain is treated by reducing stomach acid with a proton pump inhibitor (opioids are not used for reflux pain), and the sodium and potassium levels monitored because vomiting can cause electrolyte imbalances. The client should be taught lifestyle changes, including weight management, eating the evening meal early, and not eating before going to bed.<br>The client has no diarrhea, so a stool culture is not needed, and a CBC and abdominal CT scan are not needed to manage probable GERD."
         },
@@ -22180,12 +22480,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
             },
             {
               "id": "pn_umd12",
               "title": "Progress Notes",
-              "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+              "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
             }
           ],
           "intro": "The nurse cares for a 47-year-old client with nausea and vomiting in the emergency department."
@@ -22230,7 +22530,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0415, the Orders, and the Laboratory Results. The nurse receives orders.",
           "explanation": "The client should avoid foods and drinks that trigger reflux, typically fatty foods and caffeinated and carbonated beverages. Small meals decrease pressure on the lower esophageal sphincter, and eating close to bedtime should be avoided. Maintaining a healthy weight and sleeping with the head of the bed elevated are recommended.<br>Aspirin is contraindicated because it irritates the lining of the esophagus and stomach. Sleeping on the right side tends to worsen reflux (the left side is preferred)."
         },
@@ -22239,12 +22539,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">An IV line was placed, and 0.9% sodium chloride was started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg were given IV. The 12-lead ECG shows normal sinus rhythm. The troponin is within normal limits. Blood was drawn for laboratory tests.</span></p>"
             },
             {
               "id": "pn_umd12",
               "title": "Progress Notes",
-              "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+              "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
             },
             {
               "id": "ord_umd12",
@@ -22283,7 +22583,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 0445. The nurse educates the client about lifestyle management.",
           "explanation": "The client should avoid foods and drinks that trigger reflux. Common triggers include fatty or fried foods, tomato sauce, alcohol, chocolate, mint, garlic, onion, and caffeine. Nonfat milk is not a trigger."
         },
@@ -22292,12 +22592,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd12",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">IV line placed; 0.9% sodium chloride started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg given IV. 12-lead ECG: normal sinus rhythm. Troponin within normal limits. Labs drawn.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">Client reports pain 1/10. No nausea or vomiting. Potassium replacement started per protocol. Taught client about diet, positioning after eating, and weight management.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0415:</span><span class=\"nurse-note-text\">An IV line was placed, and 0.9% sodium chloride was started at 100 mL/hr. Pantoprazole 40 mg and ondansetron 4 mg were given IV. The 12-lead ECG shows normal sinus rhythm. The troponin is within normal limits. Blood was drawn for laboratory tests.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0445:</span><span class=\"nurse-note-text\">The client rates the pain at 1/10 and reports no nausea or vomiting. Potassium replacement was started per protocol. The client was taught about diet, positioning after eating, and weight management.</span></p>"
             },
             {
               "id": "pn_umd12",
               "title": "Progress Notes",
-              "content": "<p>Working diagnosis: probable gastroesophageal reflux disease.</p>"
+              "content": "<p>The working diagnosis is probable gastroesophageal reflux disease.</p>"
             },
             {
               "id": "ord_umd12",
@@ -22317,10 +22617,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Gastroesophageal reflux disease: a 47-year-old client in the emergency department with epigastric pain and vomiting; focused assessment, treatment, and lifestyle teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The passage students highlight on screen 1 matches the new note, with the same phrases, answers and reasons. “Him” was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -22339,7 +22639,7 @@ window.NCLEX_CASES = [
           "limit": 4,
           "options": [
             {
-              "text": "States he is anxious",
+              "text": "Reports being anxious",
               "correct": false
             },
             {
@@ -22371,7 +22671,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client is showing signs of worsening heart failure (HF). Crackles in the lung bases, waking at night short of breath, and weight gain are associated with left-sided HF; lower-extremity edema is associated with right-sided HF but is still a concern.<br>Anxiety, appetite (reported as normal), and frequent urination are not priority concerns compared with the signs of worsening HF, and the heart rate is only slightly elevated."
         },
@@ -22380,7 +22680,17 @@ window.NCLEX_CASES = [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22431,16 +22741,26 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
-          "explanation": "The client has worsening heart failure and is at risk for fluid volume overload and for electrolyte imbalances from hemodilution. He also takes furosemide and may become hypokalemic if his diet does not include enough potassium.<br>He is at no or low risk for hyperkalemia, dehydration, anemia, heart attack, diabetes mellitus, and thrombophlebitis."
+          "explanation": "The client has worsening heart failure and is at risk for fluid volume overload and for electrolyte imbalances from hemodilution. The client also takes furosemide and may become hypokalemic if the diet does not include enough potassium.<br>The client is at no or low risk for hyperkalemia, dehydration, anemia, heart attack, diabetes mellitus, and thrombophlebitis."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22474,7 +22794,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Laboratory Results.",
           "explanation": "The serum potassium must be addressed first: it is dangerously low and can precipitate digoxin toxicity.<br>The cholesterol is high but is not an urgent issue, and the hematocrit is slightly low, partly from hemodilution. The creatinine is slightly elevated, which bears watching but is not an urgent concern compared with the potassium level."
         },
@@ -22483,7 +22803,17 @@ window.NCLEX_CASES = [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22534,7 +22864,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client is having an exacerbation of heart failure and must be taught self-care: daily weights at the same time in the same clothes, limiting dietary sodium, adding potassium-rich foods, and taking medication as prescribed.<br>Increasing fluids would worsen the fluid overload. The usual teaching is to report a gain of 1&ndash;1.5 kg (2&ndash;3 lb) in a day or 2.3 kg (5 lb) in a week. Regular, tolerated activity is encouraged rather than limited."
         },
@@ -22543,7 +22873,17 @@ window.NCLEX_CASES = [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22594,7 +22934,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Clinic Notes from Day 1 1030.",
           "explanation": "The new order for sacubitril/valsartan should be questioned because the client is already taking enalapril: an ACE inhibitor must be stopped at least 36 hours before sacubitril/valsartan is started, because the combination can cause angioedema. The client needs education about stopping digoxin, a potassium supplement for the low potassium, a dietitian consultation about the fluid restriction and potassium-rich foods, and a scale for daily weights.<br>The client should not start the new medication until the order is clarified, and an extra diuretic dose is not ordered and would worsen the hypokalemia."
         },
@@ -22603,7 +22943,17 @@ window.NCLEX_CASES = [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Order to discontinue digoxin and begin sacubitril/valsartan 49/51 mg PO twice daily, with a nutrition/dietitian consult. Begin low-sodium diet and fluid restriction to 1500 mL/24 hours; instructed to weigh himself daily and record. Return to clinic in 3 weeks for follow-up.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Orders were received to discontinue digoxin and begin sacubitril/valsartan 49/51 mg PO twice daily, with a nutrition/dietitian consult. The client is to begin a low-sodium diet and a fluid restriction of 1500 mL/24 hours. The client was instructed to check and record weight daily and to return to the clinic in 3 weeks for follow-up.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22622,7 +22972,7 @@ window.NCLEX_CASES = [
       {
         "step": 6,
         "question": {
-          "stem": "For each finding, click to specify if the finding indicates that the client&rsquo;s status has improved, worsened, or is unchanged from his condition at the clinic visit 2 weeks earlier.",
+          "stem": "For each finding, click to specify if the finding indicates that the client&rsquo;s status has improved, worsened, or is unchanged from the condition at the clinic visit 2 weeks earlier.",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -22676,7 +23026,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Worry about his health",
+                "text": "Worry about health",
                 "correctIndex": 2,
                 "correctIndices": [
                   2
@@ -22690,16 +23040,26 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Clinic Notes from Day 14 0830. On day 14, the nurse follows up with the client.",
-          "explanation": "A nagging cough, difficulty catching his breath, sleeping in a recliner (orthopnea), and pink-tinged sputum are signs of worsening left-sided HF that require immediate intervention. Lack of appetite and getting up at night to urinate also show that the heart failure is worsening.<br>The pulse is slightly improved (102 to 90) and within normal limits. He was anxious about his condition on day 1 and is worried now, so his worry is unchanged."
+          "explanation": "A nagging cough, difficulty catching a breath, sleeping in a recliner (orthopnea), and pink-tinged sputum are signs of worsening left-sided HF that require immediate intervention. Lack of appetite and getting up at night to urinate also show that the heart failure is worsening.<br>The pulse is slightly improved (102 to 90) and within normal limits. The client was anxious about the condition on day 1 and is worried now, so the worry is unchanged."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "cn_umd13",
               "title": "Clinic Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">68-year-old male client presents for a routine clinic appointment. Reports &ldquo;tiring easily when out shopping or for walks&rdquo;; has been staying home reading and watching television. Reports difficulty sleeping and wakes with shortness of breath in the middle of the night. Reports a 3.6-kg (8-lb) weight gain over the past 2 weeks since the last appointment. States normal appetite. Denies chest pain and back pain. States he is &ldquo;anxious&rdquo; about his condition. No known allergies. Current medications: enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, digoxin 0.125 mg PO once a day.<br><b>Assessment:</b> alert and oriented &times; 4, appears slightly anxious; HR regular at 102; 4+ pitting pedal and pretibial edema; respirations unlabored, crackles in bases bilaterally; abdomen soft, nontender, bowel sounds active; skin warm, dry, and intact; frequent urination of small amounts of clear yellow urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Order to discontinue digoxin and begin sacubitril/valsartan 49/51 mg PO twice daily, with a nutrition/dietitian consult. Begin low-sodium diet and fluid restriction to 1500 mL/24 hours; instructed to weigh himself daily and record. Return to clinic in 3 weeks for follow-up.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 0830:</span><span class=\"nurse-note-text\">Client called the clinic to report a nagging cough, pink-tinged sputum, and difficulty &ldquo;catching&rdquo; his breath. States he is sleeping in a recliner because he cannot breathe when lying down in bed. His wife checked his pulse and it is 90. Reports lack of appetite, thirst, and getting up twice a night to urinate. States he is &ldquo;worried&rdquo; about his health. Advised client that worsening symptoms need immediate attention. Spoke with client&rsquo;s wife, who agreed to call 9-1-1 for transport to the emergency department.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client came for a routine clinic appointment. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Orders were received to discontinue digoxin and begin sacubitril/valsartan 49/51 mg PO twice daily, with a nutrition/dietitian consult. The client is to begin a low-sodium diet and a fluid restriction of 1500 mL/24 hours. The client was instructed to check and record weight daily and to return to the clinic in 3 weeks for follow-up.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 0830:</span><span class=\"nurse-note-text\">The client called the clinic to report a nagging cough, pink-tinged sputum, and difficulty “catching” a breath. The client reports sleeping in a recliner because of being unable to breathe when lying down in bed. The client's wife checked the client's pulse, which is 90 beats/min. The client reports lack of appetite, thirst, and getting up twice a night to urinate and states being “worried” about health. The nurse advised the client that worsening symptoms need immediate attention. The nurse spoke with the client's wife, who agreed to call 9-1-1 for transport to the emergency department.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports “tiring easily when out shopping or for walks” and has been staying home reading and watching television. The client reports difficulty sleeping and waking with shortness of breath in the middle of the night. The client reports a 3.6-kg (8-lb) weight gain in the 2 weeks since the last appointment.</p><p><b>Other symptoms:</b> The client reports a normal appetite and no chest pain or back pain. The client reports being “anxious” about the condition.</p><p><b>Allergies:</b> The client has no known allergies.</p><p><b>Medications:</b> The client takes enalapril 20 mg PO twice a day, furosemide 40 mg PO twice a day, and digoxin 0.125 mg PO once a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears slightly anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular at 102 beats/min. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13",
@@ -22719,10 +23079,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 2 (Cardiovascular Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, January 25, 2023; Authors: Lisa Seldomridge, Jennifer Hart, Molly Dale, Salisbury University. Heart failure: a 68-year-old client in the clinic with worsening HF and hypokalemia; a medication-order error (ACE inhibitor + ARNI), teaching, and worsening symptoms 2 weeks later.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 6 row \"Thirst\" (no day-1 baseline) is now \"Worry about his health\" (unchanged).\nHemoglobin changed from 135 to 115 g/L to fit the hematocrit of 0.346.\nHydrochlorothiazide 25 mg twice daily replaced by furosemide 40 mg twice daily (loop diuretic).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “49/51 mg PO daily” → “49/51 mg PO twice daily”.\nScreen 6: “who agreed to take him to the emergency department” → “who agreed to call 9-1-1 for transport to the emergency department”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 6 row \"Thirst\" (no day-1 baseline) is now \"Worry about his health\" (unchanged).\nHemoglobin changed from 135 to 115 g/L to fit the hematocrit of 0.346.\nHydrochlorothiazide 25 mg twice daily replaced by furosemide 40 mg twice daily (loop diuretic).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “49/51 mg PO daily” → “49/51 mg PO twice daily”.\nScreen 6: “who agreed to take him to the emergency department” → “who agreed to call 9-1-1 for transport to the emergency department”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, also from options on screens 1 and 6. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -22764,7 +23124,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse reviews the client&rsquo;s laboratory report.",
           "explanation": "As HIV replicates, the CD4 count declines because the virus destroys CD4 T cells. When the CD4 count falls below 500 cells/&micro;L, the person becomes susceptible to opportunistic infections, and a count below 200 cells/&micro;L means the client&rsquo;s HIV infection has progressed to AIDS. The elevated WBC count indicates that the client has an infection.<br>The hematocrit, platelets, potassium, and sodium are within normal limits."
         },
@@ -22773,7 +23133,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -22807,7 +23177,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Stopped taking his medication",
+              "text": "Stopped taking antiretroviral medications",
               "correct": true
             },
             {
@@ -22815,7 +23185,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Discontinuing HIV medications allows the viral load to increase. As the viral load increases, the CD4 T-cell count decreases, making the client vulnerable to opportunistic infections; AIDS is diagnosed when the CD4 count falls below 200 cells/&micro;L.<br>Taking antiretroviral medications, the client&rsquo;s age, and the use of over-the-counter medications are not risks for opportunistic infection."
         },
@@ -22824,7 +23194,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -22887,7 +23267,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse reviews the client&rsquo;s chart.",
           "explanation": "The priority is the client&rsquo;s oxygenation: oxygen should be started immediately. Clients with HIV and a CD4 count below 200 cells/&micro;L are susceptible to opportunistic infections, and the next priority is to treat the infection.<br>The client will need to resume antiretroviral therapy to restore immunity, but that improvement occurs more slowly. The fever needs to be treated, but treating the infection is most important to recovery."
         },
@@ -22896,7 +23276,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -22970,16 +23360,26 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Order"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Diagnostic Results. The client is diagnosed with <i>Pneumocystis</i> pneumonia (PCP).",
-          "explanation": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work, without insurance, and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP."
+          "explanation": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -23038,7 +23438,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse teaches the client how to reduce the risk of opportunistic infections.",
           "explanation": "Hand washing is a major strategy to prevent infection, and untreated water carries waterborne diseases. Clients with HIV should be tested routinely for tuberculosis and sexually transmitted infections, and a yearly influenza vaccine is recommended for immunocompromised clients. Regular viral load testing shows how well the treatment is controlling the virus, and a daily antiretroviral regimen preserves immune function and reduces complications.<br>Repeat HIV tests are not needed once the diagnosis is made, and a monthly CBC is not needed."
         },
@@ -23047,7 +23447,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -23147,7 +23557,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Client Statement"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse assesses the client&rsquo;s understanding of the teaching on reducing the risk of opportunistic infections.",
           "explanation": "The statements showing understanding reflect behaviors that control infection and maintain health with HIV: recognizing the meaning of a low CD4 count, avoiding crowds, hand hygiene, safe sex, staying current with vaccinations, good nutrition, and completing the full course of antibiotics.<br>Protective measures such as wearing a mask in crowded settings continue while the CD4 count is low, even when the client feels better. Repeat HIV tests are not needed once HIV has been diagnosed."
         },
@@ -23156,7 +23566,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd14",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and a fever of 38.3° C. Client has fatigue, shortness of breath, a respiratory rate of 28 breaths/min, and a pulse oximetry reading of 90% on room air. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms did not improve with over-the-counter medications after 3 days. IV of 0.9% sodium chloride started in the right arm at 75 mL/hr. Labs drawn. Bronchoalveolar lavage completed; cytology report pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed. An IV of 0.9% sodium chloride was started in the right arm at 75 mL/hr. Blood was drawn for laboratory tests. Bronchoalveolar lavage was completed, and the cytology report is pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> Temperature 38.3° C, respiratory rate 28 breaths/min, pulse oximetry reading 90% on room air.</p><p><b>Respiratory:</b> Breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "labs_umd14",
@@ -23176,10 +23596,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 4 (Inflammation and Immune Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Denyce Watties-Daniels, Coppin State University. HIV with an opportunistic infection: a 25-year-old client who stopped antiretroviral therapy develops Pneumocystis pneumonia; priorities, orders, and prevention teaching.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. “His” was removed from an option on screen 2.\nScreen 4 rationale: “without insurance” removed, because the chart does not say so. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -23714,7 +24134,7 @@ window.NCLEX_CASES = [
               "correct": false
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse assesses the client on admission to the unit.",
           "explanation": "The most concerning findings are the dyspnea, from ascites pressing on the diaphragm and limiting lung expansion, and the decline in neurologic function (drowsy and dozing off and on, oriented to person only, agitated).<br>The BUN is slightly elevated, likely from dehydration. A low serum albumin is expected with cirrhosis and the malnutrition of alcohol use disorder. The blood pressure is only mildly elevated."
         },
@@ -23723,7 +24143,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -23814,7 +24244,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Assessment Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Ascites, a complication of portal hypertension and the low albumin of cirrhosis, increases the abdominal girth, causes bulging flanks and peripheral edema, and can compromise breathing (dyspnea, a low pulse oximetry reading).<br>The deterioration in neurologic status (drowsiness and agitation) results from the increased ammonia level causing hepatic encephalopathy."
         },
@@ -23823,7 +24253,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -23896,7 +24336,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Hepatic encephalopathy is a common complication of cirrhosis caused by the liver&rsquo;s inability to detoxify protein by-products. The resulting increase in ammonia is toxic to the central nervous system. Abnormal neurologic findings such as confusion, lethargy, dozing off and on, restlessness, and agitation are common indicators."
         },
@@ -23905,7 +24345,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -24011,16 +24461,26 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from Day 1 1400. The client receives the diagnosis of hepatic encephalopathy.",
-          "explanation": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when he is dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so his liver cannot make enough glucose, and his fasting glucose is already 3.9 mmol/L."
+          "explanation": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so the liver cannot make enough glucose, and the fasting glucose is already 3.9 mmol/L."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -24046,20 +24506,20 @@ window.NCLEX_CASES = [
         "question": {
           "stem": "Click to highlight the <b>3</b> orders that the nurse should implement <b>immediately</b>.",
           "type": "highlight_2",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "At 1430, the provider assesses the client, reviews the chart, and writes orders.",
           "explanation": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.<br><br><b>Note:</b> the key follows the faculty authors. In practice, the nurse would clarify the IV furosemide and the normal saline with the provider before giving them: a diuretic can worsen hepatic encephalopathy by lowering the blood volume and the potassium, and saline adds sodium in a client with ascites.",
           "highlightTabs": [
             {
               "id": "ht_umd16",
               "title": "Orders",
-              "content": "<p>1. {VS, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
+              "content": "<p>1. {Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed}</p><p>2. {Low-sodium diet}</p><p>3. {Record weight and abdominal girth daily}</p><p>4. {Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater|correct}</p><p>5. {IV normal saline at 30 mL/hr}</p><p>6. {Lactulose 30 mL PO every 4 hours &times; 3 doses|correct}</p><p>7. {Furosemide 20 mg IV|correct}</p><p>8. {Spironolactone 100 mg PO daily}</p>"
             }
           ],
           "maxCorrectSelections": 3,
           "highlightReasons": [
             {
-              "phrase": "VS, pulse oximetry, and neuro assessment every 4 hours and as needed",
+              "phrase": "Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed",
               "reason": "Routine monitoring, carried out as scheduled."
             },
             {
@@ -24097,7 +24557,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -24162,16 +24632,26 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from Day 1 1700 and Day 2 0900, the Vital Signs from Day 1 1800 and Day 2 0800, the Day 2 Laboratory Results, and the Orders. On the second day, the nurse reviews the morning vital signs, urine output, and updated ammonia level.",
-          "explanation": "The client&rsquo;s overall condition has improved. IV furosemide and sodium restriction reduced the ascites (weight and abdominal girth down, no dyspnea, pulse oximetry reading 95% on room air), and the ammonia level and neurologic status improved after the lactulose.<br>Now that the client is alert and oriented, the nurse can explore his readiness to stop drinking. More lactulose is not needed, and restraints are not indicated."
+          "explanation": "The client&rsquo;s overall condition has improved. IV furosemide and sodium restriction reduced the ascites (weight and abdominal girth down, no dyspnea, pulse oximetry reading 95% on room air), and the ammonia level and neurologic status improved after the lactulose.<br>Now that the client is alert and oriented, the nurse can explore the client&rsquo;s readiness to stop drinking. More lactulose is not needed, and restraints are not indicated."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd16",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Remains alert at times but confused, mumbling off and on; mild hand flap (asterixis) noted. Moderately dyspneic on 2 L/min oxygen by nasal cannula, RR 26 breaths/min. Bulging flanks and prominent veins around the umbilicus noted; provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">Pulse oximetry reading 93% on 4 L/min oxygen. Second dose of lactulose given; 2 large, loose brown stools since the first dose. Alert, coherent, and cooperative with assessment. Urine output 400 mL since 1400.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Pulse oximetry reading 95% on room air; no dyspnea. Alert and oriented &times; 3 with no signs of agitation. Urine clear yellow at 30&ndash;40 mL/hr since 0600. Weight 62.7 kg (138 lb); abdominal girth recorded. Morning medications (propranolol and spironolactone) given. Ammonia level now 42 &micro;mol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client remains alert at times but is confused and mumbles off and on. A mild hand flap (asterixis) was noted. The client is moderately dyspneic on 2 L/min of oxygen by nasal cannula, with a respiratory rate of 26 breaths/min. Bulging flanks and prominent veins around the umbilicus were noted. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\">The pulse oximetry reading is 93% on 4 L/min of oxygen. The second dose of lactulose was given. The client has had 2 large, loose brown stools since the first dose. The client is alert, coherent, and cooperative with the assessment. Urine output is 400 mL since 1400.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The pulse oximetry reading is 95% on room air, and the client has no dyspnea. The client is alert and oriented to person, place, and time, with no signs of agitation. The urine is clear and yellow at 30–40 mL/hr since 0600. The client weighs 62.7 kg (138 lb), and the abdominal girth was recorded. The morning medications (propranolol and spironolactone) were given. The ammonia level is now 42 µmol/L.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16",
@@ -24191,7 +24671,7 @@ window.NCLEX_CASES = [
             {
               "id": "ord_umd16",
               "title": "Orders",
-              "content": "<p>1. VS, pulse oximetry, and neuro assessment every 4 hours and as needed</p><p>2. Low-sodium diet</p><p>3. Record weight and abdominal girth daily</p><p>4. Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater</p><p>5. IV normal saline at 30 mL/hr</p><p>6. Lactulose 30 mL PO every 4 hours &times; 3 doses</p><p>7. Furosemide 20 mg IV</p><p>8. Spironolactone 100 mg PO daily</p>"
+              "content": "<p>1. Vital signs, pulse oximetry, and neuro assessment every 4 hours and as needed</p><p>2. Low-sodium diet</p><p>3. Record weight and abdominal girth daily</p><p>4. Oxygen per nasal cannula to maintain pulse oximetry reading at 95% or greater</p><p>5. IV normal saline at 30 mL/hr</p><p>6. Lactulose 30 mL PO every 4 hours &times; 3 doses</p><p>7. Furosemide 20 mg IV</p><p>8. Spironolactone 100 mg PO daily</p>"
             }
           ],
           "intro": "The nurse is caring for a 67-year-old male client with a history of alcohol use disorder and cirrhosis admitted to the medical-surgical unit."
@@ -24201,10 +24681,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022 (revised April 17, 2023); Author: Mary DiBartolo, Salisbury University. Liver failure: a 67-year-old client with alcohol use disorder, cirrhosis, ascites, and hepatic encephalopathy; priorities, orders, and response to lactulose and diuretics.",
     "availability": "all",
-    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, and “VS” in the orders (also on screen 5) now reads “Vital signs”. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -24254,7 +24734,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The trends in the heart rate, blood pressure, and pulse oximetry reading are consistent with hypovolemia, and the confusion may be a symptom of poor cerebral perfusion. The urine was only slightly red but is now bright red again, suggesting the bleeding is getting worse.<br>The temperature and respiratory rate are stable, and the pain has decreased."
         },
@@ -24263,7 +24743,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24329,7 +24809,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "All three postoperative complications can cause low oxygenation. Hemorrhagic shock and pulmonary embolism both manifest as mental status changes, tachycardia, and hypotension.<br>The bright red urine indicates active bleeding and is associated with hemorrhagic shock."
         },
@@ -24338,7 +24818,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24393,7 +24873,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client is experiencing hemorrhagic shock, as most evidenced by the cardiovascular assessment: low blood pressure and tachycardia, with active bleeding in the urine. The neurologic finding (confusion) and the low oxygen saturation are effects of poor perfusion; the cardiovascular findings show the cause."
         },
@@ -24402,7 +24882,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24476,7 +24956,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Potential Intervention"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1420. The nurse suspects the client is experiencing hemorrhagic shock and notifies the provider.",
           "explanation": "The nurse restores perfusion by applying oxygen and giving a fluid bolus. Hemoglobin and hematocrit levels show whether blood is needed. Urine output is monitored closely to ensure the catheter is patent and renal perfusion is adequate. The catheter stays in place to monitor the bleeding and the urine output. A urine culture is unlikely to help, because infection is not suspected and the urine is bloody. Enemas are contraindicated because they may injure the prostatic fossa."
         },
@@ -24485,7 +24965,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">Provider notified of change in client status.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">The provider was notified of the change in the client's status.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24501,7 +24981,7 @@ window.NCLEX_CASES = [
         "question": {
           "stem": "Click to highlight <b>2</b> additional orders the nurse should implement <b>immediately</b> to manage hemorrhagic shock.",
           "type": "highlight_2",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The physician assesses the client and writes orders.",
           "explanation": "The nurse immediately gives the IV fluid bolus to treat the hypovolemia and applies oxygen to improve oxygenation and perfusion.<br>The other orders (blood work, reporting results, and a possible transfusion) follow.",
           "highlightTabs": [
@@ -24540,7 +25020,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">Provider notified of change in client status.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">The provider was notified of the change in the client's status.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24595,7 +25075,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes and Vital Signs from 1445, the Orders, and the Laboratory Results. At 1445, the nurse reassesses the client&rsquo;s vital signs and reviews the laboratory results.",
           "explanation": "The client&rsquo;s vital signs are improving, and the nurse should continue monitoring them. The current plan of care is meeting the outcome, so it does not need to be modified.<br>It is too soon to prepare for discharge: discharge planning begins at admission, but the client&rsquo;s condition deteriorated and needs to be monitored for longer."
         },
@@ -24604,7 +25084,7 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd17",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">Provider notified of change in client status.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1445:</span><span class=\"nurse-note-text\">Provider retaped catheter to client&rsquo;s leg. Oxygen and fluid bolus given. Urine light pink.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1420:</span><span class=\"nurse-note-text\">The provider was notified of the change in the client's status.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1445:</span><span class=\"nurse-note-text\">The provider retaped the catheter to the client's leg. Oxygen and a fluid bolus were given. The urine is light pink.</span></p>"
             },
             {
               "id": "vs_umd17",
@@ -24629,10 +25109,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 9 (Reproductive Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Tara Sohrabi, Montgomery College. Prostate cancer with prostatectomy: a 55-year-old client develops hemorrhagic shock after a robotic-assisted laparoscopic prostatectomy; recognition, actions, and evaluation.",
     "availability": "all",
-    "updatedAt": "2026-12-25T20:38:50.065Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nKetorolac (an NSAID, in a bleeding client) replaced by morphine 2 mg IV.\nContinuous bladder irrigation and catheter traction removed (they belong to TURP, not robotic radical prostatectomy); the screen 5 highlight passage no longer lists them.\nScreen 3 key \"cardiovascular assessment\" kept (the source had no key); rationale strengthened. Please confirm.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
@@ -25735,7 +26215,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The nurse assesses the client&rsquo;s airway, breathing, and circulation. The respiratory rate is high and the SpO<sub>2</sub> is low despite oxygen. Absent breath sounds and cyanosis indicate respiratory compromise and require immediate intervention. Pain that increases with inspiration requires further assessment and intervention.<br>The heart rate, blood pressure, and temperature are within normal limits, and the bruising from the seat belt is expected after the collision."
         },
@@ -25744,7 +26224,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -25752,7 +26237,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1500</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">28 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">138/90 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">89% on 4 L/min nasal cannula</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       },
       {
@@ -25834,7 +26319,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Client Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1530, the Vital Signs, and the Laboratory Results. The nurse reassesses the client.",
           "explanation": "Pulmonary contusion, cardiac tamponade, and pneumothorax may all result from severe chest trauma and may present with labored breathing and chest pain. All can cause tachycardia and hypotension, by different mechanisms: a pulmonary contusion is associated with bleeding that can lead to shock, while a tension pneumothorax and cardiac tamponade decrease cardiac output. Respiratory acidosis with hypoxemia is seen with pulmonary contusion and pneumothorax, but not with cardiac tamponade. Jugular venous distention occurs with both cardiac tamponade and tension pneumothorax, because both obstruct the return of blood to the heart. Asymmetrical chest movement, absent breath sounds, and tracheal deviation are signs of a tension pneumothorax."
         },
@@ -25843,7 +26328,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -25856,7 +26346,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       },
       {
@@ -25909,7 +26399,7 @@ window.NCLEX_CASES = [
               ]
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client is most likely experiencing a tension pneumothorax, as most evidenced by the respiratory assessment: increasing shortness of breath, hypoxemia, absent breath sounds on the left, and tracheal deviation."
         },
@@ -25918,7 +26408,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -25931,7 +26426,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       },
       {
@@ -25965,7 +26460,7 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse notifies the provider of the client&rsquo;s condition.",
           "explanation": "The client is most likely experiencing a tension pneumothorax. The nurse prepares for immediate needle decompression to relieve the pressure in the chest. Treatment then includes inserting a chest tube connected to suction through a chest drainage system to re-expand the lung. A tension pneumothorax is a clinical diagnosis: decompression is never delayed for an X-ray, which is done after the chest tube is placed to confirm its position and the re-expansion of the lung. Pain medication is given for the chest tube insertion, but it never delays the decompression.<br>Whether the client needs blood is decided if shock or evidence of internal bleeding persists after the pneumothorax is evacuated. A thoracentesis drains fluid, not air, so it does not treat a pneumothorax."
         },
@@ -25974,7 +26469,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -25987,7 +26487,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       },
       {
@@ -26053,7 +26553,7 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Nursing Action"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1545, the Vital Signs, and the Diagnostic Results. The client is diagnosed with a tension pneumothorax, and the provider has placed a chest tube.",
           "explanation": "The nurse administers pain medication before and after chest tube insertion and as needed. The nurse monitors the water seal chamber for fluctuations (tidaling), which show the system is functioning. Drainage is recorded as output. A chest X-ray in the morning documents re-expansion of the lung.<br>The drainage system is kept below the level of the chest to promote drainage. The client is stuporous and should not ambulate. An occlusive dressing at the insertion site keeps air from leaking around the tube; it is not changed routinely, to avoid air entering the chest cavity."
         },
@@ -26062,7 +26562,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. Chest tube connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations noted in the water seal chamber. Chest X-ray obtained after the chest tube was placed. 20 mL of light red drainage collected in the drainage chamber. Breath sounds clear on the right. Diminished breath sounds on the left.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. The chest tube was connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations were noted in the water seal chamber. A chest X-ray was obtained after the chest tube was placed. The drainage chamber contains 20 mL of light red drainage. Breath sounds are clear on the right and diminished on the left.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -26080,7 +26585,7 @@ window.NCLEX_CASES = [
               "content": "<p><b>Chest X-ray (1545):</b> fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.</p>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       },
       {
@@ -26127,7 +26632,7 @@ window.NCLEX_CASES = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse has reviewed the Nurses&rsquo; Notes from 1600 and the Vital Signs. The nurse reassesses the client.",
           "explanation": "The vital signs, SpO<sub>2</sub> on less oxygen, symmetrical chest movement, and pink lips and fingertips show the client is improving. The nurse continues to monitor the client, including the breath sounds, for improved airflow in the affected lung.<br>A blood gas may not be needed if the client continues to improve. There is no need to check for air leaks, since the system appears to be functioning."
         },
@@ -26136,7 +26641,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Jugular veins distended. Client stuporous. Tracheal deviation noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. Chest tube connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations noted in the water seal chamber. Chest X-ray obtained after the chest tube was placed. 20 mL of light red drainage collected in the drainage chamber. Breath sounds clear on the right. Diminished breath sounds on the left.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1600:</span><span class=\"nurse-note-text\">Resting in bed. Chest tube draining a small amount of light red drainage in the collection chamber. Symmetrical chest movement noted. Lips and fingertips are pink.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1545:</span><span class=\"nurse-note-text\">The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted in the left lower chest wall. The chest tube was connected to water seal drainage with 20 cm H<sub>2</sub>O wall suction. Fluctuations were noted in the water seal chamber. A chest X-ray was obtained after the chest tube was placed. The drainage chamber contains 20 mL of light red drainage. Breath sounds are clear on the right and diminished on the left.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1600:</span><span class=\"nurse-note-text\">The client is resting in bed. The chest tube is draining a small amount of light red drainage into the collection chamber. Chest movement is symmetrical. The lips and fingertips are pink.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -26154,17 +26664,17 @@ window.NCLEX_CASES = [
               "content": "<p><b>Chest X-ray (1545):</b> fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.</p>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       }
     ],
     "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project, September 1, 2022; Author: Denyce Watties-Daniels, Coppin State University. Tension pneumothorax: a 58-year-old client with rib fractures after a motor vehicle collision; recognizing deterioration, needle decompression and chest tube care.",
     "availability": "all",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T19:29:52.568Z",
     "authorReview": {
-      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nChest X-ray moved to after decompression and chest tube; screen 4 option now \"Obtain a chest X-ray after the chest tube is placed\".\nScreen 4: the urinary catheter option is now \"Prepare the client for a thoracentesis\" (not anticipated).\nMuffled heart sounds (a tamponade sign) replaced by jugular venous distention in the chart and the screen 2 grid.\nScreen 5: drainage is measured hourly at first (was every shift); unexplained right-sided crackles removed; 1600 SpO₂ now 97% on 2 L/min.\nScreen 3 uses rationale scoring as in the source. The CS20 bow-tie (stand-alone, still hidden) still keys the chest X-ray as an action; not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “80 mm Hg” → “62 mm Hg”.\nScreen 4: “The nurse administers pain medication before the provider decompresses the chest and inserts the chest tube.” → “Pain medication is given for the chest tube insertion, but it never delays the decompression.”.\nAll screens: “Medicated with morphine. The provider used a 14-gauge needle to decompress the chest and inserted a 28 Fr chest tube” → “The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted”.\nAll screens: “fractures of the left 6th and 7th ribs; large left tension pneumothorax.” → “fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude on 14 Oct 2026; please double-check:\nChest X-ray moved to after decompression and chest tube; screen 4 option now \"Obtain a chest X-ray after the chest tube is placed\".\nScreen 4: the urinary catheter option is now \"Prepare the client for a thoracentesis\" (not anticipated).\nMuffled heart sounds (a tamponade sign) replaced by jugular venous distention in the chart and the screen 2 grid.\nScreen 5: drainage is measured hourly at first (was every shift); unexplained right-sided crackles removed; 1600 SpO₂ now 97% on 2 L/min.\nScreen 3 uses rationale scoring as in the source. The CS20 bow-tie (stand-alone, still hidden) still keys the chest X-ray as an action; not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “80 mm Hg” → “62 mm Hg”.\nScreen 4: “The nurse administers pain medication before the provider decompresses the chest and inserts the chest tube.” → “Pain medication is given for the chest tube insertion, but it never delays the decompression.”.\nAll screens: “Medicated with morphine. The provider used a 14-gauge needle to decompress the chest and inserted a 28 Fr chest tube” → “The provider used a 14-gauge needle to decompress the chest. Morphine IV was given, and a 28 Fr chest tube was inserted”.\nAll screens: “fractures of the left 6th and 7th ribs; large left tension pneumothorax.” → “fractures of the left 6th and 7th ribs; chest tube in place; the left lung is re-expanding, with a small residual pneumothorax.”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab (on every screen); the other notes are in full sentences. The introduction now says that the nurse is caring for the client. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T19:23:00.000Z"
     }
   },
   {
