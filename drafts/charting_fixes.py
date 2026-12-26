@@ -3,7 +3,7 @@
 Used by build_1017_unit<n>_charting_fixes.py (from Unit 2 on). Each script reads cases-data.js, edits items through a
 Fixer, and writes a patch for the workflow (`patch`). finish() refuses any change to an answer key.
 """
-import copy, json, os, re, sys
+import copy, html, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "tools"))
 sys.path.insert(0, HERE)
@@ -91,7 +91,7 @@ class Fixer:
         def mark(m):
             phrase, correct = old[int(m[1])]
             seen.append(int(m[1]))
-            new.append({"phrase": m[2], "reason": reasons[phrase]})
+            new.append({"phrase": m[2], "reason": reasons[html.unescape(phrase)]})
             return "{" + m[2] + correct + "}"
         kept = [t for t in tabs if t["title"] in keep]
         assert len(kept) == len(keep), iid
@@ -99,7 +99,7 @@ class Fixer:
         for t in kept:
             for phrase, _ in re.findall(r"\{([^{}|]*)(\|correct)?\}", t["content"]):
                 seen.append(next(i for i, o in enumerate(old) if o[0] == phrase))
-                new.append({"phrase": phrase, "reason": reasons[phrase]})
+                new.append({"phrase": phrase, "reason": reasons[html.unescape(phrase)]})
         assert sorted(seen) == list(range(len(old))), (iid, seen)
         q["highlightReasons"] = new
         return [(i, t, [re.sub(pattern, r"\2", x) for x in p]) for i, t, p in docs]

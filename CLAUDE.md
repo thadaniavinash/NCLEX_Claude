@@ -217,8 +217,8 @@ The user then approved all the suggestions on the nuanced points except finishin
 rewritten in our own words, client and family names removed from the 23 cases that still had them, "Adapted from" on edited
 NCSBN/Maryland items), `drafts/accuracy_review_remove.json` (3 duplicate stand-alones deleted), and the studio copy of the
 pneumonia scenario replaced with the built-in version (new workflow action `ehr-replace <file>`: refuses unless the copy is
-already in `backup/ehr/`). Fragment-style notes and he/she in the older cases are being rewritten unit by unit: NURS 1017 Units 1 to 7 done
-(`drafts/build_1017_unit<n>_charting_fixes.py` → `drafts/1017_unit<n>_charting_patch.json`; shared steps in `drafts/charting_fixes.py`, start the next unit from the Unit 7 script; check every new note against the old one before publishing); diagnostic and pathology reports keep their report style; still to do: the other older NURS 1017 units and the Maryland cases. Rules when
+already in `backup/ehr/`). Fragment-style notes and he/she in the older cases are being rewritten unit by unit: NURS 1017 is done (Units 1 to 7 and its seven Maryland cases; Units 8 and 10 have no items; "Lower Extremity Fracture" is left alone)
+(`drafts/build_1017_unit<n>_charting_fixes.py` → `drafts/1017_unit<n>_charting_patch.json`; shared steps in `drafts/charting_fixes.py`, start the next unit from the Unit 7 script; check every new note against the old one before publishing); diagnostic and pathology reports keep their report style; the Maryland cases: `drafts/build_1017_maryland_charting_fixes.py`; still to do: NURS 1021 Unit 2 Case Study 1, Unit 3 Case Study 1, Unit 6 Case Studies 1 to 3, the Maryland cases in NURS 1021 and the hidden Maryland stand-alones in Others. Rules when
 writing: a note never mentions a time later than its own; urine totals match the hourly output; one red cell unit raises Hb
 by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and °F pairs match; the rationale agrees with the key.
 
