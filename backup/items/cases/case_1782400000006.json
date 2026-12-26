@@ -8,16 +8,21 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that are consistent with osteoarthritis or increase the client's risk for it.",
+        "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that are consistent with osteoarthritis or increase the client's risk for it.",
         "type": "highlight",
         "options": [],
         "preamble": "",
-        "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats his hypertension.",
+        "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats the hypertension.",
         "highlightTabs": [
           {
             "id": "ht1",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}, worse by the end of the day. {Morning stiffness in the knee lasting about 15 minutes.|correct} {Grating (crepitus) felt and heard when the right knee bends.|correct} {Hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {Weight 102 kg, BMI 33.|correct} {MCP joints and wrists not swollen or warm.} {Temperature 36.7° C.} {Reports good appetite with no weight loss.} Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. {Takes ramipril 10 mg daily for hypertension.} Lives with his wife in a two-storey house.</span></p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> {Morning stiffness in the knee lasts about 15 minutes.|correct}</p><p><b>General health:</b> {The client reports a good appetite and no weight loss.}</p><p><b>Medications:</b> {The client takes ramipril 10 mg daily for hypertension.}</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "ht2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> {Weight 102 kg, BMI 33.|correct}</p><p><b>Vital signs:</b> {The temperature is 36.7° C.}</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. {Grating (crepitus) is felt and heard when the knee bends.|correct}</p><p><b>Hands:</b> {There are hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {The MCP joints and wrists are not swollen or warm.}</p>"
           }
         ],
         "maxCorrectSelections": null,
@@ -27,36 +32,36 @@
             "reason": "Damaged joint surfaces hurt under load and ease with rest."
           },
           {
-            "phrase": "Morning stiffness in the knee lasting about 15 minutes.",
+            "phrase": "Morning stiffness in the knee lasts about 15 minutes.",
             "reason": "Short morning stiffness (usually under 30 minutes) is typical of osteoarthritis."
           },
           {
-            "phrase": "Grating (crepitus) felt and heard when the right knee bends.",
-            "reason": "Roughened cartilage and bone surfaces grate against each other."
+            "phrase": "The client reports a good appetite and no weight loss.",
+            "reason": "Argues against a systemic inflammatory arthritis."
           },
           {
-            "phrase": "Hard, bony enlargements on the end joints (DIP) of both index fingers.",
-            "reason": "Heberden nodes: bony growths on the end finger joints."
+            "phrase": "The client takes ramipril 10 mg daily for hypertension.",
+            "reason": "Treats hypertension; not related to osteoarthritis."
           },
           {
             "phrase": "Weight 102 kg, BMI 33.",
             "reason": "Obesity adds load to weight-bearing joints."
           },
           {
-            "phrase": "MCP joints and wrists not swollen or warm.",
-            "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
-          },
-          {
-            "phrase": "Temperature 36.7° C.",
+            "phrase": "The temperature is 36.7° C.",
             "reason": "Normal: argues against a systemic inflammatory arthritis."
           },
           {
-            "phrase": "Reports good appetite with no weight loss.",
-            "reason": "Argues against a systemic inflammatory arthritis."
+            "phrase": "Grating (crepitus) is felt and heard when the knee bends.",
+            "reason": "Roughened cartilage and bone surfaces grate against each other."
           },
           {
-            "phrase": "Takes ramipril 10 mg daily for hypertension.",
-            "reason": "Treats hypertension; not related to osteoarthritis."
+            "phrase": "There are hard, bony enlargements on the end joints (DIP) of both index fingers.",
+            "reason": "Heberden nodes: bony growths on the end finger joints."
+          },
+          {
+            "phrase": "The MCP joints and wrists are not swollen or warm.",
+            "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
           }
         ]
       },
@@ -65,7 +70,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -79,7 +94,7 @@
     {
       "step": 2,
       "question": {
-        "stem": "The nurse is explaining the client's X-ray to him. For each finding, click to specify whether it is mainly the result of <b>loss of articular cartilage</b>, <b>bone remodeling</b>, or <b>secondary synovial inflammation</b>.",
+        "stem": "The nurse is explaining the X-ray to the client. For each finding, click to specify whether it is mainly the result of <b>loss of articular cartilage</b>, <b>bone remodeling</b>, or <b>secondary synovial inflammation</b>.",
         "type": "matrix_mc",
         "matrix": {
           "rows": [
@@ -134,7 +149,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -183,15 +208,15 @@
             {
               "options": [
                 {
-                  "text": "his morning stiffness lasts 15 minutes",
+                  "text": "the morning stiffness lasts 15 minutes",
                   "correct": false
                 },
                 {
-                  "text": "he takes about 6.6 g of acetaminophen a day, drinks alcohol daily, and his ALT is elevated",
+                  "text": "the client takes about 6.6 g of acetaminophen a day, drinks alcohol most evenings, and has an elevated ALT",
                   "correct": true
                 },
                 {
-                  "text": "his blood pressure is 144/88 mm Hg",
+                  "text": "the blood pressure is 144/88 mm Hg",
                   "correct": false
                 }
               ],
@@ -217,7 +242,7 @@
             {
               "options": [
                 {
-                  "text": "his age alone",
+                  "text": "age alone",
                   "correct": false
                 },
                 {
@@ -234,14 +259,24 @@
           ]
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 60 1000, the Vital Signs from Day 60, and the Laboratory Results from Day 60.",
-        "explanation": "<b>Liver injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of liver injury rises. His raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> he is not taking NSAIDs and denies dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts him at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor."
+        "explanation": "<b>Liver injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of liver injury rises. The raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> the client is not taking NSAIDs and reports no dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts the client at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -313,7 +348,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -399,14 +444,24 @@
           "firstColumnHeader": "Nursing Action"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 400 0800 and the Vital Signs from Day 400.",
-        "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets him take part in early walking and range-of-motion exercise. Cold therapy reduces swelling and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of blood clots, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change his postoperative care."
+        "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets the client take part in early walking and range-of-motion exercise. Cold therapy reduces swelling and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of blood clots, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change the postoperative care."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, after conservative care no longer controlled his pain, the client had a right total knee arthroplasty yesterday. Postoperative day 1. Right knee dressing dry and intact; right foot warm, pedal pulses 2+, sensation and movement intact. Pain 4/10 with movement after IV analgesia. Sequential compression devices on both legs. Physiotherapy to walk him with a walker this morning.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -449,7 +504,7 @@
               ]
             },
             {
-              "text": "Walks with a cane in his left hand, with no falls",
+              "text": "Walks with a cane in the left hand, with no falls",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -498,7 +553,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, after conservative care no longer controlled his pain, the client had a right total knee arthroplasty yesterday. Postoperative day 1. Right knee dressing dry and intact; right foot warm, pedal pulses 2+, sensation and movement intact. Pain 4/10 with movement after IV analgesia. Sequential compression devices on both legs. Physiotherapy to walk him with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">Clinic follow-up, 6 weeks after surgery. Right knee flexion 105° with full extension. Incision healed with no redness or drainage. Walks with a cane in his left hand; no falls. Weight 96 kg (was 102 kg). Right calf warm, swollen, and tender; right calf circumference 3 cm larger than the left. Reports the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">Client states: “I check labels and keep track of my acetaminophen.” “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 6 weeks after surgery. The right knee bends to 105° and extends fully. The incision has healed, with no redness or drainage. The client walks with a cane in the left hand and has had no falls. The weight is 96 kg (it was 102 kg). The right calf is warm, swollen, and tender, and its circumference is 3 cm larger than that of the left calf. The client reports that the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">The client states, “I check labels and keep track of my acetaminophen.” The client also states, “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -523,8 +588,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "68-year-old male client, a retired carpenter with obesity, with osteoarthritis of the right knee and Heberden nodes; cartilage loss, bone remodeling and secondary synovitis, acetaminophen overuse and fall risk, self-management teaching, and nursing care and evaluation after a total knee arthroplasty.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. On screen 3, the correct option now says “drinks alcohol most evenings” (it said daily), to match the chart. He/his was removed. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T16:10:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T16:18:22.007Z"
 }

@@ -32,7 +32,7 @@
             "correct": false
           },
           {
-            "text": "Sudden, severe pain that woke him at 0300",
+            "text": "Sudden, severe pain that woke the client at 0300",
             "correct": true
           },
           {
@@ -49,14 +49,24 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Typical of acute gout:</b> attacks start suddenly, often at night, and reach maximal pain within 12 to 24 hours. The first metatarsophalangeal joint of the big toe is the classic site (<b>podagra</b>). The joint is red, hot, swollen and shiny and so tender that even a bedsheet hurts. Untreated attacks usually settle in 1 to 2 weeks, and the client is symptom-free between attacks.<br><br><b>Triggers:</b> alcohol (especially beer, which is rich in purines) and purine-rich foods such as shellfish and organ meats raise uric acid; dehydration, fasting and surgery can also trigger attacks.<br><br><b>Tophi:</b> firm, chalky deposits of urate crystals under the skin (ear rim, elbows, fingers) show long-standing high urate levels (chronic tophaceous gout). A low-grade fever can accompany an acute attack.<br><br><b>Not consistent:</b> the absence of hand involvement and morning stiffness, and his normal breathing and oxygen saturation, do not point toward gout."
+        "explanation": "<b>Typical of acute gout:</b> attacks start suddenly, often at night, and reach maximal pain within 12 to 24 hours. The first metatarsophalangeal joint of the big toe is the classic site (<b>podagra</b>). The joint is red, hot, swollen and shiny and so tender that even a bedsheet hurts. Untreated attacks usually settle in 1 to 2 weeks, and the client is symptom-free between attacks.<br><br><b>Triggers:</b> alcohol (especially beer, which is rich in purines) and purine-rich foods such as shellfish and organ meats raise uric acid; dehydration, fasting and surgery can also trigger attacks.<br><br><b>Tophi:</b> firm, chalky deposits of urate crystals under the skin (ear rim, elbows, fingers) show long-standing high urate levels (chronic tophaceous gout). A low-grade fever can accompany an acute attack.<br><br><b>Not consistent:</b> the absence of hand involvement and morning stiffness, and the normal breathing and oxygen saturation, do not point toward gout."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -64,7 +74,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 0730</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">37.9° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">152/94 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">97% on room air</td></tr></tbody></table>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     },
     {
@@ -133,14 +143,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Laboratory Results and the Diagnostic Results.",
-        "explanation": "<b>Both:</b> gout and septic arthritis can both produce a single red, hot, swollen, very painful joint with fever, a raised WBC count and raised CRP. Because an infected joint can be destroyed within days, joint fluid is aspirated to tell them apart; the two can also occur together.<br><br><b>Gout:</b> the diagnostic finding is <b>monosodium urate crystals</b>, needle-shaped and negatively birefringent under polarized light, inside neutrophils in the joint fluid. Tophi and earlier attacks that resolved on their own support gout. This client's joint fluid showed urate crystals and no organisms on Gram stain; the culture is pending.<br><br><b>Septic arthritis:</b> bacteria on Gram stain or a positive culture (most often <i>Staphylococcus aureus</i>) confirm infection. Septic arthritis does not settle on its own and needs urgent treatment.<br><br><b>Note on uric acid:</b> his serum uric acid is high (528 µmol/L), but it can be normal during an acute attack, so a normal level does not rule out gout; the crystals do."
+        "explanation": "<b>Both:</b> gout and septic arthritis can both produce a single red, hot, swollen, very painful joint with fever, a raised WBC count and raised CRP. Because an infected joint can be destroyed within days, joint fluid is aspirated to tell them apart; the two can also occur together.<br><br><b>Gout:</b> the diagnostic finding is <b>monosodium urate crystals</b>, needle-shaped and negatively birefringent under polarized light, inside neutrophils in the joint fluid. Tophi and earlier attacks that resolved on their own support gout. This client's joint fluid showed urate crystals and no organisms on Gram stain; the culture is pending.<br><br><b>Septic arthritis:</b> bacteria on Gram stain or a positive culture (most often <i>Staphylococcus aureus</i>) confirm infection. Septic arthritis does not settle on its own and needs urgent treatment.<br><br><b>Note on uric acid:</b> the serum uric acid is high (528 µmol/L), but it can be normal during an acute attack, so a normal level does not rule out gout; the crystals do."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -158,7 +178,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     },
     {
@@ -167,7 +187,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "Uric acid is the end product of the breakdown of [[drop0]]. Gout develops when [[drop1]]. The client's hydrochlorothiazide and chronic kidney disease raise his uric acid because they [[drop2]]. The nurse's priority at this time is the client's [[drop3]].",
+          "text": "Uric acid is the end product of the breakdown of [[drop0]]. Gout develops when [[drop1]]. The client's hydrochlorothiazide and chronic kidney disease raise the uric acid level because they [[drop2]]. The nurse's priority at this time is the client's [[drop3]].",
           "dropdowns": [
             {
               "options": [
@@ -248,14 +268,24 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Where uric acid comes from:</b> purines (from the body's own cell turnover and from foods such as organ meats, shellfish, some fish and beer) are broken down to uric acid, which is excreted mainly by the kidneys. About 90% of people with gout are <b>underexcreters</b> rather than overproducers.<br><br><b>Crystal formation:</b> when urate rises above its solubility (about 400 µmol/L), monosodium urate crystals form, more easily in cooler, peripheral joints such as the big toe and in acidic conditions. Shed crystals are engulfed by neutrophils and activate the inflammasome, releasing interleukin-1 and producing intense acute inflammation.<br><br><b>Contributing factors:</b> thiazide diuretics and kidney disease reduce uric acid excretion; obesity, alcohol and fructose (as in regular cola) increase uric acid.<br><br><b>Priority:</b> the attack causes severe pain (9/10) that prevents him from walking. Joint infection was made unlikely by the joint fluid (urate crystals, no organisms), his skin is intact, and his kidney disease is a long-term issue to follow up, not the immediate problem."
+        "explanation": "<b>Where uric acid comes from:</b> purines (from the body's own cell turnover and from foods such as organ meats, shellfish, some fish and beer) are broken down to uric acid, which is excreted mainly by the kidneys. About 90% of people with gout are <b>underexcreters</b> rather than overproducers.<br><br><b>Crystal formation:</b> when urate rises above its solubility (about 400 µmol/L), monosodium urate crystals form, more easily in cooler, peripheral joints such as the big toe and in acidic conditions. Shed crystals are engulfed by neutrophils and activate the inflammasome, releasing interleukin-1 and producing intense acute inflammation.<br><br><b>Contributing factors:</b> thiazide diuretics and kidney disease reduce uric acid excretion; obesity, alcohol and fructose (as in regular cola) increase uric acid.<br><br><b>Priority:</b> the attack causes severe pain (9/10) that prevents walking. Joint infection was made unlikely by the joint fluid (urate crystals, no organisms), the skin is intact, and the kidney disease is a long-term issue to follow up, not the immediate problem."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -273,7 +303,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     },
     {
@@ -320,14 +350,24 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 1000.",
-        "explanation": "<b>Correct:</b> rest and elevation reduce swelling and pain. Cold reduces inflammation and pain in an acute gout attack (wrapped, for limited periods to protect the skin). A bed cradle keeps the weight of the sheets off the exquisitely tender joint. Taking the prescribed medication early in the attack shortens it; the nurse reassesses pain afterward. Fluids help the kidneys excrete uric acid and reduce the risk of urate kidney stones; because he has chronic kidney disease, the nurse checks whether the provider has set a fluid limit.<br><br><b>Incorrect:</b> heat increases the inflammation of an acute attack. Massage or pressure on the joint is extremely painful and does not remove crystals. Aspirin (salicylate) can raise uric acid levels by competing with its excretion in the kidney, so it is avoided for gout pain. A snug bandage puts pressure on the swollen, tender joint."
+        "explanation": "<b>Correct:</b> rest and elevation reduce swelling and pain. Cold reduces inflammation and pain in an acute gout attack (wrapped, for limited periods to protect the skin). A bed cradle keeps the weight of the sheets off the exquisitely tender joint. Taking the prescribed medication early in the attack shortens it; the nurse reassesses pain afterward. Fluids help the kidneys excrete uric acid and reduce the risk of urate kidney stones; because the client has chronic kidney disease, the nurse checks whether the provider has set a fluid limit.<br><br><b>Incorrect:</b> heat increases the inflammation of an acute attack. Massage or pressure on the joint is extremely painful and does not remove crystals. Aspirin (salicylate) can raise uric acid levels by competing with its excretion in the kidney, so it is avoided for gout pain. A snug bandage puts pressure on the swollen, tender joint."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -345,7 +385,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     },
     {
@@ -426,7 +466,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">Follow-up visit. The attack resolved in 5 days. The provider has started allopurinol 100 mg PO daily, to be increased gradually to lower his uric acid, and has replaced hydrochlorothiazide with another antihypertensive. The nurse begins teaching about preventing future attacks.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The attack resolved in 5 days. The provider started allopurinol 100 mg by mouth daily, to be increased gradually to lower the uric acid level, and replaced hydrochlorothiazide with another antihypertensive. The nurse is beginning to teach the client about preventing future attacks.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -444,7 +494,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\"><b>Joint fluid culture:</b> no growth.</span></p>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     },
     {
@@ -518,14 +568,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 120 1000 and 1015, the Vital Signs from Day 120, and the Laboratory Results from Day 120.",
-        "explanation": "<b>Effective:</b> a uric acid below 360 µmol/L is the usual treatment target, low enough for crystals to dissolve; the shrinking tophus shows this is happening. He has had no further attacks, is losing weight gradually, takes allopurinol daily, and has replaced sugary drinks.<br><br><b>Not effective:</b> binge drinking of beer raises uric acid and dehydrates him, and is a common trigger of attacks. The nurse reinforces limiting alcohol and explores support for cutting down. A new rash while taking allopurinol must not be ignored: as taught, the drug is held and the provider is notified the same day, because a rash can be the first sign of a serious hypersensitivity reaction. His kidney function remains reduced and continues to be monitored."
+        "explanation": "<b>Effective:</b> a uric acid below 360 µmol/L is the usual treatment target, low enough for crystals to dissolve; the shrinking tophus shows this is happening. The client has had no further attacks, is losing weight gradually, takes allopurinol daily, and has replaced sugary drinks.<br><br><b>Not effective:</b> binge drinking of beer raises uric acid and causes dehydration, and is a common trigger of attacks. The nurse reinforces limiting alcohol and explores support for cutting down. A new rash while taking allopurinol must not be ignored: as taught, the drug is held and the provider is notified the same day, because a rash can be the first sign of a serious hypersensitivity reaction. The kidney function remains reduced and continues to be monitored."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">Follow-up visit. The attack resolved in 5 days. The provider has started allopurinol 100 mg PO daily, to be increased gradually to lower his uric acid, and has replaced hydrochlorothiazide with another antihypertensive. The nurse begins teaching about preventing future attacks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1000:</span><span class=\"nurse-note-text\">Follow-up visit, 4 months after the first attack. No further attacks. Weight 107 kg (was 112 kg). Drinks about 2.5 L of water a day. Tophus on the left ear slightly smaller. Has had an itchy red rash on both forearms for 2 days and is still taking allopurinol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1015:</span><span class=\"nurse-note-text\">Client states: “I take my allopurinol every morning.” “I still have 6 or 7 beers on Saturday nights with my friends.” “I switched from cola to water and low-fat milk.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The attack resolved in 5 days. The provider started allopurinol 100 mg by mouth daily, to be increased gradually to lower the uric acid level, and replaced hydrochlorothiazide with another antihypertensive. The nurse is beginning to teach the client about preventing future attacks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit 4 months after the attack and has had no further attacks. The weight is 107 kg (it was 112 kg). The client drinks about 2.5 L of water a day. The nodule (tophus) on the left ear is slightly smaller. The client has had an itchy red rash on both forearms for 2 days and is still taking allopurinol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1015:</span><span class=\"nurse-note-text\">The client states, “I take my allopurinol every morning,” and “I switched from cola to water and low-fat milk.” The client also states, “I still have 6 or 7 beers on Saturday nights with my friends.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
           },
           {
             "id": "vs",
@@ -543,15 +603,15 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\"><b>Joint fluid culture:</b> no growth.</span></p>"
           }
         ],
-        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+        "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
       }
     }
   ],
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "58-year-old male client with hypertension on a thiazide, obesity and chronic kidney disease who has an acute gout attack of the right great toe after beer and seafood; gout vs septic arthritis (joint fluid crystals), purine metabolism and urate crystal formation, nursing care during the attack, prevention teaching for allopurinol and diet, and evaluation at 4 months.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nThe acute-attack medication is left generic (“an anti-inflammatory medication”) so no question depends on the provider's choice.\nScreen 4: fluids of 2 to 3 L/day are qualified by “unless the provider sets a limit” because of his kidney disease.\nScreen 6: the uric acid target (< 360 µmol/L) follows common guidelines.",
-    "flaggedAt": "2026-10-14"
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nThe acute-attack medication is left generic (“an anti-inflammatory medication”) so no question depends on the provider's choice.\nScreen 4: fluids of 2 to 3 L/day are qualified by “unless the provider sets a limit” because of his kidney disease.\nScreen 6: the uric acid target (< 360 µmol/L) follows common guidelines.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The Day 120 visit is now “4 months after the attack” (it said “the first attack”, but there were two earlier ones). “The skin is intact” was added to the assessment of the right foot, because the screen 3 rationale relies on it. He/his was removed. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T16:10:00.000Z"
   },
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-26T16:18:22.007Z"
 }

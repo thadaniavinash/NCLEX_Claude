@@ -53,14 +53,24 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Consistent with fibromyalgia:</b> chronic (3 months or more) <b>widespread pain</b> on both sides of the body and above and below the waist is the core feature. It is accompanied by <b>unrefreshing sleep</b>, <b>fatigue</b>, and <b>cognitive symptoms</b> (“fibro fog”). Pain from touch that should not hurt (<b>allodynia</b>, such as a hug or a waistband) reflects an oversensitive pain system. Other functional conditions are common alongside it: <b>irritable bowel syndrome</b>, <b>tension headaches</b> and migraines, temporomandibular disorder, and anxiety or depression.<br><br><b>Not consistent:</b> a multivitamin, a normal heart rate and blood pressure, and her job. Note also what is absent: no joint swelling, normal strength and range of motion, and no fever or weight loss. Fibromyalgia does not damage joints or muscles, and swelling, fever, weight loss or true muscle weakness would suggest another diagnosis."
+        "explanation": "<b>Consistent with fibromyalgia:</b> chronic (3 months or more) <b>widespread pain</b> on both sides of the body and above and below the waist is the core feature. It is accompanied by <b>unrefreshing sleep</b>, <b>fatigue</b>, and <b>cognitive symptoms</b> (“fibro fog”). Pain from touch that should not hurt (<b>allodynia</b>, such as a hug or a waistband) reflects an oversensitive pain system. Other functional conditions are common alongside it: <b>irritable bowel syndrome</b>, <b>tension headaches</b> and migraines, temporomandibular disorder, and anxiety or depression.<br><br><b>Not consistent:</b> a multivitamin, a normal heart rate and blood pressure, and the client's job. Note also what is absent: no joint swelling, normal strength and range of motion, and no fever or weight loss. Fibromyalgia does not damage joints or muscles, and swelling, fever, weight loss or true muscle weakness would suggest another diagnosis."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -137,7 +147,7 @@
             {
               "options": [
                 {
-                  "text": "protects her muscles from injury",
+                  "text": "protects the muscles from injury",
                   "correct": false
                 },
                 {
@@ -145,7 +155,7 @@
                   "correct": true
                 },
                 {
-                  "text": "has no effect on her pain",
+                  "text": "has no effect on the pain",
                   "correct": false
                 }
               ],
@@ -161,7 +171,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -183,7 +203,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "The nurse's priority concern is the client's risk for [[drop0]], as evidenced by [[drop1]]. Her long afternoon naps [[drop2]].",
+          "text": "The nurse's priority concern is the client's risk for [[drop0]], as evidenced by [[drop1]]. The client's long afternoon naps [[drop2]].",
           "dropdowns": [
             {
               "options": [
@@ -209,7 +229,7 @@
             {
               "options": [
                 {
-                  "text": "her pain rating of 8/10",
+                  "text": "the pain rating of 8/10",
                   "correct": false
                 },
                 {
@@ -217,7 +237,7 @@
                   "correct": false
                 },
                 {
-                  "text": "her statement that everyone would be better off without her and her PHQ-9 score of 17",
+                  "text": "the statement “everyone would be better off without me” and the PHQ-9 score of 17",
                   "correct": true
                 }
               ],
@@ -226,15 +246,15 @@
             {
               "options": [
                 {
-                  "text": "are needed to restore her energy",
+                  "text": "are needed to restore energy",
                   "correct": false
                 },
                 {
-                  "text": "have no effect on her symptoms",
+                  "text": "have no effect on the symptoms",
                   "correct": false
                 },
                 {
-                  "text": "worsen her night-time sleep and keep the pain–sleep cycle going",
+                  "text": "worsen night-time sleep and keep the pain–sleep cycle going",
                   "correct": true
                 }
               ],
@@ -243,14 +263,24 @@
           ]
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 40 1500 and the Vital Signs from Day 40.",
-        "explanation": "<b>Risk for suicide:</b> “everyone would be better off without me” is an indirect statement of suicidal thinking. With a PHQ-9 of 17, social withdrawal, the loss of her relationship, and chronic pain (which on its own raises suicide risk), safety is the priority over pain, sleep or work concerns. The nurse never dismisses such a statement.<br><br><b>Pain, missed work and isolation</b> are important and will be addressed, but they are not immediately life-threatening.<br><br><b>Daytime napping:</b> long afternoon naps reduce the drive to sleep at night, which leads to short, unrefreshing night sleep; poor sleep then lowers the pain threshold. Short naps (under 30 minutes, early afternoon) or none are better."
+        "explanation": "<b>Risk for suicide:</b> “everyone would be better off without me” is an indirect statement of suicidal thinking. With a PHQ-9 of 17, social withdrawal, the loss of a relationship, and chronic pain (which on its own raises suicide risk), safety is the priority over pain, sleep or work concerns. The nurse never dismisses such a statement.<br><br><b>Pain, missed work and isolation</b> are important and will be addressed, but they are not immediately life-threatening.<br><br><b>Daytime napping:</b> long afternoon naps reduce the drive to sleep at night, which leads to short, unrefreshing night sleep; poor sleep then lowers the pain threshold. Short naps (under 30 minutes, early afternoon) or none are better."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -274,35 +304,35 @@
         "matrix": {
           "rows": [
             {
-              "text": "Ask the client directly whether she is thinking about ending her life and whether she has a plan",
+              "text": "Ask the client directly about thoughts of suicide and whether there is a plan",
               "correctIndex": 0,
               "correctIndices": [
                 0
               ]
             },
             {
-              "text": "Promise to keep her suicidal thoughts a secret if she asks",
+              "text": "Promise to keep the suicidal thoughts a secret if the client asks",
               "correctIndex": 1,
               "correctIndices": [
                 1
               ]
             },
             {
-              "text": "Report her statement and PHQ-9 score to the provider before she leaves the clinic",
+              "text": "Report the client's statement and PHQ-9 score to the provider before the client leaves the clinic",
               "correctIndex": 0,
               "correctIndices": [
                 0
               ]
             },
             {
-              "text": "Tell her that everyone feels this way sometimes and it will pass",
+              "text": "Tell the client that everyone feels this way sometimes and it will pass",
               "correctIndex": 1,
               "correctIndices": [
                 1
               ]
             },
             {
-              "text": "Give her the 9-8-8 Suicide Crisis Helpline number (call or text)",
+              "text": "Give the client the 9-8-8 Suicide Crisis Helpline number (call or text)",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -316,7 +346,7 @@
               ]
             },
             {
-              "text": "Stay with her, or make sure someone stays with her, until the assessment is complete",
+              "text": "Stay with the client, or make sure that someone does, until the assessment is complete",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -331,14 +361,24 @@
           "firstColumnHeader": "Nursing Action"
         },
         "preamble": "",
-        "explanation": "<b>Indicated:</b> asking directly about suicidal thoughts, a plan and the means does not plant the idea; it opens the conversation and is the only way to judge the level of risk. The provider must know before she leaves so that a safety plan and mental health follow-up are arranged. Canada's 9-8-8 Suicide Crisis Helpline is available 24/7 by phone or text. A client who may be at risk is not left alone until the risk has been assessed.<br><br><b>Contraindicated:</b> the nurse cannot promise secrecy about a risk to the client's life; the information must be shared with the team. Saying “everyone feels this way” dismisses her distress and closes the conversation.<br><br><b>Nonessential:</b> her inflammatory markers were normal and repeating them does not address her current risk."
+        "explanation": "<b>Indicated:</b> asking directly about suicidal thoughts, a plan and the means does not plant the idea; it opens the conversation and is the only way to judge the level of risk. The provider must know before the client leaves so that a safety plan and mental health follow-up are arranged. Canada's 9-8-8 Suicide Crisis Helpline is available 24/7 by phone or text. A client who may be at risk is not left alone until the risk has been assessed.<br><br><b>Contraindicated:</b> the nurse cannot promise secrecy about a risk to the client's life; the information must be shared with the team. Saying “everyone feels this way” dismisses the client's distress and closes the conversation.<br><br><b>Nonessential:</b> the inflammatory markers were normal, and repeating them does not address the current risk."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -398,14 +438,24 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 40 1600.",
-        "explanation": "<b>Correct:</b> regular aerobic exercise has the strongest evidence for reducing fibromyalgia pain and fatigue. It must start low and build slowly, because doing too much at once causes a flare. A regular sleep schedule, limited naps, and avoiding caffeine and screens before bed improve sleep quality (sleep hygiene). Pacing prevents the “boom-and-bust” pattern of overdoing it on good days and crashing afterward. Relaxation and stress management calm the overactive stress and pain systems.<br><br><b>Incorrect:</b> avoiding exercise leads to deconditioning and more pain. Catching up on good days triggers flares. Extra caffeine disrupts sleep. Telling her to ignore the pain dismisses a real condition and damages trust; normal tests mean no tissue damage, not that the pain is imaginary."
+        "explanation": "<b>Correct:</b> regular aerobic exercise has the strongest evidence for reducing fibromyalgia pain and fatigue. It must start low and build slowly, because doing too much at once causes a flare. A regular sleep schedule, limited naps, and avoiding caffeine and screens before bed improve sleep quality (sleep hygiene). Pacing prevents the “boom-and-bust” pattern of overdoing it on good days and crashing afterward. Relaxation and stress management calm the overactive stress and pain systems.<br><br><b>Incorrect:</b> avoiding exercise leads to deconditioning and more pain. Catching up on good days triggers flares. Extra caffeine disrupts sleep. Telling the client to ignore the pain dismisses a real condition and damages trust; normal tests mean no tissue damage, not that the pain is imaginary."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">Client denies a plan or intent to harm herself; agreed to a safety plan with the provider and has an appointment with the mental health team in 2 days. Her sister is driving her home and will stay with her tonight. Client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">The client reports no plan or intent for self-harm and agreed to a safety plan with the provider. An appointment with the mental health team is booked in 2 days. The client's sister is driving the client home and will stay overnight. The client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -492,14 +542,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 130 1000 and 1015 and the Vital Signs from Day 130.",
-        "explanation": "<b>Effective:</b> less pain, better sleep, regular aerobic exercise, a return to work, and a much lower depression score with no suicidal thoughts show that the plan is working. Fibromyalgia is chronic; the goal is better function and quality of life, not a cure.<br><br><b>Not effective:</b> the boom-and-bust pattern shows she is not yet pacing herself. Late, heavy caffeine intake undermines sleep. Avoiding friends increases isolation and the risk of depression. The nurse reinforces pacing and sleep hygiene, and explores ways to keep social contact (shorter visits, plans that can be changed)."
+        "explanation": "<b>Effective:</b> less pain, better sleep, regular aerobic exercise, a return to work, and a much lower depression score with no suicidal thoughts show that the plan is working. Fibromyalgia is chronic; the goal is better function and quality of life, not a cure.<br><br><b>Not effective:</b> the boom-and-bust pattern shows that the client is not yet pacing activities. Late, heavy caffeine intake undermines sleep. Avoiding friends increases isolation and the risk of depression. The nurse reinforces pacing and sleep hygiene, and explores ways to keep social contact (shorter visits, plans that can be changed)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">Client denies a plan or intent to harm herself; agreed to a safety plan with the provider and has an appointment with the mental health team in 2 days. Her sister is driving her home and will stay with her tonight. Client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1000:</span><span class=\"nurse-note-text\">Follow-up visit, 3 months later. Pain 4/10 (was 8/10). Sleeps about 7 hours and wakes rested on 4 nights a week. Walks 20 minutes, 5 days a week. Has returned to work part-time. PHQ-9 score 6; denies thoughts of self-harm; sees a counsellor every 2 weeks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1015:</span><span class=\"nurse-note-text\">Client states: “On good days I clean the whole house, and then I'm in bed for 2 days.” “I drink 5 cups of coffee a day, the last one around 8 at night.” “I still don't see my friends; I never know how I'll feel.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">The client reports no plan or intent for self-harm and agreed to a safety plan with the provider. An appointment with the mental health team is booked in 2 days. The client's sister is driving the client home and will stay overnight. The client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit 3 months later. The client rates the pain 4/10 (it was 8/10). The client sleeps about 7 hours and wakes rested on 4 nights a week. The client walks for 20 minutes, 5 days a week, and has returned to work part-time. The PHQ-9 score is 6. The client reports no thoughts of self-harm and sees a counsellor every 2 weeks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1015:</span><span class=\"nurse-note-text\">The client states, “On good days I clean the whole house, and then I'm in bed for 2 days.” The client also states, “I drink 5 cups of coffee a day, the last one around 8 at night,” and “I still don't see my friends; I never know how I'll feel.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
           },
           {
             "id": "vs",
@@ -519,8 +579,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "42-year-old female client with 8 months of widespread pain, unrefreshing sleep, cognitive symptoms, irritable bowel and headaches, diagnosed with fibromyalgia after normal tests; central sensitization, the pain–sleep cycle, suicide risk screening, self-management teaching, and evaluation at 3 months.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3–4: the case includes an indirect suicidal statement and the Canadian 9-8-8 Suicide Crisis Helpline; consider mentioning this to the class before using it.\nScreen 2: the diagnostic criteria are described as in the ACR 2010/2016 criteria (tender points no longer required).",
-    "flaggedAt": "2026-10-14"
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3–4: the case includes an indirect suicidal statement and the Canadian 9-8-8 Suicide Crisis Helpline; consider mentioning this to the class before using it.\nScreen 2: the diagnostic criteria are described as in the ACR 2010/2016 criteria (tender points no longer required).\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On screen 3, the correct option now quotes the client (“everyone would be better off without me”). On screen 4, “ending her life” is now “thoughts of suicide”. She/her was removed. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T16:10:00.000Z"
   },
-  "updatedAt": "2026-10-14T22:42:50.340Z"
+  "updatedAt": "2026-12-26T16:18:22.007Z"
 }

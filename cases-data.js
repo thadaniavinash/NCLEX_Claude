@@ -26210,7 +26210,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Mother had arthritis of the knees in her 70s",
+              "text": "Mother had arthritis of the knees at an older age",
               "correct": false
             },
             {
@@ -26223,14 +26223,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Characteristic clinical manifestations of rheumatoid arthritis:</b><br><br><b>Prolonged morning stiffness:</b> stiffness lasting more than 1 hour after rest is typical of inflammatory arthritis. Fluid and inflammatory mediators build up in the inflamed synovium overnight. In osteoarthritis, stiffness usually lasts less than 30 minutes.<br><br><b>Symmetric small-joint swelling:</b> rheumatoid arthritis (RA) classically involves the same small joints on both sides (MCP, PIP, wrists). Warmth and tenderness show active synovitis.<br><br><b>Boggy joints:</b> a soft, spongy feel comes from thickened, inflamed synovium and joint fluid. Osteoarthritis joints feel hard and bony.<br><br><b>Systemic signs:</b> fatigue, low-grade fever and weight loss reflect circulating inflammatory cytokines (TNF-α, IL-6). RA is a systemic disease, not only a joint disease.<br><br><b>Rheumatoid nodule:</b> a firm, nontender nodule over a pressure point such as the olecranon is an extra-articular feature of RA, seen mostly in seropositive disease.<br><br><b>Not consistent with RA:</b> crepitus and pain after activity in one weight-bearing joint (the right knee) after an old injury point to osteoarthritis. The mother's knee arthritis in her 70s is most likely osteoarthritis. Joint pain that develops suddenly is more suggestive of infectious arthritis. The blood pressure reflects her treated hypertension."
+          "explanation": "<b>Characteristic clinical manifestations of rheumatoid arthritis:</b><br><br><b>Prolonged morning stiffness:</b> stiffness lasting more than 1 hour after rest is typical of inflammatory arthritis. Fluid and inflammatory mediators build up in the inflamed synovium overnight. In osteoarthritis, stiffness usually lasts less than 30 minutes.<br><br><b>Symmetric small-joint swelling:</b> rheumatoid arthritis (RA) classically involves the same small joints on both sides (MCP, PIP, wrists). Warmth and tenderness show active synovitis.<br><br><b>Boggy joints:</b> a soft, spongy feel comes from thickened, inflamed synovium and joint fluid. Osteoarthritis joints feel hard and bony.<br><br><b>Systemic signs:</b> fatigue, low-grade fever and weight loss reflect circulating inflammatory cytokines (TNF-α, IL-6). RA is a systemic disease, not only a joint disease.<br><br><b>Rheumatoid nodule:</b> a firm, nontender nodule over a pressure point such as the olecranon is an extra-articular feature of RA, seen mostly in seropositive disease.<br><br><b>Not consistent with RA:</b> crepitus and pain after activity in one weight-bearing joint (the right knee) after an old injury point to osteoarthritis. The mother's knee arthritis at an older age is most likely osteoarthritis. Joint pain that develops suddenly is more suggestive of infectious arthritis. The blood pressure reflects the client's treated hypertension."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26244,7 +26254,7 @@ window.NCLEX_CASES = [
       {
         "step": 2,
         "question": {
-          "stem": "The nurse prepares to answer the client's question about how her condition differs from other bone and joint disorders. For each finding, click to specify whether it is consistent with <b>rheumatoid arthritis</b>, <b>osteoarthritis</b>, or <b>osteomyelitis</b>. Each finding may support more than one condition.",
+          "stem": "The nurse prepares to answer the client's question about how this condition differs from other bone and joint disorders. For each finding, click to specify whether it is consistent with <b>rheumatoid arthritis</b>, <b>osteoarthritis</b>, or <b>osteomyelitis</b>. Each finding may support more than one condition.",
           "type": "matrix_mr",
           "matrix": {
             "rows": [
@@ -26336,7 +26346,17 @@ window.NCLEX_CASES = [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">Client returns to review her laboratory and X-ray results with the rheumatologist and the nurse. Asks, “My mother had arthritis too. Is this the same thing she had?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">The client returned to review the laboratory and X-ray results with the rheumatologist and the nurse. The client asks, “My mother had arthritis too. Is this the same thing she had?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26363,7 +26383,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client's hand and wrist findings are most consistent with [[drop0]], as evidenced by [[drop1]]. Her right knee findings are most consistent with [[drop2]]. In her hands, joint destruction is caused by [[drop3]].",
+            "text": "The client's hand and wrist findings are most consistent with [[drop0]], as evidenced by [[drop1]]. The right knee findings are most consistent with [[drop2]]. In the hands, joint destruction is caused by [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -26452,14 +26472,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Rheumatoid arthritis of the hands and wrists:</b> symmetric synovitis of the MCP and PIP joints and wrists, a strongly positive anti-CCP (210 kU/L) and rheumatoid factor, raised ESR and CRP, anemia of chronic inflammation (Hgb 108 g/L), and marginal erosions on X-ray. Smoking is a risk factor for RA but is not evidence that she has it. A normal uric acid argues against gout but does not show RA. Osteophytes and subchondral sclerosis are OA findings.<br><br><b>Osteoarthritis of the right knee:</b> one weight-bearing joint, a previous injury, pain after use, crepitus without warmth or effusion, and osteophytes with subchondral sclerosis on X-ray. A client can have both diseases; her mother's knee arthritis was most likely OA too, which answers her question.<br><br><b>How RA destroys joints:</b> autoreactive T cells and B cells (producing rheumatoid factor and anti-CCP) drive inflammation of the synovium. The synovium thickens into <b>pannus</b>, granulation tissue that releases enzymes and activates osteoclasts, eroding cartilage and the bone at the joint margins. Without early treatment this leads to permanent deformities (ulnar deviation, swan-neck and boutonnière deformities) and loss of hand function, which is why disease-modifying treatment is started promptly.<br><br><b>Why not the others:</b> mechanical wear with bone spurs is OA; urate crystals cause gout; bacterial infection of bone is osteomyelitis."
+          "explanation": "<b>Rheumatoid arthritis of the hands and wrists:</b> symmetric synovitis of the MCP and PIP joints and wrists, a strongly positive anti-CCP (210 kU/L) and rheumatoid factor, raised ESR and CRP, anemia of chronic inflammation (Hgb 108 g/L), and marginal erosions on X-ray. Smoking is a risk factor for RA but is not evidence that the client has it. A normal uric acid argues against gout but does not show RA. Osteophytes and subchondral sclerosis are OA findings.<br><br><b>Osteoarthritis of the right knee:</b> one weight-bearing joint, a previous injury, pain after use, crepitus without warmth or effusion, and osteophytes with subchondral sclerosis on X-ray. A client can have both diseases; the mother's knee arthritis was most likely OA too, which answers the client's question.<br><br><b>How RA destroys joints:</b> autoreactive T cells and B cells (producing rheumatoid factor and anti-CCP) drive inflammation of the synovium. The synovium thickens into <b>pannus</b>, granulation tissue that releases enzymes and activates osteoclasts, eroding cartilage and the bone at the joint margins. Without early treatment this leads to permanent deformities (ulnar deviation, swan-neck and boutonnière deformities) and loss of hand function, which is why disease-modifying treatment is started promptly.<br><br><b>Why not the others:</b> mechanical wear with bone spurs is OA; urate crystals cause gout; bacterial infection of bone is osteomyelitis."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">Client returns to review her laboratory and X-ray results with the rheumatologist and the nurse. Asks, “My mother had arthritis too. Is this the same thing she had?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">The client returned to review the laboratory and X-ray results with the rheumatologist and the nurse. The client asks, “My mother had arthritis too. Is this the same thing she had?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26535,7 +26565,17 @@ window.NCLEX_CASES = [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">Client returns to review her laboratory and X-ray results with the rheumatologist and the nurse. Asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirms a diagnosis of seropositive rheumatoid arthritis of the hands and wrists, and osteoarthritis of the right knee. Treatment plan discussed (see Orders). Baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology and chest X-ray are normal. Client states, “I just want my hands back. I can’t afford to lose my job.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">The client returned to review the laboratory and X-ray results with the rheumatologist and the nurse. The client asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirmed a diagnosis of seropositive rheumatoid arthritis of the hands and wrists and osteoarthritis of the right knee. The treatment plan was discussed (see Orders). The baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology, and chest X-ray do not show a reason to avoid methotrexate. The client states, “I just want my hands back. I can’t afford to lose my job.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26640,7 +26680,17 @@ window.NCLEX_CASES = [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">Client returns to review her laboratory and X-ray results with the rheumatologist and the nurse. Asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirms a diagnosis of seropositive rheumatoid arthritis of the hands and wrists, and osteoarthritis of the right knee. Treatment plan discussed (see Orders). Baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology and chest X-ray are normal. Client states, “I just want my hands back. I can’t afford to lose my job.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 26 0830:</span><span class=\"nurse-note-text\">Client arrives at the clinic without an appointment, reporting a sore throat, painful mouth sores, and feeling hot and shaky since yesterday. Oral mucosa has several shallow ulcers; gums bleed easily. She brings her pill bottles: the pharmacy changed the methotrexate tablet brand, and she says she has taken methotrexate 15 mg “every morning with my prednisone” for the past 5 days. Last dose at 0700 today. Provider notified; client admitted to the medical unit (see Orders).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">The client returned to review the laboratory and X-ray results with the rheumatologist and the nurse. The client asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirmed a diagnosis of seropositive rheumatoid arthritis of the hands and wrists and osteoarthritis of the right knee. The treatment plan was discussed (see Orders). The baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology, and chest X-ray do not show a reason to avoid methotrexate. The client states, “I just want my hands back. I can’t afford to lose my job.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 26 0830:</span><span class=\"nurse-note-text\">The client arrived at the clinic without an appointment and reports a sore throat, painful mouth sores, and feeling hot and shaky since yesterday. There are several shallow ulcers on the oral mucosa, and the gums bleed easily. The client brought the pill bottles and explained that the pharmacy had changed the brand of the methotrexate tablets. The client reports taking methotrexate 15 mg “every morning with my prednisone” for the past 5 days, with the last dose at 0700 today. The provider was notified, and the client was admitted to the medical unit (see Orders).</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26744,14 +26794,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 180 0900 and 0920, the Vital Signs and Laboratory Results from Day 180, and the Diagnostic Results from Day 180.",
-          "explanation": "<b>Expected outcomes met:</b> short morning stiffness, one swollen joint (was 10), and normal CRP and ESR show that the RA is close to remission on methotrexate. Hemoglobin has risen from 108 to 128 g/L as the anemia of chronic inflammation resolves. Normal neutrophils and ALT show that the bone marrow and liver have recovered and that weekly methotrexate is tolerated. Her statement about taking it every Monday with a pill organizer shows she understands the weekly schedule.<br><br><b>Requires follow-up:</b><br><br><b>Osteoporosis:</b> a T-score of −2.5 or lower is osteoporosis. RA itself, glucocorticoid use, postmenopausal status, smoking and alcohol all reduce bone density. The nurse reports the result so the provider can consider bone-protecting medication (for example, a bisphosphonate), and reinforces calcium, vitamin D, weight-bearing exercise and fall prevention.<br><br><b>Smoking:</b> she has halved her smoking, which is progress, but continued smoking worsens RA and bone loss. Ongoing cessation support is needed.<br><br><b>Plan to stop methotrexate:</b> RA is a chronic disease. Methotrexate controls it but does not cure it; stopping it on her own would likely cause a flare and further joint damage. Any change must be decided with the rheumatologist."
+          "explanation": "<b>Expected outcomes met:</b> short morning stiffness, one swollen joint (was 10), and normal CRP and ESR show that the RA is close to remission on methotrexate. Hemoglobin has risen from 108 to 128 g/L as the anemia of chronic inflammation resolves. Normal neutrophils and ALT show that the bone marrow and liver have recovered and that weekly methotrexate is tolerated. The statement about taking it every Monday with a pill organizer shows that the client understands the weekly schedule.<br><br><b>Requires follow-up:</b><br><br><b>Osteoporosis:</b> a T-score of −2.5 or lower is osteoporosis. RA itself, glucocorticoid use, postmenopausal status, smoking and alcohol all reduce bone density. The nurse reports the result so the provider can consider bone-protecting medication (for example, a bisphosphonate), and reinforces calcium, vitamin D, weight-bearing exercise and fall prevention.<br><br><b>Smoking:</b> the client has halved the number of cigarettes, which is progress, but continued smoking worsens RA and bone loss. Ongoing cessation support is needed.<br><br><b>Plan to stop methotrexate:</b> RA is a chronic disease. Methotrexate controls it but does not cure it; stopping it without the provider's advice would likely cause a flare and further joint damage. Any change must be decided with the rheumatologist."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "ra_nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">54-year-old female client referred by her primary care provider to the rheumatology clinic. Reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours: “My hands feel like they are stuck in tight gloves until lunchtime.” Has trouble opening jars and doing up buttons. Reports fatigue, needing a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg. Takes ibuprofen 400 mg three times daily with partial relief. Medical history: hypertension (amlodipine 5 mg daily); menopause at age 50. Smokes 20 cigarettes per day for 30 years; drinks 1 to 2 glasses of wine most evenings. Works as a bank teller. Her mother had “arthritis in her knees” in her 70s.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. Distal interphalangeal (DIP) joints are not swollen. Unable to make a full fist; grip weak bilaterally. Firm, nontender, movable 1-cm subcutaneous nodule over the right olecranon. Right knee: crepitus on flexion, no warmth or effusion; client reports the knee “aches after long walks” since a soccer injury at age 30. Skin intact, no rash. Lungs clear. Pain in the hands rated 6/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">Client returns to review her laboratory and X-ray results with the rheumatologist and the nurse. Asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirms a diagnosis of seropositive rheumatoid arthritis of the hands and wrists, and osteoarthritis of the right knee. Treatment plan discussed (see Orders). Baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology and chest X-ray are normal. Client states, “I just want my hands back. I can’t afford to lose my job.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 26 0830:</span><span class=\"nurse-note-text\">Client arrives at the clinic without an appointment, reporting a sore throat, painful mouth sores, and feeling hot and shaky since yesterday. Oral mucosa has several shallow ulcers; gums bleed easily. She brings her pill bottles: the pharmacy changed the methotrexate tablet brand, and she says she has taken methotrexate 15 mg “every morning with my prednisone” for the past 5 days. Last dose at 0700 today. Provider notified; client admitted to the medical unit (see Orders).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 0900:</span><span class=\"nurse-note-text\">Six-month follow-up. Methotrexate was restarted at 15 mg once weekly (Mondays) after her blood counts recovered, with pharmacist teaching and a weekly pill organizer; prednisone was tapered off. Morning stiffness now lasts about 15 minutes. Swollen joint count 1 (right 2nd MCP), was 10 on Day 1. Working full time. Reports no alcohol since Day 26. Now smokes 10 cigarettes per day. Bone mineral density results reviewed (see Diagnostic Results).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 0920:</span><span class=\"nurse-note-text\">Client states: “I take my methotrexate every Monday, and the pill organizer means I can’t take it twice.” Later adds: “My hands are so much better that I’ll stop the methotrexate when I finish this bottle. I don’t want to take it forever.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the rheumatology clinic after a referral from the primary care provider. The health history was completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0920:</span><span class=\"nurse-note-text\">The physical assessment was completed. The client rates the pain in the hands 6/10. Blood tests and X-rays were ordered by the rheumatologist.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1400:</span><span class=\"nurse-note-text\">The client returned to review the laboratory and X-ray results with the rheumatologist and the nurse. The client asks, “My mother had arthritis too. Is this the same thing she had?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1430:</span><span class=\"nurse-note-text\">The rheumatologist confirmed a diagnosis of seropositive rheumatoid arthritis of the hands and wrists and osteoarthritis of the right knee. The treatment plan was discussed (see Orders). The baseline CBC, ALT, albumin, creatinine, hepatitis B and C serology, and chest X-ray do not show a reason to avoid methotrexate. The client states, “I just want my hands back. I can’t afford to lose my job.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 26 0830:</span><span class=\"nurse-note-text\">The client arrived at the clinic without an appointment and reports a sore throat, painful mouth sores, and feeling hot and shaky since yesterday. There are several shallow ulcers on the oral mucosa, and the gums bleed easily. The client brought the pill bottles and explained that the pharmacy had changed the brand of the methotrexate tablets. The client reports taking methotrexate 15 mg “every morning with my prednisone” for the past 5 days, with the last dose at 0700 today. The provider was notified, and the client was admitted to the medical unit (see Orders).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 0900:</span><span class=\"nurse-note-text\">The client is seen for a 6-month follow-up visit. Methotrexate was restarted at 15 mg once weekly (Mondays) after the blood counts recovered, with teaching by the pharmacist and a weekly pill organizer. Prednisone was tapered and stopped. Morning stiffness now lasts about 15 minutes. One joint is swollen (right 2nd MCP), compared with 10 on Day 1. The client works full time, reports no alcohol since Day 26, and now smokes 10 cigarettes per day. The bone mineral density results were reviewed (see Diagnostic Results).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 0920:</span><span class=\"nurse-note-text\">The client states, “I take my methotrexate every Monday, and the pill organizer means I can’t take it twice.” Later in the visit, the client states, “My hands are so much better that I’ll stop the methotrexate when I finish this bottle. I don’t want to take it forever.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 54-year-old female who was referred by the primary care provider for pain and swelling in both hands.</p><p><b>Joint symptoms:</b> The client reports 4 months of pain and swelling in both hands and wrists, with morning stiffness that lasts about 2 hours. The client states, “My hands feel like they are stuck in tight gloves until lunchtime.” Opening jars and doing up buttons are difficult. The right knee “aches after long walks” and has done so since a soccer injury at age 30.</p><p><b>General health:</b> The client reports fatigue, a nap most afternoons, feeling feverish at times, and an unintended weight loss of 3 kg.</p><p><b>Medications:</b> The client takes ibuprofen 400 mg three times daily, with partial relief, and amlodipine 5 mg daily.</p><p><b>Medical history:</b> The client has hypertension and reached menopause at age 50.</p><p><b>Family history:</b> The client's mother had “arthritis in her knees” in her 70s.</p><p><b>Social history:</b> The client works as a bank teller, has smoked 20 cigarettes per day for 30 years, and drinks 1 to 2 glasses of wine most evenings.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Hands and wrists:</b> Both wrists and the 2nd and 3rd metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints of both hands are swollen, warm, and tender, and feel boggy (spongy) on palpation. The distal interphalangeal (DIP) joints are not swollen. The client cannot make a full fist, and the grip is weak in both hands.</p><p><b>Right elbow:</b> There is a firm, nontender, movable 1-cm subcutaneous nodule over the olecranon.</p><p><b>Right knee:</b> There is crepitus on flexion. The knee is not warm, and there is no effusion.</p><p><b>Skin:</b> The skin is intact, with no rash.</p><p><b>Respiratory:</b> The lungs are clear.</p>"
             },
             {
               "id": "ra_vs",
@@ -26780,10 +26840,10 @@ window.NCLEX_CASES = [
     ],
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "54-year-old female client with symmetric hand and wrist synovitis diagnosed as seropositive rheumatoid arthritis (with osteoarthritis of the right knee), compared with osteoarthritis and osteomyelitis; methotrexate teaching, methotrexate toxicity with febrile neutropenia after daily dosing, and evaluation at 6 months including osteoporosis.",
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T16:18:22.007Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Pain that suddenly increases develops over a period of 24 h.” → “Joint pain that develops suddenly, within 24 hours”.\nScreen 1: “Not cues:” → “Not consistent with RA:”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Pain that suddenly increases develops over a period of 24 h.” → “Joint pain that develops suddenly, within 24 hours”.\nScreen 1: “Not cues:” → “Not consistent with RA:”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The Day 3 note said that the baseline CBC was normal, but the hemoglobin was 108 g/L and the platelets were 428; it now says that the baseline tests do not show a reason to avoid methotrexate. She/her was removed from the questions and rationales. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     }
   },
   {
@@ -26796,51 +26856,56 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that require immediate follow-up.",
+          "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that require immediate follow-up.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Require immediate follow-up:</b><br><br><b>Shortened, externally rotated, deformed right leg:</b> the classic picture of a displaced femoral shaft fracture. The limb must be immobilized (splinted or in traction) before any movement, and neurovascular status is checked often.<br><br><b>Tachycardia (116 beats/min), BP 100/62 mm Hg, and pale, cool, diaphoretic skin:</b> a closed femoral shaft fracture can hide 1 to 1.5 L of blood in the thigh. These are early signs of hypovolemic shock and must be reported now.<br><br><b>Squared-off shoulder that he cannot move:</b> the humeral head has left the joint (anterior dislocation is the most common type). A dislocation is reduced as soon as possible to protect the nerves, blood vessels and joint cartilage.<br><br><b>Numbness over the outer upper arm:</b> the axillary nerve wraps around the neck of the humerus and is the nerve most often injured by an anterior shoulder dislocation. Sensation is documented before and after reduction.<br><br><b>Do not need immediate follow-up:</b> intact skin over the fracture (a closed fracture), a warm, pink foot with strong pulses and brisk capillary refill, a strong left radial pulse, a temperature of 36.6° C, SpO₂ 97% and an RR of 22 breaths/min (expected with pain). The abrasions need cleaning but are not urgent.",
+          "explanation": "<b>Require immediate follow-up:</b><br><br><b>Shortened, externally rotated, deformed right leg:</b> the classic picture of a displaced femoral shaft fracture. The limb must be immobilized (splinted or in traction) before any movement, and neurovascular status is checked often.<br><br><b>Tachycardia (116 beats/min), BP 100/62 mm Hg, and pale, cool, diaphoretic skin:</b> a closed femoral shaft fracture can hide 1 to 1.5 L of blood in the thigh. These are early signs of hypovolemic shock and must be reported now.<br><br><b>Squared-off shoulder that the client cannot move:</b> the humeral head has left the joint (anterior dislocation is the most common type). A dislocation is reduced as soon as possible to protect the nerves, blood vessels and joint cartilage.<br><br><b>Numbness over the outer upper arm:</b> the axillary nerve wraps around the neck of the humerus and is the nerve most often injured by an anterior shoulder dislocation. Sensation is documented before and after reduction.<br><br><b>Do not need immediate follow-up:</b> intact skin over the fracture (a closed fracture), a warm, pink foot with strong pulses and brisk capillary refill, a strong left radial pulse, a temperature of 36.6° C, SpO₂ 97% and an RR of 22 breaths/min (expected with pain). The abrasions need cleaning but are not urgent.",
           "highlightTabs": [
             {
               "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. {Right thigh swollen and deformed, with the right leg shortened and externally rotated.|correct} {Skin over the right thigh intact.} {Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.} {Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.|correct} {Reports numbness over the outer aspect of the left upper arm.|correct} {Left radial pulse 2+.} {Abrasions on the left forearm and left knee.} {Skin pale, cool, and diaphoretic.|correct} Vital signs: {T 36.6° C}, {P 116 beats/min|correct}, {RR 22 breaths/min}, {BP 100/62 mm Hg|correct}, {SpO₂ 97% on room air}.</span></p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> {The client reports numbness over the outer side of the left upper arm.|correct}</p>"
+            },
+            {
+              "id": "ht2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> {The skin is pale, cool, and diaphoretic.|correct} {There are abrasions on the left forearm and left knee.}</p><p><b>Right leg:</b> {The right thigh is swollen and deformed, and the right leg is shortened and externally rotated.|correct} {The skin over the right thigh is intact.} {The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.}</p><p><b>Left arm:</b> {The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it.|correct} {The left radial pulse is 2+.}</p><p><b>Vital signs:</b> {T 36.6° C}, {P 116 beats/min|correct}, {RR 22 breaths/min}, {BP 100/62 mm Hg|correct}, {SpO₂ 97% on room air}.</p>"
             }
           ],
           "maxCorrectSelections": null,
           "highlightReasons": [
             {
-              "phrase": "Right thigh swollen and deformed, with the right leg shortened and externally rotated.",
-              "reason": "The classic picture of a displaced femoral shaft fracture: the limb must be immobilized."
-            },
-            {
-              "phrase": "Skin over the right thigh intact.",
-              "reason": "A closed fracture: no open wound over the bone."
-            },
-            {
-              "phrase": "Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds.",
-              "reason": "Blood flow below the fracture is intact."
-            },
-            {
-              "phrase": "Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it.",
-              "reason": "The shoulder joint is dislocated and is reduced as soon as possible."
-            },
-            {
-              "phrase": "Reports numbness over the outer aspect of the left upper arm.",
+              "phrase": "The client reports numbness over the outer side of the left upper arm.",
               "reason": "Suggests injury to the axillary nerve."
             },
             {
-              "phrase": "Left radial pulse 2+.",
-              "reason": "Blood flow to the left arm is intact."
+              "phrase": "The skin is pale, cool, and diaphoretic.",
+              "reason": "An early sign of hypovolemic shock."
             },
             {
-              "phrase": "Abrasions on the left forearm and left knee.",
+              "phrase": "There are abrasions on the left forearm and left knee.",
               "reason": "Need cleaning, but are not urgent."
             },
             {
-              "phrase": "Skin pale, cool, and diaphoretic.",
-              "reason": "An early sign of hypovolemic shock."
+              "phrase": "The right thigh is swollen and deformed, and the right leg is shortened and externally rotated.",
+              "reason": "The classic picture of a displaced femoral shaft fracture: the limb must be immobilized."
+            },
+            {
+              "phrase": "The skin over the right thigh is intact.",
+              "reason": "A closed fracture: no open wound over the bone."
+            },
+            {
+              "phrase": "The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.",
+              "reason": "Blood flow below the fracture is intact."
+            },
+            {
+              "phrase": "The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it.",
+              "reason": "The shoulder joint is dislocated and is reduced as soon as possible."
+            },
+            {
+              "phrase": "The left radial pulse is 2+.",
+              "reason": "Blood flow to the left arm is intact."
             },
             {
               "phrase": "T 36.6° C",
@@ -26869,7 +26934,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -26938,14 +27013,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 1620 and the Diagnostic Results.",
-          "explanation": "<b>Fracture:</b> a break in the continuity of a bone. This client's femur fracture is <b>closed</b> (skin intact) and <b>comminuted</b> (more than two fragments). Other types: <b>open</b> (bone ends break through the skin), <b>transverse</b> (straight across), <b>oblique</b> (at an angle), <b>spiral</b> (twisting around the shaft from a rotational force), <b>greenstick</b> (incomplete, on one side of a bendable child's bone), <b>compression</b> (bone crushed, as in vertebrae), <b>impacted</b> (one fragment driven into another), <b>avulsion</b> (a fragment pulled off by a tendon or ligament) and <b>pathologic</b> (through bone weakened by disease). Muscle spasm pulls the overriding femur fragments together, shortening and rotating the leg.<br><br><b>Dislocation:</b> the joint surfaces lose contact <b>completely</b>, as the X-ray shows for the left shoulder. The joint looks deformed (the shoulder is squared off because the humeral head no longer fills out the deltoid) and cannot move normally.<br><br><b>Subluxation:</b> a <b>partial</b> dislocation; the joint surfaces still touch in part. It often reduces on its own, as in his hockey injuries. Repeated subluxations stretch the capsule and ligaments, which made this full dislocation more likely."
+          "explanation": "<b>Fracture:</b> a break in the continuity of a bone. This client's femur fracture is <b>closed</b> (skin intact) and <b>comminuted</b> (more than two fragments). Other types: <b>open</b> (bone ends break through the skin), <b>transverse</b> (straight across), <b>oblique</b> (at an angle), <b>spiral</b> (twisting around the shaft from a rotational force), <b>greenstick</b> (incomplete, on one side of a bendable child's bone), <b>compression</b> (bone crushed, as in vertebrae), <b>impacted</b> (one fragment driven into another), <b>avulsion</b> (a fragment pulled off by a tendon or ligament) and <b>pathologic</b> (through bone weakened by disease). Muscle spasm pulls the overriding femur fragments together, shortening and rotating the leg.<br><br><b>Dislocation:</b> the joint surfaces lose contact <b>completely</b>, as the X-ray shows for the left shoulder. The joint looks deformed (the shoulder is squared off because the humeral head no longer fills out the deltoid) and cannot move normally.<br><br><b>Subluxation:</b> a <b>partial</b> dislocation; the joint surfaces still touch in part. It often reduces on its own, as in this client's hockey injuries. Repeated subluxations stretch the capsule and ligaments, which made this full dislocation more likely."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">Right leg immobilized in a traction splint; right foot remains warm with pedal pulses 2+. The client tells the nurse that his left shoulder “popped partly out” twice while playing hockey last year and both times “slid back in on its own.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">The right leg was immobilized in a traction splint. The right foot remains warm, and the pedal pulses are 2+. The client states that the left shoulder “popped partly out” twice while playing hockey last year and that both times it “slid back in on its own.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -27035,14 +27120,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 2100 and Day 3 0300, the Vital Signs from Day 3 0300, and the Laboratory Results.",
-          "explanation": "<b>Fat embolism syndrome (FES)</b> occurs most often 24 to 72 hours after a fracture of a long bone (especially the femur) or the pelvis, or after surgery on the marrow canal. Fat globules from the marrow enter torn veins and lodge in the lungs, brain and skin. Free fatty acids released from the fat damage the capillaries, causing inflammation and leaky lung capillaries.<br><br><b>The classic triad:</b> respiratory distress with hypoxemia (SpO₂ 86%, PO₂ 54 mm Hg, with a low PCO₂ from rapid breathing), neurologic changes (restlessness, confusion) and <b>petechiae</b> on the chest, axillae and conjunctivae, which usually appear last. Fever, tachycardia, a falling platelet count and anemia support the diagnosis.<br><br><b>Why not the others:</b> compartment syndrome causes severe pain and neurovascular changes in the limb, but his foot is warm with strong pulses and his pain is 4/10. His blood pressure is stable, so this is not hypovolemic shock; some fall in hemoglobin after surgery is expected. Alcohol withdrawal can cause confusion but not hypoxemia and petechiae. Fever and the hemoglobin value alone do not point to a cause.<br><br><b>Priority:</b> airway and breathing come first. The client's oxygenation is failing (impaired gas exchange), which also explains his confusion. Pain, infection risk and mobility matter but are not life-threatening now."
+          "explanation": "<b>Fat embolism syndrome (FES)</b> occurs most often 24 to 72 hours after a fracture of a long bone (especially the femur) or the pelvis, or after surgery on the marrow canal. Fat globules from the marrow enter torn veins and lodge in the lungs, brain and skin. Free fatty acids released from the fat damage the capillaries, causing inflammation and leaky lung capillaries.<br><br><b>The classic triad:</b> respiratory distress with hypoxemia (SpO₂ 86%, PO₂ 54 mm Hg, with a low PCO₂ from rapid breathing), neurologic changes (restlessness, confusion) and <b>petechiae</b> on the chest, axillae and conjunctivae, which usually appear last. Fever, tachycardia, a falling platelet count and anemia support the diagnosis.<br><br><b>Why not the others:</b> compartment syndrome causes severe pain and neurovascular changes in the limb, but the foot is warm with strong pulses and the pain is 4/10. The blood pressure is stable, so this is not hypovolemic shock; some fall in hemoglobin after surgery is expected. Alcohol withdrawal can cause confusion but not hypoxemia and petechiae. Fever and the hemoglobin value alone do not point to a cause.<br><br><b>Priority:</b> airway and breathing come first. The client's oxygenation is failing (impaired gas exchange), which also explains the confusion. Pain, infection risk and mobility matter but are not life-threatening now."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">Right leg immobilized in a traction splint; right foot remains warm with pedal pulses 2+. The client tells the nurse that his left shoulder “popped partly out” twice while playing hockey last year and both times “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">Returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700; left arm in a sling. Sensation over the outer left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">Client is restless and confused, oriented to person only, and says, “I can't catch my breath.” Breathing is rapid and shallow; fine crackles in both lung bases. Pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. Right foot warm, pedal pulses 2+, right thigh dressing dry. Pain 4/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">The right leg was immobilized in a traction splint. The right foot remains warm, and the pedal pulses are 2+. The client states that the left shoulder “popped partly out” twice while playing hockey last year and that both times it “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">The client returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700, and the left arm is in a sling. Sensation over the outer side of the left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">The client is restless and confused and is oriented to person only. The client states, “I can't catch my breath.” Breathing is rapid and shallow, and there are fine crackles in both lung bases. There are pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. The right foot is warm, the pedal pulses are 2+, and the dressing on the right thigh is dry. The client rates the pain 4/10.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -27102,7 +27197,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Help the client walk to the bathroom to expand his lungs",
+              "text": "Help the client walk to the bathroom to expand the lungs",
               "correct": false
             },
             {
@@ -27111,14 +27206,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Correct:</b> the client's oxygenation and level of consciousness are deteriorating, so the nurse stays with him and calls the rapid response team. Raising the head of the bed improves lung expansion and oxygenation. Oxygen is started under the unit's protocol, with continuous pulse oximetry. Frequent reassessment shows whether he is improving or needs airway support. Moving the fractured limb as little as possible limits further release of fat from the marrow.<br><br><b>Incorrect:</b> massaging the calf could dislodge a clot if a deep vein thrombosis is present and does nothing for the lungs. Lowering the head of the bed worsens breathing. A confused, hypoxemic client with a newly repaired femur must not walk. Oral fluids risk aspiration in a confused, breathless client. Waiting for the next scheduled check delays care while he deteriorates."
+          "explanation": "<b>Correct:</b> the client's oxygenation and level of consciousness are deteriorating, so the nurse stays with the client and calls the rapid response team. Raising the head of the bed improves lung expansion and oxygenation. Oxygen is started under the unit's protocol, with continuous pulse oximetry. Frequent reassessment shows whether the client is improving or needs airway support. Moving the fractured limb as little as possible limits further release of fat from the marrow.<br><br><b>Incorrect:</b> massaging the calf could dislodge a clot if a deep vein thrombosis is present and does nothing for the lungs. Lowering the head of the bed worsens breathing. A confused, hypoxemic client with a newly repaired femur must not walk. Oral fluids risk aspiration in a confused, breathless client. Waiting for the next scheduled check delays care while the client deteriorates."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">Right leg immobilized in a traction splint; right foot remains warm with pedal pulses 2+. The client tells the nurse that his left shoulder “popped partly out” twice while playing hockey last year and both times “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">Returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700; left arm in a sling. Sensation over the outer left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">Client is restless and confused, oriented to person only, and says, “I can't catch my breath.” Breathing is rapid and shallow; fine crackles in both lung bases. Pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. Right foot warm, pedal pulses 2+, right thigh dressing dry. Pain 4/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">The right leg was immobilized in a traction splint. The right foot remains warm, and the pedal pulses are 2+. The client states that the left shoulder “popped partly out” twice while playing hockey last year and that both times it “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">The client returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700, and the left arm is in a sling. Sensation over the outer side of the left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">The client is restless and confused and is oriented to person only. The client states, “I can't catch my breath.” Breathing is rapid and shallow, and there are fine crackles in both lung bases. There are pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. The right foot is warm, the pedal pulses are 2+, and the dressing on the right thigh is dry. The client rates the pain 4/10.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -27142,7 +27247,7 @@ window.NCLEX_CASES = [
       {
         "step": 5,
         "question": {
-          "stem": "The nurse uses the client's question to teach him how a fracture heals. Place the stages of bone healing in order, from the first stage to the last.",
+          "stem": "The nurse uses the client's question to explain how a fracture heals. Place the stages of bone healing in order, from the first stage to the last.",
           "type": "ordered_response",
           "options": [],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 6 1000 and the Vital Signs from Day 6 1000.",
@@ -27160,7 +27265,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">Right leg immobilized in a traction splint; right foot remains warm with pedal pulses 2+. The client tells the nurse that his left shoulder “popped partly out” twice while playing hockey last year and both times “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">Returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700; left arm in a sling. Sensation over the outer left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">Client is restless and confused, oriented to person only, and says, “I can't catch my breath.” Breathing is rapid and shallow; fine crackles in both lung bases. Pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. Right foot warm, pedal pulses 2+, right thigh dressing dry. Pain 4/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">Fat embolism syndrome resolved with supportive care; transferred back from the intensive care unit on Day 5. SpO₂ 97% on room air, alert and oriented. Walking with crutches, partial weight bearing on the right leg as prescribed. Discharge planned for tomorrow. Client asks, “How long until my leg is back to normal? What is actually happening in the bone?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">The right leg was immobilized in a traction splint. The right foot remains warm, and the pedal pulses are 2+. The client states that the left shoulder “popped partly out” twice while playing hockey last year and that both times it “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">The client returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700, and the left arm is in a sling. Sensation over the outer side of the left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">The client is restless and confused and is oriented to person only. The client states, “I can't catch my breath.” Breathing is rapid and shallow, and there are fine crackles in both lung bases. There are pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. The right foot is warm, the pedal pulses are 2+, and the dressing on the right thigh is dry. The client rates the pain 4/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The fat embolism syndrome has resolved with supportive care, and the client was transferred back from the intensive care unit on Day 5. The client is alert and oriented, and SpO₂ is 97% on room air. The client walks with crutches, with partial weight bearing on the right leg as prescribed. Discharge is planned for tomorrow. The client asks, “How long until my leg is back to normal? What is actually happening in the bone?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -27252,14 +27367,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 180 1000, the Diagnostic Results from Day 180, the Vital Signs from Day 180, and the Laboratory Results from Day 180.",
-          "explanation": "<b>Expected outcomes met:</b> the shoulder has healed without recurrence and the axillary nerve has recovered. Circulation to the right leg is normal with no signs of deep vein thrombosis. The hemoglobin has returned to normal after the blood loss.<br><br><b>Requires follow-up: delayed union.</b> By 6 months a femur would be expected to show bridging bone. A fracture that heals more slowly than expected is a <b>delayed union</b>; if healing stops altogether it becomes a <b>nonunion</b>; a fracture that heals in a poor position is a <b>malunion</b>. Pain at the fracture site with weight bearing is a sign that the bone has not united.<br><br><b>Factors slowing his healing, which the nurse reports and addresses:</b> <b>smoking</b> (nicotine constricts blood vessels and reduces oxygen delivery to the healing bone); <b>low vitamin D</b> (needed to absorb calcium for mineralizing the callus); and regular <b>NSAID</b> use (evidence suggests NSAIDs may interfere with the inflammatory phase of bone healing). The nurse reports these findings to the provider, offers smoking cessation support, and reinforces nutrition with enough protein, calcium and vitamin D."
+          "explanation": "<b>Expected outcomes met:</b> the shoulder has healed without recurrence and the axillary nerve has recovered. Circulation to the right leg is normal with no signs of deep vein thrombosis. The hemoglobin has returned to normal after the blood loss.<br><br><b>Requires follow-up: delayed union.</b> By 6 months a femur would be expected to show bridging bone. A fracture that heals more slowly than expected is a <b>delayed union</b>; if healing stops altogether it becomes a <b>nonunion</b>; a fracture that heals in a poor position is a <b>malunion</b>. Pain at the fracture site with weight bearing is a sign that the bone has not united.<br><br><b>Factors slowing the healing, which the nurse reports and addresses:</b> <b>smoking</b> (nicotine constricts blood vessels and reduces oxygen delivery to the healing bone); <b>low vitamin D</b> (needed to absorb calcium for mineralizing the callus); and regular <b>NSAID</b> use (evidence suggests NSAIDs may interfere with the inflammatory phase of bone healing). The nurse reports these findings to the provider, offers smoking cessation support, and reinforces nutrition with enough protein, calcium and vitamin D."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">Arrived by ambulance 30 minutes after a motorcycle collision; was wearing a helmet and did not lose consciousness. Alert and oriented × 4. Right thigh swollen and deformed, with the right leg shortened and externally rotated. Skin over the right thigh intact. Right foot warm and pink; pedal pulses 2+; capillary refill 2 seconds. Left shoulder has a squared-off contour; holds the left arm slightly away from his body and cannot move it. Reports numbness over the outer aspect of the left upper arm. Left radial pulse 2+. Abrasions on the left forearm and left knee. Skin pale, cool, and diaphoretic. Vital signs: T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">Right leg immobilized in a traction splint; right foot remains warm with pedal pulses 2+. The client tells the nurse that his left shoulder “popped partly out” twice while playing hockey last year and both times “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">Returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700; left arm in a sling. Sensation over the outer left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">Client is restless and confused, oriented to person only, and says, “I can't catch my breath.” Breathing is rapid and shallow; fine crackles in both lung bases. Pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. Right foot warm, pedal pulses 2+, right thigh dressing dry. Pain 4/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">Fat embolism syndrome resolved with supportive care; transferred back from the intensive care unit on Day 5. SpO₂ 97% on room air, alert and oriented. Walking with crutches, partial weight bearing on the right leg as prescribed. Discharge planned for tomorrow. Client asks, “How long until my leg is back to normal? What is actually happening in the bone?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 1000:</span><span class=\"nurse-note-text\">Orthopedic clinic follow-up, 6 months after injury. Left shoulder has full range of motion with no further dislocations. Sensation over the outer left upper arm is normal. Reports aching at the fracture site whenever he puts full weight on the right leg; takes ibuprofen 400 mg three times a day most days. Started smoking 10 cigarettes a day while recovering “because I was bored.” Right foot warm, pedal pulses 2+, no calf swelling or tenderness. Walking with crutches as instructed.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a motorcycle collision. The health history and physical assessment were completed. The provider was notified of the findings, and X-rays were ordered.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1620:</span><span class=\"nurse-note-text\">The right leg was immobilized in a traction splint. The right foot remains warm, and the pedal pulses are 2+. The client states that the left shoulder “popped partly out” twice while playing hockey last year and that both times it “slid back in on its own.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2100:</span><span class=\"nurse-note-text\">The client returned to the orthopedic unit after intramedullary nailing of the right femur. The left shoulder was reduced in the emergency department at 1700, and the left arm is in a sling. Sensation over the outer side of the left upper arm is decreased but improving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0300:</span><span class=\"nurse-note-text\">The client is restless and confused and is oriented to person only. The client states, “I can't catch my breath.” Breathing is rapid and shallow, and there are fine crackles in both lung bases. There are pinpoint red-purple spots (petechiae) on the anterior chest, both axillae, and the conjunctivae. The right foot is warm, the pedal pulses are 2+, and the dressing on the right thigh is dry. The client rates the pain 4/10.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 6 1000:</span><span class=\"nurse-note-text\">The fat embolism syndrome has resolved with supportive care, and the client was transferred back from the intensive care unit on Day 5. The client is alert and oriented, and SpO₂ is 97% on room air. The client walks with crutches, with partial weight bearing on the right leg as prescribed. Discharge is planned for tomorrow. The client asks, “How long until my leg is back to normal? What is actually happening in the bone?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 180 1000:</span><span class=\"nurse-note-text\">The client is seen in the orthopedic clinic 6 months after the injury. The left shoulder has full range of motion, with no further dislocations, and sensation over the outer side of the left upper arm is normal. The client reports aching at the fracture site with full weight on the right leg and takes ibuprofen 400 mg three times a day on most days. The client started smoking 10 cigarettes a day during the recovery “because I was bored.” The right foot is warm, the pedal pulses are 2+, and there is no calf swelling or tenderness. The client walks with crutches as instructed.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 22-year-old male who arrived by ambulance 30 minutes after a motorcycle collision. The client was wearing a helmet and did not lose consciousness.</p><p><b>Current symptoms:</b> The client reports numbness over the outer side of the left upper arm.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Skin:</b> The skin is pale, cool, and diaphoretic. There are abrasions on the left forearm and left knee.</p><p><b>Right leg:</b> The right thigh is swollen and deformed, and the right leg is shortened and externally rotated. The skin over the right thigh is intact. The right foot is warm and pink, the pedal pulses are 2+, and capillary refill is 2 seconds.</p><p><b>Left arm:</b> The left shoulder has a squared-off contour, and the client holds the arm slightly away from the body and cannot move it. The left radial pulse is 2+.</p><p><b>Vital signs:</b> T 36.6° C, P 116 beats/min, RR 22 breaths/min, BP 100/62 mm Hg, SpO₂ 97% on room air.</p>"
             },
             {
               "id": "vs",
@@ -27284,10 +27409,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "22-year-old male client after a motorcycle collision with a closed comminuted femur fracture and an anterior shoulder dislocation (after earlier subluxations); fracture types, dislocation vs subluxation, fat embolism syndrome on Day 3, the five stages of bone healing, and delayed union at 6 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: the five stages of bone healing are worded hematoma, cellular proliferation, callus, ossification, remodeling; match your textbook's names.\nScreen 6: the NSAID effect on bone healing is described as possible (the evidence is mixed); timing of delayed union for the femur (no bridging at 6 months) should suit your teaching.\nScreen 3: timing of fat embolism (about 36 hours after injury) and the ABG values are illustrative.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. He/his was removed from the questions and rationales. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000003",
@@ -27344,14 +27469,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Require follow-up:</b><br><br><b>Bone visible (or felt with a probe) at the base of a foot ulcer</b> strongly suggests that the infection has reached the bone (osteomyelitis).<br><br><b>Purulent, foul-smelling drainage and spreading redness and swelling</b> show active infection of the soft tissue around the ulcer. A swollen, red, “sausage-shaped” toe is typical when the bone underneath is infected.<br><br><b>Fever</b> shows a systemic response to the infection.<br><br><b>High blood glucose:</b> infection raises stress hormones (cortisol, catecholamines), which raise blood glucose. Persistent hyperglycemia in turn impairs neutrophil function and wound healing, so the two worsen each other.<br><br><b>Walking barefoot</b> on an insensate foot puts pressure and trauma on the ulcer. The client's lack of pain is not reassuring: peripheral neuropathy removes the warning sign, so infection can advance unnoticed.<br><br><b>Do not need follow-up:</b> her blood pressure is acceptable, the husband's help is a strength, metformin is her usual medication, and the left foot is intact. The weaker right dorsalis pedis pulse is worth noting as a sign of reduced blood flow."
+          "explanation": "<b>Require follow-up:</b><br><br><b>Bone visible (or felt with a probe) at the base of a foot ulcer</b> strongly suggests that the infection has reached the bone (osteomyelitis).<br><br><b>Purulent, foul-smelling drainage and spreading redness and swelling</b> show active infection of the soft tissue around the ulcer. A swollen, red, “sausage-shaped” toe is typical when the bone underneath is infected.<br><br><b>Fever</b> shows a systemic response to the infection.<br><br><b>High blood glucose:</b> infection raises stress hormones (cortisol, catecholamines), which raise blood glucose. Persistent hyperglycemia in turn impairs neutrophil function and wound healing, so the two worsen each other.<br><br><b>Walking barefoot</b> on an insensate foot puts pressure and trauma on the ulcer. The client's lack of pain is not reassuring: peripheral neuropathy removes the warning sign, so infection can advance unnoticed.<br><br><b>Do not need follow-up:</b> the blood pressure is acceptable, the husband's help is a strength, metformin is the client's usual medication, and the left foot is intact. The weaker right dorsalis pedis pulse is worth noting as a sign of reduced blood flow."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27441,7 +27576,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Admitted to the medical unit from the clinic. Right great toe red, swollen, and warm; ulcer dressed. Blood cultures drawn. Bone biopsy of the proximal phalanx scheduled.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27549,14 +27694,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Routes of infection:</b> bacteria reach bone in three ways. (a) <b>Contiguous spread</b> from nearby infected tissue, as here from a diabetic foot ulcer or a pressure injury. (b) <b>Hematogenous spread</b> through the bloodstream, most common in children (metaphysis of long bones) and in the vertebrae of older adults. (c) <b>Direct inoculation</b> through an open fracture, surgery or a penetrating wound. <i>Staphylococcus aureus</i> is the most common organism.<br><br><b>Why bone infection is hard to cure:</b> bone cannot swell. Pus and edema inside the rigid bone raise pressure, compress the small blood vessels and cut off the blood supply, so bone dies (ischemic necrosis). Pus can lift the periosteum, stripping more blood supply.<br><br><b>Sequestrum and involucrum:</b> a <b>sequestrum</b> is a piece of dead, avascular bone that harbours bacteria out of reach of white blood cells and antibiotics. The body walls it off with new bone, the <b>involucrum</b>. This is why osteomyelitis can become chronic and why long courses of antibiotics, and sometimes removal of dead bone, are needed. Osteophytes are bone spurs of osteoarthritis; tophi are urate deposits of gout.<br><br><b>Priority:</b> the client has fever, a raised WBC count, and blood cultures pending. Spread of the infection into the bloodstream (<b>sepsis</b>) is the most immediate threat to her life. Fat embolism and compartment syndrome are complications of fractures, and osteoporosis is not an acute problem."
+          "explanation": "<b>Routes of infection:</b> bacteria reach bone in three ways. (a) <b>Contiguous spread</b> from nearby infected tissue, as here from a diabetic foot ulcer or a pressure injury. (b) <b>Hematogenous spread</b> through the bloodstream, most common in children (metaphysis of long bones) and in the vertebrae of older adults. (c) <b>Direct inoculation</b> through an open fracture, surgery or a penetrating wound. <i>Staphylococcus aureus</i> is the most common organism.<br><br><b>Why bone infection is hard to cure:</b> bone cannot swell. Pus and edema inside the rigid bone raise pressure, compress the small blood vessels and cut off the blood supply, so bone dies (ischemic necrosis). Pus can lift the periosteum, stripping more blood supply.<br><br><b>Sequestrum and involucrum:</b> a <b>sequestrum</b> is a piece of dead, avascular bone that harbours bacteria out of reach of white blood cells and antibiotics. The body walls it off with new bone, the <b>involucrum</b>. This is why osteomyelitis can become chronic and why long courses of antibiotics, and sometimes removal of dead bone, are needed. Osteophytes are bone spurs of osteoarthritis; tophi are urate deposits of gout.<br><br><b>Priority:</b> the client has fever, a raised WBC count, and blood cultures pending. Spread of the infection into the bloodstream (<b>sepsis</b>) is the most immediate threat to life. Fat embolism and compartment syndrome are complications of fractures, and osteoporosis is not an acute problem."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Admitted to the medical unit from the clinic. Right great toe red, swollen, and warm; ulcer dressed. Blood cultures drawn. Bone biopsy of the proximal phalanx scheduled.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27628,7 +27783,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Admitted to the medical unit from the clinic. Right great toe red, swollen, and warm; ulcer dressed. Blood cultures drawn. Bone biopsy of the proximal phalanx scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">Bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. Blood cultures negative. Peripherally inserted central catheter (PICC) placed in the left arm for 6 weeks of IV antibiotic therapy at home. Client and husband will learn to give the infusions. Non-weight-bearing on the right foot with an offloading boot and a walker, as prescribed.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27652,7 +27817,7 @@ window.NCLEX_CASES = [
       {
         "step": 5,
         "question": {
-          "stem": "The nurse is preparing the client and her husband for discharge with home IV therapy. For each instruction, click to specify whether it is <b>appropriate</b> or <b>not appropriate</b> to include in the teaching.",
+          "stem": "The nurse is preparing the client and the client's husband for discharge with home IV therapy. For each instruction, click to specify whether it is <b>appropriate</b> or <b>not appropriate</b> to include in the teaching.",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -27727,7 +27892,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Admitted to the medical unit from the clinic. Right great toe red, swollen, and warm; ulcer dressed. Blood cultures drawn. Bone biopsy of the proximal phalanx scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">Bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. Blood cultures negative. Peripherally inserted central catheter (PICC) placed in the left arm for 6 weeks of IV antibiotic therapy at home. Client and husband will learn to give the infusions. Non-weight-bearing on the right foot with an offloading boot and a walker, as prescribed.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27819,7 +27994,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Home visit for wound care of a plantar ulcer under the right great toe, present for 7 weeks. Type 2 diabetes for 18 years (metformin 1,000 mg twice daily) with peripheral neuropathy. The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit; bone is visible at its base. Purulent, foul-smelling drainage on the dressing. Redness and swelling of the great toe extend 2 cm onto the forefoot. Client says, “It doesn't hurt at all, so I didn't think it was getting worse.” Her capillary blood glucose readings have been 14 to 18 mmol/L for the past week (usually 6 to 9 mmol/L). She has been walking barefoot around the house “to let the foot breathe.” Husband helps with the daily dressing changes. Left foot skin intact, no calluses. Right dorsalis pedis pulse 1+, left 2+.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Admitted to the medical unit from the clinic. Right great toe red, swollen, and warm; ulcer dressed. Blood cultures drawn. Bone biopsy of the proximal phalanx scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">Bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. Blood cultures negative. Peripherally inserted central catheter (PICC) placed in the left arm for 6 weeks of IV antibiotic therapy at home. Client and husband will learn to give the infusions. Non-weight-bearing on the right foot with an offloading boot and a walker, as prescribed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 42 1000:</span><span class=\"nurse-note-text\">Home visit, end of 6 weeks of IV antibiotics. Ulcer 0.8 × 0.6 cm with pink granulation tissue and no drainage. Redness and swelling of the toe resolved. Fasting glucose readings 6 to 8 mmol/L. Husband demonstrates scrubbing the hub for 15 seconds before connecting the infusion. Client reports she “walks to the mailbox in socks so the foot can breathe.” Left upper arm along the PICC is red, swollen, and tender; left upper arm circumference 3 cm larger than the right.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 42 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home at the end of 6 weeks of IV antibiotics. The ulcer measures 0.8 × 0.6 cm, with pink granulation tissue and no drainage. The redness and swelling of the toe have resolved. The fasting glucose readings are 6 to 8 mmol/L. The client's husband demonstrated scrubbing the hub for 15 seconds before connecting the infusion. The client states, “I walk to the mailbox in socks so the foot can breathe.” The left upper arm is red, swollen, and tender along the PICC, and its circumference is 3 cm larger than that of the right arm.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 61-year-old female who has had a plantar ulcer under the right great toe for 7 weeks.</p><p><b>Ulcer:</b> The client states, “It doesn't hurt at all, so I didn't think it was getting worse.” The client has been walking barefoot around the house “to let the foot breathe.” The client's husband helps with the daily dressing changes.</p><p><b>Medical history:</b> The client has had type 2 diabetes for 18 years and has peripheral neuropathy.</p><p><b>Medications:</b> Metformin 1,000 mg twice daily.</p><p><b>Blood glucose:</b> The capillary blood glucose readings have been 14 to 18 mmol/L for the past week. They are usually 6 to 9 mmol/L.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
             },
             {
               "id": "vs",
@@ -27844,9 +28029,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "61-year-old female client with type 2 diabetes and peripheral neuropathy whose plantar ulcer spreads to the bone of the great toe (contiguous osteomyelitis); risk factors and local/systemic signs, sequestrum and involucrum, sepsis risk, home IV therapy via a PICC and evaluation after 6 weeks.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: “scrub the hub” time (15 seconds) follows common practice; your agency's policy may differ.\nScreen 6: the arm finding is keyed as a possible PICC-related thrombosis/phlebitis to report.",
-      "flaggedAt": "2026-10-14"
-    }
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: “scrub the hub” time (15 seconds) follows common practice; your agency's policy may differ.\nScreen 6: the arm finding is keyed as a possible PICC-related thrombosis/phlebitis to report.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On Day 42, the reported remark about walking to the mailbox in socks is now a full quotation (“I walk to the mailbox in socks so the foot can breathe”). She/her was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
+    },
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000004",
@@ -27858,7 +28044,7 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that are risk factors for osteoporosis.",
+          "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that are risk factors for osteoporosis.",
           "type": "highlight",
           "options": [],
           "preamble": "",
@@ -27866,47 +28052,52 @@ window.NCLEX_CASES = [
           "highlightTabs": [
             {
               "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: {menopause at age 44|correct}; {takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica|correct}; {takes amlodipine for hypertension}. {Weight 48 kg, height 158 cm (BMI 19.2).|correct} {Smokes 10 cigarettes per day.|correct} {Drinks 1 glass of wine on weekends.} {Avoids milk and cheese because “dairy upsets my stomach.”|correct} {Walks her dog for 30 minutes every day.} {Her mother fractured her hip at age 75.|correct} Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> {The client reached menopause at age 44.|correct}</p><p><b>Medications:</b> {The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica.|correct} {The client takes amlodipine for hypertension.}</p><p><b>Diet:</b> {The client avoids milk and cheese because “dairy upsets my stomach.”|correct}</p><p><b>Lifestyle:</b> {The client smokes 10 cigarettes per day.|correct} {The client drinks 1 glass of wine on weekends.} {The client walks a dog for 30 minutes every day.}</p><p><b>Family history:</b> {The client's mother fractured a hip at age 75.|correct}</p>"
+            },
+            {
+              "id": "ht2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> {Weight 48 kg, height 158 cm (BMI 19.2).|correct}</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             }
           ],
           "maxCorrectSelections": null,
           "highlightReasons": [
             {
-              "phrase": "menopause at age 44",
+              "phrase": "The client reached menopause at age 44.",
               "reason": "Early menopause (before 45) means more years of rapid bone loss without estrogen."
             },
             {
-              "phrase": "takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica",
+              "phrase": "The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica.",
               "reason": "Long-term glucocorticoids suppress bone formation and increase resorption."
             },
             {
-              "phrase": "takes amlodipine for hypertension",
+              "phrase": "The client takes amlodipine for hypertension.",
               "reason": "Not a risk factor for osteoporosis."
+            },
+            {
+              "phrase": "The client avoids milk and cheese because “dairy upsets my stomach.”",
+              "reason": "Without other sources of calcium, the body takes calcium from bone."
+            },
+            {
+              "phrase": "The client smokes 10 cigarettes per day.",
+              "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
+            },
+            {
+              "phrase": "The client drinks 1 glass of wine on weekends.",
+              "reason": "Risk rises with 3 or more drinks a day."
+            },
+            {
+              "phrase": "The client walks a dog for 30 minutes every day.",
+              "reason": "Weight-bearing exercise protects bone."
+            },
+            {
+              "phrase": "The client's mother fractured a hip at age 75.",
+              "reason": "A hip fracture in a parent is a strong family risk factor."
             },
             {
               "phrase": "Weight 48 kg, height 158 cm (BMI 19.2).",
               "reason": "Low body weight puts less load on the bones."
-            },
-            {
-              "phrase": "Smokes 10 cigarettes per day.",
-              "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
-            },
-            {
-              "phrase": "Drinks 1 glass of wine on weekends.",
-              "reason": "Risk rises with 3 or more drinks a day."
-            },
-            {
-              "phrase": "Avoids milk and cheese because “dairy upsets my stomach.”",
-              "reason": "Without other sources of calcium, the body takes calcium from bone."
-            },
-            {
-              "phrase": "Walks her dog for 30 minutes every day.",
-              "reason": "Weight-bearing exercise protects bone."
-            },
-            {
-              "phrase": "Her mother fractured her hip at age 75.",
-              "reason": "A hip fracture in a parent is a strong family risk factor."
             }
           ]
         },
@@ -27915,7 +28106,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -27932,7 +28133,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client's lumbar spine T-score of −3.1 indicates [[drop0]]. Osteoporosis develops when [[drop1]]. Her normal serum calcium [[drop2]]. Her low vitamin D level contributes to bone loss because vitamin D is needed to [[drop3]].",
+            "text": "The client's lumbar spine T-score of −3.1 indicates [[drop0]]. Osteoporosis develops when [[drop1]]. The client's normal serum calcium [[drop2]]. The low vitamin D level contributes to bone loss because vitamin D is needed to [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -27945,7 +28146,7 @@ window.NCLEX_CASES = [
                     "correct": true
                   },
                   {
-                    "text": "normal bone density for her age",
+                    "text": "normal bone density for the client's age",
                     "correct": false
                   }
                 ],
@@ -27971,11 +28172,11 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "means she does not need calcium in her diet",
+                    "text": "means that dietary calcium is not needed",
                     "correct": false
                   },
                   {
-                    "text": "shows that her bones are healthy",
+                    "text": "shows that the bones are healthy",
                     "correct": false
                   },
                   {
@@ -28012,7 +28213,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -28104,7 +28315,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -28132,11 +28353,11 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Use a soft, deep chair that she sinks into for comfort",
+              "text": "Have the client sit in a soft, deep chair for comfort",
               "correct": false
             },
             {
-              "text": "Encourage calcium-rich foods she tolerates, such as fortified soy beverage, canned salmon with bones, and almonds",
+              "text": "Encourage calcium-rich foods that the client tolerates, such as fortified soy beverage, canned salmon with bones, and almonds",
               "correct": true
             },
             {
@@ -28144,11 +28365,11 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Teach the client to get out of bed by rolling onto her side and pushing up with her arms",
+              "text": "Teach the client to get out of bed by rolling onto the side and pushing up with the arms",
               "correct": true
             },
             {
-              "text": "Teach sit-ups and toe-touching exercises to strengthen her back",
+              "text": "Teach sit-ups and toe-touching exercises to strengthen the back",
               "correct": false
             },
             {
@@ -28164,7 +28385,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Teach her to bend at the waist with straight knees when picking up objects",
+              "text": "Teach the client to bend at the waist with straight knees when picking up objects",
               "correct": false
             }
           ],
@@ -28176,7 +28397,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -28275,7 +28506,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Walking in the hallway with a walker; pain 3/10. Discharge planned for tomorrow. Alendronate 70 mg PO once weekly, calcium carbonate 500 mg PO twice daily, and vitamin D₃ 2,000 IU PO daily have been prescribed. The nurse begins discharge teaching.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client is walking in the hallway with a walker and rates the pain 3/10. Discharge is planned for tomorrow. Alendronate 70 mg by mouth once weekly, calcium carbonate 500 mg by mouth twice daily, and vitamin D₃ 2,000 IU by mouth daily have been prescribed. The nurse is beginning discharge teaching.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -28367,14 +28608,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 90 1000 and 1015 and the Laboratory Results from Day 90.",
-          "explanation": "<b>Effective:</b> pain is controlled and she is walking regularly (weight-bearing exercise helps maintain bone). Her vitamin D is now in the normal range. She has made her home safer and includes calcium-rich foods she tolerates. No neurologic signs of cord compression.<br><br><b>Not effective:</b> taking alendronate with coffee blocks its absorption and suggests she may not stay upright or wait before eating; together with her new heartburn and painful swallowing this points to esophageal irritation, which the nurse reports to the provider. Bending from the waist loads the front of the vertebrae and risks another compression fracture; the nurse reteaches bending at the knees with a straight back. Her reduced smoking is progress, and continued cessation support is offered."
+          "explanation": "<b>Effective:</b> pain is controlled and the client is walking regularly (weight-bearing exercise helps maintain bone). The vitamin D level is now in the normal range. The client has made the home safer and includes calcium-rich foods that are tolerated. No neurologic signs of cord compression.<br><br><b>Not effective:</b> taking alendronate with coffee blocks its absorption and suggests that the client may not stay upright or wait before eating; together with the new heartburn and painful swallowing this points to esophageal irritation, which the nurse reports to the provider. Bending from the waist loads the front of the vertebrae and risks another compression fracture; the nurse reteaches bending at the knees with a straight back. The reduced smoking is progress, and continued cessation support is offered."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Walking in the hallway with a walker; pain 3/10. Discharge planned for tomorrow. Alendronate 70 mg PO once weekly, calcium carbonate 500 mg PO twice daily, and vitamin D₃ 2,000 IU PO daily have been prescribed. The nurse begins discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1000:</span><span class=\"nurse-note-text\">Clinic follow-up, 3 months after discharge. Pain 2/10; walks 20 minutes most days. Strength and sensation normal in both legs; voiding without difficulty. Reports heartburn and pain when swallowing for the past week. Has cut down to 5 cigarettes per day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1015:</span><span class=\"nurse-note-text\">Client states: “I take my alendronate with my morning coffee to save time.” “I took out the hallway rugs and put in night lights.” “I have a fortified soy drink or canned salmon most days.” “I bend over from the waist to fill my dog's dish; it's quicker.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client is walking in the hallway with a walker and rates the pain 3/10. Discharge is planned for tomorrow. Alendronate 70 mg by mouth once weekly, calcium carbonate 500 mg by mouth twice daily, and vitamin D₃ 2,000 IU by mouth daily have been prescribed. The nurse is beginning discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 3 months after discharge. The client rates the pain 2/10 and walks for 20 minutes on most days. Strength and sensation are normal in both legs, and the client is voiding without difficulty. The client reports heartburn and pain when swallowing for the past week. The client now smokes 5 cigarettes per day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1015:</span><span class=\"nurse-note-text\">The client states, “I take my alendronate with my morning coffee to save time.” The client also states, “I took out the hallway rugs and put in night lights,” “I have a fortified soy drink or canned salmon most days,” and “I bend over from the waist to fill my dog's dish; it's quicker.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
             },
             {
               "id": "vs",
@@ -28399,10 +28650,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "72-year-old female client with a T12 vertebral compression fracture after lifting a bag of soil; osteoporosis risk factors (early menopause, long-term prednisone, low weight, smoking, low calcium intake, parental hip fracture), T-scores and pathophysiology, red flags for cord compression, safe mobilization and fall prevention, alendronate and calcium teaching, and evaluation at 3 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. She/her was removed from the questions, options and rationales. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000005",
@@ -28442,7 +28693,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Arm weakness while blow-drying her hair that recovers after a short rest",
+              "text": "Arm weakness while blow-drying the hair that recovers after a short rest",
               "correct": true
             },
             {
@@ -28450,19 +28701,29 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Jaw tires while chewing, so she rests partway through meals",
+              "text": "Jaw tires while chewing, requiring rests partway through meals",
               "correct": true
             }
           ],
           "preamble": "",
-          "explanation": "<b>Hallmark: fatigable weakness.</b> In myasthenia gravis (MG), voluntary muscles weaken with repeated use and recover with rest. Weakness is therefore least in the morning and worst later in the day or after sustained activity.<br><br><b>Ocular muscles</b> are affected first in most clients (ptosis, diplopia). Sustained upward gaze tires the eyelid muscle and brings out the ptosis.<br><br><b>Bulbar muscles</b> (chewing, swallowing, speaking) are often affected: a tiring jaw, a soft nasal voice, choking. Bulbar weakness matters because it threatens the airway.<br><br><b>Proximal limb muscles</b> tire with repeated or sustained use, such as holding the arms up.<br><br><b>Not consistent:</b> back pain after gardening is a common strain, her coffee intake is moderate, and her heart rate and blood pressure are normal.<br><br><b>Also note what she denies:</b> MG affects only the neuromuscular junction, so sensation is normal (numbness and tingling would suggest a nerve problem) and there is no twitching (fasciculations suggest a motor neuron disease such as ALS). Weakness that is worst on waking would be the opposite of the MG pattern."
+          "explanation": "<b>Hallmark: fatigable weakness.</b> In myasthenia gravis (MG), voluntary muscles weaken with repeated use and recover with rest. Weakness is therefore least in the morning and worst later in the day or after sustained activity.<br><br><b>Ocular muscles</b> are affected first in most clients (ptosis, diplopia). Sustained upward gaze tires the eyelid muscle and brings out the ptosis.<br><br><b>Bulbar muscles</b> (chewing, swallowing, speaking) are often affected: a tiring jaw, a soft nasal voice, choking. Bulbar weakness matters because it threatens the airway.<br><br><b>Proximal limb muscles</b> tire with repeated or sustained use, such as holding the arms up.<br><br><b>Not consistent:</b> back pain after gardening is a common strain, the coffee intake is moderate, and the heart rate and blood pressure are normal.<br><br><b>Also note what the client does not have:</b> MG affects only the neuromuscular junction, so sensation is normal (numbness and tingling would suggest a nerve problem) and there is no twitching (fasciculations suggest a motor neuron disease such as ALS). Weakness that is worst on waking would be the opposite of the MG pattern."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28563,7 +28824,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">Client returns to discuss her results. The neurologist confirms a diagnosis of generalized myasthenia gravis. Client asks, “What is actually wrong with my muscles?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">The client returned to discuss the test results. The neurologist confirmed a diagnosis of generalized myasthenia gravis. The client asks, “What is actually wrong with my muscles?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28585,7 +28856,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client is most likely experiencing [[drop0]], triggered by [[drop1]]. The finding that best shows how serious her condition is, is [[drop2]]. The nurse's priority concern is [[drop3]].",
+            "text": "The client is most likely experiencing [[drop0]], triggered by [[drop1]]. The finding that best shows how serious the client's condition is, is [[drop2]]. The nurse's priority concern is [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -28615,7 +28886,7 @@ window.NCLEX_CASES = [
                     "correct": true
                   },
                   {
-                    "text": "her anxiety",
+                    "text": "the client's anxiety",
                     "correct": false
                   },
                   {
@@ -28666,14 +28937,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 240 1900 and Day 241 0600 and 0610, and the Vital Signs from Day 240 and Day 241.",
-          "explanation": "<b>Myasthenic crisis</b> is a sudden worsening of MG in which the breathing and bulbar muscles become too weak to maintain ventilation and protect the airway. Common triggers are infection (here, pneumonia with fever), missed or too little cholinesterase inhibitor, surgery, stress, and some medicines.<br><br><b>Why not cholinergic crisis:</b> too much cholinesterase inhibitor can also cause weakness, but with signs of excess acetylcholine (diarrhea, cramping, sweating, excessive secretions, small pupils, slow heart rate). She has missed doses and has none of these signs except pooled saliva, which here comes from being unable to swallow. The provider confirms which crisis it is.<br><br><b>Vital capacity</b> measures the strength of the breathing muscles directly and falls before oxygen saturation does. A vital capacity below about 20 mL/kg (about 1.2 L for a 60-kg client) or a negative inspiratory force weaker than −20 to −30 cm H₂O signals impending respiratory failure. Pulse oximetry stays reassuring until late because the oxygen she is receiving masks hypoventilation.<br><br><b>Priority:</b> airway and breathing. Weak respiratory muscles plus weak swallowing and coughing (aspiration risk) can lead to respiratory arrest within hours."
+          "explanation": "<b>Myasthenic crisis</b> is a sudden worsening of MG in which the breathing and bulbar muscles become too weak to maintain ventilation and protect the airway. Common triggers are infection (here, pneumonia with fever), missed or too little cholinesterase inhibitor, surgery, stress, and some medicines.<br><br><b>Why not cholinergic crisis:</b> too much cholinesterase inhibitor can also cause weakness, but with signs of excess acetylcholine (diarrhea, cramping, sweating, excessive secretions, small pupils, slow heart rate). The client has missed doses and has none of these signs except pooled saliva, which here comes from being unable to swallow. The provider confirms which crisis it is.<br><br><b>Vital capacity</b> measures the strength of the breathing muscles directly and falls before oxygen saturation does. A vital capacity below about 20 mL/kg (about 1.2 L for a 60-kg client) or a negative inspiratory force weaker than −20 to −30 cm H₂O signals impending respiratory failure. Pulse oximetry stays reassuring until late because the oxygen that the client is receiving masks hypoventilation.<br><br><b>Priority:</b> airway and breathing. Weak respiratory muscles plus weak swallowing and coughing (aspiration risk) can lead to respiratory arrest within hours."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">Client returns to discuss her results. The neurologist confirms a diagnosis of generalized myasthenia gravis. Client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months later: admitted to the medical unit with community-acquired pneumonia. Takes pyridostigmine 60 mg PO four times a day; says she missed two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">Client is anxious and says she cannot get her breath. Speaks 3 to 4 words at a time in a soft, nasal voice. Pooling of saliva in the mouth; coughs weakly and cannot clear secretions. Neck flexion weak; cannot lift her head off the pillow. Bilateral ptosis. Using accessory neck muscles to breathe. No diarrhea, abdominal cramping, or sweating; pupils 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">Forced vital capacity (FVC) 1.1 L (was 2.4 L on admission); negative inspiratory force −18 cm H₂O.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">The client returned to discuss the test results. The neurologist confirmed a diagnosis of generalized myasthenia gravis. The client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months after the first visit, the client was admitted to the medical unit with community-acquired pneumonia. The client takes pyridostigmine 60 mg by mouth four times a day and reports missing two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">The client is anxious and reports difficulty getting enough air. The client speaks 3 to 4 words at a time in a soft, nasal voice. Saliva is pooling in the mouth, and the cough is weak and does not clear the secretions. Neck flexion is weak, and the client cannot lift the head off the pillow. Both eyelids are drooping. The client is using the accessory neck muscles to breathe. There is no diarrhea, abdominal cramping, or sweating, and the pupils are 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">The forced vital capacity (FVC) is 1.1 L (it was 2.4 L on admission), and the negative inspiratory force is −18 cm H₂O.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28704,7 +28985,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Give thin liquids through a straw to keep her hydrated",
+              "text": "Give thin liquids through a straw to keep the client hydrated",
               "correct": false
             },
             {
@@ -28716,11 +28997,11 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Lay the client flat to rest her breathing muscles",
+              "text": "Lay the client flat to rest the breathing muscles",
               "correct": false
             },
             {
-              "text": "Hold all food, fluids, and oral medications until her swallowing is assessed",
+              "text": "Hold all food, fluids, and oral medications until swallowing is assessed",
               "correct": true
             },
             {
@@ -28728,19 +29009,29 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Stay with the client and reassure her while help is on the way",
+              "text": "Stay with and reassure the client while help is on the way",
               "correct": true
             }
           ],
           "preamble": "",
-          "explanation": "<b>Correct:</b> a vital capacity this low means she may soon need ventilatory support, so the provider and the rapid response team are called now. Head elevation helps breathing and reduces aspiration, and suction must be ready because she cannot clear her secretions. Nothing is given by mouth while bulbar weakness makes swallowing unsafe; the nurse tells the provider that oral medicines are being held so other routes can be ordered. Serial vital capacity and negative inspiratory force track her breathing muscle strength. Staying with her reduces anxiety and allows rapid response to deterioration.<br><br><b>Incorrect:</b> exertion worsens fatigable weakness and increases oxygen demand. Thin liquids are the hardest to swallow safely and are easily aspirated. Lying flat makes breathing harder and increases aspiration risk. Pulse oximetry detects respiratory failure late, especially when the client is receiving oxygen; vital capacity and the client's work of breathing are better guides."
+          "explanation": "<b>Correct:</b> a vital capacity this low means that the client may soon need ventilatory support, so the provider and the rapid response team are called now. Head elevation helps breathing and reduces aspiration, and suction must be ready because the client cannot clear secretions. Nothing is given by mouth while bulbar weakness makes swallowing unsafe; the nurse tells the provider that oral medicines are being held so other routes can be ordered. Serial vital capacity and negative inspiratory force track the breathing muscle strength. Staying with the client reduces anxiety and allows rapid response to deterioration.<br><br><b>Incorrect:</b> exertion worsens fatigable weakness and increases oxygen demand. Thin liquids are the hardest to swallow safely and are easily aspirated. Lying flat makes breathing harder and increases aspiration risk. Pulse oximetry detects respiratory failure late, especially when the client is receiving oxygen; vital capacity and the client's work of breathing are better guides."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">Client returns to discuss her results. The neurologist confirms a diagnosis of generalized myasthenia gravis. Client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months later: admitted to the medical unit with community-acquired pneumonia. Takes pyridostigmine 60 mg PO four times a day; says she missed two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">Client is anxious and says she cannot get her breath. Speaks 3 to 4 words at a time in a soft, nasal voice. Pooling of saliva in the mouth; coughs weakly and cannot clear secretions. Neck flexion weak; cannot lift her head off the pillow. Bilateral ptosis. Using accessory neck muscles to breathe. No diarrhea, abdominal cramping, or sweating; pupils 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">Forced vital capacity (FVC) 1.1 L (was 2.4 L on admission); negative inspiratory force −18 cm H₂O.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">The client returned to discuss the test results. The neurologist confirmed a diagnosis of generalized myasthenia gravis. The client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months after the first visit, the client was admitted to the medical unit with community-acquired pneumonia. The client takes pyridostigmine 60 mg by mouth four times a day and reports missing two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">The client is anxious and reports difficulty getting enough air. The client speaks 3 to 4 words at a time in a soft, nasal voice. Saliva is pooling in the mouth, and the cough is weak and does not clear the secretions. Neck flexion is weak, and the client cannot lift the head off the pillow. Both eyelids are drooping. The client is using the accessory neck muscles to breathe. There is no diarrhea, abdominal cramping, or sweating, and the pupils are 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">The forced vital capacity (FVC) is 1.1 L (it was 2.4 L on admission), and the negative inspiratory force is −18 cm H₂O.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28834,7 +29125,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">Client returns to discuss her results. The neurologist confirms a diagnosis of generalized myasthenia gravis. Client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months later: admitted to the medical unit with community-acquired pneumonia. Takes pyridostigmine 60 mg PO four times a day; says she missed two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">Client is anxious and says she cannot get her breath. Speaks 3 to 4 words at a time in a soft, nasal voice. Pooling of saliva in the mouth; coughs weakly and cannot clear secretions. Neck flexion weak; cannot lift her head off the pillow. Bilateral ptosis. Using accessory neck muscles to breathe. No diarrhea, abdominal cramping, or sweating; pupils 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">Forced vital capacity (FVC) 1.1 L (was 2.4 L on admission); negative inspiratory force −18 cm H₂O.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 255 1000:</span><span class=\"nurse-note-text\">Intubated in the intensive care unit on Day 241; extubated on Day 249 and transferred back to the medical unit. Swallowing assessment passed; eating a soft diet. Pneumonia resolved. Pyridostigmine 60 mg PO four times a day resumed. Discharge planned for tomorrow. Client says, “I never want to go through that again. What can I do?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">The client returned to discuss the test results. The neurologist confirmed a diagnosis of generalized myasthenia gravis. The client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months after the first visit, the client was admitted to the medical unit with community-acquired pneumonia. The client takes pyridostigmine 60 mg by mouth four times a day and reports missing two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">The client is anxious and reports difficulty getting enough air. The client speaks 3 to 4 words at a time in a soft, nasal voice. Saliva is pooling in the mouth, and the cough is weak and does not clear the secretions. Neck flexion is weak, and the client cannot lift the head off the pillow. Both eyelids are drooping. The client is using the accessory neck muscles to breathe. There is no diarrhea, abdominal cramping, or sweating, and the pupils are 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">The forced vital capacity (FVC) is 1.1 L (it was 2.4 L on admission), and the negative inspiratory force is −18 cm H₂O.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 255 1000:</span><span class=\"nurse-note-text\">The client was intubated in the intensive care unit on Day 241, was extubated on Day 249, and has been transferred back to the medical unit. The client passed the swallowing assessment and is eating a soft diet. The pneumonia has resolved. Pyridostigmine 60 mg by mouth four times a day was resumed. Discharge is planned for tomorrow. The client states, “I never want to go through that again. What can I do?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28914,14 +29215,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 285 1000 and 1015 and the Vital Signs from Day 285.",
-          "explanation": "<b>Effective:</b> her vital capacity has recovered to a safe level, her ocular symptoms are mild and limited to the end of the day (expected in MG), and she has taken steps that reduce the risk of another crisis (medical alert bracelet, influenza vaccination with an inactivated vaccine, avoiding infection).<br><br><b>Not effective:</b> skipping doses and choking with a weak voice in the evening show that bulbar weakness is not controlled at the end of the day; this puts her at risk of aspiration and another crisis. The nurse reinforces taking every dose on time and reports the evening choking to the provider. Hot yoga exposes her to heat, which worsens neuromuscular transmission; gentle exercise in a cool environment, paced with rest, is safer."
+          "explanation": "<b>Effective:</b> the vital capacity has recovered to a safe level, the ocular symptoms are mild and limited to the end of the day (expected in MG), and the client has taken steps that reduce the risk of another crisis (medical alert bracelet, influenza vaccination with an inactivated vaccine, avoiding infection).<br><br><b>Not effective:</b> skipping doses and choking with a weak voice in the evening show that bulbar weakness is not controlled at the end of the day; this puts the client at risk of aspiration and another crisis. The nurse reinforces taking every dose on time and reports the evening choking to the provider. Hot yoga exposes the client to heat, which worsens neuromuscular transmission; gentle exercise in a cool environment, paced with rest, is safer."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Reports 3 months of drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at her computer. Her jaw gets tired while chewing meat and she rests partway through meals. Her voice becomes soft and nasal during long phone calls. Her arms tire while blow-drying her hair but recover after a short rest. Denies numbness, tingling, pain, or muscle twitching. Bilateral ptosis, worse on the left after 60 seconds of looking upward. Pupils equal and reactive. Sensation intact in all limbs. Reports occasional low back pain after gardening on weekends. Drinks 3 cups of coffee a day. Works as an accountant; has two children aged 4 and 7.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">Client returns to discuss her results. The neurologist confirms a diagnosis of generalized myasthenia gravis. Client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months later: admitted to the medical unit with community-acquired pneumonia. Takes pyridostigmine 60 mg PO four times a day; says she missed two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">Client is anxious and says she cannot get her breath. Speaks 3 to 4 words at a time in a soft, nasal voice. Pooling of saliva in the mouth; coughs weakly and cannot clear secretions. Neck flexion weak; cannot lift her head off the pillow. Bilateral ptosis. Using accessory neck muscles to breathe. No diarrhea, abdominal cramping, or sweating; pupils 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">Forced vital capacity (FVC) 1.1 L (was 2.4 L on admission); negative inspiratory force −18 cm H₂O.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 255 1000:</span><span class=\"nurse-note-text\">Intubated in the intensive care unit on Day 241; extubated on Day 249 and transferred back to the medical unit. Swallowing assessment passed; eating a soft diet. Pneumonia resolved. Pyridostigmine 60 mg PO four times a day resumed. Discharge planned for tomorrow. Client says, “I never want to go through that again. What can I do?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 285 1000:</span><span class=\"nurse-note-text\">Clinic follow-up, 1 month after discharge. FVC 2.6 L. Swallows thin liquids without coughing. Ptosis only late in the evening; double vision rare. Reports choking on liquids at supper on 2 evenings this week, with a weak voice by bedtime.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 285 1015:</span><span class=\"nurse-note-text\">Client states: “I wear my medical alert bracelet.” “I sometimes skip my bedtime dose when I feel strong.” “I got my flu shot, and I stay away from people with colds.” “I started a hot yoga class to build up my strength.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic for evaluation of drooping eyelids and weakness. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 14 1000:</span><span class=\"nurse-note-text\">The client returned to discuss the test results. The neurologist confirmed a diagnosis of generalized myasthenia gravis. The client asks, “What is actually wrong with my muscles?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 240 1900:</span><span class=\"nurse-note-text\">Eight months after the first visit, the client was admitted to the medical unit with community-acquired pneumonia. The client takes pyridostigmine 60 mg by mouth four times a day and reports missing two doses yesterday because “it was hard to swallow the pills.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0600:</span><span class=\"nurse-note-text\">The client is anxious and reports difficulty getting enough air. The client speaks 3 to 4 words at a time in a soft, nasal voice. Saliva is pooling in the mouth, and the cough is weak and does not clear the secretions. Neck flexion is weak, and the client cannot lift the head off the pillow. Both eyelids are drooping. The client is using the accessory neck muscles to breathe. There is no diarrhea, abdominal cramping, or sweating, and the pupils are 4 mm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 241 0610:</span><span class=\"nurse-note-text\">The forced vital capacity (FVC) is 1.1 L (it was 2.4 L on admission), and the negative inspiratory force is −18 cm H₂O.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 255 1000:</span><span class=\"nurse-note-text\">The client was intubated in the intensive care unit on Day 241, was extubated on Day 249, and has been transferred back to the medical unit. The client passed the swallowing assessment and is eating a soft diet. The pneumonia has resolved. Pyridostigmine 60 mg by mouth four times a day was resumed. Discharge is planned for tomorrow. The client states, “I never want to go through that again. What can I do?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 285 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 1 month after discharge. The FVC is 2.6 L. The client swallows thin liquids without coughing during the visit. The client reports that the eyelids droop only late in the evening and that double vision is rare. The client also reports choking on liquids at supper on 2 evenings this week, with a weak voice by bedtime.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 285 1015:</span><span class=\"nurse-note-text\">The client states, “I wear my medical alert bracelet,” and “I got my flu shot, and I stay away from people with colds.” The client also states, “I sometimes skip my bedtime dose when I feel strong,” and “I started a hot yoga class to build up my strength.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 34-year-old female who has had drooping eyelids and weakness for 3 months.</p><p><b>Eyes:</b> The client reports drooping eyelids and double vision that are mild in the morning and worse by late afternoon, especially after reading or working at a computer.</p><p><b>Chewing and speech:</b> The jaw becomes tired while chewing meat, and the client rests partway through meals. The voice becomes soft and nasal during long phone calls.</p><p><b>Arms:</b> The arms tire during blow-drying of the hair but recover after a short rest.</p><p><b>Other symptoms:</b> The client reports no numbness, tingling, pain, or muscle twitching with the weakness. The client has occasional low back pain after gardening on weekends.</p><p><b>Social history:</b> The client works as an accountant, has two children aged 4 and 7, and drinks 3 cups of coffee a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Eyes:</b> Both eyelids droop (ptosis), and the left eyelid droops more after 60 seconds of looking upward. The pupils are equal and reactive.</p><p><b>Sensation:</b> Sensation is intact in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -28941,10 +29252,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "34-year-old female client with fatigable ocular, bulbar and limb weakness diagnosed as myasthenia gravis (acetylcholine receptor antibodies, decremental response, thymic hyperplasia); autoimmune pathophysiology, myasthenic crisis triggered by pneumonia and missed doses, airway priorities, discharge teaching, and evaluation.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: thresholds for respiratory failure (vital capacity below about 20 mL/kg, negative inspiratory force weaker than −20 to −30 cm H₂O) are commonly cited values.\nScreen 5: the list of medicines that can worsen myasthenia gravis is given as examples.",
-      "flaggedAt": "2026-10-14"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: thresholds for respiratory failure (vital capacity below about 20 mL/kg, negative inspiratory force weaker than −20 to −30 cm H₂O) are commonly cited values.\nScreen 5: the list of medicines that can worsen myasthenia gravis is given as examples.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. She/her was removed from the questions, options and rationales. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-10-14T22:42:50.340Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000006",
@@ -28956,16 +29267,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that are consistent with osteoarthritis or increase the client's risk for it.",
+          "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that are consistent with osteoarthritis or increase the client's risk for it.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats his hypertension.",
+          "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats the hypertension.",
           "highlightTabs": [
             {
               "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}, worse by the end of the day. {Morning stiffness in the knee lasting about 15 minutes.|correct} {Grating (crepitus) felt and heard when the right knee bends.|correct} {Hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {Weight 102 kg, BMI 33.|correct} {MCP joints and wrists not swollen or warm.} {Temperature 36.7° C.} {Reports good appetite with no weight loss.} Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. {Takes ramipril 10 mg daily for hypertension.} Lives with his wife in a two-storey house.</span></p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of {right knee pain that worsens with walking and climbing stairs and eases with rest|correct}. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> {Morning stiffness in the knee lasts about 15 minutes.|correct}</p><p><b>General health:</b> {The client reports a good appetite and no weight loss.}</p><p><b>Medications:</b> {The client takes ramipril 10 mg daily for hypertension.}</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "ht2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> {Weight 102 kg, BMI 33.|correct}</p><p><b>Vital signs:</b> {The temperature is 36.7° C.}</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. {Grating (crepitus) is felt and heard when the knee bends.|correct}</p><p><b>Hands:</b> {There are hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {The MCP joints and wrists are not swollen or warm.}</p>"
             }
           ],
           "maxCorrectSelections": null,
@@ -28975,36 +29291,36 @@ window.NCLEX_CASES = [
               "reason": "Damaged joint surfaces hurt under load and ease with rest."
             },
             {
-              "phrase": "Morning stiffness in the knee lasting about 15 minutes.",
+              "phrase": "Morning stiffness in the knee lasts about 15 minutes.",
               "reason": "Short morning stiffness (usually under 30 minutes) is typical of osteoarthritis."
             },
             {
-              "phrase": "Grating (crepitus) felt and heard when the right knee bends.",
-              "reason": "Roughened cartilage and bone surfaces grate against each other."
+              "phrase": "The client reports a good appetite and no weight loss.",
+              "reason": "Argues against a systemic inflammatory arthritis."
             },
             {
-              "phrase": "Hard, bony enlargements on the end joints (DIP) of both index fingers.",
-              "reason": "Heberden nodes: bony growths on the end finger joints."
+              "phrase": "The client takes ramipril 10 mg daily for hypertension.",
+              "reason": "Treats hypertension; not related to osteoarthritis."
             },
             {
               "phrase": "Weight 102 kg, BMI 33.",
               "reason": "Obesity adds load to weight-bearing joints."
             },
             {
-              "phrase": "MCP joints and wrists not swollen or warm.",
-              "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
-            },
-            {
-              "phrase": "Temperature 36.7° C.",
+              "phrase": "The temperature is 36.7° C.",
               "reason": "Normal: argues against a systemic inflammatory arthritis."
             },
             {
-              "phrase": "Reports good appetite with no weight loss.",
-              "reason": "Argues against a systemic inflammatory arthritis."
+              "phrase": "Grating (crepitus) is felt and heard when the knee bends.",
+              "reason": "Roughened cartilage and bone surfaces grate against each other."
             },
             {
-              "phrase": "Takes ramipril 10 mg daily for hypertension.",
-              "reason": "Treats hypertension; not related to osteoarthritis."
+              "phrase": "There are hard, bony enlargements on the end joints (DIP) of both index fingers.",
+              "reason": "Heberden nodes: bony growths on the end finger joints."
+            },
+            {
+              "phrase": "The MCP joints and wrists are not swollen or warm.",
+              "reason": "Argues against an inflammatory arthritis such as rheumatoid arthritis."
             }
           ]
         },
@@ -29013,7 +29329,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29027,7 +29353,7 @@ window.NCLEX_CASES = [
       {
         "step": 2,
         "question": {
-          "stem": "The nurse is explaining the client's X-ray to him. For each finding, click to specify whether it is mainly the result of <b>loss of articular cartilage</b>, <b>bone remodeling</b>, or <b>secondary synovial inflammation</b>.",
+          "stem": "The nurse is explaining the X-ray to the client. For each finding, click to specify whether it is mainly the result of <b>loss of articular cartilage</b>, <b>bone remodeling</b>, or <b>secondary synovial inflammation</b>.",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -29082,7 +29408,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29131,15 +29467,15 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "his morning stiffness lasts 15 minutes",
+                    "text": "the morning stiffness lasts 15 minutes",
                     "correct": false
                   },
                   {
-                    "text": "he takes about 6.6 g of acetaminophen a day, drinks alcohol daily, and his ALT is elevated",
+                    "text": "the client takes about 6.6 g of acetaminophen a day, drinks alcohol most evenings, and has an elevated ALT",
                     "correct": true
                   },
                   {
-                    "text": "his blood pressure is 144/88 mm Hg",
+                    "text": "the blood pressure is 144/88 mm Hg",
                     "correct": false
                   }
                 ],
@@ -29165,7 +29501,7 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "his age alone",
+                    "text": "age alone",
                     "correct": false
                   },
                   {
@@ -29182,14 +29518,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 60 1000, the Vital Signs from Day 60, and the Laboratory Results from Day 60.",
-          "explanation": "<b>Liver injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of liver injury rises. His raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> he is not taking NSAIDs and denies dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts him at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor."
+          "explanation": "<b>Liver injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of liver injury rises. The raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> the client is not taking NSAIDs and reports no dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts the client at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29261,7 +29607,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29347,14 +29703,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Nursing Action"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 400 0800 and the Vital Signs from Day 400.",
-          "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets him take part in early walking and range-of-motion exercise. Cold therapy reduces swelling and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of blood clots, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change his postoperative care."
+          "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets the client take part in early walking and range-of-motion exercise. Cold therapy reduces swelling and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of blood clots, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change the postoperative care."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, after conservative care no longer controlled his pain, the client had a right total knee arthroplasty yesterday. Postoperative day 1. Right knee dressing dry and intact; right foot warm, pedal pulses 2+, sensation and movement intact. Pain 4/10 with movement after IV analgesia. Sequential compression devices on both legs. Physiotherapy to walk him with a walker this morning.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29397,7 +29763,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Walks with a cane in his left hand, with no falls",
+                "text": "Walks with a cane in the left hand, with no falls",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -29446,7 +29812,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Retired carpenter who knelt on job sites for 40 years. Reports 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest, worse by the end of the day. Morning stiffness in the knee lasting about 15 minutes. Grating (crepitus) felt and heard when the right knee bends. Hard, bony enlargements on the end joints (DIP) of both index fingers. Weight 102 kg, BMI 33. MCP joints and wrists not swollen or warm. Temperature 36.7° C. Reports good appetite with no weight loss. Right knee slightly enlarged and bony, with a small cool effusion; flexion limited to 100°. Takes ramipril 10 mg daily for hypertension. Lives with his wife in a two-storey house.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client reports the knee “gave way” on the stairs last week and he caught the railing; he does not use a cane. He takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” plus a night-time cold and flu tablet that contains acetaminophen 650 mg. Drinks 3 beers most evenings. Denies abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, after conservative care no longer controlled his pain, the client had a right total knee arthroplasty yesterday. Postoperative day 1. Right knee dressing dry and intact; right foot warm, pedal pulses 2+, sensation and movement intact. Pain 4/10 with movement after IV analgesia. Sequential compression devices on both legs. Physiotherapy to walk him with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">Clinic follow-up, 6 weeks after surgery. Right knee flexion 105° with full extension. Incision healed with no redness or drainage. Walks with a cane in his left hand; no falls. Weight 96 kg (was 102 kg). Right calf warm, swollen, and tender; right calf circumference 3 cm larger than the left. Reports the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">Client states: “I check labels and keep track of my acetaminophen.” “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 6 weeks after surgery. The right knee bends to 105° and extends fully. The incision has healed, with no redness or drainage. The client walks with a cane in the left hand and has had no falls. The weight is 96 kg (it was 102 kg). The right calf is warm, swollen, and tender, and its circumference is 3 cm larger than that of the left calf. The client reports that the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">The client states, “I check labels and keep track of my acetaminophen.” The client also states, “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male who has had 3 years of right knee pain that worsens with walking and climbing stairs and eases with rest. The pain is worse by the end of the day.</p><p><b>Stiffness:</b> Morning stiffness in the knee lasts about 15 minutes.</p><p><b>General health:</b> The client reports a good appetite and no weight loss.</p><p><b>Medications:</b> The client takes ramipril 10 mg daily for hypertension.</p><p><b>Social history:</b> The client is a retired carpenter who knelt on job sites for 40 years. The client and the client's wife live in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
             },
             {
               "id": "vs",
@@ -29471,10 +29847,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "68-year-old male client, a retired carpenter with obesity, with osteoarthritis of the right knee and Heberden nodes; cartilage loss, bone remodeling and secondary synovitis, acetaminophen overuse and fall risk, self-management teaching, and nursing care and evaluation after a total knee arthroplasty.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. On screen 3, the correct option now says “drinks alcohol most evenings” (it said daily), to match the chart. He/his was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000007",
@@ -29531,14 +29907,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Consistent with fibromyalgia:</b> chronic (3 months or more) <b>widespread pain</b> on both sides of the body and above and below the waist is the core feature. It is accompanied by <b>unrefreshing sleep</b>, <b>fatigue</b>, and <b>cognitive symptoms</b> (“fibro fog”). Pain from touch that should not hurt (<b>allodynia</b>, such as a hug or a waistband) reflects an oversensitive pain system. Other functional conditions are common alongside it: <b>irritable bowel syndrome</b>, <b>tension headaches</b> and migraines, temporomandibular disorder, and anxiety or depression.<br><br><b>Not consistent:</b> a multivitamin, a normal heart rate and blood pressure, and her job. Note also what is absent: no joint swelling, normal strength and range of motion, and no fever or weight loss. Fibromyalgia does not damage joints or muscles, and swelling, fever, weight loss or true muscle weakness would suggest another diagnosis."
+          "explanation": "<b>Consistent with fibromyalgia:</b> chronic (3 months or more) <b>widespread pain</b> on both sides of the body and above and below the waist is the core feature. It is accompanied by <b>unrefreshing sleep</b>, <b>fatigue</b>, and <b>cognitive symptoms</b> (“fibro fog”). Pain from touch that should not hurt (<b>allodynia</b>, such as a hug or a waistband) reflects an oversensitive pain system. Other functional conditions are common alongside it: <b>irritable bowel syndrome</b>, <b>tension headaches</b> and migraines, temporomandibular disorder, and anxiety or depression.<br><br><b>Not consistent:</b> a multivitamin, a normal heart rate and blood pressure, and the client's job. Note also what is absent: no joint swelling, normal strength and range of motion, and no fever or weight loss. Fibromyalgia does not damage joints or muscles, and swelling, fever, weight loss or true muscle weakness would suggest another diagnosis."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29615,7 +30001,7 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "protects her muscles from injury",
+                    "text": "protects the muscles from injury",
                     "correct": false
                   },
                   {
@@ -29623,7 +30009,7 @@ window.NCLEX_CASES = [
                     "correct": true
                   },
                   {
-                    "text": "has no effect on her pain",
+                    "text": "has no effect on the pain",
                     "correct": false
                   }
                 ],
@@ -29639,7 +30025,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29661,7 +30057,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The nurse's priority concern is the client's risk for [[drop0]], as evidenced by [[drop1]]. Her long afternoon naps [[drop2]].",
+            "text": "The nurse's priority concern is the client's risk for [[drop0]], as evidenced by [[drop1]]. The client's long afternoon naps [[drop2]].",
             "dropdowns": [
               {
                 "options": [
@@ -29687,7 +30083,7 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "her pain rating of 8/10",
+                    "text": "the pain rating of 8/10",
                     "correct": false
                   },
                   {
@@ -29695,7 +30091,7 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "her statement that everyone would be better off without her and her PHQ-9 score of 17",
+                    "text": "the statement “everyone would be better off without me” and the PHQ-9 score of 17",
                     "correct": true
                   }
                 ],
@@ -29704,15 +30100,15 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "are needed to restore her energy",
+                    "text": "are needed to restore energy",
                     "correct": false
                   },
                   {
-                    "text": "have no effect on her symptoms",
+                    "text": "have no effect on the symptoms",
                     "correct": false
                   },
                   {
-                    "text": "worsen her night-time sleep and keep the pain–sleep cycle going",
+                    "text": "worsen night-time sleep and keep the pain–sleep cycle going",
                     "correct": true
                   }
                 ],
@@ -29721,14 +30117,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 40 1500 and the Vital Signs from Day 40.",
-          "explanation": "<b>Risk for suicide:</b> “everyone would be better off without me” is an indirect statement of suicidal thinking. With a PHQ-9 of 17, social withdrawal, the loss of her relationship, and chronic pain (which on its own raises suicide risk), safety is the priority over pain, sleep or work concerns. The nurse never dismisses such a statement.<br><br><b>Pain, missed work and isolation</b> are important and will be addressed, but they are not immediately life-threatening.<br><br><b>Daytime napping:</b> long afternoon naps reduce the drive to sleep at night, which leads to short, unrefreshing night sleep; poor sleep then lowers the pain threshold. Short naps (under 30 minutes, early afternoon) or none are better."
+          "explanation": "<b>Risk for suicide:</b> “everyone would be better off without me” is an indirect statement of suicidal thinking. With a PHQ-9 of 17, social withdrawal, the loss of a relationship, and chronic pain (which on its own raises suicide risk), safety is the priority over pain, sleep or work concerns. The nurse never dismisses such a statement.<br><br><b>Pain, missed work and isolation</b> are important and will be addressed, but they are not immediately life-threatening.<br><br><b>Daytime napping:</b> long afternoon naps reduce the drive to sleep at night, which leads to short, unrefreshing night sleep; poor sleep then lowers the pain threshold. Short naps (under 30 minutes, early afternoon) or none are better."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29752,35 +30158,35 @@ window.NCLEX_CASES = [
           "matrix": {
             "rows": [
               {
-                "text": "Ask the client directly whether she is thinking about ending her life and whether she has a plan",
+                "text": "Ask the client directly about thoughts of suicide and whether there is a plan",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Promise to keep her suicidal thoughts a secret if she asks",
+                "text": "Promise to keep the suicidal thoughts a secret if the client asks",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Report her statement and PHQ-9 score to the provider before she leaves the clinic",
+                "text": "Report the client's statement and PHQ-9 score to the provider before the client leaves the clinic",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Tell her that everyone feels this way sometimes and it will pass",
+                "text": "Tell the client that everyone feels this way sometimes and it will pass",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Give her the 9-8-8 Suicide Crisis Helpline number (call or text)",
+                "text": "Give the client the 9-8-8 Suicide Crisis Helpline number (call or text)",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -29794,7 +30200,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Stay with her, or make sure someone stays with her, until the assessment is complete",
+                "text": "Stay with the client, or make sure that someone does, until the assessment is complete",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -29809,14 +30215,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Nursing Action"
           },
           "preamble": "",
-          "explanation": "<b>Indicated:</b> asking directly about suicidal thoughts, a plan and the means does not plant the idea; it opens the conversation and is the only way to judge the level of risk. The provider must know before she leaves so that a safety plan and mental health follow-up are arranged. Canada's 9-8-8 Suicide Crisis Helpline is available 24/7 by phone or text. A client who may be at risk is not left alone until the risk has been assessed.<br><br><b>Contraindicated:</b> the nurse cannot promise secrecy about a risk to the client's life; the information must be shared with the team. Saying “everyone feels this way” dismisses her distress and closes the conversation.<br><br><b>Nonessential:</b> her inflammatory markers were normal and repeating them does not address her current risk."
+          "explanation": "<b>Indicated:</b> asking directly about suicidal thoughts, a plan and the means does not plant the idea; it opens the conversation and is the only way to judge the level of risk. The provider must know before the client leaves so that a safety plan and mental health follow-up are arranged. Canada's 9-8-8 Suicide Crisis Helpline is available 24/7 by phone or text. A client who may be at risk is not left alone until the risk has been assessed.<br><br><b>Contraindicated:</b> the nurse cannot promise secrecy about a risk to the client's life; the information must be shared with the team. Saying “everyone feels this way” dismisses the client's distress and closes the conversation.<br><br><b>Nonessential:</b> the inflammatory markers were normal, and repeating them does not address the current risk."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29876,14 +30292,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 40 1600.",
-          "explanation": "<b>Correct:</b> regular aerobic exercise has the strongest evidence for reducing fibromyalgia pain and fatigue. It must start low and build slowly, because doing too much at once causes a flare. A regular sleep schedule, limited naps, and avoiding caffeine and screens before bed improve sleep quality (sleep hygiene). Pacing prevents the “boom-and-bust” pattern of overdoing it on good days and crashing afterward. Relaxation and stress management calm the overactive stress and pain systems.<br><br><b>Incorrect:</b> avoiding exercise leads to deconditioning and more pain. Catching up on good days triggers flares. Extra caffeine disrupts sleep. Telling her to ignore the pain dismisses a real condition and damages trust; normal tests mean no tissue damage, not that the pain is imaginary."
+          "explanation": "<b>Correct:</b> regular aerobic exercise has the strongest evidence for reducing fibromyalgia pain and fatigue. It must start low and build slowly, because doing too much at once causes a flare. A regular sleep schedule, limited naps, and avoiding caffeine and screens before bed improve sleep quality (sleep hygiene). Pacing prevents the “boom-and-bust” pattern of overdoing it on good days and crashing afterward. Relaxation and stress management calm the overactive stress and pain systems.<br><br><b>Incorrect:</b> avoiding exercise leads to deconditioning and more pain. Catching up on good days triggers flares. Extra caffeine disrupts sleep. Telling the client to ignore the pain dismisses a real condition and damages trust; normal tests mean no tissue damage, not that the pain is imaginary."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">Client denies a plan or intent to harm herself; agreed to a safety plan with the provider and has an appointment with the mental health team in 2 days. Her sister is driving her home and will stay with her tonight. Client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">The client reports no plan or intent for self-harm and agreed to a safety plan with the provider. An appointment with the mental health team is booked in 2 days. The client's sister is driving the client home and will stay overnight. The client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29970,14 +30396,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 130 1000 and 1015 and the Vital Signs from Day 130.",
-          "explanation": "<b>Effective:</b> less pain, better sleep, regular aerobic exercise, a return to work, and a much lower depression score with no suicidal thoughts show that the plan is working. Fibromyalgia is chronic; the goal is better function and quality of life, not a cure.<br><br><b>Not effective:</b> the boom-and-bust pattern shows she is not yet pacing herself. Late, heavy caffeine intake undermines sleep. Avoiding friends increases isolation and the risk of depression. The nurse reinforces pacing and sleep hygiene, and explores ways to keep social contact (shorter visits, plans that can be changed)."
+          "explanation": "<b>Effective:</b> less pain, better sleep, regular aerobic exercise, a return to work, and a much lower depression score with no suicidal thoughts show that the plan is working. Fibromyalgia is chronic; the goal is better function and quality of life, not a cure.<br><br><b>Not effective:</b> the boom-and-bust pattern shows that the client is not yet pacing activities. Late, heavy caffeine intake undermines sleep. Avoiding friends increases isolation and the risk of depression. The nurse reinforces pacing and sleep hygiene, and explores ways to keep social contact (shorter visits, plans that can be changed)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Reports 8 months of aching pain “all over,” on both sides of her body, above and below the waist, including her neck, shoulders, back, and hips. Wakes unrefreshed even after 9 hours in bed. Has trouble concentrating and forgets appointments at work (“brain fog”). Has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. Says a hug or a tight waistband hurts. Pain 7/10. No joint swelling or redness; full range of motion in all joints; strength 5/5 throughout. Denies fever, night sweats, or weight loss. Works as a dental hygienist; recently separated from her partner. Takes a multivitamin daily. Says, “Everyone thinks I'm making this up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Client returns for her results. The provider explains that the blood tests are normal and diagnoses fibromyalgia. Client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">Follow-up visit. Client is tearful. Pain 8/10. Has missed 6 days of work this month and stopped going to her book club. Sleeping 4 to 5 hours a night, then napping 3 hours in the afternoon. Says, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” Patient Health Questionnaire-9 (PHQ-9) score 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">Client denies a plan or intent to harm herself; agreed to a safety plan with the provider and has an appointment with the mental health team in 2 days. Her sister is driving her home and will stay with her tonight. Client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1000:</span><span class=\"nurse-note-text\">Follow-up visit, 3 months later. Pain 4/10 (was 8/10). Sleeps about 7 hours and wakes rested on 4 nights a week. Walks 20 minutes, 5 days a week. Has returned to work part-time. PHQ-9 score 6; denies thoughts of self-harm; sees a counsellor every 2 weeks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1015:</span><span class=\"nurse-note-text\">Client states: “On good days I clean the whole house, and then I'm in bed for 2 days.” “I drink 5 cups of coffee a day, the last one around 8 at night.” “I still don't see my friends; I never know how I'll feel.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of widespread pain and fatigue. The health history and physical assessment were completed. The client states, “Everyone thinks I'm making this up.” Blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider explained that the blood tests are normal and that the diagnosis is fibromyalgia. The client asks, “If all my tests are normal, why do I hurt so much?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1500:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit and is tearful. The client rates the pain 8/10. The client has missed 6 days of work this month and no longer goes to a book club. The client sleeps 4 to 5 hours a night and naps for 3 hours in the afternoon. The client states, “My family thinks it's all in my head. Some days I think everyone would be better off without me.” The Patient Health Questionnaire-9 (PHQ-9) score is 17 (moderately severe depression).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 40 1600:</span><span class=\"nurse-note-text\">The client reports no plan or intent for self-harm and agreed to a safety plan with the provider. An appointment with the mental health team is booked in 2 days. The client's sister is driving the client home and will stay overnight. The client asks, “Is there anything I can do myself for the pain and tiredness?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit 3 months later. The client rates the pain 4/10 (it was 8/10). The client sleeps about 7 hours and wakes rested on 4 nights a week. The client walks for 20 minutes, 5 days a week, and has returned to work part-time. The PHQ-9 score is 6. The client reports no thoughts of self-harm and sees a counsellor every 2 weeks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 130 1015:</span><span class=\"nurse-note-text\">The client states, “On good days I clean the whole house, and then I'm in bed for 2 days.” The client also states, “I drink 5 cups of coffee a day, the last one around 8 at night,” and “I still don't see my friends; I never know how I'll feel.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 42-year-old female who has had widespread pain and fatigue for 8 months.</p><p><b>Pain:</b> The client reports aching pain “all over”, on both sides of the body, above and below the waist, including the neck, shoulders, back, and hips. The pain is rated 7/10. The client reports that a hug or a tight waistband hurts.</p><p><b>Sleep:</b> The client wakes unrefreshed, even after 9 hours in bed.</p><p><b>Concentration:</b> The client has trouble concentrating and forgets appointments at work, which the client calls “brain fog”.</p><p><b>Other symptoms:</b> The client has abdominal cramping with alternating diarrhea and constipation, and tension headaches 3 to 4 times a week. The client reports no fever, night sweats, or weight loss.</p><p><b>Medications:</b> The client takes a multivitamin daily.</p><p><b>Social history:</b> The client works as a dental hygienist and recently separated from a partner.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Joints:</b> There is no swelling or redness. All joints have full range of motion.</p><p><b>Muscles:</b> Strength is 5/5 in all limbs.</p>"
             },
             {
               "id": "vs",
@@ -29997,10 +30433,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "42-year-old female client with 8 months of widespread pain, unrefreshing sleep, cognitive symptoms, irritable bowel and headaches, diagnosed with fibromyalgia after normal tests; central sensitization, the pain–sleep cycle, suicide risk screening, self-management teaching, and evaluation at 3 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3–4: the case includes an indirect suicidal statement and the Canadian 9-8-8 Suicide Crisis Helpline; consider mentioning this to the class before using it.\nScreen 2: the diagnostic criteria are described as in the ACR 2010/2016 criteria (tender points no longer required).",
-      "flaggedAt": "2026-10-14"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3–4: the case includes an indirect suicidal statement and the Canadian 9-8-8 Suicide Crisis Helpline; consider mentioning this to the class before using it.\nScreen 2: the diagnostic criteria are described as in the ACR 2010/2016 criteria (tender points no longer required).\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On screen 3, the correct option now quotes the client (“everyone would be better off without me”). On screen 4, “ending her life” is now “thoughts of suicide”. She/her was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-10-14T22:42:50.340Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000008",
@@ -30036,7 +30472,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Sudden, severe pain that woke him at 0300",
+              "text": "Sudden, severe pain that woke the client at 0300",
               "correct": true
             },
             {
@@ -30053,14 +30489,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Typical of acute gout:</b> attacks start suddenly, often at night, and reach maximal pain within 12 to 24 hours. The first metatarsophalangeal joint of the big toe is the classic site (<b>podagra</b>). The joint is red, hot, swollen and shiny and so tender that even a bedsheet hurts. Untreated attacks usually settle in 1 to 2 weeks, and the client is symptom-free between attacks.<br><br><b>Triggers:</b> alcohol (especially beer, which is rich in purines) and purine-rich foods such as shellfish and organ meats raise uric acid; dehydration, fasting and surgery can also trigger attacks.<br><br><b>Tophi:</b> firm, chalky deposits of urate crystals under the skin (ear rim, elbows, fingers) show long-standing high urate levels (chronic tophaceous gout). A low-grade fever can accompany an acute attack.<br><br><b>Not consistent:</b> the absence of hand involvement and morning stiffness, and his normal breathing and oxygen saturation, do not point toward gout."
+          "explanation": "<b>Typical of acute gout:</b> attacks start suddenly, often at night, and reach maximal pain within 12 to 24 hours. The first metatarsophalangeal joint of the big toe is the classic site (<b>podagra</b>). The joint is red, hot, swollen and shiny and so tender that even a bedsheet hurts. Untreated attacks usually settle in 1 to 2 weeks, and the client is symptom-free between attacks.<br><br><b>Triggers:</b> alcohol (especially beer, which is rich in purines) and purine-rich foods such as shellfish and organ meats raise uric acid; dehydration, fasting and surgery can also trigger attacks.<br><br><b>Tophi:</b> firm, chalky deposits of urate crystals under the skin (ear rim, elbows, fingers) show long-standing high urate levels (chronic tophaceous gout). A low-grade fever can accompany an acute attack.<br><br><b>Not consistent:</b> the absence of hand involvement and morning stiffness, and the normal breathing and oxygen saturation, do not point toward gout."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30068,7 +30514,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 0730</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">37.9° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">152/94 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">97% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       },
       {
@@ -30137,14 +30583,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Laboratory Results and the Diagnostic Results.",
-          "explanation": "<b>Both:</b> gout and septic arthritis can both produce a single red, hot, swollen, very painful joint with fever, a raised WBC count and raised CRP. Because an infected joint can be destroyed within days, joint fluid is aspirated to tell them apart; the two can also occur together.<br><br><b>Gout:</b> the diagnostic finding is <b>monosodium urate crystals</b>, needle-shaped and negatively birefringent under polarized light, inside neutrophils in the joint fluid. Tophi and earlier attacks that resolved on their own support gout. This client's joint fluid showed urate crystals and no organisms on Gram stain; the culture is pending.<br><br><b>Septic arthritis:</b> bacteria on Gram stain or a positive culture (most often <i>Staphylococcus aureus</i>) confirm infection. Septic arthritis does not settle on its own and needs urgent treatment.<br><br><b>Note on uric acid:</b> his serum uric acid is high (528 µmol/L), but it can be normal during an acute attack, so a normal level does not rule out gout; the crystals do."
+          "explanation": "<b>Both:</b> gout and septic arthritis can both produce a single red, hot, swollen, very painful joint with fever, a raised WBC count and raised CRP. Because an infected joint can be destroyed within days, joint fluid is aspirated to tell them apart; the two can also occur together.<br><br><b>Gout:</b> the diagnostic finding is <b>monosodium urate crystals</b>, needle-shaped and negatively birefringent under polarized light, inside neutrophils in the joint fluid. Tophi and earlier attacks that resolved on their own support gout. This client's joint fluid showed urate crystals and no organisms on Gram stain; the culture is pending.<br><br><b>Septic arthritis:</b> bacteria on Gram stain or a positive culture (most often <i>Staphylococcus aureus</i>) confirm infection. Septic arthritis does not settle on its own and needs urgent treatment.<br><br><b>Note on uric acid:</b> the serum uric acid is high (528 µmol/L), but it can be normal during an acute attack, so a normal level does not rule out gout; the crystals do."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30162,7 +30618,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       },
       {
@@ -30171,7 +30627,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "Uric acid is the end product of the breakdown of [[drop0]]. Gout develops when [[drop1]]. The client's hydrochlorothiazide and chronic kidney disease raise his uric acid because they [[drop2]]. The nurse's priority at this time is the client's [[drop3]].",
+            "text": "Uric acid is the end product of the breakdown of [[drop0]]. Gout develops when [[drop1]]. The client's hydrochlorothiazide and chronic kidney disease raise the uric acid level because they [[drop2]]. The nurse's priority at this time is the client's [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -30252,14 +30708,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Where uric acid comes from:</b> purines (from the body's own cell turnover and from foods such as organ meats, shellfish, some fish and beer) are broken down to uric acid, which is excreted mainly by the kidneys. About 90% of people with gout are <b>underexcreters</b> rather than overproducers.<br><br><b>Crystal formation:</b> when urate rises above its solubility (about 400 µmol/L), monosodium urate crystals form, more easily in cooler, peripheral joints such as the big toe and in acidic conditions. Shed crystals are engulfed by neutrophils and activate the inflammasome, releasing interleukin-1 and producing intense acute inflammation.<br><br><b>Contributing factors:</b> thiazide diuretics and kidney disease reduce uric acid excretion; obesity, alcohol and fructose (as in regular cola) increase uric acid.<br><br><b>Priority:</b> the attack causes severe pain (9/10) that prevents him from walking. Joint infection was made unlikely by the joint fluid (urate crystals, no organisms), his skin is intact, and his kidney disease is a long-term issue to follow up, not the immediate problem."
+          "explanation": "<b>Where uric acid comes from:</b> purines (from the body's own cell turnover and from foods such as organ meats, shellfish, some fish and beer) are broken down to uric acid, which is excreted mainly by the kidneys. About 90% of people with gout are <b>underexcreters</b> rather than overproducers.<br><br><b>Crystal formation:</b> when urate rises above its solubility (about 400 µmol/L), monosodium urate crystals form, more easily in cooler, peripheral joints such as the big toe and in acidic conditions. Shed crystals are engulfed by neutrophils and activate the inflammasome, releasing interleukin-1 and producing intense acute inflammation.<br><br><b>Contributing factors:</b> thiazide diuretics and kidney disease reduce uric acid excretion; obesity, alcohol and fructose (as in regular cola) increase uric acid.<br><br><b>Priority:</b> the attack causes severe pain (9/10) that prevents walking. Joint infection was made unlikely by the joint fluid (urate crystals, no organisms), the skin is intact, and the kidney disease is a long-term issue to follow up, not the immediate problem."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30277,7 +30743,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       },
       {
@@ -30324,14 +30790,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 1000.",
-          "explanation": "<b>Correct:</b> rest and elevation reduce swelling and pain. Cold reduces inflammation and pain in an acute gout attack (wrapped, for limited periods to protect the skin). A bed cradle keeps the weight of the sheets off the exquisitely tender joint. Taking the prescribed medication early in the attack shortens it; the nurse reassesses pain afterward. Fluids help the kidneys excrete uric acid and reduce the risk of urate kidney stones; because he has chronic kidney disease, the nurse checks whether the provider has set a fluid limit.<br><br><b>Incorrect:</b> heat increases the inflammation of an acute attack. Massage or pressure on the joint is extremely painful and does not remove crystals. Aspirin (salicylate) can raise uric acid levels by competing with its excretion in the kidney, so it is avoided for gout pain. A snug bandage puts pressure on the swollen, tender joint."
+          "explanation": "<b>Correct:</b> rest and elevation reduce swelling and pain. Cold reduces inflammation and pain in an acute gout attack (wrapped, for limited periods to protect the skin). A bed cradle keeps the weight of the sheets off the exquisitely tender joint. Taking the prescribed medication early in the attack shortens it; the nurse reassesses pain afterward. Fluids help the kidneys excrete uric acid and reduce the risk of urate kidney stones; because the client has chronic kidney disease, the nurse checks whether the provider has set a fluid limit.<br><br><b>Incorrect:</b> heat increases the inflammation of an acute attack. Massage or pressure on the joint is extremely painful and does not remove crystals. Aspirin (salicylate) can raise uric acid levels by competing with its excretion in the kidney, so it is avoided for gout pain. A snug bandage puts pressure on the swollen, tender joint."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30349,7 +30825,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       },
       {
@@ -30430,7 +30906,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">Follow-up visit. The attack resolved in 5 days. The provider has started allopurinol 100 mg PO daily, to be increased gradually to lower his uric acid, and has replaced hydrochlorothiazide with another antihypertensive. The nurse begins teaching about preventing future attacks.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The attack resolved in 5 days. The provider started allopurinol 100 mg by mouth daily, to be increased gradually to lower the uric acid level, and replaced hydrochlorothiazide with another antihypertensive. The nurse is beginning to teach the client about preventing future attacks.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30448,7 +30934,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\"><b>Joint fluid culture:</b> no growth.</span></p>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       },
       {
@@ -30522,14 +31008,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 120 1000 and 1015, the Vital Signs from Day 120, and the Laboratory Results from Day 120.",
-          "explanation": "<b>Effective:</b> a uric acid below 360 µmol/L is the usual treatment target, low enough for crystals to dissolve; the shrinking tophus shows this is happening. He has had no further attacks, is losing weight gradually, takes allopurinol daily, and has replaced sugary drinks.<br><br><b>Not effective:</b> binge drinking of beer raises uric acid and dehydrates him, and is a common trigger of attacks. The nurse reinforces limiting alcohol and explores support for cutting down. A new rash while taking allopurinol must not be ignored: as taught, the drug is held and the provider is notified the same day, because a rash can be the first sign of a serious hypersensitivity reaction. His kidney function remains reduced and continues to be monitored."
+          "explanation": "<b>Effective:</b> a uric acid below 360 µmol/L is the usual treatment target, low enough for crystals to dissolve; the shrinking tophus shows this is happening. The client has had no further attacks, is losing weight gradually, takes allopurinol daily, and has replaced sugary drinks.<br><br><b>Not effective:</b> binge drinking of beer raises uric acid and causes dehydration, and is a common trigger of attacks. The nurse reinforces limiting alcohol and explores support for cutting down. A new rash while taking allopurinol must not be ignored: as taught, the drug is held and the provider is notified the same day, because a rash can be the first sign of a serious hypersensitivity reaction. The kidney function remains reduced and continues to be monitored."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">Woke at 0300 with severe pain in his right big toe; says even the bedsheet touching it was unbearable. Pain 9/10. The joint at the base of the right great toe is red, hot, swollen, and shiny; he cannot bear weight on the foot. Attended a wedding yesterday, where he drank 6 beers and ate shrimp and other seafood. Had two similar attacks in the left big toe in the past year that went away on their own in about a week. Firm, chalky, nontender nodule on the rim of the left ear. Medical history: hypertension (hydrochlorothiazide 25 mg daily), obesity (weight 112 kg, BMI 35), chronic kidney disease. Drinks 2 cans of regular cola most days. Hands: no joint swelling; no morning stiffness.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Diagnosis of acute gout discussed with the client. The provider has prescribed an anti-inflammatory medication for the attack. Client asks what he can do at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">Follow-up visit. The attack resolved in 5 days. The provider has started allopurinol 100 mg PO daily, to be increased gradually to lower his uric acid, and has replaced hydrochlorothiazide with another antihypertensive. The nurse begins teaching about preventing future attacks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1000:</span><span class=\"nurse-note-text\">Follow-up visit, 4 months after the first attack. No further attacks. Weight 107 kg (was 112 kg). Drinks about 2.5 L of water a day. Tophus on the left ear slightly smaller. Has had an itchy red rash on both forearms for 2 days and is still taking allopurinol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1015:</span><span class=\"nurse-note-text\">Client states: “I take my allopurinol every morning.” “I still have 6 or 7 beers on Saturday nights with my friends.” “I switched from cola to water and low-fat milk.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0730:</span><span class=\"nurse-note-text\">The client arrived at the urgent care clinic with sudden, severe pain in the right foot. The health history and physical assessment were completed. The provider ordered blood tests and will aspirate fluid from the joint.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The provider discussed the diagnosis of acute gout with the client and prescribed an anti-inflammatory medication for the attack. The client asks what can be done at home to ease the pain.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 28 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The attack resolved in 5 days. The provider started allopurinol 100 mg by mouth daily, to be increased gradually to lower the uric acid level, and replaced hydrochlorothiazide with another antihypertensive. The nurse is beginning to teach the client about preventing future attacks.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit 4 months after the attack and has had no further attacks. The weight is 107 kg (it was 112 kg). The client drinks about 2.5 L of water a day. The nodule (tophus) on the left ear is slightly smaller. The client has had an itchy red rash on both forearms for 2 days and is still taking allopurinol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 120 1015:</span><span class=\"nurse-note-text\">The client states, “I take my allopurinol every morning,” and “I switched from cola to water and low-fat milk.” The client also states, “I still have 6 or 7 beers on Saturday nights with my friends.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who woke at 0300 with severe pain in the right big toe. The pain is rated 9/10, and the client reports that even the touch of the bedsheet was unbearable.</p><p><b>Before the attack:</b> The client attended a wedding yesterday, drank 6 beers, and ate shrimp and other seafood.</p><p><b>Earlier attacks:</b> The client had two similar attacks in the left big toe in the past year. Each went away on its own in about a week.</p><p><b>Medical history:</b> The client has hypertension, obesity, and chronic kidney disease. The client reports no morning stiffness in the hands.</p><p><b>Medications:</b> Hydrochlorothiazide 25 mg daily.</p><p><b>Diet:</b> The client drinks 2 cans of regular cola on most days.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 112 kg (BMI 35).</p><p><b>Right foot:</b> The joint at the base of the great toe is red, hot, swollen, and shiny. The skin is intact. The client cannot bear weight on the foot.</p><p><b>Left ear:</b> There is a firm, chalky, nontender nodule on the rim of the ear.</p><p><b>Hands:</b> The joints are not swollen.</p>"
             },
             {
               "id": "vs",
@@ -30547,17 +31043,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0845:</span><span class=\"nurse-note-text\"><b>Joint fluid, right first metatarsophalangeal joint (aspiration):</b> cloudy, yellow; WBC 24 × 10<sup>9</sup>/L, mostly neutrophils; <b>needle-shaped, negatively birefringent monosodium urate crystals</b> seen under polarized light. Gram stain: no organisms seen. Culture pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\"><b>Joint fluid culture:</b> no growth.</span></p>"
             }
           ],
-          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in his right foot."
+          "intro": "The nurse in an urgent care clinic is caring for a 58-year-old male client with sudden, severe pain in the right foot."
         }
       }
     ],
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "58-year-old male client with hypertension on a thiazide, obesity and chronic kidney disease who has an acute gout attack of the right great toe after beer and seafood; gout vs septic arthritis (joint fluid crystals), purine metabolism and urate crystal formation, nursing care during the attack, prevention teaching for allopurinol and diet, and evaluation at 4 months.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nThe acute-attack medication is left generic (“an anti-inflammatory medication”) so no question depends on the provider's choice.\nScreen 4: fluids of 2 to 3 L/day are qualified by “unless the provider sets a limit” because of his kidney disease.\nScreen 6: the uric acid target (< 360 µmol/L) follows common guidelines.",
-      "flaggedAt": "2026-10-14"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nThe acute-attack medication is left generic (“an anti-inflammatory medication”) so no question depends on the provider's choice.\nScreen 4: fluids of 2 to 3 L/day are qualified by “unless the provider sets a limit” because of his kidney disease.\nScreen 6: the uric acid target (< 360 µmol/L) follows common guidelines.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The Day 120 visit is now “4 months after the attack” (it said “the first attack”, but there were two earlier ones). “The skin is intact” was added to the assessment of the right foot, because the screen 3 rationale relies on it. He/his was removed. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-10-14T22:42:50.340Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782400000009",
@@ -30610,14 +31106,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Inflammatory back pain</b> typically starts before age 40, comes on gradually, lasts more than 3 months, causes morning stiffness of 30 minutes or more, improves with exercise but not with rest, and wakes the person in the second half of the night. Mechanical back pain is the opposite: it worsens with activity and improves with rest.<br><br><b>Alternating buttock pain</b> points to inflammation of the sacroiliac joints (sacroiliitis), the hallmark of ankylosing spondylitis (AS).<br><br><b>Heel pain at the Achilles insertion</b> is enthesitis, inflammation where tendons and ligaments attach to bone, a key feature of the spondyloarthritis family.<br><br><b>Acute anterior uveitis</b> (painful red eye with light sensitivity) is the most common extra-articular feature of AS.<br><br><b>Not consistent:</b> warehouse work could suggest a mechanical cause, and normal leg strength and sensation with normal bladder and bowel function show no nerve compression; neither points to inflammation. His blood pressure is normal."
+          "explanation": "<b>Inflammatory back pain</b> typically starts before age 40, comes on gradually, lasts more than 3 months, causes morning stiffness of 30 minutes or more, improves with exercise but not with rest, and wakes the person in the second half of the night. Mechanical back pain is the opposite: it worsens with activity and improves with rest.<br><br><b>Alternating buttock pain</b> points to inflammation of the sacroiliac joints (sacroiliitis), the hallmark of ankylosing spondylitis (AS).<br><br><b>Heel pain at the Achilles insertion</b> is enthesitis, inflammation where tendons and ligaments attach to bone, a key feature of the spondyloarthritis family.<br><br><b>Acute anterior uveitis</b> (painful red eye with light sensitivity) is the most common extra-articular feature of AS.<br><br><b>Not consistent:</b> warehouse work could suggest a mechanical cause, and normal leg strength and sensation with normal bladder and bowel function show no nerve compression; neither points to inflammation. The blood pressure is normal."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -30707,7 +31213,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Returns for results. The provider diagnoses ankylosing spondylitis. Client says his cousin has lupus and a friend has rheumatoid arthritis, and asks, “Is this the same kind of arthritis?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider made a diagnosis of ankylosing spondylitis. The client reports having a cousin with lupus and a friend with rheumatoid arthritis and asks, “Is this the same kind of arthritis?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -30807,14 +31323,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Enthesitis:</b> AS is driven by inflammation at the entheses of the spine, sacroiliac joints and heels (cytokines such as TNF-α and IL-17 are central). This differs from RA, which begins in the synovium, and from osteoarthritis, which is degenerative.<br><br><b>Ankylosis:</b> after inflammation, the body lays down new bone. Bony bridges (syndesmophytes) gradually join the vertebrae and the sacroiliac joints fuse. The spine loses movement, and if it fuses while the client is stooped, the posture becomes fixed in flexion (kyphosis), which also limits the field of vision.<br><br><b>Chest wall:</b> inflammation and fusion of the costovertebral and costosternal joints reduce chest expansion (his is 4 cm; under about 2.5 cm is clearly reduced), which restricts breathing. Daily deep breathing and not smoking protect lung function.<br><br><b>Also:</b> a fused, osteoporotic spine breaks easily, even after a minor fall, so new neck or back pain after trauma needs urgent assessment."
+          "explanation": "<b>Enthesitis:</b> AS is driven by inflammation at the entheses of the spine, sacroiliac joints and heels (cytokines such as TNF-α and IL-17 are central). This differs from RA, which begins in the synovium, and from osteoarthritis, which is degenerative.<br><br><b>Ankylosis:</b> after inflammation, the body lays down new bone. Bony bridges (syndesmophytes) gradually join the vertebrae and the sacroiliac joints fuse. The spine loses movement, and if it fuses while the client is stooped, the posture becomes fixed in flexion (kyphosis), which also limits the field of vision.<br><br><b>Chest wall:</b> inflammation and fusion of the costovertebral and costosternal joints reduce chest expansion (this client's is 4 cm; under about 2.5 cm is clearly reduced), which restricts breathing. Daily deep breathing and not smoking protect lung function.<br><br><b>Also:</b> a fused, osteoporotic spine breaks easily, even after a minor fall, so new neck or back pain after trauma needs urgent assessment."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Returns for results. The provider diagnoses ankylosing spondylitis. Client says his cousin has lupus and a friend has rheumatoid arthritis, and asks, “Is this the same kind of arthritis?”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider made a diagnosis of ankylosing spondylitis. The client reports having a cousin with lupus and a friend with rheumatoid arthritis and asks, “Is this the same kind of arthritis?”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -30886,7 +31412,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Returns for results. The provider diagnoses ankylosing spondylitis. Client says his cousin has lupus and a friend has rheumatoid arthritis, and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider has prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse plans teaching for self-management. Client says, “When my back hurts I just want to curl up in bed.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider made a diagnosis of ankylosing spondylitis. The client reports having a cousin with lupus and a friend with rheumatoid arthritis and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse is planning teaching about self-management. The client states, “When my back hurts I just want to curl up in bed.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -30922,7 +31458,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Advise him to wait a week to see whether the redness clears",
+                "text": "Advise the client to wait a week to see whether the redness clears",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -30936,28 +31472,28 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Suggest wearing sunglasses for comfort until he is seen",
+                "text": "Suggest wearing sunglasses for comfort until the eye assessment",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Measure his chest expansion today",
+                "text": "Measure the chest expansion today",
                 "correctIndex": 2,
                 "correctIndices": [
                   2
                 ]
               },
               {
-                "text": "Tell him that the eye problem is unrelated to his back condition",
+                "text": "Tell the client that the eye problem is unrelated to the back condition",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Teach him that this eye problem can recur and to seek care promptly each time",
+                "text": "Teach the client that this eye problem can recur and to seek care promptly each time",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -30972,14 +31508,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Nursing Action"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 220 1100 and the Vital Signs from Day 220.",
-          "explanation": "These are signs of <b>acute anterior uveitis</b> (iritis): a painful red eye, light sensitivity, blurred vision and a small pupil. It affects up to about a third of people with AS and is often recurrent and on one side.<br><br><b>Indicated:</b> uveitis needs urgent assessment and treatment by an eye specialist to prevent complications such as adhesions of the iris, glaucoma and vision loss; the drop in visual acuity is reported. Sunglasses ease light sensitivity while he waits. Because attacks recur, he is taught to seek care promptly each time.<br><br><b>Contraindicated:</b> waiting risks permanent damage to the eye. Saying the eye problem is unrelated is incorrect: uveitis is a recognized extra-articular feature of AS and shares the HLA-B27 link.<br><br><b>Nonessential:</b> chest expansion is part of routine follow-up, not of this urgent visit."
+          "explanation": "These are signs of <b>acute anterior uveitis</b> (iritis): a painful red eye, light sensitivity, blurred vision and a small pupil. It affects up to about a third of people with AS and is often recurrent and on one side.<br><br><b>Indicated:</b> uveitis needs urgent assessment and treatment by an eye specialist to prevent complications such as adhesions of the iris, glaucoma and vision loss; the drop in visual acuity is reported. Sunglasses ease light sensitivity while the client waits. Because attacks recur, the client is taught to seek care promptly each time.<br><br><b>Contraindicated:</b> waiting risks permanent damage to the eye. Saying the eye problem is unrelated is incorrect: uveitis is a recognized extra-articular feature of AS and shares the HLA-B27 link.<br><br><b>Nonessential:</b> chest expansion is part of routine follow-up, not of this urgent visit."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Returns for results. The provider diagnoses ankylosing spondylitis. Client says his cousin has lupus and a friend has rheumatoid arthritis, and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider has prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse plans teaching for self-management. Client says, “When my back hurts I just want to curl up in bed.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 220 1100:</span><span class=\"nurse-note-text\">Client calls the clinic and then comes in. Since this morning his left eye has been red and painful, with blurred vision and pain in bright light. Visual acuity: right eye 20/20, left eye 20/50. Left pupil smaller than the right. No discharge. Says, “It's just like last year. I thought I'd wait and see if it clears up.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider made a diagnosis of ankylosing spondylitis. The client reports having a cousin with lupus and a friend with rheumatoid arthritis and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse is planning teaching about self-management. The client states, “When my back hurts I just want to curl up in bed.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 220 1100:</span><span class=\"nurse-note-text\">The client called the clinic and then came in. The left eye has been red and painful since this morning, with blurred vision and pain in bright light. Visual acuity is 20/20 in the right eye and 20/50 in the left eye. The left pupil is smaller than the right. There is no discharge. The client states, “It's just like last year. I thought I'd wait and see if it clears up.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -31071,14 +31617,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 365 1000 and 1015, the Vital Signs from Day 365, and the Laboratory Results from Day 365.",
-          "explanation": "<b>Effective:</b> shorter morning stiffness and normal inflammatory markers show that inflammation is controlled; spinal mobility has improved slightly and chest expansion has not declined; he exercises regularly; and he recognized a recurrence of uveitis and sought care the same day, as taught.<br><br><b>Not effective:</b> thick pillows hold the neck in flexion and promote a fixed, stooped posture; the nurse reteaches sleeping flat with a thin pillow. Continued smoking speeds spinal fusion and harms lung function in a client whose chest expansion is already limited; the nurse offers cessation support."
+          "explanation": "<b>Effective:</b> shorter morning stiffness and normal inflammatory markers show that inflammation is controlled; spinal mobility has improved slightly and chest expansion has not declined; the client exercises regularly; and the client recognized a recurrence of uveitis and sought care the same day, as taught.<br><br><b>Not effective:</b> thick pillows hold the neck in flexion and promote a fixed, stooped posture; the nurse reteaches sleeping flat with a thin pillow. Continued smoking speeds spinal fusion and harms lung function in a client whose chest expansion is already limited; the nurse offers cessation support."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">Reports 8 months of low back pain that came on gradually. His back is stiff for about an hour each morning and loosens up after a hot shower and moving around; it is worse after sitting for a long time and better with exercise. Wakes in the early morning hours with back pain and has to get up and walk around. Has aching deep in the buttocks, sometimes on the right and sometimes on the left. Pain and tenderness at the back of both heels where the Achilles tendons attach. Last year had a painful, red right eye with sensitivity to light that an eye doctor treated. Works in a warehouse; denies a back injury. No numbness or weakness in the legs; bladder and bowel function normal. Smokes 10 cigarettes a day. His father has had “a stiff back” for years. Reduced forward bending of the lower back; increase on the Schober test 2.5 cm (expected 5 cm or more). Chest expansion 4 cm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">Returns for results. The provider diagnoses ankylosing spondylitis. Client says his cousin has lupus and a friend has rheumatoid arthritis, and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider has prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse plans teaching for self-management. Client says, “When my back hurts I just want to curl up in bed.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 220 1100:</span><span class=\"nurse-note-text\">Client calls the clinic and then comes in. Since this morning his left eye has been red and painful, with blurred vision and pain in bright light. Visual acuity: right eye 20/20, left eye 20/50. Left pupil smaller than the right. No discharge. Says, “It's just like last year. I thought I'd wait and see if it clears up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 365 1000:</span><span class=\"nurse-note-text\">One-year follow-up. Uveitis resolved; vision 20/20 in both eyes. Morning stiffness about 15 minutes. Increase on the Schober test 3 cm (was 2.5 cm); chest expansion 4 cm (unchanged). Swims twice a week and does his stretching programme most days. Still smokes 10 cigarettes a day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 365 1015:</span><span class=\"nurse-note-text\">Client states: “I sleep with two thick pillows because it's more comfortable.” “When my eye got red again last month, I went to the eye clinic the same day.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0900:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of low back pain. The health history and physical assessment were completed. Blood tests and imaging were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1000:</span><span class=\"nurse-note-text\">The client returned for the test results. The provider made a diagnosis of ankylosing spondylitis. The client reports having a cousin with lupus and a friend with rheumatoid arthritis and asks, “Is this the same kind of arthritis?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 10 1030:</span><span class=\"nurse-note-text\">The provider prescribed an anti-inflammatory medication and referred the client to physiotherapy. The nurse is planning teaching about self-management. The client states, “When my back hurts I just want to curl up in bed.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 220 1100:</span><span class=\"nurse-note-text\">The client called the clinic and then came in. The left eye has been red and painful since this morning, with blurred vision and pain in bright light. Visual acuity is 20/20 in the right eye and 20/50 in the left eye. The left pupil is smaller than the right. There is no discharge. The client states, “It's just like last year. I thought I'd wait and see if it clears up.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 365 1000:</span><span class=\"nurse-note-text\">The client is seen for a 1-year follow-up visit. The uveitis has resolved, and vision is 20/20 in both eyes. Morning stiffness lasts about 15 minutes. The increase on the Schober test is 3 cm (it was 2.5 cm), and chest expansion is 4 cm (unchanged). The client swims twice a week and does the stretching program on most days. The client still smokes 10 cigarettes a day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 365 1015:</span><span class=\"nurse-note-text\">The client states, “I sleep with two thick pillows because it's more comfortable.” The client also states, “When my eye got red again last month, I went to the eye clinic the same day.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 27-year-old male who has had low back pain for 8 months. The pain came on gradually, and there was no back injury.</p><p><b>Back pain:</b> The back is stiff for about an hour each morning and loosens after a hot shower and moving around. The pain is worse after sitting for a long time and better with exercise. The client wakes in the early morning hours with back pain and has to get up and walk around.</p><p><b>Other pain:</b> The client reports aching deep in the buttocks, sometimes on the right and sometimes on the left, and pain at the back of both heels.</p><p><b>Eyes:</b> Last year the client had a painful, red right eye with sensitivity to light, which an eye doctor treated.</p><p><b>Other symptoms:</b> The client reports no numbness or weakness in the legs. Bladder and bowel function are normal.</p><p><b>Family history:</b> The client's father has had “a stiff back” for years.</p><p><b>Social history:</b> The client works in a warehouse and smokes 10 cigarettes a day.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Back:</b> Forward bending of the lower back is reduced. The increase on the Schober test is 2.5 cm (expected 5 cm or more).</p><p><b>Chest:</b> Chest expansion is 4 cm.</p><p><b>Heels:</b> There is tenderness at the back of both heels, where the Achilles tendons attach.</p>"
             },
             {
               "id": "vs",
@@ -31103,10 +31659,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "27-year-old male client with 8 months of inflammatory back pain, alternating buttock pain, Achilles enthesitis and a past episode of uveitis, diagnosed with HLA-B27-positive ankylosing spondylitis; AS vs rheumatoid arthritis vs SLE, enthesitis and spinal fusion, exercise and posture teaching, a recurrence of acute anterior uveitis, and evaluation at 1 year.",
     "authorReview": {
-      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: Schober test normal (increase of 5 cm or more) and chest expansion values are commonly cited; check your textbook.\nScreen 2: HLA-B27 prevalence (about 90% in AS, about 8% in the general population) varies by population.\nScreen 5: the uveitis prevalence (up to about a third of clients with AS) is an approximate figure.",
-      "flaggedAt": "2026-10-14"
+      "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: Schober test normal (increase of 5 cm or more) and chest expansion values are commonly cited; check your textbook.\nScreen 2: HLA-B27 prevalence (about 90% in AS, about 8% in the general population) varies by population.\nScreen 5: the uveitis prevalence (up to about a third of clients with AS) is an approximate figure.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed from the questions, options and rationales. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T16:10:00.000Z"
     },
-    "updatedAt": "2026-10-14T22:42:50.340Z"
+    "updatedAt": "2026-12-26T16:18:22.007Z"
   },
   {
     "id": "case_1782410000001",

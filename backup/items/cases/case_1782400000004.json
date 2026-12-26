@@ -8,7 +8,7 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that are risk factors for osteoporosis.",
+        "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that are risk factors for osteoporosis.",
         "type": "highlight",
         "options": [],
         "preamble": "",
@@ -16,47 +16,52 @@
         "highlightTabs": [
           {
             "id": "ht1",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: {menopause at age 44|correct}; {takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica|correct}; {takes amlodipine for hypertension}. {Weight 48 kg, height 158 cm (BMI 19.2).|correct} {Smokes 10 cigarettes per day.|correct} {Drinks 1 glass of wine on weekends.} {Avoids milk and cheese because “dairy upsets my stomach.”|correct} {Walks her dog for 30 minutes every day.} {Her mother fractured her hip at age 75.|correct} Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> {The client reached menopause at age 44.|correct}</p><p><b>Medications:</b> {The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica.|correct} {The client takes amlodipine for hypertension.}</p><p><b>Diet:</b> {The client avoids milk and cheese because “dairy upsets my stomach.”|correct}</p><p><b>Lifestyle:</b> {The client smokes 10 cigarettes per day.|correct} {The client drinks 1 glass of wine on weekends.} {The client walks a dog for 30 minutes every day.}</p><p><b>Family history:</b> {The client's mother fractured a hip at age 75.|correct}</p>"
+          },
+          {
+            "id": "ht2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> {Weight 48 kg, height 158 cm (BMI 19.2).|correct}</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           }
         ],
         "maxCorrectSelections": null,
         "highlightReasons": [
           {
-            "phrase": "menopause at age 44",
+            "phrase": "The client reached menopause at age 44.",
             "reason": "Early menopause (before 45) means more years of rapid bone loss without estrogen."
           },
           {
-            "phrase": "takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica",
+            "phrase": "The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica.",
             "reason": "Long-term glucocorticoids suppress bone formation and increase resorption."
           },
           {
-            "phrase": "takes amlodipine for hypertension",
+            "phrase": "The client takes amlodipine for hypertension.",
             "reason": "Not a risk factor for osteoporosis."
+          },
+          {
+            "phrase": "The client avoids milk and cheese because “dairy upsets my stomach.”",
+            "reason": "Without other sources of calcium, the body takes calcium from bone."
+          },
+          {
+            "phrase": "The client smokes 10 cigarettes per day.",
+            "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
+          },
+          {
+            "phrase": "The client drinks 1 glass of wine on weekends.",
+            "reason": "Risk rises with 3 or more drinks a day."
+          },
+          {
+            "phrase": "The client walks a dog for 30 minutes every day.",
+            "reason": "Weight-bearing exercise protects bone."
+          },
+          {
+            "phrase": "The client's mother fractured a hip at age 75.",
+            "reason": "A hip fracture in a parent is a strong family risk factor."
           },
           {
             "phrase": "Weight 48 kg, height 158 cm (BMI 19.2).",
             "reason": "Low body weight puts less load on the bones."
-          },
-          {
-            "phrase": "Smokes 10 cigarettes per day.",
-            "reason": "Smoking is toxic to osteoblasts and lowers estrogen."
-          },
-          {
-            "phrase": "Drinks 1 glass of wine on weekends.",
-            "reason": "Risk rises with 3 or more drinks a day."
-          },
-          {
-            "phrase": "Avoids milk and cheese because “dairy upsets my stomach.”",
-            "reason": "Without other sources of calcium, the body takes calcium from bone."
-          },
-          {
-            "phrase": "Walks her dog for 30 minutes every day.",
-            "reason": "Weight-bearing exercise protects bone."
-          },
-          {
-            "phrase": "Her mother fractured her hip at age 75.",
-            "reason": "A hip fracture in a parent is a strong family risk factor."
           }
         ]
       },
@@ -65,7 +70,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -82,7 +97,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "The client's lumbar spine T-score of −3.1 indicates [[drop0]]. Osteoporosis develops when [[drop1]]. Her normal serum calcium [[drop2]]. Her low vitamin D level contributes to bone loss because vitamin D is needed to [[drop3]].",
+          "text": "The client's lumbar spine T-score of −3.1 indicates [[drop0]]. Osteoporosis develops when [[drop1]]. The client's normal serum calcium [[drop2]]. The low vitamin D level contributes to bone loss because vitamin D is needed to [[drop3]].",
           "dropdowns": [
             {
               "options": [
@@ -95,7 +110,7 @@
                   "correct": true
                 },
                 {
-                  "text": "normal bone density for her age",
+                  "text": "normal bone density for the client's age",
                   "correct": false
                 }
               ],
@@ -121,11 +136,11 @@
             {
               "options": [
                 {
-                  "text": "means she does not need calcium in her diet",
+                  "text": "means that dietary calcium is not needed",
                   "correct": false
                 },
                 {
-                  "text": "shows that her bones are healthy",
+                  "text": "shows that the bones are healthy",
                   "correct": false
                 },
                 {
@@ -162,7 +177,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -254,7 +279,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -282,11 +317,11 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Use a soft, deep chair that she sinks into for comfort",
+            "text": "Have the client sit in a soft, deep chair for comfort",
             "correct": false
           },
           {
-            "text": "Encourage calcium-rich foods she tolerates, such as fortified soy beverage, canned salmon with bones, and almonds",
+            "text": "Encourage calcium-rich foods that the client tolerates, such as fortified soy beverage, canned salmon with bones, and almonds",
             "correct": true
           },
           {
@@ -294,11 +329,11 @@
             "correct": true
           },
           {
-            "text": "Teach the client to get out of bed by rolling onto her side and pushing up with her arms",
+            "text": "Teach the client to get out of bed by rolling onto the side and pushing up with the arms",
             "correct": true
           },
           {
-            "text": "Teach sit-ups and toe-touching exercises to strengthen her back",
+            "text": "Teach sit-ups and toe-touching exercises to strengthen the back",
             "correct": false
           },
           {
@@ -314,7 +349,7 @@
             "correct": false
           },
           {
-            "text": "Teach her to bend at the waist with straight knees when picking up objects",
+            "text": "Teach the client to bend at the waist with straight knees when picking up objects",
             "correct": false
           }
         ],
@@ -326,7 +361,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -425,7 +470,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Walking in the hallway with a walker; pain 3/10. Discharge planned for tomorrow. Alendronate 70 mg PO once weekly, calcium carbonate 500 mg PO twice daily, and vitamin D₃ 2,000 IU PO daily have been prescribed. The nurse begins discharge teaching.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client is walking in the hallway with a walker and rates the pain 3/10. Discharge is planned for tomorrow. Alendronate 70 mg by mouth once weekly, calcium carbonate 500 mg by mouth twice daily, and vitamin D₃ 2,000 IU by mouth daily have been prescribed. The nurse is beginning discharge teaching.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -517,14 +572,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 90 1000 and 1015 and the Laboratory Results from Day 90.",
-        "explanation": "<b>Effective:</b> pain is controlled and she is walking regularly (weight-bearing exercise helps maintain bone). Her vitamin D is now in the normal range. She has made her home safer and includes calcium-rich foods she tolerates. No neurologic signs of cord compression.<br><br><b>Not effective:</b> taking alendronate with coffee blocks its absorption and suggests she may not stay upright or wait before eating; together with her new heartburn and painful swallowing this points to esophageal irritation, which the nurse reports to the provider. Bending from the waist loads the front of the vertebrae and risks another compression fracture; the nurse reteaches bending at the knees with a straight back. Her reduced smoking is progress, and continued cessation support is offered."
+        "explanation": "<b>Effective:</b> pain is controlled and the client is walking regularly (weight-bearing exercise helps maintain bone). The vitamin D level is now in the normal range. The client has made the home safer and includes calcium-rich foods that are tolerated. No neurologic signs of cord compression.<br><br><b>Not effective:</b> taking alendronate with coffee blocks its absorption and suggests that the client may not stay upright or wait before eating; together with the new heartburn and painful swallowing this points to esophageal irritation, which the nurse reports to the provider. Bending from the waist loads the front of the vertebrae and risks another compression fracture; the nurse reteaches bending at the knees with a straight back. The reduced smoking is progress, and continued cessation support is offered."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">Reports sudden, severe mid-back pain that began 2 days ago when she lifted a bag of potting soil. Pain 8/10, worse when sitting or standing and eased by lying down. History: menopause at age 44; takes prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica; takes amlodipine for hypertension. Weight 48 kg, height 158 cm (BMI 19.2). Smokes 10 cigarettes per day. Drinks 1 glass of wine on weekends. Avoids milk and cheese because “dairy upsets my stomach.” Walks her dog for 30 minutes every day. Her mother fractured her hip at age 75. Tender over the lower thoracic spine; increased thoracic curvature. Strength 5/5 in both legs; sensation intact; voided without difficulty.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Admitted to the medical unit for pain control and mobilization. Pain 5/10 with movement after analgesia. Strength 5/5 and sensation intact in both legs; voiding without difficulty. Physiotherapy to begin today. Client says, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Walking in the hallway with a walker; pain 3/10. Discharge planned for tomorrow. Alendronate 70 mg PO once weekly, calcium carbonate 500 mg PO twice daily, and vitamin D₃ 2,000 IU PO daily have been prescribed. The nurse begins discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1000:</span><span class=\"nurse-note-text\">Clinic follow-up, 3 months after discharge. Pain 2/10; walks 20 minutes most days. Strength and sensation normal in both legs; voiding without difficulty. Reports heartburn and pain when swallowing for the past week. Has cut down to 5 cigarettes per day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1015:</span><span class=\"nurse-note-text\">Client states: “I take my alendronate with my morning coffee to save time.” “I took out the hallway rugs and put in night lights.” “I have a fortified soy drink or canned salmon most days.” “I bend over from the waist to fill my dog's dish; it's quicker.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1030:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with sudden mid-back pain. The health history and physical assessment were completed. An X-ray was ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit for pain control and mobilization. The client rates the pain 5/10 with movement after analgesia. Strength is 5/5 and sensation is intact in both legs, and the client is voiding without difficulty. Physiotherapy begins today. The client states, “I'm afraid to move. What if I break something else?”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client is walking in the hallway with a walker and rates the pain 3/10. Discharge is planned for tomorrow. Alendronate 70 mg by mouth once weekly, calcium carbonate 500 mg by mouth twice daily, and vitamin D₃ 2,000 IU by mouth daily have been prescribed. The nurse is beginning discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 3 months after discharge. The client rates the pain 2/10 and walks for 20 minutes on most days. Strength and sensation are normal in both legs, and the client is voiding without difficulty. The client reports heartburn and pain when swallowing for the past week. The client now smokes 5 cigarettes per day.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 90 1015:</span><span class=\"nurse-note-text\">The client states, “I take my alendronate with my morning coffee to save time.” The client also states, “I took out the hallway rugs and put in night lights,” “I have a fortified soy drink or canned salmon most days,” and “I bend over from the waist to fill my dog's dish; it's quicker.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 72-year-old female who has had sudden, severe mid-back pain since lifting a bag of potting soil 2 days ago. The pain is rated 8/10. It is worse when sitting or standing and is eased by lying down.</p><p><b>Medical history:</b> The client reached menopause at age 44.</p><p><b>Medications:</b> The client has taken prednisone 10 mg daily for the past 2 years for polymyalgia rheumatica. The client takes amlodipine for hypertension.</p><p><b>Diet:</b> The client avoids milk and cheese because “dairy upsets my stomach.”</p><p><b>Lifestyle:</b> The client smokes 10 cigarettes per day. The client drinks 1 glass of wine on weekends. The client walks a dog for 30 minutes every day.</p><p><b>Family history:</b> The client's mother fractured a hip at age 75.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Body measurements:</b> Weight 48 kg, height 158 cm (BMI 19.2).</p><p><b>Back:</b> There is tenderness over the lower thoracic spine, and the thoracic curvature is increased.</p><p><b>Neurological:</b> Strength is 5/5 in both legs, and sensation is intact.</p><p><b>Urinary:</b> The client voided without difficulty.</p>"
           },
           {
             "id": "vs",
@@ -549,8 +614,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "72-year-old female client with a T12 vertebral compression fracture after lifting a bag of soil; osteoporosis risk factors (early menopause, long-term prednisone, low weight, smoking, low calcium intake, parental hip fracture), T-scores and pathophysiology, red flags for cord compression, safe mobilization and fall prevention, alendronate and calcium teaching, and evaluation at 3 months.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 1: the risk factors follow Osteoporosis Canada / FRAX-style criteria (glucocorticoids ≥ 7.5 mg/day for ≥ 3 months, BMI under about 20, current smoking, parental hip fracture); check that they match your textbook.\nScreen 5: alendronate instructions follow the Canadian product monograph (upright at least 30 minutes).\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. She/her was removed from the questions, options and rationales. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T16:10:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T16:18:22.007Z"
 }
