@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
         "explanation": "The signs of GERD are epigastric pain and nausea and vomiting after eating, along with a history of intermittent chest pain and chronic cough. The nurse administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic to treat the nausea and vomiting, monitors the nausea and vomiting to evaluate the medications, and monitors the electrolytes to find out whether the vomiting has caused an imbalance.",
         "bowtieParams": [
@@ -88,7 +88,7 @@
           {
             "id": "nn_umd12b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
           }
         ],
         "intro": "The nurse cares for a 47-year-old client with epigastric pain and vomiting in the emergency department."
@@ -99,9 +99,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS12 (GERD).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe note is in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "The nurse assesses the client 30 minutes after admission.",
         "explanation": "The vital signs, absent breath sounds, and tracheal deviation indicate the client is developing a tension pneumothorax. The nurse calls the rapid response team so emergency treatment (needle decompression and a chest tube) can be given. A STAT chest X-ray can help confirm the diagnosis, but it must not delay decompression.<br>Improved respiratory status (breath sounds) and hemodynamic status (blood pressure and pulse) are the best indicators that the tension pneumothorax has resolved. Pain may stay elevated because of the rib fractures. Blood gases are obtained as needed; if the respiratory status improves, another blood gas may not be needed.",
         "bowtieParams": [
@@ -88,7 +88,12 @@
           {
             "id": "nn_umd20",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Muffled heart sounds. Client stuporous. Tracheal deviation noted.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
           },
           {
             "id": "vs_umd20",
@@ -101,7 +106,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
           }
         ],
-        "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+        "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
       }
     }
   ],
@@ -109,9 +114,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS20 (tension pneumothorax).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Care of Client Post-Op Spine Surgery (Laminectomy)&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FAAN, and Allison Hynson, MSN, RN, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Care of Client Post-Op Spine Surgery (Laminectomy)&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FAAN, and Allison Hynson, MSN, RN, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client has a surgical site infection, shown by the yellow drainage on the dressing, the fever, the increased pain, and the elevated WBC count. The nurse gives acetaminophen to reduce the fever and removes the dressing to assess the surgical site for other signs of infection, then monitors the temperature (response to acetaminophen) and the WBC count (improvement or worsening of the infection).<br>Reinforcing the dressing is not appropriate, because the incision needs to be assessed. Ibuprofen is avoided after spine surgery because of the bleeding risk. The JP drain has only 10 mL and does not need to be emptied. The neurologic status, respiratory rate, and blood pressure are stable.",
         "bowtieParams": [
@@ -88,7 +88,17 @@
           {
             "id": "nn_umd18b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1200:</span><span class=\"nurse-note-text\">Admitted to the surgical unit after an L2&ndash;L4 laminectomy with Jackson-Pratt (JP) drain placement. History of type 2 diabetes and back pain for 10 years that was unrelieved with pharmacologic pain management. JP drain had 30 mL of output on arrival to the floor and was emptied. Bloodwork sent to the lab after surgery. Alert and oriented &times; 4; pupils 3 mm bilaterally; denies numbness or tingling in the extremities; 5/5 strength in all extremities. Urinary catheter removed before arrival to the floor, around 1100; she is due to void. Surgical dressing clean, dry, and intact.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Vital signs taken; client reports feeling &ldquo;lousy.&rdquo; Alert and oriented &times; 4 with full sensation in all extremities. JP drain has 10 mL of serosanguineous drainage. Surgical dressing intact with an area of yellow drainage the size of a quarter. Client reports 9/10 back pain unrelieved by oxycodone given at 0700.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1200:</span><span class=\"nurse-note-text\">The client was admitted to the surgical unit after surgery. The health history and physical assessment were completed, and vital signs were taken. Blood was sent to the laboratory after surgery.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Vital signs were taken. The client reports feeling “lousy.” The client is alert and oriented to person, place, time, and situation, with full sensation in all extremities. The Jackson-Pratt (JP) drain has 10 mL of serosanguineous drainage. The surgical dressing is intact, with an area of yellow drainage the size of a quarter. The client rates back pain at 9/10, unrelieved by the oxycodone given at 0700.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Surgery:</b> The client had an L2–L4 laminectomy with placement of a Jackson-Pratt (JP) drain.</p><p><b>Medical history:</b> The client has type 2 diabetes and has had back pain for 10 years that was not relieved by pain medications.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment (Day 1)",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. The pupils are 3 mm bilaterally. The client reports no numbness or tingling in the extremities. Strength is 5/5 in all extremities.</p><p><b>Surgical site:</b> The surgical dressing is clean, dry, and intact on arrival. The JP drain had 30 mL of output on arrival to the unit and was emptied.</p><p><b>Urinary:</b> The urinary catheter was removed at about 1100, before arrival to the unit. The client is due to void.</p>"
           },
           {
             "id": "vs_umd18b",
@@ -114,9 +124,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS18 (spine surgery): surgical site infection.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The Physical Assessment tab is marked “Day 1”, because the findings changed on Day 2. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The laboratory results show diabetic ketoacidosis, an acute complication of diabetes: hyperglycemia, metabolic acidosis, and ketones. Treatment corrects the dehydration (normal saline bolus) and the glucose and acidosis (IV insulin infusion). The nurse closely monitors the capillary glucose to adjust the insulin, and the level of consciousness, which should improve as the cells are rehydrated and glucose moves into them.",
         "bowtieParams": [
@@ -88,7 +88,17 @@
           {
             "id": "nn_umd15b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Oxygen 2 L/min by nasal cannula started. Capillary glucose 24.4 mmol/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. Oxygen was started at 2 L/min by nasal cannula. The capillary glucose is 24.4 mmol/L.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 to complete the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
           },
           {
             "id": "vs_umd15b",
@@ -114,9 +124,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS15 (type 2 diabetes and ketoacidosis).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

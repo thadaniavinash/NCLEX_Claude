@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "Based on the neurologic status (confusion and agitation) and the elevated ammonia level, the client is experiencing hepatic encephalopathy. Interventions include lactulose to lower the ammonia level and safety precautions to prevent injury until the confusion and agitation subside; the neurologic status and serum ammonia show the response.<br>Furosemide may be ordered, but its purpose is to reduce the ascites. Sedatives are contraindicated in liver failure. Education about alcohol cessation waits until the client is more stable and readiness can be assessed.",
         "bowtieParams": [
@@ -88,7 +88,17 @@
           {
             "id": "nn_umd16b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
           },
           {
             "id": "vs_umd16b",
@@ -114,9 +124,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS16 (liver failure).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

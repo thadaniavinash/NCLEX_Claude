@@ -34,7 +34,7 @@
             {
               "options": [
                 {
-                  "text": "notify the physician",
+                  "text": "notify the provider",
                   "correct": true
                 },
                 {
@@ -50,16 +50,16 @@
             }
           ]
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Compartment Syndrome&rdquo; medical-surgical faculty case study, stand-alone trend (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Compartment Syndrome&rdquo; medical-surgical faculty case study, stand-alone trend (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse reassesses the client every 15 minutes for 1 hour after cast removal.",
-        "explanation": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the physician should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity."
+        "explanation": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the provider should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd07t",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Neurovascular assessment completed. VS: BP 82/44 mm Hg, HR 112 beats/min, RR 22 breaths/min, T 37.2° C; pain increased to 10/10 in R lower extremity. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1145:</span><span class=\"nurse-note-text\">Cast removed at bedside; see updated flow sheet.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1245:</span><span class=\"nurse-note-text\">VS: BP 116/70 mm Hg, HR 88 beats/min, RR 16 breaths/min, T 37.1° C, pain 3/10.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The neurovascular assessment was completed. Vital signs: BP 82/44 mm Hg, HR 112 beats/min, RR 22 breaths/min, T 37.2° C. The client's pain in the right lower extremity increased to 10/10. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1145:</span><span class=\"nurse-note-text\">The cast was removed at the bedside. The neurovascular flow sheet was updated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1245:</span><span class=\"nurse-note-text\">Vital signs: BP 116/70 mm Hg, HR 88 beats/min, RR 16 breaths/min, T 37.1° C. The client rates the pain 3/10.</span></p>"
           },
           {
             "id": "nv_umd07t",
@@ -75,9 +75,9 @@
   "description": "Stand-alone trend for University of Maryland - CS7 (compartment syndrome): neurovascular checks every 15 minutes after cast removal.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

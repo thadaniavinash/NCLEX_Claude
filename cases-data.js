@@ -54413,7 +54413,7 @@ window.NCLEX_STANDALONE = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study, stand-alone trend (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study, stand-alone trend (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The elevated blood pressure and the missed doses of medication are cause for further assessment and client education. The new abdominal pain could be a sign of a medication side effect or liver involvement.<br>The temperature is now normal, and the WBC count is within normal limits.<br>The pulse oximetry reading (95% on room air), the productive cough, and the fatigue are unchanged from the initial visit."
         },
@@ -54422,7 +54422,7 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_1790776800001",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">April 25:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results. VS: BP 120/76 mm Hg sitting, 118/72 standing, HR 78 beats per minute and regular, T 37.8° C orally, RR 20 breaths/min, pulse oximetry reading 95% on room air. Lung sounds are diminished bilaterally with mild crackles noted in the bases. Weight 95 kg (210 lb), BMI 30. Labs and chest X-ray obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">May 25:</span><span class=\"nurse-note-text\">Client returns for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. Reports missing several doses of medication. Continues to have a productive cough and is tired most days. Rates pain with the cough at 3/10, but now has new abdominal pain.<br>VS: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. Repeat WBC 9.0 &times; 10<sup>9</sup>/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">April 25:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with mild crackles in the bases. Weight is 95 kg (210 lb), and BMI is 30. Vital signs: BP 120/76 mm Hg sitting and 118/72 mm Hg standing, HR 78 beats/min and regular, T 37.8° C orally, RR 20 breaths/min, pulse oximetry reading 95% on room air. Blood was drawn for laboratory tests, and a chest X-ray was done.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">May 25:</span><span class=\"nurse-note-text\">The client returned for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. The client reports missing several doses of medication. The client continues to have a productive cough and reports being tired most days. The client rates pain with the cough at 3/10 but now has new abdominal pain. Vital signs: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. The repeat WBC count is 9.0 × 10<sup>9</sup>/L.</span></p>"
             },
             {
               "id": "labs_1790776800001",
@@ -54443,10 +54443,10 @@ window.NCLEX_STANDALONE = [
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University. Stand-alone trend for the Tuberculosis case (University of Maryland - CS2): changes between the first visit and the 4-week follow-up.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -54479,21 +54479,21 @@ window.NCLEX_STANDALONE = [
                 ]
               },
               {
-                "text": "HR",
+                "text": "Heart rate",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "RR",
+                "text": "Respiratory rate",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "R upper arm circumference",
+                "text": "Right upper arm circumference",
                 "correctIndex": 2,
                 "correctIndices": [
                   2
@@ -54514,7 +54514,7 @@ window.NCLEX_STANDALONE = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Breast Cancer&rdquo; medical-surgical faculty case study, stand-alone trend (Kimberly Allen, DNP, RN, CNE; Stephanie Howard, MS, CRNP, FNP-C; Lisa Seldomridge, PhD, RN, CNE; Salisbury University, May 14, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Breast Cancer&rdquo; medical-surgical faculty case study, stand-alone trend (Kimberly Allen, DNP, RN, CNE; Stephanie Howard, MS, CRNP, FNP-C; Lisa Seldomridge, PhD, RN, CNE; Salisbury University, May 14, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The vital signs have stabilized since admission (HR 104 to 86 beats/min, RR 22 to 20 breaths/min), and the pain has improved slightly (5/10 to 3/10). The temperature and the swelling of the arm (circumference) have not changed.<br>The client&rsquo;s anxiety has increased: the client is now worried about what caused the arm swelling, numbness, tingling, and pain and is afraid of not being able to manage at home."
         },
@@ -54523,17 +54523,22 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd04t",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Presents with R arm weakness, numbness, tingling, and swelling for the past 48 hours. Significant history includes a right-sided radical mastectomy and removal of multiple axillary lymph nodes 45 days ago for triple-negative breast cancer. Client finished her first of six cycles of chemotherapy 10 days ago. L-side single-lumen implantable port present. Reports, &ldquo;My R arm aches and feels tight. I am really worried about what&rsquo;s wrong.&rdquo; Spouse at bedside. Right upper extremity Doppler ultrasound pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">Doppler ultrasound shows no evidence of clots.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">Client states, &ldquo;I&rsquo;m so glad that I don&rsquo;t have a blood clot, but my arm still hurts a lot and I still don&rsquo;t know what is wrong.&rdquo; Orders received for PO amoxicillin and acetaminophen, sequential pneumatic compression, and physical therapy. PO acetaminophen and amoxicillin given with 240 mL fluids. R arm elevated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1400:</span><span class=\"nurse-note-text\">Orders received for discharge home. Prescriptions reviewed and consult ordered for outpatient physical therapy and home health nursing for sequential pneumatic compression device. Client states, &ldquo;I am very concerned about how my arm got like this. I am afraid I won&rsquo;t be able to manage at home.&rdquo;</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client arrived at the oncology clinic with the client's spouse because of right arm symptoms. The health history and physical assessment were completed, and vital signs were taken. A Doppler ultrasound of the right arm is pending.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The Doppler ultrasound shows no evidence of clots.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">The client states, “I'm so glad that I don't have a blood clot, but my arm still hurts a lot and I still don't know what is wrong.” Orders were received for oral acetaminophen, sequential pneumatic compression, and physical therapy. Acetaminophen was given by mouth with 240 mL of fluids. The right arm was elevated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1400:</span><span class=\"nurse-note-text\">Orders were received for discharge home. The prescriptions were reviewed. Outpatient physical therapy was consulted, and home health nursing was consulted for the sequential pneumatic compression device. The client states, “I am very concerned about how my arm got like this. I am afraid I won't be able to manage at home.”</span></p>"
             },
             {
-              "id": "hp_umd04t",
-              "title": "History and Physical",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>General</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Alert and oriented, anxious; no known sick contacts</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cardiac</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">HR regular; ECG shows sinus tachycardia</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Respiratory</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Breath sounds clear, no cough or dyspnea; chest X-ray clear</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Gastrointestinal</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Poor appetite for 9 days; abdomen soft, nondistended</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Skin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Warm and dry; noticeable swelling of right arm and hand; mastectomy incision healed without drainage</td></tr></tbody></table>"
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client has had weakness, numbness, tingling, and swelling of the right arm for the past 48 hours. The client states, “My right arm aches and feels tight. I am really worried about what's wrong.”</p><p><b>Cancer history:</b> The client had a right-sided radical mastectomy with removal of multiple axillary lymph nodes 45 days ago for triple-negative breast cancer. The client finished the first of six cycles of chemotherapy 10 days ago.</p><p><b>Appetite:</b> The client has had a poor appetite for 9 days.</p><p><b>Exposure to illness:</b> The client has had no known contact with anyone who is sick.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client is alert and oriented and appears anxious.</p><p><b>Cardiovascular:</b> The heart rate is regular. The ECG shows sinus tachycardia.</p><p><b>Respiratory:</b> Breath sounds are clear. The client has no cough or dyspnea. The chest X-ray is clear.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nondistended.</p><p><b>Skin:</b> The skin is warm and dry. There is noticeable swelling of the right arm and hand. The mastectomy incision is healed, without drainage.</p><p><b>Venous access:</b> A single-lumen implantable port is present on the left side.</p>"
             },
             {
               "id": "flow_umd04t",
               "title": "Flow Sheet",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1000</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1200</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1400</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.7° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.7° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">104 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">86 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">22 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">22 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">136/74 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">126/72 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">128/70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse oximetry reading</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">96% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3/10</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>R upper arm circumference</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>L upper arm circumference</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1000</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1200</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1400</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.7° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.7° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">104 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">86 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">22 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">22 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">136/74 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">126/72 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">128/70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse oximetry reading</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">96% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pain</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5/10</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3/10</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Right upper arm circumference</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">39 cm</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Left upper arm circumference</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37 cm</td></tr></tbody></table>"
             }
           ],
           "intro": "The nurse cares for a 48-year-old female client in the oncology clinic who is being evaluated for complications following a mastectomy."
@@ -54544,10 +54549,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone trend for University of Maryland - CS4 (breast cancer, lymphedema): changes over the 4-hour clinic visit.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The History and Physical table is now the Physical Assessment tab. Amoxicillin was removed from the 1130 orders, as in the CS4 case study (there are no signs of infection). “R”, “L”, “HR”, and “RR” are written out in the question and flow sheet. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -54640,7 +54645,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd06b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">60-year-old male client admitted to the emergency department with crushing sternal pain radiating down the left arm that is worse with walking. Pain began 2 hours ago while walking outside. Client also reports shortness of breath with activity. Reports taking a regular aspirin on the way to the hospital. VS: T 37.2° C; HR 110 beats/min; RR 22 breaths/min; BP 160/90 mm Hg; pulse oximetry reading 88% on room air; chest pain 8/10. Weight reported as 127 kg (280 lb), BMI 35.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with chest pain. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports crushing sternal pain that radiates down the left arm and is worse with walking. The pain began 2 hours ago while the client was walking outside. The client also reports shortness of breath with activity.</p><p><b>Medications:</b> The client reports taking a regular aspirin on the way to the hospital.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 37.2° C, HR 110 beats/min, RR 22 breaths/min, BP 160/90 mm Hg, pulse oximetry reading 88% on room air, chest pain 8/10.</p><p><b>Weight:</b> The client reports a weight of 127 kg (280 lb). The body mass index (BMI) is 35.</p>"
             }
           ],
           "intro": "A 60-year-old male client is admitted to the emergency department with chest pain."
@@ -54651,10 +54666,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS6 (chest pain, myocardial infarction).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nSpO₂ changed from 93% to 88% on room air, so that oxygen is indicated.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nSpO₂ changed from 93% to 88% on room air, so that oxygen is indicated.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -54693,7 +54708,7 @@ window.NCLEX_STANDALONE = [
               {
                 "options": [
                   {
-                    "text": "notify the physician",
+                    "text": "notify the provider",
                     "correct": true
                   },
                   {
@@ -54709,16 +54724,16 @@ window.NCLEX_STANDALONE = [
               }
             ]
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Compartment Syndrome&rdquo; medical-surgical faculty case study, stand-alone trend (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Compartment Syndrome&rdquo; medical-surgical faculty case study, stand-alone trend (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse reassesses the client every 15 minutes for 1 hour after cast removal.",
-          "explanation": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the physician should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity."
+          "explanation": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the provider should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd07t",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">Neurovascular assessment completed. VS: BP 82/44 mm Hg, HR 112 beats/min, RR 22 breaths/min, T 37.2° C; pain increased to 10/10 in R lower extremity. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1145:</span><span class=\"nurse-note-text\">Cast removed at bedside; see updated flow sheet.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1245:</span><span class=\"nurse-note-text\">VS: BP 116/70 mm Hg, HR 88 beats/min, RR 16 breaths/min, T 37.1° C, pain 3/10.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1115:</span><span class=\"nurse-note-text\">The neurovascular assessment was completed. Vital signs: BP 82/44 mm Hg, HR 112 beats/min, RR 22 breaths/min, T 37.2° C. The client's pain in the right lower extremity increased to 10/10. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1145:</span><span class=\"nurse-note-text\">The cast was removed at the bedside. The neurovascular flow sheet was updated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1245:</span><span class=\"nurse-note-text\">Vital signs: BP 116/70 mm Hg, HR 88 beats/min, RR 16 breaths/min, T 37.1° C. The client rates the pain 3/10.</span></p>"
             },
             {
               "id": "nv_umd07t",
@@ -54734,10 +54749,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone trend for University of Maryland - CS7 (compartment syndrome): neurovascular checks every 15 minutes after cast removal.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -54753,7 +54768,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client is experiencing a COPD exacerbation caused by pneumonia, as shown by the shortness of breath, productive cough of rust-colored sputum, fever, and elevated WBC count. Treatment includes an IV glucocorticoid to reduce airway inflammation and an IV antibiotic; the arterial blood gases and WBC count show the response.<br>The head of the bed is not lowered for a client who is short of breath, and a cough suppressant is contraindicated because secretions need to be expelled. There is no evidence of pneumothorax, so a chest tube is not indicated.",
           "bowtieParams": [
@@ -54835,7 +54850,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd09b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/50 mcg dry powder inhaler 1 inhalation every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/50 mcg dry powder inhaler 1 inhalation every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
             },
             {
               "id": "labs_umd09b",
@@ -54851,10 +54876,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS9 (COPD II).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “51 mm Hg” → “56 mm Hg”.\nChanged: “72 mm Hg” → “52 mm Hg”.\nChanged: “salmeterol/fluticasone 25/250 dry powder inhaler” → “fluticasone/salmeterol 250/50 mcg dry powder inhaler”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “51 mm Hg” → “56 mm Hg”.\nChanged: “72 mm Hg” → “52 mm Hg”.\nChanged: “salmeterol/fluticasone 25/250 dry powder inhaler” → “fluticasone/salmeterol 250/50 mcg dry powder inhaler”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -54870,9 +54895,9 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Deep Vein Thrombosis II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Dawn Leukhardt, MSN, RN, College of Southern Maryland, La Plata, Maryland, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
-          "explanation": "Pulmonary embolism is the most common serious complication of deep vein thrombosis; it presents with difficulty breathing, inspiratory chest pain, and cough. The nurse elevates the head of the bed (high-Fowler&rsquo;s position) to promote oxygenation and prepares the client for a STAT CT scan of the chest to confirm the diagnosis. Respiratory status and continuous cardiac monitoring are monitored closely.<br>Oxygen is needed, but a target saturation of 99&ndash;100% is not realistic. Antibiotics and blood cultures are not indicated. Arterial blood gases are indicated but not hourly. BP is checked frequently but not continuously, and renal function is checked before a contrast CT but is not the priority for ongoing monitoring.",
+          "explanation": "Pulmonary embolism is the most common serious complication of deep vein thrombosis; it presents with difficulty breathing, inspiratory chest pain, and cough. The nurse elevates the head of the bed (high-Fowler&rsquo;s position) to promote oxygenation and prepares the client for a STAT CT scan of the chest to confirm the diagnosis. The nurse closely monitors the respiratory status and, with continuous cardiac monitoring, the heart rate and rhythm.<br>Oxygen is needed, but a target saturation of 99&ndash;100% is not realistic. Antibiotics and blood cultures are not indicated. Arterial blood gases are indicated but not hourly. BP is checked frequently but not continuously, and renal function is checked before a contrast CT but is not the priority for ongoing monitoring.",
           "bowtieParams": [
             {
               "text": "Hourly arterial blood gases",
@@ -54947,7 +54972,7 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd10b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1520:</span><span class=\"nurse-note-text\"><b>Emergency department triage note:</b> The client arrives by ambulance with difficulty breathing, sharp chest pain on inspiration, and cough, with onset 2 hours before arrival. Lung sounds diminished bilaterally. Client diaphoretic, tachypneic, using accessory muscles with inspiration. VS: BP 166/103 mm Hg, HR 122 beats/min, RR 36 breaths/min, T 37.2° C, pulse oximetry reading 88% on room air. Client immediately placed in a room. Provider called to bedside for rapid assessment.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1520:</span><span class=\"nurse-note-text\"><b>Emergency department triage note:</b> The client arrived by ambulance with difficulty breathing, sharp chest pain on inspiration, and a cough that started 2 hours before arrival. Lung sounds are diminished bilaterally. The client is diaphoretic and tachypneic and is using accessory muscles with inspiration. Vital signs: BP 166/103 mm Hg, HR 122 beats/min, RR 36 breaths/min, T 37.2° C, pulse oximetry reading 88% on room air. The client was placed in a room immediately. The provider was called to the bedside for a rapid assessment.</span></p>"
             }
           ],
           "intro": "A 69-year-old male client with a recent diagnosis of deep vein thrombosis is seen in the emergency department."
@@ -54958,7 +54983,11 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS10 (DVT II): pulmonary embolism.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-10-01T23:05:05.131Z"
+    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "authorReview": {
+      "note": "Charting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. One sentence of the rationale was reworded (“the cardiac rhythm”). The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
+    }
   },
   {
     "id": "standalone_1790776801111",
@@ -54973,7 +55002,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Based on the client information, complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, <b>2</b> actions the nurse should take to address that condition, and <b>2</b> parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The client has evidence of an infection at the AV fistula site. The falling blood pressure and pulse oximetry reading suggest septicemia progressing to septic shock. Broad-spectrum IV antibiotics and oxygen are most needed, and the nurse monitors perfusion through the pulse oximetry reading and blood pressure.<br>Urine output is not a good measure of perfusion in a client on dialysis.",
           "bowtieParams": [
@@ -55048,9 +55077,14 @@ window.NCLEX_STANDALONE = [
         "leftContent": {
           "tabs": [
             {
-              "id": "adm_umd11b",
-              "title": "Admission Note",
-              "content": "<p>A 39-year-old male client came to the emergency department with shaking chills; maximum temperature reported as 38.4° C. Weight 109.1 kg (240 lb). No known drug allergies. History of end-stage renal disease secondary to heroin nephrotoxicity; on hemodialysis for approximately 7 months.</p><p><b>Current assessment:</b> left upper arm arteriovenous (AV) fistula with a positive thrill and bruit. The AV fistula is red and inflamed. Labs sent.</p>"
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client came to the emergency department with shaking chills and reports a maximum temperature of 38.4° C.</p><p><b>Medical history:</b> The client has end-stage renal disease secondary to heroin nephrotoxicity and has been on hemodialysis for approximately 7 months.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 109.1 kg (240 lb).</p><p><b>Vascular access:</b> There is an arteriovenous (AV) fistula in the left upper arm with a positive thrill and bruit. The AV fistula is red and inflamed.</p><p><b>Specimens:</b> Blood was sent to the laboratory.</p>"
             },
             {
               "id": "vs_umd11b",
@@ -55066,10 +55100,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS11 (ESRD and dialysis): septicemia in a client on hemodialysis.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now a Health History tab and a Physical Assessment tab, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55085,7 +55119,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Gastroesophageal Reflux Disease&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
           "explanation": "The signs of GERD are epigastric pain and nausea and vomiting after eating, along with a history of intermittent chest pain and chronic cough. The nurse administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic to treat the nausea and vomiting, monitors the nausea and vomiting to evaluate the medications, and monitors the electrolytes to find out whether the vomiting has caused an imbalance.",
           "bowtieParams": [
@@ -55162,7 +55196,7 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd12b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client is admitted to the emergency department with epigastric pain, nausea and vomiting. Client reports pain 6/10 that started 2 hours after eating last night and has vomited 3 times before coming to the emergency department. Reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months. The pain is keeping him awake at night. Client denies diarrhea, current chest pain, or shortness of breath. VS: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0345:</span><span class=\"nurse-note-text\">The client was admitted to the emergency department with epigastric pain and nausea and vomiting. The client rates the pain at 6/10 and reports that it started 2 hours after eating last night. The client vomited 3 times before coming to the emergency department. The client reports increased episodes of epigastric pain, intermittent chest pain, and chronic cough over the last several months and states that the pain interferes with sleep at night. The client reports no diarrhea, current chest pain, or shortness of breath. Vital signs: T 37.1° C, P 90 beats/min, RR 18 breaths/min, BP 130/86 mm Hg, pulse oximetry reading 97% on room air.</span></p>"
             }
           ],
           "intro": "The nurse cares for a 47-year-old client with epigastric pain and vomiting in the emergency department."
@@ -55173,10 +55207,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS12 (GERD).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe note is in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55192,9 +55226,9 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Heart Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Lisa Seldomridge, PhD, RN, CNE; Jennifer Hart, DNP, FNP-BC; Molly Dale, DNP, FNP-BC; Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "",
-          "explanation": "A nagging cough, pink-tinged sputum, and orthopnea are symptoms of worsening heart failure. Appropriate actions are an IV diuretic and a fluid restriction, and weight and lung sounds show whether the interventions are effective.<br>There is no indication of infection, so IV antibiotics and WBC monitoring are not appropriate. Normal saline is contraindicated because of the fluid overload. A indwelling urinary catheter is not indicated because the client is voiding. The pulse oximetry reading and heart sounds are stable.",
+          "explanation": "A nagging cough, pink-tinged sputum, and orthopnea are symptoms of worsening heart failure. Appropriate actions are an IV diuretic and a fluid restriction, and weight and lung sounds show whether the interventions are effective.<br>There is no indication of infection, so IV antibiotics and WBC monitoring are not appropriate. Normal saline is contraindicated because of the fluid overload. An indwelling urinary catheter is not indicated because the client is voiding. The pulse oximetry reading (93% on room air) is only slightly low, and no abnormal heart sounds are charted, so they show the response to these actions less directly than weight and lung sounds.",
           "bowtieParams": [
             {
               "text": "WBC count",
@@ -55269,12 +55303,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "cn_umd13b",
               "title": "Admission Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">Client reports that his primary care provider sent him to the hospital after his follow-up appointment today because of a nagging cough, pink-tinged sputum, and difficulty &ldquo;catching&rdquo; his breath. States he is sleeping in a recliner because of difficulty breathing when lying down in bed. Reports lack of appetite, thirst, and getting up twice a night to urinate. States feeling &ldquo;worried&rdquo; about his health. No known drug allergies.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">The client was admitted from the outpatient clinic. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
             },
             {
-              "id": "hp_umd13b",
-              "title": "History and Physical",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cardiac</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Regular rhythm, tachycardia; 4+ pitting pedal and pretibial edema</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Respiratory</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Unlabored; crackles in bases bilaterally</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Neurologic</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Oriented to time, place, person, and situation; anxious</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Gastrointestinal</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Abdomen soft, nontender; bowel sounds active</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Skin</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Warm, dry, intact</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Genitourinary</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Frequent urination, small amounts, clear yellow, no foul odor</td></tr></tbody></table>"
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports being sent to the hospital by the primary care provider after today's follow-up appointment because of a nagging cough, pink-tinged sputum, and difficulty “catching” a breath. The client reports sleeping in a recliner because of difficulty breathing when lying down in bed.</p><p><b>Other symptoms:</b> The client reports lack of appetite, thirst, and getting up twice a night to urinate. The client states being “worried” about health.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is oriented to person, place, time, and situation and appears anxious.</p><p><b>Cardiovascular:</b> The heart rhythm is regular, with tachycardia. There is 4+ pitting pedal and pretibial edema.</p><p><b>Respiratory:</b> Respirations are unlabored. Crackles are heard in the bases bilaterally.</p><p><b>Gastrointestinal:</b> The abdomen is soft and nontender, with active bowel sounds.</p><p><b>Urinary:</b> The client urinates small amounts of clear yellow urine frequently, with no foul odor.</p><p><b>Skin:</b> The skin is warm, dry, and intact.</p>"
             },
             {
               "id": "vs_umd13b",
@@ -55282,7 +55321,7 @@ window.NCLEX_STANDALONE = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">110 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">22 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">170/110 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse oximetry reading</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">93% on room air</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97.7 kg (215 lb)</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse is caring for a 68-year-old client who is admitted to the medical unit from an outpatient clinic."
+          "intro": "The nurse is caring for a 68-year-old male client who is admitted to the medical unit from an outpatient clinic."
         }
       }
     ],
@@ -55290,10 +55329,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS13 (heart failure).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Foley catheter” → “indwelling urinary catheter”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Foley catheter” → “indwelling urinary catheter”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The History and Physical table is now the Physical Assessment tab. The introduction now says “male client”, and he/his was removed. The rationale said that the pulse oximetry reading and heart sounds are stable, but the chart has only one reading and no heart sounds; that sentence was reworded. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55367,16 +55406,26 @@ window.NCLEX_STANDALONE = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study, stand-alone trend (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study, stand-alone trend (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
           "preamble": "The nurse reassesses the client on day 2.",
-          "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer short of breath, and the pain has resolved.<br>The blood pressure has been consistently within normal limits."
+          "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer short of breath, and the pain has resolved.<br>The blood pressure has changed little (138/86 mm Hg on day 1 and 134/80 mm Hg on day 2)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn_umd14t",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and fever. Client has fatigue, shortness of breath, and tachypnea. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms not improving with over-the-counter medications for 3 days. Oxygen and antibiotics started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Client resting in bed, sleeping at intervals. Frequent dry cough. Skin warm and dry. 0.9% sodium chloride IV infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Client is afebrile. Lungs slightly congested. No shortness of breath. 0.9% sodium chloride infusing in the right arm at 75 mL/hr. Skin warm and dry. Coughing less frequently.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed, and vital signs were taken. Oxygen and antibiotics were started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client is resting in bed and sleeping at intervals. The client has a frequent dry cough. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client is afebrile. The lungs are slightly congested. The client has no shortness of breath and is coughing less frequently. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Respiratory:</b> The client is tachypneic, and breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
             },
             {
               "id": "flow_umd14t",
@@ -55392,10 +55441,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone trend for University of Maryland - CS14 (HIV with Pneumocystis pneumonia): response to treatment by day 2.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The rationale called a blood pressure of 138/86 mm Hg “within normal limits”; it now says that the blood pressure has changed little. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55411,7 +55460,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Type II Diabetes &amp; Ketoacidosis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (DeNiece Bennett, DNP, MSN-Ed, University of Maryland School of Nursing, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The laboratory results show diabetic ketoacidosis, an acute complication of diabetes: hyperglycemia, metabolic acidosis, and ketones. Treatment corrects the dehydration (normal saline bolus) and the glucose and acidosis (IV insulin infusion). The nurse closely monitors the capillary glucose to adjust the insulin, and the level of consciousness, which should improve as the cells are rehydrated and glucose moves into them.",
           "bowtieParams": [
@@ -55488,7 +55537,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd15b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">73-year-old male client with a history of type 2 diabetes brought to the emergency department by his spouse for changes in mental status from his baseline. His wife reports that he woke at 0600 to complete his morning routine. At approximately 1100 he became unaware of his surroundings and began sweating profusely and slurring his words. Breath sounds clear; fruity odor on the breath; deep, rapid respirations. Sinus tachycardia on the cardiac monitor. Awake and alert; pupils equal and reactive to light. Weight 93 kg (205 lb).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">Voided 30 mL of dark amber urine, sent for urinalysis. Comprehensive metabolic panel, CBC, and ABG drawn. IV of normal saline started. Oxygen 2 L/min by nasal cannula started. Capillary glucose 24.4 mmol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. Oxygen was started at 2 L/min by nasal cannula. The capillary glucose is 24.4 mmol/L.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 to complete the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
             },
             {
               "id": "vs_umd15b",
@@ -55514,10 +55573,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS15 (type 2 diabetes and ketoacidosis).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55533,7 +55592,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "Based on the neurologic status (confusion and agitation) and the elevated ammonia level, the client is experiencing hepatic encephalopathy. Interventions include lactulose to lower the ammonia level and safety precautions to prevent injury until the confusion and agitation subside; the neurologic status and serum ammonia show the response.<br>Furosemide may be ordered, but its purpose is to reduce the ascites. Sedatives are contraindicated in liver failure. Education about alcohol cessation waits until the client is more stable and readiness can be assessed.",
           "bowtieParams": [
@@ -55610,7 +55669,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd16b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">Admitted with ascites and confusion; oriented to person only. 25-year history of alcohol use disorder, mild hypertension, and gastroesophageal reflux disease. Drowsy and dozing off and on, mildly dyspneic, appears thin and malnourished; somewhat agitated when answering questions. States he has not had a drink in a few weeks; his sister, who accompanied him, reports a recent drinking binge a week ago. Placed on oxygen 2 L/min by nasal cannula. Bulging flanks and peripheral edema noted. Bloodwork sent to the lab. Admission weight 64.5 kg (142 lb).</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client was admitted with ascites and confusion, accompanied by the client's sister. The health history and physical assessment were completed, and vital signs were taken. Oxygen was started at 2 L/min by nasal cannula. Blood was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Medical history:</b> The client has mild hypertension and gastroesophageal reflux disease.</p><p><b>Alcohol use:</b> The client has a 25-year history of alcohol use disorder. The client reports not having had a drink in a few weeks. The client's sister reports a drinking binge a week ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>General:</b> The client appears thin and malnourished. The admission weight is 64.5 kg (142 lb).</p><p><b>Neurological:</b> The client is oriented to person only. The client is drowsy, dozes off and on, and is somewhat agitated when answering questions.</p><p><b>Respiratory:</b> The client is mildly dyspneic.</p><p><b>Abdomen and extremities:</b> Bulging flanks and peripheral edema are present.</p>"
             },
             {
               "id": "vs_umd16b",
@@ -55636,10 +55705,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS16 (liver failure).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55655,7 +55724,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Prostate Cancer with Prostatectomy&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Tara Sohrabi, Nursing Professor, Montgomery College, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The trends in the heart rate, blood pressure, and pulse oximetry reading are consistent with shock, and the confusion may be a symptom of poor cerebral perfusion. The urine was only slightly red but is now bright red again, suggesting the bleeding is getting worse. The client needs oxygen and a fluid bolus to improve perfusion, and the urine and blood pressure are monitored for resolution of the bleeding and hypotension.",
           "bowtieParams": [
@@ -55732,7 +55801,7 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd17b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">Client transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. Alert and oriented &times; 4. Vital signs normal. Six small abdominal incisions with 4 &times; 4 dressings covered by clear dressings, dry and intact. Indwelling urinary catheter draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">Dressings dry and intact; urinary catheter draining red urine. Catheter patency checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">Dressings dry and intact. Morphine 2 mg IV push given. Urine slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">Pain decreased, but client is slightly confused. Urine bright red.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1315:</span><span class=\"nurse-note-text\">The client was transferred from the postanesthesia care unit to the surgical unit after a robotic-assisted laparoscopic prostatectomy for early-stage prostate cancer. The client is alert and oriented to person, place, time, and situation. Vital signs are normal. There are six small abdominal incisions with 4 × 4 dressings covered by clear dressings, which are dry and intact. The indwelling urinary catheter is draining light red urine.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1330:</span><span class=\"nurse-note-text\">The dressings are dry and intact. The urinary catheter is draining red urine. The patency of the catheter was checked.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1345:</span><span class=\"nurse-note-text\">The dressings are dry and intact. Morphine 2 mg IV push was given. The urine is slightly red.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1415:</span><span class=\"nurse-note-text\">The client's pain has decreased, but the client is slightly confused. The urine is bright red.</span></p>"
             },
             {
               "id": "vs_umd17b",
@@ -55753,10 +55822,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS17 (prostatectomy).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.” → “Indwelling urinary catheter draining light red urine.”.\nChanged: “Irrigation rate increased.” → “Catheter patency checked.”.\nChanged: “Ketorolac 30 mg IV push given.” → “Morphine 2 mg IV push given.”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.” → “Indwelling urinary catheter draining light red urine.”.\nChanged: “Irrigation rate increased.” → “Catheter patency checked.”.\nChanged: “Ketorolac 30 mg IV push given.” → “Morphine 2 mg IV push given.”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55772,7 +55841,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Care of Client Post-Op Spine Surgery (Laminectomy)&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FAAN, and Allison Hynson, MSN, RN, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Care of Client Post-Op Spine Surgery (Laminectomy)&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FAAN, and Allison Hynson, MSN, RN, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "",
           "explanation": "The client has a surgical site infection, shown by the yellow drainage on the dressing, the fever, the increased pain, and the elevated WBC count. The nurse gives acetaminophen to reduce the fever and removes the dressing to assess the surgical site for other signs of infection, then monitors the temperature (response to acetaminophen) and the WBC count (improvement or worsening of the infection).<br>Reinforcing the dressing is not appropriate, because the incision needs to be assessed. Ibuprofen is avoided after spine surgery because of the bleeding risk. The JP drain has only 10 mL and does not need to be emptied. The neurologic status, respiratory rate, and blood pressure are stable.",
           "bowtieParams": [
@@ -55849,7 +55918,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd18b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1200:</span><span class=\"nurse-note-text\">Admitted to the surgical unit after an L2&ndash;L4 laminectomy with Jackson-Pratt (JP) drain placement. History of type 2 diabetes and back pain for 10 years that was unrelieved with pharmacologic pain management. JP drain had 30 mL of output on arrival to the floor and was emptied. Bloodwork sent to the lab after surgery. Alert and oriented &times; 4; pupils 3 mm bilaterally; denies numbness or tingling in the extremities; 5/5 strength in all extremities. Urinary catheter removed before arrival to the floor, around 1100; she is due to void. Surgical dressing clean, dry, and intact.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Vital signs taken; client reports feeling &ldquo;lousy.&rdquo; Alert and oriented &times; 4 with full sensation in all extremities. JP drain has 10 mL of serosanguineous drainage. Surgical dressing intact with an area of yellow drainage the size of a quarter. Client reports 9/10 back pain unrelieved by oxycodone given at 0700.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1200:</span><span class=\"nurse-note-text\">The client was admitted to the surgical unit after surgery. The health history and physical assessment were completed, and vital signs were taken. Blood was sent to the laboratory after surgery.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0900:</span><span class=\"nurse-note-text\">Vital signs were taken. The client reports feeling “lousy.” The client is alert and oriented to person, place, time, and situation, with full sensation in all extremities. The Jackson-Pratt (JP) drain has 10 mL of serosanguineous drainage. The surgical dressing is intact, with an area of yellow drainage the size of a quarter. The client rates back pain at 9/10, unrelieved by the oxycodone given at 0700.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Surgery:</b> The client had an L2–L4 laminectomy with placement of a Jackson-Pratt (JP) drain.</p><p><b>Medical history:</b> The client has type 2 diabetes and has had back pain for 10 years that was not relieved by pain medications.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment (Day 1)",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. The pupils are 3 mm bilaterally. The client reports no numbness or tingling in the extremities. Strength is 5/5 in all extremities.</p><p><b>Surgical site:</b> The surgical dressing is clean, dry, and intact on arrival. The JP drain had 30 mL of output on arrival to the unit and was emptied.</p><p><b>Urinary:</b> The urinary catheter was removed at about 1100, before arrival to the unit. The client is due to void.</p>"
             },
             {
               "id": "vs_umd18b",
@@ -55875,10 +55954,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS18 (spine surgery): surgical site infection.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The Physical Assessment tab is marked “Day 1”, because the findings changed on Day 2. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -55971,15 +56050,25 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd19b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A 26-year-old female presents to the emergency department with lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. Reports some nausea but no vomiting. Thinking she was dehydrated from her exercise, she drank about a liter of water and self-administered 500 mg of acetaminophen for pain, with no improvement. She reports the symptoms began at approximately 0900. No significant previous medical or surgical history. Takes an oral combined hormonal contraceptive. Occasionally drinks 3&ndash;4 glasses of wine a week, and vapes with e-cigarettes daily.<br>Continuous cardiac monitoring initiated per protocol. Heart rate 99 beats/min, blood pressure 160/100 mm Hg, pulse oximetry reading 91% on room air. Awake and alert and able to make her needs known. Voiding clear yellow urine; abdomen soft with bowel sounds in all quadrants. Reports increasing numbness of the left side and the left upper and lower extremities.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters placed in the right and left antecubital veins per protocol. Blood work drawn; results returned.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">The client arrived in the emergency department. The health history and physical assessment were completed. Continuous cardiac monitoring was started per protocol.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1130:</span><span class=\"nurse-note-text\">20-gauge IV catheters were placed in the right and left antecubital veins per protocol. Blood was drawn, and the results have been returned.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports lightheadedness, generalized weakness of the left lower and upper extremities, and a sudden headache after completing a 4-km sprint. The client reports that the symptoms began at about 0900.</p><p><b>Other symptoms:</b> The client reports some nausea but no vomiting. The client also reports increasing numbness of the left side and of the left upper and lower extremities.</p><p><b>Self-care:</b> The client thought that the cause was dehydration from exercise and drank about 1 L of water. The client took 500 mg of acetaminophen for pain, with no improvement.</p><p><b>Medical and surgical history:</b> The client has no significant medical or surgical history.</p><p><b>Medications:</b> The client takes an oral combined hormonal contraceptive.</p><p><b>Social history:</b> The client occasionally drinks 3–4 glasses of wine a week and vapes with e-cigarettes daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Vital signs:</b> The heart rate is 99 beats/min, the blood pressure is 160/100 mm Hg, and the pulse oximetry reading is 91% on room air.</p><p><b>Neurological:</b> The client is awake and alert and is able to express needs.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with bowel sounds in all quadrants.</p><p><b>Urinary:</b> The client is voiding clear yellow urine.</p>"
             },
             {
               "id": "labs_umd19b",
               "title": "Laboratory Results",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1130</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Glucose, fasting</b><br>4.0–6.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10.3 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.55 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">130 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">500 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Prothrombin time (PT)</b><br>10–14 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">13.5 seconds</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1130</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Glucose, fasting</b><br>4.0–6.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10.3 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.40 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">130 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">250 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Prothrombin time (PT)</b><br>10–14 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">13.5 seconds</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 26-year-old woman presents to the emergency department with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
+          "intro": "The nurse in the emergency department is caring for a 26-year-old female client with a sudden onset of lightheadedness and generalized weakness of the left lower and upper extremities."
         }
       }
     ],
@@ -55987,10 +56076,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS19 (stroke).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “A 26-year-old female of Latin descent presents” → “A 26-year-old female presents”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nA pulse oximetry reading of 91% on room air was added, because oxygen is keyed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “A 26-year-old female of Latin descent presents” → “A 26-year-old female presents”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nA pulse oximetry reading of 91% on room air was added, because oxygen is keyed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. She/her was removed. Hematocrit 0.55 → 0.40 L/L (0.55 did not fit a hemoglobin of 130 g/L) and platelets 500 → 250 × 10⁹/L, as in the CS19 case study. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -56006,7 +56095,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tension Pneumothorax&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse assesses the client 30 minutes after admission.",
           "explanation": "The vital signs, absent breath sounds, and tracheal deviation indicate the client is developing a tension pneumothorax. The nurse calls the rapid response team so emergency treatment (needle decompression and a chest tube) can be given. A STAT chest X-ray can help confirm the diagnosis, but it must not delay decompression.<br>Improved respiratory status (breath sounds) and hemodynamic status (blood pressure and pulse) are the best indicators that the tension pneumothorax has resolved. Pain may stay elevated because of the rib fractures. Blood gases are obtained as needed; if the respiratory status improves, another blood gas may not be needed.",
           "bowtieParams": [
@@ -56083,7 +56172,12 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd20",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Lethargic but easy to arouse. Has chest pain and difficulty breathing; chest pain increases to 5/10 with inspiration. Absent breath sounds on the anterior and posterior left lower chest wall. Asymmetrical chest movement, less on the left side. Cyanosis of the lips and fingertips. Bruising on the anterior chest from the seat belt. IV of 0.9% sodium chloride started at 100 mL/hr in the left arm. Oxygen started at 4 L/min per nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">Increasing shortness of breath and labored breathing; tachycardic, with a dropping blood pressure. Muffled heart sounds. Client stuporous. Tracheal deviation noted.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The physical assessment was completed, and vital signs were taken. An IV of 0.9% sodium chloride was started at 100 mL/hr in the left arm. Oxygen was started at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1530:</span><span class=\"nurse-note-text\">The client has increasing shortness of breath and labored breathing. The client is tachycardic, and the blood pressure is dropping. The jugular veins are distended. The client is stuporous. Tracheal deviation was noted.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is lethargic but easy to arouse.</p><p><b>Respiratory:</b> The client has difficulty breathing. Breath sounds are absent on the anterior and posterior left lower chest wall. Chest movement is asymmetrical, with less movement on the left side.</p><p><b>Pain:</b> The client reports chest pain that increases to 5/10 with inspiration.</p><p><b>Skin:</b> There is cyanosis of the lips and fingertips. There is bruising on the anterior chest from the seat belt.</p>"
             },
             {
               "id": "vs_umd20",
@@ -56096,7 +56190,7 @@ window.NCLEX_STANDALONE = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1530</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.25</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">62 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>SaO<sub>2</sub></b><br>95&ndash;100%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">84%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>HCO<sub>3</sub><sup>&minus;</sup></b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">27 mmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 58-year-old woman in a severe motor vehicle collision was admitted to the ICU with fractured ribs."
+          "intro": "The nurse in the ICU is caring for a 58-year-old female client who was admitted with fractured ribs after a severe motor vehicle collision."
         }
       }
     ],
@@ -56104,10 +56198,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS20 (tension pneumothorax).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {
@@ -56123,7 +56217,7 @@ window.NCLEX_STANDALONE = [
         "question": {
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
           "type": "bowtie",
-          "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+          "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Thyroid Storm&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Suzana Jarquin, MSN, RN, CNEcl, Frederick Community College, September 1, 2022; updated April 23, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
           "preamble": "The nurse reviews the client&rsquo;s laboratory results.",
           "explanation": "The client is experiencing a thyroid storm, which requires an antithyroid medication such as methimazole. To decrease the client&rsquo;s metabolic demands, the nurse promotes a calm, restful environment; cooling measures and IV fluids are also needed. Body temperature and serum thyroid levels are important parameters to monitor.<br>A warming blanket, levothyroxine, and fluid restriction would worsen the client&rsquo;s condition. Daily weights, the amount of sleep, and the WBC count are not effective ways to assess this client&rsquo;s progress.",
           "bowtieParams": [
@@ -56200,7 +56294,17 @@ window.NCLEX_STANDALONE = [
             {
               "id": "nn_umd21b",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">Accompanied by spouse; reports being short of breath and having palpitations. Placed in an ED treatment room directly from triage. Alert and oriented &times; 4; appears restless, anxious, and fatigued. Skin flushed and hot to touch. Bilateral eye protrusion noted; client states this is not their baseline and that their eyes feel &ldquo;very dry.&rdquo; Lung sounds clear to auscultation; no cough, but intermittent and worsening dyspnea. Normal S1 and S2; bilateral pulses 2&ndash;3+. Hyperactive bowel sounds in all 4 quadrants. Reports no pain. Reports excessive hunger and thirst over the past week, unrelieved by oral intake, and an unexpected weight loss of about 4 kg (9 lb) over the past week.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0900:</span><span class=\"nurse-note-text\">The client was placed in a treatment room directly from triage and is accompanied by the client's spouse. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client reports shortness of breath and palpitations. The client reports no pain.</p><p><b>Past week:</b> The client reports excessive hunger and thirst that are not relieved by eating and drinking and an unexpected weight loss of about 4 kg (9 lb).</p><p><b>Medical history:</b> The client has hyperthyroidism.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation and appears restless, anxious, and fatigued.</p><p><b>Skin:</b> The skin is flushed and hot to the touch.</p><p><b>Eyes:</b> Both eyes protrude. The client states that this is a change from the client's baseline and that the eyes feel “very dry.”</p><p><b>Respiratory:</b> Lung sounds are clear. The client has no cough but has intermittent and worsening dyspnea.</p><p><b>Cardiovascular:</b> S1 and S2 are normal. Bilateral pulses are 2–3+.</p><p><b>Gastrointestinal:</b> Bowel sounds are hyperactive in all 4 quadrants.</p>"
             },
             {
               "id": "vs_umd21b",
@@ -56210,10 +56314,10 @@ window.NCLEX_STANDALONE = [
             {
               "id": "labs_umd21b",
               "title": "Laboratory Results",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0910</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cells (WBC)</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">13 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">142 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroid-stimulating hormone (TSH)</b><br>0.45&ndash;4.5 mU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.27 mU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Triiodothyronine (T3), total</b><br>1.2&ndash;3.1 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.1 nmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroxine (T4), total</b><br>57&ndash;148 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">270 nmol/L</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0910</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cells (WBC)</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">13 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.0 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">142 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroid-stimulating hormone (TSH)</b><br>0.45&ndash;4.5 mU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">&lt; 0.01 mU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Triiodothyronine (T3), total</b><br>1.2&ndash;3.1 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.1 nmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Thyroxine (T4), total</b><br>57&ndash;148 nmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">270 nmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "A 32-year-old woman with a history of hyperthyroidism is brought to the emergency department by their spouse."
+          "intro": "The nurse in the emergency department is caring for a 32-year-old female client with a history of hyperthyroidism who was brought in by the client's spouse."
         }
       }
     ],
@@ -56221,10 +56325,10 @@ window.NCLEX_STANDALONE = [
     "description": "Stand-alone bow-tie for University of Maryland - CS21 (thyroid storm).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T20:20:38.767Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. TSH 0.27 → < 0.01 mU/L (suppressed, as expected in thyroid storm), as in the CS21 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T20:30:00.000Z"
     }
   },
   {

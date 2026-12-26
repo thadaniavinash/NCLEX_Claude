@@ -77,7 +77,7 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study, stand-alone trend (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Tuberculosis&rdquo; medical-surgical faculty case study, stand-alone trend (Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The elevated blood pressure and the missed doses of medication are cause for further assessment and client education. The new abdominal pain could be a sign of a medication side effect or liver involvement.<br>The temperature is now normal, and the WBC count is within normal limits.<br>The pulse oximetry reading (95% on room air), the productive cough, and the fatigue are unchanged from the initial visit."
       },
@@ -86,7 +86,7 @@
           {
             "id": "nn_1790776800001",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">April 25:</span><span class=\"nurse-note-text\">Reports recent extended travel to Asia with a tour group. History of coughing, mild fatigue, and loss of appetite since return, 3 weeks ago. Complains of pain in chest of 4/10 on coughing. Reports taking an over-the-counter cough medication with limited results. VS: BP 120/76 mm Hg sitting, 118/72 standing, HR 78 beats per minute and regular, T 37.8° C orally, RR 20 breaths/min, pulse oximetry reading 95% on room air. Lung sounds are diminished bilaterally with mild crackles noted in the bases. Weight 95 kg (210 lb), BMI 30. Labs and chest X-ray obtained.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">May 25:</span><span class=\"nurse-note-text\">Client returns for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. Reports missing several doses of medication. Continues to have a productive cough and is tired most days. Rates pain with the cough at 3/10, but now has new abdominal pain.<br>VS: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. Repeat WBC 9.0 &times; 10<sup>9</sup>/L.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">April 25:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with mild crackles in the bases. Weight is 95 kg (210 lb), and BMI is 30. Vital signs: BP 120/76 mm Hg sitting and 118/72 mm Hg standing, HR 78 beats/min and regular, T 37.8° C orally, RR 20 breaths/min, pulse oximetry reading 95% on room air. Blood was drawn for laboratory tests, and a chest X-ray was done.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">May 25:</span><span class=\"nurse-note-text\">The client returned for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. The client reports missing several doses of medication. The client continues to have a productive cough and reports being tired most days. The client rates pain with the cough at 3/10 but now has new abdominal pain. Vital signs: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. The repeat WBC count is 9.0 × 10<sup>9</sup>/L.</span></p>"
           },
           {
             "id": "labs_1790776800001",
@@ -107,9 +107,9 @@
   "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University. Stand-alone trend for the Tuberculosis case (University of Maryland - CS2): changes between the first visit and the 4-week follow-up.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

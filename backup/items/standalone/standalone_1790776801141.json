@@ -69,16 +69,26 @@
           ],
           "firstColumnHeader": "Finding"
         },
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study, stand-alone trend (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study, stand-alone trend (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse reassesses the client on day 2.",
-        "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer short of breath, and the pain has resolved.<br>The blood pressure has been consistently within normal limits."
+        "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer short of breath, and the pain has resolved.<br>The blood pressure has changed little (138/86 mm Hg on day 1 and 134/80 mm Hg on day 2)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd14t",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">A 25-year-old male client who has been HIV positive for 3 years is admitted with a dry cough and fever. Client has fatigue, shortness of breath, and tachypnea. Breathing is slightly labored, with a tight feeling in the chest on deep inspiration. Has been on antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from his job. Symptoms not improving with over-the-counter medications for 3 days. Oxygen and antibiotics started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">Client resting in bed, sleeping at intervals. Frequent dry cough. Skin warm and dry. 0.9% sodium chloride IV infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Client is afebrile. Lungs slightly congested. No shortness of breath. 0.9% sodium chloride infusing in the right arm at 75 mL/hr. Skin warm and dry. Coughing less frequently.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed, and vital signs were taken. Oxygen and antibiotics were started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client is resting in bed and sleeping at intervals. The client has a frequent dry cough. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client is afebrile. The lungs are slightly congested. The client has no shortness of breath and is coughing less frequently. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Respiratory:</b> The client is tachypneic, and breathing is slightly labored. The client reports a tight feeling in the chest on deep inspiration.</p>"
           },
           {
             "id": "flow_umd14t",
@@ -94,9 +104,9 @@
   "description": "Stand-alone trend for University of Maryland - CS14 (HIV with Pneumocystis pneumonia): response to treatment by day 2.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The rationale called a blood pressure of 138/86 mm Hg “within normal limits”; it now says that the blood pressure has changed little. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

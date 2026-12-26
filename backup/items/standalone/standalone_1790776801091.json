@@ -11,7 +11,7 @@
       "question": {
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;COPD II&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, January 25, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
         "explanation": "The client is experiencing a COPD exacerbation caused by pneumonia, as shown by the shortness of breath, productive cough of rust-colored sputum, fever, and elevated WBC count. Treatment includes an IV glucocorticoid to reduce airway inflammation and an IV antibiotic; the arterial blood gases and WBC count show the response.<br>The head of the bed is not lowered for a client who is short of breath, and a cough suppressant is contraindicated because secretions need to be expelled. There is no evidence of pneumothorax, so a chest tube is not indicated.",
         "bowtieParams": [
@@ -93,7 +93,17 @@
           {
             "id": "nn_umd09b",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">Admitted to the medical-surgical unit from the ED with moderate shortness of breath (SOB) and a productive cough of purulent, rust-colored sputum. History of emphysema and chronic bronchitis since age 42; former 2-pack-per-day smoker for 25 years (50 pack-years) who started smoking again approximately 6 months ago. Takes fluticasone/salmeterol 250/50 mcg dry powder inhaler 1 inhalation every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a &ldquo;pill for my high blood pressure, cholesterol, and reflux.&rdquo; States that until recently he has minimized the effects of his disease with his inhalers and proper rest and exercise. About a week ago he &ldquo;caught a cold,&rdquo; which worsened in the past 3 days; he started coughing up rust-colored sputum and running a low-grade fever. Appears weak and cachectic, with poor appetite, feeling too tired to eat. Mild clubbing noted in fingers. Has been unable to work at his job at a chemical factory for the past few months and is confined to home. Wants to start the pneumococcal vaccine series but has not felt up to leaving the house to get it.<br>VS: T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min oxygen. Labs obtained. Chest X-ray and sputum cultures pending.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\">The client was admitted to the medical-surgical unit from the ED with moderate shortness of breath. The health history and physical assessment were completed, and vital signs were taken. Blood was drawn for laboratory tests. A chest X-ray and sputum cultures are pending.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client reports having “caught a cold” about a week ago, which worsened in the past 3 days with a cough producing rust-colored sputum and a low-grade fever. The client reports a poor appetite and feeling too tired to eat.</p><p><b>Medical history:</b> The client has had emphysema and chronic bronchitis since age 42. The client states that, until recently, inhalers and proper rest and exercise have minimized the effects of the disease.</p><p><b>Medications:</b> The client takes fluticasone/salmeterol 250/50 mcg dry powder inhaler 1 inhalation every 12 hours and ipratropium metered-dose inhaler 2 puffs 4 times a day, as well as a “pill for my high blood pressure, cholesterol, and reflux.”</p><p><b>Immunizations:</b> The client wants to start the pneumococcal vaccine series but has not felt well enough to leave the house to get it.</p><p><b>Social history:</b> The client smoked 2 packs per day for 25 years (50 pack-years), quit, and started smoking again approximately 6 months ago. The client works at a chemical factory but has been unable to work for the past few months and is confined to home.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.6° C, P 98 beats/min, RR 28 breaths/min, BP 140/52 mm Hg, pulse oximetry reading 85% on 2 L/min of oxygen.</p><p><b>General:</b> The client appears weak and cachectic.</p><p><b>Respiratory:</b> The client has moderate shortness of breath and a productive cough of purulent, rust-colored sputum.</p><p><b>Extremities:</b> There is mild clubbing of the fingers.</p>"
           },
           {
             "id": "labs_umd09b",
@@ -109,9 +119,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS9 (COPD II).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “51 mm Hg” → “56 mm Hg”.\nChanged: “72 mm Hg” → “52 mm Hg”.\nChanged: “salmeterol/fluticasone 25/250 dry powder inhaler” → “fluticasone/salmeterol 250/50 mcg dry powder inhaler”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “51 mm Hg” → “56 mm Hg”.\nChanged: “72 mm Hg” → “52 mm Hg”.\nChanged: “salmeterol/fluticasone 25/250 dry powder inhaler” → “fluticasone/salmeterol 250/50 mcg dry powder inhaler”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

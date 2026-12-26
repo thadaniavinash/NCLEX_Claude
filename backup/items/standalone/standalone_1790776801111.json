@@ -11,7 +11,7 @@
       "question": {
         "stem": "Based on the client information, complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, <b>2</b> actions the nurse should take to address that condition, and <b>2</b> parameters the nurse should monitor to assess the client&rsquo;s progress.",
         "type": "bowtie",
-        "footnote": "Taken from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
+        "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;End Stage Renal Disease and Dialysis&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Laura Sessions, PhD, MScN, RN, CNE, Towson University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "",
         "explanation": "The client has evidence of an infection at the AV fistula site. The falling blood pressure and pulse oximetry reading suggest septicemia progressing to septic shock. Broad-spectrum IV antibiotics and oxygen are most needed, and the nurse monitors perfusion through the pulse oximetry reading and blood pressure.<br>Urine output is not a good measure of perfusion in a client on dialysis.",
         "bowtieParams": [
@@ -86,9 +86,14 @@
       "leftContent": {
         "tabs": [
           {
-            "id": "adm_umd11b",
-            "title": "Admission Note",
-            "content": "<p>A 39-year-old male client came to the emergency department with shaking chills; maximum temperature reported as 38.4° C. Weight 109.1 kg (240 lb). No known drug allergies. History of end-stage renal disease secondary to heroin nephrotoxicity; on hemodialysis for approximately 7 months.</p><p><b>Current assessment:</b> left upper arm arteriovenous (AV) fistula with a positive thrill and bruit. The AV fistula is red and inflamed. Labs sent.</p>"
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client came to the emergency department with shaking chills and reports a maximum temperature of 38.4° C.</p><p><b>Medical history:</b> The client has end-stage renal disease secondary to heroin nephrotoxicity and has been on hemodialysis for approximately 7 months.</p><p><b>Allergies:</b> The client has no known drug allergies.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 109.1 kg (240 lb).</p><p><b>Vascular access:</b> There is an arteriovenous (AV) fistula in the left upper arm with a positive thrill and bruit. The AV fistula is red and inflamed.</p><p><b>Specimens:</b> Blood was sent to the laboratory.</p>"
           },
           {
             "id": "vs_umd11b",
@@ -104,9 +109,9 @@
   "description": "Stand-alone bow-tie for University of Maryland - CS11 (ESRD and dialysis): septicemia in a client on hemodialysis.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-26T20:20:38.767Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now a Health History tab and a Physical Assessment tab, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }
