@@ -37,7 +37,7 @@
             "correct": true
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "",
         "explanation": "The vital signs require follow-up: a fever of 38.4° C and a pulse oximetry reading of 94% despite supplemental oxygen both signal an active, worsening process. The lung sounds require follow-up: coarse bilateral crackles are consistent with pneumonia. The radial pulse characteristics require follow-up: an irregular pulse could reflect the client's known atrial fibrillation becoming unstable under physiologic stress. The characteristics of the cough require follow-up: greenish (purulent) sputum points to a bacterial respiratory infection. Capillary refill of 3 seconds is only borderline/minimally delayed and does not clearly require immediate follow-up. Client orientation is documented as intact (alert and oriented to person, place, and time) on this assessment, even though the adult child reports occasional confusion historically; the current objective finding is normal."
       },
@@ -46,7 +46,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           }
         ],
         "intro": "The nurse in the emergency department (ED) is caring for a 78-year-old female client."
@@ -123,7 +133,7 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "",
         "explanation": "Fever is a nonspecific sign of infection consistent with all 3 processes. Confusion in an older adult is a classic atypical presentation of a UTI and can also occur with pneumonia through hypoxia or a systemic inflammatory response, but is not a hallmark influenza finding. Body soreness (myalgia) is a hallmark influenza symptom and is not characteristic of pneumonia or a UTI. Cough with purulent (greenish) sputum is characteristic of bacterial pneumonia; influenza classically causes a dry cough, and a UTI does not cause cough. Shortness of breath is consistent with pneumonia (the primary respiratory process) and can occur with influenza (especially with complications), but is not a UTI finding."
       },
@@ -132,7 +142,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           }
         ],
         "intro": "The nurse in the emergency department (ED) is caring for a 78-year-old female client."
@@ -187,7 +207,7 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "",
         "explanation": "The client has a recent history of atrial fibrillation, and the physiologic stress of an acute infection (fever, hypoxia, tachycardia) commonly destabilizes an existing arrhythmia or provokes a new one, making dysrhythmias the highest risk. Hypoxia, stroke, and pulmonary embolism are all plausible general risks for an acutely ill older adult, but none is as directly tied to this client's specific known cardiac history as a dysrhythmia is."
       },
@@ -196,7 +216,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           }
         ],
         "intro": "The nurse in the emergency department (ED) is caring for a 78-year-old female client."
@@ -258,7 +288,7 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has reviewed the Nurses' Notes from 1200.",
         "explanation": "Defibrillation is not indicated: it treats pulseless ventricular fibrillation/tachycardia, and this client has a pulse and is not in cardiac arrest. A semi-Fowler's position is indicated to ease the client's work of breathing. Increasing the oxygen flow rate is indicated given the client's hypoxia (91% despite 2 L/min). An additional VAD is indicated to support anticipated fluids and IV medications. An intravenous fluid bolus is indicated given the client's new hypotension (90/62), tachycardia, and signs suggestive of early septic shock."
       },
@@ -267,7 +297,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">Called to bedside by the adult child who states that the client “isn't acting right.” On assessment, client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on 2 L/min via nasal cannula.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The nurse was called to the bedside by the adult child, who states that the client “isn't acting right.” The client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on oxygen at 2 L/min via nasal cannula.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           }
         ],
         "intro": "The nurse in the emergency department (ED) is caring for a 78-year-old female client."
@@ -300,7 +340,7 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has reviewed the Orders from 1215.",
         "explanation": "The vancomycin, the normal saline bolus, and the blood culture/CBC/ABG labs form the core of a sepsis-bundle response to a client with a likely serious infection and new signs of shock: cultures should be drawn before (or essentially alongside) starting antibiotics, antibiotics should be given promptly, and fluids address the hypotension. The indwelling urethral catheter and the chest CT are reasonable orders but are not as time-critical as the sepsis-bundle interventions.",
         "highlightTabs": [
@@ -339,7 +379,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">Called to bedside by the adult child who states that the client “isn't acting right.” On assessment, client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on 2 L/min via nasal cannula.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The nurse was called to the bedside by the adult child, who states that the client “isn't acting right.” The client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on oxygen at 2 L/min via nasal cannula.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           },
           {
             "id": "ord_case3",
@@ -407,7 +457,7 @@
             "correct": false
           }
         ],
-        "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
+        "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "",
         "explanation": "Compared to the 1200 assessment (P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry 91%, difficult to arouse, pale, diaphoretic), the blood pressure of 118/68 mm Hg is improved (no longer hypotensive), and the client interacting with the adult child at the bedside is improved (previously difficult to arouse). Pale skin tone is not changed (still pale, as before). The pulse oximetry reading of 91% is not changed (identical to the 1200 value). Respirations of 36 breaths/min are worsened (up from 32), showing the client's respiratory status remains a concern even as circulation and mental status are trending in the right direction."
       },
@@ -416,7 +466,17 @@
           {
             "id": "nn_case3",
             "title": "Nurses' Notes",
-            "content": "<p><b>Emergency Department</b></p><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client was brought to the ED by the client's adult child due to increased shortness of breath this morning. The adult child reports that the client has been running a fever for the past few days and has started to cough up greenish mucus and to complain of soreness throughout the body. Client was hospitalized for issues with atrial fibrillation 6 days ago. History of hypertension. Vital signs: T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula. On assessment, the client's breathing appears slightly labored, and coarse crackles (rales) are noted in the bilateral lung bases. Skin slightly cool to touch and pale pink in tone; pulses 3+ and irregular. Capillary refill is 3 seconds. Client is alert and oriented to person, place, and time. The adult child states, “Sometimes it seems like my parent is confused.” Peripheral venous access device (VAD) placed in right forearm.</span></div><div class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">Called to bedside by the adult child who states that the client “isn't acting right.” On assessment, client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on 2 L/min via nasal cannula.</span></div>"
+            "content": "<p><b>Emergency Department</b></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client was brought to the ED by the client's adult child. The health history and physical assessment were completed, and vital signs were taken. A peripheral venous access device (VAD) was placed in the right forearm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The nurse was called to the bedside by the adult child, who states that the client “isn't acting right.” The client is difficult to arouse, pale, and diaphoretic. Vital signs: P 112 beats/min, RR 32 breaths/min, BP 90/62 mm Hg, pulse oximetry reading 91% on oxygen at 2 L/min via nasal cannula.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The adult child reports that the client has had increased shortness of breath since this morning.</p><p><b>Past few days:</b> The adult child reports that the client has had a fever for the past few days and has started to cough up greenish mucus and to report soreness throughout the body. The adult child states, “Sometimes it seems like my parent is confused.”</p><p><b>Medical history:</b> The client has a history of hypertension and was hospitalized for atrial fibrillation 6 days ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Vital signs:</b> T 38.4° C, P 92 beats/min, RR 22 breaths/min, BP 152/86 mm Hg, pulse oximetry reading 94% on oxygen at 2 L/min via nasal cannula.</p><p><b>Neurological:</b> The client is alert and oriented to person, place, and time.</p><p><b>Respiratory:</b> Breathing appears slightly labored. Coarse crackles (rales) are heard in both lung bases.</p><p><b>Cardiovascular:</b> Pulses are 3+ and irregular. Capillary refill is 3 seconds.</p><p><b>Skin:</b> The skin is slightly cool to the touch and pale pink in tone.</p>"
           },
           {
             "id": "ord_case3",
@@ -429,11 +489,11 @@
     }
   ],
   "disorder": "Unit 3 (Respiratory Disorders)",
-  "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 78-year-old female client with pneumonia and a history of atrial fibrillation, presenting with fever, cough, and confusion, progressing toward septic shock, from recognize cues through evaluate outcomes.",
+  "description": "NCSBN NCLEX-RN Next Generation Exam Preview Case Study: a 78-year-old female client with pneumonia and a history of atrial fibrillation, presenting with fever, cough, and confusion, progressing toward septic shock.",
   "availability": "all",
-  "updatedAt": "2026-12-25T20:38:50.065Z",
+  "updatedAt": "2026-12-26T19:17:48.899Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The NCSBN credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T19:16:00.000Z"
   }
 }
