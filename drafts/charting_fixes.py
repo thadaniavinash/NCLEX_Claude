@@ -25,7 +25,9 @@ def strings(v):
 def key(v):
     """Everything that decides the score."""
     if isinstance(v, dict):
-        return {k: key(x) for k, x in v.items() if k in KEY_FIELDS or isinstance(x, (list, dict))}
+        marked = {"highlight key": sum(h["content"].count("|correct}") for h in v["highlightTabs"])} if v.get("highlightTabs") else {}
+        return {**marked, **{k: key(x) for k, x in v.items() if k not in ("highlightTabs", "highlightReasons")
+                             and (k in KEY_FIELDS or isinstance(x, (list, dict)))}}
     return [key(x) for x in v] if isinstance(v, list) else v if not isinstance(v, str) else None
 
 
