@@ -272,6 +272,21 @@ const check = (name, ok, detail = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} 
     await p.context().close();
   }
 
+  /* ---- Chart tabs: every tab of every case can be reached on a laptop ---- */
+  p = await open(`index.html?case=${CASE}`);
+  await p.waitForSelector('#player-view.active');
+  for (const width of [1280, 1440]) {
+    await p.setViewportSize({ width, height: 800 });
+    const hidden = await p.evaluate(() => caseStudies.flatMap(item => item.screens.flatMap((s, i) => {
+      renderPlayerTabs(s.leftContent.tabs);
+      const bar = document.getElementById('player-chart-tabs');
+      const edge = bar.getBoundingClientRect().right + 1;
+      return bar.offsetWidth && [...bar.children].every(b => b.getBoundingClientRect().right <= edge) ? [] : [`${item.title} screen ${i + 1}`];
+    })));
+    check(`every chart tab can be reached at ${width} px`, !hidden.length, hidden.slice(0, 5));
+  }
+  await p.context().close();
+
   check('no page errors', !errors.length, errors);
   await browser.close();
   console.log(failures ? `\n${failures} failed` : '\nAll passed');

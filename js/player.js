@@ -408,6 +408,15 @@ function placeFeedbackCard(card, onRight) {
   document.querySelector('.player-center-split').classList.toggle('findings-right', onRight);
 }
 
+// Tabs that do not fit on one row (seven or more on a laptop) go on to a second row; on phones the row scrolls instead.
+function fitChartTabs() {
+  const bar = document.getElementById('player-chart-tabs');
+  if (!bar) return;
+  bar.classList.remove('two-rows');
+  bar.classList.toggle('two-rows', bar.scrollWidth > bar.clientWidth + 1);
+}
+window.addEventListener('resize', fitChartTabs);
+
 function renderPlayerTabs(tabs) {
   const tabsBar = document.getElementById('player-chart-tabs');
   const contentBox = document.getElementById('player-chart-content');
@@ -435,7 +444,8 @@ function renderPlayerTabs(tabs) {
     });
     tabsBar.appendChild(tabBtn);
   });
-  
+  fitChartTabs();
+
   const activeTab = tabs.find(t => t.id === playerActiveTabId);
   contentBox.innerHTML = activeTab ? formatNursesNotes(activeTab.content, activeTab.title) : '';
   if (labRefLinksAllowed()) addLabRefLinks(contentBox);

@@ -1093,6 +1093,12 @@ textarea {
   margin-top: 12px;
 }
 
+@media (min-width: 769px) {
+  .patient-chart-tabs-bar.two-rows {
+    flex-wrap: wrap;
+  }
+}
+
 .patient-chart-tab {
   border: 1px solid #d1d5db;
   border-bottom: none;
