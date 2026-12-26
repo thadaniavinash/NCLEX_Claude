@@ -8,16 +8,21 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
+        "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that require follow-up.",
         "type": "highlight",
         "options": [],
         "preamble": "",
         "explanation": "<b>Require follow-up:</b><br><br><b>Loss of consciousness, amnesia for the event, disorientation to time, and a GCS of 14:</b> signs of a traumatic brain injury (TBI) at least as severe as a concussion. Even a brief loss of consciousness after a blow to the head needs a CT scan (Canadian CT Head Rule: for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 minutes or more before the injury calls for imaging).<br><br><b>Headache with nausea and vomiting:</b> may be part of a concussion, but they are also early signs of rising intracranial pressure (ICP) from a bleed, so they are trended closely.<br><br><b>Boggy swelling over the right temporal area:</b> the temporal bone is the thinnest part of the skull, and the middle meningeal artery runs just beneath it. A blow here can fracture the bone and tear the artery, causing an epidural hematoma.<br><br><b>Do not require follow-up now:</b> being alert, equal and brisk pupils, equal strength, no drainage from the nose or ears (no sign of a basal skull fracture or CSF leak), and normal vital signs. These are the baseline the nurse compares with on every neurological check.",
         "highlightTabs": [
           {
-            "id": "ht1",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was {“knocked out for about a minute”|correct}, then woke up and was talking. Client is {alert}. {Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall|correct}. Reports a {headache rated 6/10 with nausea|correct}; {vomited once in the ambulance|correct}. {4-cm boggy swelling with an abrasion over the right temporal area|correct}. {No drainage from the nose or ears}. {Pupils equal, 3 mm, briskly reactive}. {Moves all extremities with equal strength}. Glasgow Coma Scale (GCS) {14 (E4 V4 M6)|correct}. Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p>"
+            "id": "hp1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was {“knocked out for about a minute”|correct} and then woke up and was talking. The client {vomited once in the ambulance|correct}.</p><p><b>Current symptoms:</b> The client reports a {headache rated 6/10 with nausea|correct}.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "hp2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is {alert}. The client is {oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall|correct}. The Glasgow Coma Scale (GCS) score is {14 (E4 V4 M6)|correct}. {The pupils are equal, 3 mm, and briskly reactive.} {The client moves all extremities with equal strength.}</p><p><b>Head:</b> {There is a 4-cm boggy swelling with an abrasion over the right temporal area.|correct} {There is no drainage from the nose or ears.}</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "ht2",
@@ -32,40 +37,40 @@
             "reason": "Even a brief loss of consciousness after a head injury needs assessment for a brain injury."
           },
           {
-            "phrase": "alert",
-            "reason": "Reassuring, and part of the baseline."
-          },
-          {
-            "phrase": "Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall",
-            "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
+            "phrase": "vomited once in the ambulance",
+            "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
           },
           {
             "phrase": "headache rated 6/10 with nausea",
             "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
           },
           {
-            "phrase": "vomited once in the ambulance",
-            "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+            "phrase": "alert",
+            "reason": "Reassuring, and part of the baseline."
           },
           {
-            "phrase": "4-cm boggy swelling with an abrasion over the right temporal area",
-            "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
-          },
-          {
-            "phrase": "No drainage from the nose or ears",
-            "reason": "No sign of a basal skull fracture or CSF leak."
-          },
-          {
-            "phrase": "Pupils equal, 3 mm, briskly reactive",
-            "reason": "Normal pupils: baseline for later checks."
-          },
-          {
-            "phrase": "Moves all extremities with equal strength",
-            "reason": "Normal: baseline for later checks."
+            "phrase": "oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall",
+            "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
           },
           {
             "phrase": "14 (E4 V4 M6)",
             "reason": "Below 15: the client is confused."
+          },
+          {
+            "phrase": "The pupils are equal, 3 mm, and briskly reactive.",
+            "reason": "Normal pupils: baseline for later checks."
+          },
+          {
+            "phrase": "The client moves all extremities with equal strength.",
+            "reason": "Normal: baseline for later checks."
+          },
+          {
+            "phrase": "There is a 4-cm boggy swelling with an abrasion over the right temporal area.",
+            "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
+          },
+          {
+            "phrase": "There is no drainage from the nose or ears.",
+            "reason": "No sign of a basal skull fracture or CSF leak."
           },
           {
             "phrase": "T 36.8° C",
@@ -94,7 +99,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -102,7 +117,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1540</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">128/76 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on room air</td></tr></tbody></table>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     },
     {
@@ -177,14 +192,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Diagnostic Results, the Laboratory Results and the Nurses' Notes from 1615.",
-        "explanation": "<b>Why this client is watched so closely:</b> his CT shows a small <b>epidural hematoma</b>: arterial bleeding from the middle meningeal artery, under a temporal bone fracture, between the skull and the dura. A typical course is a brief loss of consciousness, then a <b>lucid interval</b> in which the client seems well (as he does now, asking to go home), then rapid deterioration as the arterial clot grows. The skull cannot expand: according to the <b>Monro-Kellie doctrine</b>, its contents (brain tissue about 80%, blood about 10%, CSF about 10%) keep ICP normal only while CSF and venous blood can be pushed out to make room. Once that reserve is used up, ICP rises quickly.<br><br><b>Early signs</b> (report promptly): a change in level of consciousness is the earliest and most sensitive sign: restlessness, irritability, new confusion, slower responses, needing more stimulation to stay awake. Worsening headache and vomiting also occur early.<br><br><b>Late signs</b> (an emergency): a dilated, nonreactive pupil (pressure on cranial nerve III), abnormal posturing (decorticate flexion or decerebrate extension), and <b>Cushing's triad</b> (rising systolic BP with a widening pulse pressure, bradycardia, irregular respirations), which means the brainstem is being compressed.<br><br><b>Not signs of increased ICP:</b> the abrasion and equal, brisk pupils (the baseline the nurse compares with).<br><br><b>Other injury types:</b> a <b>concussion</b> is a temporary disturbance of brain function from acceleration-deceleration forces (stretched axons, ion shifts, an energy crisis) with a normal CT; older systems graded it (grade 1: confusion without loss of consciousness, clearing within 15 minutes; grade 2: longer than 15 minutes; grade 3: any loss of consciousness), but current guidance manages each concussion by its symptoms. A <b>contusion</b> is bruised brain tissue; his left frontal contusion, opposite the blow, is a <b>coup-contrecoup</b> injury. A <b>subdural hematoma</b> is venous bleeding from torn bridging veins (crescent-shaped, may develop slowly in older adults or people on anticoagulants), and a <b>subarachnoid hemorrhage</b> is blood in the CSF space (sudden severe headache, neck stiffness). His normal platelets and INR mean no bleeding disorder is adding to the risk."
+        "explanation": "<b>Why this client is watched so closely:</b> the CT shows a small <b>epidural hematoma</b>: arterial bleeding from the middle meningeal artery, under a temporal bone fracture, between the skull and the dura. A typical course is a brief loss of consciousness, then a <b>lucid interval</b> in which the client seems well (as now, asking to go home), then rapid deterioration as the arterial clot grows. The skull cannot expand: according to the <b>Monro-Kellie doctrine</b>, its contents (brain tissue about 80%, blood about 10%, CSF about 10%) keep ICP normal only while CSF and venous blood can be pushed out to make room. Once that reserve is used up, ICP rises quickly.<br><br><b>Early signs</b> (report promptly): a change in level of consciousness is the earliest and most sensitive sign: restlessness, irritability, new confusion, slower responses, needing more stimulation to stay awake. Worsening headache and vomiting also occur early.<br><br><b>Late signs</b> (an emergency): a dilated, nonreactive pupil (pressure on cranial nerve III), abnormal posturing (decorticate flexion or decerebrate extension), and <b>Cushing's triad</b> (rising systolic BP with a widening pulse pressure, bradycardia, irregular respirations), which means the brainstem is being compressed.<br><br><b>Not signs of increased ICP:</b> the abrasion and equal, brisk pupils (the baseline the nurse compares with).<br><br><b>Other injury types:</b> a <b>concussion</b> is a temporary disturbance of brain function from acceleration-deceleration forces (stretched axons, ion shifts, an energy crisis) with a normal CT; older systems graded it (grade 1: confusion without loss of consciousness, clearing within 15 minutes; grade 2: longer than 15 minutes; grade 3: any loss of consciousness), but current guidance manages each concussion by its symptoms. A <b>contusion</b> is bruised brain tissue; the left frontal contusion, opposite the blow, is a <b>coup-contrecoup</b> injury. A <b>subdural hematoma</b> is venous bleeding from torn bridging veins (crescent-shaped, may develop slowly in older adults or people on anticoagulants), and a <b>subarachnoid hemorrhage</b> is blood in the CSF space (sudden severe headache, neck stiffness). The normal platelets and INR mean no bleeding disorder is adding to the risk."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -202,7 +227,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1550</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">232 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.0</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ethanol</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Not detected</td></tr></tbody></table>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     },
     {
@@ -245,7 +270,7 @@
                   "correct": false
                 },
                 {
-                  "text": "the abrasion over his right temple",
+                  "text": "the abrasion over the right temple",
                   "correct": false
                 },
                 {
@@ -258,7 +283,7 @@
             {
               "options": [
                 {
-                  "text": "notify the provider immediately and prepare him for emergency surgery",
+                  "text": "notify the provider immediately and prepare the client for emergency surgery",
                   "correct": true
                 },
                 {
@@ -266,11 +291,11 @@
                   "correct": false
                 },
                 {
-                  "text": "recheck his neurological status in 15 minutes",
+                  "text": "recheck the neurological status in 15 minutes",
                   "correct": false
                 },
                 {
-                  "text": "give him an antiemetic and let him sleep",
+                  "text": "give an antiemetic and let the client sleep",
                   "correct": false
                 }
               ],
@@ -279,14 +304,24 @@
           ]
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from 1720 and the Vital Signs from 1720.",
-        "explanation": "<b>Rapidly rising ICP from the expanding hematoma:</b> after the lucid interval, his level of consciousness has fallen (GCS 14 to 10), and he now has late signs: a dilated, sluggish pupil on the <b>same side</b> as the bleed (the swelling temporal lobe pushes on cranial nerve III), weakness on the <b>opposite side</b> (the motor tracts cross in the brainstem), and Cushing's triad (BP 174/70 mm Hg with a widened pulse pressure, pulse 56 beats/min, irregular respirations). These mean the brain is about to herniate.<br><br><b>First action:</b> this is a neurosurgical emergency; the provider is notified at once and the client is prepared for emergency evacuation of the clot (the nurse also protects the airway, raises the head of the bed to 30 degrees with the head midline, and stays with him). Waiting 15 minutes, sedating him, or lying him flat would delay treatment or raise ICP further.<br><br><b>Why not the others:</b> a concussion, a postictal state or dehydration would not cause a one-sided dilated pupil or Cushing's triad."
+        "explanation": "<b>Rapidly rising ICP from the expanding hematoma:</b> after the lucid interval, the level of consciousness has fallen (GCS 14 to 10), and there are now late signs: a dilated, sluggish pupil on the <b>same side</b> as the bleed (the swelling temporal lobe pushes on cranial nerve III), weakness on the <b>opposite side</b> (the motor tracts cross in the brainstem), and Cushing's triad (BP 174/70 mm Hg with a widened pulse pressure, pulse 56 beats/min, irregular respirations). These mean the brain is about to herniate.<br><br><b>First action:</b> this is a neurosurgical emergency; the provider is notified at once and the client is prepared for emergency evacuation of the clot (the nurse also protects the airway, raises the head of the bed to 30 degrees with the head midline, and stays with the client). Waiting 15 minutes, sedating the client, or lowering the head of the bed would delay treatment or raise ICP further.<br><br><b>Why not the others:</b> a concussion, a postictal state or dehydration would not cause a one-sided dilated pupil or Cushing's triad."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -304,7 +339,7 @@
             "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1550</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">232 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.0</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ethanol</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Not detected</td></tr></tbody></table>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     },
     {
@@ -385,7 +420,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -408,7 +453,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     },
     {
@@ -458,7 +503,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">Client coughing and pushing against the ventilator during repositioning; sedation scale shows light sedation. ICP 26 mm Hg for the last 10 minutes; MAP 78 mm Hg. Head turned to the right on the pillow. Skin warm and flushed. Has received two doses of 3% sodium chloride overnight.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">The client is coughing and pushing against the ventilator during repositioning. The sedation scale shows light sedation. The ICP has been 26 mm Hg for the last 10 minutes, and the MAP is 78 mm Hg. The head is turned to the right on the pillow. The skin is warm and flushed. The client received two doses of 3% sodium chloride overnight.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -481,7 +536,7 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     },
     {
@@ -548,14 +603,24 @@
           "firstColumnHeader": "Client Statement"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 9 1000 and the Vital Signs from Day 9 1000.",
-        "explanation": "<b>Understanding:</b> most traumatic brain injuries are preventable (falls, motor vehicle and bicycle crashes, sports and assaults are the main causes); a certified helmet, seat belts, fall prevention and not riding or driving impaired reduce the risk. Levetiracetam commonly causes drowsiness and can cause irritability, mood changes and, rarely, depression or suicidal thoughts, which he reports. Worsening headache, repeated vomiting, drowsiness or confusion can mean bleeding or rising pressure and need emergency care. After a brain injury, a short period of relative rest is followed by a <b>gradual</b> return to light activity and screen use, increased only if symptoms do not worsen.<br><br><b>Needs further teaching:</b> return to contact sport follows a stepwise plan and needs clearance by the neurosurgeon; another injury before recovery causes greater damage. Alcohol slows recovery, impairs judgment (raising the risk of another injury), adds to the drowsiness from levetiracetam and lowers the seizure threshold. Driving is not allowed until the provider clears him."
+        "explanation": "<b>Understanding:</b> most traumatic brain injuries are preventable (falls, motor vehicle and bicycle crashes, sports and assaults are the main causes); a certified helmet, seat belts, fall prevention and not riding or driving impaired reduce the risk. Levetiracetam commonly causes drowsiness and can cause irritability, mood changes and, rarely, depression or suicidal thoughts, which the client should report. Worsening headache, repeated vomiting, drowsiness or confusion can mean bleeding or rising pressure and need emergency care. After a brain injury, a short period of relative rest is followed by a <b>gradual</b> return to light activity and screen use, increased only if symptoms do not worsen.<br><br><b>Needs further teaching:</b> return to contact sport follows a stepwise plan and needs clearance by the neurosurgeon; another injury before recovery causes greater damage. Alcohol slows recovery, impairs judgment (raising the risk of another injury), adds to the drowsiness from levetiracetam and lowers the seizure threshold. Driving is not allowed until the provider approves it."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">Client coughing and pushing against the ventilator during repositioning; sedation scale shows light sedation. ICP 26 mm Hg for the last 10 minutes; MAP 78 mm Hg. Head turned to the right on the pillow. Skin warm and flushed. Has received two doses of 3% sodium chloride overnight.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">Extubated on Day 4; transferred to the neurosurgical unit on Day 5. GCS 15. Mild headache (2/10), tires easily, and says bright screens bother him. Walks independently; incision healing. Discharge home with his parents today; neurosurgery has continued levetiracetam by mouth until the follow-up visit in 2 weeks. The nurse reviews the discharge teaching with the client.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">The client is coughing and pushing against the ventilator during repositioning. The sedation scale shows light sedation. The ICP has been 26 mm Hg for the last 10 minutes, and the MAP is 78 mm Hg. The head is turned to the right on the pillow. The skin is warm and flushed. The client received two doses of 3% sodium chloride overnight.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">The client was extubated on Day 4 and transferred to the neurosurgical unit on Day 5. The GCS score is 15. The client reports a mild headache (2/10), tires easily, and states that bright screens are bothersome. The client walks independently, and the incision is healing. The client will be discharged home with the client's parents today. Neurosurgery has continued levetiracetam by mouth until the follow-up visit in 2 weeks. The nurse is reviewing the discharge teaching with the client.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
           },
           {
             "id": "vs",
@@ -578,15 +643,15 @@
             "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
           }
         ],
-        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+        "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
       }
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "19-year-old male client who fell from a longboard without a helmet: recognizing a head injury, early and late signs of increased ICP during neurological checks (epidural hematoma with a lucid interval), the nurse's response to deterioration, nursing care to prevent secondary brain injury after craniotomy (positioning, suctioning, fever, sedation and hypertonic saline monitoring), and discharge teaching on medication effects, graded return to activity and TBI prevention.",
   "authorReview": {
-    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. He/his was removed. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

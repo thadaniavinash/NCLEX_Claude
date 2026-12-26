@@ -8,21 +8,21 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes, the History and Physical, and the Vital Signs. <b>Highlight</b> the findings that are directly relevant to identifying the client's acute condition and his eligibility for time-sensitive reperfusion therapy.",
+        "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that are directly relevant to identifying the client's acute condition and eligibility for time-sensitive reperfusion therapy.",
         "type": "highlight",
         "options": [],
         "preamble": "",
-        "explanation": "<b>Relevant findings:</b><br><br><b>Time of onset:</b> his wife saw him at his usual baseline until the sudden onset at 0800, so his <b>last known well is 0800</b> (not bedtime at 2200, which would apply only if he had woken up with the deficits). Intravenous thrombolysis (alteplase or tenecteplase) can be considered up to <b>4.5 hours from last known well</b>, so the exact time is the most important piece of history.<br><br><b>Non-fluent (Broca's) aphasia with intact comprehension, right facial droop, and right-sided weakness (arm weaker than leg):</b> a sudden focal deficit that localizes to the dominant (left) hemisphere, in the territory of the left middle cerebral artery (MCA). The MCA supplies the face and arm more than the leg.<br><br><b>Irregularly irregular pulse and apixaban stopped 3 months ago:</b> untreated atrial fibrillation lets thrombus form in the left atrial appendage and embolize to the brain (cardioembolic stroke). It also means he has taken no direct oral anticoagulant in the last 48 hours, which would otherwise be a contraindication to thrombolysis.<br><br><b>BP 198/108 mm Hg:</b> blood pressure must be below 185/110 mm Hg before thrombolysis can start, so it must be treated first.<br><br><b>Not directly relevant now:</b> bedtime at 2200, full strength on the left side, GERD, the cholecystectomy, his former occupation, the temperature, RR and SpO₂. The weak cough matters for aspiration risk and the swallowing screen, but it does not identify the acute condition or decide reperfusion eligibility.",
+        "explanation": "<b>Relevant findings:</b><br><br><b>Time of onset:</b> the client's wife saw the client at the usual baseline until the sudden onset at 0800, so the <b>last known well is 0800</b> (not bedtime at 2200, which would apply only if the client had woken up with the deficits). Intravenous thrombolysis (alteplase or tenecteplase) can be considered up to <b>4.5 hours from last known well</b>, so the exact time is the most important piece of history.<br><br><b>Non-fluent (Broca's) aphasia with intact comprehension, right facial droop, and right-sided weakness (arm weaker than leg):</b> a sudden focal deficit that localizes to the dominant (left) hemisphere, in the territory of the left middle cerebral artery (MCA). The MCA supplies the face and arm more than the leg.<br><br><b>Irregularly irregular pulse and apixaban stopped 3 months ago:</b> untreated atrial fibrillation lets thrombus form in the left atrial appendage and embolize to the brain (cardioembolic stroke). It also means that the client has taken no direct oral anticoagulant in the last 48 hours, which would otherwise be a contraindication to thrombolysis.<br><br><b>BP 198/108 mm Hg:</b> blood pressure must be below 185/110 mm Hg before thrombolysis can start, so it must be treated first.<br><br><b>Not directly relevant now:</b> bedtime at 2200, full strength on the left side, GERD, the cholecystectomy, the former occupation, the temperature, RR and SpO₂. The weak cough matters for aspiration risk and the swallowing screen, but it does not identify the acute condition or decide reperfusion eligibility.",
         "highlightTabs": [
           {
-            "id": "ht1",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he {went to bed feeling fine at 2200 last night}. He {woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly|correct}.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. {Speech is halting, effortful, and non-fluent, though he follows 1-step commands|correct} (“squeeze my hand,” “close your eyes”). {Flattening of the right nasolabial fold with an asymmetrical smile|correct}. {Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)|correct}. {Left upper and lower extremities have full strength (5/5)}. {Cough is weak when clearing his throat}. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+            "id": "hp1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client {went to bed feeling fine at 2200 last night}. The client {woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly|correct}.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and {gastroesophageal reflux disease (GERD)}.</p><p><b>Surgical history:</b> The client had a {laparoscopic cholecystectomy 8 years ago}.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client {stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs|correct}.</p><p><b>Social history:</b> The client is a {retired accountant}, lives with the client's wife, and quit smoking 10 years ago.</p>"
           },
           {
-            "id": "ht2",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, {gastroesophageal reflux disease (GERD)}.</p><p><b>Surgical history:</b> {Laparoscopic cholecystectomy 8 years ago}.</p><p><b>Social history:</b> {Retired accountant}; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he {stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs|correct}.</p>"
+            "id": "hp2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> {Speech is halting, effortful, and non-fluent, but the client follows 1-step commands|correct} (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> {The right nasolabial fold is flattened, and the smile is asymmetrical.|correct}</p><p><b>Strength:</b> {The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5).|correct} {The left arm and leg have full strength (5/5).}</p><p><b>Cough:</b> {The cough is weak when the client clears the throat.}</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "ht3",
@@ -37,44 +37,44 @@
             "reason": "Would set the last known well time only if the client had woken up with the deficits."
           },
           {
-            "phrase": "woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly",
+            "phrase": "woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly",
             "reason": "Sets the last known well at 0800, which decides whether thrombolysis is still possible."
-          },
-          {
-            "phrase": "Speech is halting, effortful, and non-fluent, though he follows 1-step commands",
-            "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
-          },
-          {
-            "phrase": "Flattening of the right nasolabial fold with an asymmetrical smile",
-            "reason": "Right facial droop: a sudden focal deficit."
-          },
-          {
-            "phrase": "Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)",
-            "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
-          },
-          {
-            "phrase": "Left upper and lower extremities have full strength (5/5)",
-            "reason": "Normal strength on the unaffected side."
-          },
-          {
-            "phrase": "Cough is weak when clearing his throat",
-            "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
           },
           {
             "phrase": "gastroesophageal reflux disease (GERD)",
             "reason": "Not related to the stroke or to eligibility."
           },
           {
-            "phrase": "Laparoscopic cholecystectomy 8 years ago",
+            "phrase": "laparoscopic cholecystectomy 8 years ago",
             "reason": "Surgery 8 years ago does not affect eligibility."
           },
           {
-            "phrase": "Retired accountant",
+            "phrase": "stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs",
+            "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+          },
+          {
+            "phrase": "retired accountant",
             "reason": "Background information."
           },
           {
-            "phrase": "stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs",
-            "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+            "phrase": "Speech is halting, effortful, and non-fluent, but the client follows 1-step commands",
+            "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
+          },
+          {
+            "phrase": "The right nasolabial fold is flattened, and the smile is asymmetrical.",
+            "reason": "Right facial droop: a sudden focal deficit."
+          },
+          {
+            "phrase": "The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5).",
+            "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
+          },
+          {
+            "phrase": "The left arm and leg have full strength (5/5).",
+            "reason": "Normal strength on the unaffected side."
+          },
+          {
+            "phrase": "The cough is weak when the client clears the throat.",
+            "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
           },
           {
             "phrase": "T 37.1° C",
@@ -103,12 +103,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -184,12 +189,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -206,7 +216,7 @@
         "stem": "Complete the following sentence by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "The client's highest priority problem is [[drop0]] secondary to [[drop1]], which places the client at immediate risk for [[drop2]] if his blood pressure is not reduced before fibrinolytic therapy.",
+          "text": "The client's highest priority problem is [[drop0]] secondary to [[drop1]], which places the client at immediate risk for [[drop2]] if the blood pressure is not reduced before fibrinolytic therapy.",
           "dropdowns": [
             {
               "options": [
@@ -274,19 +284,24 @@
           ]
         },
         "preamble": "The nurse has reviewed the Vital Signs from 0935, the Diagnostic Results and the Laboratory Results.",
-        "explanation": "<b>Ineffective cerebral tissue perfusion:</b> the priority is to restore blood flow to the <b>ischemic penumbra</b>, the reversibly injured brain tissue around the infarct core, before it dies. Impaired verbal communication is real but is a consequence of the ischemia, not the priority.<br><br><b>Left MCA thromboembolism:</b> the non-contrast CT rules out hemorrhage and shows early left MCA ischemia, and the CT angiogram shows the clot in the left M1 segment. With untreated atrial fibrillation, the clot most likely came from the heart. A ruptured aneurysm would show blood on CT; there is no sign of hypertensive encephalopathy or dissection.<br><br><b>Intracerebral hemorrhage:</b> he is within 4.5 hours of last known well (0800) and has no contraindication on the laboratory results (glucose 7.7 mmol/L, platelets 245 × 10⁹/L, INR 1.0). His BP of 196/106 mm Hg must be lowered below 185/110 mm Hg before the fibrinolytic is started, because a high BP greatly increases the risk of hemorrhagic transformation. Lowering it too far or too fast could instead cause watershed infarction; neurogenic shock and autonomic dysreflexia are complications of spinal cord injury.<br><br><b>Large-vessel occlusion:</b> because the CT angiogram shows a proximal MCA occlusion, the client is also a candidate for endovascular thrombectomy, which is offered in addition to thrombolysis."
+        "explanation": "<b>Ineffective cerebral tissue perfusion:</b> the priority is to restore blood flow to the <b>ischemic penumbra</b>, the reversibly injured brain tissue around the infarct core, before it dies. Impaired verbal communication is real but is a consequence of the ischemia, not the priority.<br><br><b>Left MCA thromboembolism:</b> the non-contrast CT rules out hemorrhage and shows early left MCA ischemia, and the CT angiogram shows the clot in the left M1 segment. With untreated atrial fibrillation, the clot most likely came from the heart. A ruptured aneurysm would show blood on CT; there is no sign of hypertensive encephalopathy or dissection.<br><br><b>Intracerebral hemorrhage:</b> the client is within 4.5 hours of last known well (0800) and has no contraindication on the laboratory results (glucose 7.7 mmol/L, platelets 245 × 10⁹/L, INR 1.0). The BP of 196/106 mm Hg must be lowered below 185/110 mm Hg before the fibrinolytic is started, because a high BP greatly increases the risk of hemorrhagic transformation. Lowering it too far or too fast could instead cause watershed infarction; neurogenic shock and autonomic dysreflexia are complications of spinal cord injury.<br><br><b>Large-vessel occlusion:</b> because the CT angiogram shows a proximal MCA occlusion, the client is also a candidate for endovascular thrombectomy, which is offered in addition to thrombolysis."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -371,12 +386,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -437,20 +457,25 @@
             "correct": true
           }
         ],
-        "preamble": "The nurse has reviewed the Nurses' Notes from 0950 and 1015 and the Vital Signs from 1015.",
-        "explanation": "A sudden severe headache, vomiting, a drop in Glasgow Coma Scale score from 14 to 9, a dilated, sluggish left pupil, and Cushing's triad (BP 218/116 mm Hg with a widened pulse pressure, heart rate 56 beats/min, irregular respirations) during an alteplase infusion are the classic picture of <b>symptomatic intracerebral hemorrhage</b> (hemorrhagic transformation) with rising ICP and signs of herniation on the side of the stroke.<br><br><b>Stop the alteplase infusion:</b> the first action, to stop further fibrinolysis.<br><br><b>Head of the bed at 30 degrees, head and neck midline:</b> promotes venous drainage through the jugular veins, lowers ICP, and reduces aspiration risk while he is vomiting. Lying flat raises ICP and aspiration risk, so it is incorrect here.<br><br><b>Emergency non-contrast head CT, stroke team, STAT blood work:</b> suspected hemorrhage after thrombolysis needs immediate provider notification, a CT to confirm it, and a CBC, fibrinogen level, coagulation studies, and type and crossmatch. Reversal usually includes cryoprecipitate (10 units, to replace fibrinogen) or an antifibrinolytic (tranexamic acid or aminocaproic acid).<br><br><b>D5W is incorrect:</b> once the glucose is metabolized, D5W acts as free water (hypotonic). Free water moves into the brain and worsens cerebral edema and ICP. Isotonic 0.9% sodium chloride is used after brain injury."
+        "preamble": "The nurse has reviewed the Nurses' Notes from 0952 and 1015 and the Vital Signs from 1015.",
+        "explanation": "A sudden severe headache, vomiting, a drop in Glasgow Coma Scale score from 14 to 9, a dilated, sluggish left pupil, and Cushing's triad (BP 218/116 mm Hg with a widened pulse pressure, heart rate 56 beats/min, irregular respirations) during an alteplase infusion are the classic picture of <b>symptomatic intracerebral hemorrhage</b> (hemorrhagic transformation) with rising ICP and signs of herniation on the side of the stroke.<br><br><b>Stop the alteplase infusion:</b> the first action, to stop further fibrinolysis.<br><br><b>Head of the bed at 30 degrees, head and neck midline:</b> promotes venous drainage through the jugular veins, lowers ICP, and reduces aspiration risk while the client is vomiting. Lying flat raises ICP and aspiration risk, so it is incorrect here.<br><br><b>Emergency non-contrast head CT, stroke team, STAT blood work:</b> suspected hemorrhage after thrombolysis needs immediate provider notification, a CT to confirm it, and a CBC, fibrinogen level, coagulation studies, and type and crossmatch. Reversal usually includes cryoprecipitate (10 units, to replace fibrinogen) or an antifibrinolytic (tranexamic acid or aminocaproic acid).<br><br><b>D5W is incorrect:</b> once the glucose is metabolized, D5W acts as free water (hypotonic). Free water moves into the brain and worsens cerebral edema and ICP. Isotonic 0.9% sodium chloride is used after brain injury."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0950:</span><span class=\"nurse-note-text\">BP 176/98 mm Hg after labetalol 10 mg IV at 0945. Alteplase 7.4 mg IV bolus given at 0952, followed by the 60-minute infusion on a dedicated line. Neurological checks and vital signs every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">23 minutes into the infusion, the client suddenly becomes restless, groans, and clutches the left side of his head with his left hand. Does not open his eyes to voice; opens them to painful stimuli, localizes to painful stimuli, and makes incomprehensible sounds (Glasgow Coma Scale 9, was 14). Vomited 150 mL of clear fluid. Left pupil 6 mm and sluggish to light; right pupil 3 mm and brisk. Respirations irregular.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0952:</span><span class=\"nurse-note-text\">The BP is 176/98 mm Hg after labetalol 10 mg IV was given at 0945. The alteplase 7.4 mg IV bolus was given, and the 60-minute infusion was started on a dedicated line. Neurological checks and vital signs are being done every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client suddenly became restless, groaned, and clutched the left side of the head with the left hand 23 minutes after the alteplase was started. The client does not open the eyes to voice. The client opens the eyes to a painful stimulus, localizes the stimulus, and makes incomprehensible sounds. The Glasgow Coma Scale score is 9 (it was 14). The client vomited 150 mL of clear fluid. The left pupil is 6 mm and sluggish to light, and the right pupil is 3 mm and brisk. Respirations are irregular.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -484,35 +509,35 @@
         "matrix": {
           "rows": [
             {
-              "text": "The wife approaches the client from his left side and places the call light and his personal items within reach of his left hand",
+              "text": "The client's wife approaches from the left side and places the call light and personal items within reach of the client's left hand",
               "correctIndex": 0,
               "correctIndices": [
                 0
               ]
             },
             {
-              "text": "The UAP offers the client thin liquids through a straw to help him swallow more easily",
+              "text": "The UAP offers the client thin liquids through a straw to make swallowing easier",
               "correctIndex": 1,
               "correctIndices": [
                 1
               ]
             },
             {
-              "text": "The wife asks the client yes/no questions, gives him extra time to respond, and uses a picture communication board",
+              "text": "The client's wife asks yes/no questions, gives extra time to respond, and uses a picture communication board",
               "correctIndex": 0,
               "correctIndices": [
                 0
               ]
             },
             {
-              "text": "The UAP helps the client from the bed to the chair by pulling upward under his right arm and axilla",
+              "text": "The UAP helps the client from the bed to the chair by pulling upward under the right arm and axilla",
               "correctIndex": 1,
               "correctIndices": [
                 1
               ]
             },
             {
-              "text": "During meals, the client sits upright at 90 degrees and the UAP reminds him to turn his head to the right to scan his whole tray",
+              "text": "During meals, the client sits upright at 90 degrees and the UAP gives reminders to turn the head to the right to scan the whole tray",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -526,19 +551,24 @@
           "firstColumnHeader": "Observed Action"
         },
         "preamble": "The nurse has reviewed the Diagnostic Results from 1025, the Nurses' Notes from 1030 and Day 7 0800, and the Vital Signs from Day 7 0800.",
-        "explanation": "<b>Effective:</b><br><br><b>Approaching from the left, call light at the left hand:</b> with a right homonymous hemianopsia and right-sided weakness, approaching from the intact (left) side avoids startling him, and he can see and reach the call light with his stronger hand.<br><br><b>Yes/no questions, extra time, picture board:</b> in expressive (Broca's) aphasia, comprehension is relatively preserved but speech production is impaired. Simple questions, not rushing or finishing his sentences, and a communication board reduce frustration.<br><br><b>Upright at 90 degrees, turning the head to the right to scan the tray:</b> sitting upright lowers aspiration risk, and teaching the client to turn his head toward the blind field (visual scanning) compensates for the hemianopsia so he sees all his food.<br><br><b>Ineffective:</b><br><br><b>Thin liquids through a straw:</b> the swallowing assessment prescribed mildly thick liquids, because thin liquids are the easiest to aspirate. Straws send liquid quickly to the back of the throat before the swallow is triggered, which further raises the risk of aspiration.<br><br><b>Pulling under the weak arm:</b> pulling on a weak or flaccid arm can cause shoulder (glenohumeral) subluxation and brachial plexus injury. A gait belt is used, and the weak arm is supported (sling or pillow)."
+        "explanation": "<b>Effective:</b><br><br><b>Approaching from the left, call light at the left hand:</b> with a right homonymous hemianopsia and right-sided weakness, approaching from the intact (left) side avoids startling the client, who can see and reach the call light with the stronger hand.<br><br><b>Yes/no questions, extra time, picture board:</b> in expressive (Broca's) aphasia, comprehension is relatively preserved but speech production is impaired. Simple questions, not rushing or finishing the client's sentences, and a communication board reduce frustration.<br><br><b>Upright at 90 degrees, turning the head to the right to scan the tray:</b> sitting upright lowers aspiration risk, and teaching the client to turn the head toward the blind field (visual scanning) compensates for the hemianopsia so that all the food is seen.<br><br><b>Ineffective:</b><br><br><b>Thin liquids through a straw:</b> the swallowing assessment prescribed mildly thick liquids, because thin liquids are the easiest to aspirate. Straws send liquid quickly to the back of the throat before the swallow is triggered, which further raises the risk of aspiration.<br><br><b>Pulling under the weak arm:</b> pulling on a weak or flaccid arm can cause shoulder (glenohumeral) subluxation and brachial plexus injury. A gait belt is used, and the weak arm is supported (sling or pillow)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0950:</span><span class=\"nurse-note-text\">BP 176/98 mm Hg after labetalol 10 mg IV at 0945. Alteplase 7.4 mg IV bolus given at 0952, followed by the 60-minute infusion on a dedicated line. Neurological checks and vital signs every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">23 minutes into the infusion, the client suddenly becomes restless, groans, and clutches the left side of his head with his left hand. Does not open his eyes to voice; opens them to painful stimuli, localizes to painful stimuli, and makes incomprehensible sounds (Glasgow Coma Scale 9, was 14). Vomited 150 mL of clear fluid. Left pupil 6 mm and sluggish to light; right pupil 3 mm and brisk. Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Alteplase stopped at 1016 (about 33 mg given). Cryoprecipitate 10 units and tranexamic acid 1 g IV given. Hypertonic saline and an IV antihypertensive infusion started as prescribed. Thrombectomy cancelled. Transferred to the neurological intensive care unit.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 0800:</span><span class=\"nurse-note-text\">Transferred from the neurological ICU to the stroke unit on Day 5. Neurologically stable for 72 hours; alert, follows commands. Residual right-sided weakness (right arm 3/5, right leg 4/5), right homonymous hemianopsia, and expressive aphasia that is slowly improving. Speech-language pathology swallowing assessment (Day 6): oropharyngeal dysphagia; soft diet with mildly thick liquids. Wife at the bedside, eager to help with his care. Rehabilitation plan of care in progress.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0952:</span><span class=\"nurse-note-text\">The BP is 176/98 mm Hg after labetalol 10 mg IV was given at 0945. The alteplase 7.4 mg IV bolus was given, and the 60-minute infusion was started on a dedicated line. Neurological checks and vital signs are being done every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client suddenly became restless, groaned, and clutched the left side of the head with the left hand 23 minutes after the alteplase was started. The client does not open the eyes to voice. The client opens the eyes to a painful stimulus, localizes the stimulus, and makes incomprehensible sounds. The Glasgow Coma Scale score is 9 (it was 14). The client vomited 150 mL of clear fluid. The left pupil is 6 mm and sluggish to light, and the right pupil is 3 mm and brisk. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The alteplase was stopped at 1016, after about 33 mg had been given. Cryoprecipitate 10 units and tranexamic acid 1 g IV were given. Hypertonic saline and an IV antihypertensive infusion were started as prescribed. The thrombectomy was cancelled. The client was transferred to the neurological intensive care unit.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 0800:</span><span class=\"nurse-note-text\">The client was transferred from the neurological intensive care unit to the stroke unit on Day 5 and has been neurologically stable for 72 hours. The client is alert and follows commands. There is residual right-sided weakness (right arm 3/5, right leg 4/5), right homonymous hemianopsia, and expressive aphasia that is slowly improving. The speech-language pathologist's swallowing assessment on Day 6 showed oropharyngeal dysphagia, and the client has a soft diet with mildly thick liquids. The client's wife is at the bedside and is eager to help with care. The rehabilitation plan of care is in progress.</span></p>"
           },
           {
             "id": "hp",
-            "title": "History and Physical",
-            "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
           },
           {
             "id": "vs",
@@ -568,8 +598,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "68-year-old male client with atrial fibrillation who stopped apixaban presents with sudden expressive aphasia and right-sided weakness (left MCA ischemic stroke); thrombolysis eligibility, BP control, care during alteplase, symptomatic intracerebral hemorrhage during the infusion, and rehabilitation safety (dysphagia, hemianopsia, aphasia, transfers).",
   "authorReview": {
-    "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The History and Physical tab is now the Health History. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. The 0950 note mentioned the bolus given at 0952, so the note is now timed 0952. He/his was removed. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

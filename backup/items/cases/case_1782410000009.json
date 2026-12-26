@@ -8,16 +8,21 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that may have contributed to the client's seizure.",
+        "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that may have contributed to the client's seizure.",
         "type": "highlight",
         "options": [],
         "preamble": "",
         "explanation": "<b>Possible contributors (triggers):</b><br><br><b>Missed antiseizure medication:</b> the most common cause of a breakthrough seizure. Levetiracetam levels fall within a day or two of stopping it.<br><br><b>Sleep deprivation:</b> one of the strongest seizure triggers; exam periods are a common time for breakthrough seizures in students.<br><br><b>Alcohol:</b> heavy drinking, and the withdrawal period the next day, lower the seizure threshold.<br><br><b>Skipped meals:</b> low blood glucose and missed routines can trigger seizures.<br><br><b>Not contributors here:</b> a usual amount of coffee, ordinary lighting (flashing or flickering lights affect only people with photosensitive epilepsy) and regular exercise. The tongue bite is a result of the seizure, not a cause.<br><br><b>What a seizure is:</b> a sudden, abnormal, excessive electrical discharge of a group of neurons that changes movement, sensation, awareness or behaviour. Epilepsy is a tendency to have recurrent unprovoked seizures.",
         "highlightTabs": [
           {
-            "id": "ht1",
-            "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}. Has been {studying for final exams, sleeping about 4 hours a night for the past week|correct}. {Drank 5 beers at a friend's party last night|correct}. {Skipped breakfast and lunch today|correct}. {Had a coffee before going to the library}. The library has {ordinary overhead lighting}. {Exercises at the campus gym 3 times a week}. Before today, her last seizure was 14 months ago. Now alert and oriented; {sore tongue with a small bite on the right side}; muscles ache.</span></p>"
+            "id": "hp1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}.</p><p><b>Past week:</b> The client has been {studying for final exams and sleeping about 4 hours a night for the past week|correct}.</p><p><b>Before the seizure:</b> The client {drank 5 beers at a friend's party last night|correct}. The client {skipped breakfast and lunch today|correct} and {had a coffee before going to the library}. The library has {ordinary overhead lighting}.</p><p><b>Social history:</b> The client {exercises at the campus gym 3 times a week}.</p>"
+          },
+          {
+            "id": "hp2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The {tongue is sore, with a small bite on the right side}.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           }
         ],
         "maxCorrectSelections": null,
@@ -27,19 +32,19 @@
             "reason": "Missed medication is the most common cause of a breakthrough seizure."
           },
           {
-            "phrase": "studying for final exams, sleeping about 4 hours a night for the past week",
+            "phrase": "studying for final exams and sleeping about 4 hours a night for the past week",
             "reason": "Lack of sleep is one of the strongest seizure triggers."
           },
           {
-            "phrase": "Drank 5 beers at a friend's party last night",
+            "phrase": "drank 5 beers at a friend's party last night",
             "reason": "Alcohol, and the withdrawal period the next day, lower the seizure threshold."
           },
           {
-            "phrase": "Skipped breakfast and lunch today",
+            "phrase": "skipped breakfast and lunch today",
             "reason": "Low blood glucose and missed routines can trigger seizures."
           },
           {
-            "phrase": "Had a coffee before going to the library",
+            "phrase": "had a coffee before going to the library",
             "reason": "A usual amount of coffee is not a likely trigger."
           },
           {
@@ -47,11 +52,11 @@
             "reason": "Only flashing or flickering light affects people with photosensitive epilepsy."
           },
           {
-            "phrase": "Exercises at the campus gym 3 times a week",
+            "phrase": "exercises at the campus gym 3 times a week",
             "reason": "Regular exercise is not a trigger."
           },
           {
-            "phrase": "sore tongue with a small bite on the right side",
+            "phrase": "tongue is sore, with a small bite on the right side",
             "reason": "A result of the seizure, not a cause."
           }
         ]
@@ -61,7 +66,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -75,7 +90,7 @@
     {
       "step": 2,
       "question": {
-        "stem": "The client's roommate has witnessed several of her seizures and describes them to the nurse. For each description, click to specify the type of seizure it is most consistent with.",
+        "stem": "The client's university roommate has witnessed several of the client's seizures and describes them to the nurse. For each description, click to specify the type of seizure it is most consistent with.",
         "type": "matrix_mc",
         "matrix": {
           "rows": [
@@ -131,7 +146,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -174,19 +199,19 @@
             {
               "options": [
                 {
-                  "text": "she has a sore tongue",
+                  "text": "the client has a sore tongue",
                   "correct": false
                 },
                 {
-                  "text": "her vital signs are abnormal",
+                  "text": "the vital signs are abnormal",
                   "correct": false
                 },
                 {
-                  "text": "her levetiracetam levels are low, so another seizure may occur",
+                  "text": "the levetiracetam level is low, so another seizure may occur",
                   "correct": true
                 },
                 {
-                  "text": "she exercises at the gym",
+                  "text": "the client exercises at the gym",
                   "correct": false
                 }
               ],
@@ -199,7 +224,7 @@
                   "correct": false
                 },
                 {
-                  "text": "taking her antiseizure medication every day without running out",
+                  "text": "taking the antiseizure medication every day without running out",
                   "correct": true
                 },
                 {
@@ -216,14 +241,24 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Risk for injury and aspiration:</b> until her medication level is restored, she may have another seizure. During a tonic-clonic seizure she could fall, strike her head or limbs, or aspirate saliva or vomit, so safety is the first priority.<br><br><b>Teaching priority:</b> running out of medication was the main trigger; daily adherence, refills before the supply ends, and a plan for missed doses prevent most breakthrough seizures. Sleep, alcohol and meals are taught next. Caffeine in moderation, ordinary lighting and exercise are not problems for her."
+        "explanation": "<b>Risk for injury and aspiration:</b> until the medication level is restored, the client may have another seizure. During a tonic-clonic seizure the client could fall, strike the head or limbs, or aspirate saliva or vomit, so safety is the first priority.<br><br><b>Teaching priority:</b> running out of medication was the main trigger; daily adherence, refills before the supply ends, and a plan for missed doses prevent most breakthrough seizures. Sleep, alcohol and meals are taught next. Caffeine in moderation, ordinary lighting and exercise are not problems for this client."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -249,15 +284,15 @@
             "correct": false
           },
           {
-            "text": "Take her temperature with an oral glass thermometer",
+            "text": "Take the temperature with an oral glass thermometer",
             "correct": false
           },
           {
-            "text": "Have her shower with the bathroom door unlocked and a nurse nearby, rather than take a tub bath",
+            "text": "Have the client shower with the bathroom door unlocked and a nurse nearby, rather than take a tub bath",
             "correct": true
           },
           {
-            "text": "Remove nearby objects that could injure her, such as the bedside table",
+            "text": "Remove nearby objects that could injure the client, such as the bedside table",
             "correct": true
           },
           {
@@ -265,7 +300,7 @@
             "correct": true
           },
           {
-            "text": "Apply wrist restraints while she sleeps",
+            "text": "Apply wrist restraints while the client sleeps",
             "correct": false
           },
           {
@@ -274,14 +309,24 @@
           }
         ],
         "preamble": "The nurse has reviewed the Provider Orders.",
-        "explanation": "<b>Include:</b> a low bed with padded rails prevents falls and injury. Oxygen and suction support the airway after a seizure. A patent IV lets the nurse give lorazepam quickly if a seizure lasts 5 minutes or more. Showers with someone nearby are safer than tub baths (drowning risk). Hazards near the bed are moved away.<br><br><b>Do not include:</b> nothing is placed in the mouth during a seizure; a tongue blade can break teeth, cause airway obstruction or injure the nurse. Oral temperatures are avoided, especially with glass or breakable thermometers, because she could bite down during a seizure; tympanic, temporal or axillary routes are used. Restraints cause injury and are not used."
+        "explanation": "<b>Include:</b> a low bed with padded rails prevents falls and injury. Oxygen and suction support the airway after a seizure. A patent IV lets the nurse give lorazepam quickly if a seizure lasts 5 minutes or more. Showers with someone nearby are safer than tub baths (drowning risk). Hazards near the bed are moved away.<br><br><b>Do not include:</b> nothing is placed in the mouth during a seizure; a tongue blade can break teeth, cause airway obstruction or injure the nurse. Oral temperatures are avoided, especially with glass or breakable thermometers, because the client could bite down during a seizure; tympanic, temporal or axillary routes are used. Restraints cause injury and are not used."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -303,8 +348,8 @@
         "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client's progress.",
         "type": "bowtie",
         "options": [],
-        "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0610.",
-        "explanation": "<b>Condition:</b> the smell of burning rubber (an aura, a focal aware seizure) followed by loss of consciousness, stiffening and rhythmic jerking of all limbs is a focal seizure that spread to a bilateral tonic-clonic seizure.<br><br><b>Actions:</b> turning her onto her side lets saliva drain and keeps the tongue from blocking the airway; a pillow or padding protects her head. Timing the seizure is essential: a seizure lasting 5 minutes or more is an emergency, and the prescribed lorazepam is given. Nothing is put in the mouth, and her movements are not restrained (injury risk). Nothing is given by mouth until she is fully awake and can swallow.<br><br><b>Parameters:</b> airway and breathing (respiratory pattern, oxygen saturation; suction and oxygen as needed) and level of consciousness and orientation through the postictal period (asking her name and location). The nurse documents the aura, time of onset, the movements, duration, incontinence or injury, and the length of the postictal period, and notifies the provider.",
+        "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0608.",
+        "explanation": "<b>Condition:</b> the smell of burning rubber (an aura, a focal aware seizure) followed by loss of consciousness, stiffening and rhythmic jerking of all limbs is a focal seizure that spread to a bilateral tonic-clonic seizure.<br><br><b>Actions:</b> turning the client onto the side lets saliva drain and keeps the tongue from blocking the airway; a pillow or padding protects the head. Timing the seizure is essential: a seizure lasting 5 minutes or more is an emergency, and the prescribed lorazepam is given. Nothing is put in the mouth, and the client's movements are not restrained (injury risk). Nothing is given by mouth until the client is fully awake and can swallow.<br><br><b>Parameters:</b> airway and breathing (respiratory pattern, oxygen saturation; suction and oxygen as needed) and level of consciousness and orientation through the postictal period (asking for name and location). The nurse documents the aura, time of onset, the movements, duration, incontinence or injury, and the length of the postictal period, and notifies the provider.",
         "bowtieParams": [
           {
             "text": "Urine specific gravity",
@@ -329,7 +374,7 @@
         ],
         "bowtieActions": [
           {
-            "text": "Give her sips of water",
+            "text": "Give sips of water",
             "correct": false
           },
           {
@@ -337,15 +382,15 @@
             "correct": true
           },
           {
-            "text": "Hold her arms and legs still",
+            "text": "Hold the arms and legs still",
             "correct": false
           },
           {
-            "text": "Turn her onto her side and protect her head",
+            "text": "Turn the client onto the side and protect the head",
             "correct": true
           },
           {
-            "text": "Insert an oral airway between her teeth",
+            "text": "Insert an oral airway between the teeth",
             "correct": false
           }
         ],
@@ -379,7 +424,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0608:</span><span class=\"nurse-note-text\">The client called out, “I smell burning rubber.” The whole body then stiffened, and now both arms and legs are jerking rhythmically. The client is lying in bed and is unresponsive. There is frothy saliva at the mouth. The nurse was called to the room at 0607 by the client in the next bed.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -459,14 +514,24 @@
           "firstColumnHeader": "Statement"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0614, 0630 and 0715 and Day 3 1000.",
-        "explanation": "<b>Understanding:</b> reminders and early refills support adherence, the most important way to prevent seizures. In Canada, provincial licensing rules restrict driving after a seizure; the neurologist advises when she may drive. Friends who know seizure first aid (side-lying, timing, call 9-1-1 at 5 minutes, or if she is injured or does not wake up) keep her safe. Swimming with a knowledgeable companion and wearing a medical alert bracelet are standard safety measures.<br><br><b>Needs further teaching:</b> doubling a missed dose can cause side effects (drowsiness, dizziness); she follows the pharmacist's instructions, usually taking the missed dose when she remembers unless the next one is due soon. Sleep deprivation is a trigger even when medications are taken; regular sleep is part of seizure control. The nurse also offers support for coping with stigma and with exam stress (campus health services, Epilepsy Canada resources)."
+        "explanation": "<b>Understanding:</b> reminders and early refills support adherence, the most important way to prevent seizures. In Canada, provincial licensing rules restrict driving after a seizure; the neurologist advises when the client may drive. Friends who know seizure first aid (side-lying, timing, call 9-1-1 at 5 minutes, or if the client is injured or does not wake up) help keep the client safe. Swimming with a knowledgeable companion and wearing a medical alert bracelet are standard safety measures.<br><br><b>Needs further teaching:</b> doubling a missed dose can cause side effects (drowsiness, dizziness); the client follows the pharmacist's instructions, usually taking the missed dose when remembered unless the next one is due soon. Sleep deprivation is a trigger even when medications are taken; regular sleep is part of seizure control. The nurse also offers support for coping with stigma and with exam stress (campus health services, Epilepsy Canada resources)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">Seizure stopped at 0609 (2 minutes). Turned to her left side; oral suction for saliva; oxygen 2 L/min by nasal cannula; SpO₂ 96%. Postictal and drowsy. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0630:</span><span class=\"nurse-note-text\">The client is drowsy and oriented to person only.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0715:</span><span class=\"nurse-note-text\">The client is oriented × 4.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">No further seizures. Pharmacist arranged a 3-month supply and automatic refills. Discharge today. The nurse reviews the teaching with the client; her roommate is present.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0608:</span><span class=\"nurse-note-text\">The client called out, “I smell burning rubber.” The whole body then stiffened, and now both arms and legs are jerking rhythmically. The client is lying in bed and is unresponsive. There is frothy saliva at the mouth. The nurse was called to the room at 0607 by the client in the next bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">The seizure stopped at 0609, after 2 minutes. The client was turned to the left side, saliva was suctioned from the mouth, and oxygen was applied at 2 L/min by nasal cannula. The SpO₂ is 96%. The client is postictal and drowsy. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0630:</span><span class=\"nurse-note-text\">The client is drowsy and oriented to person only.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0715:</span><span class=\"nurse-note-text\">The client is oriented to person, place, time, and situation.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The client has had no further seizures. The pharmacist arranged a 3-month supply of levetiracetam and automatic refills. The client will be discharged today. The nurse is reviewing the teaching with the client, and the client's university roommate is present.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
           },
           {
             "id": "vs",
@@ -486,8 +551,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "20-year-old university student with epilepsy admitted after a breakthrough tonic-clonic seizure: seizure triggers (missed medication, sleep loss, alcohol, missed meals), describing and classifying seizures from witness accounts, seizure precautions, care during and after a seizure (bow-tie), documentation, and self-management teaching.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. The seizure in the library is now “today” (it said this morning), because skipping lunch is one of the findings that contributed to it. The Day 2 0610 note described a seizure in progress, but the next note says that it stopped at 0609, so the note is now timed 0608. The person who called the nurse was “the roommate in the next bed”; this is now “the client in the next bed”, so that it is not confused with the university roommate. She/her was removed; the roommate's statements still say “she”. The other facts and the answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

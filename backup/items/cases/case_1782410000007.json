@@ -8,16 +8,21 @@
     {
       "step": 1,
       "question": {
-        "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
+        "stem": "The nurse reviews the Nurses' Notes, the Physical Assessment, and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
         "type": "highlight",
         "options": [],
         "preamble": "",
-        "explanation": "<b>Require follow-up:</b><br><br><b>Sudden one-sided hand weakness and numbness with jumbled speech that cleared in 15 minutes:</b> these are stroke warning signs. Even though they have gone, the nurse treats them as a possible transient ischemic attack (TIA) and records when they started and stopped (last known well: before 0730).<br><br><b>Irregular pulse:</b> may be atrial fibrillation, a common source of clots that travel to the brain; the nurse counts the apical pulse for a full minute and reports it.<br><br><b>BP 172/96 mm Hg after stopping amlodipine:</b> uncontrolled hypertension is the most important modifiable stroke risk factor. Stopping a medication because of a side effect without telling the provider is a teaching need.<br><br><b>Smoking:</b> a modifiable risk factor that damages blood vessels and makes blood clot more easily.<br><br><b>Do not require follow-up now:</b> her normal neurological assessment today (alert, clear speech, symmetrical smile, equal grips), temperature, respirations, oxygen saturation and capillary glucose. A normal glucose also rules out hypoglycemia as the cause of the episode.",
+        "explanation": "<b>Require follow-up:</b><br><br><b>Sudden one-sided hand weakness and numbness with jumbled speech that cleared in 15 minutes:</b> these are stroke warning signs. Even though they have gone, the nurse treats them as a possible transient ischemic attack (TIA) and records when they started and stopped (last known well: before 0730).<br><br><b>Irregular pulse:</b> may be atrial fibrillation, a common source of clots that travel to the brain; the nurse counts the apical pulse for a full minute and reports it.<br><br><b>BP 172/96 mm Hg after stopping amlodipine:</b> uncontrolled hypertension is the most important modifiable stroke risk factor. Stopping a medication because of a side effect without telling the provider is a teaching need.<br><br><b>Smoking:</b> a modifiable risk factor that damages blood vessels and makes blood clot more easily.<br><br><b>Do not require follow-up now:</b> the normal neurological assessment today (alert, clear speech, symmetrical smile, equal grips), temperature, respirations, oxygen saturation and capillary glucose. A normal glucose also rules out hypoglycemia as the cause of the episode.",
         "highlightTabs": [
           {
-            "id": "ht1",
+            "id": "hp1",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, {her right hand suddenly went numb and weak and she dropped her toothbrush|correct}, and {her words came out jumbled for about 15 minutes|correct}; then she felt “back to normal.” She did not call anyone. {Alert and oriented × 4}; {speech clear}; {smile symmetrical}; {hand grips equal and strong}. She {stopped taking her amlodipine 2 months ago because of ankle swelling|correct} and did not tell her provider. {Smokes 1 pack of cigarettes per day|correct}. Has type 2 diabetes managed with metformin; {capillary glucose 7.8 mmol/L}. {Brought her grandson to the clinic for his immunizations}.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, {the right hand suddenly went numb and weak and the client dropped the toothbrush|correct}. The client also reports that {words came out jumbled for about 15 minutes|correct}. The client then felt “back to normal” and did not call anyone. The client {stopped taking amlodipine 2 months ago because of ankle swelling|correct} and did not tell the provider. The client {smokes 1 pack of cigarettes per day|correct} and takes metformin for type 2 diabetes. The client {brought a grandson to the clinic for immunizations}.</span></p>"
+          },
+          {
+            "id": "hp2",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is {alert and oriented to person, place, time, and situation}. {Speech is clear.} {The smile is symmetrical.} {The hand grips are equal and strong.}</p><p><b>Blood glucose:</b> The {capillary glucose is 7.8 mmol/L}.</p>"
           },
           {
             "id": "ht2",
@@ -28,44 +33,44 @@
         "maxCorrectSelections": null,
         "highlightReasons": [
           {
-            "phrase": "her right hand suddenly went numb and weak and she dropped her toothbrush",
+            "phrase": "the right hand suddenly went numb and weak and the client dropped the toothbrush",
             "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
           },
           {
-            "phrase": "her words came out jumbled for about 15 minutes",
+            "phrase": "words came out jumbled for about 15 minutes",
             "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
           },
           {
-            "phrase": "Alert and oriented × 4",
-            "reason": "Normal today."
-          },
-          {
-            "phrase": "speech clear",
-            "reason": "Normal today."
-          },
-          {
-            "phrase": "smile symmetrical",
-            "reason": "Normal today."
-          },
-          {
-            "phrase": "hand grips equal and strong",
-            "reason": "Normal today."
-          },
-          {
-            "phrase": "stopped taking her amlodipine 2 months ago because of ankle swelling",
+            "phrase": "stopped taking amlodipine 2 months ago because of ankle swelling",
             "reason": "Untreated hypertension, and a teaching need about reporting side effects."
           },
           {
-            "phrase": "Smokes 1 pack of cigarettes per day",
+            "phrase": "smokes 1 pack of cigarettes per day",
             "reason": "A modifiable stroke risk factor."
           },
           {
-            "phrase": "capillary glucose 7.8 mmol/L",
-            "reason": "Rules out hypoglycemia as the cause of the episode."
+            "phrase": "brought a grandson to the clinic for immunizations",
+            "reason": "Background information."
           },
           {
-            "phrase": "Brought her grandson to the clinic for his immunizations",
-            "reason": "Background information."
+            "phrase": "alert and oriented to person, place, time, and situation",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "Speech is clear.",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "The smile is symmetrical.",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "The hand grips are equal and strong.",
+            "reason": "Normal today."
+          },
+          {
+            "phrase": "capillary glucose is 7.8 mmol/L",
+            "reason": "Rules out hypoglycemia as the cause of the episode."
           },
           {
             "phrase": "T 36.8° C",
@@ -94,7 +99,12 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -183,7 +193,12 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -193,7 +208,7 @@
           {
             "id": "hx",
             "title": "Health History",
-            "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+            "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
           }
         ],
         "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -252,19 +267,19 @@
             {
               "options": [
                 {
-                  "text": "arranges for her to be assessed in an emergency department today",
+                  "text": "arranges for the client to be assessed in an emergency department today",
                   "correct": true
                 },
                 {
-                  "text": "books a follow-up appointment with her primary care provider next week",
+                  "text": "books a follow-up appointment with the primary care provider next week",
                   "correct": false
                 },
                 {
-                  "text": "teaches her to rest and call the clinic if the symptoms return",
+                  "text": "teaches the client to rest and call the clinic if the symptoms return",
                   "correct": false
                 },
                 {
-                  "text": "restarts her amlodipine from her supply at home",
+                  "text": "restarts the amlodipine from the client's supply at home",
                   "correct": false
                 }
               ],
@@ -273,14 +288,19 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Transient ischemic attack:</b> sudden focal symptoms (one-sided weakness and numbness, speech disturbance) that resolved completely within minutes, with a normal glucose, fit a TIA rather than hypoglycemia, migraine or anxiety.<br><br><b>Priority:</b> the risk of a disabling stroke is highest in the first 48 hours after a TIA, especially when the symptoms included weakness or speech problems. Canadian stroke guidelines direct these clients to an emergency department <b>the same day</b> for brain and vessel imaging, an ECG for atrial fibrillation, and prompt preventive treatment. Diet, smoking and the medication side effect are all important, but they come after this immediate safety need.<br><br><b>Why not the others:</b> waiting a week for an appointment loses the window when preventive treatment helps most. Restarting a medication is a provider decision. Telling her to call the clinic delays care; if symptoms return, she calls 9-1-1."
+        "explanation": "<b>Transient ischemic attack:</b> sudden focal symptoms (one-sided weakness and numbness, speech disturbance) that resolved completely within minutes, with a normal glucose, fit a TIA rather than hypoglycemia, migraine or anxiety.<br><br><b>Priority:</b> the risk of a disabling stroke is highest in the first 48 hours after a TIA, especially when the symptoms included weakness or speech problems. Canadian stroke guidelines direct these clients to an emergency department <b>the same day</b> for brain and vessel imaging, an ECG for atrial fibrillation, and prompt preventive treatment. Diet, smoking and the medication side effect are all important, but they come after this immediate safety need.<br><br><b>Why not the others:</b> waiting a week for an appointment loses the window when preventive treatment helps most. Restarting a medication is a provider decision. Telling the client to call the clinic delays care; if symptoms return, the client calls 9-1-1."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -290,7 +310,7 @@
           {
             "id": "hx",
             "title": "Health History",
-            "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+            "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
           }
         ],
         "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -299,27 +319,27 @@
     {
       "step": 4,
       "question": {
-        "stem": "The provider agrees that the client should go to the emergency department now. Which actions should the nurse include before she leaves the clinic? <b>Select all that apply.</b>",
+        "stem": "The provider agrees that the client should go to the emergency department now. Which actions should the nurse include before the client leaves the clinic? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
-            "text": "Give her an aspirin from the clinic supply to take on the way",
+            "text": "Give the client an aspirin from the clinic supply to take on the way",
             "correct": false
           },
           {
-            "text": "Teach her and her daughter the FAST signs of stroke and to call 9-1-1 if any return",
+            "text": "Teach the client and the client's daughter the FAST signs of stroke and to call 9-1-1 if any return",
             "correct": true
           },
           {
-            "text": "Tell her she should not drive herself to the emergency department",
+            "text": "Tell the client not to drive to the emergency department",
             "correct": true
           },
           {
-            "text": "Send a list of her medications, including the amlodipine she stopped",
+            "text": "Send a list of the client's medications, including the amlodipine that was stopped",
             "correct": true
           },
           {
-            "text": "Ask her to come back to the clinic tomorrow if she still feels well",
+            "text": "Ask the client to come back to the clinic tomorrow if still feeling well",
             "correct": false
           },
           {
@@ -331,19 +351,24 @@
             "correct": true
           },
           {
-            "text": "Reassure her that no further testing is needed because her symptoms are gone",
+            "text": "Reassure the client that no further testing is needed because the symptoms are gone",
             "correct": false
           }
         ],
         "preamble": "",
-        "explanation": "<b>Include:</b> a new neurological event can recur on the way, so she does not drive. The times of onset and resolution guide the emergency team (and would determine eligibility for clot-dissolving treatment if a stroke followed). <b>FAST</b> (Heart & Stroke Foundation of Canada): <b>F</b>ace drooping, <b>A</b>rm weakness (cannot raise both arms), <b>S</b>peech jumbled or slurred, <b>T</b>ime to call 9-1-1 right away; she and her family must not wait to see whether symptoms pass. A medication list and a nurse-to-nurse report support safe handover of care.<br><br><b>Do not include:</b> aspirin is not given until a hemorrhage has been ruled out and a provider prescribes it. Resolved symptoms do not mean she is safe; she needs assessment today. Waiting until tomorrow delays care in the highest-risk period."
+        "explanation": "<b>Include:</b> a new neurological event can recur on the way, so the client does not drive. The times of onset and resolution guide the emergency team (and would determine eligibility for clot-dissolving treatment if a stroke followed). <b>FAST</b> (Heart & Stroke Foundation of Canada): <b>F</b>ace drooping, <b>A</b>rm weakness (cannot raise both arms), <b>S</b>peech jumbled or slurred, <b>T</b>ime to call 9-1-1 right away; the client and family must not wait to see whether symptoms pass. A medication list and a nurse-to-nurse report support safe handover of care.<br><br><b>Do not include:</b> aspirin is not given until a hemorrhage has been ruled out and a provider prescribes it. Resolved symptoms do not mean that the client is safe; the client needs assessment today. Waiting until tomorrow delays care in the highest-risk period."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -353,7 +378,7 @@
           {
             "id": "hx",
             "title": "Health History",
-            "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+            "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
           }
         ],
         "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -430,14 +455,19 @@
           "firstColumnHeader": "Teaching Point"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 4 1000 and the Vital Signs from Day 4 1000.",
-        "explanation": "<b>Include:</b> apixaban protects against clots from atrial fibrillation only if it is taken regularly; it is taken twice a day about 12 hours apart. It increases bleeding risk, so the client learns the signs of bleeding to report and uses a soft toothbrush and an electric razor. Many herbal products (for example, ginkgo, garlic and St. John's wort) change bleeding risk or drug levels. Stopping smoking is one of the most effective ways to lower stroke risk; provincial cessation programs offer counselling and nicotine replacement.<br><br><b>Do not include:</b> a missed apixaban dose is taken as soon as it is remembered on the same day, then the usual schedule continues; doses are never doubled. NSAIDs such as ibuprofen add to bleeding risk; acetaminophen is preferred. Stopping her antihypertensive on her own is what happened with the amlodipine; she reports side effects (an ACE inhibitor can cause a dry cough) so the provider can change the drug."
+        "explanation": "<b>Include:</b> apixaban protects against clots from atrial fibrillation only if it is taken regularly; it is taken twice a day about 12 hours apart. It increases bleeding risk, so the client learns the signs of bleeding to report and uses a soft toothbrush and an electric razor. Many herbal products (for example, ginkgo, garlic and St. John's wort) change bleeding risk or drug levels. Stopping smoking is one of the most effective ways to lower stroke risk; provincial cessation programs offer counselling and nicotine replacement.<br><br><b>Do not include:</b> a missed apixaban dose is taken as soon as it is remembered on the same day, then the usual schedule continues; doses are never doubled. NSAIDs such as ibuprofen add to bleeding risk; acetaminophen is preferred. Stopping an antihypertensive without telling the provider is what happened with the amlodipine; the client reports side effects (an ACE inhibitor can cause a dry cough) so the provider can change the drug."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Client returns to the clinic after 1 night in hospital. Diagnosis: TIA; ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. New medications: apixaban 5 mg PO twice daily, perindopril 4 mg PO daily (replaces amlodipine), atorvastatin 40 mg PO daily. Referral to the stroke prevention clinic in 2 weeks. She asks the nurse to “go over the new pills and what I need to change.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client returned to the clinic after 1 night in hospital. The diagnosis was a transient ischemic attack (TIA). The ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. The new medications are apixaban 5 mg by mouth twice daily, perindopril 4 mg by mouth daily (replaces amlodipine), and atorvastatin 40 mg by mouth daily. The client was referred to the stroke prevention clinic, to be seen in 2 weeks. The client asks the nurse to “go over the new pills and what I need to change.”</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -447,7 +477,7 @@
           {
             "id": "hx",
             "title": "Health History",
-            "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+            "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
           }
         ],
         "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -496,7 +526,7 @@
               ]
             },
             {
-              "text": "Describes the FAST signs and says she would call 9-1-1",
+              "text": "Describes the FAST signs and would call 9-1-1",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -510,14 +540,19 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Month 3 1000 and the Vital Signs from Month 3 1000.",
-        "explanation": "<b>Outcomes met:</b> her BP is now within the target (below 130/80 mm Hg for most people after a stroke or TIA), she has stopped smoking, she is active on most days, and she can recognize stroke signs and knows to call 9-1-1.<br><br><b>Require follow-up:</b> missed apixaban doses leave her unprotected against clots from atrial fibrillation; the nurse explores the reason and suggests strategies (phone alarm, pill organizer, linking the dose to supper) and informs the provider. An HbA1c of 8.4% is above the usual target of 7% or lower, so diabetes management (diet, activity, medications, follow-up with the diabetes educator) needs attention."
+        "explanation": "<b>Outcomes met:</b> the BP is now within the target (below 130/80 mm Hg for most people after a stroke or TIA), the client has stopped smoking, is active on most days, and can recognize stroke signs and knows to call 9-1-1.<br><br><b>Require follow-up:</b> missed apixaban doses leave the client unprotected against clots from atrial fibrillation; the nurse explores the reason and suggests strategies (phone alarm, pill organizer, linking the dose to supper) and informs the provider. An HbA1c of 8.4% is above the usual target of 7% or lower, so diabetes management (diet, activity, medications, follow-up with the diabetes educator) needs attention."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Client returns to the clinic after 1 night in hospital. Diagnosis: TIA; ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. New medications: apixaban 5 mg PO twice daily, perindopril 4 mg PO daily (replaces amlodipine), atorvastatin 40 mg PO daily. Referral to the stroke prevention clinic in 2 weeks. She asks the nurse to “go over the new pills and what I need to change.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client states: “I quit smoking 6 weeks ago with the patch.” Walks 30 minutes most days with a neighbour. Says she sometimes misses the evening apixaban “a few times a week because I forget.” Describes FAST correctly and says she would call 9-1-1. HbA1c today 8.4%. No bleeding or bruising.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client returned to the clinic after 1 night in hospital. The diagnosis was a transient ischemic attack (TIA). The ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. The new medications are apixaban 5 mg by mouth twice daily, perindopril 4 mg by mouth daily (replaces amlodipine), and atorvastatin 40 mg by mouth daily. The client was referred to the stroke prevention clinic, to be seen in 2 weeks. The client asks the nurse to “go over the new pills and what I need to change.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client states, “I quit smoking 6 weeks ago with the patch.” The client walks for 30 minutes on most days with a neighbour. The client reports missing the evening apixaban “a few times a week because I forget.” The client describes the FAST signs correctly and states that the response would be to call 9-1-1. The HbA1c today is 8.4%. The client reports no bleeding or bruising.</span></p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
           },
           {
             "id": "vs",
@@ -527,7 +562,7 @@
           {
             "id": "hx",
             "title": "Health History",
-            "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+            "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
           }
         ],
         "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -537,8 +572,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "64-year-old female client at a community health clinic who reports a resolved episode of right-hand weakness and jumbled speech: recognizing a TIA, modifiable and non-modifiable stroke risk factors, same-day emergency referral, FAST teaching, anticoagulant and antihypertensive teaching, and evaluation of secondary prevention.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-    "flaggedAt": "2026-12-25T23:00:00.000Z"
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are now in full sentences, and the examination findings in the first note are in a Physical Assessment tab (on every screen). The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. She/her was removed. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
   },
-  "updatedAt": "2026-12-25T20:38:50.065Z"
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

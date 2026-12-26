@@ -36,7 +36,7 @@
             "correct": true
           },
           {
-            "text": "Limits her fluid intake to about 800 mL a day",
+            "text": "Limits fluid intake to about 800 mL a day",
             "correct": true
           },
           {
@@ -44,19 +44,29 @@
             "correct": true
           },
           {
-            "text": "States she has stopped seeing friends and feels like a burden",
+            "text": "Has stopped seeing friends and feels like a burden",
             "correct": true
           }
         ],
         "preamble": "",
-        "explanation": "<b>Require follow-up:</b> new leg weakness, stiffness (spasticity), an unsteady gait and double vision put her at high risk of falling. A post-void residual of 350 mL means her bladder is not emptying (urinary retention), and limiting fluids to avoid accidents concentrates the urine; both raise the risk of a urinary tract infection. Withdrawing from friends and feeling like a burden can signal depression, which is common in MS and needs screening and support. Worsening weakness after a hot shower (heat sensitivity) is important for safety and teaching.<br><br><b>Do not require follow-up now:</b> fingertip numbness that has not changed in 2 years is her baseline (the nurse documents it to compare with later). A normal temperature is expected (and reassuring, because infection and fever can worsen MS symptoms). Reading glasses are unrelated.<br><br><b>Why MS causes these findings:</b> MS is an autoimmune disease in which immune cells attack the myelin of the brain, optic nerves and spinal cord. Inflamed, demyelinated areas (plaques) slow or block nerve conduction, so symptoms depend on where the plaques are: motor weakness and spasticity, double vision, bladder dysfunction, sensory changes and fatigue. In a relapse, new inflammation causes new or worse symptoms over days; they often improve as inflammation settles (remission)."
+        "explanation": "<b>Require follow-up:</b> new leg weakness, stiffness (spasticity), an unsteady gait and double vision put the client at high risk of falling. A post-void residual of 350 mL means that the bladder is not emptying (urinary retention), and limiting fluids to avoid accidents concentrates the urine; both raise the risk of a urinary tract infection. Withdrawing from friends and feeling like a burden can signal depression, which is common in MS and needs screening and support. Worsening weakness after a hot shower (heat sensitivity) is important for safety and teaching.<br><br><b>Do not require follow-up now:</b> fingertip numbness that has not changed in 2 years is the client's baseline (the nurse documents it to compare with later). A normal temperature is expected (and reassuring, because infection and fever can worsen MS symptoms). Reading glasses are unrelated.<br><br><b>Why MS causes these findings:</b> MS is an autoimmune disease in which immune cells attack the myelin of the brain, optic nerves and spinal cord. Inflamed, demyelinated areas (plaques) slow or block nerve conduction, so symptoms depend on where the plaques are: motor weakness and spasticity, double vision, bladder dysfunction, sensory changes and fatigue. In a relapse, new inflammation causes new or worse symptoms over days; they often improve as inflammation settles (remission)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -141,7 +151,17 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -158,7 +178,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "The nurse's priority problem for the client is [[drop0]] because of [[drop1]]. The nurse also addresses her [[drop2]], which increases her risk of [[drop3]].",
+          "text": "The nurse's priority problem for the client is [[drop0]] because of [[drop1]]. The nurse also addresses the client's [[drop2]], which increases the risk of [[drop3]].",
           "dropdowns": [
             {
               "options": [
@@ -184,19 +204,19 @@
             {
               "options": [
                 {
-                  "text": "the numbness of her fingertips",
+                  "text": "the numbness of the fingertips",
                   "correct": false
                 },
                 {
-                  "text": "her normal vital signs",
+                  "text": "the normal vital signs",
                   "correct": false
                 },
                 {
-                  "text": "her leg weakness, unsteady gait, double vision, and nighttime trips to the bathroom",
+                  "text": "leg weakness, unsteady gait, double vision, and nighttime trips to the bathroom",
                   "correct": true
                 },
                 {
-                  "text": "her job as a dental hygienist",
+                  "text": "the client's job as a dental hygienist",
                   "correct": false
                 }
               ],
@@ -230,11 +250,11 @@
                   "correct": false
                 },
                 {
-                  "text": "a pressure injury on her heels",
+                  "text": "a pressure injury on the heels",
                   "correct": false
                 },
                 {
-                  "text": "a urinary tract infection that can worsen her MS symptoms",
+                  "text": "a urinary tract infection that can worsen the MS symptoms",
                   "correct": true
                 },
                 {
@@ -247,14 +267,24 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Risk for falls is the priority:</b> it is an immediate safety threat. A fall could cause a fracture or head injury and set back her recovery and independence. Her weakness, gait, double vision and nocturia together make a fall likely, especially at night.<br><br><b>Urinary retention and low fluid intake</b> come next: they raise the risk of a urinary tract infection, which can worsen MS symptoms and, if untreated, damage the kidneys. Fatigue and mood are also addressed in the plan, but they are not as urgent as her physical safety."
+        "explanation": "<b>Risk for falls is the priority:</b> it is an immediate safety threat. A fall could cause a fracture or head injury and set back the client's recovery and independence. The weakness, gait, double vision and nocturia together make a fall likely, especially at night.<br><br><b>Urinary retention and low fluid intake</b> come next: they raise the risk of a urinary tract infection, which can worsen MS symptoms and, if untreated, damage the kidneys. Fatigue and mood are also addressed in the plan, but they are not as urgent as physical safety."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -276,19 +306,19 @@
             "correct": true
           },
           {
-            "text": "Ask open-ended questions about her mood and coping, and involve her husband if she wishes",
+            "text": "Ask open-ended questions about mood and coping, and involve the client's husband if the client wishes",
             "correct": true
           },
           {
-            "text": "Apply a heating pad to her stiff legs",
+            "text": "Apply a heating pad to the stiff legs",
             "correct": false
           },
           {
-            "text": "Encourage her to stay in bed until the relapse resolves",
+            "text": "Encourage the client to stay in bed until the relapse resolves",
             "correct": false
           },
           {
-            "text": "Insert an indwelling urinary catheter to keep her bladder empty",
+            "text": "Insert an indwelling urinary catheter to keep the bladder empty",
             "correct": false
           },
           {
@@ -305,14 +335,24 @@
           }
         ],
         "preamble": "The nurse has reviewed the Provider Orders.",
-        "explanation": "<b>Include:</b> a low bed, the call bell and a commode or urinal close by reduce night-time falls. Pacing activities with rest conserves energy. A fluid intake of about 2 L a day prevents urinary tract infections; reducing fluids in the evening lessens nocturia. Lukewarm water and a shower chair avoid heat-related weakness and falls. Talking openly about mood, coping and family roles, with the social worker's help, supports her mental health. Physiotherapy (strength, stretching for spasticity, balance, a walking aid) and occupational therapy (energy conservation, home and work adaptations) are part of the team plan.<br><br><b>Do not include:</b> bed rest causes deconditioning and contractures; she stays as active as she safely can. A heating pad can worsen symptoms and can burn skin with reduced sensation. An indwelling catheter greatly raises infection risk; intermittent catheterization (done by the nurse, then by the client) empties the bladder with less risk and supports independence."
+        "explanation": "<b>Include:</b> a low bed, the call bell and a commode or urinal close by reduce night-time falls. Pacing activities with rest conserves energy. A fluid intake of about 2 L a day prevents urinary tract infections; reducing fluids in the evening lessens nocturia. Lukewarm water and a shower chair avoid heat-related weakness and falls. Talking openly about mood, coping and family roles, with the social worker's help, supports the client's mental health. Physiotherapy (strength, stretching for spasticity, balance, a walking aid) and occupational therapy (energy conservation, home and work adaptations) are part of the team plan.<br><br><b>Do not include:</b> bed rest causes deconditioning and contractures; the client stays as active as is safe. A heating pad can worsen symptoms and can burn skin with reduced sensation. An indwelling catheter greatly raises infection risk; intermittent catheterization (done by the nurse, then by the client) empties the bladder with less risk and supports independence."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -335,11 +375,11 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Stay with her and listen to her concerns",
+            "text": "Stay with the client and listen to the client's concerns",
             "correct": true
           },
           {
-            "text": "Hold the next methylprednisolone dose until the provider sees her in the morning",
+            "text": "Hold the next methylprednisolone dose until the provider sees the client in the morning",
             "correct": false
           },
           {
@@ -347,31 +387,41 @@
             "correct": true
           },
           {
-            "text": "Encourage her to walk the hallway alone until she feels tired",
+            "text": "Encourage the client to walk the hallway alone until tired",
             "correct": false
           },
           {
-            "text": "Ask her directly whether she is having thoughts of harming herself or ending her life",
+            "text": "Ask the client directly about thoughts of self-harm or suicide",
             "correct": true
           },
           {
-            "text": "Tell her that steroids always cause these feelings, so she should try to ignore them",
+            "text": "Tell the client that steroids always cause these feelings and to try to ignore them",
             "correct": false
           },
           {
-            "text": "Help her back to bed and offer measures that promote sleep, such as dimming the lights and limiting interruptions",
+            "text": "Help the client back to bed and offer measures that promote sleep, such as dimming the lights and limiting interruptions",
             "correct": true
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 3 0200, the Vital Signs from Day 3 0200 and the Laboratory Results.",
-        "explanation": "<b>Correct:</b> a statement of hopelessness is followed by a direct question about suicidal thoughts; asking does not put the idea in the person's mind, and it guides immediate safety measures (in Canada, the 9-8-8 Suicide Crisis Helpline is also available). Staying with her and listening shows respect and lets her express her fears. High-dose corticosteroids commonly cause insomnia, mood changes, hyperglycemia and raised BP; these are reported so the provider can treat them (for example, insulin for glucose, a sleep aid, giving the dose early in the day). Sleep-promoting measures help.<br><br><b>Incorrect:</b> dismissing her feelings blocks communication and may miss depression or suicide risk. The nurse does not hold a prescribed dose without consulting the provider. Walking alone at night with weak legs and double vision risks a fall."
+        "explanation": "<b>Correct:</b> a statement of hopelessness is followed by a direct question about suicidal thoughts; asking does not put the idea in the person's mind, and it guides immediate safety measures (in Canada, the 9-8-8 Suicide Crisis Helpline is also available). Staying with the client and listening shows respect and lets the client express fears. High-dose corticosteroids commonly cause insomnia, mood changes, hyperglycemia and raised BP; these are reported so the provider can treat them (for example, insulin for glucose, a sleep aid, giving the dose early in the day). Sleep-promoting measures help.<br><br><b>Incorrect:</b> dismissing the client's feelings blocks communication and may miss depression or suicide risk. The nurse does not hold a prescribed dose without consulting the provider. Walking alone at night with weak legs and double vision risks a fall."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">Client awake, sitting on the edge of the bed, crying. Says she has not slept since starting the steroid and feels “wired.” States, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">The client is awake, sitting on the edge of the bed, and crying. The client reports not sleeping since the steroid was started and feeling “wired.” The client states, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -456,14 +506,24 @@
           "firstColumnHeader": "Statement"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 7 1000.",
-        "explanation": "<b>Understanding:</b> clean technique and a regular schedule for self-catheterization prevent infection and overdistension. Signs of a urinary tract infection are reported early, because infection can worsen MS symptoms. Using the walker until physiotherapy advises otherwise prevents falls. Sitting to work and arranging the kitchen are energy-conservation strategies. Continuing counselling supports her coping over the long term.<br><br><b>Needs further teaching:</b> disease-modifying therapies reduce relapses and slow disability; they are continued between relapses, when she feels well, and are changed only with the neurologist. Heat worsens MS symptoms, so errands are planned for the cooler parts of the day, with cooling strategies (air conditioning, cooling vest, cool drinks)."
+        "explanation": "<b>Understanding:</b> clean technique and a regular schedule for self-catheterization prevent infection and overdistension. Signs of a urinary tract infection are reported early, because infection can worsen MS symptoms. Using the walker until physiotherapy advises otherwise prevents falls. Sitting to work and arranging the kitchen are energy-conservation strategies. Continuing counselling supports coping over the long term.<br><br><b>Needs further teaching:</b> disease-modifying therapies reduce relapses and slow disability; they are continued between relapses, when the client feels well, and are changed only with the neurologist. Heat worsens MS symptoms, so errands are planned for the cooler parts of the day, with cooling strategies (air conditioning, cooling vest, cool drinks)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">Client awake, sitting on the edge of the bed, crying. Says she has not slept since starting the steroid and feels “wired.” States, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 1000:</span><span class=\"nurse-note-text\">Leg strength improving; walks on the unit with a 4-wheeled walker and stand-by assistance. Double vision resolved. Performs clean intermittent self-catheterization every 6 hours; residuals 150–250 mL. Drinks about 2 L a day. Has started counselling through the MS clinic; depression screen shows mild symptoms. Discharge home tomorrow. The nurse reviews the discharge teaching with the client and her husband.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">The client is awake, sitting on the edge of the bed, and crying. The client reports not sleeping since the steroid was started and feeling “wired.” The client states, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 1000:</span><span class=\"nurse-note-text\">The client's leg strength is improving, and the client walks on the unit with a 4-wheeled walker and stand-by assistance. The double vision has resolved. The client performs clean intermittent self-catheterization every 6 hours, with residuals of 150 to 250 mL, and drinks about 2 L a day. The client has started counselling through the MS clinic, and the depression screen shows mild symptoms. Discharge home is planned for tomorrow. The nurse is reviewing the discharge teaching with the client and the client's husband.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
           },
           {
             "id": "vs",
@@ -488,7 +548,8 @@
   "disorder": "Unit 7 (Neurological Disorders)",
   "description": "34-year-old female client with a relapse of multiple sclerosis: focused neurological assessment, falls, urinary retention and infection risk, fatigue and heat sensitivity, nursing priorities and an interprofessional plan, mood and safety during high-dose corticosteroids, and discharge teaching for self-catheterization, energy conservation and ongoing therapy.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.3 (nursing care of the patient with MS); pathophysiology kept to the rationales.\n- Different from Unit 7 Stand-alones 2 and 3 (MS teaching evaluation, ataxia care planning): heat and energy conservation appear again but in new situations.\n- Clinician review: methylprednisolone order, post-void residual threshold (300 mL) and self-catheterization interval.",
-    "flaggedAt": "2026-11-02"
-  }
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.3 (nursing care of the patient with MS); pathophysiology kept to the rationales.\n- Different from Unit 7 Stand-alones 2 and 3 (MS teaching evaluation, ataxia care planning): heat and energy conservation appear again but in new situations.\n- Clinician review: methylprednisolone order, post-void residual threshold (300 mL) and self-catheterization interval.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On screen 5, the correct action is now “Ask the client directly about thoughts of self-harm or suicide”. She/her was removed; the husband's statements still say “she”. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
+  },
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

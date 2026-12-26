@@ -24,7 +24,7 @@
             "correct": false
           },
           {
-            "text": "Sleeps in a recliner because he is short of breath lying flat",
+            "text": "Sleeps in a recliner because of shortness of breath when lying flat",
             "correct": true
           },
           {
@@ -49,14 +49,24 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Require follow-up:</b> coughing during meals and a wet voice are signs of <b>dysphagia</b> with aspiration. Losing 4 kg in 2 months shows he is not meeting his nutritional needs (long, tiring meals). Shortness of breath lying flat (orthopnea), morning headaches, daytime sleepiness, shallow breathing and a low SpO₂ suggest <b>weakening breathing muscles</b>, with carbon dioxide building up during sleep. His wife's exhaustion and fear signal <b>caregiver strain</b>, which affects them both.<br><br><b>Expected:</b> twitching muscles (fasciculations) are typical of ALS. Sensation and thinking are usually preserved, as here.<br><br><b>Why:</b> ALS is a progressive disease that destroys <b>upper and lower motor neurons</b> in the brain and spinal cord. Without nerve input, muscles weaken, waste and twitch; weakness spreads to the muscles of speech, swallowing and breathing. Most people live 2 to 5 years after diagnosis, and respiratory failure is the usual cause of death."
+        "explanation": "<b>Require follow-up:</b> coughing during meals and a wet voice are signs of <b>dysphagia</b> with aspiration. Losing 4 kg in 2 months shows that nutritional needs are not being met (long, tiring meals). Shortness of breath lying flat (orthopnea), morning headaches, daytime sleepiness, shallow breathing and a low SpO₂ suggest <b>weakening breathing muscles</b>, with carbon dioxide building up during sleep. The wife's exhaustion and fear signal <b>caregiver strain</b>, which affects them both.<br><br><b>Expected:</b> twitching muscles (fasciculations) are typical of ALS. Sensation and thinking are usually preserved, as here.<br><br><b>Why:</b> ALS is a progressive disease that destroys <b>upper and lower motor neurons</b> in the brain and spinal cord. Without nerve input, muscles weaken, waste and twitch; weakness spreads to the muscles of speech, swallowing and breathing. Most people live 2 to 5 years after diagnosis, and respiratory failure is the usual cause of death."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -104,7 +114,7 @@
               ]
             },
             {
-              "text": "Meals take an hour, and he stops eating because he is tired",
+              "text": "Meals take an hour, and the client stops eating because of tiredness",
               "correctIndex": 0,
               "correctIndices": [
                 0,
@@ -127,14 +137,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "",
-        "explanation": "<b>Risk for aspiration:</b> weak tongue, throat and swallowing muscles let food and fluid enter the airway (wet voice, coughing during meals). A weak cough cannot clear what is aspirated, and fatigue late in a long meal makes swallowing less safe.<br><br><b>Ineffective breathing pattern:</b> weak diaphragm and chest muscles cause shallow breathing and shortness of breath lying flat (the abdominal contents push up on a weak diaphragm). Breathing becomes shallower during sleep, CO₂ rises, and he wakes with headaches and is sleepy during the day. A weak cough also reflects weak breathing muscles.<br><br><b>Imbalanced nutrition:</b> long, tiring meals and fear of choking reduce intake; weight loss also comes from muscle wasting and the extra work of breathing."
+        "explanation": "<b>Risk for aspiration:</b> weak tongue, throat and swallowing muscles let food and fluid enter the airway (wet voice, coughing during meals). A weak cough cannot clear what is aspirated, and fatigue late in a long meal makes swallowing less safe.<br><br><b>Ineffective breathing pattern:</b> weak diaphragm and chest muscles cause shallow breathing and shortness of breath lying flat (the abdominal contents push up on a weak diaphragm). Breathing becomes shallower during sleep, CO₂ rises, and the client wakes with headaches and is sleepy during the day. A weak cough also reflects weak breathing muscles.<br><br><b>Imbalanced nutrition:</b> long, tiring meals and fear of choking reduce intake; weight loss also comes from muscle wasting and the extra work of breathing."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -151,7 +171,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "The nurse's highest priority is the client's [[drop0]], followed by his [[drop1]]. Because his [[drop2]] are usually preserved in ALS, the nurse involves him directly in decisions about his care.",
+          "text": "The nurse's highest priority is the client's [[drop0]], followed by the [[drop1]]. Because [[drop2]] are usually preserved in ALS, the nurse involves the client directly in decisions about care.",
           "dropdowns": [
             {
               "options": [
@@ -219,14 +239,24 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Breathing first, then swallowing:</b> in ALS, problems with life-sustaining functions (breathing and eating) take priority. Signs of nighttime hypoventilation and a low SpO₂ come first, because respiratory failure is the main threat to life. Aspiration is next, because it can cause pneumonia and choking.<br><br><b>Involving him in decisions:</b> ALS usually spares thinking, sensation, bladder and bowel control and eye movements. He can make his own decisions about breathing support, a feeding tube and end-of-life care, and these conversations should happen early, while he can still speak."
+        "explanation": "<b>Breathing first, then swallowing:</b> in ALS, problems with life-sustaining functions (breathing and eating) take priority. Signs of nighttime hypoventilation and a low SpO₂ come first, because respiratory failure is the main threat to life. Aspiration is next, because it can cause pneumonia and choking.<br><br><b>Involving the client in decisions:</b> ALS usually spares thinking, sensation, bladder and bowel control and eye movements. The client can make decisions about breathing support, a feeding tube and end-of-life care, and these conversations should happen early, while the client can still speak."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -240,11 +270,11 @@
     {
       "step": 4,
       "question": {
-        "stem": "The nurse plans care with the client, his wife and the ALS clinic team. Which interventions should the nurse include? <b>Select all that apply.</b>",
+        "stem": "The nurse plans care with the client, the client's wife, and the ALS clinic team. Which interventions should the nurse include? <b>Select all that apply.</b>",
         "type": "select_all",
         "options": [
           {
-            "text": "Arrange respite care and connect his wife with the ALS Society support program",
+            "text": "Arrange respite care and connect the client's wife with the ALS Society support program",
             "correct": true
           },
           {
@@ -256,15 +286,15 @@
             "correct": true
           },
           {
-            "text": "Have him drink thin liquids through a straw so they go down faster",
+            "text": "Have the client drink thin liquids through a straw so they go down faster",
             "correct": false
           },
           {
-            "text": "Avoid talking about future care so he does not become upset",
+            "text": "Avoid talking about future care so that the client does not become upset",
             "correct": false
           },
           {
-            "text": "Encourage vigorous strength training to rebuild his muscles",
+            "text": "Encourage vigorous strength training to rebuild the muscles",
             "correct": false
           },
           {
@@ -272,23 +302,33 @@
             "correct": true
           },
           {
-            "text": "Introduce a communication device now, while his speech is still understandable",
+            "text": "Introduce a communication device now, while speech is still understandable",
             "correct": true
           },
           {
-            "text": "Sit him fully upright for meals and for 30 minutes afterwards",
+            "text": "Sit the client fully upright for meals and for 30 minutes afterwards",
             "correct": true
           }
         ],
         "preamble": "",
-        "explanation": "<b>Include:</b> an upright position (with a chin-tuck if the speech-language pathologist recommends it) protects the airway. The speech-language pathologist recommends safe food textures (often thickened liquids) and techniques; the dietitian plans calorie-dense meals and, if weight loss continues, a discussion of a feeding tube (gastrostomy). Noninvasive ventilation at night relieves hypoventilation, morning headaches and fatigue. Communication devices (including voice banking and eye-gaze devices) are easier to learn before speech is lost. Respite and support (ALS Canada and provincial ALS societies) reduce caregiver strain.<br><br><b>Do not include:</b> straws deliver liquid quickly to the back of the throat and raise aspiration risk. Vigorous exercise causes fatigue; gentle range-of-motion and stretching are used to keep joints mobile. Avoiding conversations about future care takes away his chance to plan; advance care planning is started early and revisited."
+        "explanation": "<b>Include:</b> an upright position (with a chin-tuck if the speech-language pathologist recommends it) protects the airway. The speech-language pathologist recommends safe food textures (often thickened liquids) and techniques; the dietitian plans calorie-dense meals and, if weight loss continues, a discussion of a feeding tube (gastrostomy). Noninvasive ventilation at night relieves hypoventilation, morning headaches and fatigue. Communication devices (including voice banking and eye-gaze devices) are easier to learn before speech is lost. Respite and support (ALS Canada and provincial ALS societies) reduce caregiver strain.<br><br><b>Do not include:</b> straws deliver liquid quickly to the back of the throat and raise aspiration risk. Vigorous exercise causes fatigue; gentle range-of-motion and stretching are used to keep joints mobile. Avoiding conversations about future care takes away the client's chance to plan; advance care planning is started early and revisited."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -306,31 +346,31 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Apply his BiPAP mask",
+            "text": "Apply the BiPAP mask",
             "correct": true
           },
           {
-            "text": "Have his wife call 9-1-1 and ask for intubation",
+            "text": "Have the client's wife call 9-1-1 and ask for intubation",
             "correct": false
           },
           {
-            "text": "Suction the saliva from his mouth with the oral suction device",
+            "text": "Suction the saliva from the mouth with the oral suction device",
             "correct": true
           },
           {
-            "text": "Lay him flat to rest",
+            "text": "Lay the client flat to rest",
             "correct": false
           },
           {
-            "text": "Stay with him and explain each action in a calm voice",
+            "text": "Stay with the client and explain each action in a calm voice",
             "correct": true
           },
           {
-            "text": "Give him a glass of water to loosen the secretions",
+            "text": "Give a glass of water to loosen the secretions",
             "correct": false
           },
           {
-            "text": "Reposition him upright with his head supported",
+            "text": "Reposition the client upright with the head supported",
             "correct": true
           },
           {
@@ -339,14 +379,24 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes from Week 10 1400 and the Vital Signs from Week 10 1400.",
-        "explanation": "He is in respiratory distress, likely from aspiration pneumonia (fever, crackles on the right, SpO₂ 86%), on top of weak breathing muscles.<br><br><b>Correct:</b> sitting upright with the head supported eases breathing and protects the airway. Clearing pooled saliva reduces further aspiration. His BiPAP supports ventilation and is within his stated wishes. The provider and palliative care team decide on treatment that matches his goals (for example, antibiotics, oxygen, medications that ease breathlessness and secretions). Staying with him and explaining what is happening reduces fear, which worsens breathlessness.<br><br><b>Incorrect:</b> intubation is against his advance directive; the nurse respects his documented wishes (emergency services can be called for transport only if that fits his goals). Lying flat worsens breathing and aspiration. He cannot swallow safely, so oral fluids would cause more aspiration."
+        "explanation": "The client is in respiratory distress, likely from aspiration pneumonia (fever, crackles on the right, SpO₂ 86%), on top of weak breathing muscles.<br><br><b>Correct:</b> sitting upright with the head supported eases breathing and protects the airway. Clearing pooled saliva reduces further aspiration. BiPAP supports ventilation and is within the client's stated wishes. The provider and palliative care team decide on treatment that matches the client's goals (for example, antibiotics, oxygen, medications that ease breathlessness and secretions). Staying with the client and explaining what is happening reduces fear, which worsens breathlessness.<br><br><b>Incorrect:</b> intubation is against the advance directive; the nurse respects the client's documented wishes (emergency services can be called for transport only if that fits the client's goals). Lying flat worsens breathing and aspiration. The client cannot swallow safely, so oral fluids would cause more aspiration."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">Uses BiPAP at night; gastrostomy tube placed in Week 6. Advance directive completed: he wants noninvasive ventilation and comfort care, and does not want intubation or CPR. Today the wife calls the nurse to the bedroom: client sitting slumped in his recliner, breathing fast and shallow, using his neck muscles, saliva pooling in his mouth, says in a whisper “can't breathe.” Anxious. Lungs: coarse crackles on the right.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">The client uses BiPAP at night, and a gastrostomy tube was placed in Week 6. The client has completed an advance directive, which states that the client wants noninvasive ventilation and comfort care and does not want intubation or CPR. Today, the client's wife called the nurse to the bedroom. The client is anxious and is sitting slumped in a recliner. Breathing is fast and shallow, and the client is using the neck muscles to breathe. Saliva is pooling in the mouth. The client whispers, “Can't breathe.” There are coarse crackles in the right lung.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -372,7 +422,7 @@
               ]
             },
             {
-              "text": "Wife gives tube feedings while he lies flat",
+              "text": "Wife gives tube feedings while the client lies flat",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -414,14 +464,24 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Week 12 1000 and the Vital Signs from Week 12 1000.",
-        "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); his weight is stable; he communicates and takes part in decisions and family life; his wife has regular respite. These match the goals of ALS care: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches his wife. Non-blanching redness is a stage 1 pressure injury: he needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
+        "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); the weight is stable; the client communicates and takes part in decisions and family life; the client's wife has regular respite. These match the goals of ALS care: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches the client's wife. Non-blanching redness is a stage 1 pressure injury: the client needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">Uses BiPAP at night; gastrostomy tube placed in Week 6. Advance directive completed: he wants noninvasive ventilation and comfort care, and does not want intubation or CPR. Today the wife calls the nurse to the bedroom: client sitting slumped in his recliner, breathing fast and shallow, using his neck muscles, saliva pooling in his mouth, says in a whisper “can't breathe.” Anxious. Lungs: coarse crackles on the right.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">Treated at home with antibiotics through the gastrostomy tube; fever resolved. Home visit: sleeps 6 hours with BiPAP and no longer wakes with headaches. Weight 64 kg, stable for 4 weeks on gastrostomy feeds. Uses an eye-gaze communication device to choose activities and talk with his grandchildren. A respite worker comes 2 afternoons a week. Wife gives the tube feeding with him lying flat “so he can nap.” Red area over the sacrum that does not blanch.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">The client uses BiPAP at night, and a gastrostomy tube was placed in Week 6. The client has completed an advance directive, which states that the client wants noninvasive ventilation and comfort care and does not want intubation or CPR. Today, the client's wife called the nurse to the bedroom. The client is anxious and is sitting slumped in a recliner. Breathing is fast and shallow, and the client is using the neck muscles to breathe. Saliva is pooling in the mouth. The client whispers, “Can't breathe.” There are coarse crackles in the right lung.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The client was treated at home with antibiotics through the gastrostomy tube, and the fever has resolved. The client sleeps 6 hours with BiPAP and no longer wakes with headaches. The weight is 64 kg and has been stable for 4 weeks on gastrostomy feeds. The client uses an eye-gaze communication device to choose activities and talk with the grandchildren. A respite worker comes 2 afternoons a week. The client's wife gives the tube feeding while the client lies flat “so he can nap.” There is a red area over the sacrum that does not blanch.</span></p>"
+          },
+          {
+            "id": "hx_nn_1",
+            "title": "Health History",
+            "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+          },
+          {
+            "id": "pa_nn_1",
+            "title": "Physical Assessment",
+            "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
           },
           {
             "id": "vs",
@@ -434,10 +494,10 @@
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
-  "description": "58-year-old male client with ALS cared for at home: recognizing dysphagia, nighttime hypoventilation, weight loss and caregiver strain; linking findings to nursing problems; prioritizing breathing and swallowing; an interprofessional plan (SLP, dietitian, BiPAP, communication device, respite, advance care planning); respiratory distress managed within his advance directive; and evaluation of outcomes.",
+  "description": "58-year-old male client with ALS cared for at home: recognizing dysphagia, nighttime hypoventilation, weight loss and caregiver strain; linking findings to nursing problems; prioritizing breathing and swallowing; an interprofessional plan (SLP, dietitian, BiPAP, communication device, respite, advance care planning); respiratory distress managed within the advance directive; and evaluation of outcomes.",
   "authorReview": {
-    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “These match the OpenStax goals for ALS:” → “These match the goals of ALS care:”.",
-    "flaggedAt": "2026-12-25"
+    "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “These match the OpenStax goals for ALS:” → “These match the goals of ALS care:”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed; the wife's quotations still say “he”. The facts and answers are the same.",
+    "flaggedAt": "2026-12-26T17:49:00.000Z"
   },
-  "updatedAt": "2026-12-25T04:36:02.397Z"
+  "updatedAt": "2026-12-26T17:51:41.826Z"
 }

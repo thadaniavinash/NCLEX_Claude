@@ -31674,21 +31674,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes, the History and Physical, and the Vital Signs. <b>Highlight</b> the findings that are directly relevant to identifying the client's acute condition and his eligibility for time-sensitive reperfusion therapy.",
+          "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that are directly relevant to identifying the client's acute condition and eligibility for time-sensitive reperfusion therapy.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Relevant findings:</b><br><br><b>Time of onset:</b> his wife saw him at his usual baseline until the sudden onset at 0800, so his <b>last known well is 0800</b> (not bedtime at 2200, which would apply only if he had woken up with the deficits). Intravenous thrombolysis (alteplase or tenecteplase) can be considered up to <b>4.5 hours from last known well</b>, so the exact time is the most important piece of history.<br><br><b>Non-fluent (Broca's) aphasia with intact comprehension, right facial droop, and right-sided weakness (arm weaker than leg):</b> a sudden focal deficit that localizes to the dominant (left) hemisphere, in the territory of the left middle cerebral artery (MCA). The MCA supplies the face and arm more than the leg.<br><br><b>Irregularly irregular pulse and apixaban stopped 3 months ago:</b> untreated atrial fibrillation lets thrombus form in the left atrial appendage and embolize to the brain (cardioembolic stroke). It also means he has taken no direct oral anticoagulant in the last 48 hours, which would otherwise be a contraindication to thrombolysis.<br><br><b>BP 198/108 mm Hg:</b> blood pressure must be below 185/110 mm Hg before thrombolysis can start, so it must be treated first.<br><br><b>Not directly relevant now:</b> bedtime at 2200, full strength on the left side, GERD, the cholecystectomy, his former occupation, the temperature, RR and SpO₂. The weak cough matters for aspiration risk and the swallowing screen, but it does not identify the acute condition or decide reperfusion eligibility.",
+          "explanation": "<b>Relevant findings:</b><br><br><b>Time of onset:</b> the client's wife saw the client at the usual baseline until the sudden onset at 0800, so the <b>last known well is 0800</b> (not bedtime at 2200, which would apply only if the client had woken up with the deficits). Intravenous thrombolysis (alteplase or tenecteplase) can be considered up to <b>4.5 hours from last known well</b>, so the exact time is the most important piece of history.<br><br><b>Non-fluent (Broca's) aphasia with intact comprehension, right facial droop, and right-sided weakness (arm weaker than leg):</b> a sudden focal deficit that localizes to the dominant (left) hemisphere, in the territory of the left middle cerebral artery (MCA). The MCA supplies the face and arm more than the leg.<br><br><b>Irregularly irregular pulse and apixaban stopped 3 months ago:</b> untreated atrial fibrillation lets thrombus form in the left atrial appendage and embolize to the brain (cardioembolic stroke). It also means that the client has taken no direct oral anticoagulant in the last 48 hours, which would otherwise be a contraindication to thrombolysis.<br><br><b>BP 198/108 mm Hg:</b> blood pressure must be below 185/110 mm Hg before thrombolysis can start, so it must be treated first.<br><br><b>Not directly relevant now:</b> bedtime at 2200, full strength on the left side, GERD, the cholecystectomy, the former occupation, the temperature, RR and SpO₂. The weak cough matters for aspiration risk and the swallowing screen, but it does not identify the acute condition or decide reperfusion eligibility.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he {went to bed feeling fine at 2200 last night}. He {woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly|correct}.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. {Speech is halting, effortful, and non-fluent, though he follows 1-step commands|correct} (“squeeze my hand,” “close your eyes”). {Flattening of the right nasolabial fold with an asymmetrical smile|correct}. {Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)|correct}. {Left upper and lower extremities have full strength (5/5)}. {Cough is weak when clearing his throat}. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client {went to bed feeling fine at 2200 last night}. The client {woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly|correct}.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and {gastroesophageal reflux disease (GERD)}.</p><p><b>Surgical history:</b> The client had a {laparoscopic cholecystectomy 8 years ago}.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client {stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs|correct}.</p><p><b>Social history:</b> The client is a {retired accountant}, lives with the client's wife, and quit smoking 10 years ago.</p>"
             },
             {
-              "id": "ht2",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, {gastroesophageal reflux disease (GERD)}.</p><p><b>Surgical history:</b> {Laparoscopic cholecystectomy 8 years ago}.</p><p><b>Social history:</b> {Retired accountant}; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he {stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs|correct}.</p>"
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> {Speech is halting, effortful, and non-fluent, but the client follows 1-step commands|correct} (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> {The right nasolabial fold is flattened, and the smile is asymmetrical.|correct}</p><p><b>Strength:</b> {The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5).|correct} {The left arm and leg have full strength (5/5).}</p><p><b>Cough:</b> {The cough is weak when the client clears the throat.}</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "ht3",
@@ -31703,44 +31703,44 @@ window.NCLEX_CASES = [
               "reason": "Would set the last known well time only if the client had woken up with the deficits."
             },
             {
-              "phrase": "woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly",
+              "phrase": "woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly",
               "reason": "Sets the last known well at 0800, which decides whether thrombolysis is still possible."
-            },
-            {
-              "phrase": "Speech is halting, effortful, and non-fluent, though he follows 1-step commands",
-              "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
-            },
-            {
-              "phrase": "Flattening of the right nasolabial fold with an asymmetrical smile",
-              "reason": "Right facial droop: a sudden focal deficit."
-            },
-            {
-              "phrase": "Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5)",
-              "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
-            },
-            {
-              "phrase": "Left upper and lower extremities have full strength (5/5)",
-              "reason": "Normal strength on the unaffected side."
-            },
-            {
-              "phrase": "Cough is weak when clearing his throat",
-              "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
             },
             {
               "phrase": "gastroesophageal reflux disease (GERD)",
               "reason": "Not related to the stroke or to eligibility."
             },
             {
-              "phrase": "Laparoscopic cholecystectomy 8 years ago",
+              "phrase": "laparoscopic cholecystectomy 8 years ago",
               "reason": "Surgery 8 years ago does not affect eligibility."
             },
             {
-              "phrase": "Retired accountant",
+              "phrase": "stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs",
+              "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+            },
+            {
+              "phrase": "retired accountant",
               "reason": "Background information."
             },
             {
-              "phrase": "stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs",
-              "reason": "Untreated atrial fibrillation can form a clot; with no recent anticoagulant, thrombolysis is not ruled out."
+              "phrase": "Speech is halting, effortful, and non-fluent, but the client follows 1-step commands",
+              "reason": "Non-fluent aphasia points to the dominant (left) hemisphere."
+            },
+            {
+              "phrase": "The right nasolabial fold is flattened, and the smile is asymmetrical.",
+              "reason": "Right facial droop: a sudden focal deficit."
+            },
+            {
+              "phrase": "The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5).",
+              "reason": "Right-sided weakness, arm more than leg, fits the left middle cerebral artery."
+            },
+            {
+              "phrase": "The left arm and leg have full strength (5/5).",
+              "reason": "Normal strength on the unaffected side."
+            },
+            {
+              "phrase": "The cough is weak when the client clears the throat.",
+              "reason": "Matters for aspiration risk and the swallowing screen, not for reperfusion eligibility."
             },
             {
               "phrase": "T 37.1° C",
@@ -31769,12 +31769,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -31850,12 +31855,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -31872,7 +31882,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentence by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client's highest priority problem is [[drop0]] secondary to [[drop1]], which places the client at immediate risk for [[drop2]] if his blood pressure is not reduced before fibrinolytic therapy.",
+            "text": "The client's highest priority problem is [[drop0]] secondary to [[drop1]], which places the client at immediate risk for [[drop2]] if the blood pressure is not reduced before fibrinolytic therapy.",
             "dropdowns": [
               {
                 "options": [
@@ -31940,19 +31950,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Vital Signs from 0935, the Diagnostic Results and the Laboratory Results.",
-          "explanation": "<b>Ineffective cerebral tissue perfusion:</b> the priority is to restore blood flow to the <b>ischemic penumbra</b>, the reversibly injured brain tissue around the infarct core, before it dies. Impaired verbal communication is real but is a consequence of the ischemia, not the priority.<br><br><b>Left MCA thromboembolism:</b> the non-contrast CT rules out hemorrhage and shows early left MCA ischemia, and the CT angiogram shows the clot in the left M1 segment. With untreated atrial fibrillation, the clot most likely came from the heart. A ruptured aneurysm would show blood on CT; there is no sign of hypertensive encephalopathy or dissection.<br><br><b>Intracerebral hemorrhage:</b> he is within 4.5 hours of last known well (0800) and has no contraindication on the laboratory results (glucose 7.7 mmol/L, platelets 245 × 10⁹/L, INR 1.0). His BP of 196/106 mm Hg must be lowered below 185/110 mm Hg before the fibrinolytic is started, because a high BP greatly increases the risk of hemorrhagic transformation. Lowering it too far or too fast could instead cause watershed infarction; neurogenic shock and autonomic dysreflexia are complications of spinal cord injury.<br><br><b>Large-vessel occlusion:</b> because the CT angiogram shows a proximal MCA occlusion, the client is also a candidate for endovascular thrombectomy, which is offered in addition to thrombolysis."
+          "explanation": "<b>Ineffective cerebral tissue perfusion:</b> the priority is to restore blood flow to the <b>ischemic penumbra</b>, the reversibly injured brain tissue around the infarct core, before it dies. Impaired verbal communication is real but is a consequence of the ischemia, not the priority.<br><br><b>Left MCA thromboembolism:</b> the non-contrast CT rules out hemorrhage and shows early left MCA ischemia, and the CT angiogram shows the clot in the left M1 segment. With untreated atrial fibrillation, the clot most likely came from the heart. A ruptured aneurysm would show blood on CT; there is no sign of hypertensive encephalopathy or dissection.<br><br><b>Intracerebral hemorrhage:</b> the client is within 4.5 hours of last known well (0800) and has no contraindication on the laboratory results (glucose 7.7 mmol/L, platelets 245 × 10⁹/L, INR 1.0). The BP of 196/106 mm Hg must be lowered below 185/110 mm Hg before the fibrinolytic is started, because a high BP greatly increases the risk of hemorrhagic transformation. Lowering it too far or too fast could instead cause watershed infarction; neurogenic shock and autonomic dysreflexia are complications of spinal cord injury.<br><br><b>Large-vessel occlusion:</b> because the CT angiogram shows a proximal MCA occlusion, the client is also a candidate for endovascular thrombectomy, which is offered in addition to thrombolysis."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -32037,12 +32052,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -32103,20 +32123,25 @@ window.NCLEX_CASES = [
               "correct": true
             }
           ],
-          "preamble": "The nurse has reviewed the Nurses' Notes from 0950 and 1015 and the Vital Signs from 1015.",
-          "explanation": "A sudden severe headache, vomiting, a drop in Glasgow Coma Scale score from 14 to 9, a dilated, sluggish left pupil, and Cushing's triad (BP 218/116 mm Hg with a widened pulse pressure, heart rate 56 beats/min, irregular respirations) during an alteplase infusion are the classic picture of <b>symptomatic intracerebral hemorrhage</b> (hemorrhagic transformation) with rising ICP and signs of herniation on the side of the stroke.<br><br><b>Stop the alteplase infusion:</b> the first action, to stop further fibrinolysis.<br><br><b>Head of the bed at 30 degrees, head and neck midline:</b> promotes venous drainage through the jugular veins, lowers ICP, and reduces aspiration risk while he is vomiting. Lying flat raises ICP and aspiration risk, so it is incorrect here.<br><br><b>Emergency non-contrast head CT, stroke team, STAT blood work:</b> suspected hemorrhage after thrombolysis needs immediate provider notification, a CT to confirm it, and a CBC, fibrinogen level, coagulation studies, and type and crossmatch. Reversal usually includes cryoprecipitate (10 units, to replace fibrinogen) or an antifibrinolytic (tranexamic acid or aminocaproic acid).<br><br><b>D5W is incorrect:</b> once the glucose is metabolized, D5W acts as free water (hypotonic). Free water moves into the brain and worsens cerebral edema and ICP. Isotonic 0.9% sodium chloride is used after brain injury."
+          "preamble": "The nurse has reviewed the Nurses' Notes from 0952 and 1015 and the Vital Signs from 1015.",
+          "explanation": "A sudden severe headache, vomiting, a drop in Glasgow Coma Scale score from 14 to 9, a dilated, sluggish left pupil, and Cushing's triad (BP 218/116 mm Hg with a widened pulse pressure, heart rate 56 beats/min, irregular respirations) during an alteplase infusion are the classic picture of <b>symptomatic intracerebral hemorrhage</b> (hemorrhagic transformation) with rising ICP and signs of herniation on the side of the stroke.<br><br><b>Stop the alteplase infusion:</b> the first action, to stop further fibrinolysis.<br><br><b>Head of the bed at 30 degrees, head and neck midline:</b> promotes venous drainage through the jugular veins, lowers ICP, and reduces aspiration risk while the client is vomiting. Lying flat raises ICP and aspiration risk, so it is incorrect here.<br><br><b>Emergency non-contrast head CT, stroke team, STAT blood work:</b> suspected hemorrhage after thrombolysis needs immediate provider notification, a CT to confirm it, and a CBC, fibrinogen level, coagulation studies, and type and crossmatch. Reversal usually includes cryoprecipitate (10 units, to replace fibrinogen) or an antifibrinolytic (tranexamic acid or aminocaproic acid).<br><br><b>D5W is incorrect:</b> once the glucose is metabolized, D5W acts as free water (hypotonic). Free water moves into the brain and worsens cerebral edema and ICP. Isotonic 0.9% sodium chloride is used after brain injury."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0950:</span><span class=\"nurse-note-text\">BP 176/98 mm Hg after labetalol 10 mg IV at 0945. Alteplase 7.4 mg IV bolus given at 0952, followed by the 60-minute infusion on a dedicated line. Neurological checks and vital signs every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">23 minutes into the infusion, the client suddenly becomes restless, groans, and clutches the left side of his head with his left hand. Does not open his eyes to voice; opens them to painful stimuli, localizes to painful stimuli, and makes incomprehensible sounds (Glasgow Coma Scale 9, was 14). Vomited 150 mL of clear fluid. Left pupil 6 mm and sluggish to light; right pupil 3 mm and brisk. Respirations irregular.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0952:</span><span class=\"nurse-note-text\">The BP is 176/98 mm Hg after labetalol 10 mg IV was given at 0945. The alteplase 7.4 mg IV bolus was given, and the 60-minute infusion was started on a dedicated line. Neurological checks and vital signs are being done every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client suddenly became restless, groaned, and clutched the left side of the head with the left hand 23 minutes after the alteplase was started. The client does not open the eyes to voice. The client opens the eyes to a painful stimulus, localizes the stimulus, and makes incomprehensible sounds. The Glasgow Coma Scale score is 9 (it was 14). The client vomited 150 mL of clear fluid. The left pupil is 6 mm and sluggish to light, and the right pupil is 3 mm and brisk. Respirations are irregular.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -32150,35 +32175,35 @@ window.NCLEX_CASES = [
           "matrix": {
             "rows": [
               {
-                "text": "The wife approaches the client from his left side and places the call light and his personal items within reach of his left hand",
+                "text": "The client's wife approaches from the left side and places the call light and personal items within reach of the client's left hand",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "The UAP offers the client thin liquids through a straw to help him swallow more easily",
+                "text": "The UAP offers the client thin liquids through a straw to make swallowing easier",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "The wife asks the client yes/no questions, gives him extra time to respond, and uses a picture communication board",
+                "text": "The client's wife asks yes/no questions, gives extra time to respond, and uses a picture communication board",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "The UAP helps the client from the bed to the chair by pulling upward under his right arm and axilla",
+                "text": "The UAP helps the client from the bed to the chair by pulling upward under the right arm and axilla",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "During meals, the client sits upright at 90 degrees and the UAP reminds him to turn his head to the right to scan his whole tray",
+                "text": "During meals, the client sits upright at 90 degrees and the UAP gives reminders to turn the head to the right to scan the whole tray",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -32192,19 +32217,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Observed Action"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results from 1025, the Nurses' Notes from 1030 and Day 7 0800, and the Vital Signs from Day 7 0800.",
-          "explanation": "<b>Effective:</b><br><br><b>Approaching from the left, call light at the left hand:</b> with a right homonymous hemianopsia and right-sided weakness, approaching from the intact (left) side avoids startling him, and he can see and reach the call light with his stronger hand.<br><br><b>Yes/no questions, extra time, picture board:</b> in expressive (Broca's) aphasia, comprehension is relatively preserved but speech production is impaired. Simple questions, not rushing or finishing his sentences, and a communication board reduce frustration.<br><br><b>Upright at 90 degrees, turning the head to the right to scan the tray:</b> sitting upright lowers aspiration risk, and teaching the client to turn his head toward the blind field (visual scanning) compensates for the hemianopsia so he sees all his food.<br><br><b>Ineffective:</b><br><br><b>Thin liquids through a straw:</b> the swallowing assessment prescribed mildly thick liquids, because thin liquids are the easiest to aspirate. Straws send liquid quickly to the back of the throat before the swallow is triggered, which further raises the risk of aspiration.<br><br><b>Pulling under the weak arm:</b> pulling on a weak or flaccid arm can cause shoulder (glenohumeral) subluxation and brachial plexus injury. A gait belt is used, and the weak arm is supported (sling or pillow)."
+          "explanation": "<b>Effective:</b><br><br><b>Approaching from the left, call light at the left hand:</b> with a right homonymous hemianopsia and right-sided weakness, approaching from the intact (left) side avoids startling the client, who can see and reach the call light with the stronger hand.<br><br><b>Yes/no questions, extra time, picture board:</b> in expressive (Broca's) aphasia, comprehension is relatively preserved but speech production is impaired. Simple questions, not rushing or finishing the client's sentences, and a communication board reduce frustration.<br><br><b>Upright at 90 degrees, turning the head to the right to scan the tray:</b> sitting upright lowers aspiration risk, and teaching the client to turn the head toward the blind field (visual scanning) compensates for the hemianopsia so that all the food is seen.<br><br><b>Ineffective:</b><br><br><b>Thin liquids through a straw:</b> the swallowing assessment prescribed mildly thick liquids, because thin liquids are the easiest to aspirate. Straws send liquid quickly to the back of the throat before the swallow is triggered, which further raises the risk of aspiration.<br><br><b>Pulling under the weak arm:</b> pulling on a weak or flaccid arm can cause shoulder (glenohumeral) subluxation and brachial plexus injury. A gait belt is used, and the weak arm is supported (sling or pillow)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">Arrived in the emergency department by ambulance with his wife. Wife states he went to bed feeling fine at 2200 last night. He woke up at 0730 at his usual baseline and was eating breakfast with her at 0800 when he suddenly dropped his coffee mug and could not get his words out clearly.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">Rapid neurological assessment started. Client is awake and appears frustrated when trying to speak. Speech is halting, effortful, and non-fluent, though he follows 1-step commands (“squeeze my hand,” “close your eyes”). Flattening of the right nasolabial fold with an asymmetrical smile. Right upper extremity (RUE) drifts down to the bed within 3 seconds when held extended; right lower extremity (RLE) drifts but does not touch the bed within 5 seconds (strength 4/5). Left upper and lower extremities have full strength (5/5). Cough is weak when clearing his throat. National Institutes of Health Stroke Scale (NIHSS) score 11. Code Stroke activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0950:</span><span class=\"nurse-note-text\">BP 176/98 mm Hg after labetalol 10 mg IV at 0945. Alteplase 7.4 mg IV bolus given at 0952, followed by the 60-minute infusion on a dedicated line. Neurological checks and vital signs every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">23 minutes into the infusion, the client suddenly becomes restless, groans, and clutches the left side of his head with his left hand. Does not open his eyes to voice; opens them to painful stimuli, localizes to painful stimuli, and makes incomprehensible sounds (Glasgow Coma Scale 9, was 14). Vomited 150 mL of clear fluid. Left pupil 6 mm and sluggish to light; right pupil 3 mm and brisk. Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Alteplase stopped at 1016 (about 33 mg given). Cryoprecipitate 10 units and tranexamic acid 1 g IV given. Hypertonic saline and an IV antihypertensive infusion started as prescribed. Thrombectomy cancelled. Transferred to the neurological intensive care unit.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 0800:</span><span class=\"nurse-note-text\">Transferred from the neurological ICU to the stroke unit on Day 5. Neurologically stable for 72 hours; alert, follows commands. Residual right-sided weakness (right arm 3/5, right leg 4/5), right homonymous hemianopsia, and expressive aphasia that is slowly improving. Speech-language pathology swallowing assessment (Day 6): oropharyngeal dysphagia; soft diet with mildly thick liquids. Wife at the bedside, eager to help with his care. Rehabilitation plan of care in progress.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0915:</span><span class=\"nurse-note-text\">The client arrived in the emergency department by ambulance with sudden difficulty speaking. The client's wife is present and gave the health history.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0920:</span><span class=\"nurse-note-text\">A rapid neurological assessment was completed. A Code Stroke was activated.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">0952:</span><span class=\"nurse-note-text\">The BP is 176/98 mm Hg after labetalol 10 mg IV was given at 0945. The alteplase 7.4 mg IV bolus was given, and the 60-minute infusion was started on a dedicated line. Neurological checks and vital signs are being done every 15 minutes.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1015:</span><span class=\"nurse-note-text\">The client suddenly became restless, groaned, and clutched the left side of the head with the left hand 23 minutes after the alteplase was started. The client does not open the eyes to voice. The client opens the eyes to a painful stimulus, localizes the stimulus, and makes incomprehensible sounds. The Glasgow Coma Scale score is 9 (it was 14). The client vomited 150 mL of clear fluid. The left pupil is 6 mm and sluggish to light, and the right pupil is 3 mm and brisk. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The alteplase was stopped at 1016, after about 33 mg had been given. Cryoprecipitate 10 units and tranexamic acid 1 g IV were given. Hypertonic saline and an IV antihypertensive infusion were started as prescribed. The thrombectomy was cancelled. The client was transferred to the neurological intensive care unit.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 0800:</span><span class=\"nurse-note-text\">The client was transferred from the neurological intensive care unit to the stroke unit on Day 5 and has been neurologically stable for 72 hours. The client is alert and follows commands. There is residual right-sided weakness (right arm 3/5, right leg 4/5), right homonymous hemianopsia, and expressive aphasia that is slowly improving. The speech-language pathologist's swallowing assessment on Day 6 showed oropharyngeal dysphagia, and the client has a soft diet with mildly thick liquids. The client's wife is at the bedside and is eager to help with care. The rehabilitation plan of care is in progress.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> Laparoscopic cholecystectomy 8 years ago.</p><p><b>Social history:</b> Retired accountant; lives with his wife; former smoker (quit 10 years ago).</p><p><b>Weight:</b> 82 kg.</p><p><b>Home medications:</b> Lisinopril 20 mg PO daily, metoprolol succinate 50 mg PO daily, atorvastatin 40 mg PO daily, metformin 1,000 mg PO BID, pantoprazole 40 mg PO daily. Wife reports he stopped taking his prescribed apixaban 3 months ago because of out-of-pocket costs.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 68-year-old male with sudden difficulty speaking.</p><p><b>Onset:</b> The client's wife states that the client went to bed feeling fine at 2200 last night. The client woke at 0730 at the usual baseline and was eating breakfast at 0800 when the client suddenly dropped a coffee mug and could not get words out clearly.</p><p><b>Medical history:</b> The client has hypertension (diagnosed 12 years ago), paroxysmal atrial fibrillation, hyperlipidemia, type 2 diabetes mellitus, and gastroesophageal reflux disease (GERD).</p><p><b>Surgical history:</b> The client had a laparoscopic cholecystectomy 8 years ago.</p><p><b>Medications:</b> The client takes lisinopril 20 mg daily, metoprolol succinate 50 mg daily, atorvastatin 40 mg daily, metformin 1,000 mg twice daily, and pantoprazole 40 mg daily, all by mouth. The client's wife reports that the client stopped taking the prescribed apixaban 3 months ago because of out-of-pocket costs.</p><p><b>Social history:</b> The client is a retired accountant, lives with the client's wife, and quit smoking 10 years ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 82 kg.</p><p><b>General:</b> The client is awake and appears frustrated when trying to speak.</p><p><b>Speech:</b> Speech is halting, effortful, and non-fluent, but the client follows 1-step commands (“squeeze my hand,” “close your eyes”).</p><p><b>Face:</b> The right nasolabial fold is flattened, and the smile is asymmetrical.</p><p><b>Strength:</b> The right arm drifts down to the bed within 3 seconds when held extended. The right leg drifts but does not touch the bed within 5 seconds (strength 4/5). The left arm and leg have full strength (5/5).</p><p><b>Cough:</b> The cough is weak when the client clears the throat.</p><p><b>Stroke scale:</b> The National Institutes of Health Stroke Scale (NIHSS) score is 11.</p>"
             },
             {
               "id": "vs",
@@ -32234,10 +32264,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "68-year-old male client with atrial fibrillation who stopped apixaban presents with sudden expressive aphasia and right-sided weakness (left MCA ischemic stroke); thrombolysis eligibility, BP control, care during alteplase, symptomatic intracerebral hemorrhage during the infusion, and rehabilitation safety (dysphagia, hemianopsia, aphasia, transfers).",
     "authorReview": {
-      "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Your case study, converted by Claude on 2 Nov 2026; please review before using it with students:\n- Converted from your PDF \"Unfolding NGN Case Study: Acute Ischemic Stroke\" with the corrections you approved on 2 Nov 2026.\n- Screen 6: repeat CT changed to a PH1 parenchymal hematoma (was HI1), neuro ICU, update on Day 7 (was 48 hours); right arm 3/5.\n- Added: weight 82 kg, written-out alteplase dose (74 mg), CT angiography (left M1 occlusion), creatinine, thrombectomy referral.\n- Screen 1: vital signs added to the passage; BP 198/108 and the irregular pulse are correct phrases; RLE strength 4/5.\n- Screen 2: stem rewritten; row 5 now 'Diaphoresis, tremor, and hunger'; new row 6 (declining LOC with a dilated pupil).\n- Screen 4: new row (neuro checks every 15 minutes); softer wording on catheter/NG timing; tenecteplase note.\n- Screen 6: SLP dysphagia assessment added to the notes; row 3 is done by the wife.\n- Clinician review: recovery course after a symptomatic PH1 bleed with herniation signs; dysphagia diet wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “about 40 mg given” → “about 33 mg given”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The History and Physical tab is now the Health History. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. The 0950 note mentioned the bolus given at 0952, so the note is now timed 0952. He/his was removed. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000002",
@@ -32249,16 +32279,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
+          "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that require follow-up.",
           "type": "highlight",
           "options": [],
           "preamble": "",
           "explanation": "<b>Require follow-up:</b><br><br><b>Loss of consciousness, amnesia for the event, disorientation to time, and a GCS of 14:</b> signs of a traumatic brain injury (TBI) at least as severe as a concussion. Even a brief loss of consciousness after a blow to the head needs a CT scan (Canadian CT Head Rule: for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 minutes or more before the injury calls for imaging).<br><br><b>Headache with nausea and vomiting:</b> may be part of a concussion, but they are also early signs of rising intracranial pressure (ICP) from a bleed, so they are trended closely.<br><br><b>Boggy swelling over the right temporal area:</b> the temporal bone is the thinnest part of the skull, and the middle meningeal artery runs just beneath it. A blow here can fracture the bone and tear the artery, causing an epidural hematoma.<br><br><b>Do not require follow-up now:</b> being alert, equal and brisk pupils, equal strength, no drainage from the nose or ears (no sign of a basal skull fracture or CSF leak), and normal vital signs. These are the baseline the nurse compares with on every neurological check.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was {“knocked out for about a minute”|correct}, then woke up and was talking. Client is {alert}. {Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall|correct}. Reports a {headache rated 6/10 with nausea|correct}; {vomited once in the ambulance|correct}. {4-cm boggy swelling with an abrasion over the right temporal area|correct}. {No drainage from the nose or ears}. {Pupils equal, 3 mm, briskly reactive}. {Moves all extremities with equal strength}. Glasgow Coma Scale (GCS) {14 (E4 V4 M6)|correct}. Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was {“knocked out for about a minute”|correct} and then woke up and was talking. The client {vomited once in the ambulance|correct}.</p><p><b>Current symptoms:</b> The client reports a {headache rated 6/10 with nausea|correct}.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is {alert}. The client is {oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall|correct}. The Glasgow Coma Scale (GCS) score is {14 (E4 V4 M6)|correct}. {The pupils are equal, 3 mm, and briskly reactive.} {The client moves all extremities with equal strength.}</p><p><b>Head:</b> {There is a 4-cm boggy swelling with an abrasion over the right temporal area.|correct} {There is no drainage from the nose or ears.}</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "ht2",
@@ -32273,40 +32308,40 @@ window.NCLEX_CASES = [
               "reason": "Even a brief loss of consciousness after a head injury needs assessment for a brain injury."
             },
             {
-              "phrase": "alert",
-              "reason": "Reassuring, and part of the baseline."
-            },
-            {
-              "phrase": "Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall",
-              "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
+              "phrase": "vomited once in the ambulance",
+              "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
             },
             {
               "phrase": "headache rated 6/10 with nausea",
               "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
             },
             {
-              "phrase": "vomited once in the ambulance",
-              "reason": "May be a concussion, but can also be an early sign of rising intracranial pressure."
+              "phrase": "alert",
+              "reason": "Reassuring, and part of the baseline."
             },
             {
-              "phrase": "4-cm boggy swelling with an abrasion over the right temporal area",
-              "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
-            },
-            {
-              "phrase": "No drainage from the nose or ears",
-              "reason": "No sign of a basal skull fracture or CSF leak."
-            },
-            {
-              "phrase": "Pupils equal, 3 mm, briskly reactive",
-              "reason": "Normal pupils: baseline for later checks."
-            },
-            {
-              "phrase": "Moves all extremities with equal strength",
-              "reason": "Normal: baseline for later checks."
+              "phrase": "oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall",
+              "reason": "Disorientation and amnesia for the event are signs of a traumatic brain injury."
             },
             {
               "phrase": "14 (E4 V4 M6)",
               "reason": "Below 15: the client is confused."
+            },
+            {
+              "phrase": "The pupils are equal, 3 mm, and briskly reactive.",
+              "reason": "Normal pupils: baseline for later checks."
+            },
+            {
+              "phrase": "The client moves all extremities with equal strength.",
+              "reason": "Normal: baseline for later checks."
+            },
+            {
+              "phrase": "There is a 4-cm boggy swelling with an abrasion over the right temporal area.",
+              "reason": "The temporal bone is thin, and the middle meningeal artery beneath it can tear."
+            },
+            {
+              "phrase": "There is no drainage from the nose or ears.",
+              "reason": "No sign of a basal skull fracture or CSF leak."
             },
             {
               "phrase": "T 36.8° C",
@@ -32335,7 +32370,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32343,7 +32388,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1540</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">128/76 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">98% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       },
       {
@@ -32418,14 +32463,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results, the Laboratory Results and the Nurses' Notes from 1615.",
-          "explanation": "<b>Why this client is watched so closely:</b> his CT shows a small <b>epidural hematoma</b>: arterial bleeding from the middle meningeal artery, under a temporal bone fracture, between the skull and the dura. A typical course is a brief loss of consciousness, then a <b>lucid interval</b> in which the client seems well (as he does now, asking to go home), then rapid deterioration as the arterial clot grows. The skull cannot expand: according to the <b>Monro-Kellie doctrine</b>, its contents (brain tissue about 80%, blood about 10%, CSF about 10%) keep ICP normal only while CSF and venous blood can be pushed out to make room. Once that reserve is used up, ICP rises quickly.<br><br><b>Early signs</b> (report promptly): a change in level of consciousness is the earliest and most sensitive sign: restlessness, irritability, new confusion, slower responses, needing more stimulation to stay awake. Worsening headache and vomiting also occur early.<br><br><b>Late signs</b> (an emergency): a dilated, nonreactive pupil (pressure on cranial nerve III), abnormal posturing (decorticate flexion or decerebrate extension), and <b>Cushing's triad</b> (rising systolic BP with a widening pulse pressure, bradycardia, irregular respirations), which means the brainstem is being compressed.<br><br><b>Not signs of increased ICP:</b> the abrasion and equal, brisk pupils (the baseline the nurse compares with).<br><br><b>Other injury types:</b> a <b>concussion</b> is a temporary disturbance of brain function from acceleration-deceleration forces (stretched axons, ion shifts, an energy crisis) with a normal CT; older systems graded it (grade 1: confusion without loss of consciousness, clearing within 15 minutes; grade 2: longer than 15 minutes; grade 3: any loss of consciousness), but current guidance manages each concussion by its symptoms. A <b>contusion</b> is bruised brain tissue; his left frontal contusion, opposite the blow, is a <b>coup-contrecoup</b> injury. A <b>subdural hematoma</b> is venous bleeding from torn bridging veins (crescent-shaped, may develop slowly in older adults or people on anticoagulants), and a <b>subarachnoid hemorrhage</b> is blood in the CSF space (sudden severe headache, neck stiffness). His normal platelets and INR mean no bleeding disorder is adding to the risk."
+          "explanation": "<b>Why this client is watched so closely:</b> the CT shows a small <b>epidural hematoma</b>: arterial bleeding from the middle meningeal artery, under a temporal bone fracture, between the skull and the dura. A typical course is a brief loss of consciousness, then a <b>lucid interval</b> in which the client seems well (as now, asking to go home), then rapid deterioration as the arterial clot grows. The skull cannot expand: according to the <b>Monro-Kellie doctrine</b>, its contents (brain tissue about 80%, blood about 10%, CSF about 10%) keep ICP normal only while CSF and venous blood can be pushed out to make room. Once that reserve is used up, ICP rises quickly.<br><br><b>Early signs</b> (report promptly): a change in level of consciousness is the earliest and most sensitive sign: restlessness, irritability, new confusion, slower responses, needing more stimulation to stay awake. Worsening headache and vomiting also occur early.<br><br><b>Late signs</b> (an emergency): a dilated, nonreactive pupil (pressure on cranial nerve III), abnormal posturing (decorticate flexion or decerebrate extension), and <b>Cushing's triad</b> (rising systolic BP with a widening pulse pressure, bradycardia, irregular respirations), which means the brainstem is being compressed.<br><br><b>Not signs of increased ICP:</b> the abrasion and equal, brisk pupils (the baseline the nurse compares with).<br><br><b>Other injury types:</b> a <b>concussion</b> is a temporary disturbance of brain function from acceleration-deceleration forces (stretched axons, ion shifts, an energy crisis) with a normal CT; older systems graded it (grade 1: confusion without loss of consciousness, clearing within 15 minutes; grade 2: longer than 15 minutes; grade 3: any loss of consciousness), but current guidance manages each concussion by its symptoms. A <b>contusion</b> is bruised brain tissue; the left frontal contusion, opposite the blow, is a <b>coup-contrecoup</b> injury. A <b>subdural hematoma</b> is venous bleeding from torn bridging veins (crescent-shaped, may develop slowly in older adults or people on anticoagulants), and a <b>subarachnoid hemorrhage</b> is blood in the CSF space (sudden severe headache, neck stiffness). The normal platelets and INR mean no bleeding disorder is adding to the risk."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32443,7 +32498,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1550</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">232 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.0</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ethanol</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Not detected</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       },
       {
@@ -32486,7 +32541,7 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "the abrasion over his right temple",
+                    "text": "the abrasion over the right temple",
                     "correct": false
                   },
                   {
@@ -32499,7 +32554,7 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "notify the provider immediately and prepare him for emergency surgery",
+                    "text": "notify the provider immediately and prepare the client for emergency surgery",
                     "correct": true
                   },
                   {
@@ -32507,11 +32562,11 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "recheck his neurological status in 15 minutes",
+                    "text": "recheck the neurological status in 15 minutes",
                     "correct": false
                   },
                   {
-                    "text": "give him an antiemetic and let him sleep",
+                    "text": "give an antiemetic and let the client sleep",
                     "correct": false
                   }
                 ],
@@ -32520,14 +32575,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from 1720 and the Vital Signs from 1720.",
-          "explanation": "<b>Rapidly rising ICP from the expanding hematoma:</b> after the lucid interval, his level of consciousness has fallen (GCS 14 to 10), and he now has late signs: a dilated, sluggish pupil on the <b>same side</b> as the bleed (the swelling temporal lobe pushes on cranial nerve III), weakness on the <b>opposite side</b> (the motor tracts cross in the brainstem), and Cushing's triad (BP 174/70 mm Hg with a widened pulse pressure, pulse 56 beats/min, irregular respirations). These mean the brain is about to herniate.<br><br><b>First action:</b> this is a neurosurgical emergency; the provider is notified at once and the client is prepared for emergency evacuation of the clot (the nurse also protects the airway, raises the head of the bed to 30 degrees with the head midline, and stays with him). Waiting 15 minutes, sedating him, or lying him flat would delay treatment or raise ICP further.<br><br><b>Why not the others:</b> a concussion, a postictal state or dehydration would not cause a one-sided dilated pupil or Cushing's triad."
+          "explanation": "<b>Rapidly rising ICP from the expanding hematoma:</b> after the lucid interval, the level of consciousness has fallen (GCS 14 to 10), and there are now late signs: a dilated, sluggish pupil on the <b>same side</b> as the bleed (the swelling temporal lobe pushes on cranial nerve III), weakness on the <b>opposite side</b> (the motor tracts cross in the brainstem), and Cushing's triad (BP 174/70 mm Hg with a widened pulse pressure, pulse 56 beats/min, irregular respirations). These mean the brain is about to herniate.<br><br><b>First action:</b> this is a neurosurgical emergency; the provider is notified at once and the client is prepared for emergency evacuation of the clot (the nurse also protects the airway, raises the head of the bed to 30 degrees with the head midline, and stays with the client). Waiting 15 minutes, sedating the client, or lowering the head of the bed would delay treatment or raise ICP further.<br><br><b>Why not the others:</b> a concussion, a postictal state or dehydration would not cause a one-sided dilated pupil or Cushing's triad."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32545,7 +32610,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1550</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">232 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.0</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ethanol</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Not detected</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       },
       {
@@ -32626,7 +32691,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32649,7 +32724,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       },
       {
@@ -32699,7 +32774,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">Client coughing and pushing against the ventilator during repositioning; sedation scale shows light sedation. ICP 26 mm Hg for the last 10 minutes; MAP 78 mm Hg. Head turned to the right on the pillow. Skin warm and flushed. Has received two doses of 3% sodium chloride overnight.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">The client is coughing and pushing against the ventilator during repositioning. The sedation scale shows light sedation. The ICP has been 26 mm Hg for the last 10 minutes, and the MAP is 78 mm Hg. The head is turned to the right on the pillow. The skin is warm and flushed. The client received two doses of 3% sodium chloride overnight.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32722,7 +32807,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       },
       {
@@ -32789,14 +32874,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Client Statement"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 9 1000 and the Vital Signs from Day 9 1000.",
-          "explanation": "<b>Understanding:</b> most traumatic brain injuries are preventable (falls, motor vehicle and bicycle crashes, sports and assaults are the main causes); a certified helmet, seat belts, fall prevention and not riding or driving impaired reduce the risk. Levetiracetam commonly causes drowsiness and can cause irritability, mood changes and, rarely, depression or suicidal thoughts, which he reports. Worsening headache, repeated vomiting, drowsiness or confusion can mean bleeding or rising pressure and need emergency care. After a brain injury, a short period of relative rest is followed by a <b>gradual</b> return to light activity and screen use, increased only if symptoms do not worsen.<br><br><b>Needs further teaching:</b> return to contact sport follows a stepwise plan and needs clearance by the neurosurgeon; another injury before recovery causes greater damage. Alcohol slows recovery, impairs judgment (raising the risk of another injury), adds to the drowsiness from levetiracetam and lowers the seizure threshold. Driving is not allowed until the provider clears him."
+          "explanation": "<b>Understanding:</b> most traumatic brain injuries are preventable (falls, motor vehicle and bicycle crashes, sports and assaults are the main causes); a certified helmet, seat belts, fall prevention and not riding or driving impaired reduce the risk. Levetiracetam commonly causes drowsiness and can cause irritability, mood changes and, rarely, depression or suicidal thoughts, which the client should report. Worsening headache, repeated vomiting, drowsiness or confusion can mean bleeding or rising pressure and need emergency care. After a brain injury, a short period of relative rest is followed by a <b>gradual</b> return to light activity and screen use, increased only if symptoms do not worsen.<br><br><b>Needs further teaching:</b> return to contact sport follows a stepwise plan and needs clearance by the neurosurgeon; another injury before recovery causes greater damage. Alcohol slows recovery, impairs judgment (raising the risk of another injury), adds to the drowsiness from levetiracetam and lowers the seizure threshold. Driving is not allowed until the provider approves it."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">Arrived by ambulance after falling from his longboard at about 1500 and striking the right side of his head on a curb. He was not wearing a helmet. His friend states he was “knocked out for about a minute”, then woke up and was talking. Client is alert. Oriented to person and place but not to time; repeatedly asks “What happened?” and cannot remember the fall. Reports a headache rated 6/10 with nausea; vomited once in the ambulance. 4-cm boggy swelling with an abrasion over the right temporal area. No drainage from the nose or ears. Pupils equal, 3 mm, briskly reactive. Moves all extremities with equal strength. Glasgow Coma Scale (GCS) 14 (E4 V4 M6). Neck nontender; the cervical collar stays on until imaging has cleared the neck. Plays recreational hockey; had a concussion last winter.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">CT of the neck shows no injury; the ED physician removed the cervical collar. Neurosurgery consulted; plan is observation in the ED with neurological checks every 15 minutes and a repeat CT in 4 hours. Client states his headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">Client difficult to rouse: opens eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). Vomited twice since 1700. Right pupil 6 mm and sluggish; left pupil 3 mm and brisk. Left arm and leg weaker than the right (3/5). Respirations irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Returned from the operating room after emergency right temporal craniotomy and evacuation of the epidural hematoma. Admitted to the neurological ICU. Intubated and mechanically ventilated; sedated with propofol and fentanyl infusions. ICP monitor in place: ICP 12 mm Hg. Pupils 3 mm, equal and reactive. Moves all limbs to painful stimuli; left side weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">Client coughing and pushing against the ventilator during repositioning; sedation scale shows light sedation. ICP 26 mm Hg for the last 10 minutes; MAP 78 mm Hg. Head turned to the right on the pillow. Skin warm and flushed. Has received two doses of 3% sodium chloride overnight.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">Extubated on Day 4; transferred to the neurosurgical unit on Day 5. GCS 15. Mild headache (2/10), tires easily, and says bright screens bother him. Walks independently; incision healing. Discharge home with his parents today; neurosurgery has continued levetiracetam by mouth until the follow-up visit in 2 weeks. The nurse reviews the discharge teaching with the client.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1540:</span><span class=\"nurse-note-text\">The client arrived by ambulance with a cervical collar in place after a fall from a longboard. A friend of the client is present. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1615:</span><span class=\"nurse-note-text\">The CT of the neck shows no injury, and the emergency physician removed the cervical collar. Neurosurgery was consulted. The plan is observation in the emergency department, with neurological checks every 15 minutes and a repeat CT in 4 hours. The client states that the headache is “a bit better” and asks to go home.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1720:</span><span class=\"nurse-note-text\">The client is difficult to rouse. The client opens the eyes only to a painful stimulus, speaks in confused, inappropriate words, and localizes pain (GCS 10, E2 V3 M5). The client has vomited twice since 1700. The right pupil is 6 mm and sluggish, and the left pupil is 3 mm and brisk. The left arm and leg are weaker (3/5) than the right. Respirations are irregular.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">The client returned from the operating room after an emergency right temporal craniotomy and evacuation of the epidural hematoma and was admitted to the neurological intensive care unit. The client is intubated, mechanically ventilated, and sedated with propofol and fentanyl infusions. An intracranial pressure (ICP) monitor is in place, and the ICP is 12 mm Hg. The pupils are 3 mm, equal, and reactive. The client moves all limbs to painful stimuli, and the left side is weaker.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0400:</span><span class=\"nurse-note-text\">The client is coughing and pushing against the ventilator during repositioning. The sedation scale shows light sedation. The ICP has been 26 mm Hg for the last 10 minutes, and the MAP is 78 mm Hg. The head is turned to the right on the pillow. The skin is warm and flushed. The client received two doses of 3% sodium chloride overnight.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">The client was extubated on Day 4 and transferred to the neurosurgical unit on Day 5. The GCS score is 15. The client reports a mild headache (2/10), tires easily, and states that bright screens are bothersome. The client walks independently, and the incision is healing. The client will be discharged home with the client's parents today. Neurosurgery has continued levetiracetam by mouth until the follow-up visit in 2 weeks. The nurse is reviewing the discharge teaching with the client.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old male who fell from a longboard at about 1500 and struck the right side of the head on a curb. The client was not wearing a helmet.</p><p><b>After the fall:</b> A friend of the client states that the client was “knocked out for about a minute” and then woke up and was talking. The client vomited once in the ambulance.</p><p><b>Current symptoms:</b> The client reports a headache rated 6/10 with nausea.</p><p><b>Past history:</b> The client plays recreational hockey and had a concussion last winter.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert. The client is oriented to person and place but not to time, repeatedly asks “What happened?”, and cannot remember the fall. The Glasgow Coma Scale (GCS) score is 14 (E4 V4 M6). The pupils are equal, 3 mm, and briskly reactive. The client moves all extremities with equal strength.</p><p><b>Head:</b> There is a 4-cm boggy swelling with an abrasion over the right temporal area. There is no drainage from the nose or ears.</p><p><b>Neck:</b> The neck is not tender. The cervical collar stays on until imaging has cleared the neck.</p>"
             },
             {
               "id": "vs",
@@ -32819,17 +32914,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2130:</span><span class=\"nurse-note-text\">Head of bed 30 degrees; head and neck midline.<br>ICP and CPP monitoring; notify for ICP above 22 mm Hg or CPP below 60 mm Hg.<br>Notify for SBP below 110 mm Hg, SpO₂ below 94%, or temperature above 38° C.<br>0.9% sodium chloride IV at 80 mL/h.<br>Propofol and fentanyl infusions titrated to the sedation scale; fentanyl 25 mcg IV PRN for coughing or agitation.<br>3% sodium chloride 250 mL IV over 30 minutes PRN for ICP above 22 mm Hg for more than 5 minutes; serum sodium every 6 hours.<br>Acetaminophen 650 mg per NG tube every 6 hours PRN for temperature above 38° C.<br>Levetiracetam 500 mg IV every 12 hours for 7 days (seizure prevention).</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck his head."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old male client who fell from a longboard and struck the head."
         }
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "19-year-old male client who fell from a longboard without a helmet: recognizing a head injury, early and late signs of increased ICP during neurological checks (epidural hematoma with a lucid interval), the nurse's response to deterioration, nursing care to prevent secondary brain injury after craniotomy (positioning, suctioning, fever, sedation and hypertonic saline monitoring), and discharge teaching on medication effects, graded return to activity and TBI prevention.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules (safety, function, quality of life; hallmark manifestations; labs and medication adverse effects included; no emphasis on doses or treatment criteria).\n- Screen 2 is now early vs late signs of increased ICP; concussion, contusion, coup-contrecoup and the hematoma types are in its rationale.\n- Clinician review: provider orders (doses), the sodium result after hypertonic saline, the return-to-sport statement.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “GCS below 15, vomiting, a dangerous mechanism, or amnesia call for imaging” → “for example, a GCS below 15 two hours after the injury, vomiting two or more times, a dangerous mechanism, or amnesia for 30 …”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nThe cervical collar stays on at 1540 and is removed at 1615, after CT clears the neck.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. He/his was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000003",
@@ -32893,7 +32988,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -32901,7 +33006,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 2200</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">39.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">124 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96/58 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       },
       {
@@ -32976,15 +33081,25 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Finding"
           },
-          "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 2215 and 2310, the Diagnostic Results and the Laboratory Results.",
-          "explanation": "<b>How bacterial meningitis develops:</b> <i>Neisseria meningitidis</i> spreads by respiratory droplets and close contact (shared residences). It colonizes the nasopharynx, enters the bloodstream, crosses the blood-brain barrier and multiplies in the CSF. The body's inflammatory response fills the space around the brain with white cells and pus (the cloudy CSF with neutrophils, high protein and low glucose on her results), irritates the meninges, and makes the brain swell.<br><br><b>Meningeal irritation</b> (hallmark signs): neck stiffness, photophobia, and positive <b>Kernig</b> (pain and resistance when the knee is straightened with the hip flexed) and <b>Brudzinski</b> (bending the neck makes the hips and knees flex) signs, because these movements stretch the inflamed meninges.<br><br><b>Increased ICP:</b> a falling level of consciousness is the earliest sign; the high CSF opening pressure confirms it. Swelling comes from leaky vessels (vasogenic edema), injured cells (cytotoxic edema) and blocked CSF absorption.<br><br><b>Sepsis:</b> meningococcal bacteria in the blood cause low BP, poor perfusion (cool skin, slow capillary refill), a high lactate, and a <b>nonblanching petechial or purpuric rash</b> from bleeding into the skin as clotting factors and platelets are used up (platelets 88 × 10⁹/L). Drowsiness can come from both raised ICP and poor brain perfusion. The rash is a hallmark of meningococcal disease and must be reported at once."
+          "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 2220 and 2310, the Diagnostic Results and the Laboratory Results.",
+          "explanation": "<b>How bacterial meningitis develops:</b> <i>Neisseria meningitidis</i> spreads by respiratory droplets and close contact (shared residences). It colonizes the nasopharynx, enters the bloodstream, crosses the blood-brain barrier and multiplies in the CSF. The body's inflammatory response fills the space around the brain with white cells and pus (the cloudy CSF with neutrophils, high protein and low glucose on the client's results), irritates the meninges, and makes the brain swell.<br><br><b>Meningeal irritation</b> (hallmark signs): neck stiffness, photophobia, and positive <b>Kernig</b> (pain and resistance when the knee is straightened with the hip flexed) and <b>Brudzinski</b> (bending the neck makes the hips and knees flex) signs, because these movements stretch the inflamed meninges.<br><br><b>Increased ICP:</b> a falling level of consciousness is the earliest sign; the high CSF opening pressure confirms it. Swelling comes from leaky vessels (vasogenic edema), injured cells (cytotoxic edema) and blocked CSF absorption.<br><br><b>Sepsis:</b> meningococcal bacteria in the blood cause low BP, poor perfusion (cool skin, slow capillary refill), a high lactate, and a <b>nonblanching petechial or purpuric rash</b> from bleeding into the skin as clotting factors and platelets are used up (platelets 88 × 10⁹/L). Drowsiness can come from both raised ICP and poor brain perfusion. The rash is a hallmark of meningococcal disease and must be reported at once."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2215:</span><span class=\"nurse-note-text\">Two sets of blood cultures drawn. Dexamethasone IV given at 2218, then ceftriaxone IV and vancomycin IV started at 2220. Droplet precautions in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">Lumbar puncture done after the head CT; CSF sent to the laboratory.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2220:</span><span class=\"nurse-note-text\">Two sets of blood cultures were drawn at 2215. Dexamethasone IV was given at 2218, and ceftriaxone IV and vancomycin IV were started at 2220. Droplet precautions are in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">A lumbar puncture was done after the head CT, and the CSF was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -33002,7 +33117,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 2215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22.4 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5–2.5 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 µmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       },
       {
@@ -33011,7 +33126,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client is at highest risk for [[drop0]] as a result of [[drop1]]. She is also at risk for [[drop2]], as shown by [[drop3]].",
+            "text": "The client is at highest risk for [[drop0]] as a result of [[drop1]]. The client is also at risk for [[drop2]], as shown by [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -33107,7 +33222,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2215:</span><span class=\"nurse-note-text\">Two sets of blood cultures drawn. Dexamethasone IV given at 2218, then ceftriaxone IV and vancomycin IV started at 2220. Droplet precautions in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">Lumbar puncture done after the head CT; CSF sent to the laboratory.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2220:</span><span class=\"nurse-note-text\">Two sets of blood cultures were drawn at 2215. Dexamethasone IV was given at 2218, and ceftriaxone IV and vancomycin IV were started at 2220. Droplet precautions are in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">A lumbar puncture was done after the head CT, and the CSF was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -33125,7 +33250,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 2215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22.4 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lactate</b><br>0.5–2.5 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 µmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       },
       {
@@ -33135,7 +33260,7 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Maintain droplet precautions until she has received 24 hours of effective antibiotic therapy",
+              "text": "Maintain droplet precautions until the client has received 24 hours of effective antibiotic therapy",
               "correct": true
             },
             {
@@ -33159,7 +33284,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Place her in a negative-pressure room and wear an N95 respirator for all care",
+              "text": "Place the client in a negative-pressure room and wear an N95 respirator for all care",
               "correct": false
             },
             {
@@ -33171,19 +33296,29 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Check her capillary glucose while she receives dexamethasone",
+              "text": "Check the capillary glucose during dexamethasone therapy",
               "correct": true
             }
           ],
           "preamble": "The nurse has reviewed the Provider Orders.",
-          "explanation": "<b>Include:</b> <i>N. meningitidis</i> spreads by large respiratory droplets, so <b>droplet precautions</b> (surgical mask within 2 metres, private room) continue until 24 hours of effective therapy. A quiet, dim room eases photophobia and headache and avoids stimulation that can raise ICP. The head of the bed at 30 degrees aids venous drainage. Irritation of the brain surface makes seizures common, so seizure precautions are in place. Meningococcal disease is reportable: public health traces close contacts (roommates, partners, people who shared drinks) and arranges preventive antibiotics and vaccination.<br><br><b>Medication adverse effects:</b> vancomycin infused too quickly can cause a <b>vancomycin infusion reaction</b> (flushing and itching of the face, neck and upper body, sometimes low BP); the nurse slows or stops the infusion and reports it. Vancomycin can also harm the kidneys, so creatinine and trough levels are followed. Dexamethasone raises blood glucose (and can cause gastric irritation, mood change and insomnia), so glucose is monitored.<br><br><b>Do not include:</b> airborne precautions with a negative-pressure room are for diseases such as tuberculosis or measles, not meningococcus. Fluid restriction would worsen her shock; she needs fluids to maintain perfusion (sodium is monitored, because meningitis can cause water retention). Neck flexion is painful and can obstruct venous outflow from the head; the neck is kept in a neutral position.<br><br><b>Prevention:</b> in Canada, the MenC-ACYW vaccine is given in the school program and the MenB vaccine to people at higher risk; both are part of the nurse's teaching for students in shared housing."
+          "explanation": "<b>Include:</b> <i>N. meningitidis</i> spreads by large respiratory droplets, so <b>droplet precautions</b> (surgical mask within 2 metres, private room) continue until 24 hours of effective therapy. A quiet, dim room eases photophobia and headache and avoids stimulation that can raise ICP. The head of the bed at 30 degrees aids venous drainage. Irritation of the brain surface makes seizures common, so seizure precautions are in place. Meningococcal disease is reportable: public health traces close contacts (roommates, partners, people who shared drinks) and arranges preventive antibiotics and vaccination.<br><br><b>Medication adverse effects:</b> vancomycin infused too quickly can cause a <b>vancomycin infusion reaction</b> (flushing and itching of the face, neck and upper body, sometimes low BP); the nurse slows or stops the infusion and reports it. Vancomycin can also harm the kidneys, so creatinine and trough levels are followed. Dexamethasone raises blood glucose (and can cause gastric irritation, mood change and insomnia), so glucose is monitored.<br><br><b>Do not include:</b> airborne precautions with a negative-pressure room are for diseases such as tuberculosis or measles, not meningococcus. Fluid restriction would worsen the shock; the client needs fluids to maintain perfusion (sodium is monitored, because meningitis can cause water retention). Neck flexion is painful and can obstruct venous outflow from the head; the neck is kept in a neutral position.<br><br><b>Prevention:</b> in Canada, the MenC-ACYW vaccine is given in the school program and the MenB vaccine to people at higher risk; both are part of the nurse's teaching for students in shared housing."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2215:</span><span class=\"nurse-note-text\">Two sets of blood cultures drawn. Dexamethasone IV given at 2218, then ceftriaxone IV and vancomycin IV started at 2220. Droplet precautions in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">Lumbar puncture done after the head CT; CSF sent to the laboratory.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2220:</span><span class=\"nurse-note-text\">Two sets of blood cultures were drawn at 2215. Dexamethasone IV was given at 2218, and ceftriaxone IV and vancomycin IV were started at 2220. Droplet precautions are in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">A lumbar puncture was done after the head CT, and the CSF was sent to the laboratory.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -33206,7 +33341,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2345:</span><span class=\"nurse-note-text\">Admit to the intensive care unit. Droplet precautions.<br>Ceftriaxone 2 g IV every 12 hours; vancomycin IV as dosed by pharmacy, with trough levels and creatinine.<br>Dexamethasone 10 mg IV every 6 hours for 4 days; capillary glucose every 6 hours.<br>0.9% sodium chloride 1,000 mL IV bolus, then 125 mL/h; norepinephrine infusion if MAP stays below 65 mm Hg.<br>Neurological checks and vital signs every hour.<br>Acetaminophen 650 mg PO/PR every 4 hours PRN for fever or headache.<br>Report the case to public health.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       },
       {
@@ -33217,21 +33352,21 @@ window.NCLEX_CASES = [
           "matrix": {
             "rows": [
               {
-                "text": "Turn the client onto her side and suction the mouth as needed",
+                "text": "Turn the client onto the side and suction the mouth as needed",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Place a padded tongue blade between her teeth in case another seizure occurs",
+                "text": "Place a padded tongue blade between the client's teeth in case another seizure occurs",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Apply oxygen and monitor her airway and breathing closely",
+                "text": "Apply oxygen and monitor the airway and breathing closely",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -33245,21 +33380,21 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Prepare her for a repeat lumbar puncture to drain CSF and lower the pressure",
+                "text": "Prepare the client for a repeat lumbar puncture to drain CSF and lower the pressure",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Discontinue droplet precautions because she has received 8 hours of antibiotics",
+                "text": "Discontinue droplet precautions because the client has received several hours of antibiotics",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Prepare her for the STAT head CT",
+                "text": "Prepare the client for the STAT head CT",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -33273,14 +33408,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Nursing Action"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0545, the Vital Signs from Day 2 0600 and the Provider Orders from Day 2 0550.",
-          "explanation": "<b>Seizure classification</b> (International League Against Epilepsy): seizures are <b>focal onset</b> (starting in one hemisphere; with awareness or with impaired awareness; may spread to a <b>focal to bilateral tonic-clonic</b> seizure), <b>generalized onset</b> (both hemispheres from the start: motor, such as tonic-clonic, tonic, clonic, myoclonic and atonic, or non-motor, such as absence), or <b>unknown onset</b>. This seizure began with whole-body stiffening and jerking without focal signs, so it is described as a generalized tonic-clonic seizure. A seizure lasting 5 minutes or longer, or repeated seizures without recovery between them, is <b>status epilepticus</b>.<br><br><b>Indicated:</b> after the seizure she is postictal with snoring respirations and SpO₂ 91%: a side-lying position and suction keep the airway clear, and oxygen is given. The loading dose of levetiracetam prevents further seizures. Her worsening headache, vomiting, falling GCS and Cushing's triad (widening pulse pressure, relative bradycardia, irregular breathing) signal rising ICP, so she goes for the STAT CT.<br><br><b>Contraindicated:</b> nothing is placed in the mouth during a seizure (broken teeth, airway obstruction, bitten fingers). A lumbar puncture with suspected raised ICP can cause herniation. Droplet precautions continue until 24 hours of effective therapy."
+          "explanation": "<b>Seizure classification</b> (International League Against Epilepsy): seizures are <b>focal onset</b> (starting in one hemisphere; with awareness or with impaired awareness; may spread to a <b>focal to bilateral tonic-clonic</b> seizure), <b>generalized onset</b> (both hemispheres from the start: motor, such as tonic-clonic, tonic, clonic, myoclonic and atonic, or non-motor, such as absence), or <b>unknown onset</b>. This seizure began with whole-body stiffening and jerking without focal signs, so it is described as a generalized tonic-clonic seizure. A seizure lasting 5 minutes or longer, or repeated seizures without recovery between them, is <b>status epilepticus</b>.<br><br><b>Indicated:</b> after the seizure the client is postictal with snoring respirations and SpO₂ 91%: a side-lying position and suction keep the airway clear, and oxygen is given. The loading dose of levetiracetam prevents further seizures. The worsening headache, vomiting, falling GCS and Cushing's triad (widening pulse pressure, relative bradycardia, irregular breathing) signal rising ICP, so the client goes for the STAT CT.<br><br><b>Contraindicated:</b> nothing is placed in the mouth during a seizure (broken teeth, airway obstruction, bitten fingers). A lumbar puncture with suspected raised ICP can cause herniation. Droplet precautions continue until 24 hours of effective therapy."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2215:</span><span class=\"nurse-note-text\">Two sets of blood cultures drawn. Dexamethasone IV given at 2218, then ceftriaxone IV and vancomycin IV started at 2220. Droplet precautions in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">Lumbar puncture done after the head CT; CSF sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0545:</span><span class=\"nurse-note-text\">Client had a generalized tonic-clonic seizure lasting 2 minutes: sudden stiffening of the whole body, then rhythmic jerking of all four limbs; no warning or focal movements beforehand. Now postictal: snoring respirations, opens eyes to pain only (GCS 8). Headache had been worsening overnight, with two episodes of vomiting. Pupils equal, 4 mm, sluggish.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2220:</span><span class=\"nurse-note-text\">Two sets of blood cultures were drawn at 2215. Dexamethasone IV was given at 2218, and ceftriaxone IV and vancomycin IV were started at 2220. Droplet precautions are in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">A lumbar puncture was done after the head CT, and the CSF was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0545:</span><span class=\"nurse-note-text\">The client had a generalized tonic-clonic seizure that lasted 2 minutes. The whole body suddenly stiffened, and then all four limbs jerked rhythmically. There was no warning or focal movement beforehand. The client is now postictal, with snoring respirations, and opens the eyes only to pain (GCS 8). The headache had been getting worse overnight, and the client vomited twice. The pupils are equal, 4 mm, and sluggish.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -33303,7 +33448,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2345:</span><span class=\"nurse-note-text\">Admit to the intensive care unit. Droplet precautions.<br>Ceftriaxone 2 g IV every 12 hours; vancomycin IV as dosed by pharmacy, with trough levels and creatinine.<br>Dexamethasone 10 mg IV every 6 hours for 4 days; capillary glucose every 6 hours.<br>0.9% sodium chloride 1,000 mL IV bolus, then 125 mL/h; norepinephrine infusion if MAP stays below 65 mm Hg.<br>Neurological checks and vital signs every hour.<br>Acetaminophen 650 mg PO/PR every 4 hours PRN for fever or headache.<br>Report the case to public health.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0550:</span><span class=\"nurse-note-text\">Lorazepam 4 mg IV for a seizure lasting 5 minutes or longer; may repeat once.<br>Levetiracetam 60 mg/kg IV (maximum 4,500 mg) loading dose now, then 1,000 mg IV every 12 hours.<br>STAT non-contrast head CT. Neurosurgery consult.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       },
       {
@@ -33370,14 +33515,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results from Day 2, the Nurses' Notes from Day 2 0730 and Day 12 1000, and the Vital Signs and Laboratory Results from Day 12.",
-          "explanation": "<b>Hydrocephalus</b> is an excess of CSF in the ventricles. In <b>non-communicating (obstructive) hydrocephalus</b>, CSF flow is blocked <b>within</b> the ventricular system (for example, aqueductal stenosis, a tumor or a clot), so only the ventricles above the block enlarge. In <b>communicating (non-obstructive) hydrocephalus</b>, CSF flows through the ventricles but is not absorbed by the arachnoid villi (granulations), as after meningitis or subarachnoid hemorrhage, so all ventricles enlarge, as in this client. <b>Normal pressure hydrocephalus</b> is a communicating type in older adults with gait disturbance, urinary incontinence and dementia. The EVD drained CSF until absorption recovered.<br><br><b>Outcomes met:</b> a normal level of consciousness without seizures, normal ventricles, a normal platelet count and lactate (DIC and shock resolved), no fever with a normal WBC (infection controlled), and close contacts treated to prevent secondary cases.<br><br><b>Require follow-up:</b> <b>sensorineural hearing loss</b> is the most common lasting complication of bacterial meningitis (inflammation of the inner ear and cranial nerve VIII); she needs an urgent audiology assessment, because early treatment, including cochlear implants, matters. Dark, dry skin on the toes suggests necrosis from the clotting in small vessels during meningococcemia and needs wound care assessment."
+          "explanation": "<b>Hydrocephalus</b> is an excess of CSF in the ventricles. In <b>non-communicating (obstructive) hydrocephalus</b>, CSF flow is blocked <b>within</b> the ventricular system (for example, aqueductal stenosis, a tumor or a clot), so only the ventricles above the block enlarge. In <b>communicating (non-obstructive) hydrocephalus</b>, CSF flows through the ventricles but is not absorbed by the arachnoid villi (granulations), as after meningitis or subarachnoid hemorrhage, so all ventricles enlarge, as in this client. <b>Normal pressure hydrocephalus</b> is a communicating type in older adults with gait disturbance, urinary incontinence and dementia. The EVD drained CSF until absorption recovered.<br><br><b>Outcomes met:</b> a normal level of consciousness without seizures, normal ventricles, a normal platelet count and lactate (DIC and shock resolved), no fever with a normal WBC (infection controlled), and close contacts treated to prevent secondary cases.<br><br><b>Require follow-up:</b> <b>sensorineural hearing loss</b> is the most common lasting complication of bacterial meningitis (inflammation of the inner ear and cranial nerve VIII); the client needs an urgent audiology assessment, because early treatment, including cochlear implants, matters. Dark, dry skin on the toes suggests necrosis from the clotting in small vessels during meningococcemia and needs wound care assessment."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">Roommate states the client has had a fever, a severe headache and vomiting since this morning, and has become more confused over the last 2 hours. Client says, “My neck hurts when I bend it” and covers her eyes because the room lights hurt. Lives in a university residence; a friend on her floor had a “bad cold” last week. Unsure whether she received the school meningococcal vaccine. Drowsy, opens eyes to voice, oriented to person only (GCS 13: E3 V4 M6). Neck stiff with pain on flexion; positive Kernig and Brudzinski signs. Nonblanching petechial rash on the legs and trunk. Hands and feet cool; capillary refill 4 seconds. Pupils equal, 4 mm, reactive. Lungs clear. Abdomen soft, nontender. Last menstrual period 2 weeks ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2215:</span><span class=\"nurse-note-text\">Two sets of blood cultures drawn. Dexamethasone IV given at 2218, then ceftriaxone IV and vancomycin IV started at 2220. Droplet precautions in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">Lumbar puncture done after the head CT; CSF sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0545:</span><span class=\"nurse-note-text\">Client had a generalized tonic-clonic seizure lasting 2 minutes: sudden stiffening of the whole body, then rhythmic jerking of all four limbs; no warning or focal movements beforehand. Now postictal: snoring respirations, opens eyes to pain only (GCS 8). Headache had been worsening overnight, with two episodes of vomiting. Pupils equal, 4 mm, sluggish.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0730:</span><span class=\"nurse-note-text\">External ventricular drain (EVD) inserted by neurosurgery; opening ICP 28 mm Hg. Draining slightly cloudy CSF.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 12 1000:</span><span class=\"nurse-note-text\">EVD removed on Day 8; repeat CT shows normal ventricles. Client alert and oriented, ambulating. No seizures since Day 2. Reports she “can't hear well” in her right ear. Dark, dry areas of skin on two toes of the left foot. Roommates and her boyfriend received ciprofloxacin on Day 2. Discharge planned for Day 14.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2200:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with a roommate. The health history and physical assessment were completed. Vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2220:</span><span class=\"nurse-note-text\">Two sets of blood cultures were drawn at 2215. Dexamethasone IV was given at 2218, and ceftriaxone IV and vancomycin IV were started at 2220. Droplet precautions are in place.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2310:</span><span class=\"nurse-note-text\">A lumbar puncture was done after the head CT, and the CSF was sent to the laboratory.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0545:</span><span class=\"nurse-note-text\">The client had a generalized tonic-clonic seizure that lasted 2 minutes. The whole body suddenly stiffened, and then all four limbs jerked rhythmically. There was no warning or focal movement beforehand. The client is now postictal, with snoring respirations, and opens the eyes only to pain (GCS 8). The headache had been getting worse overnight, and the client vomited twice. The pupils are equal, 4 mm, and sluggish.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0730:</span><span class=\"nurse-note-text\">The neurosurgeon inserted an external ventricular drain (EVD). The opening ICP was 28 mm Hg. The EVD is draining slightly cloudy CSF.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 12 1000:</span><span class=\"nurse-note-text\">The EVD was removed on Day 8, and a repeat CT shows normal ventricles. The client is alert and oriented and is walking. There have been no seizures since Day 2. The client reports not being able to hear well in the right ear. There are dark, dry areas of skin on two toes of the left foot. The client's roommates and boyfriend received ciprofloxacin on Day 2. Discharge is planned for Day 14.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 19-year-old female university student. The client's roommate states that the client has had a fever, a severe headache, and vomiting since this morning and has become more confused over the last 2 hours.</p><p><b>Current symptoms:</b> The client states, “My neck hurts when I bend it.” The client covers the eyes because the room lights hurt.</p><p><b>Immunizations:</b> The client is not sure whether the meningococcal vaccine was received at school.</p><p><b>Social history:</b> The client lives in a university residence. A friend on the same floor had a “bad cold” last week.</p><p><b>Menstrual history:</b> The last menstrual period was 2 weeks ago.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy, opens the eyes to voice, and is oriented to person only (GCS 13: E3 V4 M6). The neck is stiff, with pain on flexion, and the Kernig and Brudzinski signs are positive. The pupils are equal, 4 mm, and reactive.</p><p><b>Skin:</b> There is a nonblanching petechial rash on the legs and trunk.</p><p><b>Circulation:</b> The hands and feet are cool, and capillary refill is 4 seconds.</p><p><b>Respiratory:</b> The lungs are clear.</p><p><b>Abdomen:</b> The abdomen is soft and nontender.</p>"
             },
             {
               "id": "vs",
@@ -33400,17 +33555,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 2345:</span><span class=\"nurse-note-text\">Admit to the intensive care unit. Droplet precautions.<br>Ceftriaxone 2 g IV every 12 hours; vancomycin IV as dosed by pharmacy, with trough levels and creatinine.<br>Dexamethasone 10 mg IV every 6 hours for 4 days; capillary glucose every 6 hours.<br>0.9% sodium chloride 1,000 mL IV bolus, then 125 mL/h; norepinephrine infusion if MAP stays below 65 mm Hg.<br>Neurological checks and vital signs every hour.<br>Acetaminophen 650 mg PO/PR every 4 hours PRN for fever or headache.<br>Report the case to public health.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0550:</span><span class=\"nurse-note-text\">Lorazepam 4 mg IV for a seizure lasting 5 minutes or longer; may repeat once.<br>Levetiracetam 60 mg/kg IV (maximum 4,500 mg) loading dose now, then 1,000 mg IV every 12 hours.<br>STAT non-contrast head CT. Neurosurgery consult.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by her roommate."
+          "intro": "The nurse in the emergency department is caring for a 19-year-old female university student brought in by a roommate."
         }
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "19-year-old university student with meningococcal meningitis and early sepsis: recognizing the hallmark signs of meningeal irritation, increased ICP and sepsis (including the nonblanching rash), nursing priorities, droplet precautions, a quiet environment, seizure precautions and public health follow-up, monitoring for vancomycin and dexamethasone adverse effects, care during and after a seizure, communicating hydrocephalus, and evaluation of complications such as hearing loss.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into meningeal irritation, increased ICP and sepsis (CSF results stay in the chart and rationale); screen 4 adds monitoring for vancomycin and dexamethasone adverse effects.\n- CSF reference values are common textbook values (not in the MCC list): please check them against your course text.\n- Clinician review: antibiotic, dexamethasone and levetiracetam orders; chemoprophylaxis wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Draining clear, slightly cloudy CSF.” → “Draining slightly cloudy CSF.”.",
-      "flaggedAt": "2026-12-25"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into meningeal irritation, increased ICP and sepsis (CSF results stay in the chart and rationale); screen 4 adds monitoring for vancomycin and dexamethasone adverse effects.\n- CSF reference values are common textbook values (not in the MCC list): please check them against your course text.\n- Clinician review: antibiotic, dexamethasone and levetiracetam orders; chemoprophylaxis wording.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Draining clear, slightly cloudy CSF.” → “Draining slightly cloudy CSF.”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The Day 1 2215 note mentioned medications given at 2218 and 2220, so the note is now timed 2220. On screen 5, a wrong choice said “8 hours of antibiotics” (it was about 7 and a half); it now says “several hours”. She/her was removed. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000004",
@@ -33422,16 +33577,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that suggest increased intracranial pressure (ICP).",
+          "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that suggest increased intracranial pressure (ICP).",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Suggest increased ICP:</b><br><br><b>Headache worst on waking and with coughing or bending:</b> lying flat overnight and mild CO₂ retention during sleep increase cerebral blood volume; coughing and bending raise intrathoracic pressure and reduce venous drainage from the head.<br><br><b>Vomiting on waking without nausea</b> (often projectile): pressure on the vomiting centre in the medulla.<br><br><b>Bilateral papilledema:</b> swelling of the optic discs because raised CSF pressure is transmitted along the optic nerve sheaths; a reliable sign of sustained raised ICP.<br><br><b>Not signs of increased ICP:</b> staring, lip smacking, tongue biting and urinary incontinence are features of the seizure; the glucose rules out hypoglycemia as the cause of the seizure. The vital signs are not those of Cushing's triad (a late sign). Her drowsiness may be postictal or due to ICP, and the personality change, word-finding difficulty and right-hand weakness are focal deficits from the lesion itself; the nurse trends all of them.",
+          "explanation": "<b>Suggest increased ICP:</b><br><br><b>Headache worst on waking and with coughing or bending:</b> lying flat overnight and mild CO₂ retention during sleep increase cerebral blood volume; coughing and bending raise intrathoracic pressure and reduce venous drainage from the head.<br><br><b>Vomiting on waking without nausea</b> (often projectile): pressure on the vomiting centre in the medulla.<br><br><b>Bilateral papilledema:</b> swelling of the optic discs because raised CSF pressure is transmitted along the optic nerve sheaths; a reliable sign of sustained raised ICP.<br><br><b>Not signs of increased ICP:</b> staring, lip smacking, tongue biting and urinary incontinence are features of the seizure; the glucose rules out hypoglycemia as the cause of the seizure. The vital signs are not those of Cushing's triad (a late sign). The drowsiness may be postictal or due to ICP, and the personality change, word-finding difficulty and right-hand weakness are focal deficits from the lesion itself; the nurse trends all of them.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she {suddenly stopped talking and stared straight ahead}, {smacking her lips}, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. {Bit her tongue}; {incontinent of urine}. Over the past 6 weeks she has had {headaches that are worst when she wakes up and when she coughs or bends over|correct}, and she {vomited on waking twice this week without feeling nauseated|correct}. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: {bilateral papilledema|correct}. {Point-of-care glucose 6.1 mmol/L}.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client {suddenly stopped talking and stared straight ahead}. The client {was smacking the lips}, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client {bit the tongue} and {was incontinent of urine}.</p><p><b>Past 6 weeks:</b> The client has had {headaches that are worst on waking and with coughing or bending over|correct}. The client {vomited on waking twice this week without feeling nauseated|correct}. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows {bilateral papilledema|correct}.</p><p><b>Blood glucose:</b> The {point-of-care glucose is 6.1 mmol/L}.</p>"
             },
             {
               "id": "ht2",
@@ -33446,19 +33606,19 @@ window.NCLEX_CASES = [
               "reason": "A feature of the seizure."
             },
             {
-              "phrase": "smacking her lips",
+              "phrase": "was smacking the lips",
               "reason": "A feature of the seizure."
             },
             {
-              "phrase": "Bit her tongue",
+              "phrase": "bit the tongue",
               "reason": "A feature of the seizure."
             },
             {
-              "phrase": "incontinent of urine",
+              "phrase": "was incontinent of urine",
               "reason": "A feature of the seizure."
             },
             {
-              "phrase": "headaches that are worst when she wakes up and when she coughs or bends over",
+              "phrase": "headaches that are worst on waking and with coughing or bending over",
               "reason": "Lying flat, coughing and bending all raise the pressure in the head."
             },
             {
@@ -33470,7 +33630,7 @@ window.NCLEX_CASES = [
               "reason": "Swollen optic discs are a reliable sign of sustained raised pressure."
             },
             {
-              "phrase": "Point-of-care glucose 6.1 mmol/L",
+              "phrase": "point-of-care glucose is 6.1 mmol/L",
               "reason": "Normal: rules out hypoglycemia as the cause of the seizure."
             },
             {
@@ -33500,7 +33660,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -33508,7 +33678,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1910</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">37.0° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">142/86 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">97% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       },
       {
@@ -33577,14 +33747,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results and the Laboratory Results.",
-          "explanation": "<b>Tumor location (focal deficits):</b> a left frontotemporal tumor affects language (word-finding difficulty), movement of the opposite (right) side, and the frontal lobe's control of personality and memory. The nurse documents these as her baseline and watches for change.<br><br><b>Increased ICP:</b> the tumor and the swelling around it take up space (Monro-Kellie doctrine: the skull holds brain tissue, blood and CSF, and when one increases, ICP rises once the others can no longer make room). Morning headache, headache with coughing or bending, vomiting and papilledema are its hallmark signs.<br><br><b>Seizure:</b> tongue biting and incontinence happen during a tonic-clonic seizure. Drowsiness can be <b>postictal</b> or a sign of increased ICP, so the nurse checks whether it improves over the next hour; if it does not, or worsens, it is reported.<br><br><b>Types of brain tumors:</b> <b>gliomas</b> arise from the brain's supporting (glial) cells; <b>glioblastoma</b> is the most common malignant primary brain tumor in adults, grows quickly and infiltrates surrounding brain. <b>Meningiomas</b> arise from the meninges, are usually benign and slow-growing, and press on the brain from outside. <b>Metastases</b> from cancers such as lung, breast and melanoma are the most common brain tumors overall (which is why her chest, abdomen and pelvis were scanned). Any of them can cause headache, seizures and focal deficits."
+          "explanation": "<b>Tumor location (focal deficits):</b> a left frontotemporal tumor affects language (word-finding difficulty), movement of the opposite (right) side, and the frontal lobe's control of personality and memory. The nurse documents these as the client's baseline and watches for change.<br><br><b>Increased ICP:</b> the tumor and the swelling around it take up space (Monro-Kellie doctrine: the skull holds brain tissue, blood and CSF, and when one increases, ICP rises once the others can no longer make room). Morning headache, headache with coughing or bending, vomiting and papilledema are its hallmark signs.<br><br><b>Seizure:</b> tongue biting and incontinence happen during a tonic-clonic seizure. Drowsiness can be <b>postictal</b> or a sign of increased ICP, so the nurse checks whether it improves over the next hour; if it does not, or worsens, it is reported.<br><br><b>Types of brain tumors:</b> <b>gliomas</b> arise from the brain's supporting (glial) cells; <b>glioblastoma</b> is the most common malignant primary brain tumor in adults, grows quickly and infiltrates surrounding brain. <b>Meningiomas</b> arise from the meninges, are usually benign and slow-growing, and press on the brain from outside. <b>Metastases</b> from cancers such as lung, breast and melanoma are the most common brain tumors overall (which is why the chest, abdomen and pelvis were scanned). Any of them can cause headache, seizures and focal deficits."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -33602,7 +33782,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1915</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">8.4 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">61 µmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       },
       {
@@ -33611,7 +33791,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The nurse documents the seizure the husband described as a [[drop0]]. The client's signs of increased ICP are mainly caused by [[drop1]], which is expected to improve with [[drop2]], so the nurse monitors her for [[drop3]].",
+            "text": "The nurse documents the seizure the husband described as a [[drop0]]. The client's signs of increased ICP are mainly caused by [[drop1]], which is expected to improve with [[drop2]], so the nurse monitors the client for [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -33700,14 +33880,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Seizure type:</b> staring and not answering (impaired awareness) with lip smacking and picking at her clothing (automatisms) is a <b>focal impaired awareness seizure</b>; it then spread to both sides of the brain (stiffening and jerking of the whole body), a <b>focal to bilateral tonic-clonic seizure</b>. Describing the start of a seizure accurately helps the team classify it. A first seizure in adulthood always prompts a search for a cause such as a tumor.<br><br><b>Vasogenic edema:</b> the tumor's abnormal blood vessels leak fluid through a damaged blood-brain barrier into the surrounding white matter. Corticosteroids (dexamethasone) stabilize the barrier and reduce this swelling. <b>Cytotoxic edema</b> is different: brain cells swell when they lack oxygen (ischemia, a prolonged seizure) and corticosteroids do not help it.<br><br><b>Adverse effects of dexamethasone:</b> high blood glucose (the most common), stomach irritation (given with food, often with a stomach-protecting drug), insomnia, mood changes, infection risk and, over time, thrush and muscle weakness. Glucose is checked as ordered and high readings are reported."
+          "explanation": "<b>Seizure type:</b> staring and not answering (impaired awareness) with lip smacking and picking at clothing (automatisms) is a <b>focal impaired awareness seizure</b>; it then spread to both sides of the brain (stiffening and jerking of the whole body), a <b>focal to bilateral tonic-clonic seizure</b>. Describing the start of a seizure accurately helps the team classify it. A first seizure in adulthood always prompts a search for a cause such as a tumor.<br><br><b>Vasogenic edema:</b> the tumor's abnormal blood vessels leak fluid through a damaged blood-brain barrier into the surrounding white matter. Corticosteroids (dexamethasone) stabilize the barrier and reduce this swelling. <b>Cytotoxic edema</b> is different: brain cells swell when they lack oxygen (ischemia, a prolonged seizure) and corticosteroids do not help it.<br><br><b>Adverse effects of dexamethasone:</b> high blood glucose (the most common), stomach irritation (given with food, often with a stomach-protecting drug), insomnia, mood changes, infection risk and, over time, thrush and muscle weakness. Glucose is checked as ordered and high readings are reported."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -33725,7 +33915,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1915</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">8.4 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">61 µmol/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       },
       {
@@ -33736,21 +33926,21 @@ window.NCLEX_CASES = [
           "matrix": {
             "rows": [
               {
-                "text": "Keep the head of the bed at 30 degrees with her head in line with her body",
+                "text": "Keep the head of the bed at 30 degrees with the head in line with the body",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Encourage her to cough forcefully every hour to keep her lungs clear",
+                "text": "Encourage the client to cough forcefully every hour to keep the lungs clear",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Give the stool softener and teach her not to strain or hold her breath during bowel movements",
+                "text": "Give the stool softener and teach the client not to strain or hold the breath during bowel movements",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -33764,14 +33954,14 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Check her capillary glucose as ordered and report high readings",
+                "text": "Check the capillary glucose as ordered and report high readings",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Lay her flat with her legs raised when she has a headache",
+                "text": "Lay the client flat with the legs raised during a headache",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -33785,7 +33975,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Apply wrist restraints if she becomes restless",
+                "text": "Apply wrist restraints if the client becomes restless",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -33799,14 +33989,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Intervention"
           },
           "preamble": "The nurse has reviewed the Provider Orders.",
-          "explanation": "<b>Indicated:</b> the head of the bed at 30 degrees with the head aligned helps venous blood drain from the brain. Straining and breath-holding (the Valsalva manoeuvre) raise pressure in the chest and head, so a stool softener and teaching prevent it. A low bed with padded rails protects her if she has another seizure. Dexamethasone raises blood glucose, so glucose is checked and high values are reported. Levetiracetam commonly causes drowsiness and dizziness (fall risk) and can cause irritability or low mood, which can be mistaken for tumor effects, so the nurse watches and reports.<br><br><b>Contraindicated:</b> forceful coughing raises ICP; deep breathing and gentle coughing are used instead. Lying flat with the legs raised reduces venous drainage from the head and raises ICP. Restraints increase agitation and ICP and can cause injury.<br><br><b>Linking the plan to the Monro-Kellie doctrine:</b> each measure limits an increase in one of the three volumes in the skull: brain tissue (swelling; reduced with dexamethasone), blood (venous drainage, avoiding straining, fever and too much sedation, since high CO₂ widens brain blood vessels) and CSF (watching for headache, vomiting and drowsiness that could mean blocked CSF flow, called non-communicating or obstructive hydrocephalus)."
+          "explanation": "<b>Indicated:</b> the head of the bed at 30 degrees with the head aligned helps venous blood drain from the brain. Straining and breath-holding (the Valsalva manoeuvre) raise pressure in the chest and head, so a stool softener and teaching prevent it. A low bed with padded rails protects the client if another seizure occurs. Dexamethasone raises blood glucose, so glucose is checked and high values are reported. Levetiracetam commonly causes drowsiness and dizziness (fall risk) and can cause irritability or low mood, which can be mistaken for tumor effects, so the nurse watches and reports.<br><br><b>Contraindicated:</b> forceful coughing raises ICP; deep breathing and gentle coughing are used instead. Lying flat with the legs raised reduces venous drainage from the head and raises ICP. Restraints increase agitation and ICP and can cause injury.<br><br><b>Linking the plan to the Monro-Kellie doctrine:</b> each measure limits an increase in one of the three volumes in the skull: brain tissue (swelling; reduced with dexamethasone), blood (venous drainage, avoiding straining, fever and too much sedation, since high CO₂ widens brain blood vessels) and CSF (watching for headache, vomiting and drowsiness that could mean blocked CSF flow, called non-communicating or obstructive hydrocephalus)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -33829,7 +34029,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2345:</span><span class=\"nurse-note-text\">Admit to the neurosurgical unit. Head of bed 30 degrees. Seizure precautions.<br>Dexamethasone 4 mg IV every 6 hours.<br>Pantoprazole 40 mg PO daily.<br>Levetiracetam 500 mg PO every 12 hours.<br>Docusate 100 mg PO twice daily.<br>Capillary blood glucose before meals and at bedtime.<br>Neurological checks every 2 hours.<br>Craniotomy for tumor resection planned for Day 3.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       },
       {
@@ -33847,15 +34047,15 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Check her capillary blood glucose",
+              "text": "Check the capillary blood glucose",
               "correct": true
             },
             {
-              "text": "Monitor her breathing and level of sedation after the lorazepam is given",
+              "text": "Monitor the breathing and level of sedation after the lorazepam is given",
               "correct": true
             },
             {
-              "text": "Insert a padded tongue blade between her teeth",
+              "text": "Insert a padded tongue blade between the client's teeth",
               "correct": false
             },
             {
@@ -33867,23 +34067,33 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Turn the client onto her side",
+              "text": "Turn the client onto the side",
               "correct": true
             },
             {
-              "text": "Restrain her arms and legs to prevent injury",
+              "text": "Restrain the arms and legs to prevent injury",
               "correct": false
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 3 1500 and Day 4 0710 and the Provider Orders from Day 3 1500.",
-          "explanation": "The seizure has lasted more than 5 minutes: this is <b>status epilepticus</b>, a medical emergency. The longer it lasts, the less likely it is to stop on its own, and continuous neuronal firing causes hypoxia, excitotoxic (cytotoxic) brain injury and rising ICP.<br><br><b>Correct:</b> a side-lying position lets saliva drain and keeps the tongue from blocking the airway. Lorazepam is given as ordered; it can depress breathing and cause deep sedation, so the nurse watches her breathing and level of consciousness afterwards. Oxygen and suction treat the hypoxia (dusky lips). Hypoglycemia can cause or prolong seizures, and dexamethasone affects glucose, so the glucose is checked. Help is needed to manage the airway, drugs and monitoring, and the provider must be notified.<br><br><b>Incorrect:</b> restraints can cause fractures and soft tissue injury; nearby objects are moved and the head is protected instead. Nothing is put in the mouth. Waiting to treat lets the seizure become harder to stop and the brain injury worse."
+          "explanation": "The seizure has lasted more than 5 minutes: this is <b>status epilepticus</b>, a medical emergency. The longer it lasts, the less likely it is to stop on its own, and continuous neuronal firing causes hypoxia, excitotoxic (cytotoxic) brain injury and rising ICP.<br><br><b>Correct:</b> a side-lying position lets saliva drain and keeps the tongue from blocking the airway. Lorazepam is given as ordered; it can depress breathing and cause deep sedation, so the nurse watches the breathing and level of consciousness afterwards. Oxygen and suction treat the hypoxia (dusky lips). Hypoglycemia can cause or prolong seizures, and dexamethasone affects glucose, so the glucose is checked. Help is needed to manage the airway, drugs and monitoring, and the provider must be notified.<br><br><b>Incorrect:</b> restraints can cause fractures and soft tissue injury; nearby objects are moved and the head is protected instead. Nothing is put in the mouth. Waiting to treat lets the seizure become harder to stop and the brain injury worse."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">Returned from craniotomy and subtotal resection of the left frontotemporal tumor. Awake, oriented, mild word-finding difficulty unchanged from before surgery. Dressing dry.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 0710:</span><span class=\"nurse-note-text\">Called to the room by a nursing assistant: client is having a generalized tonic-clonic seizure that started at 0705 and is still continuing. Lips dusky; frothy saliva. Side rails up and padded; IV saline lock patent.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">The client returned from the operating room after a craniotomy and subtotal resection of the left frontotemporal tumor. The client is awake and oriented. The mild word-finding difficulty is unchanged from before surgery. The dressing is dry.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 0710:</span><span class=\"nurse-note-text\">The nurse was called to the room by a nursing assistant. The client is having a generalized tonic-clonic seizure that started at 0705 and is still continuing. The lips are dusky, and there is frothy saliva. The side rails are up and padded, and the IV saline lock is patent.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -33906,7 +34116,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2345:</span><span class=\"nurse-note-text\">Admit to the neurosurgical unit. Head of bed 30 degrees. Seizure precautions.<br>Dexamethasone 4 mg IV every 6 hours.<br>Pantoprazole 40 mg PO daily.<br>Levetiracetam 500 mg PO every 12 hours.<br>Docusate 100 mg PO twice daily.<br>Capillary blood glucose before meals and at bedtime.<br>Neurological checks every 2 hours.<br>Craniotomy for tumor resection planned for Day 3.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">Lorazepam 4 mg IV for a seizure lasting 5 minutes or longer; may repeat once in 5 minutes. Notify provider for any seizure.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       },
       {
@@ -33980,14 +34190,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results from Day 5, the Nurses' Notes from Day 9 1000 and 1030, and the Laboratory Results.",
-          "explanation": "<b>Outcomes met:</b> no further seizures on the increased levetiracetam dose; less headache and no vomiting (edema and ICP reduced after resection and dexamethasone); a healing incision. In Canada, a seizure leads to a period without driving set by provincial rules and the provider, and she understands this. The husband's plan is correct: protect, side-lying, time the seizure, and call 911 at 5 minutes.<br><br><b>Require follow-up:</b> <b>dexamethasone-induced hyperglycemia</b> (glucocorticoids raise hepatic glucose production and insulin resistance) needs to be reported for treatment. White patches that wipe off and leave a red, sore surface suggest <b>oral candidiasis</b> (thrush) from corticosteroid immunosuppression. Stopping dexamethasone suddenly can cause adrenal insufficiency and rebound cerebral edema: it must be <b>tapered</b> as prescribed, so this statement needs further teaching."
+          "explanation": "<b>Outcomes met:</b> no further seizures on the increased levetiracetam dose; less headache and no vomiting (edema and ICP reduced after resection and dexamethasone); a healing incision. In Canada, a seizure leads to a period without driving set by provincial rules and the provider, and the client understands this. The husband's plan is correct: protect, side-lying, time the seizure, and call 911 at 5 minutes.<br><br><b>Require follow-up:</b> <b>dexamethasone-induced hyperglycemia</b> (glucocorticoids raise hepatic glucose production and insulin resistance) needs to be reported for treatment. White patches that wipe off and leave a red, sore surface suggest <b>oral candidiasis</b> (thrush) from corticosteroid immunosuppression. Stopping dexamethasone suddenly can cause adrenal insufficiency and rebound cerebral edema: it must be <b>tapered</b> as prescribed, so this statement needs further teaching."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">Husband states they were watching television when she suddenly stopped talking and stared straight ahead, smacking her lips, with her right hand picking at her shirt; she did not answer him. About a minute later her whole body stiffened and then jerked for about 2 minutes. Bit her tongue; incontinent of urine. Over the past 6 weeks she has had headaches that are worst when she wakes up and when she coughs or bends over, and she vomited on waking twice this week without feeling nauseated. He says she has been “irritable and forgetful, not herself,” and has trouble finding words. Now drowsy but rousable, oriented to person and place, slow to answer. Right hand grip slightly weaker than the left (4/5). Fundoscopic examination by the ED physician: bilateral papilledema. Point-of-care glucose 6.1 mmol/L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">Returned from craniotomy and subtotal resection of the left frontotemporal tumor. Awake, oriented, mild word-finding difficulty unchanged from before surgery. Dressing dry.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 0710:</span><span class=\"nurse-note-text\">Called to the room by a nursing assistant: client is having a generalized tonic-clonic seizure that started at 0705 and is still continuing. Lips dusky; frothy saliva. Side rails up and padded; IV saline lock patent.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">No further seizures since Day 4 (levetiracetam increased to 1,000 mg every 12 hours). Headache 2/10, no vomiting. Incision clean and dry, staples intact. White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas. Dexamethasone now 4 mg PO twice daily with a planned taper. Referred to the cancer centre for radiation and temozolomide. The nurse reviews the discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1030:</span><span class=\"nurse-note-text\">Client states: “I'll stop the dexamethasone once my headaches are gone.” Also states: “I won't drive until my doctor tells me it's safe.” Husband states: “If she has a seizure, I'll turn her on her side, time it, and call 911 if it lasts 5 minutes.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1910:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's husband after a seizure at home. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">The client returned from the operating room after a craniotomy and subtotal resection of the left frontotemporal tumor. The client is awake and oriented. The mild word-finding difficulty is unchanged from before surgery. The dressing is dry.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 0710:</span><span class=\"nurse-note-text\">The nurse was called to the room by a nursing assistant. The client is having a generalized tonic-clonic seizure that started at 0705 and is still continuing. The lips are dusky, and there is frothy saliva. The side rails are up and padded, and the IV saline lock is patent.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1000:</span><span class=\"nurse-note-text\">The client has had no further seizures since Day 4, when levetiracetam was increased to 1,000 mg every 12 hours. The client rates the headache 2/10 and has had no vomiting. The incision is clean and dry, and the staples are intact. There are white patches on the tongue and inner cheeks that wipe off and leave red, sore areas. The client now takes dexamethasone 4 mg by mouth twice daily, with a planned taper. The client was referred to the cancer centre for radiation and temozolomide. The nurse is reviewing the discharge teaching.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 9 1030:</span><span class=\"nurse-note-text\">The client states, “I'll stop the dexamethasone once my headaches are gone.” The client also states, “I won't drive until my doctor tells me it's safe.” The client's husband states, “If she has a seizure, I'll turn her on her side, time it, and call 911 if it lasts 5 minutes.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 57-year-old female who had a seizure at home. The client's husband gave the history.</p><p><b>Seizure:</b> The client's husband states that they were watching television when the client suddenly stopped talking and stared straight ahead. The client was smacking the lips, was picking at a shirt with the right hand, and did not answer. About a minute later, the client's whole body stiffened and then jerked for about 2 minutes. The client bit the tongue and was incontinent of urine.</p><p><b>Past 6 weeks:</b> The client has had headaches that are worst on waking and with coughing or bending over. The client vomited on waking twice this week without feeling nauseated. The client's husband describes the client as “irritable and forgetful” and “not herself” and reports that the client has trouble finding words.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is drowsy but rousable, is oriented to person and place, and is slow to answer. The right hand grip is slightly weaker (4/5) than the left.</p><p><b>Eyes:</b> The emergency physician's fundoscopic examination shows bilateral papilledema.</p><p><b>Blood glucose:</b> The point-of-care glucose is 6.1 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -34010,17 +34230,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">2345:</span><span class=\"nurse-note-text\">Admit to the neurosurgical unit. Head of bed 30 degrees. Seizure precautions.<br>Dexamethasone 4 mg IV every 6 hours.<br>Pantoprazole 40 mg PO daily.<br>Levetiracetam 500 mg PO every 12 hours.<br>Docusate 100 mg PO twice daily.<br>Capillary blood glucose before meals and at bedtime.<br>Neurological checks every 2 hours.<br>Craniotomy for tumor resection planned for Day 3.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1500:</span><span class=\"nurse-note-text\">Lorazepam 4 mg IV for a seizure lasting 5 minutes or longer; may repeat once in 5 minutes. Notify provider for any seizure.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by her husband after a seizure at home."
+          "intro": "The nurse in the emergency department is caring for a 57-year-old female client brought in by the client's husband after a seizure at home."
         }
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
-    "description": "57-year-old female client with a first seizure in adulthood from a glioblastoma: recognizing signs of increased ICP, focal deficits and seizure features, documenting the seizure type, vasogenic edema and dexamethasone adverse effects, a care plan that keeps her safe and prevents rises in ICP, status epilepticus after craniotomy, and corticosteroid effects at discharge.",
+    "description": "57-year-old female client with a first seizure in adulthood from a glioblastoma: recognizing signs of increased ICP, focal deficits and seizure features, documenting the seizure type, vasogenic edema and dexamethasone adverse effects, a care plan that keeps the client safe and prevents rises in ICP, status epilepticus after craniotomy, and corticosteroid effects at discharge.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 2 now sorts findings into tumor location, increased ICP and seizure (tumor types in the rationale); screen 3 adds the dexamethasone adverse effect; screen 4 is a nursing care plan (Monro-Kellie and hydrocephalus in the rationale); screen 5 adds monitoring after lorazepam.\n- The capillary glucose target (4.0–7.0 mmol/L before meals) is the Diabetes Canada target, not an MCC laboratory range.\n- Clinician review: dexamethasone, levetiracetam and lorazepam orders.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “White patches on the tongue and inner cheeks that do not wipe off easily.” → “White patches on the tongue and inner cheeks that wipe off, leaving red, sore areas.”.\nScreen 6: “White patches that do not wipe off suggest oral candidiasis” → “White patches that wipe off and leave a red, sore surface suggest oral candidiasis”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. She/her was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000005",
@@ -34032,16 +34252,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that require immediate follow-up.",
+          "stem": "The nurse reviews the client's history, assessment, and vital signs. <b>Highlight</b> the findings that require immediate follow-up.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Require immediate follow-up:</b><br><br><b>Breathing (the first priority):</b> diaphragmatic breathing, short sentences, a weak cough, shallow breathing at 26 breaths/min and SpO₂ 93% show that the intercostal and abdominal muscles are paralyzed and the diaphragm is doing all the work. Fatigue and cord swelling can lead to respiratory failure.<br><br><b>BP 82/48 mm Hg with a heart rate of 48 beats/min:</b> hypotension with bradycardia after a cervical injury suggests <b>neurogenic shock</b>. Low BP reduces blood flow to the injured cord and worsens the secondary injury.<br><br><b>Expected or not urgent:</b> the motor and sensory loss is the injury itself and is documented as the baseline; warm, dry skin fits neurogenic shock (loss of sympathetic tone) rather than being a separate problem; the friends kept his head in line, which was correct; being alert and oriented is reassuring; the abrasion and temperature need no immediate action.",
+          "explanation": "<b>Require immediate follow-up:</b><br><br><b>Breathing (the first priority):</b> diaphragmatic breathing, short sentences, a weak cough, shallow breathing at 26 breaths/min and SpO₂ 93% show that the intercostal and abdominal muscles are paralyzed and the diaphragm is doing all the work. Fatigue and cord swelling can lead to respiratory failure.<br><br><b>BP 82/48 mm Hg with a heart rate of 48 beats/min:</b> hypotension with bradycardia after a cervical injury suggests <b>neurogenic shock</b>. Low BP reduces blood flow to the injured cord and worsens the secondary injury.<br><br><b>Expected or not urgent:</b> the motor and sensory loss is the injury itself and is documented as the baseline; warm, dry skin fits neurogenic shock (loss of sympathetic tone) rather than being a separate problem; the friends kept the head in line, which was correct; being alert and oriented is reassuring; the abrasion and temperature need no immediate action.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. {Friends pulled him out of the water, keeping his head in line with his body}. Arrived by ambulance with a cervical collar and spinal motion restriction. {Alert and oriented × 4}. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. {Breathing is diaphragmatic: the abdomen rises while the chest barely moves|correct}; {speaks in short sentences|correct}; {weak cough|correct}. {Skin warm, dry and pink below the injury}. {3-cm abrasion on the forehead}.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> {Friends pulled the client out of the water, keeping the head in line with the body.} The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> {The client is alert and oriented to person, place, time, and situation.}</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> {Breathing is diaphragmatic: the abdomen rises while the chest barely moves.|correct} {The client speaks in short sentences.|correct} {The cough is weak.|correct}</p><p><b>Skin:</b> {The skin is warm, dry, and pink below the injury.} {There is a 3-cm abrasion on the forehead.}</p>"
             },
             {
               "id": "ht2",
@@ -34052,31 +34277,31 @@ window.NCLEX_CASES = [
           "maxCorrectSelections": null,
           "highlightReasons": [
             {
-              "phrase": "Friends pulled him out of the water, keeping his head in line with his body",
+              "phrase": "Friends pulled the client out of the water, keeping the head in line with the body.",
               "reason": "Correct: keeping the head in line protects the spinal cord."
             },
             {
-              "phrase": "Alert and oriented × 4",
+              "phrase": "The client is alert and oriented to person, place, time, and situation.",
               "reason": "Reassuring."
             },
             {
-              "phrase": "Breathing is diaphragmatic: the abdomen rises while the chest barely moves",
+              "phrase": "Breathing is diaphragmatic: the abdomen rises while the chest barely moves.",
               "reason": "The chest muscles are paralyzed and the diaphragm is doing all the work."
             },
             {
-              "phrase": "speaks in short sentences",
+              "phrase": "The client speaks in short sentences.",
               "reason": "A sign that breathing is limited."
             },
             {
-              "phrase": "weak cough",
+              "phrase": "The cough is weak.",
               "reason": "Without strong abdominal and chest muscles, secretions cannot be cleared."
             },
             {
-              "phrase": "Skin warm, dry and pink below the injury",
+              "phrase": "The skin is warm, dry, and pink below the injury.",
               "reason": "Fits neurogenic shock, but is not a separate problem to act on."
             },
             {
-              "phrase": "3-cm abrasion on the forehead",
+              "phrase": "There is a 3-cm abrasion on the forehead.",
               "reason": "Needs no immediate action."
             },
             {
@@ -34106,7 +34331,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34197,7 +34432,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34224,7 +34469,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client's priority problem is [[drop0]]. His injury spares [[drop1]] but paralyzes [[drop2]]. His breathing may get worse over the next few days because [[drop3]].",
+            "text": "The client's priority problem is [[drop0]]. The injury spares [[drop1]] but paralyzes [[drop2]]. The client's breathing may get worse over the next few days because [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -34304,7 +34549,7 @@ window.NCLEX_CASES = [
                     "correct": true
                   },
                   {
-                    "text": "his heart rate will rise",
+                    "text": "the heart rate will rise",
                     "correct": false
                   }
                 ],
@@ -34313,14 +34558,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 1630 and the Vital Signs from Day 1 1630.",
-          "explanation": "<b>Risk for respiratory failure</b> is the priority: airway and breathing come first. A vital capacity of 1.1 L (about 23% of predicted), use of accessory neck muscles, fatigue and rising respiratory rate signal that he may need intubation and ventilation (a vital capacity below about 15 mL/kg, or one that keeps falling, is reported).<br><br><b>Why:</b> “C3, 4 and 5 keep the diaphragm alive”: the <b>phrenic nerve</b> is spared in a C6 injury, so the diaphragm still works, but the <b>intercostal and abdominal muscles</b> (thoracic nerves) are paralyzed. He cannot expand the chest fully or cough effectively, so secretions collect (atelectasis, pneumonia). Cord edema peaks in the first days and can climb to C3–C5, weakening the diaphragm as well.<br><br><b>Why not the others:</b> autonomic dysreflexia begins after spinal shock resolves (usually weeks later). The sternocleidomastoid and trapezius (spinal accessory nerve, cranial nerve XI) and the face (cranial nerves) are not affected; he is using his neck muscles to help him breathe."
+          "explanation": "<b>Risk for respiratory failure</b> is the priority: airway and breathing come first. A vital capacity of 1.1 L (about 23% of predicted), use of accessory neck muscles, fatigue and rising respiratory rate signal that the client may need intubation and ventilation (a vital capacity below about 15 mL/kg, or one that keeps falling, is reported).<br><br><b>Why:</b> “C3, 4 and 5 keep the diaphragm alive”: the <b>phrenic nerve</b> is spared in a C6 injury, so the diaphragm still works, but the <b>intercostal and abdominal muscles</b> (thoracic nerves) are paralyzed. The client cannot expand the chest fully or cough effectively, so secretions collect (atelectasis, pneumonia). Cord edema peaks in the first days and can climb to C3–C5, weakening the diaphragm as well.<br><br><b>Why not the others:</b> autonomic dysreflexia begins after spinal shock resolves (usually weeks later). The sternocleidomastoid and trapezius (spinal accessory nerve, cranial nerve XI) and the face (cranial nerves) are not affected; the client is using the neck muscles to help with breathing."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Vital capacity 1.1 L (predicted 4.8 L). Using neck muscles to breathe; says he feels “tired of breathing.” Oxygen 4 L/min by nasal cannula applied.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">The vital capacity is 1.1 L (predicted 4.8 L). The client is using the neck muscles to breathe and reports feeling “tired of breathing.” Oxygen was applied at 4 L/min by nasal cannula.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34370,7 +34625,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Raise the head of the bed quickly to 90 degrees to ease his breathing",
+                "text": "Raise the head of the bed quickly to 90 degrees to ease breathing",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -34384,14 +34639,14 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Remove the cervical collar to wash his neck while he lies alone",
+                "text": "Remove the cervical collar to wash the neck while the client is lying down, without help from a second person",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Turn him at least every 2 hours and inspect the skin over bony prominences",
+                "text": "Turn the client at least every 2 hours and inspect the skin over bony prominences",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -34419,14 +34674,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Intervention"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0800 and the Provider Orders.",
-          "explanation": "<b>Indicated:</b> logrolling with a person at the head keeps the spine aligned after fusion. Vital capacity and cough strength show early respiratory decline. Keeping the BP in the ordered range improves blood flow to the injured cord and limits secondary injury; norepinephrine can leak out of the vein and damage tissue (extravasation: swelling, coolness, blanching), so the IV site is checked often and a leak is treated as an emergency. Enoxaparin prevents deep vein thrombosis (high risk with paralysis); its main adverse effect is bleeding. He cannot feel pressure or move, so turning and skin checks prevent pressure injuries. In spinal shock the bladder does not empty (urinary retention), so the catheter drains it and urine output shows perfusion.<br><br><b>Contraindicated:</b> long suctioning causes hypoxia and stimulates the vagus nerve, which, with no sympathetic opposition, can cause severe bradycardia or asystole; suctioning is brief, with hyperoxygenation, and atropine is at hand. A quick move to sitting causes severe orthostatic hypotension (no sympathetic vasoconstriction); the head is raised gradually with the spine protected. The collar stays on; neck care is done with a second person holding the head."
+          "explanation": "<b>Indicated:</b> logrolling with a person at the head keeps the spine aligned after fusion. Vital capacity and cough strength show early respiratory decline. Keeping the BP in the ordered range improves blood flow to the injured cord and limits secondary injury; norepinephrine can leak out of the vein and damage tissue (extravasation: swelling, coolness, blanching), so the IV site is checked often and a leak is treated as an emergency. Enoxaparin prevents deep vein thrombosis (high risk with paralysis); its main adverse effect is bleeding. The client cannot feel pressure or move, so turning and skin checks prevent pressure injuries. In spinal shock the bladder does not empty (urinary retention), so the catheter drains it and urine output shows perfusion.<br><br><b>Contraindicated:</b> long suctioning causes hypoxia and stimulates the vagus nerve, which, with no sympathetic opposition, can cause severe bradycardia or asystole; suctioning is brief, with hyperoxygenation, and atropine is at hand. A quick move to sitting causes severe orthostatic hypotension (no sympathetic vasoconstriction); the head is raised gradually with the spine protected. The collar stays on; neck care is done with a second person holding the head."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Vital capacity 1.1 L (predicted 4.8 L). Using neck muscles to breathe; says he feels “tired of breathing.” Oxygen 4 L/min by nasal cannula applied.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Underwent anterior cervical decompression and fusion of C5–C6 overnight; in a hard cervical collar. Remains on 4 L/min oxygen; vital capacity 1.3 L. Admitted to the ICU.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">The vital capacity is 1.1 L (predicted 4.8 L). The client is using the neck muscles to breathe and reports feeling “tired of breathing.” Oxygen was applied at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client had an anterior cervical decompression and fusion of C5–C6 overnight and was admitted to the intensive care unit. A hard cervical collar is in place. The client remains on oxygen at 4 L/min, and the vital capacity is 1.3 L.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34459,9 +34724,9 @@ window.NCLEX_CASES = [
           "type": "ordered_response",
           "options": [],
           "preamble": "The nurse has reviewed the Nurses' Notes from Week 5 1400 and the Vital Signs from Week 5 1400.",
-          "explanation": "This is <b>autonomic dysreflexia</b>, a life-threatening emergency in clients with an injury at <b>T6 or above</b> once spinal shock has resolved. A stimulus below the injury (most often a <b>full bladder</b>, then constipation or impaction, pressure injuries, tight clothing or ingrown toenails) triggers a massive sympathetic reflex below the injury: vasoconstriction causes severe hypertension (a rise of 20 to 40 mm Hg or more above the client's usual BP), pale cool skin and goosebumps below the injury. The brain detects the high BP through the baroreceptors, but its inhibitory signals cannot pass the injury, so only the body above the injury responds: vagal bradycardia, flushing, sweating, nasal stuffiness and a pounding headache. It can cause seizures, stroke and death.<br><br><b>Order:</b> (1) Sit him up and lower his legs, so blood pools in the legs and the BP falls. (2) Loosen anything tight. (3) Look for the most common cause, the bladder: check the tubing for kinks. (4) If urine still does not drain, replace the catheter, using lidocaine jelly to reduce further stimulation. (5) The BP is checked every 2 to 5 minutes; if it stays high after the bladder is emptied, the provider is notified (a fast-acting antihypertensive may be ordered, and the nurse then watches for a sudden drop in BP) and the bowel is checked next for stool.",
+          "explanation": "This is <b>autonomic dysreflexia</b>, a life-threatening emergency in clients with an injury at <b>T6 or above</b> once spinal shock has resolved. A stimulus below the injury (most often a <b>full bladder</b>, then constipation or impaction, pressure injuries, tight clothing or ingrown toenails) triggers a massive sympathetic reflex below the injury: vasoconstriction causes severe hypertension (a rise of 20 to 40 mm Hg or more above the client's usual BP), pale cool skin and goosebumps below the injury. The brain detects the high BP through the baroreceptors, but its inhibitory signals cannot pass the injury, so only the body above the injury responds: vagal bradycardia, flushing, sweating, nasal stuffiness and a pounding headache. It can cause seizures, stroke and death.<br><br><b>Order:</b> (1) Sit the client up and lower the legs, so blood pools in the legs and the BP falls. (2) Loosen anything tight. (3) Look for the most common cause, the bladder: check the tubing for kinks. (4) If urine still does not drain, replace the catheter, using lidocaine jelly to reduce further stimulation. (5) The BP is checked every 2 to 5 minutes; if it stays high after the bladder is emptied, the provider is notified (a fast-acting antihypertensive may be ordered, and the nurse then watches for a sudden drop in BP) and the bowel is checked next for stool.",
           "orderedOptions": [
-            "Sit the client upright and lower his legs",
+            "Sit the client upright and lower the legs",
             "Loosen the abdominal binder and the leg straps",
             "Check the catheter tubing for kinks or blockage",
             "If urine does not drain, replace the catheter using lidocaine jelly",
@@ -34473,7 +34738,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Vital capacity 1.1 L (predicted 4.8 L). Using neck muscles to breathe; says he feels “tired of breathing.” Oxygen 4 L/min by nasal cannula applied.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Underwent anterior cervical decompression and fusion of C5–C6 overnight; in a hard cervical collar. Remains on 4 L/min oxygen; vital capacity 1.3 L. Admitted to the ICU.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1400:</span><span class=\"nurse-note-text\">Rehabilitation unit. Spinal shock resolved in Week 3; reflexes and spasticity in the legs have returned. Client lying in bed, reports a sudden pounding headache and blurred vision. Face and neck flushed and sweating; skin below the clavicles pale and cool with goosebumps. Nasal stuffiness. Wearing an abdominal binder and leg straps for the urine drainage bag. Indwelling catheter bag has had no new urine for 3 hours.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">The vital capacity is 1.1 L (predicted 4.8 L). The client is using the neck muscles to breathe and reports feeling “tired of breathing.” Oxygen was applied at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client had an anterior cervical decompression and fusion of C5–C6 overnight and was admitted to the intensive care unit. A hard cervical collar is in place. The client remains on oxygen at 4 L/min, and the vital capacity is 1.3 L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1400:</span><span class=\"nurse-note-text\">The client is in the rehabilitation unit. Spinal shock resolved in Week 3, and reflexes and spasticity have returned in the legs. The client is lying in bed and reports a sudden pounding headache, blurred vision, and nasal stuffiness. The face and neck are flushed and sweating. The skin below the clavicles is pale and cool, with goosebumps. The client is wearing an abdominal binder and leg straps for the urine drainage bag. No new urine has drained into the catheter bag for 3 hours.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34562,15 +34837,25 @@ window.NCLEX_CASES = [
             ],
             "firstColumnHeader": "Statement"
           },
-          "preamble": "The nurse has reviewed the Nurses' Notes from Week 5 1420 and Week 10 1000.",
-          "explanation": "<b>Understanding:</b> sitting up and finding the trigger (bladder first) are the first steps. A wallet card helps emergency staff who may not recognize autonomic dysreflexia. A regular bowel program prevents constipation and impaction, a common trigger. Most spinal cord injuries are preventable: checking water depth and entering feet first, seat belts, not driving impaired, fall prevention and safe sport (for example, no checking from behind in hockey).<br><br><b>Needs further teaching:</b> lying flat raises the BP further; the client sits up. Autonomic dysreflexia is a <b>lifelong</b> risk for injuries at T6 or above. Loss of sensation means he cannot feel pressure or injury, so the skin must be inspected at least daily (a pressure injury can also trigger autonomic dysreflexia)."
+          "preamble": "The nurse has reviewed the Nurses' Notes from Week 5 1430 and Week 10 1000.",
+          "explanation": "<b>Understanding:</b> sitting up and finding the trigger (bladder first) are the first steps. A wallet card helps emergency staff who may not recognize autonomic dysreflexia. A regular bowel program prevents constipation and impaction, a common trigger. Most spinal cord injuries are preventable: checking water depth and entering feet first, seat belts, not driving impaired, fall prevention and safe sport (for example, no checking from behind in hockey).<br><br><b>Needs further teaching:</b> lying flat raises the BP further; the client sits up. Autonomic dysreflexia is a <b>lifelong</b> risk for injuries at T6 or above. Loss of sensation means that the client cannot feel pressure or injury, so the skin must be inspected at least daily (a pressure injury can also trigger autonomic dysreflexia)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">Dove headfirst off a dock into about 1 metre of water at 1340 and struck his head on the bottom. Friends pulled him out of the water, keeping his head in line with his body. Arrived by ambulance with a cervical collar and spinal motion restriction. Alert and oriented × 4. States, “I can't feel or move my legs.” Can shrug his shoulders and bend his elbows; cannot straighten his elbows or move his fingers. No sensation below the clavicles or in the arms and hands except the outer arms and thumbs. Legs flaccid with no reflexes; no anal sphincter tone. Breathing is diaphragmatic: the abdomen rises while the chest barely moves; speaks in short sentences; weak cough. Skin warm, dry and pink below the injury. 3-cm abrasion on the forehead.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Vital capacity 1.1 L (predicted 4.8 L). Using neck muscles to breathe; says he feels “tired of breathing.” Oxygen 4 L/min by nasal cannula applied.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">Underwent anterior cervical decompression and fusion of C5–C6 overnight; in a hard cervical collar. Remains on 4 L/min oxygen; vital capacity 1.3 L. Admitted to the ICU.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1400:</span><span class=\"nurse-note-text\">Rehabilitation unit. Spinal shock resolved in Week 3; reflexes and spasticity in the legs have returned. Client lying in bed, reports a sudden pounding headache and blurred vision. Face and neck flushed and sweating; skin below the clavicles pale and cool with goosebumps. Nasal stuffiness. Wearing an abdominal binder and leg straps for the urine drainage bag. Indwelling catheter bag has had no new urine for 3 hours.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1420:</span><span class=\"nurse-note-text\">Tubing kinked under his thigh; straightened, 900 mL of urine drained. BP 128/76 mm Hg at 1415, 104/64 mm Hg at 1425. Headache resolving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1000:</span><span class=\"nurse-note-text\">Discharge planning. The nurse reviews teaching with the client and his brother, who will help with his care at home.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1430:</span><span class=\"nurse-note-text\">The client arrived by ambulance after a diving injury. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">The vital capacity is 1.1 L (predicted 4.8 L). The client is using the neck muscles to breathe and reports feeling “tired of breathing.” Oxygen was applied at 4 L/min by nasal cannula.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client had an anterior cervical decompression and fusion of C5–C6 overnight and was admitted to the intensive care unit. A hard cervical collar is in place. The client remains on oxygen at 4 L/min, and the vital capacity is 1.3 L.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1400:</span><span class=\"nurse-note-text\">The client is in the rehabilitation unit. Spinal shock resolved in Week 3, and reflexes and spasticity have returned in the legs. The client is lying in bed and reports a sudden pounding headache, blurred vision, and nasal stuffiness. The face and neck are flushed and sweating. The skin below the clavicles is pale and cool, with goosebumps. The client is wearing an abdominal binder and leg straps for the urine drainage bag. No new urine has drained into the catheter bag for 3 hours.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 5 1430:</span><span class=\"nurse-note-text\">The catheter tubing was found kinked under the client's thigh. It was straightened, and 900 mL of urine drained. The BP was 128/76 mm Hg at 1415 and 104/64 mm Hg at 1425. The headache is resolving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1000:</span><span class=\"nurse-note-text\">Discharge planning is in progress. The nurse is reviewing teaching with the client and the client's brother, who will help with care at home.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 22-year-old male who dove headfirst off a dock into about 1 metre of water at 1340 and struck the head on the bottom.</p><p><b>Before arrival:</b> Friends pulled the client out of the water, keeping the head in line with the body. The client arrived by ambulance with a cervical collar and spinal motion restriction.</p><p><b>Current symptoms:</b> The client states, “I can't feel or move my legs.”</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation.</p><p><b>Movement:</b> The client can shrug the shoulders and bend the elbows but cannot straighten the elbows or move the fingers. The legs are flaccid, with no reflexes. There is no anal sphincter tone.</p><p><b>Sensation:</b> There is no sensation below the clavicles or in the arms and hands, except in the outer arms and thumbs.</p><p><b>Respiratory:</b> Breathing is diaphragmatic: the abdomen rises while the chest barely moves. The client speaks in short sentences. The cough is weak.</p><p><b>Skin:</b> The skin is warm, dry, and pink below the injury. There is a 3-cm abrasion on the forehead.</p>"
             },
             {
               "id": "vs",
@@ -34600,10 +34885,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "22-year-old male client with a complete C6 spinal cord injury after diving into shallow water: recognizing breathing problems and neurogenic shock, spinal vs neurogenic vs hypovolemic shock, respiratory priority, nursing care after fusion (logrolling, suctioning, skin, bladder, vasopressor and anticoagulant monitoring), autonomic dysreflexia in rehabilitation, and teaching on prevention and lifelong self-care.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: screen 4 now asks about checking the vasopressor IV site and watching for bleeding on enoxaparin (no MAP target in the question); treatment thresholds removed from the rationales.\n- Screen 5 is an ordered response (sit up, loosen, check tubing, recatheterize, notify); please confirm the order matches your course text.\n- Clinician review: provider orders, sensory level description.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. The Week 5 1420 note mentioned a BP taken at 1425, so the note is now timed 1430. He/his was removed; the brother's statements still say “he”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000006",
@@ -34667,12 +34952,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -34680,13 +34970,13 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 1400</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.9° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">78 beats/min, irregular</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Lying 138/78 mm Hg; standing 108/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       },
       {
         "step": 2,
         "question": {
-          "stem": "The client's wife asks whether her husband is “getting dementia.” For each feature, click to specify whether it is more consistent with <b>delirium</b> or <b>dementia</b> (major neurocognitive disorder).",
+          "stem": "The client's wife asks whether the client is “getting dementia.” For each feature, click to specify whether it is more consistent with <b>delirium</b> or <b>dementia</b> (major neurocognitive disorder).",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -34754,12 +35044,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -34767,7 +35062,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 1400</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.9° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">78 beats/min, irregular</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Lying 138/78 mm Hg; standing 108/66 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       },
       {
@@ -34776,7 +35071,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The client's acute confusion is most likely [[drop0]] caused by [[drop1]]. This type of bleed comes from [[drop2]], and his risk was increased by [[drop3]].",
+            "text": "The client's acute confusion is most likely [[drop0]] caused by [[drop1]]. This type of bleed comes from [[drop2]], and the client's risk was increased by [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -34848,7 +35143,7 @@ window.NCLEX_CASES = [
                     "correct": true
                   },
                   {
-                    "text": "his cataract surgery",
+                    "text": "the cataract surgery",
                     "correct": false
                   },
                   {
@@ -34856,7 +35151,7 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "his levodopa therapy",
+                    "text": "the levodopa therapy",
                     "correct": false
                   }
                 ],
@@ -34865,19 +35160,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "The nurse has reviewed the Diagnostic Results and the Laboratory Results.",
-          "explanation": "<b>Delirium caused by a chronic subdural hematoma:</b> the CT shows a crescent-shaped collection over the right hemisphere with a midline shift, which explains the confusion, drowsiness, headaches and the <b>left</b> (opposite-side) arm weakness. The normal urinalysis, sodium, glucose and WBC make infection or a metabolic cause unlikely.<br><br><b>How it develops:</b> <b>bridging veins</b> cross from the brain surface to the dural sinuses. With age the brain shrinks (<b>atrophy</b>), stretching these veins, so a minor blow, such as his fall 4 weeks ago, can tear them. Low-pressure venous bleeding collects slowly between the dura and the arachnoid; the clot breaks down and may rebleed (the new blood on CT), and symptoms appear weeks later. <b>Anticoagulants</b> (apixaban) and <b>falls</b> (Parkinson disease, orthostatic hypotension) greatly raise the risk.<br><br><b>Why not the others:</b> an arterial (middle meningeal) bleed causes an epidural hematoma with rapid deterioration; a ruptured aneurysm causes a subarachnoid hemorrhage. Alzheimer disease and Parkinson disease dementia progress over years, not days."
+          "explanation": "<b>Delirium caused by a chronic subdural hematoma:</b> the CT shows a crescent-shaped collection over the right hemisphere with a midline shift, which explains the confusion, drowsiness, headaches and the <b>left</b> (opposite-side) arm weakness. The normal urinalysis, sodium, glucose and WBC make infection or a metabolic cause unlikely.<br><br><b>How it develops:</b> <b>bridging veins</b> cross from the brain surface to the dural sinuses. With age the brain shrinks (<b>atrophy</b>), stretching these veins, so a minor blow, such as the fall 4 weeks ago, can tear them. Low-pressure venous bleeding collects slowly between the dura and the arachnoid; the clot breaks down and may rebleed (the new blood on CT), and symptoms appear weeks later. <b>Anticoagulants</b> (apixaban) and <b>falls</b> (Parkinson disease, orthostatic hypotension) greatly raise the risk.<br><br><b>Why not the others:</b> an arterial (middle meningeal) bleed causes an epidural hematoma with rapid deterioration; a ruptured aneurysm causes a subarachnoid hemorrhage. Alzheimer disease and Parkinson disease dementia progress over years, not days."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -34895,7 +35195,7 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 1500</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10<sup>9</sup>/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.2 × 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">131 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatine kinase (CK)</b><br>Male: 30–250 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">180 IU/L</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       },
       {
@@ -34906,42 +35206,42 @@ window.NCLEX_CASES = [
           "matrix": {
             "rows": [
               {
-                "text": "Give the carbidopa-levodopa at the exact scheduled times, including while he is NPO",
+                "text": "Give the carbidopa-levodopa at the exact scheduled times, including while the client is NPO",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Give the PRN haloperidol if he becomes agitated",
+                "text": "Give the PRN haloperidol if the client becomes agitated",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Reorient him with a clock and calendar, his glasses and hearing aids, and his wife's presence",
+                "text": "Reorient the client with a clock and calendar, any glasses or hearing aids, and the presence of the client's wife",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Apply wrist restraints at night so he does not get out of bed",
+                "text": "Apply wrist restraints at night so that the client does not get out of bed",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
                 ]
               },
               {
-                "text": "Have him sit and dangle his legs before standing, with assistance",
+                "text": "Have the client sit and dangle the legs before standing, with assistance",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
                 ]
               },
               {
-                "text": "Keep the room brightly lit and the television on all night to keep him oriented",
+                "text": "Keep the room brightly lit and the television on all night to keep the client oriented",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -34969,12 +35269,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -34997,7 +35302,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Admit to neurosurgery. Hold apixaban. Burr-hole drainage of the subdural hematoma planned for Day 2 at 0800; NPO after midnight except medications with sips of water.<br>Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900.<br>Neurological checks every 2 hours. Fall precautions; bed alarm.<br>Haloperidol 0.5 mg IV every 4 hours PRN for agitation.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       },
       {
@@ -35019,7 +35324,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Encourage him to drink water to cool down",
+              "text": "Encourage the client to drink water to cool down",
               "correct": false
             },
             {
@@ -35036,19 +35341,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 1400, the Vital Signs from Day 2 1400 and the Laboratory Results from Day 2 1415.",
-          "explanation": "Missing two levodopa doses has caused <b>parkinsonism-hyperpyrexia syndrome</b> (acute levodopa withdrawal), which resembles neuroleptic malignant syndrome: severe rigidity, fever, tachycardia, labile BP, sweating, confusion and a high <b>creatine kinase</b> from muscle breakdown (rhabdomyolysis, which can cause acute kidney injury). It can be fatal.<br><br><b>Correct:</b> notify the provider at once. Restarting dopaminergic therapy is the key treatment; because he cannot swallow safely, the provider may order the tablets crushed through a nasogastric tube. Cool him (fever raises brain metabolism and ICP). Watch urine output and colour (tea-coloured urine suggests myoglobin) and give IV fluids as ordered.<br><br><b>Incorrect:</b> haloperidol blocks dopamine and would worsen the syndrome. Continuing to hold levodopa prolongs it; NPO orders for surgery allow Parkinson medications with sips of water or another route. He cannot swallow his saliva safely, so drinking water would risk aspiration."
+          "explanation": "Missing two levodopa doses has caused <b>parkinsonism-hyperpyrexia syndrome</b> (acute levodopa withdrawal), which resembles neuroleptic malignant syndrome: severe rigidity, fever, tachycardia, labile BP, sweating, confusion and a high <b>creatine kinase</b> from muscle breakdown (rhabdomyolysis, which can cause acute kidney injury). It can be fatal.<br><br><b>Correct:</b> notify the provider at once. Restarting dopaminergic therapy is the key treatment; because the client cannot swallow safely, the provider may order the tablets crushed through a nasogastric tube. Cool the client (fever raises brain metabolism and ICP). Watch urine output and colour (tea-coloured urine suggests myoglobin) and give IV fluids as ordered.<br><br><b>Incorrect:</b> haloperidol blocks dopamine and would worsen the syndrome. Continuing to hold levodopa prolongs it; NPO orders for surgery allow Parkinson medications with sips of water or another route. The client cannot swallow saliva safely, so drinking water would risk aspiration."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1400:</span><span class=\"nurse-note-text\">Surgery postponed to 1600 because of an emergency case. The 0700 and 1100 carbidopa-levodopa doses were not given because the client was NPO. Client now rigid throughout and unable to turn in bed or swallow his saliva well; more confused; skin hot and sweaty. Pupils equal and reactive; left arm drift unchanged.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1400:</span><span class=\"nurse-note-text\">The surgery was postponed to 1600 because of an emergency case. The 0700 and 1100 doses of carbidopa-levodopa were not given because the client was NPO. The client is now rigid throughout and cannot turn in bed or swallow saliva well. The client is more confused, and the skin is hot and sweaty. The pupils are equal and reactive, and the left arm drift is unchanged.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -35071,7 +35381,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Admit to neurosurgery. Hold apixaban. Burr-hole drainage of the subdural hematoma planned for Day 2 at 0800; NPO after midnight except medications with sips of water.<br>Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900.<br>Neurological checks every 2 hours. Fall precautions; bed alarm.<br>Haloperidol 0.5 mg IV every 4 hours PRN for agitation.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       },
       {
@@ -35145,19 +35455,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Statement"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 3 0900 and Day 8 1000 and the Vital Signs from Day 8 1000.",
-          "explanation": "<b>Understanding:</b> the confusion was delirium from the hematoma, and it resolved when the cause was treated. A chronic subdural hematoma can recur (in about 1 in 10 clients), so new headache, drowsiness, confusion or weakness need prompt assessment. Removing rugs and using a night light reduce falls. Insisting that Parkinson medications are given on time in hospital prevents the problem that occurred on Day 2. Carbidopa-levodopa can cause involuntary writhing or jerky movements (dyskinesias), hallucinations or confusion, nausea and orthostatic hypotension; these are reported, because the dose or timing may need adjusting (he also rises slowly and sits on the edge of the bed first).<br><br><b>Needs further teaching:</b> dietary protein (amino acids) competes with levodopa for absorption and transport into the brain; levodopa is best taken about 30 minutes before meals, or with a low-protein snack if it causes nausea, and protein is spread through the day. Apixaban is restarted only when neurosurgery says it is safe. Delirium does not mean Alzheimer disease; a family history raises risk slightly, but his cognition has returned to normal."
+          "explanation": "<b>Understanding:</b> the confusion was delirium from the hematoma, and it resolved when the cause was treated. A chronic subdural hematoma can recur (in about 1 in 10 clients), so new headache, drowsiness, confusion or weakness need prompt assessment. Removing rugs and using a night light reduce falls. Insisting that Parkinson medications are given on time in hospital prevents the problem that occurred on Day 2. Carbidopa-levodopa can cause involuntary writhing or jerky movements (dyskinesias), hallucinations or confusion, nausea and orthostatic hypotension; these are reported, because the dose or timing may need adjusting (the client also rises slowly and sits on the edge of the bed first).<br><br><b>Needs further teaching:</b> dietary protein (amino acids) competes with levodopa for absorption and transport into the brain; levodopa is best taken about 30 minutes before meals, or with a low-protein snack if it causes nausea, and protein is spread through the day. Apixaban is restarted only when neurosurgery says it is safe. Delirium does not mean Alzheimer disease; a family history raises risk slightly, but the client's cognition has returned to normal."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Wife states that over the last 10 days he has become increasingly confused and sleepy and has had daily headaches. “Some hours he's his usual self, and other times he doesn't know where he is.” Up at night, pulling at his clothes. Four weeks ago he fell in the kitchen and hit his head on a cupboard door, without losing consciousness. Before this he managed his own medications and finances. Assessment: drowsy, easily distracted, cannot name the days of the week backward; oriented to person only. Resting tremor of the right hand (“pill-rolling”) that stops when he reaches for a cup; cogwheel rigidity in both arms; slow, small movements; shuffling gait with reduced arm swing (uses a walker); masklike face; soft, monotone voice. New mild weakness of the left arm with a downward drift. No muscle twitching or wasting. Last bowel movement 4 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1400:</span><span class=\"nurse-note-text\">Surgery postponed to 1600 because of an emergency case. The 0700 and 1100 carbidopa-levodopa doses were not given because the client was NPO. Client now rigid throughout and unable to turn in bed or swallow his saliva well; more confused; skin hot and sweaty. Pupils equal and reactive; left arm drift unchanged.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\">Levodopa restarted by NG tube at 1530 on Day 2; rigidity and fever settled overnight. Burr-hole drainage of the subdural hematoma done at 0730 today. CK falling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 8 1000:</span><span class=\"nurse-note-text\">Alert, oriented, attentive (names the months backward). Headache gone; left arm strength equal to the right. Taking carbidopa-levodopa on time by mouth. Discharge home tomorrow with a home care referral. Apixaban to stay on hold until the neurosurgery follow-up. The nurse reviews the discharge teaching with the client and his wife.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client arrived in the emergency department with the client's wife because of increasing confusion. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 1400:</span><span class=\"nurse-note-text\">The surgery was postponed to 1600 because of an emergency case. The 0700 and 1100 doses of carbidopa-levodopa were not given because the client was NPO. The client is now rigid throughout and cannot turn in bed or swallow saliva well. The client is more confused, and the skin is hot and sweaty. The pupils are equal and reactive, and the left arm drift is unchanged.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0900:</span><span class=\"nurse-note-text\">Levodopa was restarted by nasogastric tube at 1530 on Day 2, and the rigidity and fever settled overnight. Burr-hole drainage of the subdural hematoma was done at 0730 today. The creatine kinase (CK) level is falling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 8 1000:</span><span class=\"nurse-note-text\">The client is alert, oriented, and attentive and can name the months backward. The headache is gone, and the strength of the left arm is equal to the right. The client is taking carbidopa-levodopa by mouth on time. Discharge home is planned for tomorrow, with a home care referral. Apixaban stays on hold until the neurosurgery follow-up. The nurse is reviewing the discharge teaching with the client and the client's wife.</span></p>"
             },
             {
               "id": "hp",
-              "title": "History and Physical",
-              "content": "<p><b>Medical history:</b> Parkinson disease (diagnosed 9 years ago), atrial fibrillation, benign prostatic hyperplasia, cataract surgery.</p><p><b>Home medications:</b> Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900; apixaban 5 mg PO twice daily; polyethylene glycol 17 g PO daily.</p><p><b>Social history:</b> Retired engineer; lives with his wife in a two-storey house. His mother had Alzheimer disease.</p>"
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 76-year-old male. The client's wife states that over the last 10 days the client has become increasingly confused and sleepy and has had daily headaches. She states, “Some hours he's his usual self, and other times he doesn't know where he is.” The client is up at night, pulling at clothes.</p><p><b>Fall:</b> Four weeks ago, the client fell in the kitchen and hit the head on a cupboard door, without losing consciousness.</p><p><b>Usual function:</b> Before this, the client managed medications and finances independently.</p><p><b>Medical history:</b> The client has Parkinson disease (diagnosed 9 years ago), atrial fibrillation, and benign prostatic hyperplasia and has had cataract surgery. The last bowel movement was 4 days ago.</p><p><b>Medications:</b> The client takes carbidopa-levodopa 25/100 mg, 2 tablets by mouth at 0700, 1100, 1500, and 1900; apixaban 5 mg by mouth twice daily; and polyethylene glycol 17 g by mouth daily.</p><p><b>Family history:</b> The client's mother had Alzheimer disease.</p><p><b>Social history:</b> The client is a retired engineer and lives with the client's wife in a two-storey house.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mental status:</b> The client is drowsy, is easily distracted, and cannot name the days of the week backward. The client is oriented to person only.</p><p><b>Movement:</b> There is a resting tremor of the right hand (“pill-rolling”) that stops when the client reaches for a cup. There is cogwheel rigidity in both arms, and movements are slow and small. The gait is shuffling, with reduced arm swing, and the client uses a walker. There is no muscle twitching or wasting.</p><p><b>Face and voice:</b> The face is masklike, and the voice is soft and monotone.</p><p><b>Strength:</b> There is new, mild weakness of the left arm, with a downward drift.</p>"
             },
             {
               "id": "vs",
@@ -35180,17 +35495,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1630:</span><span class=\"nurse-note-text\">Admit to neurosurgery. Hold apixaban. Burr-hole drainage of the subdural hematoma planned for Day 2 at 0800; NPO after midnight except medications with sips of water.<br>Carbidopa-levodopa 25/100 mg, 2 tablets PO at 0700, 1100, 1500 and 1900.<br>Neurological checks every 2 hours. Fall precautions; bed alarm.<br>Haloperidol 0.5 mg IV every 4 hours PRN for agitation.</span></p>"
             }
           ],
-          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by his wife."
+          "intro": "The nurse in the emergency department is caring for a 76-year-old male client with Parkinson disease brought in by the client's wife."
         }
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "76-year-old male client with Parkinson disease taking apixaban who develops delirium from a chronic subdural hematoma weeks after a fall: recognizing the hallmark signs of Parkinson disease (with ALS and MS as contrasts), delirium vs dementia and the types of dementia, delirium-safe and fall-safe nursing care, missed levodopa doses (parkinsonism-hyperpyrexia syndrome), and discharge teaching including levodopa adverse effects.",
     "authorReview": {
-      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: discharge teaching now includes carbidopa-levodopa adverse effects (dyskinesias, hallucinations, orthostatic hypotension).\n- Screen 5 tests parkinsonism-hyperpyrexia syndrome (levodopa withdrawal); please confirm this depth suits the course.\n- Clinician review: haloperidol order used as an unsafe order to question; recurrence rate of chronic subdural hematoma.",
-      "flaggedAt": "2026-11-02"
+      "note": "Case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes and revised the same day to be more nursing-focused; please review before using it with students:\n- Revised 2 Nov 2026 to the nursing-focused rules: discharge teaching now includes carbidopa-levodopa adverse effects (dyskinesias, hallucinations, orthostatic hypotension).\n- Screen 5 tests parkinsonism-hyperpyrexia syndrome (levodopa withdrawal); please confirm this depth suits the course.\n- Clinician review: haloperidol order used as an unsafe order to question; recurrence rate of chronic subdural hematoma.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The History and Physical tab is now the Health History. On screen 4, one correct action said “his glasses and hearing aids”, which are not in the chart; it now says “any glasses or hearing aids”. He/his was removed; the wife's statements still say “he”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-11-02T16:03:45.623Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000007",
@@ -35202,16 +35517,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
+          "stem": "The nurse reviews the Nurses' Notes, the Physical Assessment, and the Vital Signs. <b>Highlight</b> the findings that require follow-up.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Require follow-up:</b><br><br><b>Sudden one-sided hand weakness and numbness with jumbled speech that cleared in 15 minutes:</b> these are stroke warning signs. Even though they have gone, the nurse treats them as a possible transient ischemic attack (TIA) and records when they started and stopped (last known well: before 0730).<br><br><b>Irregular pulse:</b> may be atrial fibrillation, a common source of clots that travel to the brain; the nurse counts the apical pulse for a full minute and reports it.<br><br><b>BP 172/96 mm Hg after stopping amlodipine:</b> uncontrolled hypertension is the most important modifiable stroke risk factor. Stopping a medication because of a side effect without telling the provider is a teaching need.<br><br><b>Smoking:</b> a modifiable risk factor that damages blood vessels and makes blood clot more easily.<br><br><b>Do not require follow-up now:</b> her normal neurological assessment today (alert, clear speech, symmetrical smile, equal grips), temperature, respirations, oxygen saturation and capillary glucose. A normal glucose also rules out hypoglycemia as the cause of the episode.",
+          "explanation": "<b>Require follow-up:</b><br><br><b>Sudden one-sided hand weakness and numbness with jumbled speech that cleared in 15 minutes:</b> these are stroke warning signs. Even though they have gone, the nurse treats them as a possible transient ischemic attack (TIA) and records when they started and stopped (last known well: before 0730).<br><br><b>Irregular pulse:</b> may be atrial fibrillation, a common source of clots that travel to the brain; the nurse counts the apical pulse for a full minute and reports it.<br><br><b>BP 172/96 mm Hg after stopping amlodipine:</b> uncontrolled hypertension is the most important modifiable stroke risk factor. Stopping a medication because of a side effect without telling the provider is a teaching need.<br><br><b>Smoking:</b> a modifiable risk factor that damages blood vessels and makes blood clot more easily.<br><br><b>Do not require follow-up now:</b> the normal neurological assessment today (alert, clear speech, symmetrical smile, equal grips), temperature, respirations, oxygen saturation and capillary glucose. A normal glucose also rules out hypoglycemia as the cause of the episode.",
           "highlightTabs": [
             {
-              "id": "ht1",
+              "id": "hp1",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, {her right hand suddenly went numb and weak and she dropped her toothbrush|correct}, and {her words came out jumbled for about 15 minutes|correct}; then she felt “back to normal.” She did not call anyone. {Alert and oriented × 4}; {speech clear}; {smile symmetrical}; {hand grips equal and strong}. She {stopped taking her amlodipine 2 months ago because of ankle swelling|correct} and did not tell her provider. {Smokes 1 pack of cigarettes per day|correct}. Has type 2 diabetes managed with metformin; {capillary glucose 7.8 mmol/L}. {Brought her grandson to the clinic for his immunizations}.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, {the right hand suddenly went numb and weak and the client dropped the toothbrush|correct}. The client also reports that {words came out jumbled for about 15 minutes|correct}. The client then felt “back to normal” and did not call anyone. The client {stopped taking amlodipine 2 months ago because of ankle swelling|correct} and did not tell the provider. The client {smokes 1 pack of cigarettes per day|correct} and takes metformin for type 2 diabetes. The client {brought a grandson to the clinic for immunizations}.</span></p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is {alert and oriented to person, place, time, and situation}. {Speech is clear.} {The smile is symmetrical.} {The hand grips are equal and strong.}</p><p><b>Blood glucose:</b> The {capillary glucose is 7.8 mmol/L}.</p>"
             },
             {
               "id": "ht2",
@@ -35222,44 +35542,44 @@ window.NCLEX_CASES = [
           "maxCorrectSelections": null,
           "highlightReasons": [
             {
-              "phrase": "her right hand suddenly went numb and weak and she dropped her toothbrush",
+              "phrase": "the right hand suddenly went numb and weak and the client dropped the toothbrush",
               "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
             },
             {
-              "phrase": "her words came out jumbled for about 15 minutes",
+              "phrase": "words came out jumbled for about 15 minutes",
               "reason": "A stroke warning sign, even though it has gone: possible transient ischemic attack (TIA)."
             },
             {
-              "phrase": "Alert and oriented × 4",
-              "reason": "Normal today."
-            },
-            {
-              "phrase": "speech clear",
-              "reason": "Normal today."
-            },
-            {
-              "phrase": "smile symmetrical",
-              "reason": "Normal today."
-            },
-            {
-              "phrase": "hand grips equal and strong",
-              "reason": "Normal today."
-            },
-            {
-              "phrase": "stopped taking her amlodipine 2 months ago because of ankle swelling",
+              "phrase": "stopped taking amlodipine 2 months ago because of ankle swelling",
               "reason": "Untreated hypertension, and a teaching need about reporting side effects."
             },
             {
-              "phrase": "Smokes 1 pack of cigarettes per day",
+              "phrase": "smokes 1 pack of cigarettes per day",
               "reason": "A modifiable stroke risk factor."
             },
             {
-              "phrase": "capillary glucose 7.8 mmol/L",
-              "reason": "Rules out hypoglycemia as the cause of the episode."
+              "phrase": "brought a grandson to the clinic for immunizations",
+              "reason": "Background information."
             },
             {
-              "phrase": "Brought her grandson to the clinic for his immunizations",
-              "reason": "Background information."
+              "phrase": "alert and oriented to person, place, time, and situation",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "Speech is clear.",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "The smile is symmetrical.",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "The hand grips are equal and strong.",
+              "reason": "Normal today."
+            },
+            {
+              "phrase": "capillary glucose is 7.8 mmol/L",
+              "reason": "Rules out hypoglycemia as the cause of the episode."
             },
             {
               "phrase": "T 36.8° C",
@@ -35288,7 +35608,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35377,7 +35702,12 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35387,7 +35717,7 @@ window.NCLEX_CASES = [
             {
               "id": "hx",
               "title": "Health History",
-              "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+              "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
             }
           ],
           "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -35446,19 +35776,19 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "arranges for her to be assessed in an emergency department today",
+                    "text": "arranges for the client to be assessed in an emergency department today",
                     "correct": true
                   },
                   {
-                    "text": "books a follow-up appointment with her primary care provider next week",
+                    "text": "books a follow-up appointment with the primary care provider next week",
                     "correct": false
                   },
                   {
-                    "text": "teaches her to rest and call the clinic if the symptoms return",
+                    "text": "teaches the client to rest and call the clinic if the symptoms return",
                     "correct": false
                   },
                   {
-                    "text": "restarts her amlodipine from her supply at home",
+                    "text": "restarts the amlodipine from the client's supply at home",
                     "correct": false
                   }
                 ],
@@ -35467,14 +35797,19 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Transient ischemic attack:</b> sudden focal symptoms (one-sided weakness and numbness, speech disturbance) that resolved completely within minutes, with a normal glucose, fit a TIA rather than hypoglycemia, migraine or anxiety.<br><br><b>Priority:</b> the risk of a disabling stroke is highest in the first 48 hours after a TIA, especially when the symptoms included weakness or speech problems. Canadian stroke guidelines direct these clients to an emergency department <b>the same day</b> for brain and vessel imaging, an ECG for atrial fibrillation, and prompt preventive treatment. Diet, smoking and the medication side effect are all important, but they come after this immediate safety need.<br><br><b>Why not the others:</b> waiting a week for an appointment loses the window when preventive treatment helps most. Restarting a medication is a provider decision. Telling her to call the clinic delays care; if symptoms return, she calls 9-1-1."
+          "explanation": "<b>Transient ischemic attack:</b> sudden focal symptoms (one-sided weakness and numbness, speech disturbance) that resolved completely within minutes, with a normal glucose, fit a TIA rather than hypoglycemia, migraine or anxiety.<br><br><b>Priority:</b> the risk of a disabling stroke is highest in the first 48 hours after a TIA, especially when the symptoms included weakness or speech problems. Canadian stroke guidelines direct these clients to an emergency department <b>the same day</b> for brain and vessel imaging, an ECG for atrial fibrillation, and prompt preventive treatment. Diet, smoking and the medication side effect are all important, but they come after this immediate safety need.<br><br><b>Why not the others:</b> waiting a week for an appointment loses the window when preventive treatment helps most. Restarting a medication is a provider decision. Telling the client to call the clinic delays care; if symptoms return, the client calls 9-1-1."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35484,7 +35819,7 @@ window.NCLEX_CASES = [
             {
               "id": "hx",
               "title": "Health History",
-              "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+              "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
             }
           ],
           "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -35493,27 +35828,27 @@ window.NCLEX_CASES = [
       {
         "step": 4,
         "question": {
-          "stem": "The provider agrees that the client should go to the emergency department now. Which actions should the nurse include before she leaves the clinic? <b>Select all that apply.</b>",
+          "stem": "The provider agrees that the client should go to the emergency department now. Which actions should the nurse include before the client leaves the clinic? <b>Select all that apply.</b>",
           "type": "select_all",
           "options": [
             {
-              "text": "Give her an aspirin from the clinic supply to take on the way",
+              "text": "Give the client an aspirin from the clinic supply to take on the way",
               "correct": false
             },
             {
-              "text": "Teach her and her daughter the FAST signs of stroke and to call 9-1-1 if any return",
+              "text": "Teach the client and the client's daughter the FAST signs of stroke and to call 9-1-1 if any return",
               "correct": true
             },
             {
-              "text": "Tell her she should not drive herself to the emergency department",
+              "text": "Tell the client not to drive to the emergency department",
               "correct": true
             },
             {
-              "text": "Send a list of her medications, including the amlodipine she stopped",
+              "text": "Send a list of the client's medications, including the amlodipine that was stopped",
               "correct": true
             },
             {
-              "text": "Ask her to come back to the clinic tomorrow if she still feels well",
+              "text": "Ask the client to come back to the clinic tomorrow if still feeling well",
               "correct": false
             },
             {
@@ -35525,19 +35860,24 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Reassure her that no further testing is needed because her symptoms are gone",
+              "text": "Reassure the client that no further testing is needed because the symptoms are gone",
               "correct": false
             }
           ],
           "preamble": "",
-          "explanation": "<b>Include:</b> a new neurological event can recur on the way, so she does not drive. The times of onset and resolution guide the emergency team (and would determine eligibility for clot-dissolving treatment if a stroke followed). <b>FAST</b> (Heart & Stroke Foundation of Canada): <b>F</b>ace drooping, <b>A</b>rm weakness (cannot raise both arms), <b>S</b>peech jumbled or slurred, <b>T</b>ime to call 9-1-1 right away; she and her family must not wait to see whether symptoms pass. A medication list and a nurse-to-nurse report support safe handover of care.<br><br><b>Do not include:</b> aspirin is not given until a hemorrhage has been ruled out and a provider prescribes it. Resolved symptoms do not mean she is safe; she needs assessment today. Waiting until tomorrow delays care in the highest-risk period."
+          "explanation": "<b>Include:</b> a new neurological event can recur on the way, so the client does not drive. The times of onset and resolution guide the emergency team (and would determine eligibility for clot-dissolving treatment if a stroke followed). <b>FAST</b> (Heart & Stroke Foundation of Canada): <b>F</b>ace drooping, <b>A</b>rm weakness (cannot raise both arms), <b>S</b>peech jumbled or slurred, <b>T</b>ime to call 9-1-1 right away; the client and family must not wait to see whether symptoms pass. A medication list and a nurse-to-nurse report support safe handover of care.<br><br><b>Do not include:</b> aspirin is not given until a hemorrhage has been ruled out and a provider prescribes it. Resolved symptoms do not mean that the client is safe; the client needs assessment today. Waiting until tomorrow delays care in the highest-risk period."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35547,7 +35887,7 @@ window.NCLEX_CASES = [
             {
               "id": "hx",
               "title": "Health History",
-              "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+              "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
             }
           ],
           "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -35624,14 +35964,19 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Teaching Point"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 4 1000 and the Vital Signs from Day 4 1000.",
-          "explanation": "<b>Include:</b> apixaban protects against clots from atrial fibrillation only if it is taken regularly; it is taken twice a day about 12 hours apart. It increases bleeding risk, so the client learns the signs of bleeding to report and uses a soft toothbrush and an electric razor. Many herbal products (for example, ginkgo, garlic and St. John's wort) change bleeding risk or drug levels. Stopping smoking is one of the most effective ways to lower stroke risk; provincial cessation programs offer counselling and nicotine replacement.<br><br><b>Do not include:</b> a missed apixaban dose is taken as soon as it is remembered on the same day, then the usual schedule continues; doses are never doubled. NSAIDs such as ibuprofen add to bleeding risk; acetaminophen is preferred. Stopping her antihypertensive on her own is what happened with the amlodipine; she reports side effects (an ACE inhibitor can cause a dry cough) so the provider can change the drug."
+          "explanation": "<b>Include:</b> apixaban protects against clots from atrial fibrillation only if it is taken regularly; it is taken twice a day about 12 hours apart. It increases bleeding risk, so the client learns the signs of bleeding to report and uses a soft toothbrush and an electric razor. Many herbal products (for example, ginkgo, garlic and St. John's wort) change bleeding risk or drug levels. Stopping smoking is one of the most effective ways to lower stroke risk; provincial cessation programs offer counselling and nicotine replacement.<br><br><b>Do not include:</b> a missed apixaban dose is taken as soon as it is remembered on the same day, then the usual schedule continues; doses are never doubled. NSAIDs such as ibuprofen add to bleeding risk; acetaminophen is preferred. Stopping an antihypertensive without telling the provider is what happened with the amlodipine; the client reports side effects (an ACE inhibitor can cause a dry cough) so the provider can change the drug."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Client returns to the clinic after 1 night in hospital. Diagnosis: TIA; ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. New medications: apixaban 5 mg PO twice daily, perindopril 4 mg PO daily (replaces amlodipine), atorvastatin 40 mg PO daily. Referral to the stroke prevention clinic in 2 weeks. She asks the nurse to “go over the new pills and what I need to change.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client returned to the clinic after 1 night in hospital. The diagnosis was a transient ischemic attack (TIA). The ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. The new medications are apixaban 5 mg by mouth twice daily, perindopril 4 mg by mouth daily (replaces amlodipine), and atorvastatin 40 mg by mouth daily. The client was referred to the stroke prevention clinic, to be seen in 2 weeks. The client asks the nurse to “go over the new pills and what I need to change.”</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35641,7 +35986,7 @@ window.NCLEX_CASES = [
             {
               "id": "hx",
               "title": "Health History",
-              "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+              "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
             }
           ],
           "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -35690,7 +36035,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Describes the FAST signs and says she would call 9-1-1",
+                "text": "Describes the FAST signs and would call 9-1-1",
                 "correctIndex": 0,
                 "correctIndices": [
                   0
@@ -35704,14 +36049,19 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Month 3 1000 and the Vital Signs from Month 3 1000.",
-          "explanation": "<b>Outcomes met:</b> her BP is now within the target (below 130/80 mm Hg for most people after a stroke or TIA), she has stopped smoking, she is active on most days, and she can recognize stroke signs and knows to call 9-1-1.<br><br><b>Require follow-up:</b> missed apixaban doses leave her unprotected against clots from atrial fibrillation; the nurse explores the reason and suggests strategies (phone alarm, pill organizer, linking the dose to supper) and informs the provider. An HbA1c of 8.4% is above the usual target of 7% or lower, so diabetes management (diet, activity, medications, follow-up with the diabetes educator) needs attention."
+          "explanation": "<b>Outcomes met:</b> the BP is now within the target (below 130/80 mm Hg for most people after a stroke or TIA), the client has stopped smoking, is active on most days, and can recognize stroke signs and knows to call 9-1-1.<br><br><b>Require follow-up:</b> missed apixaban doses leave the client unprotected against clots from atrial fibrillation; the nurse explores the reason and suggests strategies (phone alarm, pill organizer, linking the dose to supper) and informs the provider. An HbA1c of 8.4% is above the usual target of 7% or lower, so diabetes management (diet, activity, medications, follow-up with the diabetes educator) needs attention."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">Client mentions that at about 0730 this morning, while brushing her teeth, her right hand suddenly went numb and weak and she dropped her toothbrush, and her words came out jumbled for about 15 minutes; then she felt “back to normal.” She did not call anyone. Alert and oriented × 4; speech clear; smile symmetrical; hand grips equal and strong. She stopped taking her amlodipine 2 months ago because of ankle swelling and did not tell her provider. Smokes 1 pack of cigarettes per day. Has type 2 diabetes managed with metformin; capillary glucose 7.8 mmol/L. Brought her grandson to the clinic for his immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">Client returns to the clinic after 1 night in hospital. Diagnosis: TIA; ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. New medications: apixaban 5 mg PO twice daily, perindopril 4 mg PO daily (replaces amlodipine), atorvastatin 40 mg PO daily. Referral to the stroke prevention clinic in 2 weeks. She asks the nurse to “go over the new pills and what I need to change.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">Follow-up visit. Client states: “I quit smoking 6 weeks ago with the patch.” Walks 30 minutes most days with a neighbour. Says she sometimes misses the evening apixaban “a few times a week because I forget.” Describes FAST correctly and says she would call 9-1-1. HbA1c today 8.4%. No bleeding or bruising.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1030:</span><span class=\"nurse-note-text\">The client came to the clinic for a blood pressure check. The client reports that at about 0730 this morning, while brushing the teeth, the right hand suddenly went numb and weak and the client dropped the toothbrush. The client also reports that words came out jumbled for about 15 minutes. The client then felt “back to normal” and did not call anyone. The client stopped taking amlodipine 2 months ago because of ankle swelling and did not tell the provider. The client smokes 1 pack of cigarettes per day and takes metformin for type 2 diabetes. The client brought a grandson to the clinic for immunizations.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 4 1000:</span><span class=\"nurse-note-text\">The client returned to the clinic after 1 night in hospital. The diagnosis was a transient ischemic attack (TIA). The ECG showed atrial fibrillation. CT and CT angiography showed no stroke and no carotid narrowing. The new medications are apixaban 5 mg by mouth twice daily, perindopril 4 mg by mouth daily (replaces amlodipine), and atorvastatin 40 mg by mouth daily. The client was referred to the stroke prevention clinic, to be seen in 2 weeks. The client asks the nurse to “go over the new pills and what I need to change.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client states, “I quit smoking 6 weeks ago with the patch.” The client walks for 30 minutes on most days with a neighbour. The client reports missing the evening apixaban “a few times a week because I forget.” The client describes the FAST signs correctly and states that the response would be to call 9-1-1. The HbA1c today is 8.4%. The client reports no bleeding or bruising.</span></p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, time, and situation. Speech is clear. The smile is symmetrical. The hand grips are equal and strong.</p><p><b>Blood glucose:</b> The capillary glucose is 7.8 mmol/L.</p>"
             },
             {
               "id": "vs",
@@ -35721,7 +36071,7 @@ window.NCLEX_CASES = [
             {
               "id": "hx",
               "title": "Health History",
-              "content": "<p><b>Medical history:</b> hypertension (8 years), type 2 diabetes (5 years; last HbA1c 8.6%), obesity (BMI 33).</p><p><b>Family history:</b> father had a stroke at age 70.</p><p><b>Social history:</b> lives with her daughter's family; cares for her grandson after school. Smokes 1 pack per day for 40 years. Walks “only to the bus stop.” Eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> metformin 1,000 mg PO twice daily; amlodipine 10 mg PO daily (stopped 2 months ago).</p>"
+              "content": "<p><b>Medical history:</b> The client has had hypertension for 8 years and type 2 diabetes for 5 years. The last HbA1c was 8.6%. The client has obesity (BMI 33).</p><p><b>Family history:</b> The client's father had a stroke at age 70.</p><p><b>Social history:</b> The client lives with a daughter and the daughter's family and cares for a grandson after school. The client has smoked 1 pack of cigarettes per day for 40 years, walks “only to the bus stop,” and eats take-out meals 4 to 5 times a week.</p><p><b>Medications:</b> The client takes metformin 1,000 mg by mouth twice daily. The client stopped amlodipine 10 mg daily 2 months ago.</p>"
             }
           ],
           "intro": "The nurse at a community health clinic is caring for a 64-year-old female client who has come in for a blood pressure check."
@@ -35731,10 +36081,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "64-year-old female client at a community health clinic who reports a resolved episode of right-hand weakness and jumbled speech: recognizing a TIA, modifiable and non-modifiable stroke risk factors, same-day emergency referral, FAST teaching, anticoagulant and antihypertensive teaching, and evaluation of secondary prevention.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (assessment, priorities, teaching, evaluation), following OpenStax 15.2 for TIA and stroke prevention.\n- Referral pathway follows the Canadian Stroke Best Practice Recommendations (same-day emergency assessment for a TIA with weakness or speech symptoms within 48 hours).\n- Clinician review: the missed-dose rule for apixaban and the BP target after TIA.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are now in full sentences, and the examination findings in the first note are in a Physical Assessment tab (on every screen). The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. She/her was removed. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000008",
@@ -35774,7 +36124,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Limits her fluid intake to about 800 mL a day",
+              "text": "Limits fluid intake to about 800 mL a day",
               "correct": true
             },
             {
@@ -35782,19 +36132,29 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "States she has stopped seeing friends and feels like a burden",
+              "text": "Has stopped seeing friends and feels like a burden",
               "correct": true
             }
           ],
           "preamble": "",
-          "explanation": "<b>Require follow-up:</b> new leg weakness, stiffness (spasticity), an unsteady gait and double vision put her at high risk of falling. A post-void residual of 350 mL means her bladder is not emptying (urinary retention), and limiting fluids to avoid accidents concentrates the urine; both raise the risk of a urinary tract infection. Withdrawing from friends and feeling like a burden can signal depression, which is common in MS and needs screening and support. Worsening weakness after a hot shower (heat sensitivity) is important for safety and teaching.<br><br><b>Do not require follow-up now:</b> fingertip numbness that has not changed in 2 years is her baseline (the nurse documents it to compare with later). A normal temperature is expected (and reassuring, because infection and fever can worsen MS symptoms). Reading glasses are unrelated.<br><br><b>Why MS causes these findings:</b> MS is an autoimmune disease in which immune cells attack the myelin of the brain, optic nerves and spinal cord. Inflamed, demyelinated areas (plaques) slow or block nerve conduction, so symptoms depend on where the plaques are: motor weakness and spasticity, double vision, bladder dysfunction, sensory changes and fatigue. In a relapse, new inflammation causes new or worse symptoms over days; they often improve as inflammation settles (remission)."
+          "explanation": "<b>Require follow-up:</b> new leg weakness, stiffness (spasticity), an unsteady gait and double vision put the client at high risk of falling. A post-void residual of 350 mL means that the bladder is not emptying (urinary retention), and limiting fluids to avoid accidents concentrates the urine; both raise the risk of a urinary tract infection. Withdrawing from friends and feeling like a burden can signal depression, which is common in MS and needs screening and support. Worsening weakness after a hot shower (heat sensitivity) is important for safety and teaching.<br><br><b>Do not require follow-up now:</b> fingertip numbness that has not changed in 2 years is the client's baseline (the nurse documents it to compare with later). A normal temperature is expected (and reassuring, because infection and fever can worsen MS symptoms). Reading glasses are unrelated.<br><br><b>Why MS causes these findings:</b> MS is an autoimmune disease in which immune cells attack the myelin of the brain, optic nerves and spinal cord. Inflamed, demyelinated areas (plaques) slow or block nerve conduction, so symptoms depend on where the plaques are: motor weakness and spasticity, double vision, bladder dysfunction, sensory changes and fatigue. In a relapse, new inflammation causes new or worse symptoms over days; they often improve as inflammation settles (remission)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -35879,7 +36239,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -35896,7 +36266,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The nurse's priority problem for the client is [[drop0]] because of [[drop1]]. The nurse also addresses her [[drop2]], which increases her risk of [[drop3]].",
+            "text": "The nurse's priority problem for the client is [[drop0]] because of [[drop1]]. The nurse also addresses the client's [[drop2]], which increases the risk of [[drop3]].",
             "dropdowns": [
               {
                 "options": [
@@ -35922,19 +36292,19 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "the numbness of her fingertips",
+                    "text": "the numbness of the fingertips",
                     "correct": false
                   },
                   {
-                    "text": "her normal vital signs",
+                    "text": "the normal vital signs",
                     "correct": false
                   },
                   {
-                    "text": "her leg weakness, unsteady gait, double vision, and nighttime trips to the bathroom",
+                    "text": "leg weakness, unsteady gait, double vision, and nighttime trips to the bathroom",
                     "correct": true
                   },
                   {
-                    "text": "her job as a dental hygienist",
+                    "text": "the client's job as a dental hygienist",
                     "correct": false
                   }
                 ],
@@ -35968,11 +36338,11 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "a pressure injury on her heels",
+                    "text": "a pressure injury on the heels",
                     "correct": false
                   },
                   {
-                    "text": "a urinary tract infection that can worsen her MS symptoms",
+                    "text": "a urinary tract infection that can worsen the MS symptoms",
                     "correct": true
                   },
                   {
@@ -35985,14 +36355,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Risk for falls is the priority:</b> it is an immediate safety threat. A fall could cause a fracture or head injury and set back her recovery and independence. Her weakness, gait, double vision and nocturia together make a fall likely, especially at night.<br><br><b>Urinary retention and low fluid intake</b> come next: they raise the risk of a urinary tract infection, which can worsen MS symptoms and, if untreated, damage the kidneys. Fatigue and mood are also addressed in the plan, but they are not as urgent as her physical safety."
+          "explanation": "<b>Risk for falls is the priority:</b> it is an immediate safety threat. A fall could cause a fracture or head injury and set back the client's recovery and independence. The weakness, gait, double vision and nocturia together make a fall likely, especially at night.<br><br><b>Urinary retention and low fluid intake</b> come next: they raise the risk of a urinary tract infection, which can worsen MS symptoms and, if untreated, damage the kidneys. Fatigue and mood are also addressed in the plan, but they are not as urgent as physical safety."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -36014,19 +36394,19 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Ask open-ended questions about her mood and coping, and involve her husband if she wishes",
+              "text": "Ask open-ended questions about mood and coping, and involve the client's husband if the client wishes",
               "correct": true
             },
             {
-              "text": "Apply a heating pad to her stiff legs",
+              "text": "Apply a heating pad to the stiff legs",
               "correct": false
             },
             {
-              "text": "Encourage her to stay in bed until the relapse resolves",
+              "text": "Encourage the client to stay in bed until the relapse resolves",
               "correct": false
             },
             {
-              "text": "Insert an indwelling urinary catheter to keep her bladder empty",
+              "text": "Insert an indwelling urinary catheter to keep the bladder empty",
               "correct": false
             },
             {
@@ -36043,14 +36423,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Provider Orders.",
-          "explanation": "<b>Include:</b> a low bed, the call bell and a commode or urinal close by reduce night-time falls. Pacing activities with rest conserves energy. A fluid intake of about 2 L a day prevents urinary tract infections; reducing fluids in the evening lessens nocturia. Lukewarm water and a shower chair avoid heat-related weakness and falls. Talking openly about mood, coping and family roles, with the social worker's help, supports her mental health. Physiotherapy (strength, stretching for spasticity, balance, a walking aid) and occupational therapy (energy conservation, home and work adaptations) are part of the team plan.<br><br><b>Do not include:</b> bed rest causes deconditioning and contractures; she stays as active as she safely can. A heating pad can worsen symptoms and can burn skin with reduced sensation. An indwelling catheter greatly raises infection risk; intermittent catheterization (done by the nurse, then by the client) empties the bladder with less risk and supports independence."
+          "explanation": "<b>Include:</b> a low bed, the call bell and a commode or urinal close by reduce night-time falls. Pacing activities with rest conserves energy. A fluid intake of about 2 L a day prevents urinary tract infections; reducing fluids in the evening lessens nocturia. Lukewarm water and a shower chair avoid heat-related weakness and falls. Talking openly about mood, coping and family roles, with the social worker's help, supports the client's mental health. Physiotherapy (strength, stretching for spasticity, balance, a walking aid) and occupational therapy (energy conservation, home and work adaptations) are part of the team plan.<br><br><b>Do not include:</b> bed rest causes deconditioning and contractures; the client stays as active as is safe. A heating pad can worsen symptoms and can burn skin with reduced sensation. An indwelling catheter greatly raises infection risk; intermittent catheterization (done by the nurse, then by the client) empties the bladder with less risk and supports independence."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -36073,11 +36463,11 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Stay with her and listen to her concerns",
+              "text": "Stay with the client and listen to the client's concerns",
               "correct": true
             },
             {
-              "text": "Hold the next methylprednisolone dose until the provider sees her in the morning",
+              "text": "Hold the next methylprednisolone dose until the provider sees the client in the morning",
               "correct": false
             },
             {
@@ -36085,31 +36475,41 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Encourage her to walk the hallway alone until she feels tired",
+              "text": "Encourage the client to walk the hallway alone until tired",
               "correct": false
             },
             {
-              "text": "Ask her directly whether she is having thoughts of harming herself or ending her life",
+              "text": "Ask the client directly about thoughts of self-harm or suicide",
               "correct": true
             },
             {
-              "text": "Tell her that steroids always cause these feelings, so she should try to ignore them",
+              "text": "Tell the client that steroids always cause these feelings and to try to ignore them",
               "correct": false
             },
             {
-              "text": "Help her back to bed and offer measures that promote sleep, such as dimming the lights and limiting interruptions",
+              "text": "Help the client back to bed and offer measures that promote sleep, such as dimming the lights and limiting interruptions",
               "correct": true
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 3 0200, the Vital Signs from Day 3 0200 and the Laboratory Results.",
-          "explanation": "<b>Correct:</b> a statement of hopelessness is followed by a direct question about suicidal thoughts; asking does not put the idea in the person's mind, and it guides immediate safety measures (in Canada, the 9-8-8 Suicide Crisis Helpline is also available). Staying with her and listening shows respect and lets her express her fears. High-dose corticosteroids commonly cause insomnia, mood changes, hyperglycemia and raised BP; these are reported so the provider can treat them (for example, insulin for glucose, a sleep aid, giving the dose early in the day). Sleep-promoting measures help.<br><br><b>Incorrect:</b> dismissing her feelings blocks communication and may miss depression or suicide risk. The nurse does not hold a prescribed dose without consulting the provider. Walking alone at night with weak legs and double vision risks a fall."
+          "explanation": "<b>Correct:</b> a statement of hopelessness is followed by a direct question about suicidal thoughts; asking does not put the idea in the person's mind, and it guides immediate safety measures (in Canada, the 9-8-8 Suicide Crisis Helpline is also available). Staying with the client and listening shows respect and lets the client express fears. High-dose corticosteroids commonly cause insomnia, mood changes, hyperglycemia and raised BP; these are reported so the provider can treat them (for example, insulin for glucose, a sleep aid, giving the dose early in the day). Sleep-promoting measures help.<br><br><b>Incorrect:</b> dismissing the client's feelings blocks communication and may miss depression or suicide risk. The nurse does not hold a prescribed dose without consulting the provider. Walking alone at night with weak legs and double vision risks a fall."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">Client awake, sitting on the edge of the bed, crying. Says she has not slept since starting the steroid and feels “wired.” States, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">The client is awake, sitting on the edge of the bed, and crying. The client reports not sleeping since the steroid was started and feeling “wired.” The client states, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -36194,14 +36594,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Statement"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 7 1000.",
-          "explanation": "<b>Understanding:</b> clean technique and a regular schedule for self-catheterization prevent infection and overdistension. Signs of a urinary tract infection are reported early, because infection can worsen MS symptoms. Using the walker until physiotherapy advises otherwise prevents falls. Sitting to work and arranging the kitchen are energy-conservation strategies. Continuing counselling supports her coping over the long term.<br><br><b>Needs further teaching:</b> disease-modifying therapies reduce relapses and slow disability; they are continued between relapses, when she feels well, and are changed only with the neurologist. Heat worsens MS symptoms, so errands are planned for the cooler parts of the day, with cooling strategies (air conditioning, cooling vest, cool drinks)."
+          "explanation": "<b>Understanding:</b> clean technique and a regular schedule for self-catheterization prevent infection and overdistension. Signs of a urinary tract infection are reported early, because infection can worsen MS symptoms. Using the walker until physiotherapy advises otherwise prevents falls. Sitting to work and arranging the kitchen are energy-conservation strategies. Continuing counselling supports coping over the long term.<br><br><b>Needs further teaching:</b> disease-modifying therapies reduce relapses and slow disability; they are continued between relapses, when the client feels well, and are changed only with the neurologist. Heat worsens MS symptoms, so errands are planned for the cooler parts of the day, with cooling strategies (air conditioning, cooling vest, cool drinks)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">Admitted with a relapse of MS. For 5 days her legs have felt weak and stiff, and she has double vision when looking to the left. Walks with a wide, unsteady gait and holds on to furniture; needed help to the bathroom. Says the weakness is much worse after a hot shower. Has had urinary urgency with leaking and gets up to void 4 times a night; limits her drinking to about 800 mL a day “so I don't have accidents.” Bladder scan after voiding: 350 mL. Numbness of the fingertips of both hands, unchanged for 2 years. Fatigue: needs to rest after dressing. Tearful; says, “I've stopped seeing my friends. I feel like a burden to my husband.” Works as a dental hygienist; has a 4-year-old son. Wears glasses for reading.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">Client awake, sitting on the edge of the bed, crying. Says she has not slept since starting the steroid and feels “wired.” States, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 1000:</span><span class=\"nurse-note-text\">Leg strength improving; walks on the unit with a 4-wheeled walker and stand-by assistance. Double vision resolved. Performs clean intermittent self-catheterization every 6 hours; residuals 150–250 mL. Drinks about 2 L a day. Has started counselling through the MS clinic; depression screen shows mild symptoms. Discharge home tomorrow. The nurse reviews the discharge teaching with the client and her husband.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit with a relapse of multiple sclerosis. The health history and physical assessment were completed. The client is tearful and states, “I've stopped seeing my friends. I feel like a burden to my husband.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 0200:</span><span class=\"nurse-note-text\">The client is awake, sitting on the edge of the bed, and crying. The client reports not sleeping since the steroid was started and feeling “wired.” The client states, “What's the point? I'm going to end up in a wheelchair and my son will grow up with a useless mother.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 7 1000:</span><span class=\"nurse-note-text\">The client's leg strength is improving, and the client walks on the unit with a 4-wheeled walker and stand-by assistance. The double vision has resolved. The client performs clean intermittent self-catheterization every 6 hours, with residuals of 150 to 250 mL, and drinks about 2 L a day. The client has started counselling through the MS clinic, and the depression screen shows mild symptoms. Discharge home is planned for tomorrow. The nurse is reviewing the discharge teaching with the client and the client's husband.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 34-year-old female with relapsing-remitting multiple sclerosis. For 5 days, the legs have felt weak and stiff, and the client has had double vision when looking to the left. The client reports that the weakness is much worse after a hot shower.</p><p><b>Bladder:</b> The client has had urinary urgency with leaking and gets up to void 4 times a night. The client limits drinking to about 800 mL a day “so I don't have accidents.”</p><p><b>Sensation:</b> The client reports numbness of the fingertips of both hands that has not changed for 2 years.</p><p><b>Fatigue:</b> The client needs to rest after dressing.</p><p><b>Social history:</b> The client works as a dental hygienist, is married, and has a 4-year-old son.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Mobility:</b> The client walks with a wide, unsteady gait, holds on to furniture, and needed help to walk to the bathroom.</p><p><b>Vision:</b> The client wears glasses for reading.</p><p><b>Urinary:</b> The bladder scan after voiding shows 350 mL.</p>"
             },
             {
               "id": "vs",
@@ -36226,9 +36636,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "34-year-old female client with a relapse of multiple sclerosis: focused neurological assessment, falls, urinary retention and infection risk, fatigue and heat sensitivity, nursing priorities and an interprofessional plan, mood and safety during high-dose corticosteroids, and discharge teaching for self-catheterization, energy conservation and ongoing therapy.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.3 (nursing care of the patient with MS); pathophysiology kept to the rationales.\n- Different from Unit 7 Stand-alones 2 and 3 (MS teaching evaluation, ataxia care planning): heat and energy conservation appear again but in new situations.\n- Clinician review: methylprednisolone order, post-void residual threshold (300 mL) and self-catheterization interval.",
-      "flaggedAt": "2026-11-02"
-    }
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.3 (nursing care of the patient with MS); pathophysiology kept to the rationales.\n- Different from Unit 7 Stand-alones 2 and 3 (MS teaching evaluation, ataxia care planning): heat and energy conservation appear again but in new situations.\n- Clinician review: methylprednisolone order, post-void residual threshold (300 mL) and self-catheterization interval.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On screen 5, the correct action is now “Ask the client directly about thoughts of self-harm or suicide”. She/her was removed; the husband's statements still say “she”. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
+    },
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000009",
@@ -36240,16 +36651,21 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that may have contributed to the client's seizure.",
+          "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that may have contributed to the client's seizure.",
           "type": "highlight",
           "options": [],
           "preamble": "",
           "explanation": "<b>Possible contributors (triggers):</b><br><br><b>Missed antiseizure medication:</b> the most common cause of a breakthrough seizure. Levetiracetam levels fall within a day or two of stopping it.<br><br><b>Sleep deprivation:</b> one of the strongest seizure triggers; exam periods are a common time for breakthrough seizures in students.<br><br><b>Alcohol:</b> heavy drinking, and the withdrawal period the next day, lower the seizure threshold.<br><br><b>Skipped meals:</b> low blood glucose and missed routines can trigger seizures.<br><br><b>Not contributors here:</b> a usual amount of coffee, ordinary lighting (flashing or flickering lights affect only people with photosensitive epilepsy) and regular exercise. The tongue bite is a result of the seizure, not a cause.<br><br><b>What a seizure is:</b> a sudden, abnormal, excessive electrical discharge of a group of neurons that changes movement, sensation, awareness or behaviour. Epilepsy is a tendency to have recurrent unprovoked seizures.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}. Has been {studying for final exams, sleeping about 4 hours a night for the past week|correct}. {Drank 5 beers at a friend's party last night|correct}. {Skipped breakfast and lunch today|correct}. {Had a coffee before going to the library}. The library has {ordinary overhead lighting}. {Exercises at the campus gym 3 times a week}. Before today, her last seizure was 14 months ago. Now alert and oriented; {sore tongue with a small bite on the right side}; muscles ache.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client {ran out of levetiracetam 3 days ago and has not had time to refill it|correct}.</p><p><b>Past week:</b> The client has been {studying for final exams and sleeping about 4 hours a night for the past week|correct}.</p><p><b>Before the seizure:</b> The client {drank 5 beers at a friend's party last night|correct}. The client {skipped breakfast and lunch today|correct} and {had a coffee before going to the library}. The library has {ordinary overhead lighting}.</p><p><b>Social history:</b> The client {exercises at the campus gym 3 times a week}.</p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The {tongue is sore, with a small bite on the right side}.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             }
           ],
           "maxCorrectSelections": null,
@@ -36259,19 +36675,19 @@ window.NCLEX_CASES = [
               "reason": "Missed medication is the most common cause of a breakthrough seizure."
             },
             {
-              "phrase": "studying for final exams, sleeping about 4 hours a night for the past week",
+              "phrase": "studying for final exams and sleeping about 4 hours a night for the past week",
               "reason": "Lack of sleep is one of the strongest seizure triggers."
             },
             {
-              "phrase": "Drank 5 beers at a friend's party last night",
+              "phrase": "drank 5 beers at a friend's party last night",
               "reason": "Alcohol, and the withdrawal period the next day, lower the seizure threshold."
             },
             {
-              "phrase": "Skipped breakfast and lunch today",
+              "phrase": "skipped breakfast and lunch today",
               "reason": "Low blood glucose and missed routines can trigger seizures."
             },
             {
-              "phrase": "Had a coffee before going to the library",
+              "phrase": "had a coffee before going to the library",
               "reason": "A usual amount of coffee is not a likely trigger."
             },
             {
@@ -36279,11 +36695,11 @@ window.NCLEX_CASES = [
               "reason": "Only flashing or flickering light affects people with photosensitive epilepsy."
             },
             {
-              "phrase": "Exercises at the campus gym 3 times a week",
+              "phrase": "exercises at the campus gym 3 times a week",
               "reason": "Regular exercise is not a trigger."
             },
             {
-              "phrase": "sore tongue with a small bite on the right side",
+              "phrase": "tongue is sore, with a small bite on the right side",
               "reason": "A result of the seizure, not a cause."
             }
           ]
@@ -36293,7 +36709,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36307,7 +36733,7 @@ window.NCLEX_CASES = [
       {
         "step": 2,
         "question": {
-          "stem": "The client's roommate has witnessed several of her seizures and describes them to the nurse. For each description, click to specify the type of seizure it is most consistent with.",
+          "stem": "The client's university roommate has witnessed several of the client's seizures and describes them to the nurse. For each description, click to specify the type of seizure it is most consistent with.",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -36363,7 +36789,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36406,19 +36842,19 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "she has a sore tongue",
+                    "text": "the client has a sore tongue",
                     "correct": false
                   },
                   {
-                    "text": "her vital signs are abnormal",
+                    "text": "the vital signs are abnormal",
                     "correct": false
                   },
                   {
-                    "text": "her levetiracetam levels are low, so another seizure may occur",
+                    "text": "the levetiracetam level is low, so another seizure may occur",
                     "correct": true
                   },
                   {
-                    "text": "she exercises at the gym",
+                    "text": "the client exercises at the gym",
                     "correct": false
                   }
                 ],
@@ -36431,7 +36867,7 @@ window.NCLEX_CASES = [
                     "correct": false
                   },
                   {
-                    "text": "taking her antiseizure medication every day without running out",
+                    "text": "taking the antiseizure medication every day without running out",
                     "correct": true
                   },
                   {
@@ -36448,14 +36884,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Risk for injury and aspiration:</b> until her medication level is restored, she may have another seizure. During a tonic-clonic seizure she could fall, strike her head or limbs, or aspirate saliva or vomit, so safety is the first priority.<br><br><b>Teaching priority:</b> running out of medication was the main trigger; daily adherence, refills before the supply ends, and a plan for missed doses prevent most breakthrough seizures. Sleep, alcohol and meals are taught next. Caffeine in moderation, ordinary lighting and exercise are not problems for her."
+          "explanation": "<b>Risk for injury and aspiration:</b> until the medication level is restored, the client may have another seizure. During a tonic-clonic seizure the client could fall, strike the head or limbs, or aspirate saliva or vomit, so safety is the first priority.<br><br><b>Teaching priority:</b> running out of medication was the main trigger; daily adherence, refills before the supply ends, and a plan for missed doses prevent most breakthrough seizures. Sleep, alcohol and meals are taught next. Caffeine in moderation, ordinary lighting and exercise are not problems for this client."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36481,15 +36927,15 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Take her temperature with an oral glass thermometer",
+              "text": "Take the temperature with an oral glass thermometer",
               "correct": false
             },
             {
-              "text": "Have her shower with the bathroom door unlocked and a nurse nearby, rather than take a tub bath",
+              "text": "Have the client shower with the bathroom door unlocked and a nurse nearby, rather than take a tub bath",
               "correct": true
             },
             {
-              "text": "Remove nearby objects that could injure her, such as the bedside table",
+              "text": "Remove nearby objects that could injure the client, such as the bedside table",
               "correct": true
             },
             {
@@ -36497,7 +36943,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Apply wrist restraints while she sleeps",
+              "text": "Apply wrist restraints while the client sleeps",
               "correct": false
             },
             {
@@ -36506,14 +36952,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Provider Orders.",
-          "explanation": "<b>Include:</b> a low bed with padded rails prevents falls and injury. Oxygen and suction support the airway after a seizure. A patent IV lets the nurse give lorazepam quickly if a seizure lasts 5 minutes or more. Showers with someone nearby are safer than tub baths (drowning risk). Hazards near the bed are moved away.<br><br><b>Do not include:</b> nothing is placed in the mouth during a seizure; a tongue blade can break teeth, cause airway obstruction or injure the nurse. Oral temperatures are avoided, especially with glass or breakable thermometers, because she could bite down during a seizure; tympanic, temporal or axillary routes are used. Restraints cause injury and are not used."
+          "explanation": "<b>Include:</b> a low bed with padded rails prevents falls and injury. Oxygen and suction support the airway after a seizure. A patent IV lets the nurse give lorazepam quickly if a seizure lasts 5 minutes or more. Showers with someone nearby are safer than tub baths (drowning risk). Hazards near the bed are moved away.<br><br><b>Do not include:</b> nothing is placed in the mouth during a seizure; a tongue blade can break teeth, cause airway obstruction or injure the nurse. Oral temperatures are avoided, especially with glass or breakable thermometers, because the client could bite down during a seizure; tympanic, temporal or axillary routes are used. Restraints cause injury and are not used."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36535,8 +36991,8 @@ window.NCLEX_CASES = [
           "stem": "Complete the diagram by dragging from the choices below to specify what condition the client is most likely experiencing, 2 actions the nurse should take to address that condition, and 2 parameters the nurse should monitor to assess the client's progress.",
           "type": "bowtie",
           "options": [],
-          "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0610.",
-          "explanation": "<b>Condition:</b> the smell of burning rubber (an aura, a focal aware seizure) followed by loss of consciousness, stiffening and rhythmic jerking of all limbs is a focal seizure that spread to a bilateral tonic-clonic seizure.<br><br><b>Actions:</b> turning her onto her side lets saliva drain and keeps the tongue from blocking the airway; a pillow or padding protects her head. Timing the seizure is essential: a seizure lasting 5 minutes or more is an emergency, and the prescribed lorazepam is given. Nothing is put in the mouth, and her movements are not restrained (injury risk). Nothing is given by mouth until she is fully awake and can swallow.<br><br><b>Parameters:</b> airway and breathing (respiratory pattern, oxygen saturation; suction and oxygen as needed) and level of consciousness and orientation through the postictal period (asking her name and location). The nurse documents the aura, time of onset, the movements, duration, incontinence or injury, and the length of the postictal period, and notifies the provider.",
+          "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0608.",
+          "explanation": "<b>Condition:</b> the smell of burning rubber (an aura, a focal aware seizure) followed by loss of consciousness, stiffening and rhythmic jerking of all limbs is a focal seizure that spread to a bilateral tonic-clonic seizure.<br><br><b>Actions:</b> turning the client onto the side lets saliva drain and keeps the tongue from blocking the airway; a pillow or padding protects the head. Timing the seizure is essential: a seizure lasting 5 minutes or more is an emergency, and the prescribed lorazepam is given. Nothing is put in the mouth, and the client's movements are not restrained (injury risk). Nothing is given by mouth until the client is fully awake and can swallow.<br><br><b>Parameters:</b> airway and breathing (respiratory pattern, oxygen saturation; suction and oxygen as needed) and level of consciousness and orientation through the postictal period (asking for name and location). The nurse documents the aura, time of onset, the movements, duration, incontinence or injury, and the length of the postictal period, and notifies the provider.",
           "bowtieParams": [
             {
               "text": "Urine specific gravity",
@@ -36561,7 +37017,7 @@ window.NCLEX_CASES = [
           ],
           "bowtieActions": [
             {
-              "text": "Give her sips of water",
+              "text": "Give sips of water",
               "correct": false
             },
             {
@@ -36569,15 +37025,15 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Hold her arms and legs still",
+              "text": "Hold the arms and legs still",
               "correct": false
             },
             {
-              "text": "Turn her onto her side and protect her head",
+              "text": "Turn the client onto the side and protect the head",
               "correct": true
             },
             {
-              "text": "Insert an oral airway between her teeth",
+              "text": "Insert an oral airway between the teeth",
               "correct": false
             }
           ],
@@ -36611,7 +37067,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0608:</span><span class=\"nurse-note-text\">The client called out, “I smell burning rubber.” The whole body then stiffened, and now both arms and legs are jerking rhythmically. The client is lying in bed and is unresponsive. There is frothy saliva at the mouth. The nurse was called to the room at 0607 by the client in the next bed.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36691,14 +37157,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Statement"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 2 0614, 0630 and 0715 and Day 3 1000.",
-          "explanation": "<b>Understanding:</b> reminders and early refills support adherence, the most important way to prevent seizures. In Canada, provincial licensing rules restrict driving after a seizure; the neurologist advises when she may drive. Friends who know seizure first aid (side-lying, timing, call 9-1-1 at 5 minutes, or if she is injured or does not wake up) keep her safe. Swimming with a knowledgeable companion and wearing a medical alert bracelet are standard safety measures.<br><br><b>Needs further teaching:</b> doubling a missed dose can cause side effects (drowsiness, dizziness); she follows the pharmacist's instructions, usually taking the missed dose when she remembers unless the next one is due soon. Sleep deprivation is a trigger even when medications are taken; regular sleep is part of seizure control. The nurse also offers support for coping with stigma and with exam stress (campus health services, Epilepsy Canada resources)."
+          "explanation": "<b>Understanding:</b> reminders and early refills support adherence, the most important way to prevent seizures. In Canada, provincial licensing rules restrict driving after a seizure; the neurologist advises when the client may drive. Friends who know seizure first aid (side-lying, timing, call 9-1-1 at 5 minutes, or if the client is injured or does not wake up) help keep the client safe. Swimming with a knowledgeable companion and wearing a medical alert bracelet are standard safety measures.<br><br><b>Needs further teaching:</b> doubling a missed dose can cause side effects (drowsiness, dizziness); the client follows the pharmacist's instructions, usually taking the missed dose when remembered unless the next one is due soon. Sleep deprivation is a trigger even when medications are taken; regular sleep is part of seizure control. The nurse also offers support for coping with stigma and with exam stress (campus health services, Epilepsy Canada resources)."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">Admitted for observation after a tonic-clonic seizure in the university library this morning; brought in by ambulance. Diagnosed with epilepsy at age 15; takes levetiracetam 750 mg PO twice daily. Says she ran out of levetiracetam 3 days ago and has not had time to refill it. Has been studying for final exams, sleeping about 4 hours a night for the past week. Drank 5 beers at a friend's party last night. Skipped breakfast and lunch today. Had a coffee before going to the library. The library has ordinary overhead lighting. Exercises at the campus gym 3 times a week. Before today, her last seizure was 14 months ago. Now alert and oriented; sore tongue with a small bite on the right side; muscles ache.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0610:</span><span class=\"nurse-note-text\">Called to the room by the roommate in the next bed at 0607: client lying in bed, unresponsive, with her whole body stiff, then rhythmic jerking of both arms and legs. Saliva frothing at the mouth. Before the jerking began, she called out “I smell burning rubber.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">Seizure stopped at 0609 (2 minutes). Turned to her left side; oral suction for saliva; oxygen 2 L/min by nasal cannula; SpO₂ 96%. Postictal and drowsy. Provider notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0630:</span><span class=\"nurse-note-text\">The client is drowsy and oriented to person only.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0715:</span><span class=\"nurse-note-text\">The client is oriented × 4.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">No further seizures. Pharmacist arranged a 3-month supply and automatic refills. Discharge today. The nurse reviews the teaching with the client; her roommate is present.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1600:</span><span class=\"nurse-note-text\">The client was brought in by ambulance and admitted for observation after a seizure. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0608:</span><span class=\"nurse-note-text\">The client called out, “I smell burning rubber.” The whole body then stiffened, and now both arms and legs are jerking rhythmically. The client is lying in bed and is unresponsive. There is frothy saliva at the mouth. The nurse was called to the room at 0607 by the client in the next bed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0614:</span><span class=\"nurse-note-text\">The seizure stopped at 0609, after 2 minutes. The client was turned to the left side, saliva was suctioned from the mouth, and oxygen was applied at 2 L/min by nasal cannula. The SpO₂ is 96%. The client is postictal and drowsy. The provider was notified.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0630:</span><span class=\"nurse-note-text\">The client is drowsy and oriented to person only.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0715:</span><span class=\"nurse-note-text\">The client is oriented to person, place, time, and situation.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The client has had no further seizures. The pharmacist arranged a 3-month supply of levetiracetam and automatic refills. The client will be discharged today. The nurse is reviewing the teaching with the client, and the client's university roommate is present.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for admission:</b> The client is a 20-year-old female university student who had a tonic-clonic seizure in the university library today.</p><p><b>Medical history:</b> The client was diagnosed with epilepsy at age 15. The last seizure before today was 14 months ago.</p><p><b>Medications:</b> The client takes levetiracetam 750 mg by mouth twice daily. The client ran out of levetiracetam 3 days ago and has not had time to refill it.</p><p><b>Past week:</b> The client has been studying for final exams and sleeping about 4 hours a night for the past week.</p><p><b>Before the seizure:</b> The client drank 5 beers at a friend's party last night. The client skipped breakfast and lunch today and had a coffee before going to the library. The library has ordinary overhead lighting.</p><p><b>Social history:</b> The client exercises at the campus gym 3 times a week.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented.</p><p><b>Mouth:</b> The tongue is sore, with a small bite on the right side.</p><p><b>Muscles:</b> The client reports aching muscles.</p>"
             },
             {
               "id": "vs",
@@ -36718,10 +37194,10 @@ window.NCLEX_CASES = [
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "20-year-old university student with epilepsy admitted after a breakthrough tonic-clonic seizure: seizure triggers (missed medication, sleep loss, alcohol, missed meals), describing and classifying seizures from witness accounts, seizure precautions, care during and after a seizure (bow-tie), documentation, and self-management teaching.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.5 (nursing care of the patient with seizures).\n- Screen 5 is a bow-tie (condition, 2 actions, 2 parameters).\n- Clinician review: lorazepam order, missed-dose advice for levetiracetam, wording on provincial driving rules.\n\nNote times: the 0630 and 0715 findings are now their own entries (they were inside the Day 2 0614 note), and the screen 6 preamble names them.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. The seizure in the library is now “today” (it said this morning), because skipping lunch is one of the findings that contributed to it. The Day 2 0610 note described a seizure in progress, but the next note says that it stopped at 0609, so the note is now timed 0608. The person who called the nurse was “the roommate in the next bed”; this is now “the client in the next bed”, so that it is not confused with the university roommate. She/her was removed; the roommate's statements still say “she”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000010",
@@ -36749,7 +37225,7 @@ window.NCLEX_CASES = [
               "correct": false
             },
             {
-              "text": "Sleeps in a recliner because he is short of breath lying flat",
+              "text": "Sleeps in a recliner because of shortness of breath when lying flat",
               "correct": true
             },
             {
@@ -36774,14 +37250,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "",
-          "explanation": "<b>Require follow-up:</b> coughing during meals and a wet voice are signs of <b>dysphagia</b> with aspiration. Losing 4 kg in 2 months shows he is not meeting his nutritional needs (long, tiring meals). Shortness of breath lying flat (orthopnea), morning headaches, daytime sleepiness, shallow breathing and a low SpO₂ suggest <b>weakening breathing muscles</b>, with carbon dioxide building up during sleep. His wife's exhaustion and fear signal <b>caregiver strain</b>, which affects them both.<br><br><b>Expected:</b> twitching muscles (fasciculations) are typical of ALS. Sensation and thinking are usually preserved, as here.<br><br><b>Why:</b> ALS is a progressive disease that destroys <b>upper and lower motor neurons</b> in the brain and spinal cord. Without nerve input, muscles weaken, waste and twitch; weakness spreads to the muscles of speech, swallowing and breathing. Most people live 2 to 5 years after diagnosis, and respiratory failure is the usual cause of death."
+          "explanation": "<b>Require follow-up:</b> coughing during meals and a wet voice are signs of <b>dysphagia</b> with aspiration. Losing 4 kg in 2 months shows that nutritional needs are not being met (long, tiring meals). Shortness of breath lying flat (orthopnea), morning headaches, daytime sleepiness, shallow breathing and a low SpO₂ suggest <b>weakening breathing muscles</b>, with carbon dioxide building up during sleep. The wife's exhaustion and fear signal <b>caregiver strain</b>, which affects them both.<br><br><b>Expected:</b> twitching muscles (fasciculations) are typical of ALS. Sensation and thinking are usually preserved, as here.<br><br><b>Why:</b> ALS is a progressive disease that destroys <b>upper and lower motor neurons</b> in the brain and spinal cord. Without nerve input, muscles weaken, waste and twitch; weakness spreads to the muscles of speech, swallowing and breathing. Most people live 2 to 5 years after diagnosis, and respiratory failure is the usual cause of death."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -36829,7 +37315,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Meals take an hour, and he stops eating because he is tired",
+                "text": "Meals take an hour, and the client stops eating because of tiredness",
                 "correctIndex": 0,
                 "correctIndices": [
                   0,
@@ -36852,14 +37338,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "",
-          "explanation": "<b>Risk for aspiration:</b> weak tongue, throat and swallowing muscles let food and fluid enter the airway (wet voice, coughing during meals). A weak cough cannot clear what is aspirated, and fatigue late in a long meal makes swallowing less safe.<br><br><b>Ineffective breathing pattern:</b> weak diaphragm and chest muscles cause shallow breathing and shortness of breath lying flat (the abdominal contents push up on a weak diaphragm). Breathing becomes shallower during sleep, CO₂ rises, and he wakes with headaches and is sleepy during the day. A weak cough also reflects weak breathing muscles.<br><br><b>Imbalanced nutrition:</b> long, tiring meals and fear of choking reduce intake; weight loss also comes from muscle wasting and the extra work of breathing."
+          "explanation": "<b>Risk for aspiration:</b> weak tongue, throat and swallowing muscles let food and fluid enter the airway (wet voice, coughing during meals). A weak cough cannot clear what is aspirated, and fatigue late in a long meal makes swallowing less safe.<br><br><b>Ineffective breathing pattern:</b> weak diaphragm and chest muscles cause shallow breathing and shortness of breath lying flat (the abdominal contents push up on a weak diaphragm). Breathing becomes shallower during sleep, CO₂ rises, and the client wakes with headaches and is sleepy during the day. A weak cough also reflects weak breathing muscles.<br><br><b>Imbalanced nutrition:</b> long, tiring meals and fear of choking reduce intake; weight loss also comes from muscle wasting and the extra work of breathing."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -36876,7 +37372,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "The nurse's highest priority is the client's [[drop0]], followed by his [[drop1]]. Because his [[drop2]] are usually preserved in ALS, the nurse involves him directly in decisions about his care.",
+            "text": "The nurse's highest priority is the client's [[drop0]], followed by the [[drop1]]. Because [[drop2]] are usually preserved in ALS, the nurse involves the client directly in decisions about care.",
             "dropdowns": [
               {
                 "options": [
@@ -36944,14 +37440,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Breathing first, then swallowing:</b> in ALS, problems with life-sustaining functions (breathing and eating) take priority. Signs of nighttime hypoventilation and a low SpO₂ come first, because respiratory failure is the main threat to life. Aspiration is next, because it can cause pneumonia and choking.<br><br><b>Involving him in decisions:</b> ALS usually spares thinking, sensation, bladder and bowel control and eye movements. He can make his own decisions about breathing support, a feeding tube and end-of-life care, and these conversations should happen early, while he can still speak."
+          "explanation": "<b>Breathing first, then swallowing:</b> in ALS, problems with life-sustaining functions (breathing and eating) take priority. Signs of nighttime hypoventilation and a low SpO₂ come first, because respiratory failure is the main threat to life. Aspiration is next, because it can cause pneumonia and choking.<br><br><b>Involving the client in decisions:</b> ALS usually spares thinking, sensation, bladder and bowel control and eye movements. The client can make decisions about breathing support, a feeding tube and end-of-life care, and these conversations should happen early, while the client can still speak."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -36965,11 +37471,11 @@ window.NCLEX_CASES = [
       {
         "step": 4,
         "question": {
-          "stem": "The nurse plans care with the client, his wife and the ALS clinic team. Which interventions should the nurse include? <b>Select all that apply.</b>",
+          "stem": "The nurse plans care with the client, the client's wife, and the ALS clinic team. Which interventions should the nurse include? <b>Select all that apply.</b>",
           "type": "select_all",
           "options": [
             {
-              "text": "Arrange respite care and connect his wife with the ALS Society support program",
+              "text": "Arrange respite care and connect the client's wife with the ALS Society support program",
               "correct": true
             },
             {
@@ -36981,15 +37487,15 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Have him drink thin liquids through a straw so they go down faster",
+              "text": "Have the client drink thin liquids through a straw so they go down faster",
               "correct": false
             },
             {
-              "text": "Avoid talking about future care so he does not become upset",
+              "text": "Avoid talking about future care so that the client does not become upset",
               "correct": false
             },
             {
-              "text": "Encourage vigorous strength training to rebuild his muscles",
+              "text": "Encourage vigorous strength training to rebuild the muscles",
               "correct": false
             },
             {
@@ -36997,23 +37503,33 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Introduce a communication device now, while his speech is still understandable",
+              "text": "Introduce a communication device now, while speech is still understandable",
               "correct": true
             },
             {
-              "text": "Sit him fully upright for meals and for 30 minutes afterwards",
+              "text": "Sit the client fully upright for meals and for 30 minutes afterwards",
               "correct": true
             }
           ],
           "preamble": "",
-          "explanation": "<b>Include:</b> an upright position (with a chin-tuck if the speech-language pathologist recommends it) protects the airway. The speech-language pathologist recommends safe food textures (often thickened liquids) and techniques; the dietitian plans calorie-dense meals and, if weight loss continues, a discussion of a feeding tube (gastrostomy). Noninvasive ventilation at night relieves hypoventilation, morning headaches and fatigue. Communication devices (including voice banking and eye-gaze devices) are easier to learn before speech is lost. Respite and support (ALS Canada and provincial ALS societies) reduce caregiver strain.<br><br><b>Do not include:</b> straws deliver liquid quickly to the back of the throat and raise aspiration risk. Vigorous exercise causes fatigue; gentle range-of-motion and stretching are used to keep joints mobile. Avoiding conversations about future care takes away his chance to plan; advance care planning is started early and revisited."
+          "explanation": "<b>Include:</b> an upright position (with a chin-tuck if the speech-language pathologist recommends it) protects the airway. The speech-language pathologist recommends safe food textures (often thickened liquids) and techniques; the dietitian plans calorie-dense meals and, if weight loss continues, a discussion of a feeding tube (gastrostomy). Noninvasive ventilation at night relieves hypoventilation, morning headaches and fatigue. Communication devices (including voice banking and eye-gaze devices) are easier to learn before speech is lost. Respite and support (ALS Canada and provincial ALS societies) reduce caregiver strain.<br><br><b>Do not include:</b> straws deliver liquid quickly to the back of the throat and raise aspiration risk. Vigorous exercise causes fatigue; gentle range-of-motion and stretching are used to keep joints mobile. Avoiding conversations about future care takes away the client's chance to plan; advance care planning is started early and revisited."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -37031,31 +37547,31 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Apply his BiPAP mask",
+              "text": "Apply the BiPAP mask",
               "correct": true
             },
             {
-              "text": "Have his wife call 9-1-1 and ask for intubation",
+              "text": "Have the client's wife call 9-1-1 and ask for intubation",
               "correct": false
             },
             {
-              "text": "Suction the saliva from his mouth with the oral suction device",
+              "text": "Suction the saliva from the mouth with the oral suction device",
               "correct": true
             },
             {
-              "text": "Lay him flat to rest",
+              "text": "Lay the client flat to rest",
               "correct": false
             },
             {
-              "text": "Stay with him and explain each action in a calm voice",
+              "text": "Stay with the client and explain each action in a calm voice",
               "correct": true
             },
             {
-              "text": "Give him a glass of water to loosen the secretions",
+              "text": "Give a glass of water to loosen the secretions",
               "correct": false
             },
             {
-              "text": "Reposition him upright with his head supported",
+              "text": "Reposition the client upright with the head supported",
               "correct": true
             },
             {
@@ -37064,14 +37580,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Week 10 1400 and the Vital Signs from Week 10 1400.",
-          "explanation": "He is in respiratory distress, likely from aspiration pneumonia (fever, crackles on the right, SpO₂ 86%), on top of weak breathing muscles.<br><br><b>Correct:</b> sitting upright with the head supported eases breathing and protects the airway. Clearing pooled saliva reduces further aspiration. His BiPAP supports ventilation and is within his stated wishes. The provider and palliative care team decide on treatment that matches his goals (for example, antibiotics, oxygen, medications that ease breathlessness and secretions). Staying with him and explaining what is happening reduces fear, which worsens breathlessness.<br><br><b>Incorrect:</b> intubation is against his advance directive; the nurse respects his documented wishes (emergency services can be called for transport only if that fits his goals). Lying flat worsens breathing and aspiration. He cannot swallow safely, so oral fluids would cause more aspiration."
+          "explanation": "The client is in respiratory distress, likely from aspiration pneumonia (fever, crackles on the right, SpO₂ 86%), on top of weak breathing muscles.<br><br><b>Correct:</b> sitting upright with the head supported eases breathing and protects the airway. Clearing pooled saliva reduces further aspiration. BiPAP supports ventilation and is within the client's stated wishes. The provider and palliative care team decide on treatment that matches the client's goals (for example, antibiotics, oxygen, medications that ease breathlessness and secretions). Staying with the client and explaining what is happening reduces fear, which worsens breathlessness.<br><br><b>Incorrect:</b> intubation is against the advance directive; the nurse respects the client's documented wishes (emergency services can be called for transport only if that fits the client's goals). Lying flat worsens breathing and aspiration. The client cannot swallow safely, so oral fluids would cause more aspiration."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">Uses BiPAP at night; gastrostomy tube placed in Week 6. Advance directive completed: he wants noninvasive ventilation and comfort care, and does not want intubation or CPR. Today the wife calls the nurse to the bedroom: client sitting slumped in his recliner, breathing fast and shallow, using his neck muscles, saliva pooling in his mouth, says in a whisper “can't breathe.” Anxious. Lungs: coarse crackles on the right.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">The client uses BiPAP at night, and a gastrostomy tube was placed in Week 6. The client has completed an advance directive, which states that the client wants noninvasive ventilation and comfort care and does not want intubation or CPR. Today, the client's wife called the nurse to the bedroom. The client is anxious and is sitting slumped in a recliner. Breathing is fast and shallow, and the client is using the neck muscles to breathe. Saliva is pooling in the mouth. The client whispers, “Can't breathe.” There are coarse crackles in the right lung.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -37097,7 +37623,7 @@ window.NCLEX_CASES = [
                 ]
               },
               {
-                "text": "Wife gives tube feedings while he lies flat",
+                "text": "Wife gives tube feedings while the client lies flat",
                 "correctIndex": 1,
                 "correctIndices": [
                   1
@@ -37139,14 +37665,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Week 12 1000 and the Vital Signs from Week 12 1000.",
-          "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); his weight is stable; he communicates and takes part in decisions and family life; his wife has regular respite. These match the goals of ALS care: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches his wife. Non-blanching redness is a stage 1 pressure injury: he needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
+          "explanation": "<b>Outcomes met:</b> nighttime ventilation is working (restful sleep, no CO₂ headaches); the weight is stable; the client communicates and takes part in decisions and family life; the client's wife has regular respite. These match the goals of ALS care: symptoms controlled, quality of life and as much independence as possible.<br><br><b>Require follow-up:</b> tube feedings are given with the head of the bed (or recliner) raised at least 30 to 45 degrees and kept up for 30 to 60 minutes afterwards, to prevent reflux and aspiration; the nurse reteaches the client's wife. Non-blanching redness is a stage 1 pressure injury: the client needs a pressure-redistributing cushion and mattress, regular repositioning and skin checks."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">Home visit. Lives with his wife in a bungalow; retired electrician. Uses a power wheelchair; hands weak, needs help with buttons and cutting food. Wife reports he coughs and clears his throat during most meals, and meals now take about an hour; he often stops eating because he is tired. Voice sounds wet and gurgly after drinking water. Weight 64 kg (68 kg two months ago). Sleeps in his recliner because he is short of breath lying flat; wakes with headaches and dozes during the day. Weak cough. Twitching visible in both forearms and the tongue. Speech slow and slurred but understandable; alert, does the crossword daily. Sensation intact. Wife says, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">Uses BiPAP at night; gastrostomy tube placed in Week 6. Advance directive completed: he wants noninvasive ventilation and comfort care, and does not want intubation or CPR. Today the wife calls the nurse to the bedroom: client sitting slumped in his recliner, breathing fast and shallow, using his neck muscles, saliva pooling in his mouth, says in a whisper “can't breathe.” Anxious. Lungs: coarse crackles on the right.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">Treated at home with antibiotics through the gastrostomy tube; fever resolved. Home visit: sleeps 6 hours with BiPAP and no longer wakes with headaches. Weight 64 kg, stable for 4 weeks on gastrostomy feeds. Uses an eye-gaze communication device to choose activities and talk with his grandchildren. A respite worker comes 2 afternoons a week. Wife gives the tube feeding with him lying flat “so he can nap.” Red area over the sacrum that does not blanch.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 1 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The health history and physical assessment were completed. The client's wife states, “I haven't slept a full night in weeks; I'm afraid he'll choke when I'm asleep.”</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 10 1400:</span><span class=\"nurse-note-text\">The client uses BiPAP at night, and a gastrostomy tube was placed in Week 6. The client has completed an advance directive, which states that the client wants noninvasive ventilation and comfort care and does not want intubation or CPR. Today, the client's wife called the nurse to the bedroom. The client is anxious and is sitting slumped in a recliner. Breathing is fast and shallow, and the client is using the neck muscles to breathe. Saliva is pooling in the mouth. The client whispers, “Can't breathe.” There are coarse crackles in the right lung.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 12 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home. The client was treated at home with antibiotics through the gastrostomy tube, and the fever has resolved. The client sleeps 6 hours with BiPAP and no longer wakes with headaches. The weight is 64 kg and has been stable for 4 weeks on gastrostomy feeds. The client uses an eye-gaze communication device to choose activities and talk with the grandchildren. A respite worker comes 2 afternoons a week. The client's wife gives the tube feeding while the client lies flat “so he can nap.” There is a red area over the sacrum that does not blanch.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 58-year-old male who was diagnosed with amyotrophic lateral sclerosis (ALS) 14 months ago.</p><p><b>Eating and drinking:</b> The client's wife reports that the client coughs and clears the throat during most meals. Meals now take about an hour, and the client often stops eating because of tiredness.</p><p><b>Sleep:</b> The client sleeps in a recliner because of shortness of breath when lying flat, wakes with headaches, and dozes during the day.</p><p><b>Daily activities:</b> The client uses a power wheelchair and needs help with buttons and cutting food. The client does the crossword daily.</p><p><b>Social history:</b> The client is a retired electrician and lives with the client's wife in a bungalow.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Weight:</b> 64 kg (68 kg two months ago).</p><p><b>Neurological:</b> The client is alert. The hands are weak, and twitching is visible in both forearms and the tongue. Sensation is intact.</p><p><b>Speech and voice:</b> Speech is slow and slurred but understandable. The voice sounds wet and gurgly after drinking water.</p><p><b>Respiratory:</b> The cough is weak.</p>"
             },
             {
               "id": "vs",
@@ -37159,12 +37695,12 @@ window.NCLEX_CASES = [
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
-    "description": "58-year-old male client with ALS cared for at home: recognizing dysphagia, nighttime hypoventilation, weight loss and caregiver strain; linking findings to nursing problems; prioritizing breathing and swallowing; an interprofessional plan (SLP, dietitian, BiPAP, communication device, respite, advance care planning); respiratory distress managed within his advance directive; and evaluation of outcomes.",
+    "description": "58-year-old male client with ALS cared for at home: recognizing dysphagia, nighttime hypoventilation, weight loss and caregiver strain; linking findings to nursing problems; prioritizing breathing and swallowing; an interprofessional plan (SLP, dietitian, BiPAP, communication device, respite, advance care planning); respiratory distress managed within the advance directive; and evaluation of outcomes.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “These match the OpenStax goals for ALS:” → “These match the goals of ALS care:”.",
-      "flaggedAt": "2026-12-25"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case following OpenStax 17.4 (nursing care of the patient with ALS), including palliative care and advance care planning.\n- Screen 5 tests respecting an advance directive (no intubation); please confirm this suits your course.\n- Clinician review: wording about BiPAP, tube-feeding position and the respiratory distress scenario.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “These match the OpenStax goals for ALS:” → “These match the goals of ALS care:”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed; the wife's quotations still say “he”. The facts and answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T04:36:02.397Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782410000011",
@@ -37176,22 +37712,27 @@ window.NCLEX_CASES = [
       {
         "step": 1,
         "question": {
-          "stem": "The nurse reviews the Nurses' Notes. <b>Highlight</b> the findings that require follow-up.",
+          "stem": "The nurse reviews the client's history and assessment. <b>Highlight</b> the findings that require follow-up.",
           "type": "highlight",
           "options": [],
           "preamble": "",
-          "explanation": "<b>Require follow-up:</b> a shuffling, wide-based, “magnetic” gait, two falls and a Timed Up and Go of 28 seconds (high fall risk, especially living alone on two floors); new urinary urgency and incontinence; and slowed thinking, apathy and forgetfulness. Together these are the classic <b>triad of normal pressure hydrocephalus</b>: gait disturbance, urinary incontinence and cognitive decline.<br><br><b>Do not require follow-up now:</b> hearing aids and past cataract surgery are part of her history (the nurse checks that they are working, since poor hearing and vision add to fall risk). No resting tremor and no headache are pertinent negatives: they make Parkinson disease and a raised-pressure problem less likely.",
+          "explanation": "<b>Require follow-up:</b> a shuffling, wide-based, “magnetic” gait, two falls and a Timed Up and Go of 28 seconds (high fall risk, especially living alone on two floors); new urinary urgency and incontinence; and slowed thinking, apathy and forgetfulness. Together these are the classic <b>triad of normal pressure hydrocephalus</b>: gait disturbance, urinary incontinence and cognitive decline.<br><br><b>Do not require follow-up now:</b> hearing aids and past cataract surgery are part of the client's history (the nurse checks that they are working, since poor hearing and vision add to fall risk). No resting tremor and no headache are pertinent negatives: they make Parkinson disease and a raised-pressure problem less likely.",
           "highlightTabs": [
             {
-              "id": "ht1",
-              "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has {started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”|correct}, and has {fallen twice at home|correct}. She has {urgency and has wet herself several times; now wears pads|correct}. She has become {slower to answer and less interested in her usual activities, and forgets appointments|correct}. Client is alert and oriented × 3. {Wears hearing aids in both ears}. {Had cataract surgery 3 years ago}. {No tremor at rest}. {Reports no headache}. Timed Up and Go test: {28 seconds|correct} (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p>"
+              "id": "hp1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client {has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,”|correct} and has {fallen twice at home|correct}.</p><p><b>Bladder:</b> The client {has urgency, has been incontinent several times, and now wears pads|correct}.</p><p><b>Thinking:</b> The client {has become slower to answer and less interested in the usual activities, and forgets appointments|correct}.</p><p><b>Other symptoms:</b> The client {reports no headache}.</p><p><b>Medical history:</b> The client {had cataract surgery 3 years ago}.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "hp2",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. {There is no tremor at rest.}</p><p><b>Hearing:</b> The client {wears hearing aids in both ears}.</p><p><b>Mobility:</b> The Timed Up and Go test takes {28 seconds|correct} (more than 12 seconds indicates a high fall risk).</p>"
             }
           ],
           "maxCorrectSelections": null,
           "highlightReasons": [
             {
-              "phrase": "started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”",
+              "phrase": "has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,”",
               "reason": "A wide-based, “magnetic” gait is part of the normal pressure hydrocephalus triad."
             },
             {
@@ -37199,28 +37740,28 @@ window.NCLEX_CASES = [
               "reason": "Falls show that the gait problem is a safety risk."
             },
             {
-              "phrase": "urgency and has wet herself several times; now wears pads",
+              "phrase": "has urgency, has been incontinent several times, and now wears pads",
               "reason": "New urinary incontinence is part of the triad."
             },
             {
-              "phrase": "slower to answer and less interested in her usual activities, and forgets appointments",
+              "phrase": "has become slower to answer and less interested in the usual activities, and forgets appointments",
               "reason": "Slowed thinking and forgetfulness are part of the triad."
             },
             {
-              "phrase": "Wears hearing aids in both ears",
-              "reason": "Part of the history; the nurse checks that they are working."
+              "phrase": "reports no headache",
+              "reason": "Makes a raised-pressure problem less likely."
             },
             {
-              "phrase": "Had cataract surgery 3 years ago",
+              "phrase": "had cataract surgery 3 years ago",
               "reason": "Part of the history."
             },
             {
-              "phrase": "No tremor at rest",
+              "phrase": "There is no tremor at rest.",
               "reason": "Makes Parkinson disease less likely."
             },
             {
-              "phrase": "Reports no headache",
-              "reason": "Makes a raised-pressure problem less likely."
+              "phrase": "wears hearing aids in both ears",
+              "reason": "Part of the history; the nurse checks that they are working."
             },
             {
               "phrase": "28 seconds",
@@ -37233,7 +37774,17 @@ window.NCLEX_CASES = [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37241,13 +37792,13 @@ window.NCLEX_CASES = [
               "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Day 1 0930</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">36.6° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">72 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134/78 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">97% on room air</td></tr></tbody></table>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       },
       {
         "step": 2,
         "question": {
-          "stem": "The daughter asks whether her mother has dementia or Parkinson disease. For each finding, click to specify whether it is most consistent with <b>normal pressure hydrocephalus</b>, <b>Alzheimer disease</b>, or <b>Parkinson disease</b>.",
+          "stem": "The daughter asks whether the client has dementia or Parkinson disease. For each finding, click to specify whether it is most consistent with <b>normal pressure hydrocephalus</b>, <b>Alzheimer disease</b>, or <b>Parkinson disease</b>.",
           "type": "matrix_mc",
           "matrix": {
             "rows": [
@@ -37302,14 +37853,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Finding"
           },
           "preamble": "The nurse has reviewed the Diagnostic Results.",
-          "explanation": "<b>Normal pressure hydrocephalus (NPH):</b> CSF builds up in the ventricles because it is not absorbed well, but the pressure measured by lumbar puncture is normal or only slightly raised. The enlarged ventricles stretch the nerve fibres that run past them to the legs and bladder and frontal lobes, causing the gait, bladder and thinking changes. Improvement after removing CSF (tap test) suggests she will benefit from a shunt. NPH is one of the few <b>treatable</b> causes of cognitive decline, which is why recognizing it matters.<br><br><b>Alzheimer disease</b> begins with memory loss; gait and continence stay normal until late. <b>Parkinson disease</b> causes a resting tremor, rigidity, bradykinesia and a shuffling, narrow-based gait.<br><br><b>Types of hydrocephalus:</b> <b>non-communicating (obstructive)</b>, when CSF flow is blocked inside the ventricular system (for example, a narrowed cerebral aqueduct or a tumour); <b>communicating (non-obstructive)</b>, when CSF flows freely but is not absorbed by the arachnoid villi (for example, after meningitis or a subarachnoid hemorrhage); and <b>normal pressure hydrocephalus</b>, a form of communicating hydrocephalus in older adults."
+          "explanation": "<b>Normal pressure hydrocephalus (NPH):</b> CSF builds up in the ventricles because it is not absorbed well, but the pressure measured by lumbar puncture is normal or only slightly raised. The enlarged ventricles stretch the nerve fibres that run past them to the legs and bladder and frontal lobes, causing the gait, bladder and thinking changes. Improvement after removing CSF (tap test) suggests that the client will benefit from a shunt. NPH is one of the few <b>treatable</b> causes of cognitive decline, which is why recognizing it matters.<br><br><b>Alzheimer disease</b> begins with memory loss; gait and continence stay normal until late. <b>Parkinson disease</b> causes a resting tremor, rigidity, bradykinesia and a shuffling, narrow-based gait.<br><br><b>Types of hydrocephalus:</b> <b>non-communicating (obstructive)</b>, when CSF flow is blocked inside the ventricular system (for example, a narrowed cerebral aqueduct or a tumour); <b>communicating (non-obstructive)</b>, when CSF flows freely but is not absorbed by the arachnoid villi (for example, after meningitis or a subarachnoid hemorrhage); and <b>normal pressure hydrocephalus</b>, a form of communicating hydrocephalus in older adults."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37322,7 +37883,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\"><b>MRI brain:</b> enlarged lateral and third ventricles, out of proportion to the mild brain atrophy; no blockage of CSF flow. Consistent with normal pressure hydrocephalus.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\"><b>Lumbar tap test:</b> opening pressure 14 cm H₂O; 40 mL of CSF removed. Timed Up and Go 3 hours later: 17 seconds (was 28 seconds); steps longer and more confident.</span></p>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       },
       {
@@ -37331,7 +37892,7 @@ window.NCLEX_CASES = [
           "stem": "Complete the following sentences by choosing from the lists of options.",
           "type": "dropdown_cloze",
           "cloze": {
-            "text": "Until her shunt surgery, the nurse's priority problem for the client is [[drop0]], because she [[drop1]]. The nurse also addresses [[drop2]], which can increase her risk of falling at night.",
+            "text": "Until the shunt surgery, the nurse's priority problem for the client is [[drop0]], because the client [[drop1]]. The nurse also addresses [[drop2]], which can increase the risk of falling at night.",
             "dropdowns": [
               {
                 "options": [
@@ -37378,19 +37939,19 @@ window.NCLEX_CASES = [
               {
                 "options": [
                   {
-                    "text": "her lack of headache",
+                    "text": "the lack of headache",
                     "correct": false
                   },
                   {
-                    "text": "her hearing aids",
+                    "text": "the hearing aids",
                     "correct": false
                   },
                   {
-                    "text": "her urinary urgency",
+                    "text": "the urinary urgency",
                     "correct": true
                   },
                   {
-                    "text": "her daughter's daily visits",
+                    "text": "the daughter's daily visits",
                     "correct": false
                   }
                 ],
@@ -37399,14 +37960,24 @@ window.NCLEX_CASES = [
             ]
           },
           "preamble": "",
-          "explanation": "<b>Risk for falls</b> is the priority: a fall could cause a hip fracture or head injury (and older adults with enlarged ventricles are at risk of subdural bleeding). Her gait, two recent falls, a slow Timed Up and Go and living alone on two floors make a fall likely.<br><br><b>Urinary urgency</b> sends her rushing to the bathroom, often at night, which is a common time for falls. A toileting schedule, a night light, a commode near the bed and grab bars reduce both incontinence and falls. Her slowed thinking makes it harder for her to remember safety measures, so her daughter is included in the plan."
+          "explanation": "<b>Risk for falls</b> is the priority: a fall could cause a hip fracture or head injury (and older adults with enlarged ventricles are at risk of subdural bleeding). The gait, two recent falls, a slow Timed Up and Go and living alone on two floors make a fall likely.<br><br><b>Urinary urgency</b> sends the client rushing to the bathroom, often at night, which is a common time for falls. A toileting schedule, a night light, a commode near the bed and grab bars reduce both incontinence and falls. Slowed thinking makes it harder for the client to remember safety measures, so the client's daughter is included in the plan."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37419,7 +37990,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\"><b>MRI brain:</b> enlarged lateral and third ventricles, out of proportion to the mild brain atrophy; no blockage of CSF flow. Consistent with normal pressure hydrocephalus.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1300:</span><span class=\"nurse-note-text\"><b>Lumbar tap test:</b> opening pressure 14 cm H₂O; 40 mL of CSF removed. Timed Up and Go 3 hours later: 17 seconds (was 28 seconds); steps longer and more confident.</span></p>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       },
       {
@@ -37429,7 +38000,7 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Press the shunt valve behind her ear every hour to keep it working",
+              "text": "Press the shunt valve behind the ear every hour to keep it working",
               "correct": false
             },
             {
@@ -37437,19 +38008,19 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Have her lie on her right side so the valve stays warm",
+              "text": "Have the client lie on the right side so the valve stays warm",
               "correct": false
             },
             {
-              "text": "Walk with her using a gait belt, and offer the toilet every 2 hours",
+              "text": "Walk with the client using a gait belt, and offer the toilet every 2 hours",
               "correct": true
             },
             {
-              "text": "Restrict her fluid intake to reduce CSF production",
+              "text": "Restrict fluid intake to reduce CSF production",
               "correct": false
             },
             {
-              "text": "Compare each neurological check with her baseline before surgery",
+              "text": "Compare each neurological check with the baseline before surgery",
               "correct": true
             },
             {
@@ -37457,19 +38028,29 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Include her daughter in teaching about the shunt",
+              "text": "Include the client's daughter in teaching about the shunt",
               "correct": true
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Day 15 1500 and the Provider Orders.",
-          "explanation": "<b>Include:</b> comparing neurological checks with her baseline detects early problems (bleeding, shunt malfunction). The incisions and the tunnelled path of the tubing under the skin (head, neck, chest, abdomen) are checked for infection or CSF leakage. The lower end of the shunt drains into the peritoneal cavity, so abdominal pain, distension or absent bowel sounds are reported. Early, assisted walking and scheduled toileting address her fall risk and urgency. Her daughter will help watch for problems at home.<br><br><b>Do not include:</b> the valve is pumped only if the neurosurgeon orders it. Lying on the valve side puts pressure on the incision and valve; she is positioned off the operative side as ordered. Fluid restriction does not change CSF production and risks dehydration, constipation and delirium."
+          "explanation": "<b>Include:</b> comparing neurological checks with the baseline detects early problems (bleeding, shunt malfunction). The incisions and the tunnelled path of the tubing under the skin (head, neck, chest, abdomen) are checked for infection or CSF leakage. The lower end of the shunt drains into the peritoneal cavity, so abdominal pain, distension or absent bowel sounds are reported. Early, assisted walking and scheduled toileting address the fall risk and urgency. The client's daughter will help watch for problems at home.<br><br><b>Do not include:</b> the valve is pumped only if the neurosurgeon orders it. Lying on the valve side puts pressure on the incision and valve; the client is positioned off the operative side as ordered. Fluid restriction does not change CSF production and risks dehydration, constipation and delirium."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. Small incisions on the right side of the head and on the abdomen. Alert and oriented × 3; pupils equal and reactive; moves all limbs equally.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">The client was admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. There are small incisions on the right side of the head and on the abdomen. The client is alert and oriented to person, place, and time. The pupils are equal and reactive, and the client moves all limbs equally.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37487,7 +38068,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Neurological checks every 2 hours for 24 hours, then every 4 hours.<br>Head of bed 30 degrees for 24 hours, then as tolerated.<br>Up with assistance this evening; physiotherapy Day 16.<br>Do not pump the shunt valve.<br>Acetaminophen 650 mg PO every 6 hours PRN for pain.</span></p>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       },
       {
@@ -37497,7 +38078,7 @@ window.NCLEX_CASES = [
           "type": "select_all",
           "options": [
             {
-              "text": "Give her a large meal to settle her stomach before she leaves",
+              "text": "Give the client a large meal to settle the stomach before leaving",
               "correct": false
             },
             {
@@ -37505,7 +38086,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Tell the daughter to watch her mother and call if she is not better in a few days",
+              "text": "Tell the client's daughter to watch the client and call if there is no improvement in a few days",
               "correct": false
             },
             {
@@ -37513,7 +38094,7 @@ window.NCLEX_CASES = [
               "correct": true
             },
             {
-              "text": "Keep her lying down with the head of the bed raised and stay with her until transport arrives",
+              "text": "Keep the client lying down with the head of the bed raised and stay with the client until transport arrives",
               "correct": true
             },
             {
@@ -37526,14 +38107,24 @@ window.NCLEX_CASES = [
             }
           ],
           "preamble": "The nurse has reviewed the Nurses' Notes from Week 6 1100 and the Vital Signs from Week 6 1100.",
-          "explanation": "Return of her gait, bladder and thinking problems with new drowsiness, headache, vomiting, a slower pulse and a higher BP suggests <b>shunt malfunction</b> with rising pressure. Here the MRI may have changed the setting of her programmable valve (the magnet of an MRI scanner can reset some valves).<br><br><b>Correct:</b> shunt malfunction is urgent: the neurosurgery team is contacted and she is assessed in hospital (valve setting check, imaging). The nurse reports the MRI and the valve type. A full neurological assessment gives a baseline for the emergency team. Keeping her in bed with the head raised and staying with her prevents falls and aspiration if she vomits.<br><br><b>Incorrect:</b> waiting risks a serious decline. She is vomiting and drowsy, so she is not given food (aspiration risk, and she may need a procedure). The nurse does not pump the valve without an order."
+          "explanation": "Return of the gait, bladder and thinking problems with new drowsiness, headache, vomiting, a slower pulse and a higher BP suggests <b>shunt malfunction</b> with rising pressure. Here the MRI may have changed the setting of the programmable valve (the magnet of an MRI scanner can reset some valves).<br><br><b>Correct:</b> shunt malfunction is urgent: the neurosurgery team is contacted and the client is assessed in hospital (valve setting check, imaging). The nurse reports the MRI and the valve type. A full neurological assessment gives a baseline for the emergency team. Keeping the client in bed with the head raised and staying at the bedside prevents falls and aspiration during vomiting.<br><br><b>Incorrect:</b> waiting risks a serious decline. The client is vomiting and drowsy, so no food is given (aspiration risk, and the client may need a procedure). The nurse does not pump the valve without an order."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. Small incisions on the right side of the head and on the abdomen. Alert and oriented × 3; pupils equal and reactive; moves all limbs equally.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1100:</span><span class=\"nurse-note-text\">Home care visit. Daughter says her mother walked much better for the first 4 weeks after surgery, but over the last 3 days she has been sleepy, has vomited twice this morning, has a headache, and is shuffling again and incontinent. Today she is drowsy but rousable and oriented to person only. Pupils equal and reactive. Incisions healed, no redness. Two days ago she had an MRI of her knee at the hospital; daughter is not sure whether the shunt valve was checked afterwards.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">The client was admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. There are small incisions on the right side of the head and on the abdomen. The client is alert and oriented to person, place, and time. The pupils are equal and reactive, and the client moves all limbs equally.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1100:</span><span class=\"nurse-note-text\">The home care nurse visited the client. The client's daughter reports that the client walked much better for the first 4 weeks after surgery. Over the last 3 days, the client has been sleepy, has had a headache, and has been shuffling and incontinent again. The client vomited twice this morning. The client is drowsy but rousable and is oriented to person only. The pupils are equal and reactive. The incisions are healed, with no redness. Four days ago, the client had an MRI of the knee at the hospital. The client's daughter is not sure whether the shunt valve was checked afterwards.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37551,7 +38142,7 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Neurological checks every 2 hours for 24 hours, then every 4 hours.<br>Head of bed 30 degrees for 24 hours, then as tolerated.<br>Up with assistance this evening; physiotherapy Day 16.<br>Do not pump the shunt valve.<br>Acetaminophen 650 mg PO every 6 hours PRN for pain.</span></p>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       },
       {
@@ -37611,14 +38202,24 @@ window.NCLEX_CASES = [
             "firstColumnHeader": "Statement"
           },
           "preamble": "The nurse has reviewed the Nurses' Notes from Week 6 1700 and Month 3 1000.",
-          "explanation": "<b>Understanding:</b> programmable valves can be changed by strong magnets (MRI, some magnetic toys or devices held to the head), so staff must know and the setting is checked after an MRI. Return of NPH symptoms, drowsiness, headache or vomiting can mean shunt malfunction; fever, redness or fluid along the tubing, or abdominal pain can mean infection. A shunt card gives emergency staff the valve details.<br><br><b>Needs further teaching:</b> her walking has improved, but she should keep using her walker and home safety measures until physiotherapy advises otherwise; falls remain a risk. A shunt needs lifelong follow-up because it can block, break, become infected or drain too much or too little."
+          "explanation": "<b>Understanding:</b> programmable valves can be changed by strong magnets (MRI, some magnetic toys or devices held to the head), so staff must know and the setting is checked after an MRI. Return of NPH symptoms, drowsiness, headache or vomiting can mean shunt malfunction; fever, redness or fluid along the tubing, or abdominal pain can mean infection. A shunt card gives emergency staff the valve details.<br><br><b>Needs further teaching:</b> walking has improved, but the client should keep using the walker and home safety measures until physiotherapy advises otherwise; falls remain a risk. A shunt needs lifelong follow-up because it can block, break, become infected or drain too much or too little."
         },
         "leftContent": {
           "tabs": [
             {
               "id": "nn",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">Daughter reports that over the past 8 months her mother has started walking with short, shuffling steps, feet wide apart, “as if her feet are stuck to the floor”, and has fallen twice at home. She has urgency and has wet herself several times; now wears pads. She has become slower to answer and less interested in her usual activities, and forgets appointments. Client is alert and oriented × 3. Wears hearing aids in both ears. Had cataract surgery 3 years ago. No tremor at rest. Reports no headache. Timed Up and Go test: 28 seconds (more than 12 seconds indicates a high fall risk). Lives alone in a two-storey house; daughter visits daily.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. Small incisions on the right side of the head and on the abdomen. Alert and oriented × 3; pupils equal and reactive; moves all limbs equally.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1100:</span><span class=\"nurse-note-text\">Home care visit. Daughter says her mother walked much better for the first 4 weeks after surgery, but over the last 3 days she has been sleepy, has vomited twice this morning, has a headache, and is shuffling again and incontinent. Today she is drowsy but rousable and oriented to person only. Pupils equal and reactive. Incisions healed, no redness. Two days ago she had an MRI of her knee at the hospital; daughter is not sure whether the shunt valve was checked afterwards.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1700:</span><span class=\"nurse-note-text\">In the emergency department, the valve setting was found to have changed after the MRI; it was reset by the neurosurgeon. Drowsiness, headache and vomiting are resolving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">Clinic follow-up. Timed Up and Go 14 seconds; no falls since surgery. Continent with a toileting schedule. Daughter says her mother is “more like herself” and has started her book club again. The nurse reviews the teaching with the client and her daughter.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The client arrived at the neurology clinic with the client's daughter. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">The client was admitted to the neurosurgical unit after insertion of a right ventriculoperitoneal (VP) shunt with a programmable valve behind the right ear. There are small incisions on the right side of the head and on the abdomen. The client is alert and oriented to person, place, and time. The pupils are equal and reactive, and the client moves all limbs equally.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1100:</span><span class=\"nurse-note-text\">The home care nurse visited the client. The client's daughter reports that the client walked much better for the first 4 weeks after surgery. Over the last 3 days, the client has been sleepy, has had a headache, and has been shuffling and incontinent again. The client vomited twice this morning. The client is drowsy but rousable and is oriented to person only. The pupils are equal and reactive. The incisions are healed, with no redness. Four days ago, the client had an MRI of the knee at the hospital. The client's daughter is not sure whether the shunt valve was checked afterwards.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Week 6 1700:</span><span class=\"nurse-note-text\">In the emergency department, the valve setting was found to have changed after the MRI. The neurosurgeon reset the valve. The drowsiness, headache, and vomiting are resolving.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Month 3 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic for follow-up. The Timed Up and Go test takes 14 seconds, and there have been no falls since surgery. The client is continent with a toileting schedule. The client's daughter states that the client is “more like herself” and has started going to the book club again. The nurse is reviewing the teaching with the client and the client's daughter.</span></p>"
+            },
+            {
+              "id": "hx_nn_1",
+              "title": "Health History",
+              "content": "<p><b>Reason for visit:</b> The client is a 74-year-old female. The client's daughter reports changes in walking, bladder control, and thinking over the past 8 months.</p><p><b>Walking:</b> The client has started walking with short, shuffling steps, with the feet wide apart, “as if her feet are stuck to the floor,” and has fallen twice at home.</p><p><b>Bladder:</b> The client has urgency, has been incontinent several times, and now wears pads.</p><p><b>Thinking:</b> The client has become slower to answer and less interested in the usual activities, and forgets appointments.</p><p><b>Other symptoms:</b> The client reports no headache.</p><p><b>Medical history:</b> The client had cataract surgery 3 years ago.</p><p><b>Social history:</b> The client lives alone in a two-storey house, and the client's daughter visits daily.</p>"
+            },
+            {
+              "id": "pa_nn_1",
+              "title": "Physical Assessment",
+              "content": "<p><b>Neurological:</b> The client is alert and oriented to person, place, and time. There is no tremor at rest.</p><p><b>Hearing:</b> The client wears hearing aids in both ears.</p><p><b>Mobility:</b> The Timed Up and Go test takes 28 seconds (more than 12 seconds indicates a high fall risk).</p>"
             },
             {
               "id": "vs",
@@ -37636,17 +38237,17 @@ window.NCLEX_CASES = [
               "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 15 1500:</span><span class=\"nurse-note-text\">Neurological checks every 2 hours for 24 hours, then every 4 hours.<br>Head of bed 30 degrees for 24 hours, then as tolerated.<br>Up with assistance this evening; physiotherapy Day 16.<br>Do not pump the shunt valve.<br>Acetaminophen 650 mg PO every 6 hours PRN for pain.</span></p>"
             }
           ],
-          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by her daughter."
+          "intro": "The nurse in a neurology clinic is caring for a 74-year-old female client who is accompanied by the client's daughter."
         }
       }
     ],
     "disorder": "Unit 7 (Neurological Disorders)",
     "description": "74-year-old female client with normal pressure hydrocephalus: recognizing the gait, continence and thinking changes, telling them apart from Alzheimer and Parkinson disease, the types of hydrocephalus, falls and continence priorities, care after a ventriculoperitoneal shunt, recognizing shunt malfunction at home after an MRI, and teaching about a programmable valve.",
     "authorReview": {
-      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (falls, continence, shunt care and teaching); covers the hydrocephalus learning outcome.\n- Clinician review: shunt positioning orders, the MRI and programmable-valve scenario, Timed Up and Go cut-off (12 seconds).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Drowsiness, headache and vomiting resolved overnight.” → “Drowsiness, headache and vomiting are resolving.”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.",
-      "flaggedAt": "2026-12-25T23:00:00.000Z"
+      "note": "New case written by Claude on 2 Nov 2026 for the Unit 7 learning outcomes; please review before using it with students:\n- Nursing-focused case (falls, continence, shunt care and teaching); covers the hydrocephalus learning outcome.\n- Clinician review: shunt positioning orders, the MRI and programmable-valve scenario, Timed Up and Go cut-off (12 seconds).\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 6: “Drowsiness, headache and vomiting resolved overnight.” → “Drowsiness, headache and vomiting are resolving.”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same tabs, with the same phrases, answers and reasons in the new wording. In Week 6, the MRI of the knee is now “four days ago” (it said two days, but the symptoms had started 3 days ago, and the MRI is their cause). She/her was removed; the daughter's statements still say “she”. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     },
-    "updatedAt": "2026-12-25T20:38:50.065Z"
+    "updatedAt": "2026-12-26T17:51:41.826Z"
   },
   {
     "id": "case_1782370000005",
@@ -48272,12 +48873,12 @@ window.NCLEX_STANDALONE = [
             {
               "id": "hh_1783070000009",
               "title": "Health History",
-              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Category</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Findings</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Reason for Admission</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2 months of progressively worsening headaches and blurred vision; MRI revealed a right frontal brain mass. Admitted for elective open craniotomy via supratentorial approach for tumor resection.</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Past Medical History</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Hypertension, well-controlled with lisinopril. No known bleeding disorder. No known drug allergies.</td></tr></tbody></table>"
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Category</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Findings</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Reason for Admission</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">The client has had 2 months of progressively worsening headaches and blurred vision. An MRI showed a right frontal brain mass. The client was admitted for an elective open craniotomy (supratentorial approach) to remove the tumor.</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Past Medical History</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">The client has hypertension that is well controlled with lisinopril. The client has no known bleeding disorder and no known drug allergies.</td></tr></tbody></table>"
             },
             {
               "id": "nn_1783070000009",
               "title": "Nurses' Notes",
-              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">Client returns from the OR. Sleepy but easily arousable and oriented. Answering questions appropriately. Able to move all extremities. Intact sensory perception. Head of bed elevated at 30°, head midline. No drainage on the head dressing. Glasgow Coma Scale (GCS) = 15, PERRLA.<br>Oxygen at 2 L via NC, SpO<sub>2</sub> 96%. T 37.2° C, HR 82 beats/min and regular, RR 20 breaths/min, BP 130/80 mm Hg, NSR on cardiac monitor.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">Evening nurse performs an assessment 5 hours postoperatively. Client is difficult to arouse, opening eyes only to firm stimulation; oriented to name only. Speech is slurred and hesitant, with difficulty finding words when answering questions. New weakness noted in the left upper and lower extremities, with a weaker hand grip on the left. Decreased response to light touch on the left side. Pupils are sluggish to react to light bilaterally. Client reports nausea and a headache rated 7/10 and has vomited once, non-projectile. Periorbital edema and ecchymosis noted bilaterally around the eyes. Head dressing intact; a small (dime-sized) amount of dark red, dried drainage noted on the dressing, marked and dated for baseline comparison per agency practice. Head of bed elevated at 30°, head midline.<br>Oxygen at 2 L via NC, SpO<sub>2</sub> 95%. T 38.1° C, HR 58 beats/min and regular, RR 10 breaths/min and irregular, BP 168/62 mm Hg, NSR on cardiac monitor. Glasgow Coma Scale (GCS) = 12.</span></p>"
+              "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client returned from the operating room. The client is sleepy but easily arousable and oriented and answers questions appropriately. The client moves all extremities, and sensory perception is intact. The head of the bed is at 30°, and the head is midline. There is no drainage on the head dressing. The Glasgow Coma Scale (GCS) score is 15. The pupils are equal, round, and reactive to light and accommodation.<br>The client is receiving oxygen at 2 L/min by nasal cannula, and SpO<sub>2</sub> is 96%. T 37.2° C, HR 82 beats/min and regular, RR 20 breaths/min, BP 130/80 mm Hg. The cardiac monitor shows normal sinus rhythm.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1500:</span><span class=\"nurse-note-text\">The evening nurse assessed the client 5 hours after surgery. The client is difficult to arouse, opens the eyes only to firm stimulation, and is oriented to name only. Speech is slurred and hesitant, with difficulty finding words. There is new weakness of the left arm and leg, and the left hand grip is weaker. The response to light touch is decreased on the left side. Both pupils are sluggish to react to light. The client reports nausea and a headache rated 7/10 and has vomited once (non-projectile). There is periorbital edema and ecchymosis around both eyes. The head dressing is intact, with a dime-sized area of dark red, dried drainage, which was marked and dated for comparison according to agency practice. The head of the bed is at 30°, and the head is midline. The GCS score is 12.<br>The client is receiving oxygen at 2 L/min by nasal cannula, and SpO<sub>2</sub> is 95%. T 38.1° C, HR 58 beats/min and regular, RR 10 breaths/min and irregular, BP 168/62 mm Hg. The cardiac monitor shows sinus bradycardia.</span></p>"
             },
             {
               "id": "lab_1783070000009",
@@ -48298,10 +48899,10 @@ window.NCLEX_STANDALONE = [
     "description": "A postoperative craniotomy client develops signs of increased intracranial pressure 5 hours after surgery.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-26T17:51:41.826Z",
     "authorReview": {
-      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-      "flaggedAt": "2026-12-25T21:00:00.000Z"
+      "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes and the Health History are in full sentences. At 1500 the monitor said “NSR” with a heart rate of 58 beats/min, which is not normal sinus rhythm (60 to 100); it now says sinus bradycardia. The other facts and the answers are the same.",
+      "flaggedAt": "2026-12-26T17:49:00.000Z"
     }
   },
   {
