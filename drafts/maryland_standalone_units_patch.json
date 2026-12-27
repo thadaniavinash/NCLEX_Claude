@@ -1,0 +1,614 @@
+[
+ {
+  "row": "standalone",
+  "id": "standalone_1790776800001",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776800001",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776800001",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776800001",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801041",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801041",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Neoplasia)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801041",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Neoplasia)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801041",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Neoplasia)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801061",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801061",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801061",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801061",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801091",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801091",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801091",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801091",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801101",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801101",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 1 (Blood Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801101",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 1 (Blood Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801101",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 1 (Blood Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801111",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801111",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Urinary Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801111",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Urinary Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801111",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Urinary Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801121",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801121",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801121",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801121",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801131",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801131",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801131",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801131",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 2 (Cardiovascular Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801141",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801141",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Inflammation and Immune Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801141",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Inflammation and Immune Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801141",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 4 (Inflammation and Immune Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801161",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801161",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801161",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801161",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Gastrointestinal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801171",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801171",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 9 (Reproductive Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801171",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 9 (Reproductive Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801171",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 9 (Reproductive Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 6 (Musculoskeletal Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Neurological Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Neurological Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 7 (Neurological Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1021"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 3 (Respiratory Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "course"
+  ],
+  "before": "Others",
+  "after": "NURS 1017"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Unit 11 (Endocrine Disorders)"
+ }
+]
