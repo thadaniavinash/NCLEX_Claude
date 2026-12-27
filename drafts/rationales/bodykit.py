@@ -48,7 +48,8 @@ def body(g, cx, y, k, organs, hair='#6b5a4e'):
     if organs is not None:
         g.o.append(P(d + ' L0,86 Z', SKIN, 'none', 0) + P(_mir(d) + ' L0,86 Z', SKIN, 'none', 0) + P('M0,86 V294', 'none', SKIN, 2) + P(full, 'none', O, 3))
         sh = 'M0,258 H58 C61,276 62,300 60,330 C46,336 24,336 10,330 C6,318 3,304 0,298'
-        if not {'bladder', 'gut', 'uterus', 'muscle', 'bones', 'marrow', 'vessels', 'nerves'} & set(organs): g.o.append(P(sh + ' Z', '#8fabc4', 'none', 0) + P(_mir(sh) + ' Z', '#8fabc4', 'none', 0) + P(sh + ' ' + _mir(sh), 'none', O, 2.4) + P('M0,298 L0,300', 'none', O, 3))
+        op = .35 if {'bladder', 'gut', 'uterus', 'muscle', 'bones', 'marrow', 'vessels', 'nerves', 'joints'} & set(organs) else 1
+        g.o.append(f'<g opacity="{op}">'); g.o.append(P(sh + ' Z', '#8fabc4', 'none', 0) + P(_mir(sh) + ' Z', '#8fabc4', 'none', 0) + P(sh + ' ' + _mir(sh), 'none', O, 2.4) + P('M0,298 L0,300', 'none', O, 3)); g.o.append('</g>')
         g.o.append(P('M0,0 C26,0 36,18 34,40 C33,62 20,84 0,86 C-20,84 -33,62 -34,40 C-36,18 -26,0 0,0 Z', SKIN, O, 3) + P(two('M34,40 C40,36 42,46 38,54 C36,58 33,57 32,54'), SKIN, O, 2.2))
         if 'brain' not in organs: g.o.append(P('M-35,40 C-40,8 -24,-6 0,-6 C24,-6 40,8 35,40 C31,30 28,22 20,18 C6,22 -12,22 -22,17 C-28,22 -31,30 -35,40 Z', hair, O, 2.2))
         g.o.append(P(two('M7,43 C10,40 15,40 18,43'), 'none', hair, 2.4) + f'<circle cx="-12" cy="49" r="2.6" fill="{O}"/><circle cx="12" cy="49" r="2.6" fill="{O}"/>' + P('M0,50 C-3,56 -3,59 1,59 M-8,69 C-3,72 3,72 8,69', 'none', O, 1.8))
