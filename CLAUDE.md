@@ -228,6 +228,13 @@ by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and 
 
 Every case study (except "Lower Extremity Fracture") has drawings, flow charts, tables, timelines, charts or memory aids added to its rationales.
 **Only add: no existing word of a rationale is removed.** One script per unit, `drafts/rationales/u<course>_<unit>.py` → `drafts/rationales_<course>_unit<n>_patch.json` + SVGs in `files/rationale/`.
+- **Professional terminology everywhere (user decision, 27 Dec 2026: the readers are BScN nursing students).** Figure titles, labels, captions, alt text,
+  rationales, charts, questions, answer choices and EHR scenarios use medical and nursing terms, never everyday words: dyspnea, edema, erythema, ecchymosis,
+  epistaxis, pruritus, urticaria, red blood cells (or erythrocytes), thrombus, "Clinical manifestations of bone marrow failure" (not "When the bone marrow stops").
+  An unusual term gets a short explanation in brackets the first time: "micrographia (small handwriting)". Everyday words stay only in quoted speech and in advice
+  addressed to the client ("Report bleeding gums"). Joints are "swollen" (as in "swollen joint count"). The rules are in `drafts/terminology.py`: the EHR generators
+  apply them when they write a scenario (`professional()`), `drafts/build_terminology_fixes.py` applied them to the bank (`drafts/terminology_patch.json`).
+- `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
 - Style (user decision): original drawings only, never cartoon-like and no 3D-model look: clean dark outlines, flat colour, labels with leader lines; short plain sentences, SI units, Canadian spelling.

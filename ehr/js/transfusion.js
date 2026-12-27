@@ -16,7 +16,7 @@ const TRANSFUSION_CHECKS = [
   'Started within 30 minutes of pickup'
 ];
 const TRANSFUSION_SIGNS = [
-  'Fever or chills', 'Hives or itching', 'Flushing', 'Shortness of breath', 'Wheezing', 'Crackles', 'Hypotension',
+  'Fever or chills', 'Urticaria or pruritus', 'Flushing', 'Dyspnea', 'Wheezing', 'Crackles', 'Hypotension',
   'Hypertension', 'Tachycardia', 'Back or flank pain', 'Chest tightness', 'Dark or red urine', 'Oozing or bleeding',
   'Anxiety or sense of doom'
 ];

@@ -1,11 +1,11 @@
 {
  "id": "dic-sepsis-cholangitis",
- "version": 3,
+ "version": 4,
  "title": "DIC in sepsis (cholangitis)",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 1 of 4: sepsis). Please review: the laboratory trend (platelets 142 → 96 → 41, fibrinogen 4.6 → 2.6 → 1.3 g/L, INR 1.2 → 1.4 → 1.9, D-dimer to 9800 µg/L) and the response after products and drainage; the telephone orders at 1115 (bolus, platelets 1 adult dose, cryoprecipitate 10 units, frozen plasma 4 units, ICU outreach, ERCP after correction); the transfusion record in the answer key (platelets started 1140, vital signs at 1138 and 1155); the answer-key care plans (risk for shock at 0845, risk for bleeding at 1400), the dietitian referral, the bleeding precautions teaching, and the four checkpoints. RN-focus revision (Dec 2026): the vitamin K row was replaced by an IM-injection bleeding precaution, the rationale lists the nursing bleeding precautions, and a delegation question (UCP) was added to the blood products checkpoint. Accuracy review (25 Dec 2026): the 1800 urine volume now matches the hourly output (250 mL since 1400), and the acetaminophen before ERCP is charted at 1440, before the transfer.",
+ "authorReview": "New scenario (blood disorders, DIC 1 of 4: sepsis). Please review: the laboratory trend (platelets 142 → 96 → 41, fibrinogen 4.6 → 2.6 → 1.3 g/L, INR 1.2 → 1.4 → 1.9, D-dimer to 9800 µg/L) and the response after products and drainage; the telephone orders at 1115 (bolus, platelets 1 adult dose, cryoprecipitate 10 units, frozen plasma 4 units, ICU outreach, ERCP after correction); the transfusion record in the answer key (platelets started 1140, vital signs at 1138 and 1155); the answer-key care plans (risk for shock at 0845, risk for bleeding at 1400), the dietitian referral, the bleeding precautions teaching, and the four checkpoints. RN-focus revision (Dec 2026): the vitamin K row was replaced by an IM-injection bleeding precaution, the rationale lists the nursing bleeding precautions, and a delegation question (UCP) was added to the blood products checkpoint. Accuracy review (25 Dec 2026): the 1800 urine volume now matches the hourly output (250 mL since 1400), and the acetaminophen before ERCP is charted at 1440, before the transfer. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
  "summary": "A 66-year-old client with sepsis from acute cholangitis, waiting for ERCP, starts bleeding from several sites with falling platelets and fibrinogen during the day shift.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -103,9 +103,9 @@
     "Monitor: P 108 beats/min, regular; BP 104/62 mm Hg; SpO₂ 95% on room air. Tympanic temperature 38.6° C. Respirations 22 breaths/min, unlaboured; breath sounds clear.",
     "Alert and oriented to person, place and time; moves all limbs. Skin warm, dry and yellow; the sclerae are yellow. Mucous membranes dry. Capillary refill under 3 seconds; peripheral pulses palpable; no edema.",
     "Abdomen soft, tender in the right upper quadrant; bowel sounds present. NPO for ERCP. Voided 120 mL of dark amber urine at 0730 (since 0400).",
-    "A new bruise, 3 cm, at the right antecubital site where the 0600 blood was drawn. No other bruising, bleeding or petechiae. The gums are pink, without bleeding.",
-    "The 20 G IV in the left forearm has no redness, swelling or pain; it flushes easily and the dressing is dry and intact. 0.9% sodium chloride is running at 125 mL/h.",
-    "The client has not fallen in the past 3 months, walks to the bathroom with one person because of weakness, and knows to call for help. The client turns in bed without help, is sweaty at times, and has had nothing to eat since yesterday morning."
+    "A new ecchymosis, 3 cm, at the right antecubital site where the 0600 blood was drawn. No other ecchymosis, bleeding or petechiae. The gingivae are pink, without bleeding.",
+    "The 20 G IV in the left forearm has no erythema, edema or pain; it flushes easily and the dressing is dry and intact. 0.9% sodium chloride is running at 125 mL/h.",
+    "The client has not fallen in the past 3 months, walks to the bathroom with one person because of weakness, and knows to call for help. The client turns in bed without help, is diaphoretic at times, and has had nothing to eat since yesterday morning."
    ]
   },
   {
@@ -115,7 +115,7 @@
     "The call light is on. The client says, “My gums are bleeding and I feel strange.” Blood-tinged saliva on a tissue.",
     "Monitor: P 122 beats/min, BP 88/52 mm Hg, SpO₂ 92% on room air. Tympanic temperature 39.1° C. Respirations 26 breaths/min.",
     "Oriented to person and place but not to time; restless. Skin hot; the knees are mottled and the fingertips of both hands are cool and dusky. Capillary refill 4 seconds; radial pulses weak.",
-    "Blood is oozing around the IV in the left forearm and from the right antecubital venipuncture site; the dressing is soaked. Petechiae on both lower legs and the upper chest. The gums are bleeding.",
+    "Blood is oozing around the IV in the left forearm and from the right antecubital venipuncture site; the dressing is soaked. Petechiae on both lower legs and the upper chest. Gingival bleeding is present.",
     "Voided 50 mL of dark, red-tinged urine at 1045 (since 0730)."
    ]
   },
@@ -126,7 +126,7 @@
     "The bolus finished at 1150. Oxygen at 2 L/min by nasal cannula since 1105. A urinary catheter was inserted at 1130 for hourly output (40 mL of red-tinged urine at 1200).",
     "You and the primary nurse checked the platelets at the bedside at 1135: consent signed, order checked, identity matches the wristband, unit number and group match, not expired, filter blood set with 0.9% sodium chloride. You started the platelets at 1140 through the right forearm IV (new 18 G, inserted at 1125; the left forearm IV was removed and pressure held).",
     "Before the platelets (1138): T 38.9° C, P 116 beats/min, RR 24 breaths/min, BP 98/58 mm Hg, SpO₂ 95% on 2 L/min.",
-    "At 15 minutes (1155): T 38.9° C, P 114 beats/min, RR 24 breaths/min, BP 100/60 mm Hg, SpO₂ 95% on 2 L/min. No chills, hives, shortness of breath or back pain. About 120 mL given.",
+    "At 15 minutes (1155): T 38.9° C, P 114 beats/min, RR 24 breaths/min, BP 100/60 mm Hg, SpO₂ 95% on 2 L/min. No chills, urticaria, dyspnea or back pain. About 120 mL given.",
     "Piperacillin-tazobactam is due at 1400; the platelets will finish at about 1210, then the cryoprecipitate and plasma follow."
    ]
   },
@@ -137,7 +137,7 @@
     "The client is more settled and says, “I feel a bit clearer now.” Right upper quadrant pain 4/10.",
     "Monitor: P 104 beats/min, BP 108/64 mm Hg, SpO₂ 95% on 2 L/min. Tympanic temperature 38.4° C. Respirations 22 breaths/min.",
     "Oriented to person, place and time. Fingertips warmer and pink; knees still slightly mottled. Capillary refill 3 seconds; radial pulses palpable.",
-    "The new IV dressing in the right forearm is dry. Slight ooze at the old left forearm site, controlled with a pressure dressing. Gums no longer bleeding. Petechiae unchanged; no new bruises.",
+    "The new IV dressing in the right forearm is dry. Slight ooze at the old left forearm site, controlled with a pressure dressing. No further gingival bleeding. Petechiae unchanged; no new ecchymoses.",
     "Urine output 45 mL at 1300 and 50 mL at 1400, pink-tinged.",
     "Piperacillin-tazobactam 4.5 g IV is due at 1400."
    ]
@@ -155,7 +155,7 @@
    "text": [
     "The client is resting after the ERCP and says, “The pain is much better.” Right upper quadrant pain 2/10.",
     "Monitor: P 96 beats/min, BP 116/68 mm Hg, SpO₂ 96% on 1 L/min. Tympanic temperature 37.9° C. Respirations 20 breaths/min.",
-    "Oriented to person, place and time. Fingertips warm and pink; knees no longer mottled. Petechiae fading; no new bleeding. Gums not bleeding.",
+    "Oriented to person, place and time. Fingertips warm and pink; knees no longer mottled. Petechiae fading; no new bleeding. No gingival bleeding.",
     "Urinary catheter draining 60–65 mL/h of amber urine, no longer red-tinged. 250 mL in the bag at 1800 (emptied at 1400)."
    ]
   }
@@ -174,7 +174,7 @@
     ],
     [
      "History of present illness",
-     "The client is a 66-year-old with known gallstones who reports 2 days of right upper quadrant pain, fever with shaking chills, dark urine and yellow eyes. Vomited twice today. No recent travel."
+     "The client is a 66-year-old with known gallstones who reports 2 days of right upper quadrant pain, fever with rigors (shaking chills), dark urine and scleral icterus. Vomited twice today. No recent travel."
     ],
     [
      "Past history",
@@ -240,7 +240,7 @@
    "sections": [
     [
      "Called by nursing at 1110",
-     "Bleeding from the gums, IV and venipuncture sites; petechiae; red-tinged urine; BP 88/52 mm Hg, P 122 beats/min, T 39.1° C, new confusion; cool dusky fingertips."
+     "Bleeding from the gingivae, IV and venipuncture sites; petechiae; red-tinged urine; BP 88/52 mm Hg, P 122 beats/min, T 39.1° C, new confusion; cool dusky fingertips."
     ],
     [
      "Results at 1030",
@@ -282,7 +282,7 @@
    "sections": [
     [
      "Procedure",
-     "ERCP at 1500. Pus drained from the common bile duct; a plastic biliary stent was placed. Sphincterotomy and stone removal deferred because of the coagulopathy."
+     "ERCP at 1500. Purulent exudate drained from the common bile duct; a plastic biliary stent was placed. Sphincterotomy and stone removal deferred because of the coagulopathy."
     ],
     [
      "Complications",
@@ -313,14 +313,14 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 66-year-old in 6B-04 with sepsis from acute cholangitis, waiting for ERCP. Background: admitted at 2230; 2100 mL of fluid in the emergency department; piperacillin-tazobactam since 2000, last dose at 0200. Codeine allergy. Assessment: T 38.4–38.8° C, P 104–110 beats/min, BP around 104/62 mm Hg; jaundiced; urine output low overnight. The 0600 platelets dropped to 96 and the INR rose to 1.4. Blood cultures growing gram-negative rods. Recommendation: antibiotic due at 0800; repeat coagulation tests at 1030; watch for bleeding, low blood pressure and urine output; NPO for ERCP this afternoon."
+   "text": "Situation: 66-year-old in 6B-04 with sepsis from acute cholangitis, waiting for ERCP. Background: admitted at 2230; 2100 mL of fluid in the emergency department; piperacillin-tazobactam since 2000, last dose at 0200. Codeine allergy. Assessment: T 38.4–38.8° C, P 104–110 beats/min, BP around 104/62 mm Hg; jaundiced; urine output low overnight. The 0600 platelets dropped to 96 and the INR rose to 1.4. Blood cultures growing gram-negative rods. Recommendation: antibiotic due at 0800; repeat coagulation tests at 1030; watch for bleeding, hypotension and urine output; NPO for ERCP this afternoon."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports right upper quadrant pain 4/10. T 38.6° C, P 108 beats/min, BP 104/62 mm Hg. Jaundiced. A new 3 cm bruise at the right antecubital venipuncture site; no other bleeding or petechiae. Urine 120 mL since 0400, dark amber. Falling platelet count and rising INR reported at rounds. Bleeding precautions in place.",
+   "text": "The client reports right upper quadrant pain 4/10. T 38.6° C, P 108 beats/min, BP 104/62 mm Hg. Jaundiced. A new 3 cm ecchymosis at the right antecubital venipuncture site; no other bleeding or petechiae. Urine 120 mL since 0400, dark amber. Falling platelet count and rising INR reported at rounds. Bleeding precautions in place.",
    "task": "tp1"
   },
   {
@@ -328,7 +328,7 @@
    "time": "1105",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Call light at 1100. Bleeding gums, oozing at the IV and venipuncture sites, petechiae on both lower legs and the upper chest, red-tinged urine. P 122 beats/min, BP 88/52 mm Hg, T 39.1° C, SpO₂ 92% on room air. Oriented to person and place only; restless. Fingertips cool and dusky, knees mottled. Oxygen applied at 2 L/min, SpO₂ 95%. Pressure dressing to the venipuncture site. Provider to be called.",
+   "text": "Call light at 1100. Gingival bleeding, oozing at the IV and venipuncture sites, petechiae on both lower legs and the upper chest, red-tinged urine. P 122 beats/min, BP 88/52 mm Hg, T 39.1° C, SpO₂ 92% on room air. Oriented to person and place only; restless. Fingertips cool and dusky, knees mottled. Oxygen applied at 2 L/min, SpO₂ 95%. Pressure dressing to the venipuncture site. Provider to be called.",
    "task": "tp2"
   },
   {
@@ -338,7 +338,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: new bleeding from the gums, IV and venipuncture sites, petechiae and red-tinged urine, with BP 88/52 mm Hg, P 122 beats/min and new confusion since 1100. Background: sepsis from cholangitis with gram-negative bacteremia, waiting for ERCP; platelets 142 → 96 → 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9 and D-dimer 9800 µg/L at 1030. Assessment: T 39.1° C, RR 26 breaths/min, SpO₂ 95% on 2 L/min; fingertips cool and dusky; urine 50 mL since 0730. I am concerned about DIC with bleeding and septic shock. Recommendation: asked the provider to come now, and asked about a fluid bolus, blood products and the ICU outreach team. Telephone orders received at 1115, read back and verified.",
+   "text": "Situation: new bleeding from the gingivae, IV and venipuncture sites, petechiae and red-tinged urine, with BP 88/52 mm Hg, P 122 beats/min and new confusion since 1100. Background: sepsis from cholangitis with gram-negative bacteremia, waiting for ERCP; platelets 142 → 96 → 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9 and D-dimer 9800 µg/L at 1030. Assessment: T 39.1° C, RR 26 breaths/min, SpO₂ 95% on 2 L/min; fingertips cool and dusky; urine 50 mL since 0730. I am concerned about DIC with bleeding and septic shock. Recommendation: asked the provider to come now, and asked about a fluid bolus, blood products and the ICU outreach team. Telephone orders received at 1115, read back and verified.",
    "task": "tp2"
   },
   {
@@ -365,7 +365,7 @@
    "by": "Primary nurse",
    "role": "student",
    "title": "Reassessment",
-   "text": "Reassessed after the platelets and cryoprecipitate, with the plasma finishing at 1400. P 104 beats/min, BP 108/64 mm Hg (MAP 79), RR 22 breaths/min, T 38.4° C, SpO₂ 95% on 2 L/min. Oriented to person, place and time. Fingertips warmer and pink. Gums not bleeding; slight ooze at the old IV site controlled with a pressure dressing; no new petechiae. Urine 45 mL at 1300 and 50 mL at 1400, pink-tinged. Repeat results at 1330: platelets 68 × 10⁹/L, fibrinogen 1.8 g/L, INR 1.5.",
+   "text": "Reassessed after the platelets and cryoprecipitate, with the plasma finishing at 1400. P 104 beats/min, BP 108/64 mm Hg (MAP 79), RR 22 breaths/min, T 38.4° C, SpO₂ 95% on 2 L/min. Oriented to person, place and time. Fingertips warmer and pink. No gingival bleeding; slight ooze at the old IV site controlled with a pressure dressing; no new petechiae. Urine 45 mL at 1300 and 50 mL at 1400, pink-tinged. Repeat results at 1330: platelets 68 × 10⁹/L, fibrinogen 1.8 g/L, INR 1.5.",
    "task": "tp4"
   },
   {
@@ -406,7 +406,7 @@
     ],
     [
      "Integumentary",
-     "Jaundiced skin and sclerae; warm; no bruising."
+     "Jaundiced skin and sclerae; warm; no ecchymosis."
     ]
    ]
   },
@@ -439,7 +439,7 @@
     ],
     [
      "Integumentary",
-     "Warm, dry, jaundiced; new 3 cm bruise at the right antecubital venipuncture site; mucous membranes dry."
+     "Warm, dry, jaundiced; new 3 cm ecchymosis at the right antecubital venipuncture site; mucous membranes dry."
     ],
     [
      "Pain",
@@ -471,7 +471,7 @@
      ],
      "Integumentary": [
       "Jaundice",
-      "Bruising",
+      "Ecchymosis",
       "Mucous membranes dry"
      ],
      "Pain": [
@@ -487,7 +487,7 @@
      ],
      "Gastrointestinal": [
       "Abdomen soft, non-tender",
-      "Bleeding gums"
+      "Gingival bleeding"
      ],
      "Integumentary": [
       "Petechiae",
@@ -521,7 +521,7 @@
     ],
     [
      "Gastrointestinal",
-     "Bleeding gums."
+     "Gingival bleeding."
     ],
     [
      "Genitourinary",
@@ -544,11 +544,11 @@
       "Peripheral pulses weak"
      ],
      "Gastrointestinal": [
-      "Bleeding gums"
+      "Gingival bleeding"
      ],
      "Genitourinary": [
-      "Blood in urine",
-      "Decreased urine output"
+      "Hematuria",
+      "Oliguria (decreased urine output)"
      ],
      "Integumentary": [
       "Hot",
@@ -613,7 +613,7 @@
      ],
      "Genitourinary": [
       "Urinary catheter",
-      "Blood in urine"
+      "Hematuria"
      ],
      "Integumentary": [
       "Petechiae"
@@ -627,7 +627,7 @@
       "Confused"
      ],
      "Gastrointestinal": [
-      "Bleeding gums"
+      "Gingival bleeding"
      ],
      "Integumentary": [
       "Fingers or toes dusky"
@@ -1749,26 +1749,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; flushes easily."
+     "text": "No erythema or edema; flushes easily."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1795,7 +1795,7 @@
      "day": 2,
      "time": "1400",
      "by": "Primary nurse",
-     "text": "No redness or swelling; dressing dry; products and antibiotic running well."
+     "text": "No erythema or edema; dressing dry; products and antibiotic running well."
     }
    ]
   }
@@ -2172,7 +2172,7 @@
    "goal": "Through the shift, no new bleeding sites, the platelet count and fibrinogen rise after products, and urine is no longer red-tinged.",
    "interventions": [
     [
-     "Check IV sites, gums, skin, urine, stool and level of consciousness every hour.",
+     "Check IV sites, gingivae, skin, urine, stool and level of consciousness every hour.",
      "Finds new bleeding, including bleeding into the brain, early."
     ],
     [
@@ -2185,7 +2185,7 @@
     ],
     [
      "Check the fingers, toes and skin colour and warmth.",
-     "Microclots in DIC can block small vessels."
+     "Microthrombi in DIC can occlude small vessels."
     ],
     [
      "Follow the repeat platelets, INR and fibrinogen and report the results.",
@@ -2213,7 +2213,7 @@
    "by": "Primary nurse",
    "role": "student",
    "status": "Partly met",
-   "text": "No new bleeding since 1400; gums not bleeding; urine amber, no longer red-tinged. Platelets 74 × 10⁹/L and fibrinogen 2.0 g/L at 1800 (41 and 1.3 at 1030), but the platelets are still low and the INR 1.4.",
+   "text": "No new bleeding since 1400; no gingival bleeding; urine amber, no longer red-tinged. Platelets 74 × 10⁹/L and fibrinogen 2.0 g/L at 1800 (41 and 1.3 at 1030), but the platelets are still low and the INR 1.4.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"
@@ -2227,7 +2227,7 @@
    "discipline": "Pharmacy",
    "communication": "Discussed at interprofessional rounds",
    "problem": "Gram-negative bacteremia; creatinine rising (118 µmol/L).",
-   "goal": "Effective antibiotic doses while kidney function changes.",
+   "goal": "Effective antibiotic doses while renal function changes.",
    "plan": "Piperacillin-tazobactam 4.5 g every 6 hours is appropriate for now; review with the culture susceptibility and the next creatinine. Acetaminophen maximum 2 g a day with the liver tests."
   },
   {
@@ -2264,7 +2264,7 @@
     "Asks questions",
     "Anxious"
    ],
-   "barriers": "Tired after ERCP; kept short and gave a written handout.",
+   "barriers": "Fatigued after ERCP; kept short and gave a written handout.",
    "methods": [
     "Explanation",
     "Written handout",
@@ -2303,9 +2303,9 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 6B-04: M. B., MRN 0057 3308.",
    "situation": "66-year-old with sepsis from acute cholangitis who developed DIC with bleeding this morning; improving after blood products and ERCP drainage.",
-   "background": "Gram-negative bacteremia; piperacillin-tazobactam every 6 hours. At 1100: bleeding gums and IV sites, petechiae, red-tinged urine, BP 88/52 mm Hg, new confusion, dusky fingertips; platelets 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9. Given a 1000 mL bolus, platelets (no reaction), cryoprecipitate 10 units and plasma 4 units. ICU outreach assessed. ERCP at 1500: pus drained, stent placed. Taught bleeding precautions to the client and daughter.",
+   "background": "Gram-negative bacteremia; piperacillin-tazobactam every 6 hours. At 1100: gingival bleeding, oozing IV sites, petechiae, red-tinged urine, BP 88/52 mm Hg, new confusion, dusky fingertips; platelets 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9. Given a 1000 mL bolus, platelets (no reaction), cryoprecipitate 10 units and plasma 4 units. ICU outreach assessed. ERCP at 1500: purulent exudate drained, stent placed. Taught bleeding precautions to the client and daughter.",
    "assessment": "At 1830: T 37.9° C, P 96 beats/min, BP 116/68 mm Hg, RR 20 breaths/min, SpO₂ 96% on 1 L/min. Oriented; fingertips warm and pink; no new bleeding. Urine 60–65 mL/h, no longer red-tinged. At 1800: platelets 74 × 10⁹/L, fibrinogen 2.0 g/L, INR 1.4, lactate 2.0 mmol/L. Improving, but still at risk of bleeding and of septic shock.",
-   "recommendation": "Piperacillin-tazobactam due at 2000.\nVital signs and urine output every hour; call the provider for MAP below 65 mm Hg, urine below 30 mL/h for 2 hours, or new bleeding; ICU outreach also follows.\nBleeding precautions; check gums, skin, urine and level of consciousness each hour.\nClear fluids allowed since 1730; watch for abdominal pain after ERCP.\nCBC, INR, aPTT and fibrinogen at 0600.",
+   "recommendation": "Piperacillin-tazobactam due at 2000.\nVital signs and urine output every hour; call the provider for MAP below 65 mm Hg, urine below 30 mL/h for 2 hours, or new bleeding; ICU outreach also follows.\nBleeding precautions; check gingivae, skin, urine and level of consciousness each hour.\nClear fluids allowed since 1730; watch for abdominal pain after ERCP.\nCBC, INR, aPTT and fibrinogen at 0600.",
    "synthesis": true,
    "task": "tp5"
   }
@@ -2333,7 +2333,7 @@
         "correct": false
        },
        {
-        "text": "New 3 cm bruise at the venipuncture site",
+        "text": "New 3 cm ecchymosis at the venipuncture site",
         "correct": true
        },
        {
@@ -2361,7 +2361,7 @@
         "correct": false
        }
       ],
-      "explanation": "<b>Findings that require follow-up:</b> in sepsis, a platelet count falling by a third in 10 hours and a fibrinogen falling from 4.6 to 2.6 g/L (fibrinogen is normally high in infection) are early signs that clotting factors and platelets are being used up: DIC is developing. A new bruise after a routine venipuncture is the first sign of bleeding. Urine of 120 mL in 3.5 hours (about 34 mL/h, below 0.5 mL/kg/h for 70 kg) shows poor kidney perfusion, and the fever shows the infection is not yet controlled.<br><br><b>Findings that are expected or normal:</b> the client is oriented, capillary refill is brisk, and the SpO₂ and potassium are normal. They are baselines to compare with later."
+      "explanation": "<b>Findings that require follow-up:</b> in sepsis, a platelet count falling by a third in 10 hours and a fibrinogen falling from 4.6 to 2.6 g/L (fibrinogen is normally high in infection) are early signs that clotting factors and platelets are being used up: DIC is developing. A new ecchymosis after a routine venipuncture is the first sign of bleeding. Urine of 120 mL in 3.5 hours (about 34 mL/h, below 0.5 mL/kg/h for 70 kg) shows poor kidney perfusion, and the fever shows the infection is not yet controlled.<br><br><b>Findings that are expected or normal:</b> the client is oriented, capillary refill is brisk, and the SpO₂ and potassium are normal. They are baselines to compare with later."
      }
     }
    ]
@@ -2438,7 +2438,7 @@
         }
        ]
       },
-      "explanation": "In DIC, the infection triggers clotting throughout the small vessels. Platelets and clotting factors are used up (platelets 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9), and the clots are broken down (D-dimer 9800 µg/L, schistocytes on the smear), so the client bleeds from several sites at once. At the same time, the small clots block blood flow: cool, dusky fingertips, mottled knees, falling urine output and new confusion.<br><br><b>Vitamin K deficiency</b> raises the INR but does not lower the platelets and fibrinogen or raise the D-dimer. <b>Immune thrombocytopenia</b> lowers the platelets only, with a normal INR and fibrinogen. An antibiotic adverse effect does not explain the whole pattern.<br><br>The jaundice, fever and high white cell count belong to the cholangitis that caused the DIC; they do not show the DIC itself."
+      "explanation": "In DIC, the infection triggers clotting throughout the small vessels. Platelets and clotting factors are used up (platelets 41 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.9), and the clots are broken down (D-dimer 9800 µg/L, schistocytes on the smear), so the client bleeds from several sites at once. At the same time, the small clots block blood flow: cool, dusky fingertips, mottled knees, falling urine output and new confusion.<br><br><b>Vitamin K deficiency</b> raises the INR but does not lower the platelets and fibrinogen or raise the D-dimer. <b>Immune thrombocytopenia</b> lowers the platelets only, with a normal INR and fibrinogen. An antibiotic adverse effect does not explain the whole pattern.<br><br>The jaundice, fever and high white blood cell count belong to the cholangitis that caused the DIC; they do not show the DIC itself."
      }
     },
     {
@@ -2465,7 +2465,7 @@
         "correct": false
        }
       ],
-      "explanation": "The client has bleeding from several sites, low blood pressure (MAP 64 mm Hg), new confusion and signs of poor perfusion: this needs the provider at once for fluids, blood products and treatment of the cause. The nurse applies oxygen and pressure at the bleeding sites while the call is made.<br><br>Acetaminophen treats the fever but not the shock or the bleeding. Alcohol-based mouthwash irritates and dries bleeding gums; cool water or saline rinses are used. An oozing IV is removed only once a new IV is in place, and pressure is held with a pressure dressing afterwards; the client needs IV access for fluids and blood products."
+      "explanation": "The client has bleeding from several sites, hypotension (MAP 64 mm Hg), new confusion and signs of poor perfusion: this needs the provider at once for fluids, blood products and treatment of the cause. The nurse applies oxygen and pressure at the bleeding sites while the call is made.<br><br>Acetaminophen treats the fever but not the shock or the bleeding. Alcohol-based mouthwash irritates and dries the bleeding gingivae; cool water or saline rinses are used. An oozing IV is removed only once a new IV is in place, and pressure is held with a pressure dressing afterwards; the client needs IV access for fluids and blood products."
      }
     },
     {
@@ -2483,7 +2483,7 @@
        ],
        "rows": [
         {
-         "text": "Fever with shaking chills",
+         "text": "Fever with rigors (shaking chills)",
          "correctIndices": [
           0,
           1
@@ -2496,7 +2496,7 @@
          ]
         },
         {
-         "text": "Oozing from IV sites and the gums",
+         "text": "Oozing from IV sites and the gingivae",
          "correctIndices": [
           2
          ]
@@ -2509,7 +2509,7 @@
          ]
         },
         {
-         "text": "Low blood pressure with a high lactate",
+         "text": "Hypotension with a high lactate",
          "correctIndices": [
           1
          ]
@@ -2522,7 +2522,7 @@
         }
        ]
       },
-      "explanation": "<b>Acute cholangitis:</b> a blocked bile duct (often a stone) becomes infected: fever with chills, jaundice and right upper quadrant pain (Charcot’s triad).<br><br><b>Sepsis:</b> bacteria from the bile enter the blood; the response dilates and injures the vessels: fever and chills, low blood pressure, a high lactate, and poor perfusion of the skin (cool, mottled or dusky fingers).<br><br><b>DIC:</b> the infection switches on clotting everywhere; tiny clots block small vessels (dusky fingertips, falling urine output) while platelets and fibrinogen are used up and the clots are broken down (high D-dimer), so the client oozes from every puncture site."
+      "explanation": "<b>Acute cholangitis:</b> a blocked bile duct (often a stone) becomes infected: fever with chills, jaundice and right upper quadrant pain (Charcot’s triad).<br><br><b>Sepsis:</b> bacteria from the bile enter the blood; the response dilates and injures the vessels: fever and chills, hypotension, a high lactate, and poor perfusion of the skin (cool, mottled or dusky fingers).<br><br><b>DIC:</b> the infection switches on clotting everywhere; microthrombi occlude small vessels (dusky fingertips, falling urine output) while platelets and fibrinogen are used up and the clots are broken down (high D-dimer), so the client oozes from every puncture site."
      }
     }
    ]
@@ -2645,7 +2645,7 @@
          "correctIndex": 0
         },
         {
-         "text": "Yellow skin and sclerae",
+         "text": "Jaundice and scleral icterus",
          "correctIndex": 1
         },
         {

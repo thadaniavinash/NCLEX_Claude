@@ -1,11 +1,11 @@
 {
  "id": "hdn-abo-phototherapy",
- "version": 3,
+ "version": 4,
  "title": "ABO hemolytic disease of the newborn",
  "course": "NURS 1021",
  "topic": "Blood disorders: hemolytic disease of the newborn",
  "draft": true,
- "authorReview": "New scenario (blood disorders: hemolytic disease of the newborn) with the new newborn care record. Please review: mother O Rh positive, newborn A Rh positive, DAT weakly positive; total serum bilirubin 150 µmol/L at 16 hours, 214 at 28 hours, 262 at 32 hours (described as near the escalation-of-care level for a newborn with a risk factor), 251 at 36 and 229 at 40 hours; Hb 132 g/L, reticulocytes 7.8%; weight 3200 g (birth 3400 g, −5.9%); the telephone orders (intensive phototherapy with a light pad, IVIG 0.5 g/kg = 1.6 g IV over 2 hours, expressed milk or formula 15–30 mL by syringe after each breastfeed, bilirubin every 4 hours, crossmatch on hold for a possible exchange); the warm temperature at 1230 (37.6° C) under the lights; the differential matrix; teaching the parents. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (jaundice spread, feeding, diapers, early signs of bilirubin affecting the brain). Accuracy review (25 Dec 2026): the wet diaper goal follows Canadian guidance (at least 2 on day 2 and 3 on day 3); bilirubin leaves the body mainly in stool.",
+ "authorReview": "New scenario (blood disorders: hemolytic disease of the newborn) with the new newborn care record. Please review: mother O Rh positive, newborn A Rh positive, DAT weakly positive; total serum bilirubin 150 µmol/L at 16 hours, 214 at 28 hours, 262 at 32 hours (described as near the escalation-of-care level for a newborn with a risk factor), 251 at 36 and 229 at 40 hours; Hb 132 g/L, reticulocytes 7.8%; weight 3200 g (birth 3400 g, −5.9%); the telephone orders (intensive phototherapy with a light pad, IVIG 0.5 g/kg = 1.6 g IV over 2 hours, expressed milk or formula 15–30 mL by syringe after each breastfeed, bilirubin every 4 hours, crossmatch on hold for a possible exchange); the warm temperature at 1230 (37.6° C) under the lights; the differential matrix; teaching the parents. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (jaundice spread, feeding, diapers, early signs of bilirubin affecting the brain). Accuracy review (25 Dec 2026): the wet diaper goal follows Canadian guidance (at least 2 on day 2 and 3 on day 3); bilirubin leaves the body mainly in stool. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
  "summary": "A 28-hour-old newborn of a group O mother is under phototherapy, and the bilirubin keeps rising while feeding falls off.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -99,7 +99,7 @@
     "The newborn is in the bassinet under the phototherapy light, wearing a diaper and eye shields. A receiving blanket covers the legs; the mother says, “The legs felt cold.” You remove the blanket so the skin is exposed and explain why.",
     "Axillary temperature 36.9° C. Apical pulse 144 beats/min, regular. Respirations 48 breaths/min, unlaboured. SpO₂ not measured.",
     "Weighed at 0745: 3200 g (birth weight 3400 g).",
-    "Yellow skin from the head to the lower abdomen and thighs; the sclerae are yellow. The newborn is sleepy but wakes for care, with normal tone and a normal cry. Anterior fontanelle flat and soft. Mucous membranes moist. Skin intact.",
+    "Jaundice from the head to the lower abdomen and thighs; the sclerae are yellow. The newborn is lethargic but wakes for care, with normal tone and a normal cry. Anterior fontanelle flat and soft. Mucous membranes moist. Skin intact.",
     "Breastfed at 0700 for 12 minutes with a good latch and audible swallowing (lights off and eye shields off for the feed, then back on).",
     "Since 0200: 1 wet diaper (0500) and 1 green-brown stool (0600).",
     "The mother asks, “Why is the baby yellow already? My sister’s babies were never yellow this early.” This is the mother’s first baby; the mother is group O."
@@ -111,7 +111,7 @@
    "text": [
     "The newborn is hard to wake for the 1000 feed: latched for 5 minutes with a weak suck and fell asleep at the breast.",
     "Axillary temperature 37.1° C. Apical pulse 152 beats/min. Respirations 52 breaths/min, unlaboured.",
-    "Yellow skin now down to the arms and lower legs. Sleepy, rouses with care and cries; tone normal; no arching; the cry is not high-pitched. Fontanelle flat. Mucous membranes slightly dry and sticky.",
+    "Jaundice now extends to the arms and lower legs. Drowsy, rouses with care and cries; tone normal; no arching; the cry is not high-pitched. Fontanelle flat. Mucous membranes slightly dry and sticky.",
     "No wet diaper since 0500. No stool since 0600.",
     "Eye shields on; skin exposed except the diaper; light at the set distance."
    ]
@@ -123,8 +123,8 @@
     "The newborn lies on a light pad with the overhead light on (intensive phototherapy since 1100). Eye shields on, diaper only.",
     "Axillary temperature 37.6° C. Apical pulse 156 beats/min. Respirations 54 breaths/min, unlaboured. You check the bassinet: the newborn is wrapped in a second blanket the mother added from the waist down. You remove it.",
     "Breastfed at 1200 for 10 minutes, then took 20 mL of expressed milk by syringe. One wet diaper at 1215.",
-    "Sleepy but rouses for care; normal tone and cry. Fontanelle flat. Mucous membranes moist.",
-    "The IV in the left hand (placed at 1145) has no redness or swelling; flushes easily; dressing dry and intact. IVIG 1.6 g IV over 2 hours is due to start now.",
+    "Drowsy but rouses for care; normal tone and cry. Fontanelle flat. Mucous membranes moist.",
+    "The IV in the left hand (placed at 1145) has no erythema or edema; flushes easily; dressing dry and intact. IVIG 1.6 g IV over 2 hours is due to start now.",
     "The mother asks, “Can I take the baby out to hold for a while? The baby looks so lonely under there.”"
    ]
   },
@@ -135,7 +135,7 @@
     "The newborn is more alert and breastfed at 1500 for 15 minutes with audible swallowing, then took 25 mL of expressed milk by syringe.",
     "Axillary temperature 37.1° C (37.2° C recheck at 1300). Apical pulse 140 beats/min. Respirations 46 breaths/min.",
     "Since 1230: 2 wet diapers and 1 green-brown stool.",
-    "Yellow skin to the lower abdomen and thighs. Alert when awake; normal tone. Mucous membranes moist. Fontanelle flat. Skin intact.",
+    "Jaundice to the lower abdomen and thighs. Alert when awake; normal tone. Mucous membranes moist. Fontanelle flat. Skin intact.",
     "IVIG finished at 1430 without a reaction. Eye shields on; diaper only; light pad and overhead light on."
    ]
   },
@@ -173,7 +173,7 @@
     ],
     [
      "Examination",
-     "Well newborn. No bruising or cephalohematoma."
+     "Well newborn. No ecchymosis or cephalohematoma."
     ],
     [
      "Plan",
@@ -215,7 +215,7 @@
    "sections": [
     [
      "Called at 1030",
-     "Bilirubin 262 µmol/L at 32 hours (214 at 28 hours) despite phototherapy; sleepy with a weak suck; no wet diaper for 5.5 hours. Tone, cry and fontanelle normal."
+     "Bilirubin 262 µmol/L at 32 hours (214 at 28 hours) despite phototherapy; drowsy with a weak suck; no wet diaper for 5.5 hours. Tone, cry and fontanelle normal."
     ],
     [
      "Assessment",
@@ -240,14 +240,14 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 29-hour-old newborn under phototherapy for jaundice from ABO incompatibility (mother O, newborn A, DAT positive). Background: born 0200 Day 1 at 39 weeks, 3400 g; phototherapy since 1830. Assessment: bilirubin 214 µmol/L at 0600 (150 at 16 hours); sleepy, breastfeeding every 3 hours, last at 0700; 1 wet diaper at 0500; vital signs normal. Recommendation: weigh this morning; keep the skin exposed (the mother keeps covering the legs); watch feeds and diapers; next bilirubin at 1000."
+   "text": "Situation: 29-hour-old newborn under phototherapy for jaundice from ABO incompatibility (mother O, newborn A, DAT positive). Background: born 0200 Day 1 at 39 weeks, 3400 g; phototherapy since 1830. Assessment: bilirubin 214 µmol/L at 0600 (150 at 16 hours); drowsy, breastfeeding every 3 hours, last at 0700; 1 wet diaper at 0500; vital signs normal. Recommendation: weigh this morning; keep the skin exposed (the mother keeps covering the legs); watch feeds and diapers; next bilirubin at 1000."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Newborn under phototherapy with eye shields and diaper only; a blanket over the legs was removed and the reason explained to the mother. Axillary T 36.9° C, P 144 beats/min, RR 48 breaths/min. Weight 3200 g (−5.9% from birth). Jaundice to the lower abdomen and thighs; sleepy but rouses for care; normal tone and cry; fontanelle flat; mucous membranes moist. Breastfed at 0700 for 12 minutes with a good latch. One wet diaper and one transitional stool since 0200.",
+   "text": "Newborn under phototherapy with eye shields and diaper only; a blanket over the legs was removed and the reason explained to the mother. Axillary T 36.9° C, P 144 beats/min, RR 48 breaths/min. Weight 3200 g (−5.9% from birth). Jaundice to the lower abdomen and thighs; drowsy but rouses for care; normal tone and cry; fontanelle flat; mucous membranes moist. Breastfed at 0700 for 12 minutes with a good latch. One wet diaper and one transitional stool since 0200.",
    "task": "tp1"
   },
   {
@@ -265,7 +265,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: the bilirubin is 262 µmol/L at 32 hours, up from 214 at 0600 despite phototherapy, and the newborn is sleepy with a weak suck and no wet diaper since 0500. Background: ABO incompatibility, mother O, newborn A, DAT positive; phototherapy since 1830 yesterday; weight 3200 g (−5.9%). Assessment: jaundice to the arms and lower legs; mucous membranes slightly dry; tone, cry and fontanelle normal; T 37.1° C, P 152 beats/min. I am concerned the bilirubin is rising toward the exchange level. Recommendation: please assess; I am asking about intensive phototherapy, supplements and the next bilirubin. Telephone orders received at 1035, read back and verified.",
+   "text": "Situation: the bilirubin is 262 µmol/L at 32 hours, up from 214 at 0600 despite phototherapy, and the newborn is lethargic with a weak suck and no wet diaper since 0500. Background: ABO incompatibility, mother O, newborn A, DAT positive; phototherapy since 1830 yesterday; weight 3200 g (−5.9%). Assessment: jaundice to the arms and lower legs; mucous membranes slightly dry; tone, cry and fontanelle normal; T 37.1° C, P 152 beats/min. I am concerned the bilirubin is rising toward the exchange level. Recommendation: please assess; I am asking about intensive phototherapy, supplements and the next bilirubin. Telephone orders received at 1035, read back and verified.",
    "task": "tp2"
   },
   {
@@ -416,7 +416,7 @@
    "stoolColour": "Transitional (green-brown)",
    "jaundice": "Lower abdomen and thighs",
    "findings": [
-    "Sleepy, rouses for care",
+    "Drowsy, rouses for care",
     "Normal tone",
     "Fontanelle flat and soft",
     "Mucous membranes moist",
@@ -433,7 +433,7 @@
    "scoring": {
     "expect": {
      "Findings": [
-      "Sleepy, rouses for care|Alert when awake",
+      "Drowsy, rouses for care|Alert when awake",
       "Normal tone",
       "Mucous membranes moist"
      ],
@@ -445,9 +445,9 @@
     },
     "avoid": {
      "Findings": [
-      "Lethargic, hard to rouse",
+      "Lethargic, difficult to rouse",
       "High-pitched cry",
-      "Arching or stiff",
+      "Hypertonia or arching (opisthotonos)",
       "Mucous membranes dry"
      ]
     }
@@ -463,7 +463,7 @@
    "feedMinutes": 5,
    "feedMl": null,
    "feeding": [
-    "Sleepy, hard to wake for feeds",
+    "Drowsy, difficult to wake for feeds",
     "Weak suck",
     "Fed for less than 10 minutes"
    ],
@@ -472,7 +472,7 @@
    "stoolColour": "",
    "jaundice": "Arms and lower legs",
    "findings": [
-    "Sleepy, rouses for care",
+    "Drowsy, rouses for care",
     "Normal tone",
     "Fontanelle flat and soft",
     "Mucous membranes dry"
@@ -488,7 +488,7 @@
    "scoring": {
     "expect": {
      "Feeding": [
-      "Sleepy, hard to wake for feeds",
+      "Drowsy, difficult to wake for feeds",
       "Weak suck|Fed for less than 10 minutes"
      ],
      "Findings": [
@@ -503,7 +503,7 @@
     "avoid": {
      "Findings": [
       "High-pitched cry",
-      "Arching or stiff",
+      "Hypertonia or arching (opisthotonos)",
       "Mucous membranes moist"
      ],
      "Feeding": [
@@ -527,7 +527,7 @@
    "stoolColour": "",
    "jaundice": "Arms and lower legs",
    "findings": [
-    "Sleepy, rouses for care",
+    "Drowsy, rouses for care",
     "Normal tone",
     "Mucous membranes moist"
    ],
@@ -554,8 +554,8 @@
     "avoid": {
      "Findings": [
       "High-pitched cry",
-      "Arching or stiff",
-      "Lethargic, hard to rouse"
+      "Hypertonia or arching (opisthotonos)",
+      "Lethargic, difficult to rouse"
      ]
     }
    }
@@ -610,7 +610,7 @@
     "avoid": {
      "Findings": [
       "Mucous membranes dry",
-      "Lethargic, hard to rouse"
+      "Lethargic, difficult to rouse"
      ],
      "Feeding": [
       "Weak suck"
@@ -785,7 +785,7 @@
  ],
  "sbarResponse": {
   "provider": "Pediatrics service",
-  "says": "Thank you, that rise is too fast and it is getting close to where we would escalate. Add a light pad under the baby for intensive phototherapy and keep the breaks to feeds only. Give IVIG 0.5 grams per kilogram, that is 1.6 grams, IV over 2 hours: it slows the hemolysis. Start an IV. Breastfeed every 2 to 3 hours and then give 15 to 30 mL of expressed milk or formula by syringe. Repeat the bilirubin at 1400 and 1800, and send a type and crossmatch in case we need an exchange. Call me right away for a high-pitched cry, arching, poor tone or if the baby will not wake to feed.",
+  "says": "Thank you, that rise is too fast and it is getting close to where we would escalate. Add a light pad under the newborn for intensive phototherapy and keep the breaks to feeds only. Give IVIG 0.5 grams per kilogram, that is 1.6 grams, IV over 2 hours: it slows the hemolysis. Start an IV. Breastfeed every 2 to 3 hours and then give 15 to 30 mL of expressed milk or formula by syringe. Repeat the bilirubin at 1400 and 1800, and send a type and crossmatch in case we need an exchange. Call me right away for a high-pitched cry, arching, poor tone or if the newborn will not wake to feed.",
   "orders": [
    "o7",
    "o8",
@@ -945,19 +945,19 @@
      "time": "1230",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp3",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -968,7 +968,7 @@
      "day": 2,
      "time": "1600",
      "by": "Primary nurse",
-     "text": "No redness or swelling; saline lock."
+     "text": "No erythema or edema; saline lock."
     }
    ]
   }
@@ -1002,7 +1002,7 @@
    "role": "student",
    "problem": "Neonatal hyperbilirubinemia",
    "priority": 1,
-   "relatedTo": "Related to hemolysis of red cells by maternal anti-A antibodies (ABO incompatibility) and an immature liver.",
+   "relatedTo": "Related to hemolysis of red blood cells by maternal anti-A antibodies (ABO incompatibility) and an immature liver.",
    "evidence": "Jaundice at 16 hours, now to the lower abdomen and thighs; bilirubin 150 → 214 µmol/L; DAT positive; spherocytes; Hb 132 g/L.",
    "goal": "Through the shift, the bilirubin stays below the exchange transfusion level and the newborn shows no signs of acute bilirubin encephalopathy.",
    "interventions": [
@@ -1046,13 +1046,13 @@
    "role": "student",
    "problem": "Ineffective breastfeeding",
    "priority": 2,
-   "relatedTo": "Related to a sleepy newborn from hyperbilirubinemia and interruptions for phototherapy.",
+   "relatedTo": "Related to a drowsy newborn from hyperbilirubinemia and interruptions for phototherapy.",
    "evidence": "Latched only 5 minutes with a weak suck at 1000; no wet diaper 0500–1215; weight −5.9% from birth; mucous membranes dry at 1025.",
    "goal": "By discharge, the newborn breastfeeds effectively at least 8 times in 24 hours, with at least 2 wet diapers on day 2 and at least 3 on day 3, and loses less than 10% of the birth weight.",
    "interventions": [
     [
      "Wake the newborn for feeds every 2–3 hours (unwrap, diaper change, skin-to-skin).",
-     "Sleepy jaundiced newborns miss feeds."
+     "Drowsy jaundiced newborns miss feeds."
     ],
     [
      "Give expressed milk or formula by syringe after breastfeeds as ordered.",
@@ -1112,7 +1112,7 @@
    "role": "student",
    "discipline": "Lactation consultant",
    "communication": "Referral sent",
-   "problem": "Sleepy, jaundiced newborn with short feeds; supplements needed.",
+   "problem": "Drowsy, jaundiced newborn with short feeds; supplements needed.",
    "goal": "Effective breastfeeding at least 8 times in 24 hours; the mother pumps after feeds.",
    "plan": "Lactation consultant to see the mother tomorrow morning: latch, waking techniques, hand expression and pumping, plan to stop supplements.",
    "task": "tp5",
@@ -1138,13 +1138,13 @@
     "Wants to learn",
     "Anxious"
    ],
-   "barriers": "Both parents tired and worried; kept it short with a handout.",
+   "barriers": "Both parents fatigued and worried; kept it short with a handout.",
    "methods": [
     "Explanation",
     "Written handout",
     "Teach-back"
    ],
-   "content": "The mother’s group O blood made antibodies that break down the newborn’s group A red cells, so bilirubin builds up faster than the newborn can clear it. It can happen again with another group A or B baby, and there is no injection to prevent it (unlike Rh disease), so tell the next care provider. The lights stay on with breaks only for feeds until the bilirubin is low enough; then a level is checked again after the lights come off. At home: at least 8 feeds a day, wet diapers (6 or more a day by day 5), yellow stools by day 4–5; call or come in for yellow colour spreading to the legs, a baby too sleepy to feed, fewer wet diapers, or a high-pitched cry or stiffness. A follow-up bilirubin and weight check is booked 1–2 days after discharge.",
+   "content": "The mother’s group O blood made antibodies that break down the newborn’s group A red blood cells, so bilirubin builds up faster than the newborn can clear it. It can happen again with another group A or B baby, and there is no injection to prevent it (unlike Rh disease), so tell the next care provider. The lights stay on with breaks only for feeds until the bilirubin is low enough; then a level is checked again after the lights come off. At home: at least 8 feeds a day, wet diapers (6 or more a day by day 5), yellow stools by day 4–5; call or come in for yellow colour spreading to the legs, a baby too sleepy to feed, fewer wet diapers, or a high-pitched cry or stiffness. A follow-up bilirubin and weight check is booked 1–2 days after discharge.",
    "response": [
     "Teach-back correct"
    ],
@@ -1178,7 +1178,7 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the newborn in 3-12: Baby G., MRN 0044 1093.",
    "situation": "40-hour-old newborn with ABO hemolytic disease (mother O, newborn A, DAT positive) on intensive phototherapy; bilirubin now falling.",
-   "background": "Born 0200 Day 1 at 39 weeks, 3400 g; jaundiced at 16 hours; phototherapy since 1830 Day 1. At 1000 bilirubin 262 µmol/L (rising about 12 µmol/L an hour), sleepy with a weak suck and no wet diaper since 0500. Intensive phototherapy with a light pad from 1100; IVIG 1.6 g IV 1230–1430 without a reaction; supplements after breastfeeds. Hb 132 g/L, reticulocytes 7.8%. Crossmatch held. No allergies.",
+   "background": "Born 0200 Day 1 at 39 weeks, 3400 g; jaundiced at 16 hours; phototherapy since 1830 Day 1. At 1000 bilirubin 262 µmol/L (rising about 12 µmol/L an hour), drowsy with a weak suck and no wet diaper since 0500. Intensive phototherapy with a light pad from 1100; IVIG 1.6 g IV 1230–1430 without a reaction; supplements after breastfeeds. Hb 132 g/L, reticulocytes 7.8%. Crossmatch held. No allergies.",
    "assessment": "Bilirubin 251 µmol/L at 1400 and 229 at 1800. At 1830: T 37.0° C, P 138 beats/min, RR 44 breaths/min. Alert when awake; normal tone and cry. Jaundice to the lower abdomen and thighs. Breastfed at 1800 for 15 minutes plus 25 mL expressed milk; 4 wet diapers since 0700. Weight 3200 g this morning (−5.9%). IV in the left hand, saline lock.",
    "recommendation": "Intensive phototherapy, eye shields, diaper only; breaks for feeds only. Axillary temperature every 4 hours (37.6° C at 1230 with an extra blanket).\nBreastfeed every 2–3 hours plus 15–30 mL by syringe; count diapers; weigh at 0600.\nBilirubin at 2200; call for a rise, lethargy, poor feeding, a high-pitched cry or arching.\nThe parents keep covering the legs; lactation consultant tomorrow.",
    "synthesis": true,
@@ -1225,7 +1225,7 @@
         }
        ]
       },
-      "explanation": "<b>ABO hemolytic disease</b> (this newborn): a group O mother has anti-A and anti-B IgG that cross the placenta and coat the newborn’s group A or B red cells, which the spleen destroys. It can happen in a first pregnancy, is usually milder than Rh disease, and shows a weakly positive DAT and spherocytes. Jaundice in the first 24 hours is never physiologic.<br><br><b>Rh disease:</b> an Rh-negative mother sensitized by an earlier pregnancy; strongly positive DAT, more severe anemia, possibly hydrops. <b>Physiologic jaundice:</b> appears after 24 hours (usually day 2–3) in a well newborn with a negative DAT. <b>Poor intake:</b> too little milk means more bilirubin is reabsorbed from the gut; weight loss, few diapers, dehydration.<br><br><i>Nursing focus:</i> jaundice in the first 24 hours is reported, and the bilirubin is checked; the nurse then watches how far the jaundice spreads (head to toe), how well the newborn feeds and how many wet diapers and stools there are, and for sleepiness, a weak suck or a high-pitched cry, which can be early signs of bilirubin affecting the brain."
+      "explanation": "<b>ABO hemolytic disease</b> (this newborn): a group O mother has anti-A and anti-B IgG that cross the placenta and coat the newborn’s group A or B red blood cells, which the spleen destroys. It can happen in a first pregnancy, is usually milder than Rh disease, and shows a weakly positive DAT and spherocytes. Jaundice in the first 24 hours is never physiologic.<br><br><b>Rh disease:</b> an Rh-negative mother sensitized by an earlier pregnancy; strongly positive DAT, more severe anemia, possibly hydrops. <b>Physiologic jaundice:</b> appears after 24 hours (usually day 2–3) in a well newborn with a negative DAT. <b>Poor intake:</b> insufficient milk means more bilirubin is reabsorbed from the intestine; weight loss, few diapers, dehydration.<br><br><i>Nursing focus:</i> jaundice in the first 24 hours is reported, and the bilirubin is checked; the nurse then watches how far the jaundice spreads (head to toe), how well the newborn feeds and how many wet diapers and stools there are, and for lethargy, a weak suck or a high-pitched cry, which can be early signs of bilirubin affecting the brain."
      }
     },
     {
@@ -1257,14 +1257,14 @@
          ]
         },
         {
-         "text": "Can affect a first baby",
+         "text": "Can affect a firstborn",
          "correctIndices": [
           0,
           2
          ]
         },
         {
-         "text": "Severe anemia, an enlarged liver and spleen, and generalized swelling (hydrops)",
+         "text": "Severe anemia, an enlarged liver and spleen, and generalized edema (hydrops)",
          "correctIndices": [
           1
          ]
@@ -1283,7 +1283,7 @@
         }
        ]
       },
-      "explanation": "<b>ABO hemolytic disease:</b> a group O mother has anti-A and anti-B IgG that cross the placenta, so it can affect a first baby; the newborn’s red cells are coated with antibody (positive DAT) and destroyed, causing early jaundice (first 24 hours), usually with mild anemia.<br><br><b>Rh hemolytic disease:</b> an Rh-negative mother makes anti-D after exposure to Rh-positive blood (usually an earlier pregnancy), so first babies are rarely affected; the hemolysis can be severe (anemia, enlarged liver and spleen, hydrops). Rh immune globulin prevents the mother from making anti-D.<br><br><b>Physiologic jaundice:</b> every newborn breaks down fetal red cells and has an immature liver, so the bilirubin rises after 24 hours in a well baby; the DAT is negative."
+      "explanation": "<b>ABO hemolytic disease:</b> a group O mother has anti-A and anti-B IgG that cross the placenta, so it can affect a firstborn; the newborn’s red blood cells are coated with antibody (positive DAT) and destroyed, causing early jaundice (first 24 hours), usually with mild anemia.<br><br><b>Rh hemolytic disease:</b> an Rh-negative mother makes anti-D after exposure to Rh-positive blood (usually an earlier pregnancy), so first babies are rarely affected; the hemolysis can be severe (anemia, enlarged liver and spleen, hydrops). Rh immune globulin prevents the mother from making anti-D.<br><br><b>Physiologic jaundice:</b> every newborn breaks down fetal red blood cells and has an immature liver, so the bilirubin rises after 24 hours in a healthy newborn; the DAT is negative."
      }
     }
    ]
@@ -1360,7 +1360,7 @@
         }
        ]
       },
-      "explanation": "A bilirubin rising about 12 µmol/L an hour despite phototherapy shows ongoing hemolysis; with a positive DAT (a risk factor) the level is close to where care must be escalated. Jaundice spreads from the head down as the level rises. Sleepiness with a weak suck and no wet diaper for 5.5 hours mean poor intake, which also raises the bilirubin, and can be an early sign of bilirubin affecting the brain.<br><br>The pulse and temperature are within normal limits for a newborn. A 5.9% weight loss on day 2 is within the expected range (under 10%). Eye shields are on. Jaundice in the first 24 hours with hemolysis is never physiologic."
+      "explanation": "A bilirubin rising about 12 µmol/L an hour despite phototherapy shows ongoing hemolysis; with a positive DAT (a risk factor) the level is close to where care must be escalated. Jaundice spreads from the head down as the level rises. Lethargy with a weak suck and no wet diaper for 5.5 hours mean poor intake, which also raises the bilirubin, and can be an early sign of bilirubin affecting the brain.<br><br>The pulse and temperature are within normal limits for a newborn. A 5.9% weight loss on day 2 is within the expected range (under 10%). Eye shields are on. Jaundice in the first 24 hours with hemolysis is never physiologic."
      }
     },
     {
@@ -1387,7 +1387,7 @@
         "correct": false
        }
       ],
-      "explanation": "The rising bilirubin and poor intake need escalation now: intensive phototherapy, IVIG and supplements are medical orders. Water does not lower bilirubin (bilirubin leaves the body mainly in stool) and can cause low sodium. Phototherapy should stay on with breaks only for feeds. Wrapping covers the skin and letting a sleepy newborn sleep misses a feed."
+      "explanation": "The rising bilirubin and poor intake need escalation now: intensive phototherapy, IVIG and supplements are medical orders. Water does not lower bilirubin (bilirubin leaves the body mainly in stool) and can cause low sodium. Phototherapy should stay on with breaks only for feeds. Wrapping covers the skin and letting a drowsy newborn sleep misses a feed."
      }
     }
    ]
@@ -1519,7 +1519,7 @@
         "correct": false
        }
       ],
-      "explanation": "Explaining the cause in plain words relieves guilt and helps the parents understand the treatment: maternal anti-A antibodies crossed the placenta, the coated red cells were destroyed, and the released bilirubin is more than the newborn liver can clear, so it builds up in the skin (and, at very high levels, the brain). Nothing the mother did caused it. It can recur in a later baby with group A or B blood, so the next newborn’s bilirubin is watched closely. Rh immune globulin prevents only Rh disease. Frequent breastfeeding helps the newborn pass bilirubin in the stool and should continue."
+      "explanation": "Explaining the cause in plain words relieves guilt and helps the parents understand the treatment: maternal anti-A antibodies crossed the placenta, the coated red blood cells were destroyed, and the released bilirubin is more than the newborn liver can clear, so it accumulates in the skin (and, at very high levels, the brain). Nothing the mother did caused it. It can recur in a later newborn with group A or B blood, so the next newborn’s bilirubin is watched closely. Rh immune globulin prevents only Rh disease. Frequent breastfeeding helps the newborn pass bilirubin in the stool and should continue."
      }
     }
    ]

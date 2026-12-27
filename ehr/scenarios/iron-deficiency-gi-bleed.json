@@ -1,12 +1,12 @@
 {
  "id": "iron-deficiency-gi-bleed",
- "version": 3,
+ "version": 4,
  "title": "Iron deficiency anemia from GI blood loss",
  "course": "NURS 1021",
  "topic": "Blood disorders: iron deficiency anemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added after the endoscopy. Accuracy review (25 Dec 2026): the hemoglobin after the second unit is now 75 g/L (64 before it; one unit raises it by about 10 g/L), it was 84.",
- "summary": "A 72-year-old who takes naproxen every day is admitted with black stools and an Hb of 68 g/L, and bleeds again on the morning of the endoscopy.",
+ "authorReview": "New scenario (blood disorders: iron deficiency). Please review: naproxen 500 mg twice daily plus aspirin 81 mg for a year; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L, urea 18.4 mmol/L with creatinine 84 µmol/L; orthostatic drop at 0800; the rebleed at 1015 (maroon stool, BP 88/52 mm Hg) and the telephone orders (bolus, second unit, pantoprazole 80 mg then 8 mg/h, endoscopy moved to 1130); endoscopy: gastric ulcer with a visible vessel, clips and epinephrine; ferric derisomaltose 1000 mg IV at 1800; the differential matrix; aspirin held; physiotherapy entry and NSAID teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added after the endoscopy. Accuracy review (25 Dec 2026): the hemoglobin after the second unit is now 75 g/L (64 before it; one unit raises it by about 10 g/L), it was 84. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 72-year-old who takes naproxen every day is admitted with melena (black, tarry stools) and an Hb of 68 g/L, and bleeds again on the morning of the endoscopy.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 6B-10 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.",
-  "The client was admitted last night with dizziness, a near-faint and black stools. The hemoglobin is 68 g/L and an endoscopy is booked for this afternoon. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client was admitted last night with dizziness, presyncope (near-faint) and melena (black, tarry stools). The hemoglobin is 68 g/L and an endoscopy is booked for this afternoon. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -105,7 +105,7 @@
     "Alert and oriented. Skin and conjunctivae pale; nail beds pale; the corners of the mouth are cracked. Capillary refill under 3 seconds. No edema.",
     "Abdomen soft, not tender; bowel sounds present. One black, tarry, sticky stool at 0600 (about 250 mL). NPO since midnight for the endoscopy.",
     "Voided 350 mL of yellow urine at 0700.",
-    "The 18 G IV in the left forearm has no redness, swelling or pain; it flushes easily; the dressing is dry and intact. 0.9% sodium chloride at 75 mL/h.",
+    "The 18 G IV in the left forearm has no erythema, edema or pain; it flushes easily; the dressing is dry and intact. 0.9% sodium chloride at 75 mL/h.",
     "The client walks with a cane at home; has not fallen in the past 3 months. Moves freely in bed.",
     "Pantoprazole 40 mg IV is due at 0800."
    ]
@@ -116,9 +116,9 @@
    "text": [
     "At 1015 the client got up alone to the bathroom and passed a large maroon stool with clots. You found the client sitting on the bathroom floor, pale and sweaty, saying, “Everything went grey.” The client did not hit the head and has no pain.",
     "Back in bed with the head flat and legs raised. Monitor: P 128 beats/min, BP 88/52 mm Hg, SpO₂ 95% on room air. Oral temperature 36.4° C. Respirations 24 breaths/min.",
-    "Alert, oriented, anxious. Skin pale, cool and clammy. Capillary refill 3 seconds; radial pulses weak.",
+    "Alert, oriented, anxious. Skin pale, cool and diaphoretic. Capillary refill 3 seconds; radial pulses weak.",
     "Abdomen soft, mildly tender in the upper abdomen; bowel sounds hyperactive. The stool in the commode: about 400 mL, maroon with clots.",
-    "The first unit of red cells finished at 1000 (before: T 36.6° C, P 94 beats/min, BP 116/68 mm Hg; at 15 minutes: T 36.6° C, P 94 beats/min, BP 118/70 mm Hg; no reaction)."
+    "The first unit of red blood cells finished at 1000 (before: T 36.6° C, P 94 beats/min, BP 116/68 mm Hg; at 15 minutes: T 36.6° C, P 94 beats/min, BP 118/70 mm Hg; no reaction)."
    ]
   },
   {
@@ -129,7 +129,7 @@
     "Monitor: P 104 beats/min, BP 112/66 mm Hg, SpO₂ 95% on 2 L/min by nasal cannula. Oral temperature 36.5° C. Respirations 16 breaths/min; breath sounds clear.",
     "Alert when spoken to; oriented. Skin pale, warm. Capillary refill under 3 seconds.",
     "Abdomen soft, not distended, mild bloating, no pain. No stool or vomiting since the endoscopy.",
-    "The second red cell unit is running (started 1100 before the endoscopy). Pantoprazole infusion at 8 mg/h. The throat spray was given at 1140; the client has not been tested for a gag reflex yet."
+    "The second red blood cell unit is running (started 1100 before the endoscopy). Pantoprazole infusion at 8 mg/h. The throat spray was given at 1140; the client has not been tested for a gag reflex yet."
    ]
   },
   {
@@ -170,7 +170,7 @@
    "sections": [
     [
      "Reason for admission",
-     "Dizziness and a near-faint at home; black stools for 3 days; short of breath on the stairs for a month."
+     "Dizziness and presyncope (near-faint) at home; melena for 3 days; dyspneic on the stairs for a month."
     ],
     [
      "History",
@@ -182,7 +182,7 @@
     ],
     [
      "Examination",
-     "P 104 beats/min, BP 112/66 mm Hg lying; dizzy on standing. Pale. Abdomen soft. Rectal: black tarry stool."
+     "P 104 beats/min, BP 112/66 mm Hg lying; dizzy on standing. Pale. Abdomen soft. Rectal: melena."
     ],
     [
      "Results",
@@ -190,7 +190,7 @@
     ],
     [
      "Assessment and plan",
-     "Upper GI bleeding, probably an NSAID ulcer, with iron deficiency anemia from chronic and acute loss. Stop naproxen; hold aspirin and ramipril. Pantoprazole 40 mg IV every 12 hours. Endoscopy Day 2 at 1300; NPO from midnight. Red cells 1 unit Day 2 at 0900 (symptomatic). IV iron once the bleeding is controlled."
+     "Upper GI bleeding, probably an NSAID ulcer, with iron deficiency anemia from chronic and acute loss. Stop naproxen; hold aspirin and ramipril. Pantoprazole 40 mg IV every 12 hours. Endoscopy Day 2 at 1300; NPO from midnight. Red blood cells 1 unit Day 2 at 0900 (symptomatic). IV iron once the bleeding is controlled."
     ]
    ]
   },
@@ -203,7 +203,7 @@
    "sections": [
     [
      "Called at 1030",
-     "Near-faint in the bathroom at 1015 after a large maroon stool with clots; P 128 beats/min, BP 88/52 mm Hg; no head injury."
+     "Presyncope (near-faint) in the bathroom at 1015 after a large maroon stool with clots; P 128 beats/min, BP 88/52 mm Hg; no head injury."
     ],
     [
      "Assessment",
@@ -211,7 +211,7 @@
     ],
     [
      "Plan",
-     "Second large-bore IV; 0.9% sodium chloride 500 mL bolus; second unit of red cells now; pantoprazole 80 mg IV bolus then 8 mg/h; endoscopy moved to 1130; Hb STAT and at 1500."
+     "Second large-bore IV; 0.9% sodium chloride 500 mL bolus; second unit of red blood cells now; pantoprazole 80 mg IV bolus then 8 mg/h; endoscopy moved to 1130; Hb STAT and at 1500."
     ]
    ]
   },
@@ -253,14 +253,14 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 72-year-old in 6B-10 with black stools and Hb 68 g/L, probably an NSAID ulcer. Background: naproxen twice daily and aspirin for a year; admitted at 2100; codeine allergy. Assessment: P 96 beats/min, BP 118/70 mm Hg lying; one black tarry stool at 0600; NPO since midnight. Recommendation: red cells at 0900; pantoprazole at 0800; endoscopy at 1300 with consent signed; check orthostatic vital signs; up only with help."
+   "text": "Situation: 72-year-old in 6B-10 with melena and Hb 68 g/L, probably an NSAID ulcer. Background: naproxen twice daily and aspirin for a year; admitted at 2100; codeine allergy. Assessment: P 96 beats/min, BP 118/70 mm Hg lying; one episode of melena (black, tarry stool) at 0600; NPO since midnight. Recommendation: red blood cells at 0900; pantoprazole at 0800; endoscopy at 1300 with consent signed; check orthostatic vital signs; up only with help."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports dizziness on standing. Lying P 96 beats/min, BP 118/70 mm Hg; standing P 120 beats/min, BP 98/60 mm Hg with dizziness. Pale skin, conjunctivae and nail beds; cracked corners of the mouth. One black tarry stool at 0600. Abdomen soft, not tender. NPO for endoscopy. Reminded to call for help before getting up; bed low, call bell within reach.",
+   "text": "The client reports dizziness on standing. Lying P 96 beats/min, BP 118/70 mm Hg; standing P 120 beats/min, BP 98/60 mm Hg with dizziness. Pale skin, conjunctivae and nail beds; cracked corners of the mouth. One episode of melena (black, tarry stool) at 0600. Abdomen soft, not tender. NPO for endoscopy. Reminded to call for help before getting up; bed low, call bell within reach.",
    "task": "tp1"
   },
   {
@@ -268,7 +268,7 @@
    "time": "1025",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 1015 found the client sitting on the bathroom floor after getting up alone; large maroon stool with clots (about 400 mL). Did not hit the head; no pain. Returned to bed with help, head flat, legs raised. P 128 beats/min, BP 88/52 mm Hg, RR 24 breaths/min, SpO₂ 95%. Pale, cool, clammy; anxious. Abdomen mildly tender in the upper abdomen; bowel sounds hyperactive.",
+   "text": "At 1015 found the client sitting on the bathroom floor after getting up alone; large maroon stool with clots (about 400 mL). Did not hit the head; no pain. Returned to bed with help, head flat, legs raised. P 128 beats/min, BP 88/52 mm Hg, RR 24 breaths/min, SpO₂ 95%. Pale, cool, diaphoretic; anxious. Abdomen mildly tender in the upper abdomen; bowel sounds hyperactive.",
    "task": "tp2"
   },
   {
@@ -278,14 +278,14 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: near-faint in the bathroom at 1015 after a large maroon stool with clots; P 128 beats/min, BP 88/52 mm Hg. Background: upper GI bleeding from probable NSAID ulcer, Hb 68 g/L this morning, one unit of red cells finished at 1000; endoscopy booked for 1300. Assessment: pale, cool, clammy, anxious, RR 24 breaths/min, SpO₂ 95%; no head injury; upper abdomen mildly tender. I think the client is bleeding again. Recommendation: please assess now; I am asking for fluids, more blood and an earlier endoscopy. Telephone orders received at 1035, read back and verified.",
+   "text": "Situation: Presyncope (near-faint) in the bathroom at 1015 after a large maroon stool with clots; P 128 beats/min, BP 88/52 mm Hg. Background: upper GI bleeding from probable NSAID ulcer, Hb 68 g/L this morning, one unit of red blood cells finished at 1000; endoscopy booked for 1300. Assessment: pale, cool, diaphoretic, anxious, RR 24 breaths/min, SpO₂ 95%; no head injury; upper abdomen mildly tender. I think the client is bleeding again. Recommendation: please assess now; I am asking for fluids, more blood and an earlier endoscopy. Telephone orders received at 1035, read back and verified.",
    "task": "tp2"
   },
   {
    "day": 2,
    "time": "1120",
    "by": "Primary nurse",
-   "text": "Second IV (18 G, right forearm) at 1040. 500 mL bolus 1040–1100. Pantoprazole 80 mg IV at 1045, infusion 8 mg/h from 1050. Second red cell unit started at 1100 after the bedside check. To endoscopy at 1120 with the nurse."
+   "text": "Second IV (18 G, right forearm) at 1040. 500 mL bolus 1040–1100. Pantoprazole 80 mg IV at 1045, infusion 8 mg/h from 1050. Second red blood cell unit started at 1100 after the bedside check. To endoscopy at 1120 with the nurse."
   },
   {
    "day": 2,
@@ -333,7 +333,7 @@
     ],
     [
      "Gastrointestinal",
-     "Abdomen soft, not tender; bowel sounds present; black tarry stool at 0600; NPO."
+     "Abdomen soft, not tender; bowel sounds present; melena at 0600; NPO."
     ],
     [
      "Genitourinary",
@@ -371,7 +371,7 @@
      "Gastrointestinal": [
       "Bowel sounds present",
       "Abdomen soft, non-tender",
-      "Black or bloody stool"
+      "Melena or hematochezia"
      ],
      "Genitourinary": [
       "Voiding"
@@ -380,7 +380,7 @@
       "Pale"
      ],
      "Pain": [
-      "Joint pain"
+      "Arthralgia (joint pain)"
      ]
     },
     "avoid": {
@@ -418,7 +418,7 @@
     ],
     [
      "Integumentary",
-     "Pale, cool, clammy."
+     "Pale, cool, diaphoretic."
     ],
     [
      "Psychosocial",
@@ -437,7 +437,7 @@
       "Peripheral pulses weak"
      ],
      "Gastrointestinal": [
-      "Black or bloody stool"
+      "Melena or hematochezia"
      ],
      "Integumentary": [
       "Pale",
@@ -509,7 +509,7 @@
     "avoid": {
      "Gastrointestinal": [
       "Vomiting",
-      "Black or bloody stool",
+      "Melena or hematochezia",
       "Tolerating diet"
      ],
      "Respiratory": [
@@ -563,7 +563,7 @@
       "Dizziness"
      ],
      "Gastrointestinal": [
-      "Black or bloody stool",
+      "Melena or hematochezia",
       "Vomiting"
      ],
      "Cardiovascular": [
@@ -716,7 +716,7 @@
    "day": 1,
    "time": "2200",
    "type": "Nursing",
-   "text": "Vital signs every 4 hours, with orthostatic vital signs at 0800 and 1600. Notify for SBP below 95 mm Hg, P above 115 beats/min, more black or maroon stool, or vomiting blood. Up with help only."
+   "text": "Vital signs every 4 hours, with orthostatic vital signs at 0800 and 1600. Notify for SBP below 95 mm Hg, P above 115 beats/min, more melena or maroon stool, or hematemesis. Up with help only."
   },
   {
    "id": "o4",
@@ -795,7 +795,7 @@
    "day": 1,
    "time": "2200",
    "type": "Blood product",
-   "text": "Red cells 1 unit IV on Day 2 at 0900 over 1 hour. Consent signed.",
+   "text": "Red blood cells 1 unit IV on Day 2 at 0900 over 1 hour. Consent signed.",
    "changes": [
     {
      "day": 2,
@@ -832,7 +832,7 @@
    "time": "1035",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "Red cells 1 more unit IV now over 1–2 hours.",
+   "text": "Red blood cells 1 more unit IV now over 1–2 hours.",
    "changes": [
     {
      "day": 2,
@@ -1040,7 +1040,7 @@
  ],
  "sbarResponse": {
   "provider": "Internal medicine service",
-  "says": "This sounds like a rebleed. Start a second large IV and give 500 mL of 0.9% sodium chloride over 20 minutes. Give a second unit of red cells now. Give pantoprazole 80 mg IV now and start the infusion at 8 mg an hour. I have called gastroenterology: they will scope at 1130. Vital signs every 15 minutes until then, bed rest with the commode and help, and send an Hb now and at 1500. Call me if the pressure stays below 90 after the bolus or the client vomits blood.",
+  "says": "This sounds like a rebleed. Start a second large IV and give 500 mL of 0.9% sodium chloride over 20 minutes. Give a second unit of red blood cells now. Give pantoprazole 80 mg IV now and start the infusion at 8 mg an hour. I have called gastroenterology: they will scope at 1130. Vital signs every 15 minutes until then, bed rest with the commode and help, and send an Hb now and at 1500. Call me if the pressure stays below 90 after the bolus or the client vomits blood.",
   "orders": [
    "o12",
    "o13",
@@ -1204,7 +1204,7 @@
     {
      "day": 2,
      "time": "0600",
-     "value": "Small, pale red cells (microcytic, hypochromic); pencil cells"
+     "value": "Microcytic, hypochromic red blood cells; pencil cells"
     }
    ]
   }
@@ -1287,7 +1287,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 1100,
-   "note": "Red cells 2 units (600 mL); bolus 500 mL"
+   "note": "Red blood cells 2 units (600 mL); bolus 500 mL"
   },
   {
    "day": 2,
@@ -1324,26 +1324,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; infusing."
+     "text": "No erythema or edema; infusing."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1364,7 +1364,7 @@
      "day": 2,
      "time": "1600",
      "by": "Primary nurse",
-     "text": "No redness or swelling; pantoprazole infusing."
+     "text": "No erythema or edema; pantoprazole infusing."
     }
    ]
   }
@@ -1644,7 +1644,7 @@
      "Allows the blood pressure to adjust."
     ],
     [
-     "Give the red cells and IV fluids as ordered.",
+     "Give the red blood cells and IV fluids as ordered.",
      "Restores volume and oxygen-carrying capacity."
     ],
     [
@@ -1652,8 +1652,8 @@
      "Shows whether the volume is restored."
     ],
     [
-     "Report any black or maroon stool at once.",
-     "A rebleed causes sudden faintness and falls."
+     "Report any melena or maroon stool at once.",
+     "A rebleed causes sudden syncope and falls."
     ]
    ],
    "task": "tp1",
@@ -1676,12 +1676,12 @@
    "role": "student",
    "problem": "Deficient knowledge",
    "priority": 2,
-   "relatedTo": "Related to not knowing that naproxen and aspirin cause stomach ulcers and bleeding.",
+   "relatedTo": "Related to not knowing that naproxen and aspirin cause gastric ulcers and bleeding.",
    "evidence": "Took over-the-counter naproxen twice daily with aspirin for a year; asks what to take for knee pain.",
    "goal": "Before discharge, the client names NSAIDs to avoid, a safe pain plan, and signs of bleeding to report.",
    "interventions": [
     [
-     "Explain how NSAIDs and aspirin damage the stomach lining, using the endoscopy result.",
+     "Explain how NSAIDs and aspirin damage the gastric mucosa, using the endoscopy result.",
      "Links the cause to the event."
     ],
     [
@@ -1693,7 +1693,7 @@
      "Effective alternatives reduce the urge to restart naproxen."
     ],
     [
-     "Teach signs of bleeding: black or maroon stool, vomiting blood or “coffee grounds”, dizziness.",
+     "Teach signs of bleeding: melena or maroon stool, hematemesis or “coffee grounds”, dizziness.",
      "Early care prevents shock."
     ]
    ],
@@ -1808,9 +1808,9 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 6B-10: R. D., MRN 0027 6619.",
    "situation": "72-year-old with iron deficiency anemia from an NSAID gastric ulcer, who rebled at 1015 and had endoscopic treatment at 1130; stable since.",
-   "background": "Naproxen twice daily and aspirin for a year. Hb 68 g/L, ferritin 6 µg/L on admission. At 1015 near-faint on the bathroom floor after a large maroon stool, BP 88/52 mm Hg, no injury. Given a bolus, 2 units of red cells (no reactions), pantoprazole 80 mg then 8 mg/h. Endoscopy: 12 mm antral ulcer with a visible vessel, epinephrine and clips. Ferric derisomaltose 1000 mg IV at 1800, no reaction. Aspirin and ramipril held. Codeine allergy.",
+   "background": "Naproxen twice daily and aspirin for a year. Hb 68 g/L, ferritin 6 µg/L on admission. At 1015 presyncope (near-faint) on the bathroom floor after a large maroon stool, BP 88/52 mm Hg, no injury. Given a bolus, 2 units of red blood cells (no reactions), pantoprazole 80 mg then 8 mg/h. Endoscopy: 12 mm antral ulcer with a visible vessel, epinephrine and clips. Ferric derisomaltose 1000 mg IV at 1800, no reaction. Aspirin and ramipril held. Codeine allergy.",
    "assessment": "At 1830: P 86 beats/min, BP 124/74 mm Hg, SpO₂ 97% on room air, T 36.8° C. Not dizzy standing at 1600. Abdomen soft; no stool since 1015. Tolerating a soft diet. Hb 75 g/L at 1500.",
-   "recommendation": "Vital signs every 4 hours; call for P above 115 beats/min, SBP below 95 mm Hg, black or maroon stool, vomiting blood, or severe abdominal pain or fever (perforation).\nPantoprazole infusion 8 mg/h for 72 hours.\nUp with help only; commode at the bedside.\nCBC at 0600. Physiotherapy tomorrow; aspirin decision by the medical team.",
+   "recommendation": "Vital signs every 4 hours; call for P above 115 beats/min, SBP below 95 mm Hg, melena or maroon stool, hematemesis, or severe abdominal pain or fever (perforation).\nPantoprazole infusion 8 mg/h for 72 hours.\nUp with help only; commode at the bedside.\nCBC at 0600. Physiotherapy tomorrow; aspirin decision by the medical team.",
    "synthesis": true,
    "task": "tp5"
   }
@@ -1838,24 +1838,24 @@
        ],
        "rows": [
         {
-         "text": "On hemodialysis, itchy skin, swollen ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
+         "text": "On hemodialysis, pruritic skin, edematous ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
          "correctIndex": 3
         },
         {
-         "text": "This client: Dizzy on standing, pale nail beds, cracked mouth corners, black stools, takes naproxen; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L",
+         "text": "This client: Dizzy on standing, pale nail beds, angular cheilitis, melena, takes naproxen; Hb 68 g/L, MCV 72 fL, ferritin 6 µg/L",
          "correctIndex": 0
         },
         {
-         "text": "Smooth, sore, red tongue, numb feet, unsteady gait; Hb 80 g/L, MCV 118 fL, low vitamin B12",
+         "text": "Glossitis (smooth, sore, red tongue), numbness of the feet, unsteady gait; Hb 80 g/L, MCV 118 fL, low vitamin B12",
          "correctIndex": 2
         },
         {
-         "text": "Mild tiredness, no bleeding, a family from the Mediterranean; Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L",
+         "text": "Mild fatigue, no bleeding, a family from the Mediterranean; Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L",
          "correctIndex": 1
         }
        ]
       },
-      "explanation": "<b>Iron deficiency anemia</b> (this client): without iron the marrow makes small, pale cells (low MCV); the ferritin, the iron store, is very low. In an older adult the cause is blood loss until proved otherwise, here from the stomach (black, tarry stools while taking an NSAID). <i>Nursing focus:</i> the dizziness on standing shows the client cannot yet compensate for the blood lost, so the priorities are fall prevention (help to stand, commode at the bedside), watching for more bleeding (stool colour, pulse and blood pressure), and later teaching about NSAIDs and iron.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from a lack of vitamin B12 or folate; a smooth, sore, red tongue; with B12 deficiency, numbness, poor balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
+      "explanation": "<b>Iron deficiency anemia</b> (this client): without iron the marrow makes microcytic, hypochromic (small, pale) cells (low MCV); the ferritin, the iron store, is very low. In an older adult the cause is blood loss until proved otherwise, here from the stomach (black, tarry stools while taking an NSAID). <i>Nursing focus:</i> the dizziness on standing shows the client cannot yet compensate for the blood lost, so the priorities are fall prevention (help to stand, commode at the bedside), watching for more bleeding (stool colour, pulse and blood pressure), and later teaching about NSAIDs and iron.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from vitamin B12 deficiency or folate; glossitis (smooth, sore, red tongue); with B12 deficiency, paresthesia, impaired balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with renal failure, whose kidneys produce insufficient erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     },
     {
@@ -1873,7 +1873,7 @@
        ],
        "rows": [
         {
-         "text": "Spoon-shaped nails, cracks at the corners of the mouth, craving ice",
+         "text": "Koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), craving ice",
          "correctIndices": [
           0
          ]
@@ -1885,7 +1885,7 @@
          ]
         },
         {
-         "text": "Black, tarry stools",
+         "text": "Melena (black, tarry stools)",
          "correctIndices": [
           1
          ]
@@ -1898,7 +1898,7 @@
          ]
         },
         {
-         "text": "Cool, clammy skin with a fast pulse and a low blood pressure",
+         "text": "Cool, diaphoretic skin with tachycardia and hypotension",
          "correctIndices": [
           2
          ]
@@ -1912,7 +1912,7 @@
         }
        ]
       },
-      "explanation": "<b>Iron deficiency anemia:</b> without iron, rapidly growing tissues suffer (spoon-shaped nails, cracks at the mouth corners, a sore tongue, pica); fewer, smaller red cells cause fatigue, pallor and dizziness on standing.<br><br><b>Peptic ulcer disease:</b> acid erodes the stomach or duodenal lining: burning upper abdominal pain; when the ulcer bleeds, blood digested on its way through the bowel makes black, tarry stools (melena).<br><br><b>Hypovolemic shock:</b> a large, fast blood loss lowers the circulating volume; the body constricts the skin vessels and speeds the heart: cool, clammy, pale skin, a fast pulse, a low blood pressure and dizziness on standing."
+      "explanation": "<b>Iron deficiency anemia:</b> without iron, rapidly growing tissues suffer (koilonychia, angular cheilitis, glossitis, pica); fewer, smaller red blood cells cause fatigue, pallor and dizziness on standing.<br><br><b>Peptic ulcer disease:</b> acid erodes the gastric or duodenal mucosa: burning upper abdominal pain; when the ulcer bleeds, blood digested on its way through the bowel makes black, tarry stools (melena).<br><br><b>Hypovolemic shock:</b> a large, fast blood loss lowers the circulating volume; the body constricts the skin vessels and increases the heart rate: cool, pale, diaphoretic skin, tachycardia, hypotension and dizziness on standing."
      }
     }
    ]
@@ -1989,7 +1989,7 @@
         }
        ]
       },
-      "explanation": "Maroon stool with clots after black stools means brisk bleeding: blood passed quickly enough that it was not fully digested. A rapid pulse with a low blood pressure, pallor and clammy skin show that the volume lost is large (hypovolemia). This is an emergency: the provider is called at once.<br><br>A vasovagal faint does not explain the maroon stool or the persistent tachycardia. A hemolytic reaction would start during the transfusion with fever and back pain; the unit finished without a reaction. A transient ischemic attack causes focal neurological signs, not a grey-out with hypotension. The low ferritin and cracked mouth corners show the chronic iron deficiency, not the acute bleed."
+      "explanation": "Maroon stool with clots after melena means brisk bleeding: blood passed quickly enough that it was not fully digested. A rapid pulse with hypotension, pallor and diaphoretic skin show that the volume lost is large (hypovolemia). This is an emergency: the provider is called at once.<br><br>A vasovagal faint does not explain the maroon stool or the persistent tachycardia. A hemolytic reaction would start during the transfusion with fever and back pain; the unit finished without a reaction. A transient ischemic attack causes focal neurological signs, not a grey-out with hypotension. The low ferritin and angular cheilitis show the chronic iron deficiency, not the acute bleed."
      }
     },
     {
@@ -2066,7 +2066,7 @@
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> the throat spray numbs the gag reflex; fluids are given only once it returns, to prevent aspiration. Endoscopic treatment can perforate the stomach (severe pain, a rigid abdomen, fever) and the ulcer can rebleed in the first 72 hours (new black or maroon stool, a rising pulse, a falling blood pressure). Sedation causes drowsiness and falls.<br><br><b>Not indicated:</b> water before the gag reflex returns risks aspiration. NSAIDs caused the ulcer and are stopped for good; acetaminophen is used for pain."
+      "explanation": "<b>Indicated:</b> the throat spray numbs the gag reflex; fluids are given only once it returns, to prevent aspiration. Endoscopic treatment can perforate the stomach (severe pain, a rigid abdomen, fever) and the ulcer can rebleed in the first 72 hours (new melena or maroon stool, a rising pulse, a falling blood pressure). Sedation causes drowsiness and falls.<br><br><b>Not indicated:</b> water before the gag reflex returns risks aspiration. NSAIDs caused the ulcer and are stopped for good; acetaminophen is used for pain."
      }
     },
     {
@@ -2105,7 +2105,7 @@
         "correct": false
        }
       ],
-      "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, emptying the commode (and reporting black or maroon stool), hygiene and turning, and scheduled vital signs in a client who is now stable can be assigned. Checking the gag reflex and the abdomen are assessments; teaching is the nurse’s role; and the first walk after sedation, in a client who nearly fainted this morning, needs the nurse’s judgment at the bedside."
+      "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment, with clear instructions on what to report and when. Assessment, evaluation, teaching, medication decisions and the care of an unstable client stay with the nurse, who remains accountable for the client.<br><br>Here, emptying the commode (and reporting melena or maroon stool), hygiene and turning, and scheduled vital signs in a client who is now stable can be assigned. Checking the gag reflex and the abdomen are assessments; teaching is the nurse’s role; and the first walk after sedation, in a client who had presyncope this morning, needs the nurse’s judgment at the bedside."
      }
     }
    ]
@@ -2152,7 +2152,7 @@
         }
        ]
       },
-      "explanation": "<b>Improved:</b> endoscopic treatment stopped the bleeding, and fluids and red cells restored the volume and hemoglobin, so the pulse, blood pressure and orthostatic tolerance are back to normal.<br><br><b>No change:</b> the iron stores are still empty: red cells raise the hemoglobin but replace only a little iron. The IV iron given at 1800 refills the stores over the next weeks, and the ferritin and Hb are rechecked in 4–8 weeks."
+      "explanation": "<b>Improved:</b> endoscopic treatment stopped the bleeding, and fluids and red blood cells restored the volume and hemoglobin, so the pulse, blood pressure and orthostatic tolerance are back to normal.<br><br><b>No change:</b> the iron stores are still empty: red blood cells raise the hemoglobin but replace only a little iron. The IV iron given at 1800 refills the stores over the next weeks, and the ferritin and Hb are rechecked in 4–8 weeks."
      }
     },
     {
@@ -2187,7 +2187,7 @@
         "correct": true
        }
       ],
-      "explanation": "NSAIDs inhibit COX-1, which makes the prostaglandins that keep the stomach lining protected (mucus, bicarbonate and blood flow), so acid can erode it. Risk rises with age over 65, combined NSAIDs and aspirin, long use, high doses, and anticoagulants or steroids. H. pylori infection is the other major cause. Most iron in the body is in the red cells, so slow, hidden blood loss empties the iron stores before the anemia shows. Stress and spicy food can worsen symptoms but are not the cause. NSAIDs are avoided for good after an NSAID ulcer."
+      "explanation": "NSAIDs inhibit COX-1, which makes the prostaglandins that keep the gastric mucosa protected (mucus, bicarbonate and blood flow), so acid can erode it. Risk rises with age over 65, combined NSAIDs and aspirin, long use, high doses, and anticoagulants or steroids. H. pylori infection is the other major cause. Most iron in the body is in the red blood cells, so slow, hidden blood loss empties the iron stores before the anemia shows. Stress and spicy food can worsen symptoms but are not the cause. NSAIDs are avoided for good after an NSAID ulcer."
      }
     }
    ]

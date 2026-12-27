@@ -180,7 +180,19 @@ def photo(file, caption=None):
             for m in re.findall(r'<figure.*?</figure>', s['question'].get('explanation') or '', re.S):
                 if '/' + file in m: return re.sub(r'(<figcaption[^>]*>).*?(Photo:)', lambda k: k[1] + caption + ' ' + k[2], m, flags=re.S) if caption else m
     raise KeyError(file)
+def revise(name):
+    """--revise: rebuild additions that are already in the bank (new wording, same place). The original wording is found with the unit's
+    patch file (never rewritten here). Changes cases-data.js locally only; build_terminology_fixes.py turns the result into the patch."""
+    old = {(e['id'], e['path'][1] + 1): e for e in json.load(open(os.path.join(HERE, '..', f'rationales_{name}_patch.json'), encoding='utf-8')) if e['path'][0] == 'screens'}
+    assert set(old) == set(_adds), set(old) ^ set(_adds)
+    cases, single = bank.load(); by = {i['id']: i for i in cases}
+    for (cid, n), parts in _adds.items():
+        q = by[cid]['screens'][n - 1]['question']; e = old[(cid, n)]; added = e['after'][len(e['before']):]
+        assert q['explanation'].count(added) == 1, (cid, n)
+        q['explanation'] = q['explanation'].replace(added, ''.join(parts))
+    bank.save(cases, single); print(name, len(_adds), 'screens revised')
 def done(name, when='2026-12-27T20:00:00.000Z'):
+    if '--revise' in sys.argv: return revise(name)
     cases, single = bank.load(); patch = []; by = {i['id']: i for i in cases}
     for cid in dict.fromkeys(k[0] for k in _adds):
         it = by[cid]; scr = sorted(k[1] for k in _adds if k[0] == cid)

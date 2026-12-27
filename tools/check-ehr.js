@@ -281,7 +281,7 @@ async function advanceSelf(page) {
     for (const [i, j] of [[0, 3], [1, 2], [2, 2], [3, 2], [4, 1], [5, 2]]) await pick(`item${i}`, j);
     check(await saveForm(), 'Braden score saves');
     await openForm('line');
-    await pick('findings', 'No redness'); await pick('findings', 'Flushes easily');
+    await pick('findings', 'No erythema'); await pick('findings', 'Flushes easily');
     check(await saveForm(), 'IV site check saves');
     await openForm('io');
     await page.selectOption('#ehr-dialog [name="route"]', 'output|Urine');

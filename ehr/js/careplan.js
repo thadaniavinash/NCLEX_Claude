@@ -14,7 +14,7 @@ const DISCIPLINES = ['Nursing', 'Provider', 'Respiratory therapy', 'Pharmacy', '
 const IP_COMMUNICATION = ['Referral sent', 'Discussed at interprofessional rounds', 'Discussed by telephone', 'Plan written only'];
 
 const TEACH_LEARNERS = ['Client', 'Spouse or partner', 'Parent', 'Other family member'];
-const TEACH_READINESS = ['Alert and able to focus', 'Asks questions', 'Wants to learn', 'Tired', 'Short of breath', 'In pain', 'Anxious', 'Not interested right now', 'Needs an interpreter'];
+const TEACH_READINESS = ['Alert and able to focus', 'Asks questions', 'Wants to learn', 'Fatigued', 'Dyspneic', 'In pain', 'Anxious', 'Not interested right now', 'Needs an interpreter'];
 const TEACH_METHODS = ['Explanation', 'Demonstration', 'Return demonstration', 'Written handout', 'Video', 'Teach-back'];
 const TEACH_RESPONSE = ['Teach-back correct', 'Return demonstration correct', 'Partly understood', 'Needs more teaching', 'Declined teaching'];
 
@@ -293,7 +293,7 @@ function teachingPage() {
   return `${pageHead('Patient education', 'What the client and family have been taught', chartButton('teaching', 'Record teaching', true))}
     <section class="card"><div class="card-head"><h2>A teaching record</h2></div>
       <dl class="cp-fields">
-        <dt>Learners and readiness</dt><dd>Who you taught, and whether they could learn then (alert, in pain, tired, worried, language).</dd>
+        <dt>Learners and readiness</dt><dd>Who you taught, and whether they could learn then (alert, in pain, fatigued, anxious, language).</dd>
         <dt>Methods</dt><dd>Explain, show, let the learner try, give a handout.</dd>
         <dt>Response</dt><dd>How you know it was understood: teach-back in the learner’s own words, or a correct return demonstration.</dd>
         <dt>Follow-up</dt><dd>What needs reinforcing, and when.</dd>

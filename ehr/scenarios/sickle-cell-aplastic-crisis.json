@@ -1,12 +1,12 @@
 {
  "id": "sickle-cell-aplastic-crisis",
- "version": 4,
+ "version": 5,
  "title": "Sickle cell disease: aplastic crisis",
  "course": "NURS 1021",
  "topic": "Blood disorders: sickle cell disease",
  "draft": true,
- "authorReview": "New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff). Accuracy review (25 Dec 2026): the 0700 shift report no longer mentions the hydroxyurea hold ordered at 0720. Pregnant staff are still kept out of the room, now “according to hospital policy”: CDC guidance does not routinely exclude them.",
- "summary": "A 24-year-old with sickle cell disease is in a pain crisis, and the hemoglobin keeps falling with almost no new red cells.",
+ "authorReview": "New scenario (blood disorders: sickle cell disease). Please review: Hb 86 g/L at baseline → 61 at 0600 → 54 at 1045 with reticulocytes 0.4%; bilirubin and LDH near the client’s baseline; hydroxyurea on hold from 0720; the change at 1030 (P 134 beats/min, SpO₂ 92%, dizziness on exertion, clear chest, no fever) and the telephone orders (red cells 2 units phenotype-matched over 2 hours each, target Hb not above 100 g/L; droplet precautions; parvovirus B19 PCR and IgM; chest x-ray); hydromorphone 1.5 mg IV every 2 hours as needed; D5W with 0.45% sodium chloride at 100 mL/h; incentive spirometry every 2 hours while awake; the pregnant sister’s visit; the differential matrix. RN-focus revision (Dec 2026): the opening checkpoint rationale gained the nursing focus (activity tolerance, droplet precautions, pregnant visitors and staff). Accuracy review (25 Dec 2026): the 0700 shift report no longer mentions the hydroxyurea hold ordered at 0720. Pregnant staff are still kept out of the room, now “according to hospital policy”: CDC guidance does not routinely exclude them. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 24-year-old with sickle cell disease is in a pain crisis, and the hemoglobin keeps falling with almost no new red blood cells.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 5A-04 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.",
-  "The client has sickle cell disease (HbSS) and was admitted yesterday with a pain crisis in the back and legs and unusual tiredness. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client has sickle cell disease (HbSS) and was admitted yesterday with a pain crisis in the back and legs and unusual fatigue. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -35,7 +35,7 @@
    "day": 2,
    "time": "1030",
    "title": "A change in the client",
-   "brief": "At 1020 the client walked to the bathroom with help and came back short of breath. It is now 1030."
+   "brief": "At 1020 the client walked to the bathroom with help and came back dyspneic. It is now 1030."
   },
   {
    "id": "tp3",
@@ -45,7 +45,7 @@
    "requires": [
     "sbar"
    ],
-   "brief": "The provider was called at 1030. The first unit of red cells started at 1130. It is now 1230."
+   "brief": "The provider was called at 1030. The first unit of red blood cells started at 1130. It is now 1230."
   },
   {
    "id": "tp4",
@@ -104,7 +104,7 @@
     "Alert and oriented. Conjunctivae and palms very pale; the whites of the eyes are slightly yellow (“they are always a bit yellow”). Capillary refill under 3 seconds. No edema. Spleen not palpable.",
     "Abdomen soft, not tender; bowel sounds present. Drinking about 1 L since midnight; ate a little toast.",
     "Voided 400 mL of dark yellow urine at 0730.",
-    "The 20 G IV in the right forearm has no redness, swelling or pain; flushes easily; dressing dry and intact. D5W with 0.45% sodium chloride at 100 mL/h.",
+    "The 20 G IV in the right forearm has no erythema, edema or pain; flushes easily; dressing dry and intact. D5W with 0.45% sodium chloride at 100 mL/h.",
     "Incentive spirometer: 750 mL (the client’s best is 1500 mL). Walks to the bathroom with a steady gait but slowly; no falls.",
     "The client says, “My 4-year-old had a cold and then bright red cheeks last week. My partner is with our child today.”",
     "Due at 0800: hydroxyurea (order on hold since 0720), folic acid. Hydromorphone is available every 2 hours as needed."
@@ -124,9 +124,9 @@
    "day": 2,
    "time": "1230",
    "text": [
-    "The first unit of red cells has been running since 1130 (before: T 37.6° C, P 120 beats/min, BP 102/58 mm Hg, SpO₂ 96% on 2 L/min; at 15 minutes: T 37.6° C, P 118 beats/min, BP 104/60 mm Hg, SpO₂ 96%). A droplet precautions sign is on the door.",
+    "The first unit of red blood cells has been running since 1130 (before: T 37.6° C, P 120 beats/min, BP 102/58 mm Hg, SpO₂ 96% on 2 L/min; at 15 minutes: T 37.6° C, P 118 beats/min, BP 104/60 mm Hg, SpO₂ 96%). A droplet precautions sign is on the door.",
     "Monitor: P 110 beats/min, BP 106/62 mm Hg, SpO₂ 97% on 2 L/min by nasal cannula. Oral temperature 37.6° C. Respirations 20 breaths/min; breath sounds clear.",
-    "Alert and oriented, less dizzy at rest. Pale. No hives, itching, back pain different from the usual crisis pain, or chills.",
+    "Alert and oriented, less dizzy at rest. Pale. No urticaria, pruritus, back pain different from the usual crisis pain, or chills.",
     "Pain 5/10 after hydromorphone at 1100. Using the incentive spirometer: 900 mL.",
     "The client says, “My sister is 24 weeks pregnant and wants to visit at 1300.”",
     "Acetaminophen 1000 mg PO was due at 1200."
@@ -170,7 +170,7 @@
    "sections": [
     [
      "Reason for admission",
-     "Three days of aching pain in the lower back and both thighs like previous crises, and 4 days of unusual tiredness and shortness of breath on stairs."
+     "Three days of aching pain in the lower back and both thighs like previous crises, and 4 days of unusual fatigue and dyspnea on stairs."
     ],
     [
      "History",
@@ -178,7 +178,7 @@
     ],
     [
      "Examination",
-     "T 37.5° C, P 108 beats/min, BP 112/66 mm Hg, RR 18 breaths/min, SpO₂ 96%. Pale; mild scleral icterus; spleen not palpable. Chest clear. Tender lower back and thighs, no swelling."
+     "T 37.5° C, P 108 beats/min, BP 112/66 mm Hg, RR 18 breaths/min, SpO₂ 96%. Pale; mild scleral icterus; spleen not palpable. Chest clear. Tender lower back and thighs, no edema."
     ],
     [
      "Results",
@@ -216,7 +216,7 @@
    "sections": [
     [
      "Called at 1030",
-     "Short of breath, dizzy and tachycardic (P 134 beats/min, SpO₂ 92%) after walking to the bathroom; chest clear; no fever or chest pain."
+     "Dyspneic, dizzy and tachycardic (P 134 beats/min, SpO₂ 92%) after walking to the bathroom; chest clear; no fever or chest pain."
     ],
     [
      "Assessment",
@@ -224,7 +224,7 @@
     ],
     [
      "Plan",
-     "Red cells 2 units, phenotype-matched, each over 2 hours; aim for Hb not above 100 g/L. Droplet precautions. Parvovirus B19 PCR and IgM. Portable chest x-ray. STAT CBC and reticulocytes; repeat at 1700."
+     "Red blood cells 2 units, phenotype-matched, each over 2 hours; aim for Hb not above 100 g/L. Droplet precautions. Parvovirus B19 PCR and IgM. Portable chest x-ray. STAT CBC and reticulocytes; repeat at 1700."
     ]
    ]
   },
@@ -251,7 +251,7 @@
    "day": 1,
    "time": "1700",
    "by": "Evening nurse",
-   "text": "Admitted from the emergency department at 1600 with back and thigh pain 8/10. Hydromorphone 1.5 mg IV at 1530 in the emergency department. Very tired."
+   "text": "Admitted from the emergency department at 1600 with back and thigh pain 8/10. Hydromorphone 1.5 mg IV at 1530 in the emergency department. Severely fatigued."
   },
   {
    "day": 2,
@@ -265,7 +265,7 @@
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports aching pain 8/10 in the lower back and both thighs and extreme tiredness. Hydromorphone 1.5 mg IV given at 0800. P 112 beats/min, BP 108/64 mm Hg, SpO₂ 95% on room air, T 37.6° C. Very pale; slight scleral icterus (baseline). Chest clear. Incentive spirometer 750 mL; coached to use it 10 times every 2 hours while awake. Hydroxyurea held (order on hold). The client’s child had a rash on the cheeks last week.",
+   "text": "The client reports aching pain 8/10 in the lower back and both thighs and extreme fatigue. Hydromorphone 1.5 mg IV given at 0800. P 112 beats/min, BP 108/64 mm Hg, SpO₂ 95% on room air, T 37.6° C. Very pale; slight scleral icterus (baseline). Chest clear. Incentive spirometer 750 mL; coached to use it 10 times every 2 hours while awake. Hydroxyurea held (order on hold). The client’s child had a rash on the cheeks last week.",
    "task": "tp1"
   },
   {
@@ -273,7 +273,7 @@
    "time": "1025",
    "by": "Primary nurse",
    "role": "student",
-   "text": "After walking to the bathroom with help at 1020, the client reports a pounding heart, dizziness and shortness of breath. P 134 beats/min, BP 96/54 mm Hg, RR 26 breaths/min, SpO₂ 92% on room air, T 37.7° C. Very pale; anxious. Breath sounds clear; no chest pain or cough. Back in bed with the head raised; oxygen 2 L/min by nasal cannula started per order. Staying with the client.",
+   "text": "After walking to the bathroom with help at 1020, the client reports palpitations, dizziness and dyspnea. P 134 beats/min, BP 96/54 mm Hg, RR 26 breaths/min, SpO₂ 92% on room air, T 37.7° C. Very pale; anxious. Breath sounds clear; no chest pain or cough. Back in bed with the head raised; oxygen 2 L/min by nasal cannula started per order. Staying with the client.",
    "task": "tp2"
   },
   {
@@ -283,14 +283,14 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: short of breath, dizzy and tachycardic after walking to the bathroom: P 134 beats/min, BP 96/54 mm Hg, SpO₂ 92% on room air. Background: HbSS with a pain crisis; Hb 61 g/L at 0600 (baseline 86) with reticulocytes 0.4%; hydroxyurea on hold. The client’s child had a “slapped cheek” rash last week. Assessment: very pale, anxious; breath sounds clear; no chest pain or fever (37.7° C); SpO₂ 96% on 2 L/min. I think the anemia is getting worse quickly. Recommendation: please assess; I am asking whether the client needs a transfusion, a repeat Hb and isolation. Telephone orders received at 1035, read back and verified.",
+   "text": "Situation: dyspneic, dizzy and tachycardic after walking to the bathroom: P 134 beats/min, BP 96/54 mm Hg, SpO₂ 92% on room air. Background: HbSS with a pain crisis; Hb 61 g/L at 0600 (baseline 86) with reticulocytes 0.4%; hydroxyurea on hold. The client’s child had a “slapped cheek” rash last week. Assessment: very pale, anxious; breath sounds clear; no chest pain or fever (37.7° C); SpO₂ 96% on 2 L/min. I think the anemia is worsening quickly. Recommendation: please assess; I am asking whether the client needs a transfusion, a repeat Hb and isolation. Telephone orders received at 1035, read back and verified.",
    "task": "tp2"
   },
   {
    "day": 2,
    "time": "1130",
    "by": "Primary nurse",
-   "text": "Hb 54 g/L at 1045. Chest x-ray at 1100: no new infiltrate. Droplet precautions from 1040. First unit of red cells (phenotype-matched) started at 1130 after the bedside check."
+   "text": "Hb 54 g/L at 1045. Chest x-ray at 1100: no new infiltrate. Droplet precautions from 1040. First unit of red blood cells (phenotype-matched) started at 1130 after the bedside check."
   },
   {
    "day": 2,
@@ -320,7 +320,7 @@
    "systems": [
     [
      "Neurological",
-     "Alert and oriented; very tired."
+     "Alert and oriented; severely fatigued."
     ],
     [
      "Respiratory",
@@ -352,7 +352,7 @@
     ],
     [
      "Psychosocial",
-     "Tired."
+     "Fatigued."
     ]
    ],
    "task": "tp1",
@@ -386,7 +386,7 @@
       "Bone or limb pain"
      ],
      "Psychosocial": [
-      "Tired"
+      "Fatigued"
      ]
     },
     "avoid": {
@@ -419,7 +419,7 @@
     ],
     [
      "Respiratory",
-     "RR 26 breaths/min; short of breath; clear; oxygen started."
+     "RR 26 breaths/min; dyspneic; clear; oxygen started."
     ],
     [
      "Cardiovascular",
@@ -442,7 +442,7 @@
       "Dizziness"
      ],
      "Respiratory": [
-      "Short of breath",
+      "Dyspnea",
       "Breath sounds clear"
      ],
      "Cardiovascular": [
@@ -492,7 +492,7 @@
     ],
     [
      "Integumentary",
-     "Pale; no hives."
+     "Pale; no urticaria."
     ],
     [
      "Pain",
@@ -797,7 +797,7 @@
    "day": 1,
    "time": "1700",
    "type": "Laboratory",
-   "text": "CBC, reticulocytes, bilirubin, LDH at 0600. Group and screen with extended red cell phenotype.",
+   "text": "CBC, reticulocytes, bilirubin, LDH at 0600. Group and screen with extended red blood cell phenotype.",
    "changes": [
     {
      "day": 2,
@@ -812,7 +812,7 @@
    "time": "1035",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "Red cells 2 units, phenotype-matched (C, E, K), each over 2 hours. Consent.",
+   "text": "Red blood cells 2 units, phenotype-matched (C, E, K), each over 2 hours. Consent.",
    "changes": [
     {
      "day": 2,
@@ -1060,7 +1060,7 @@
  ],
  "sbarResponse": {
   "provider": "Internal medicine service",
-  "says": "With reticulocytes that low and a child with slapped cheek, this sounds like an aplastic crisis from parvovirus. Keep the oxygen on. Give 2 units of phenotype-matched red cells, each over 2 hours; we do not want the Hb above 100. Put the client on droplet precautions now, and send a parvovirus PCR and IgM. Get a STAT CBC and reticulocytes, repeat at 1700, and a portable chest x-ray to rule out acute chest syndrome. Vital signs every 15 minutes for the next hour. Call me for a fever of 38.5 or higher, chest pain or crackles.",
+  "says": "With reticulocytes that low and a child with slapped cheek, this sounds like an aplastic crisis from parvovirus. Keep the oxygen on. Give 2 units of phenotype-matched red blood cells, each over 2 hours; we do not want the Hb above 100. Put the client on droplet precautions now, and send a parvovirus PCR and IgM. Get a STAT CBC and reticulocytes, repeat at 1700, and a portable chest x-ray to rule out acute chest syndrome. Vital signs every 15 minutes for the next hour. Call me for a fever of 38.5 or higher, chest pain or crackles.",
   "orders": [
    "o11",
    "o12",
@@ -1295,7 +1295,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 310,
-   "note": "Red cells unit 1"
+   "note": "Red blood cells unit 1"
   },
   {
    "day": 2,
@@ -1304,7 +1304,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 305,
-   "note": "Red cells unit 2"
+   "note": "Red blood cells unit 2"
   },
   {
    "day": 2,
@@ -1341,26 +1341,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; infusing."
+     "text": "No erythema or edema; infusing."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1381,7 +1381,7 @@
      "day": 2,
      "time": "1600",
      "by": "Primary nurse",
-     "text": "No redness or swelling; used for the red cells."
+     "text": "No erythema or edema; used for the red blood cells."
     }
    ]
   }
@@ -1697,9 +1697,9 @@
    "role": "student",
    "problem": "Activity intolerance",
    "priority": 2,
-   "relatedTo": "Related to severe anemia (aplastic crisis) and too little oxygen reaching the tissues.",
-   "evidence": "P 134 beats/min, SpO₂ 92%, dizziness and shortness of breath after walking to the bathroom at 1020; Hb 54 g/L.",
-   "goal": "Through the next 48 hours, the client walks to the bathroom with P below 110 beats/min and no dizziness or shortness of breath.",
+   "relatedTo": "Related to severe anemia (aplastic crisis) and insufficient oxygen reaching the tissues.",
+   "evidence": "P 134 beats/min, SpO₂ 92%, dizziness and dyspnea after walking to the bathroom at 1020; Hb 54 g/L.",
+   "goal": "Through the next 48 hours, the client walks to the bathroom with P below 110 beats/min and no dizziness or dyspnea.",
    "interventions": [
     [
      "Check pulse, SpO₂ and dizziness before and after activity.",
@@ -1710,7 +1710,7 @@
      "Reduces oxygen demand."
     ],
     [
-     "Give red cells as ordered and check the Hb after transfusion.",
+     "Give red blood cells as ordered and check the Hb after transfusion.",
      "Restores oxygen-carrying capacity until the marrow recovers."
     ],
     [
@@ -1797,7 +1797,7 @@
     "Written handout",
     "Teach-back"
    ],
-   "content": "The virus that gave the child red cheeks stops the bone marrow from making red cells for about a week; with sickle cell disease, red cells live only 10–20 days, so the hemoglobin falls quickly. The child is no longer contagious now that the rash has appeared, but the client is contagious for about a week: masks for visitors, hand hygiene, and pregnant people (like the client’s sister) should stay away and tell their own provider about the exposure. Most adults are already immune. Report more tiredness, paleness, dizziness or shortness of breath at home.",
+   "content": "The virus that gave the child red cheeks stops the bone marrow from making red blood cells for about a week; with sickle cell disease, red blood cells live only 10–20 days, so the hemoglobin falls quickly. The child is no longer contagious now that the rash has appeared, but the client is contagious for about a week: masks for visitors, hand hygiene, and pregnant people (like the client’s sister) should stay away and tell their own provider about the exposure. Most adults are already immune. Report more tiredness, paleness, dizziness or shortness of breath at home.",
    "response": [
     "Teach-back correct"
    ],
@@ -1829,7 +1829,7 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 5A-04: T. A., MRN 0031 4472.",
    "situation": "24-year-old with HbSS in a pain crisis and a transient aplastic crisis from parvovirus B19, on droplet precautions; transfused 2 units today.",
-   "background": "Hb fell from a baseline of 86 g/L to 54 g/L at 1045 with reticulocytes 0.3%–0.4%; the child had a “slapped cheek” rash last week. At 1020: P 134 beats/min, SpO₂ 92%, dizzy and short of breath on exertion; chest clear, x-ray clear. Two phenotype-matched units 1130–1600, no reactions. Parvovirus PCR and IgM positive. Hydroxyurea on hold. Sulfa allergy.",
+   "background": "Hb fell from a baseline of 86 g/L to 54 g/L at 1045 with reticulocytes 0.3%–0.4%; the child had a “slapped cheek” rash last week. At 1020: P 134 beats/min, SpO₂ 92%, dizzy and dyspneic on exertion; chest clear, x-ray clear. Two phenotype-matched units 1130–1600, no reactions. Parvovirus PCR and IgM positive. Hydroxyurea on hold. Sulfa allergy.",
    "assessment": "At 1830: P 96 beats/min, BP 114/68 mm Hg, SpO₂ 97% on room air, T 37.3° C, RR 18 breaths/min. Pain 3/10 (hydromorphone last at 1500). Hb 74 g/L at 1700. Breath sounds clear; incentive spirometer 1250 mL. Walking to the bathroom with help without dizziness.",
    "recommendation": "Droplet precautions; no pregnant visitors; pregnant staff follow hospital policy.\nHydromorphone 1.5 mg IV every 2 hours as needed; reassess in 30 minutes; watch sedation and RR.\nIncentive spirometry every 2 hours while awake; call for T 38.5° C or higher, chest pain, crackles or SpO₂ below 95%.\nCBC and reticulocytes at 0600.",
    "synthesis": true,
@@ -1876,7 +1876,7 @@
         }
        ]
       },
-      "explanation": "<b>Aplastic crisis</b> (this client): in sickle cell disease red cells live only 10–20 days, so the marrow must work hard (reticulocytes usually 8%–10%). When a virus such as parvovirus B19 stops red cell production for a week, the hemoglobin falls quickly and reticulocytes drop to almost zero; bilirubin and LDH do not rise above baseline because no extra cells are being destroyed.<br><br><b>Hemolytic crisis:</b> faster destruction, so reticulocytes, bilirubin and LDH all rise. <b>Splenic sequestration:</b> mostly in young children (adults with HbSS usually have no working spleen); blood pools in an enlarging spleen, the marrow responds with high reticulocytes, and shock can follow quickly. <b>Iron deficiency:</b> small cells and low ferritin.<br><br><i>Nursing focus:</i> whatever the cause, a hemoglobin this low leaves little reserve, so the nurse watches for poor tolerance of activity (fast pulse, dizziness, breathlessness), helps the client to move, and reports a falling blood pressure or chest pain at once. Parvovirus B19 spreads by droplets, so droplet precautions start, and pregnant visitors and staff are kept away: the virus can harm a fetus."
+      "explanation": "<b>Aplastic crisis</b> (this client): in sickle cell disease red blood cells live only 10–20 days, so the marrow must work hard (reticulocytes usually 8%–10%). When a virus such as parvovirus B19 stops red blood cell production for a week, the hemoglobin falls quickly and reticulocytes drop to almost zero; bilirubin and LDH do not rise above baseline because no extra cells are being destroyed.<br><br><b>Hemolytic crisis:</b> faster destruction, so reticulocytes, bilirubin and LDH all rise. <b>Splenic sequestration:</b> mostly in young children (adults with HbSS usually have no working spleen); blood pools in an enlarging spleen, the marrow responds with high reticulocytes, and shock can follow quickly. <b>Iron deficiency:</b> small cells and low ferritin.<br><br><i>Nursing focus:</i> whatever the cause, a hemoglobin this low leaves little reserve, so the nurse watches for poor tolerance of activity (tachycardia, dizziness, dyspnea), helps the client to move, and reports a falling blood pressure or chest pain at once. Parvovirus B19 spreads by droplets, so droplet precautions start, and pregnant visitors and staff are kept away: the virus can harm a fetus."
      }
     },
     {
@@ -1920,21 +1920,21 @@
          ]
         },
         {
-         "text": "Shortness of breath",
+         "text": "Dyspnea",
          "correctIndices": [
           1,
           2
          ]
         },
         {
-         "text": "Fatigue, pallor and a fast heart rate",
+         "text": "Fatigue, pallor and tachycardia",
          "correctIndices": [
           2
          ]
         }
        ]
       },
-      "explanation": "<b>Vaso-occlusive crisis:</b> sickled cells block small vessels, so tissue downstream is starved of oxygen: severe pain, often in the back, limbs and chest; triggered by infection, dehydration, cold or stress.<br><br><b>Acute chest syndrome:</b> sickling in the lung vessels (often after infection, fat embolism from bone, or shallow breathing from pain): fever, chest pain, hypoxemia, shortness of breath and a new infiltrate. It is a leading cause of death, which is why incentive spirometry is used.<br><br><b>Aplastic crisis:</b> an infection, usually parvovirus B19, stops red cell production; red cells that live only 10–20 days are not replaced: a sudden fall in hemoglobin with almost no reticulocytes, fatigue, pallor, a fast heart rate and breathlessness on exertion."
+      "explanation": "<b>Vaso-occlusive crisis:</b> sickled cells occlude small vessels, so tissue downstream becomes ischemic: severe pain, often in the back, limbs and chest; triggered by infection, dehydration, cold or stress.<br><br><b>Acute chest syndrome:</b> sickling in the lung vessels (often after infection, fat embolism from bone, or shallow breathing from pain): fever, chest pain, hypoxemia, dyspnea and a new infiltrate. It is a leading cause of death, which is why incentive spirometry is used.<br><br><b>Aplastic crisis:</b> an infection, usually parvovirus B19, stops red blood cell production; red blood cells that live only 10–20 days are not replaced: a sudden fall in hemoglobin with almost no reticulocytes, fatigue, pallor, tachycardia and dyspnea on exertion."
      }
     }
    ]
@@ -1943,7 +1943,7 @@
    "id": "cj2",
    "tp": "tp2",
    "title": "A change in the client",
-   "intro": "The client came back from the bathroom short of breath and dizzy.",
+   "intro": "The client came back from the bathroom dyspneic and dizzy.",
    "questions": [
     {
      "step": 2,
@@ -2011,7 +2011,7 @@
         }
        ]
       },
-      "explanation": "With too few red cells, the heart beats faster to deliver oxygen, and any activity leads to tachycardia, dizziness and breathlessness. The very low reticulocyte count shows the marrow is not replacing cells, so the hemoglobin will keep falling.<br><br>Acute chest syndrome would bring chest pain, fever, cough or crackles and a new infiltrate; the chest is clear (the x-ray is ordered to be sure). Opioid depression causes slow, shallow breathing and drowsiness, not a rate of 26. A panic attack is a diagnosis of exclusion. The yellow sclerae are the client’s baseline hemolysis."
+      "explanation": "With too few red blood cells, the heart beats faster to deliver oxygen, and any activity leads to tachycardia, dizziness and dyspnea. The very low reticulocyte count shows the marrow is not replacing cells, so the hemoglobin will keep falling.<br><br>Acute chest syndrome would bring chest pain, fever, cough or crackles and a new infiltrate; the chest is clear (the x-ray is ordered to be sure). Opioid depression causes slow, shallow breathing and drowsiness, not a rate of 26. A panic attack is a diagnosis of exclusion. The yellow sclerae are the client’s baseline hemolysis."
      }
     },
     {
@@ -2042,11 +2042,11 @@
         "correct": true
        },
        {
-        "text": "Give an extra dose of hydromorphone for the shortness of breath",
+        "text": "Give an extra dose of hydromorphone for the dyspnea",
         "correct": false
        }
       ],
-      "explanation": "The standing order allows oxygen to keep SpO₂ at 95% or higher; low oxygen also causes more sickling. Staying with the client, resting with the head raised, keeps the client safe while the provider is called; the provider needs the vital signs, the clear chest and the low hemoglobin and reticulocytes to decide on a transfusion.<br><br>Walking increases oxygen demand. Raising the IV rate without an order risks fluid overload and acute chest syndrome, and it does not replace red cells. Hydromorphone treats pain, not breathlessness from anemia, and the next dose is not due."
+      "explanation": "The standing order allows oxygen to keep SpO₂ at 95% or higher; low oxygen also causes more sickling. Staying with the client, resting with the head raised, keeps the client safe while the provider is called; the provider needs the vital signs, the clear chest and the low hemoglobin and reticulocytes to decide on a transfusion.<br><br>Walking increases oxygen demand. Raising the IV rate without an order risks fluid overload and acute chest syndrome, and it does not replace red blood cells. Hydromorphone treats pain, not dyspnea from anemia, and the next dose is not due."
      }
     }
    ]
@@ -2055,7 +2055,7 @@
    "id": "cj3",
    "tp": "tp3",
    "title": "During the transfusion",
-   "intro": "The client is on droplet precautions, receiving red cells, and a pregnant relative wants to visit.",
+   "intro": "The client is on droplet precautions, receiving red blood cells, and a pregnant relative wants to visit.",
    "questions": [
     {
      "step": 3,
@@ -2178,7 +2178,7 @@
         "correct": true
        }
       ],
-      "explanation": "Parvovirus B19 (fifth disease, “slapped cheek” in children) infects red cell precursors in the marrow and stops production for about 7–10 days. In most people this goes unnoticed, but with sickle cell disease the red cells survive only 10–20 days, so the hemoglobin falls fast. The infection usually resolves and production restarts; reticulocytes rise first. It spreads by respiratory droplets, and infection in pregnancy can cause fetal anemia, hence the precautions and the advice to the pregnant sister. Hydroxyurea was held because it also suppresses the marrow; holding it did not cause the crisis."
+      "explanation": "Parvovirus B19 (fifth disease, “slapped cheek” in children) infects red blood cell precursors in the marrow and stops production for about 7–10 days. In most people this goes unnoticed, but with sickle cell disease the red blood cells survive only 10–20 days, so the hemoglobin falls fast. The infection usually resolves and production restarts; reticulocytes rise first. It spreads by respiratory droplets, and infection in pregnancy can cause fetal anemia, hence the precautions and the advice to the pregnant sister. Hydroxyurea was held because it also suppresses the marrow; holding it did not cause the crisis."
      }
     }
    ]

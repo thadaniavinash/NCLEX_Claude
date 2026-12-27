@@ -1,12 +1,12 @@
 {
  "id": "megaloblastic-anemia-alcohol",
- "version": 2,
+ "version": 3,
  "title": "Megaloblastic anemia and alcohol use disorder",
  "course": "NURS 1021",
  "topic": "Blood disorders: megaloblastic anemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: megaloblastic anemia). Please review: Hb 84 g/L, MCV 121 fL, folate 4.2 nmol/L, B12 168 pmol/L (low-normal), methylmalonic acid 0.62 µmol/L at 1700; WBC 3.4 and platelets 96; cyanocobalamin 1000 mcg IM daily with folic acid 1 mg daily; thiamine 100 mg IV daily then 500 mg IV every 8 hours for suspected Wernicke encephalopathy (the change at 1030: new confusion, nystagmus, truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9); magnesium sulfate 2 g IV for Mg 0.58 mmol/L; the lorazepam protocol (CIWA-Ar 10 or more); the differential matrix; teaching the brother with the client present. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the Wernicke drop-down now asks for the nurse’s first action (stay with the client, report at once) instead of the medical treatment; the B12 row is about not holding an ordered medication; a question on instructions for the sitter (UCP) was added.",
- "summary": "A 54-year-old with alcohol use disorder, a sore tongue and numb feet has a large-cell anemia, and becomes confused on the second morning.",
+ "authorReview": "New scenario (blood disorders: megaloblastic anemia). Please review: Hb 84 g/L, MCV 121 fL, folate 4.2 nmol/L, B12 168 pmol/L (low-normal), methylmalonic acid 0.62 µmol/L at 1700; WBC 3.4 and platelets 96; cyanocobalamin 1000 mcg IM daily with folic acid 1 mg daily; thiamine 100 mg IV daily then 500 mg IV every 8 hours for suspected Wernicke encephalopathy (the change at 1030: new confusion, nystagmus, truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9); magnesium sulfate 2 g IV for Mg 0.58 mmol/L; the lorazepam protocol (CIWA-Ar 10 or more); the differential matrix; teaching the brother with the client present. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the Wernicke drop-down now asks for the nurse’s first action (stay with the client, report at once) instead of the medical treatment; the B12 row is about not holding an ordered medication; a question on instructions for the sitter (UCP) was added. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 54-year-old with alcohol use disorder, glossitis (sore tongue) and numbness of the feet has macrocytic anemia, and becomes confused on the second morning.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 4C-07 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission.",
-  "The client was admitted yesterday after a fall at home, with a large-cell anemia, a sore tongue, numb feet and an unsteady gait. The client drinks alcohol daily. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client was admitted yesterday after a fall at home, with macrocytic anemia, glossitis (sore tongue), numbness of the feet and an unsteady gait. The client drinks alcohol daily. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -88,11 +88,11 @@
    "text": [
     "The client is sitting up in bed and says, “My tongue is so sore I can only drink. And my feet feel like they are wrapped in cotton.”",
     "Monitor: P 102 beats/min, regular; BP 138/84 mm Hg; SpO₂ 97% on room air. Oral temperature 37.2° C. Respirations 18 breaths/min; breath sounds clear.",
-    "Alert and oriented to person, place and time. Speech clear. A fine tremor of both hands. Numbness and tingling of both feet to the ankles; position sense reduced in the toes.",
-    "The tongue is smooth, red and sore; the corners of the mouth are cracked. Skin pale; the whites of the eyes slightly yellow. Capillary refill under 3 seconds. No edema.",
+    "Alert and oriented to person, place and time. Speech clear. A fine tremor of both hands. Paresthesia (numbness and tingling) of both feet to the ankles; position sense reduced in the toes.",
+    "Glossitis is present (the tongue is erythematous, smooth and sore); the corners of the mouth are cracked. Skin pale; the whites of the eyes slightly yellow. Capillary refill under 3 seconds. No edema.",
     "Abdomen soft, not tender; bowel sounds present. Poor appetite; drank a supplement at 0700; no nausea or vomiting.",
     "Voided 450 mL of dark yellow urine at 0730.",
-    "The 20 G IV in the left forearm has no redness, swelling or pain; flushes easily; dressing dry and intact. 0.9% sodium chloride with potassium chloride 20 mmol/L at 100 mL/h.",
+    "The 20 G IV in the left forearm has no erythema, edema or pain; flushes easily; dressing dry and intact. 0.9% sodium chloride with potassium chloride 20 mmol/L at 100 mL/h.",
     "The client fell in the kitchen last week; walks with a wide-based, unsteady gait, holding on to the furniture. Got up alone to the bathroom twice overnight.",
     "Last drink: Day 1 at 0500 (“about 8 beers a day”). CIWA-Ar score at 0700: 6.",
     "Due at 0800: thiamine, cyanocobalamin (IM), folic acid, multivitamin."
@@ -104,7 +104,7 @@
    "text": [
     "At 1020 the bed alarm sounded: the client was sitting on the edge of the bed, swaying, and said, “I have to get to work, the truck is waiting.” The client was guided back into bed without a fall.",
     "Oriented to person only. Speech clear. Cannot sit upright without support (sways to both sides). Jerking eye movements (nystagmus) when looking to either side; the client says, “I see two of you.”",
-    "Monitor: P 112 beats/min, BP 146/88 mm Hg, SpO₂ 96% on room air. Oral temperature 37.4° C. Respirations 20 breaths/min. Mild sweating; tremor unchanged. CIWA-Ar score: 9.",
+    "Monitor: P 112 beats/min, BP 146/88 mm Hg, SpO₂ 96% on room air. Oral temperature 37.4° C. Respirations 20 breaths/min. Mild diaphoresis; tremor unchanged. CIWA-Ar score: 9.",
     "Capillary blood glucose: 5.4 mmol/L.",
     "Moves all limbs; grips equal. No facial droop."
    ]
@@ -157,7 +157,7 @@
    "sections": [
     [
      "Reason for admission",
-     "Fall at home; 3 months of tiredness, a sore tongue, numb feet and unsteady walking."
+     "Fall at home; 3 months of fatigue, glossitis (sore tongue), numbness of the feet and unsteady walking."
     ],
     [
      "History",
@@ -186,7 +186,7 @@
    "sections": [
     [
      "Called at 1030",
-     "New confusion (oriented to person only), nystagmus, double vision and truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness."
+     "New confusion (oriented to person only), nystagmus, diplopia and truncal ataxia; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness."
     ],
     [
      "Assessment",
@@ -210,21 +210,21 @@
    "day": 2,
    "time": "0300",
    "by": "Night nurse",
-   "text": "CIWA-Ar 12 (tremor, sweating, anxiety). Lorazepam 2 mg PO given per protocol. Found walking to the bathroom alone; returned to bed. Bed alarm on."
+   "text": "CIWA-Ar 12 (tremor, diaphoresis, anxiety). Lorazepam 2 mg PO given per protocol. Found walking to the bathroom alone; returned to bed. Bed alarm on."
   },
   {
    "day": 2,
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 54-year-old in 4C-07 with a large-cell anemia, a sore tongue and numb feet, admitted after a fall. Background: alcohol use disorder, last drink Day 1 at 0500; no known allergies. Assessment: CIWA-Ar 12 at 0300 (lorazepam 2 mg), 6 at 0700; got up alone twice overnight; oriented. Recommendation: thiamine, B12, folic acid and multivitamin at 0800; keep the bed alarm on; CIWA-Ar every 4 hours."
+   "text": "Situation: 54-year-old in 4C-07 with macrocytic anemia, glossitis (sore tongue) and numbness of the feet, admitted after a fall. Background: alcohol use disorder, last drink Day 1 at 0500; no known allergies. Assessment: CIWA-Ar 12 at 0300 (lorazepam 2 mg), 6 at 0700; got up alone twice overnight; oriented. Recommendation: thiamine, B12, folic acid and multivitamin at 0800; keep the bed alarm on; CIWA-Ar every 4 hours."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports a sore tongue and numb feet. Oriented to person, place and time; fine hand tremor; CIWA-Ar 6 at 0700. P 102 beats/min, BP 138/84 mm Hg, T 37.2° C. Smooth, red tongue; cracked corners of the mouth; pale; slight scleral icterus. Numbness and tingling of both feet; wide-based, unsteady gait. Thiamine, cyanocobalamin (IM, left deltoid), folic acid and multivitamin given. Bed low, bed alarm on, call bell and urinal within reach; reminded to call before getting up.",
+   "text": "The client reports glossitis (sore tongue) and numbness of the feet. Oriented to person, place and time; fine hand tremor; CIWA-Ar 6 at 0700. P 102 beats/min, BP 138/84 mm Hg, T 37.2° C. Smooth, red tongue; cracked corners of the mouth; pale; slight scleral icterus. Paresthesia (numbness and tingling) of both feet; wide-based, unsteady gait. Thiamine, cyanocobalamin (IM, left deltoid), folic acid and multivitamin given. Bed low, bed alarm on, call bell and urinal within reach; reminded to call before getting up.",
    "task": "tp1"
   },
   {
@@ -232,7 +232,7 @@
    "time": "1025",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Bed alarm at 1020: client sitting on the edge of the bed, swaying, saying the truck is waiting. Guided back to bed; no fall. Oriented to person only (oriented to all three at 0830). Nystagmus on looking to either side; double vision; cannot sit without support. P 112 beats/min, BP 146/88 mm Hg, T 37.4° C, SpO₂ 96%. Mild sweating, tremor unchanged; CIWA-Ar 9. Glucose 5.4 mmol/L. Moves all limbs; no facial droop. Staying with the client.",
+   "text": "Bed alarm at 1020: client sitting on the edge of the bed, swaying, saying the truck is waiting. Guided back to bed; no fall. Oriented to person only (oriented to all three at 0830). Nystagmus on looking to either side; diplopia; cannot sit without support. P 112 beats/min, BP 146/88 mm Hg, T 37.4° C, SpO₂ 96%. Mild diaphoresis, tremor unchanged; CIWA-Ar 9. Glucose 5.4 mmol/L. Moves all limbs; no facial droop. Staying with the client.",
    "task": "tp2"
   },
   {
@@ -242,7 +242,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: new confusion since 0830 (oriented to person only), nystagmus, double vision and swaying when sitting. Background: macrocytic anemia with folate deficiency and a low-normal B12; alcohol use disorder, last drink 29 hours ago; thiamine 100 mg IV at 0800; Mg 0.58 mmol/L yesterday. Assessment: P 112 beats/min, BP 146/88 mm Hg, T 37.4° C; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness. I am concerned about Wernicke encephalopathy. Recommendation: please assess; I am asking about more thiamine, magnesium and a sitter. Telephone orders received at 1035, read back and verified.",
+   "text": "Situation: new confusion since 0830 (oriented to person only), nystagmus, diplopia and swaying when sitting. Background: macrocytic anemia with folate deficiency and a low-normal B12; alcohol use disorder, last drink 29 hours ago; thiamine 100 mg IV at 0800; Mg 0.58 mmol/L yesterday. Assessment: P 112 beats/min, BP 146/88 mm Hg, T 37.4° C; glucose 5.4 mmol/L; CIWA-Ar 9; no focal weakness. I am concerned about Wernicke encephalopathy. Recommendation: please assess; I am asking about more thiamine, magnesium and a sitter. Telephone orders received at 1035, read back and verified.",
    "task": "tp2"
   },
   {
@@ -256,7 +256,7 @@
    "time": "1230",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Thiamine 500 mg IV given at 1200. Oriented to person only; calm; nystagmus on looking to the side; sways when sitting. P 104 beats/min, BP 140/84 mm Hg. CIWA-Ar 7. Sitter at the bedside. Lunch changed to soft, cool, bland foods (the client could not eat toast, juice and chili because of the sore tongue).",
+   "text": "Thiamine 500 mg IV given at 1200. Oriented to person only; calm; nystagmus on looking to the side; sways when sitting. P 104 beats/min, BP 140/84 mm Hg. CIWA-Ar 7. Sitter at the bedside. Lunch changed to soft, cool, bland foods (the client could not eat toast, juice and chili because of the glossitis).",
    "task": "tp3"
   },
   {
@@ -279,7 +279,7 @@
    "systems": [
     [
      "Neurological",
-     "Alert, oriented; fine tremor; numbness and tingling of both feet."
+     "Alert, oriented; fine tremor; paresthesia (numbness and tingling) of both feet."
     ],
     [
      "Respiratory",
@@ -291,7 +291,7 @@
     ],
     [
      "Gastrointestinal",
-     "Sore, smooth, red tongue; poor appetite; abdomen soft."
+     "Glossitis (sore, smooth, red tongue); poor appetite; abdomen soft."
     ],
     [
      "Genitourinary",
@@ -312,7 +312,7 @@
      "Neurological": [
       "Alert",
       "Oriented to person, place and time",
-      "Numbness or tingling"
+      "Paresthesia (numbness or tingling)"
      ],
      "Respiratory": [
       "Unlaboured",
@@ -323,7 +323,7 @@
       "No edema"
      ],
      "Gastrointestinal": [
-      "Sore, smooth tongue",
+      "Glossitis (smooth, sore tongue)",
       "Poor appetite"
      ],
      "Genitourinary": [
@@ -347,7 +347,7 @@
       "Petechiae"
      ],
      "Gastrointestinal": [
-      "Black or bloody stool"
+      "Melena or hematochezia"
      ]
     }
    }
@@ -361,7 +361,7 @@
    "systems": [
     [
      "Neurological",
-     "Confused, oriented to person only; nystagmus; double vision; moves all limbs."
+     "Confused, oriented to person only; nystagmus; diplopia; moves all limbs."
     ],
     [
      "Musculoskeletal",
@@ -369,7 +369,7 @@
     ],
     [
      "Integumentary",
-     "Mild sweating."
+     "Mild diaphoresis."
     ],
     [
      "Psychosocial",
@@ -414,7 +414,7 @@
     ],
     [
      "Gastrointestinal",
-     "Sore tongue; poor appetite."
+     "Glossitis; poor appetite."
     ],
     [
      "Musculoskeletal",
@@ -432,7 +432,7 @@
       "Confused"
      ],
      "Gastrointestinal": [
-      "Sore, smooth tongue",
+      "Glossitis (smooth, sore tongue)",
       "Poor appetite"
      ],
      "Psychosocial": [
@@ -474,7 +474,7 @@
     "expect": {
      "Neurological": [
       "Alert",
-      "Numbness or tingling"
+      "Paresthesia (numbness or tingling)"
      ],
      "Musculoskeletal": [
       "Unsteady gait"
@@ -1289,26 +1289,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; infusing."
+     "text": "No erythema or edema; infusing."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1319,7 +1319,7 @@
      "day": 2,
      "time": "1600",
      "by": "Primary nurse",
-     "text": "No redness or swelling; infusing."
+     "text": "No erythema or edema; infusing."
     }
    ]
   }
@@ -1466,7 +1466,7 @@
  "teachingTopics": [
   "Why B12 and folic acid are both needed",
   "Thiamine and alcohol",
-  "Eating with a sore tongue",
+  "Eating with glossitis (sore tongue)",
   "Folate-rich foods",
   "Preventing falls at home",
   "Getting help to stop drinking"
@@ -1480,7 +1480,7 @@
    "role": "student",
    "problem": "Risk for falls",
    "priority": 1,
-   "relatedTo": "Risk factors: fall last week, numb feet with poor position sense, wide-based unsteady gait, Hb 84 g/L, alcohol withdrawal, lorazepam overnight, gets up alone (Morse 125).",
+   "relatedTo": "Risk factors: fall last week, numbness of the feet with poor position sense, wide-based unsteady gait, Hb 84 g/L, alcohol withdrawal, lorazepam overnight, gets up alone (Morse 125).",
    "evidence": "",
    "goal": "Through the shift, the client has no falls and calls for help before getting up.",
    "interventions": [
@@ -1524,13 +1524,13 @@
    "role": "student",
    "problem": "Imbalanced nutrition: less than body requirements",
    "priority": 2,
-   "relatedTo": "Related to alcohol replacing meals and a sore tongue that makes eating painful.",
-   "evidence": "Lost about 8 kg in 6 months; folate 4.2 nmol/L; smooth, red, sore tongue; pushed away lunch.",
+   "relatedTo": "Related to alcohol replacing meals and glossitis (sore tongue) that makes eating painful.",
+   "evidence": "Lost about 8 kg in 6 months; folate 4.2 nmol/L; glossitis (smooth, sore tongue); pushed away lunch.",
    "goal": "By discharge, the client eats at least half of each meal and drinks 2 supplements a day.",
    "interventions": [
     [
      "Offer soft, cool, bland foods; avoid hot, spicy and acidic foods.",
-     "Less pain from the sore tongue."
+     "Less pain from the glossitis."
     ],
     [
      "Mouth care with a soft brush and saline rinses; no alcohol-based mouthwash.",
@@ -1580,7 +1580,7 @@
    "by": "Primary nurse",
    "discipline": "Dietitian",
    "communication": "Discussed at interprofessional rounds",
-   "problem": "Poor intake, folate deficiency, sore tongue.",
+   "problem": "Poor intake, folate deficiency, glossitis.",
    "goal": "Half of each meal and 2 supplements a day.",
    "plan": "Soft, cool diet; supplements twice daily; folate-rich food list for home."
   },
@@ -1617,7 +1617,7 @@
    "readiness": [
     "Asks questions",
     "Wants to learn",
-    "Tired"
+    "Fatigued"
    ],
    "barriers": "The client is still confused; the brother will help after discharge. Kept it short and will repeat it with the client tomorrow.",
    "methods": [
@@ -1625,7 +1625,7 @@
     "Written handout",
     "Teach-back"
    ],
-   "content": "Heavy drinking and little food used up folate and thiamine; the B12 level is also low enough to matter. Without folate and B12 the bone marrow makes large, faulty red cells. Folic acid alone could fix the blood count while the nerves in the feet keep getting worse, so B12 shots are given with it. Thiamine prevents and treats the brain problem causing the confusion and unsteadiness. The blood count improves over weeks; the numbness may improve slowly or not completely. Stopping alcohol and eating regular meals prevent it from coming back.",
+   "content": "Heavy drinking and little food used up folate and thiamine; the B12 level is also low enough to matter. Without folate and B12 the bone marrow makes large, faulty red blood cells. Folic acid alone could fix the blood count while the nerves in the feet keep getting worse, so B12 shots are given with it. Thiamine prevents and treats the brain problem causing the confusion and unsteadiness. The blood count improves over weeks; the numbness may improve slowly or not completely. Stopping alcohol and eating regular meals prevent it from coming back.",
    "response": [
     "Teach-back correct"
    ],
@@ -1657,7 +1657,7 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 4C-07: J. M., MRN 0019 8835.",
    "situation": "54-year-old with megaloblastic anemia (folate and B12) and alcohol use disorder who developed probable Wernicke encephalopathy at 1020; improving on high-dose thiamine.",
-   "background": "Admitted Day 1 after a fall; Hb 84 g/L, MCV 120 fL, folate 4.2 nmol/L, B12 168 pmol/L, methylmalonic acid 0.62 µmol/L (B12 deficiency too). Sore tongue, numb feet, wide-based gait. Last drink Day 1 at 0500; lorazepam 2 mg at 0300 (CIWA-Ar 12). At 1020 confused, nystagmus, truncal ataxia; glucose 5.4 mmol/L. Thiamine 500 mg IV at 1200; Mg 2 g IV 1100–1300 (Mg 0.78 at 1500). B12 IM, folic acid and multivitamin given at 0800. No allergies.",
+   "background": "Admitted Day 1 after a fall; Hb 84 g/L, MCV 120 fL, folate 4.2 nmol/L, B12 168 pmol/L, methylmalonic acid 0.62 µmol/L (B12 deficiency too). Glossitis, numbness of the feet, wide-based gait. Last drink Day 1 at 0500; lorazepam 2 mg at 0300 (CIWA-Ar 12). At 1020 confused, nystagmus, truncal ataxia; glucose 5.4 mmol/L. Thiamine 500 mg IV at 1200; Mg 2 g IV 1100–1300 (Mg 0.78 at 1500). B12 IM, folic acid and multivitamin given at 0800. No allergies.",
    "assessment": "At 1830: P 94 beats/min, BP 132/80 mm Hg, T 37.0° C, SpO₂ 97%. Oriented to person and place; nystagmus only on far gaze; stands with two people. CIWA-Ar 4. Eating soft foods. Sitter at the bedside.",
    "recommendation": "Thiamine 500 mg IV at 2000 and 0400; no dextrose fluids before thiamine.\nNeurological checks every 2 hours; CIWA-Ar every 4 hours (lorazepam for 10 or more); call for a seizure, CIWA-Ar 20 or more or worse confusion.\nSitter and bed alarm; two people for transfers.\nSoft, cool foods; social work and dietitian tomorrow.",
    "synthesis": true,
@@ -1687,24 +1687,24 @@
        ],
        "rows": [
         {
-         "text": "Craves ice, spoon-shaped nails, cracks at the corners of the mouth, heavy periods; Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
+         "text": "Craves ice, koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), menorrhagia (heavy menstrual bleeding); Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
          "correctIndex": 1
         },
         {
-         "text": "This client: Smooth, sore, red tongue, numb feet, wide-based unsteady gait, drinks 8 beers a day; Hb 84 g/L, MCV 121 fL, folate low",
+         "text": "This client: Glossitis (smooth, sore, red tongue), numbness of the feet, wide-based unsteady gait, drinks 8 beers a day; Hb 84 g/L, MCV 121 fL, folate low",
          "correctIndex": 0
         },
         {
-         "text": "On hemodialysis, itchy skin, swollen ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
+         "text": "On hemodialysis, pruritic skin, edematous ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
          "correctIndex": 3
         },
         {
-         "text": "Fever, petechiae on the legs, gums that bleed when brushing; Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L",
+         "text": "Fever, petechiae on the legs, gingival bleeding with brushing; Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L",
          "correctIndex": 2
         }
        ]
       },
-      "explanation": "<b>Megaloblastic anemia</b> (this client): without folate or B12 the cells cannot make DNA, so they grow large (MCV above 100 fL) and many die in the marrow. Alcohol use and a poor diet cause folate deficiency; B12 deficiency adds nerve damage (numb feet, poor position sense, unsteady gait). <i>Nursing focus:</i> the unsteady gait and numb feet put the client at high risk for falls; the sore tongue makes eating painful (soft, cool, bland food, gentle mouth care); folic acid and B12 are given as ordered, and the alcohol use is part of the plan of care.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow makes too few cells of every kind: tiredness and pallor (red cells), infection with fever (neutrophils), petechiae and bleeding gums (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
+      "explanation": "<b>Megaloblastic anemia</b> (this client): without folate or B12 the cells cannot make DNA, so they grow large (MCV above 100 fL) and many undergo apoptosis in the marrow. Alcohol use and a poor diet cause folate deficiency; B12 deficiency adds nerve damage (numbness of the feet, poor position sense, unsteady gait). <i>Nursing focus:</i> the unsteady gait and numbness of the feet put the client at high risk for falls; the glossitis makes eating painful (soft, cool, bland food, gentle mouth care); folic acid and B12 are given as ordered, and the alcohol use is part of the plan of care.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), microcytic, hypochromic (small, pale) cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, menstrual blood loss, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow produces insufficient cells of every line: fatigue and pallor (red blood cells), infection with fever (neutrophils), petechiae and gingival bleeding (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with renal failure, whose kidneys produce insufficient erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     }
    ]
@@ -1781,7 +1781,7 @@
         }
        ]
       },
-      "explanation": "Confusion, abnormal eye movements (nystagmus, double vision) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from a lack of thiamine, common with heavy drinking and poor eating. It is an emergency that can leave lasting memory loss, so the nurse keeps the confused, unsteady client safe (stays at the bedside, bed low, alarm on) and reports the change to the provider at once with SBAR. The nurse anticipates an order for high-dose IV thiamine and makes sure no glucose-containing fluid is started before it: glucose uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work, so the low magnesium is part of the report.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia, so juice is not needed. A CIWA-Ar of 9 is below the protocol threshold of 10, so lorazepam is not indicated by the protocol, and withdrawal delirium brings severe tremor, sweating, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke."
+      "explanation": "Confusion, abnormal eye movements (nystagmus, diplopia) and ataxia are the classic signs of Wernicke encephalopathy, brain damage from thiamine deficiency, common with heavy drinking and poor eating. It is an emergency that can leave lasting memory loss, so the nurse keeps the confused, unsteady client safe (stays at the bedside, bed low, alarm on) and reports the change to the provider at once with SBAR. The nurse anticipates an order for high-dose IV thiamine and makes sure no glucose-containing fluid is started before it: glucose uses up the little thiamine left and can make the damage worse. Magnesium is needed for thiamine to work, so the low magnesium is part of the report.<br><br>The glucose of 5.4 mmol/L rules out hypoglycemia, so juice is not needed. A CIWA-Ar of 9 is below the protocol threshold of 10, so lorazepam is not indicated by the protocol, and withdrawal delirium brings severe tremor, diaphoresis, agitation and hallucinations, usually 48–96 hours after the last drink. There is no facial droop or limb weakness to suggest a stroke."
      }
     },
     {
@@ -1799,14 +1799,14 @@
        ],
        "rows": [
         {
-         "text": "Large red cells (MCV above 100 fL)",
+         "text": "Large red blood cells (MCV above 100 fL)",
          "correctIndices": [
           0,
           1
          ]
         },
         {
-         "text": "A smooth, sore, red tongue",
+         "text": "Glossitis (smooth, sore, red tongue)",
          "correctIndices": [
           0,
           1
@@ -1846,7 +1846,7 @@
         }
        ]
       },
-      "explanation": "<b>Folate and B12 deficiency</b> both stop DNA synthesis in dividing cells: large red cells and a smooth, sore tongue. Both raise homocysteine; only B12 deficiency raises methylmalonic acid, because B12 alone is needed to convert it. Folate deficiency is common with alcohol use and a poor diet; B12 deficiency comes mainly from poor absorption (pernicious anemia, with no intrinsic factor; stomach or bowel surgery; metformin), and it also damages nerves.<br><br><b>Wernicke encephalopathy:</b> a lack of thiamine (common with heavy alcohol use and a poor diet) starves brain cells of energy: confusion, eye movement problems and ataxia."
+      "explanation": "<b>Folate and B12 deficiency</b> both stop DNA synthesis in dividing cells: large red blood cells and glossitis (smooth, sore tongue). Both raise homocysteine; only B12 deficiency raises methylmalonic acid, because B12 alone is needed to convert it. Folate deficiency is common with alcohol use and a poor diet; B12 deficiency comes mainly from poor absorption (pernicious anemia, with no intrinsic factor; gastric or bowel surgery; metformin), and it also damages nerves.<br><br><b>Wernicke encephalopathy:</b> thiamine deficiency (common with heavy alcohol use and a poor diet) starves brain cells of energy: confusion, eye movement problems and ataxia."
      }
     }
    ]
@@ -1896,7 +1896,7 @@
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> B12 is given with folic acid, as ordered, until B12 deficiency is ruled out, because folic acid alone can correct the anemia while the nerve damage from B12 deficiency goes on. A smooth, sore tongue (glossitis) hurts with hot, spicy or acidic food. A confused client with poor balance needs constant observation to prevent falls.<br><br><b>Not indicated:</b> the nurse does not hold an ordered medication to wait for a result unless the order says so; holding the B12 while folic acid is given risks the nerves. If the nurse is unsure about an order, the nurse clarifies it with the provider or pharmacist before the dose. Alcohol-based mouthwash stings and dries the sore mouth. Walking alone with ataxia and numb feet leads to falls."
+      "explanation": "<b>Indicated:</b> B12 is given with folic acid, as ordered, until B12 deficiency is ruled out, because folic acid alone can correct the anemia while the nerve damage from B12 deficiency goes on. Glossitis (smooth, sore tongue) hurts with hot, spicy or acidic food. A confused client with poor balance needs constant observation to prevent falls.<br><br><b>Not indicated:</b> the nurse does not hold an ordered medication to wait for a result unless the order says so; holding the B12 while folic acid is given risks the nerves. If the nurse is unsure about an order, the nurse clarifies it with the provider or pharmacist before the dose. Alcohol-based mouthwash irritates and dries the inflamed oral mucosa. Walking alone with ataxia and numbness of the feet leads to falls."
      }
     },
     {
@@ -1915,7 +1915,7 @@
         "correct": false
        },
        {
-        "text": "Tell the nurse at once about new shaking, sweating, seeing things or more confusion",
+        "text": "Tell the nurse at once about new shaking, diaphoresis, hallucinations or more confusion",
         "correct": true
        },
        {
@@ -1935,7 +1935,7 @@
         "correct": true
        }
       ],
-      "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment: staying close to prevent falls, keeping the environment safe, helping with hygiene, and reporting what the sitter sees. The nurse gives clear instructions on what to report and when (new tremor, sweating, hallucinations or worse confusion can mean alcohol withdrawal or a worsening Wernicke encephalopathy).<br><br>Assessing the eye movements, deciding on a protocol medication and teaching the family need nursing knowledge and judgment, so they stay with the nurse. The nurse remains accountable for the client and checks on the client and the sitter regularly."
+      "explanation": "The nurse can assign a UCP tasks that are routine, have a predictable outcome and need no nursing judgment: staying close to prevent falls, keeping the environment safe, helping with hygiene, and reporting what the sitter sees. The nurse gives clear instructions on what to report and when (new tremor, diaphoresis, hallucinations or worse confusion can mean alcohol withdrawal or a worsening Wernicke encephalopathy).<br><br>Assessing the eye movements, deciding on a protocol medication and teaching the family need nursing knowledge and judgment, so they stay with the nurse. The nurse remains accountable for the client and checks on the client and the sitter regularly."
      }
     }
    ]

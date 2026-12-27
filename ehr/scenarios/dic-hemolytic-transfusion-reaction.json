@@ -1,12 +1,12 @@
 {
  "id": "dic-hemolytic-transfusion-reaction",
- "version": 3,
+ "version": 4,
  "title": "DIC after a hemolytic transfusion reaction",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints. Accuracy review (25 Dec 2026): the dark red urine is charted at 0918, the time of the note; the blood loss during surgery is 1200 mL (it was 650), which fits the fall in hemoglobin from 128 to 74 g/L.",
- "summary": "The day after a hip replacement, a 58-year-old client receives red cells of the wrong group because of a mislabelled sample; an acute hemolytic reaction leads to DIC.",
+ "authorReview": "New scenario (blood disorders, DIC 4 of 4: transfusion complication). Please review: the error chain (group and screen drawn at 0630 from the client in the next bed and labelled at the desk; no second group-check sample), the reaction at 0915 and the answer-key transfusion record (signs and the nine actions; resuming or slowing the transfusion costs a point), the telephone orders at 0935 (fluids to keep urine output about 100 mL/h, furosemide 40 mg IV at 1100, hemolysis and DIC tests, enoxaparin on hold, red cells only after a new sample), the laboratory trend (platelets 210 → 92 → 104, fibrinogen 3.6 → 1.3 → 2.0 g/L, LDH 680, haptoglobin below 0.1 g/L, DAT positive, creatinine 72 → 118 → 126), the safety event report and disclosure by the surgeon, the physiotherapy entry, and the four checkpoints. Accuracy review (25 Dec 2026): the dark red urine is charted at 0918, the time of the note; the blood loss during surgery is 1200 mL (it was 650), which fits the fall in hemoglobin from 128 to 74 g/L. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "The day after a hip replacement, a 58-year-old client receives red blood cells of the wrong group because of a mislabelled sample; an acute hemolytic reaction leads to DIC.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 7B-09 on the orthopedic unit with the client’s primary nurse, from 0700 to 1900 on the day after an elective total hip replacement.",
-  "The client’s hemoglobin this morning is 74 g/L and the surgeon has ordered a red cell transfusion. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client’s hemoglobin this morning is 74 g/L and the surgeon has ordered a red blood cell transfusion. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -92,7 +92,7 @@
     "Alert and oriented. Skin pale, warm and dry; conjunctivae pale. Capillary refill under 3 seconds; pedal pulses palpable; no edema.",
     "Right hip dressing dry and intact; the incision edges are approximated. Abduction pillow in place. Toes warm and pink, moves and feels the right foot.",
     "Voiding clear yellow urine (catheter removed at 0600); 300 mL at 0700. Bowel sounds present; ate half the breakfast.",
-    "The 20 G IV in the left forearm has no redness, swelling or pain; it flushes easily; the dressing is dry and intact.",
+    "The 20 G IV in the left forearm has no erythema, edema or pain; it flushes easily; the dressing is dry and intact.",
     "The client has not fallen, uses a walker with one person, and knows to call for help. Turns with help; skin intact.",
     "Enoxaparin 40 mg subcut is due at 0800. The client signed the transfusion consent with the surgeon at 0745."
    ]
@@ -104,7 +104,7 @@
     "You and the primary nurse checked the unit at the bedside at 0855 against the order, the wristband and the issue label: everything matched (unit group A Rh positive, the client’s group on the label A Rh positive). You started it at 0900 at 120 mL/h through the left forearm IV.",
     "Before the transfusion (0855): T 37.0° C, P 96 beats/min, RR 18 breaths/min, BP 118/70 mm Hg, SpO₂ 97% on room air.",
     "At 0915 the client is shivering and says, “My back hurts, my chest feels tight, and I feel like something terrible is happening.” About 30 mL has run in.",
-    "At 0915: T 38.9° C, P 128 beats/min, RR 26 breaths/min, BP 88/50 mm Hg, SpO₂ 92% on room air. Flushed face; skin clammy.",
+    "At 0915: T 38.9° C, P 128 beats/min, RR 26 breaths/min, BP 88/50 mm Hg, SpO₂ 92% on room air. Flushed face; skin diaphoretic.",
     "The primary nurse stopped the transfusion at 0916, disconnected the blood set, and hung 0.9% sodium chloride with new tubing; you stayed with the client, raised the head of the bed slightly and applied oxygen at 2 L/min. The client voided 80 mL of dark red urine at 0918.",
     "The label and the client’s identity were checked again at 0918: they match. The bag and blood set were sealed for the blood bank."
    ]
@@ -145,7 +145,7 @@
    "text": [
     "The client is resting. Hip pain 2/10.",
     "Monitor: P 90 beats/min, BP 122/72 mm Hg, SpO₂ 97% on room air. Oral temperature 37.3° C. Respirations 16 breaths/min; clear.",
-    "Hip dressing mark unchanged. No new bruising or petechiae. Urine amber, 100–120 mL/h; 440 mL in the bag at 1800 (since 1400)."
+    "Hip dressing mark unchanged. No new ecchymosis or petechiae. Urine amber, 100–120 mL/h; 440 mL in the bag at 1800 (since 1400)."
    ]
   }
  ],
@@ -188,7 +188,7 @@
     ],
     [
      "Plan",
-     "Transfuse 1 unit of red cells over 2 hours; consent obtained. Repeat CBC at 1400. Physiotherapy after the transfusion."
+     "Transfuse 1 unit of red blood cells over 2 hours; consent obtained. Repeat CBC at 1400. Physiotherapy after the transfusion."
     ]
    ]
   },
@@ -201,7 +201,7 @@
    "sections": [
     [
      "Called at 0920",
-     "Fever, chills, back pain, chest tightness and a sense of doom 15 minutes into the red cell transfusion; BP 88/50 mm Hg, P 128 beats/min; dark red urine."
+     "Fever, chills, back pain, chest tightness and a sense of doom 15 minutes into the red blood cell transfusion; BP 88/50 mm Hg, P 128 beats/min; dark red urine."
     ],
     [
      "Assessment",
@@ -213,7 +213,7 @@
     ],
     [
      "Plan",
-     "Fluids for urine output about 100 mL/h; furosemide; hemolysis and DIC tests; internal medicine consult. No further red cells except group O, crossmatched on the new sample. Disclosure to the client and family by me today."
+     "Fluids for urine output about 100 mL/h; furosemide; hemolysis and DIC tests; internal medicine consult. No further red blood cells except group O, crossmatched on the new sample. Disclosure to the client and family by me today."
     ]
    ]
   },
@@ -226,7 +226,7 @@
    "sections": [
     [
      "Results at 1030",
-     "Hb 66 g/L, platelets 92 × 10⁹/L, INR 1.6, aPTT 39 s, fibrinogen 1.3 g/L, D-dimer 7800 µg/L. DAT positive (anti-A on the red cells). LDH 680 U/L, haptoglobin below 0.1 g/L, bilirubin 44 µmol/L, potassium 5.3 mmol/L, creatinine 118 µmol/L. Urine dipstick large blood with no red cells on microscopy (hemoglobinuria)."
+     "Hb 66 g/L, platelets 92 × 10⁹/L, INR 1.6, aPTT 39 s, fibrinogen 1.3 g/L, D-dimer 7800 µg/L. DAT positive (anti-A on the red blood cells). LDH 680 U/L, haptoglobin below 0.1 g/L, bilirubin 44 µmol/L, potassium 5.3 mmol/L, creatinine 118 µmol/L. Urine dipstick large blood with no red blood cells on microscopy (hemoglobinuria)."
     ],
     [
      "Assessment",
@@ -234,7 +234,7 @@
     ],
     [
      "Plan",
-     "Cryoprecipitate 10 units now (fibrinogen 1.3 with bleeding). Group O red cells 1 unit, crossmatched on the 0935 sample, after the cryoprecipitate. Continue 0.9% sodium chloride 200 mL/h, urine output target 100 mL/h. Hold enoxaparin. CBC, INR, aPTT, fibrinogen, potassium and creatinine at 1330 and 2000. Repeat ECG if potassium above 5.5."
+     "Cryoprecipitate 10 units now (fibrinogen 1.3 with bleeding). Group O red blood cells 1 unit, crossmatched on the 0935 sample, after the cryoprecipitate. Continue 0.9% sodium chloride 200 mL/h, urine output target 100 mL/h. Hold enoxaparin. CBC, INR, aPTT, fibrinogen, potassium and creatinine at 1330 and 2000. Repeat ECG if potassium above 5.5."
     ]
    ]
   },
@@ -278,7 +278,7 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 58-year-old in 7B-09, day 1 after a right total hip replacement, with an Hb of 74 g/L and dizziness when sitting up. Background: no previous transfusions; group and screen drawn at 0630 by the laboratory assistant; the surgeon will see the client about a transfusion. Assessment: BP 118/70 mm Hg lying; pain 3/10; voided after the catheter came out; dressing dry. Recommendation: red cells likely this morning; enoxaparin due at 0800; up with physiotherapy after the transfusion."
+   "text": "Situation: 58-year-old in 7B-09, day 1 after a right total hip replacement, with an Hb of 74 g/L and dizziness when sitting up. Background: no previous transfusions; group and screen drawn at 0630 by the laboratory assistant; the surgeon will see the client about a transfusion. Assessment: BP 118/70 mm Hg lying; pain 3/10; voided after the catheter came out; dressing dry. Recommendation: red blood cells likely this morning; enoxaparin due at 0800; up with physiotherapy after the transfusion."
   },
   {
    "day": 2,
@@ -293,7 +293,7 @@
    "time": "0918",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 0915, 15 minutes into the red cells (about 30 mL given): chills, back pain, chest tightness, a sense of doom; T 38.9° C, P 128 beats/min, BP 88/50 mm Hg, RR 26 breaths/min, SpO₂ 92%. Transfusion stopped at 0916; 0.9% sodium chloride with new tubing; oxygen 2 L/min; label and identity rechecked: they match. Dark red urine 80 mL at 0918. Provider and blood bank to be called.",
+   "text": "At 0915, 15 minutes into the red blood cells (about 30 mL given): chills, back pain, chest tightness, a sense of doom; T 38.9° C, P 128 beats/min, BP 88/50 mm Hg, RR 26 breaths/min, SpO₂ 92%. Transfusion stopped at 0916; 0.9% sodium chloride with new tubing; oxygen 2 L/min; label and identity rechecked: they match. Dark red urine 80 mL at 0918. Provider and blood bank to be called.",
    "task": "tp2"
   },
   {
@@ -303,7 +303,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the surgeon",
-   "text": "Situation: suspected acute transfusion reaction: 15 minutes into a red cell transfusion the client has chills, T 38.9° C, back pain, chest tightness, P 128 beats/min, BP 88/50 mm Hg and dark red urine. Background: day 1 after a total hip replacement; Hb 74 g/L; group A red cells started at 0900, about 30 mL given; never transfused before. Assessment: RR 26 breaths/min, SpO₂ 92% on room air then 95% on 2 L/min; the transfusion was stopped at 0916 and the IV kept open with 0.9% sodium chloride and new tubing; the label and identity match. I am concerned about an acute hemolytic reaction. Recommendation: please assess the client now; I am asking for orders for fluids, tests and the blood bank investigation. Telephone orders received at 0935, read back and verified.",
+   "text": "Situation: suspected acute transfusion reaction: 15 minutes into a red blood cell transfusion the client has chills, T 38.9° C, back pain, chest tightness, P 128 beats/min, BP 88/50 mm Hg and dark red urine. Background: day 1 after a total hip replacement; Hb 74 g/L; group A red blood cells started at 0900, about 30 mL given; never transfused before. Assessment: RR 26 breaths/min, SpO₂ 92% on room air then 95% on 2 L/min; the transfusion was stopped at 0916 and the IV kept open with 0.9% sodium chloride and new tubing; the label and identity match. I am concerned about an acute hemolytic reaction. Recommendation: please assess the client now; I am asking for orders for fluids, tests and the blood bank investigation. Telephone orders received at 0935, read back and verified.",
    "task": "tp2"
   },
   {
@@ -330,7 +330,7 @@
    "day": 2,
    "time": "1310",
    "by": "Primary nurse",
-   "text": "Cryoprecipitate 10 units given 1145–1205; group O red cells (crossmatched on the 0935 sample) 1215–1305; no reaction to either."
+   "text": "Cryoprecipitate 10 units given 1145–1205; group O red blood cells (crossmatched on the 0935 sample) 1215–1305; no reaction to either."
   },
   {
    "day": 2,
@@ -338,7 +338,7 @@
    "by": "Primary nurse",
    "role": "student",
    "title": "Reassessment",
-   "text": "Reassessed after the cryoprecipitate and the group O red cells. P 98 beats/min, BP 116/70 mm Hg, RR 18 breaths/min, T 37.6° C, SpO₂ 96% on room air. Alert and oriented. Hip dressing mark unchanged since 1100; IV site no longer oozing. Urine 140, 160 and 150 mL in the last 3 hours, pink and clearing. Results at 1330: Hb 78 g/L, platelets 104 × 10⁹/L, fibrinogen 2.0 g/L, INR 1.3, potassium 5.0 mmol/L, creatinine 126 µmol/L.",
+   "text": "Reassessed after the cryoprecipitate and the group O red blood cells. P 98 beats/min, BP 116/70 mm Hg, RR 18 breaths/min, T 37.6° C, SpO₂ 96% on room air. Alert and oriented. Hip dressing mark unchanged since 1100; IV site no longer oozing. Urine 140, 160 and 150 mL in the last 3 hours, pink and clearing. Results at 1330: Hb 78 g/L, platelets 104 × 10⁹/L, fibrinogen 2.0 g/L, INR 1.3, potassium 5.0 mmol/L, creatinine 126 µmol/L.",
    "task": "tp4"
   }
  ],
@@ -424,13 +424,13 @@
       "Incision edges approximated"
      ],
      "Pain": [
-      "Joint pain|Bone or limb pain"
+      "Arthralgia (joint pain)|Bone or limb pain"
      ]
     },
     "avoid": {
      "Integumentary": [
       "Petechiae",
-      "Bruising",
+      "Ecchymosis",
       "Jaundice"
      ],
      "Incision or wound": [
@@ -438,7 +438,7 @@
       "Dressing saturated"
      ],
      "Genitourinary": [
-      "Blood in urine"
+      "Hematuria"
      ]
     }
    }
@@ -487,7 +487,7 @@
      ],
      "Genitourinary": [
       "Urinary catheter",
-      "Blood in urine"
+      "Hematuria"
      ],
      "Integumentary": [
       "Pale",
@@ -842,7 +842,7 @@
    "day": 2,
    "time": "0740",
    "type": "Blood product",
-   "text": "Red cells 1 unit IV over 2 hours. Consent obtained.",
+   "text": "Red blood cells 1 unit IV over 2 hours. Consent obtained.",
    "changes": [
     {
      "day": 2,
@@ -858,7 +858,7 @@
    "time": "0935",
    "type": "Nursing",
    "mode": "Telephone order, read back and verified",
-   "text": "Do not restart the red cells. Return the bag, blood set and form to the blood bank. Insert a urinary catheter; urine output every hour; notify for urine below 100 mL/h. Vital signs every 15 minutes for 1 hour, then every hour."
+   "text": "Do not restart the red blood cells. Return the bag, blood set and form to the blood bank. Insert a urinary catheter; urine output every hour; notify for urine below 100 mL/h. Vital signs every 15 minutes for 1 hour, then every hour."
   },
   {
    "id": "o14",
@@ -921,7 +921,7 @@
    "time": "1130",
    "type": "Blood product",
    "by": "Internal medicine (consult)",
-   "text": "Cryoprecipitate 10 units IV now. Then group O red cells 1 unit IV over 1 hour, crossmatched on the 0935 sample.",
+   "text": "Cryoprecipitate 10 units IV now. Then group O red blood cells 1 unit IV over 1 hour, crossmatched on the 0935 sample.",
    "changes": [
     {
      "day": 2,
@@ -1405,7 +1405,7 @@
     {
      "day": 2,
      "time": "1030",
-     "value": "Blood large; 0–2 red cells per high-power field (hemoglobinuria)",
+     "value": "Blood large; 0–2 red blood cells per high-power field (hemoglobinuria)",
      "flag": "H"
     }
    ]
@@ -1494,7 +1494,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 450,
-   "note": "Cryoprecipitate 150 mL; red cells 300 mL"
+   "note": "Cryoprecipitate 150 mL; red blood cells 300 mL"
   },
   {
    "day": 2,
@@ -1542,26 +1542,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; flushed."
+     "text": "No erythema or edema; flushed."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1572,7 +1572,7 @@
      "day": 2,
      "time": "1400",
      "by": "Primary nurse",
-     "text": "Oozing stopped; dressing changed; no redness or swelling."
+     "text": "Oozing stopped; dressing changed; no erythema or edema."
     }
    ]
   }
@@ -1759,7 +1759,7 @@
    "signs": [
     "Fever or chills",
     "Flushing",
-    "Shortness of breath",
+    "Dyspnea",
     "Hypotension",
     "Tachycardia",
     "Back or flank pain",
@@ -1798,7 +1798,7 @@
      "Anxiety or sense of doom"
     ],
     "avoidSigns": [
-     "Hives or itching",
+     "Urticaria or pruritus",
      "Hypertension"
     ],
     "actions": [
@@ -1935,7 +1935,7 @@
     ],
     [
      "Ice to the hip 20 minutes every 2 hours.",
-     "Reduces swelling and pain."
+     "Reduces edema and pain."
     ]
    ]
   },
@@ -1960,7 +1960,7 @@
      "Detects orthostatic hypotension before the client stands."
     ],
     [
-     "Give the red cells as ordered and watch for a reaction.",
+     "Give the red blood cells as ordered and watch for a reaction.",
      "Raises the oxygen-carrying capacity; reactions are most likely early."
     ],
     [
@@ -2002,10 +2002,10 @@
     ],
     [
      "Measure the urine output every hour; report below 100 mL/h.",
-     "Free hemoglobin can damage the kidneys; a high urine flow protects them."
+     "Free hemoglobin can cause renal damage; a high urine flow protects them."
     ],
     [
-     "Give the cryoprecipitate and the group O red cells with the full bedside check and close monitoring.",
+     "Give the cryoprecipitate and the group O red blood cells with the full bedside check and close monitoring.",
      "Restores fibrinogen and oxygen-carrying capacity safely."
     ],
     [
@@ -2034,7 +2034,7 @@
    "by": "Primary nurse",
    "role": "student",
    "status": "Met",
-   "text": "Dressing mark unchanged since 1100; IV site no longer oozing; no new bruising or petechiae. Urine 100–150 mL/h, now amber. Fibrinogen 2.0 g/L and platelets 104 × 10⁹/L at 1330.",
+   "text": "Dressing mark unchanged since 1100; IV site no longer oozing; no new ecchymosis or petechiae. Urine 100–150 mL/h, now amber. Fibrinogen 2.0 g/L and platelets 104 × 10⁹/L at 1330.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"
@@ -2095,7 +2095,7 @@
    "response": [
     "Teach-back correct"
    ],
-   "evaluation": "The client said, “If I get chills, back pain or feel strange during a transfusion, I say so right away, and I tell anyone giving me blood that I had a reaction.” The daughter named dark urine and yellow eyes.",
+   "evaluation": "The client said, “If I get chills, back pain or feel strange during a transfusion, I say so right away, and I tell anyone giving me blood that I had a reaction.” The daughter named dark urine and scleral icterus.",
    "followUp": "Give the blood bank’s reaction card before discharge.",
    "task": "tp5",
    "scoring": {
@@ -2123,8 +2123,8 @@
    "format": "ISBAR",
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 7B-09: L. N., MRN 0072 0164.",
-   "situation": "58-year-old, day 1 after a right total hip replacement, who had an acute hemolytic transfusion reaction at 0915 (group A red cells given to a group O client) followed by DIC; improving.",
-   "background": "Hb 74 g/L this morning. The 0630 group and screen came from another client. About 30 mL given; transfusion stopped at 0916. At 1030: platelets 92 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.6, DAT positive, LDH 680, haptoglobin below 0.1, potassium 5.3, creatinine 118. Oozing from the hip wound and IV site. Given fluids, furosemide 40 mg IV at 1100, cryoprecipitate 10 units and 1 unit of group O red cells (no reaction). Surgeon disclosed the error to the client and the daughter; safety event report filed. Enoxaparin and amlodipine on hold.",
+   "situation": "58-year-old, day 1 after a right total hip replacement, who had an acute hemolytic transfusion reaction at 0915 (group A red blood cells given to a group O client) followed by DIC; improving.",
+   "background": "Hb 74 g/L this morning. The 0630 group and screen came from another client. About 30 mL given; transfusion stopped at 0916. At 1030: platelets 92 × 10⁹/L, fibrinogen 1.3 g/L, INR 1.6, DAT positive, LDH 680, haptoglobin below 0.1, potassium 5.3, creatinine 118. Oozing from the hip wound and IV site. Given fluids, furosemide 40 mg IV at 1100, cryoprecipitate 10 units and 1 unit of group O red blood cells (no reaction). Surgeon disclosed the error to the client and the daughter; safety event report filed. Enoxaparin and amlodipine on hold.",
    "assessment": "At 1830: T 37.3° C, P 90 beats/min, BP 122/72 mm Hg, RR 16 breaths/min, SpO₂ 97% on room air. Alert. Hip dressing mark unchanged since 1100; no new bleeding. Urine 100–120 mL/h, amber. At 1330: Hb 78 g/L, platelets 104 × 10⁹/L, fibrinogen 2.0 g/L, INR 1.3, potassium 5.0, creatinine 126 µmol/L.",
    "recommendation": "Urine output every hour: call for below 100 mL/h. 0.9% sodium chloride at 150 mL/h.\nCBC, INR, aPTT, fibrinogen, potassium and creatinine at 2000; report potassium above 5.5 or a falling urine output.\nAny further blood: group O, crossmatched on the 0935 sample, labelled at the bedside.\nBleeding checks each hour; enoxaparin on hold, compression devices on. Hip precautions; dangle before standing.",
    "synthesis": true,
@@ -2136,14 +2136,14 @@
    "id": "cj1",
    "tp": "tp1",
    "title": "Before the transfusion",
-   "intro": "The surgeon has ordered red cells. Prepare to give them safely.",
+   "intro": "The surgeon has ordered red blood cells. Prepare to give them safely.",
    "questions": [
     {
      "step": 3,
      "question": {
       "type": "select_all",
       "preamble": "",
-      "stem": "The nurse prepares to give the red cells. Which actions should the nurse take? <b>Select all that apply.</b>",
+      "stem": "The nurse prepares to give the red blood cells. Which actions should the nurse take? <b>Select all that apply.</b>",
       "options": [
        {
         "text": "Take and record the vital signs just before starting",
@@ -2174,7 +2174,7 @@
         "correct": false
        }
       ],
-      "explanation": "<b>Correct:</b> baseline vital signs make a reaction recognizable; the two-person check at the bedside (order, unit label, issue form, wristband, the client stating name and date of birth) prevents giving a unit to the wrong person. Most severe reactions start within the first 15 minutes, so the nurse watches the client closely then.<br><br><b>Incorrect:</b> only 0.9% sodium chloride is used with red cells; dextrose makes the cells clump and burst (hemolysis). Blood is warmed only in an approved blood warmer; hot water can damage the cells. Nothing is given through the blood set; enoxaparin is a subcutaneous injection.<br><br><b>Note:</b> the bedside check confirms that the unit was issued for this client. It cannot detect a sample that was taken from someone else and labelled with this client’s name; that is prevented by labelling every tube at the bedside, and by the second group-check sample that many hospitals require when there is no historical group."
+      "explanation": "<b>Correct:</b> baseline vital signs make a reaction recognizable; the two-person check at the bedside (order, unit label, issue form, wristband, the client stating name and date of birth) prevents giving a unit to the wrong person. Most severe reactions start within the first 15 minutes, so the nurse watches the client closely then.<br><br><b>Incorrect:</b> only 0.9% sodium chloride is used with red blood cells; dextrose makes the cells clump and burst (hemolysis). Blood is warmed only in an approved blood warmer; hot water can damage the cells. Nothing is given through the blood set; enoxaparin is a subcutaneous injection.<br><br><b>Note:</b> the bedside check confirms that the unit was issued for this client. It cannot detect a sample that was taken from someone else and labelled with this client’s name; that is prevented by labelling every tube at the bedside, and by the second group-check sample that many hospitals require when there is no historical group."
      }
     }
    ]
@@ -2263,22 +2263,22 @@
          "placeholder": "Select...",
          "options": [
           {
-           "text": "hives and itching",
+           "text": "urticaria and pruritus",
            "correct": false
           },
           {
-           "text": "crackles and a high blood pressure",
+           "text": "crackles and hypertension",
            "correct": false
           },
           {
-           "text": "fever with low blood pressure within minutes of the start",
+           "text": "fever with hypotension within minutes of the start",
            "correct": true
           }
          ]
         }
        ]
       },
-      "explanation": "In an acute hemolytic reaction the client’s antibodies destroy the transfused red cells inside the vessels: fever, chills, back or flank pain, chest tightness, a sense of doom, low blood pressure and hemoglobin in the urine (dark red urine), usually within minutes and after only a small volume. It is most often caused by an identification error.<br><br>A <b>febrile non-hemolytic</b> reaction causes fever and chills without low blood pressure, back pain or red urine. An <b>allergic</b> reaction causes hives and itching. <b>Circulatory overload</b> causes shortness of breath, crackles and a high blood pressure, usually later and with larger volumes."
+      "explanation": "In an acute hemolytic reaction the client’s antibodies destroy the transfused red blood cells inside the vessels: fever, chills, back or flank pain, chest tightness, a sense of doom, hypotension and hemoglobin in the urine (dark red urine), usually within minutes and after only a small volume. It is most often caused by an identification error.<br><br>A <b>febrile non-hemolytic</b> reaction causes fever and chills without hypotension, back pain or red urine. An <b>allergic</b> reaction causes urticaria and pruritus. <b>Circulatory overload</b> causes dyspnea, crackles and hypertension, usually later and with larger volumes."
      }
     },
     {
@@ -2310,13 +2310,13 @@
          ]
         },
         {
-         "text": "Hives and itching",
+         "text": "Urticaria and pruritus",
          "correctIndices": [
           2
          ]
         },
         {
-         "text": "Wheezing and swelling of the lips or throat",
+         "text": "Wheezing and edema of the lips or throat",
          "correctIndices": [
           2
          ]
@@ -2329,14 +2329,14 @@
          ]
         },
         {
-         "text": "Crackles, a high blood pressure and distended neck veins",
+         "text": "Crackles, hypertension and jugular venous distension",
          "correctIndices": [
           3
          ]
         }
        ]
       },
-      "explanation": "<b>Acute hemolytic reaction:</b> the client’s antibodies destroy the donor red cells inside the vessels: fever and chills, back or flank pain, a feeling of doom, a falling blood pressure, and dark urine from free hemoglobin.<br><br><b>Febrile non-hemolytic reaction:</b> white cells and cytokines in the unit cause fever and chills, but the blood pressure is stable and there is no hemolysis.<br><br><b>Allergic reaction:</b> antibodies to plasma proteins release histamine: hives and itching (mild); in anaphylaxis, wheeze, swelling of the airway and a falling blood pressure.<br><br><b>TACO:</b> too much volume too fast: crackles, a high blood pressure and distended neck veins. Because fever can be the first sign of a hemolytic reaction, the nurse stops any transfusion when a reaction is suspected."
+      "explanation": "<b>Acute hemolytic reaction:</b> the client’s antibodies destroy the donor red blood cells inside the vessels: fever and chills, back or flank pain, a feeling of doom, a falling blood pressure, and dark urine from free hemoglobin.<br><br><b>Febrile non-hemolytic reaction:</b> white blood cells and cytokines in the unit cause fever and chills, but the blood pressure is stable and there is no hemolysis.<br><br><b>Allergic reaction:</b> antibodies to plasma proteins release histamine: urticaria and pruritus (mild); in anaphylaxis, wheeze, edema of the airway and a falling blood pressure.<br><br><b>TACO:</b> too much volume too fast: crackles, hypertension and jugular venous distension. Because fever can be the first sign of a hemolytic reaction, the nurse stops any transfusion when a reaction is suspected."
      }
     }
    ]
@@ -2381,12 +2381,12 @@
          "correctIndex": 1
         },
         {
-         "text": "Use the group A unit returned from the blood bank if more red cells are needed",
+         "text": "Use the group A unit returned from the blood bank if more red blood cells are needed",
          "correctIndex": 1
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> free hemoglobin from the destroyed cells can injure the kidneys, so fluids keep the urine flowing at about 100 mL/h and the output is measured every hour. Outlining the dressing shows whether the wound oozing from DIC is spreading. Red cells release potassium when they burst, and kidney injury keeps it in the body, so the potassium is followed.<br><br><b>Not indicated:</b> enoxaparin is on hold while the client has DIC with bleeding. Fluids are given freely here to protect the kidneys (the lungs are checked). A returned unit is never reused; any further red cells must be group O, crossmatched on the new sample labelled at the bedside."
+      "explanation": "<b>Indicated:</b> free hemoglobin from the destroyed cells can injure the kidneys, so fluids keep the urine flowing at about 100 mL/h and the output is measured every hour. Outlining the dressing shows whether the wound oozing from DIC is spreading. Red blood cells release potassium when they burst, and kidney injury keeps it in the body, so the potassium is followed.<br><br><b>Not indicated:</b> enoxaparin is on hold while the client has DIC with bleeding. Fluids are given freely here to protect the kidneys (the lungs are checked). A returned unit is never reused; any further red blood cells must be group O, crossmatched on the new sample labelled at the bedside."
      }
     }
    ]
@@ -2437,7 +2437,7 @@
         }
        ]
       },
-      "explanation": "<b>Improved:</b> with the transfusion stopped early and fluids given, the hemolysis is settling: the urine is clearing, the fever is gone, and the blood pressure and pulse are back to baseline. Cryoprecipitate raised the fibrinogen.<br><br><b>No change:</b> the outlined dressing mark has not spread, which is the goal: the wound is no longer oozing.<br><br><b>Worsened:</b> the creatinine is still rising, a sign of kidney injury from the free hemoglobin and the period of low blood pressure. The urine output and potassium are watched every hour overnight."
+      "explanation": "<b>Improved:</b> with the transfusion stopped early and fluids given, the hemolysis is settling: the urine is clearing, the fever is gone, and the blood pressure and pulse are back to baseline. Cryoprecipitate raised the fibrinogen.<br><br><b>No change:</b> the outlined dressing mark has not spread, which is the goal: the wound is no longer oozing.<br><br><b>Worsened:</b> the creatinine is still rising, a sign of kidney injury from the free hemoglobin and the period of hypotension. The urine output and potassium are watched every hour overnight."
      }
     },
     {
@@ -2472,7 +2472,7 @@
         "correct": true
        }
       ],
-      "explanation": "A group O person has naturally occurring anti-A and anti-B antibodies from early childhood, without ever being transfused. Group A cells given to this group O client were destroyed at once inside the vessels (intravascular hemolysis). Free hemoglobin and the drop in blood pressure injure the kidneys, and the cell debris triggers DIC. Group O red cells have neither A nor B antigens, so they would have been safe; and this reaction does not depend on earlier transfusions. The nurse answers honestly; the full disclosure of the error is made by the surgeon, as the chart records."
+      "explanation": "A group O person has naturally occurring anti-A and anti-B antibodies from early childhood, without ever being transfused. Group A cells given to this group O client were destroyed at once inside the vessels (intravascular hemolysis). Free hemoglobin and the drop in blood pressure injure the kidneys, and the cell debris triggers DIC. Group O red blood cells have neither A nor B antigens, so they would have been safe; and this reaction does not depend on earlier transfusions. The nurse answers honestly; the full disclosure of the error is made by the surgeon, as the chart records."
      }
     }
    ]

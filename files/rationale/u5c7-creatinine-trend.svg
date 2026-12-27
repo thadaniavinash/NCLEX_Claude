@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 376" font-family="Arial, Helvetica, sans-serif">
   <title>Creatinine and urine output on hospital day 4</title>
   <rect width="600" height="376" fill="#ffffff"/>
-  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Day 4: the kidneys are not keeping up</text>
+  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#1e293b">Day 4: acute kidney injury</text>
   <!-- left chart: creatinine bars, scale 0-200 umol/L over 200 px -->
   <text x="150" y="54" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#1e293b">Serum creatinine (µmol/L)</text>
   <line x1="50" y1="270" x2="270" y2="270" stroke="#475569"/>
@@ -26,6 +26,6 @@
     <text x="535" y="302" font-size="11" fill="#15803d">0.5 mL/kg/h</text>
   </g>
   <rect x="20" y="314" width="560" height="52" rx="6" fill="#fef2f2" stroke="#fecaca"/>
-  <text x="300" y="335" text-anchor="middle" font-size="13" fill="#7f1d1d">Creatinine more than doubled and oliguria despite a good intake:</text>
-  <text x="300" y="354" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">possible acyclovir kidney injury. Report it now.</text>
+  <text x="300" y="335" text-anchor="middle" font-size="13" fill="#7f1d1d">Creatinine more than doubled, with oliguria despite adequate intake:</text>
+  <text x="300" y="354" text-anchor="middle" font-size="13" font-weight="bold" fill="#7f1d1d">suspect acyclovir nephrotoxicity. Report immediately.</text>
 </svg>

@@ -101,15 +101,15 @@ def lab(side,y,head,sub,px,py):
     for i,t in enumerate(sub): s.append(f'<text x="{x}" y="{y+27+i*23}" font-size="18.5" fill="#475467">{t}</text>')
 from PIL import ImageFont
 def wd(h,sub): return ImageFont.truetype('/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf',24).getlength(h)
-lab('L',240,'Masked face',['Few facial expressions,','little blinking'],*B(424,192))
-lab('L',378,'Reduced arm swing',['Arms stay bent and close','to the body'],*B(440,440))
-lab('L',558,'Tremor at rest',['“Pill-rolling” of thumb and','fingers, often one side first'],*B(494,520))
-lab('L',748,'Bent hips and knees',['Weight shifts forward'],392,735)
+lab('L',240,'Hypomimia (masked face)',['Reduced facial expression,','infrequent blinking'],*B(424,192))
+lab('L',378,'Reduced arm swing',['Arms flexed and adducted','while walking'],*B(440,440))
+lab('L',558,'Resting tremor',['“Pill-rolling” of thumb and','fingers, often one side first'],*B(494,520))
+lab('L',748,'Flexed hips and knees',['Weight shifts forward'],392,735)
 lab('L',933,'Shuffling gait',['Short steps, feet barely','clear the floor'],405,968)
-lab('R',198,'Stooped posture',['Head and trunk bent','forward'],*B(262,262))
-lab('R',388,'Muscle rigidity',['Stiffness and resistance','when the limb is moved'],*B(262,420))
-lab('R',588,'Slow movement',['Bradykinesia: slow to start,','to turn and to rise','from a chair'],232,600)
-lab('R',848,'Freezing and falls',['Feet may seem stuck to the','floor; balance reactions','are slow'],206,925)
+lab('R',198,'Stooped posture',['Head and trunk flexed','forward'],*B(262,262))
+lab('R',388,'Muscle rigidity',['Cogwheel resistance to','passive movement'],*B(262,420))
+lab('R',588,'Bradykinesia',['Slowness in initiating','movement, turning and','rising from a chair'],232,600)
+lab('R',848,'Postural instability',['Impaired balance reflexes;','freezing of gait (sudden','inability to step); falls'],206,925)
 open('pd.svg','w').write('\n'.join(s)+'</svg>')
 
 def pptx(png):

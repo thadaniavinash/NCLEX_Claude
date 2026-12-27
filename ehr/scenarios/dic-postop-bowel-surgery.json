@@ -1,11 +1,11 @@
 {
  "id": "dic-postop-bowel-surgery",
- "version": 3,
+ "version": 4,
  "title": "DIC after bowel surgery",
  "course": "NURS 1021",
  "topic": "Blood disorders: disseminated intravascular coagulation",
  "draft": true,
- "authorReview": "New scenario (blood disorders, DIC 3 of 4: post-surgical). Please review: postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon; the laboratory trend (platelets 245 → 168 → 102 → 58 → 84, fibrinogen 1.8 → 1.1 → 1.9 g/L, INR 1.5 → 1.8 → 1.4, D-dimer 12 800 µg/L); heparin put on hold at 0730 (the answer key holds the 0800 dose); the drain output (220 mL of bright red blood from 0900 to 1030); the telephone orders at 1050 (red cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, CT angiography if the drain keeps bleeding); the answer-key transfusion record for the first unit of plasma (start 1130, vital signs at 1128 and 1145); the DIC vs HIT vs dilution checkpoint; the pharmacy entry; and the four checkpoints. RN-focus revision (Dec 2026): the DIC vs HIT question now explains why the nursing care differs, a row on skin necrosis at the injection sites replaced the timing-of-onset row, and the rationale gives the nursing focus for each. Accuracy review (25 Dec 2026): heparin now starts on Day 1 at 2000 (three doses), so it fits “36 hours ago” and the bruises at the injection sites; the shift report no longer mentions the 0730 hold.",
+ "authorReview": "New scenario (blood disorders, DIC 3 of 4: post-surgical). Please review: postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon; the laboratory trend (platelets 245 → 168 → 102 → 58 → 84, fibrinogen 1.8 → 1.1 → 1.9 g/L, INR 1.5 → 1.8 → 1.4, D-dimer 12 800 µg/L); heparin put on hold at 0730 (the answer key holds the 0800 dose); the drain output (220 mL of bright red blood from 0900 to 1030); the telephone orders at 1050 (red cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, CT angiography if the drain keeps bleeding); the answer-key transfusion record for the first unit of plasma (start 1130, vital signs at 1128 and 1145); the DIC vs HIT vs dilution checkpoint; the pharmacy entry; and the four checkpoints. RN-focus revision (Dec 2026): the DIC vs HIT question now explains why the nursing care differs, a row on skin necrosis at the injection sites replaced the timing-of-onset row, and the rationale gives the nursing focus for each. Accuracy review (25 Dec 2026): heparin now starts on Day 1 at 2000 (three doses), so it fits “36 hours ago” and the bruises at the injection sites; the shift report no longer mentions the 0730 hold. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
  "summary": "On the second day after emergency surgery for a perforated colon, a 61-year-old client starts bleeding from the drain, the incision and the stoma while the platelets and fibrinogen fall.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -109,10 +109,10 @@
     "Monitor: P 112 beats/min, regular; BP 108/66 mm Hg; SpO₂ 94% on 2 L/min by nasal cannula. Tympanic temperature 38.4° C. Respirations 22 breaths/min; breath sounds diminished at both bases.",
     "Alert and oriented. Skin warm and flushed. Capillary refill under 3 seconds; peripheral pulses palpable.",
     "Midline incision with staples: the dressing has a 2 cm serosanguineous mark. The pelvic drain (left lower quadrant) has drained 60 mL of serosanguineous fluid since 2200.",
-    "The stoma in the left lower quadrant is red, moist and slightly swollen; no output yet. Abdomen distended, bowel sounds hypoactive. Sips only; mild nausea.",
-    "Urinary catheter: 35 mL/h of amber urine. Bruises 4–5 cm across around the heparin injection sites on the abdomen and at the right antecubital venipuncture site.",
-    "The 20 G IV in the right forearm has no redness, swelling or pain; it flushes easily; the dressing is dry and intact. 0.9% sodium chloride at 100 mL/h.",
-    "The client has not fallen, gets up only with one person and the IV pole, and knows to call for help. Turns in bed slowly; sweats at times; has eaten nothing for 3 days.",
+    "The stoma in the left lower quadrant is red, moist and slightly edematous; no output yet. Abdomen distended, bowel sounds hypoactive. Sips only; mild nausea.",
+    "Urinary catheter: 35 mL/h of amber urine. Ecchymoses 4–5 cm across around the heparin injection sites on the abdomen and at the right antecubital venipuncture site.",
+    "The 20 G IV in the right forearm has no erythema, edema or pain; it flushes easily; the dressing is dry and intact. 0.9% sodium chloride at 100 mL/h.",
+    "The client has not fallen, gets up only with one person and the IV pole, and knows to call for help. Turns in bed slowly; is diaphoretic at times; has eaten nothing for 3 days.",
     "Heparin 5000 units subcut is due at 0800; the order was put on hold at 0730."
    ]
   },
@@ -122,8 +122,8 @@
    "text": [
     "At 1030 the drain bulb was full of bright red blood: 220 mL since it was emptied at 0900. The client says, “I feel weak and a bit muddled.”",
     "Monitor: P 124 beats/min, BP 92/56 mm Hg, SpO₂ 93% on 2 L/min. Tympanic temperature 38.7° C. Respirations 26 breaths/min.",
-    "Oriented to person and place, not to time. Skin pale and clammy; the fingers of both hands are cool, mottled and dusky. Capillary refill 4 seconds; radial pulses weak.",
-    "The incision dressing is saturated with blood, oozing between the staples. Blood oozes from the edge of the stoma. New bruises on both arms; petechiae on the chest.",
+    "Oriented to person and place, not to time. Skin pale and diaphoretic; the fingers of both hands are cool, mottled and dusky. Capillary refill 4 seconds; radial pulses weak.",
+    "The incision dressing is saturated with blood, oozing between the staples. Blood oozes from the edge of the stoma. New ecchymoses on both arms; petechiae on the chest.",
     "Pink urine in the catheter bag: 40 mL in the last 2 hours."
    ]
   },
@@ -131,10 +131,10 @@
    "day": 3,
    "time": "1200",
    "text": [
-    "Red cells 2 units were given from 1055 to 1125 through the left forearm IV (new 18 G at 1055).",
+    "Red blood cells 2 units were given from 1055 to 1125 through the left forearm IV (new 18 G at 1055).",
     "You and the primary nurse checked the first unit of frozen plasma at the bedside at 1128: consent signed, order checked, identity matches the wristband, unit number and group (group A plasma for a group A client) match, not expired, blood set with a filter and 0.9% sodium chloride. You started it at 1130 through the left forearm IV.",
     "Before the plasma (1128): T 38.6° C, P 116 beats/min, RR 24 breaths/min, BP 98/60 mm Hg, SpO₂ 94% on 2 L/min.",
-    "At 15 minutes (1145): T 38.6° C, P 114 beats/min, RR 24 breaths/min, BP 100/62 mm Hg, SpO₂ 94% on 2 L/min. Breath sounds unchanged; no shortness of breath, chills or hives.",
+    "At 15 minutes (1145): T 38.6° C, P 114 beats/min, RR 24 breaths/min, BP 100/62 mm Hg, SpO₂ 94% on 2 L/min. Breath sounds unchanged; no dyspnea, chills or urticaria.",
     "Drain output 1030–1200: 90 mL, dark red. Piperacillin-tazobactam 4.5 g IV is due at 1200 through the right forearm IV."
    ]
   },
@@ -235,7 +235,7 @@
     ],
     [
      "Plan",
-     "Red cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose. Recheck after the products. CT angiography and a return to the operating room if the drain still bleeds bright red after correction. Continue antibiotics; infectious diseases consult."
+     "Red blood cells 2 units, frozen plasma 4 units, cryoprecipitate 10 units, platelets 1 dose. Recheck after the products. CT angiography and a return to the operating room if the drain still bleeds bright red after correction. Continue antibiotics; infectious diseases consult."
     ]
    ]
   },
@@ -275,14 +275,14 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 61-year-old in 4A-17, postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon with fecal peritonitis. Background: piperacillin-tazobactam every 6 hours; heparin 5000 units subcut every 12 hours since the evening of Day 1; sulfonamide allergy. Assessment: T 38.4° C overnight, P 108–112 beats/min, BP 108/66 mm Hg; SpO₂ 94% on 2 L/min; urine 35 mL/h; drain 60 mL serosanguineous since 2200; stoma healthy, no output yet; new bruises around the injection sites. Platelets 102 and INR 1.5 at 0600. Recommendation: ask the surgeon about the heparin before the 0800 dose; repeat blood work as ordered; watch for bleeding and urine output."
+   "text": "Situation: 61-year-old in 4A-17, postoperative day 2 after a Hartmann procedure for a perforated sigmoid colon with fecal peritonitis. Background: piperacillin-tazobactam every 6 hours; heparin 5000 units subcut every 12 hours since the evening of Day 1; sulfonamide allergy. Assessment: T 38.4° C overnight, P 108–112 beats/min, BP 108/66 mm Hg; SpO₂ 94% on 2 L/min; urine 35 mL/h; drain 60 mL serosanguineous since 2200; stoma healthy, no output yet; new ecchymoses around the injection sites. Platelets 102 and INR 1.5 at 0600. Recommendation: ask the surgeon about the heparin before the 0800 dose; repeat blood work as ordered; watch for bleeding and urine output."
   },
   {
    "day": 3,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports incision pain 4/10 at rest. T 38.4° C, P 112 beats/min, BP 108/66 mm Hg, SpO₂ 94% on 2 L/min. Drain 60 mL serosanguineous overnight; incision dressing with a small serosanguineous mark; stoma red and moist. Bruises around the heparin injection sites. Heparin 0800 dose held: order on hold. Urine 35 mL/h by catheter. Bleeding precautions explained.",
+   "text": "The client reports incision pain 4/10 at rest. T 38.4° C, P 112 beats/min, BP 108/66 mm Hg, SpO₂ 94% on 2 L/min. Drain 60 mL serosanguineous overnight; incision dressing with a small serosanguineous mark; stoma red and moist. Ecchymoses around the heparin injection sites. Heparin 0800 dose held: order on hold. Urine 35 mL/h by catheter. Bleeding precautions explained.",
    "task": "tp1"
   },
   {
@@ -290,7 +290,7 @@
    "time": "1040",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Drain emptied at 1030: 220 mL of bright red blood since 0900. Incision dressing saturated with oozing between the staples; oozing at the stoma edge; pink urine; new bruises on the arms and petechiae on the chest. P 124 beats/min, BP 92/56 mm Hg, RR 26 breaths/min, T 38.7° C. Oriented to person and place only. Fingers cool, mottled and dusky. Head of the bed lowered; reinforced the dressing with pressure; surgeon to be called.",
+   "text": "Drain emptied at 1030: 220 mL of bright red blood since 0900. Incision dressing saturated with oozing between the staples; oozing at the stoma edge; pink urine; new ecchymoses on the arms and petechiae on the chest. P 124 beats/min, BP 92/56 mm Hg, RR 26 breaths/min, T 38.7° C. Oriented to person and place only. Fingers cool, mottled and dusky. Head of the bed lowered; reinforced the dressing with pressure; surgeon to be called.",
    "task": "tp2"
   },
   {
@@ -307,14 +307,14 @@
    "day": 3,
    "time": "1100",
    "by": "Primary nurse",
-   "text": "Second IV (18 G, left forearm) started at 1055. Red cells unit 1 started at 1055 after the bedside check. Blood bank preparing plasma, cryoprecipitate and platelets."
+   "text": "Second IV (18 G, left forearm) started at 1055. Red blood cells unit 1 started at 1055 after the bedside check. Blood bank preparing plasma, cryoprecipitate and platelets."
   },
   {
    "day": 3,
    "time": "1200",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Red cells 2 units completed at 1125, no reaction. Frozen plasma unit 1 started at 1130; no reaction at 15 minutes. Drain 90 mL dark red since 1030. P 112 beats/min, BP 102/62 mm Hg. The client is oriented to person, place and time. Piperacillin-tazobactam given at 1200 through the right forearm IV.",
+   "text": "Red blood cells 2 units completed at 1125, no reaction. Frozen plasma unit 1 started at 1130; no reaction at 15 minutes. Drain 90 mL dark red since 1030. P 112 beats/min, BP 102/62 mm Hg. The client is oriented to person, place and time. Piperacillin-tazobactam given at 1200 through the right forearm IV.",
    "task": "tp3"
   },
   {
@@ -363,7 +363,7 @@
     ],
     [
      "Integumentary",
-     "Warm, flushed; bruises around the abdominal injection sites and the venipuncture site."
+     "Warm, flushed; ecchymoses around the abdominal injection sites and the venipuncture site."
     ],
     [
      "Incision or wound",
@@ -400,7 +400,7 @@
      "Integumentary": [
       "Warm|Hot",
       "Flushed",
-      "Bruising"
+      "Ecchymosis"
      ],
      "Incision or wound": [
       "Drain in place"
@@ -453,7 +453,7 @@
     ],
     [
      "Integumentary",
-     "Pale, clammy; fingers cool, mottled and dusky; new bruises; petechiae on the chest; stoma edge oozing."
+     "Pale, diaphoretic; fingers cool, mottled and dusky; new ecchymoses; petechiae on the chest; stoma edge oozing."
     ],
     [
      "Incision or wound",
@@ -472,15 +472,15 @@
       "Peripheral pulses weak"
      ],
      "Genitourinary": [
-      "Blood in urine",
-      "Decreased urine output"
+      "Hematuria",
+      "Oliguria (decreased urine output)"
      ],
      "Integumentary": [
       "Pale",
       "Diaphoretic",
       "Mottled",
       "Fingers or toes dusky",
-      "Bruising",
+      "Ecchymosis",
       "Petechiae"
      ],
      "Incision or wound": [
@@ -548,7 +548,7 @@
      ],
      "Genitourinary": [
       "Urinary catheter",
-      "Blood in urine"
+      "Hematuria"
      ],
      "Integumentary": [
       "Petechiae"
@@ -586,7 +586,7 @@
    ],
    [
     "History",
-    "Diverticulitis twice in 2 years, treated at home. Type 2 diabetes (diet only). No heparin or other blood thinners in the past year."
+    "Diverticulitis twice in 2 years, treated at home. Type 2 diabetes (diet only). No heparin or other anticoagulant in the past year."
    ],
    [
     "Support",
@@ -852,7 +852,7 @@
    "time": "1050",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "Red cells 2 units IV now, each over 15–30 minutes.",
+   "text": "Red blood cells 2 units IV now, each over 15–30 minutes.",
    "changes": [
     {
      "day": 3,
@@ -867,7 +867,7 @@
    "time": "1050",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "Frozen plasma 4 units IV after the red cells, each over 20–30 minutes; listen to the lungs between units.",
+   "text": "Frozen plasma 4 units IV after the red blood cells, each over 20–30 minutes; listen to the lungs between units.",
    "changes": [
     {
      "day": 3,
@@ -1143,7 +1143,7 @@
  ],
  "sbarResponse": {
   "provider": "General surgery service",
-  "says": "I agree, this looks like DIC from the sepsis, bleeding everywhere rather than from one vessel. I am coming now. Start a second IV and give 2 units of red cells now, then 4 units of frozen plasma, then 10 units of cryoprecipitate and a dose of platelets; listen to the lungs between the plasma units. Keep the client NPO. Vital signs every 15 minutes during each product, then hourly, and drain output every hour; call me for more than 100 mL of bright red blood in an hour, a systolic below 90, or urine below 30 mL an hour for 2 hours. Repeat the CBC, INR, aPTT and fibrinogen an hour after the platelets. If the drain keeps bleeding bright red after the products, we will do a CT angiogram and may go back to the operating room. I am also asking infectious diseases to see the client.",
+  "says": "I agree, this looks like DIC from the sepsis, bleeding everywhere rather than from one vessel. I am coming now. Start a second IV and give 2 units of red blood cells now, then 4 units of frozen plasma, then 10 units of cryoprecipitate and a dose of platelets; listen to the lungs between the plasma units. Keep the client NPO. Vital signs every 15 minutes during each product, then hourly, and drain output every hour; call me for more than 100 mL of bright red blood in an hour, a systolic below 90, or urine below 30 mL an hour for 2 hours. Repeat the CBC, INR, aPTT and fibrinogen an hour after the platelets. If the drain keeps bleeding bright red after the products, we will do a CT angiogram and may go back to the operating room. I am also asking infectious diseases to see the client.",
   "orders": [
    "o15",
    "o16",
@@ -1531,7 +1531,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 600,
-   "note": "Red cells, 2 units"
+   "note": "Red blood cells, 2 units"
   },
   {
    "day": 3,
@@ -1606,26 +1606,26 @@
      "day": 3,
      "time": "0200",
      "by": "Night nurse",
-     "text": "No redness or swelling; flushes easily."
+     "text": "No erythema or edema; flushes easily."
     },
     {
      "day": 3,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1646,7 +1646,7 @@
      "day": 3,
      "time": "1500",
      "by": "Primary nurse",
-     "text": "No redness or swelling; dressing dry."
+     "text": "No erythema or edema; dressing dry."
     }
    ]
   }
@@ -1992,7 +1992,7 @@
     ],
     [
      "Follow the 1000 platelets, INR and fibrinogen and report the results.",
-     "Shows whether the DIC is getting worse."
+     "Shows whether the DIC is worsening."
     ],
     [
      "Report bright red drain output, a falling blood pressure or new confusion at once.",
@@ -2024,7 +2024,7 @@
    "interventions": [
     [
      "Check the colour, warmth and capillary refill of the fingers and toes every hour.",
-     "Microclots in DIC block small vessels first."
+     "Microthrombi in DIC occlude small vessels first."
     ],
     [
      "Measure the urine output every hour.",
@@ -2114,9 +2114,9 @@
    "readiness": [
     "Alert and able to focus",
     "Asks questions",
-    "Tired"
+    "Fatigued"
    ],
-   "barriers": "Tired; kept short and gave a handout.",
+   "barriers": "Fatigued; kept short and gave a handout.",
    "methods": [
     "Explanation",
     "Written handout",
@@ -2126,7 +2126,7 @@
    "response": [
     "Teach-back correct"
    ],
-   "evaluation": "The client said, “If I see blood on the dressing or around the bag, or I feel faint, I press the call bell.” The spouse named new bruises and confusion.",
+   "evaluation": "The client said, “If I see blood on the dressing or around the bag, or I feel faint, I press the call bell.” The spouse named new ecchymoses and confusion.",
    "followUp": "Reinforce tomorrow; stoma teaching with the enterostomal therapy nurse.",
    "task": "tp5",
    "scoring": {
@@ -2155,7 +2155,7 @@
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 4A-17: J. O., MRN 0048 9915.",
    "situation": "61-year-old, postoperative day 2 after a Hartmann procedure for fecal peritonitis, who developed DIC with bleeding from the drain, incision and stoma at 1030; bleeding slowed after products.",
-   "background": "E. coli in the blood and peritoneal fluid; piperacillin-tazobactam every 6 hours; sulfonamide allergy. Heparin on hold since 0730. At 1030: 220 mL of bright red drain output in 90 minutes, BP 92/56 mm Hg, P 124 beats/min, confusion, mottled fingers; platelets 58 × 10⁹/L, fibrinogen 1.1 g/L, INR 1.8. Given red cells 2 units, plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, no reactions. Surgeon: no operation now; CT tomorrow.",
+   "background": "E. coli in the blood and peritoneal fluid; piperacillin-tazobactam every 6 hours; sulfonamide allergy. Heparin on hold since 0730. At 1030: 220 mL of bright red drain output in 90 minutes, BP 92/56 mm Hg, P 124 beats/min, confusion, mottled fingers; platelets 58 × 10⁹/L, fibrinogen 1.1 g/L, INR 1.8. Given red blood cells 2 units, plasma 4 units, cryoprecipitate 10 units, platelets 1 dose, no reactions. Surgeon: no operation now; CT tomorrow.",
    "assessment": "At 1830: T 37.8° C, P 98 beats/min, BP 118/70 mm Hg, RR 20 breaths/min, SpO₂ 95% on 1 L/min. Oriented; fingers warm and pink. Drain 25 mL/h serosanguineous; dressing mark unchanged since 1300; stoma red, not bleeding. Urine 50–55 mL/h. At 1430: Hb 88 g/L, platelets 84 × 10⁹/L, fibrinogen 1.9 g/L, INR 1.4.",
    "recommendation": "Drain, dressing, stoma, vital signs and urine every hour; call the surgeon for more than 100 mL of bright red drain output in an hour, SBP below 90 mm Hg, or urine below 30 mL/h for 2 hours.\nHeparin stays on hold; pneumatic compression devices on.\nCBC, INR, aPTT and fibrinogen at 2000: cryoprecipitate ordered if the fibrinogen is below 1.5 g/L with bleeding.\nPiperacillin-tazobactam due at 0000. Sips of clear fluids.",
    "synthesis": true,
@@ -2177,7 +2177,7 @@
       "stem": "The nurse reviews the chart and assesses the client at 0800. Which findings require follow-up? <b>Select all that apply.</b>",
       "options": [
        {
-        "text": "Stoma red, moist and slightly swollen",
+        "text": "Stoma red, moist and slightly edematous",
         "correct": false
        },
        {
@@ -2189,7 +2189,7 @@
         "correct": true
        },
        {
-        "text": "Large bruises around the heparin injection sites",
+        "text": "Large ecchymoses around the heparin injection sites",
         "correct": true
        },
        {
@@ -2209,7 +2209,7 @@
         "correct": true
        }
       ],
-      "explanation": "<b>Findings that require follow-up:</b> the platelets have fallen by more than half since admission and the fibrinogen has halved in a day, with a rising INR: clotting factors are being used up, the pattern of DIC. Bruises 4–5 cm across around small subcutaneous injections are early bleeding. A fever on postoperative day 2 after fecal peritonitis means the infection, which drives the DIC, is not controlled. Urine of 35 mL/h is below 0.5 mL/kg/h for 92 kg (46 mL/h).<br><br><b>Expected findings:</b> a new stoma is red, moist and swollen for several weeks; a colostomy often does not pass stool for 2–4 days after surgery; a small amount of serosanguineous drain fluid is expected after a pelvic washout."
+      "explanation": "<b>Findings that require follow-up:</b> the platelets have fallen by more than half since admission and the fibrinogen has halved in a day, with a rising INR: clotting factors are being used up, the pattern of DIC. Ecchymoses 4–5 cm across around small subcutaneous injections are early bleeding. A fever on postoperative day 2 after fecal peritonitis means the infection, which drives the DIC, is not controlled. Urine of 35 mL/h is below 0.5 mL/kg/h for 92 kg (46 mL/h).<br><br><b>Expected findings:</b> a new stoma is red, moist and edematous for several weeks; a colostomy often does not pass stool for 2–4 days after surgery; a small amount of serosanguineous drain fluid is expected after a pelvic washout."
      }
     }
    ]
@@ -2259,7 +2259,7 @@
         }
        ]
       },
-      "explanation": "<b>DIC:</b> a trigger (sepsis, surgery, tissue injury) sets off clotting throughout the small vessels; platelets <i>and</i> clotting factors are used up, so the fibrinogen falls, the INR and aPTT rise, and the client bleeds from many sites, surgical sites first.<br><br><b>HIT:</b> antibodies against heparin activate platelets, so the platelet count falls 5–10 days after heparin is started (within a day only if heparin was given in the past 100 days). The clotting factors are normal (normal INR and fibrinogen), and the danger is new clots, not bleeding. Skin at the injection sites can turn dark and die (necrosis). This client received the first heparin dose 36 hours ago, with no recent exposure, and is bleeding with a low fibrinogen: DIC.<br><br><i>Nursing focus:</i> with DIC, the nurse watches for bleeding and shock, applies pressure, reinforces dressings and gives blood products as ordered. With HIT, every source of heparin is stopped (including heparin flushes and heparin-coated catheters), heparin is recorded as an allergy, and the nurse watches for new clots (a swollen leg, chest pain, sudden breathlessness, a cold, pale limb)."
+      "explanation": "<b>DIC:</b> a trigger (sepsis, surgery, tissue injury) sets off clotting throughout the small vessels; platelets <i>and</i> clotting factors are used up, so the fibrinogen falls, the INR and aPTT rise, and the client bleeds from many sites, surgical sites first.<br><br><b>HIT:</b> antibodies against heparin activate platelets, so the platelet count falls 5–10 days after heparin is started (within a day only if heparin was given in the past 100 days). The clotting factors are normal (normal INR and fibrinogen), and the danger is new clots, not bleeding. Skin at the injection sites can turn dark and die (necrosis). This client received the first heparin dose 36 hours ago, with no recent exposure, and is bleeding with a low fibrinogen: DIC.<br><br><i>Nursing focus:</i> with DIC, the nurse watches for bleeding and shock, applies pressure, reinforces dressings and gives blood products as ordered. With HIT, every source of heparin is stopped (including heparin flushes and heparin-coated catheters), heparin is recorded as an allergy, and the nurse watches for new thrombi (an edematous leg, chest pain, sudden dyspnea, a cold, pale limb)."
      }
     },
     {
@@ -2322,7 +2322,7 @@
          ]
         },
         {
-         "text": "A fast pulse with a falling blood pressure",
+         "text": "Tachycardia with a falling blood pressure",
          "correctIndices": [
           0,
           2
@@ -2344,7 +2344,7 @@
         }
        ]
       },
-      "explanation": "<b>Sepsis</b> (from the peritonitis): fever and a high WBC; dilated, leaky vessels lower the blood pressure and raise the pulse; tissue that gets too little oxygen makes lactate.<br><br><b>DIC:</b> the infection and the surgery trigger clotting everywhere, using up fibrinogen and platelets (petechiae, oozing) while clots are broken down (high D-dimer); the bleeding from the surgical bed fills the drain.<br><br><b>Hypovolemic shock:</b> the blood lost into the drain lowers the circulating volume: a fast pulse, a falling blood pressure and a rising lactate. In this client sepsis, DIC and blood loss feed each other, so the nurse watches all three together."
+      "explanation": "<b>Sepsis</b> (from the peritonitis): fever and a high WBC; dilated, leaky vessels lower the blood pressure and raise the pulse; tissue that receives insufficient oxygen produces lactate.<br><br><b>DIC:</b> the infection and the surgery trigger clotting everywhere, using up fibrinogen and platelets (petechiae, oozing) while clots are broken down (high D-dimer); the bleeding from the surgical bed fills the drain.<br><br><b>Hypovolemic shock:</b> the blood lost into the drain lowers the circulating volume: tachycardia, a falling blood pressure and a rising lactate. In this client sepsis, DIC and blood loss feed each other, so the nurse watches all three together."
      }
     }
    ]
@@ -2480,7 +2480,7 @@
         "correct": true
        }
       ],
-      "explanation": "The three causes of venous clots (Virchow’s triad) are slow blood flow (bed rest), vessel injury (surgery) and blood that clots too easily (infection, surgery). This client has all three, yet heparin is on hold because DIC is causing bleeding: the provider weighs the two risks, and mechanical measures and early movement protect the legs meanwhile. The bleeding comes from DIC, not from an allergy to heparin, so heparin may be restarted later. Dehydration makes blood thicker, not thinner. Teaching the signs of DVT and pulmonary embolism lets the client report them early."
+      "explanation": "The three causes of venous thrombi (Virchow’s triad) are venous stasis (bed rest), endothelial injury (surgery) and hypercoagulability (infection, surgery). This client has all three, yet heparin is on hold because DIC is causing bleeding: the provider weighs the two risks, and mechanical measures and early movement protect the legs meanwhile. The bleeding comes from DIC, not from an allergy to heparin, so heparin may be restarted later. Dehydration causes hemoconcentration, not hemodilution. Teaching the signs of DVT and pulmonary embolism lets the client report them early."
      }
     }
    ]

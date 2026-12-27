@@ -1,11 +1,11 @@
 {
  "id": "hemophilia-iliopsoas-bleed",
- "version": 3,
+ "version": 4,
  "title": "Hemophilia A, muscle bleed",
  "course": "NURS 1021",
  "topic": "Blood disorders: hemophilia",
  "draft": true,
- "authorReview": "New scenario (blood disorders, scenario 1 of 9). Please review: the factor VIII doses (loading 4000 IU = 50 IU/kg; maintenance 2000 IU every 8 hours; STAT 2000 IU at 1130) and the factor VIII levels; the timing of the femoral nerve signs at 1100 and their partial recovery by 1830; the provider’s telephone orders; the answer-key care plans (risk for bleeding at 0845; risk for peripheral neurovascular dysfunction at 1400), the physiotherapy referral, the teaching on prophylaxis and early treatment of bleeds, and the four checkpoints with their rationales. RN-focus revision (Dec 2026): the rationale for the femoral nerve question now stresses the nurse’s neurovascular checks and prompt reporting. Accuracy review (25 Dec 2026): two notes no longer mention times later than the note, and the partner takes the ibuprofen home in the evening.",
+ "authorReview": "New scenario (blood disorders, scenario 1 of 9). Please review: the factor VIII doses (loading 4000 IU = 50 IU/kg; maintenance 2000 IU every 8 hours; STAT 2000 IU at 1130) and the factor VIII levels; the timing of the femoral nerve signs at 1100 and their partial recovery by 1830; the provider’s telephone orders; the answer-key care plans (risk for bleeding at 0845; risk for peripheral neurovascular dysfunction at 1400), the physiotherapy referral, the teaching on prophylaxis and early treatment of bleeds, and the four checkpoints with their rationales. RN-focus revision (Dec 2026): the rationale for the femoral nerve question now stresses the nurse’s neurovascular checks and prompt reporting. Accuracy review (25 Dec 2026): two notes no longer mention times later than the note, and the partner takes the ibuprofen home in the evening. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
  "summary": "A 27-year-old client with severe hemophilia A, admitted with a bleed into the right iliopsoas muscle, develops new numbness of the thigh and a falling hemoglobin during the day shift.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
@@ -90,7 +90,7 @@
     "Monitor: P 96 beats/min, regular; BP 126/74 mm Hg; SpO₂ 98% on room air. Tympanic temperature 37.6° C. Respirations 18 breaths/min, unlaboured; breath sounds clear.",
     "Right leg: pedal and posterior tibial pulses palpable, foot warm, capillary refill under 3 seconds, no edema. Sensation is intact over the thigh, leg and foot. The client moves the toes and ankle and straightens the knee against resistance as strongly as on the left. Hip extension is limited by pain; the client can roll the hip in and out.",
     "Alert and oriented to person, place and time. Abdomen soft, tender deep in the right lower quadrant; bowel sounds present. The client ate most of breakfast. Voided 350 mL of pale yellow urine in the urinal at 0730.",
-    "Skin warm, dry and intact; mucous membranes moist. The 20 G IV saline lock in the left forearm has no redness, swelling or pain; it flushes easily and the dressing is dry and intact.",
+    "Skin warm, dry and intact; mucous membranes moist. The 20 G IV saline lock in the left forearm has no erythema, edema or pain; it flushes easily and the dressing is dry and intact.",
     "The client has not fallen in the past 3 months, is on bed rest, uses the urinal, and knows to call for help. The client shifts position in bed without help but slowly because of pain, and eats well.",
     "The client points to a backpack on the chair: “I have ibuprofen in there. Can I take that instead? The Tylenol doesn’t do much.” The client also says, “I missed three of my prophylaxis doses in the last two weeks. I was travelling for work.”"
    ]
@@ -101,7 +101,7 @@
    "text": [
     "The call light is on. The client says, “The front of my thigh has gone numb and the pain is way worse.” Pain in the right groin, spreading to the front of the thigh, 8/10, despite hydromorphone at 0815.",
     "Monitor: P 114 beats/min, BP 108/66 mm Hg, SpO₂ 98% on room air. Tympanic temperature 37.7° C. Respirations 22 breaths/min, unlaboured.",
-    "Numbness and tingling over the front and inner right thigh. The client cannot lift the right leg off the bed; knee extension is weaker on the right than on the left. Pedal pulses palpable, foot warm, capillary refill under 3 seconds. The hip is held bent and the client cannot straighten it.",
+    "Paresthesia (numbness and tingling) over the front and inner right thigh. The client cannot lift the right leg off the bed; knee extension is weaker on the right than on the left. Pedal pulses palpable, foot warm, capillary refill under 3 seconds. The hip is held bent and the client cannot straighten it.",
     "Alert and oriented, anxious. Skin pale, warm and dry."
    ]
   },
@@ -119,7 +119,7 @@
    "text": [
     "The client is resting with the right hip bent on a pillow and says, “The numbness is a bit better.” Groin pain 5/10.",
     "Monitor: P 100 beats/min, BP 118/72 mm Hg, SpO₂ 98% on room air. Tympanic temperature 37.6° C. Respirations 18 breaths/min, unlaboured.",
-    "Numbness and tingling now only over the front of the right thigh, above the knee. The client lifts the heel off the bed but knee extension is still weaker than on the left. Pedal pulses palpable, foot warm, capillary refill under 3 seconds. Hip extension still limited by pain.",
+    "Paresthesia (numbness and tingling) now only over the front of the right thigh, above the knee. The client lifts the heel off the bed but knee extension is still weaker than on the left. Pedal pulses palpable, foot warm, capillary refill under 3 seconds. Hip extension still limited by pain.",
     "Alert and oriented. Voided 300 mL of pale yellow urine at 1330."
    ]
   },
@@ -402,7 +402,7 @@
     ],
     [
      "Integumentary",
-     "Warm, dry, intact. Old bruise on the left ankle."
+     "Warm, dry, intact. Old ecchymosis on the left ankle."
     ],
     [
      "Pain",
@@ -447,7 +447,7 @@
     ],
     [
      "Integumentary",
-     "Warm, dry, intact. Saline lock left forearm: no redness or swelling."
+     "Warm, dry, intact. Saline lock left forearm: no erythema or edema."
     ],
     [
      "Pain",
@@ -492,7 +492,7 @@
     },
     "avoid": {
      "Neurological": [
-      "Numbness or tingling",
+      "Paresthesia (numbness or tingling)",
       "Confused"
      ],
      "Cardiovascular": [
@@ -507,7 +507,7 @@
       "Muscle weakness"
      ],
      "Integumentary": [
-      "Bruising",
+      "Ecchymosis",
       "Pale"
      ],
      "Pain": [
@@ -525,7 +525,7 @@
    "systems": [
     [
      "Neurological",
-     "Alert and oriented; anxious. Numbness and tingling over the front and inner right thigh."
+     "Alert and oriented; anxious. Paresthesia (numbness and tingling) over the front and inner right thigh."
     ],
     [
      "Cardiovascular",
@@ -550,7 +550,7 @@
      "Neurological": [
       "Alert",
       "Oriented to person, place and time",
-      "Numbness or tingling"
+      "Paresthesia (numbness or tingling)"
      ],
      "Cardiovascular": [
       "Tachycardic",
@@ -591,7 +591,7 @@
    "systems": [
     [
      "Neurological",
-     "Alert and oriented. Numbness and tingling over the front of the right thigh above the knee only."
+     "Alert and oriented. Paresthesia (numbness and tingling) over the front of the right thigh above the knee only."
     ],
     [
      "Cardiovascular",
@@ -611,7 +611,7 @@
     "expect": {
      "Neurological": [
       "Alert",
-      "Numbness or tingling"
+      "Paresthesia (numbness or tingling)"
      ],
      "Cardiovascular": [
       "Peripheral pulses palpable"
@@ -1593,26 +1593,26 @@
      "day": 2,
      "time": "0000",
      "by": "Night nurse",
-     "text": "No redness or swelling; flushes easily; dressing dry and intact."
+     "text": "No erythema or edema; flushes easily; dressing dry and intact."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1623,7 +1623,7 @@
      "day": 2,
      "time": "1600",
      "by": "Primary nurse",
-     "text": "No redness or swelling; flushes easily."
+     "text": "No erythema or edema; flushes easily."
     }
    ]
   }
@@ -1772,7 +1772,7 @@
  "teachingTopics": [
   "Prophylaxis and early treatment of bleeds",
   "Signs of a muscle or joint bleed to report",
-  "Medicines to avoid (aspirin and NSAIDs)",
+  "Medications to avoid (aspirin and NSAIDs)",
   "Bed rest and positioning of the hip",
   "Returning to sport and activity safely",
   "Self-infusion of factor VIII"
@@ -2090,7 +2090,7 @@
          ]
         },
         {
-         "text": "Bleeding from the gums and nose, and heavy menstrual periods",
+         "text": "Gingival bleeding, epistaxis and menorrhagia (heavy menstrual bleeding)",
          "correctIndices": [
           1,
           2
@@ -2119,7 +2119,7 @@
         }
        ]
       },
-      "explanation": "<b>Hemophilia A:</b> factor VIII is missing, so the platelet plug forms but a firm fibrin clot does not: bleeding is deep (joints, muscles) and goes on or restarts hours later. The platelet count is normal and the aPTT is prolonged.<br><br><b>von Willebrand disease:</b> von Willebrand factor helps platelets stick to the injured vessel and carries factor VIII, so bleeding is mostly from the skin and mucous membranes (nose, gums, heavy periods); the platelet count is normal.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets, so the count is low and the bleeding is in the skin and mucous membranes (petechiae, purpura, gum and nose bleeds, heavy periods).<br><br>All three bleed longer after surgery or dental work, which is why the nurse asks about bleeding history before procedures."
+      "explanation": "<b>Hemophilia A:</b> factor VIII is missing, so the platelet plug forms but a firm fibrin clot does not: bleeding is deep (joints, muscles) and goes on or restarts hours later. The platelet count is normal and the aPTT is prolonged.<br><br><b>von Willebrand disease:</b> von Willebrand factor mediates platelet adhesion to the injured vessel and carries factor VIII, so bleeding is mostly from the skin and mucous membranes (epistaxis, gingival bleeding, menorrhagia); the platelet count is normal.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets, so the count is low and the bleeding is in the skin and mucous membranes (petechiae, purpura, gingival bleeding, epistaxis, menorrhagia).<br><br>All three bleed longer after surgery or dental work, which is why the nurse asks about bleeding history before procedures."
      }
     }
    ]
@@ -2196,7 +2196,7 @@
         }
        ]
       },
-      "explanation": "The femoral nerve runs beside the iliopsoas muscle. When the bleed in the muscle grows, it presses on the nerve: the client feels numbness and tingling over the front and inner thigh, and the quadriceps weaken (the client cannot lift the leg or straighten the knee strongly). The pulse rising from 96 to 114 beats/min, the blood pressure falling from 126/74 to 108/66 mm Hg and pain increasing to 8/10 show that the bleed is still active and blood is being lost into the muscle.<br><br>A <b>deep vein thrombosis</b> causes calf or leg swelling and pain, not numbness in a nerve’s area; it is rare in severe hemophilia. An <b>opioid adverse effect</b> would cause drowsiness or slow breathing, not numbness of one thigh and a faster pulse. A <b>hip joint bleed</b> also holds the hip bent, but it makes rotating the hip painful and does not compress the femoral nerve.<br><br>The warm foot with palpable pulses shows that blood flow to the leg is intact: the problem is the nerve, not the artery.<br><br>Recognizing this pattern is a nursing responsibility: the hourly neurovascular checks (sensation, movement, pulses, colour, warmth and pain) are how the change is found early, and a femoral nerve that stays compressed can leave lasting leg weakness. The nurse reports the change at once rather than treating the pain alone."
+      "explanation": "The femoral nerve runs beside the iliopsoas muscle. When the bleed in the muscle grows, it presses on the nerve: the client feels paresthesia (numbness and tingling) over the front and inner thigh, and the quadriceps weaken (the client cannot lift the leg or straighten the knee strongly). The pulse rising from 96 to 114 beats/min, the blood pressure falling from 126/74 to 108/66 mm Hg and pain increasing to 8/10 show that the bleed is still active and blood is being lost into the muscle.<br><br>A <b>deep vein thrombosis</b> causes calf or leg edema and pain, not numbness in a nerve’s area; it is rare in severe hemophilia. An <b>opioid adverse effect</b> would cause drowsiness or slow breathing, not numbness of one thigh and a faster pulse. A <b>hip joint bleed</b> also holds the hip bent, but it makes rotating the hip painful and does not compress the femoral nerve.<br><br>The warm foot with palpable pulses shows that blood flow to the leg is intact: the problem is the nerve, not the artery.<br><br>Recognizing this pattern is a nursing responsibility: the hourly neurovascular checks (sensation, movement, pulses, colour, warmth and pain) are how the change is found early, and a femoral nerve that stays compressed can leave lasting leg weakness. The nurse reports the change at once rather than treating the pain alone."
      }
     },
     {
@@ -2363,7 +2363,7 @@
         "correct": true
        }
       ],
-      "explanation": "Hemophilia A is X-linked recessive. A father passes an X chromosome to every daughter and a Y chromosome to every son. So, if the partner is not a carrier, all daughters of a father with hemophilia are carriers (usually without severe bleeding) and no sons are affected. A carrier mother, by contrast, gives each son a 50% chance of hemophilia. The cause is too little factor VIII, not low platelets. Referral to genetic counselling is part of the nurse’s teaching."
+      "explanation": "Hemophilia A is X-linked recessive. A father passes an X chromosome to every daughter and a Y chromosome to every son. So, if the partner is not a carrier, all daughters of a father with hemophilia are carriers (usually without severe bleeding) and no sons are affected. A carrier mother, by contrast, gives each son a 50% chance of hemophilia. The cause is insufficient factor VIII, not low platelets. Referral to genetic counselling is part of the nurse’s teaching."
      }
     }
    ]

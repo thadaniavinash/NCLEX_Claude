@@ -1,12 +1,12 @@
 {
  "id": "aplastic-anemia-transfusion",
- "version": 3,
+ "version": 4,
  "title": "Aplastic anemia, transfusion reaction",
  "course": "NURS 1021",
  "topic": "Blood disorders: aplastic anemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint. Accuracy review (25 Dec 2026): the bleeding goal is now evaluated as partly met (the nosebleed took 70 minutes to stop), and the 0000 note no longer mentions 0500.",
- "summary": "A 22-year-old with severe aplastic anemia, waiting for a stem cell transplant, has a febrile reaction to a red cell transfusion and later a nosebleed with a platelet count of 9.",
+ "authorReview": "New scenario (blood disorders: aplastic anemia). Please review: severe aplastic anemia waiting for a matched sibling transplant, admitted with neutropenic fever (cefepime); irradiated, leukoreduced products; the febrile non-hemolytic reaction at 0920 (T 37.4 → 38.8° C with rigors, BP stable) and the answer-key reaction record (not restarted; cultures from the client and the unit); acetaminophen before the second unit; the nosebleed at 1415 with platelets 9 × 10⁹/L and the platelet order; the differential matrix (aplastic vs iron deficiency vs megaloblastic vs anemia of CKD); the care plans, social work entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; a delegation question (what to assign to a UCP) was added to the nosebleed checkpoint. Accuracy review (25 Dec 2026): the bleeding goal is now evaluated as partly met (the nosebleed took 70 minutes to stop), and the 0000 note no longer mentions 0500. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 22-year-old with severe aplastic anemia, waiting for a stem cell transplant, has a febrile reaction to a red blood cell transfusion and later epistaxis with a platelet count of 9.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -45,13 +45,13 @@
    "requires": [
     "sbar"
    ],
-   "brief": "The provider was called at 0925 and gave orders at 0935. A new unit of red cells is ready for 1215; it is now 1145."
+   "brief": "The provider was called at 0925 and gave orders at 0935. A new unit of red blood cells is ready for 1215; it is now 1145."
   },
   {
    "id": "tp4",
    "day": 2,
    "time": "1430",
-   "title": "A nosebleed",
+   "title": "Epistaxis",
    "brief": "The second unit finished at 1415. At 1415 the client’s nose started to bleed. The 1400 results are back. It is now 1430."
   },
   {
@@ -90,10 +90,10 @@
     "The client is sitting in a chair by the window and says, “I’m tired all the time, and I get short of breath on the stairs.” No pain.",
     "Monitor: P 104 beats/min, regular; BP 112/64 mm Hg; SpO₂ 98% on room air. Oral temperature 37.4° C (38.6° C at 2200). Respirations 18 breaths/min; breath sounds clear.",
     "Alert and oriented. Skin and conjunctivae pale; warm and dry. Capillary refill under 3 seconds. Soft systolic murmur.",
-    "Scattered petechiae on both lower legs; a 3 cm bruise on the left thigh. No bleeding from the gums. The mouth has no sores.",
+    "Scattered petechiae on both lower legs; a 3 cm ecchymosis on the left thigh. No gingival bleeding. There are no oral ulcers.",
     "Voided clear yellow urine. Bowel sounds present; ate most of the breakfast.",
-    "The PICC in the right upper arm (two lumens) has no redness, swelling or pain at the site; both lumens flush easily; the dressing is dry and intact, changed 3 days ago.",
-    "The client walks steadily without help and knows to call for help. Turns and moves freely; skin intact except for the bruises."
+    "The PICC in the right upper arm (two lumens) has no erythema, edema or pain at the site; both lumens flush easily; the dressing is dry and intact, changed 3 days ago.",
+    "The client walks steadily without help and knows to call for help. Turns and moves freely; skin intact except for the ecchymoses."
    ]
   },
   {
@@ -103,7 +103,7 @@
     "You and the primary nurse checked the unit at the bedside at 0855: consent signed, order checked, identity matches the wristband, unit number and group match, irradiated and leukoreduced as ordered, not expired, blood set with a filter and 0.9% sodium chloride. You started it at 0900 through the PICC.",
     "Before the transfusion (0855): T 37.4° C, P 102 beats/min, RR 18 breaths/min, BP 114/66 mm Hg, SpO₂ 98% on room air.",
     "At 0915 (15 minutes): T 37.6° C, P 104 beats/min, RR 18 breaths/min, BP 112/64 mm Hg, SpO₂ 98%. No symptoms.",
-    "At 0920 the client is shaking under the blankets and says, “I’m freezing.” T 38.8° C, P 118 beats/min, RR 20 breaths/min, BP 118/68 mm Hg, SpO₂ 98%. No back pain, chest tightness, shortness of breath, hives or itching; breath sounds clear. The client voided clear yellow urine at 0922. About 60 mL has run in.",
+    "At 0920 the client is shaking under the blankets and says, “I’m freezing.” T 38.8° C, P 118 beats/min, RR 20 breaths/min, BP 118/68 mm Hg, SpO₂ 98%. No back pain, chest tightness, dyspnea, urticaria or pruritus; breath sounds clear. The client voided clear yellow urine at 0922. About 60 mL has run in.",
     "The primary nurse stopped the transfusion at 0921, disconnected the blood set and ran 0.9% sodium chloride with new tubing through the PICC; you stayed with the client. The label and identity match on a second check."
    ]
   },
@@ -123,7 +123,7 @@
    "text": [
     "The client is sitting up holding tissues to the nose; bright red blood is dripping from the left nostril since 1415. The client says, “It won’t stop.” Some blood was swallowed; no vomiting.",
     "Monitor: P 108 beats/min, BP 120/70 mm Hg, SpO₂ 98% on room air. Oral temperature 37.6° C. Respirations 20 breaths/min.",
-    "Alert and oriented, anxious. New petechiae on the upper arms where the blood pressure cuff sits. Gums ooze slightly when touched. No headache; pupils equal and reactive.",
+    "Alert and oriented, anxious. New petechiae on the upper arms where the blood pressure cuff sits. Gingivae ooze slightly when touched. No headache; pupils equal and reactive.",
     "The second unit finished at 1415 without a reaction (before: T 37.5° C, P 98 beats/min, BP 116/66 mm Hg; at 15 minutes: T 37.5° C, P 98 beats/min, BP 116/68 mm Hg).",
     "Cefepime 2 g IV was due at 1400 and has not been given yet. The second lumen of the PICC is free."
    ]
@@ -132,16 +132,16 @@
    "day": 2,
    "time": "1700",
    "text": [
-    "The client’s older sibling (the stem cell donor) is visiting and asks how to keep the client safe from infection, and what to do about nosebleeds at home. The client is awake and wants to be part of it."
+    "The client’s older sibling (the stem cell donor) is visiting and asks how to keep the client safe from infection, and what to do about epistaxis at home. The client is awake and wants to be part of it."
    ]
   },
   {
    "day": 2,
    "time": "1830",
    "text": [
-    "The client is resting in bed. No bleeding from the nose since 1530; a small clot in the left nostril. Gums no longer ooze.",
+    "The client is resting in bed. No bleeding from the nose since 1530; a small clot in the left nostril. Gingival oozing has stopped.",
     "Monitor: P 94 beats/min, BP 118/68 mm Hg, SpO₂ 99% on room air. Oral temperature 37.3° C. Respirations 16 breaths/min.",
-    "Pale but less tired after the red cells. Petechiae unchanged; no new bruises. Voiding; intake 1600 mL, output 1350 mL today."
+    "Pale but less fatigued after the red blood cells. Petechiae unchanged; no new ecchymoses. Voiding; intake 1600 mL, output 1350 mL today."
    ]
   }
  ],
@@ -159,7 +159,7 @@
     ],
     [
      "History of present illness",
-     "Diagnosed 7 weeks ago after bruising and fatigue; bone marrow biopsy: 10% cellularity, no abnormal cells. A sibling is a full HLA match; stem cell transplant planned in 3 weeks. Red cells about every 2 weeks and platelets weekly at the day clinic. Last red cells 12 days ago."
+     "Diagnosed 7 weeks ago after ecchymosis and fatigue; bone marrow biopsy: 10% cellularity, no abnormal cells. A sibling is a full HLA match; stem cell transplant planned in 3 weeks. Red blood cells about every 2 weeks and platelets weekly at the day clinic. Last red blood cells 12 days ago."
     ],
     [
      "Past history",
@@ -175,7 +175,7 @@
     ],
     [
      "Examination",
-     "T 38.6° C, P 112 beats/min, BP 110/62 mm Hg. Pale; petechiae on the legs. No mouth sores. PICC site clean. Chest clear."
+     "T 38.6° C, P 112 beats/min, BP 110/62 mm Hg. Pale; petechiae on the legs. No oral ulcers. PICC site clean. Chest clear."
     ],
     [
      "Results",
@@ -183,7 +183,7 @@
     ],
     [
      "Assessment and plan",
-     "Fever with severe neutropenia. Blood cultures from the PICC and a vein, urine culture, chest X-ray; cefepime within 1 hour. Neutropenic precautions. Red cells if Hb below 70 g/L; platelets if below 10 × 10⁹/L or bleeding. All products irradiated and leukoreduced; no family donors."
+     "Fever with severe neutropenia. Blood cultures from the PICC and a vein, urine culture, chest X-ray; cefepime within 1 hour. Neutropenic precautions. Red blood cells if Hb below 70 g/L; platelets if below 10 × 10⁹/L or bleeding. All products irradiated and leukoreduced; no family donors."
     ]
    ]
   },
@@ -196,7 +196,7 @@
    "sections": [
     [
      "Subjective",
-     "Fever settled after acetaminophen at 0000; fatigue, short of breath on the stairs."
+     "Fever settled after acetaminophen at 0000; fatigue, dyspneic on the stairs."
     ],
     [
      "Objective",
@@ -204,7 +204,7 @@
     ],
     [
      "Plan",
-     "Red cells 1 unit now, a second unit after; platelets if below 10 × 10⁹/L or bleeding. CBC at 1400. Continue cefepime. Transplant team aware of the admission."
+     "Red blood cells 1 unit now, a second unit after; platelets if below 10 × 10⁹/L or bleeding. CBC at 1400. Continue cefepime. Transplant team aware of the admission."
     ]
    ]
   },
@@ -217,7 +217,7 @@
    "sections": [
     [
      "Called at 0925",
-     "Rigors and T 38.8° C 20 minutes into the red cells (rise of 1.4° C); BP, breathing and urine normal; no back pain or hives."
+     "Rigors and T 38.8° C 20 minutes into the red blood cells (rise of 1.4° C); BP, breathing and urine normal; no back pain or urticaria."
     ],
     [
      "Assessment",
@@ -238,7 +238,7 @@
    "sections": [
     [
      "Course",
-     "DAT negative; bilirubin and urinalysis normal: no hemolysis. Second unit given without a reaction. Nosebleed at 1415 with platelets 9 × 10⁹/L."
+     "DAT negative; bilirubin and urinalysis normal: no hemolysis. Second unit given without a reaction. Epistaxis at 1415 with platelets 9 × 10⁹/L."
     ],
     [
      "Plan",
@@ -265,14 +265,14 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 22-year-old in 8A-02 with severe aplastic anemia, admitted with a fever while neutropenic. Background: waiting for a transplant from a sibling in 3 weeks; red cells every 2 weeks; PICC in the right arm. Assessment: T 37.4° C this morning after 38.6° C; P 104 beats/min; pale and tired; petechiae on the legs. Neutrophils 0.3, Hb 68, platelets 14 at 0600. Recommendation: red cells ordered for this morning, irradiated; cefepime due at 1400; platelets if below 10 or bleeding."
+   "text": "Situation: 22-year-old in 8A-02 with severe aplastic anemia, admitted with a fever while neutropenic. Background: waiting for a transplant from a sibling in 3 weeks; red blood cells every 2 weeks; PICC in the right arm. Assessment: T 37.4° C this morning after 38.6° C; P 104 beats/min; pale and fatigued; petechiae on the legs. Neutrophils 0.3, Hb 68, platelets 14 at 0600. Recommendation: red blood cells ordered for this morning, irradiated; cefepime due at 1400; platelets if below 10 or bleeding."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports fatigue and shortness of breath on the stairs; no pain. T 37.4° C, P 104 beats/min, BP 112/64 mm Hg, SpO₂ 98% on room air. Pale skin and conjunctivae; soft systolic murmur. Petechiae on both lower legs, a 3 cm bruise on the left thigh, no oral sores or gum bleeding. PICC site clean, both lumens flush. Neutropenic precautions and hand hygiene reviewed. Consent for red cells signed.",
+   "text": "The client reports fatigue and dyspnea on the stairs; no pain. T 37.4° C, P 104 beats/min, BP 112/64 mm Hg, SpO₂ 98% on room air. Pale skin and conjunctivae; soft systolic murmur. Petechiae on both lower legs, a 3 cm ecchymosis on the left thigh, no oral ulcers or gingival bleeding. PICC site clean, both lumens flush. Neutropenic precautions and hand hygiene reviewed. Consent for red blood cells signed.",
    "task": "tp1"
   },
   {
@@ -280,7 +280,7 @@
    "time": "0922",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 0920, 20 minutes into the red cells (about 60 mL given): rigors, T 38.8° C (37.4° C before), P 118 beats/min, BP 118/68 mm Hg, RR 20 breaths/min, SpO₂ 98%. No back pain, chest tightness, shortness of breath, hives or dark urine. Transfusion stopped at 0921; 0.9% sodium chloride with new tubing; label and identity rechecked: they match. Warm blankets. Provider and blood bank to be called.",
+   "text": "At 0920, 20 minutes into the red blood cells (about 60 mL given): rigors, T 38.8° C (37.4° C before), P 118 beats/min, BP 118/68 mm Hg, RR 20 breaths/min, SpO₂ 98%. No back pain, chest tightness, dyspnea, urticaria or dark urine. Transfusion stopped at 0921; 0.9% sodium chloride with new tubing; label and identity rechecked: they match. Warm blankets. Provider and blood bank to be called.",
    "task": "tp2"
   },
   {
@@ -290,7 +290,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: suspected transfusion reaction: rigors and a temperature of 38.8° C, up from 37.4° C, 20 minutes into a red cell unit. Background: severe aplastic anemia, neutrophils 0.3 × 10⁹/L, admitted with a fever on cefepime; irradiated red cells started at 0900, about 60 mL given. Assessment: P 118 beats/min, BP 118/68 mm Hg, RR 20 breaths/min, SpO₂ 98%; no back pain, breathing problems, hives or dark urine; the transfusion is stopped and the line kept open; the label and identity match. Recommendation: please assess the client; I am asking about cultures, whether to restart this unit, and an antipyretic. Orders received at 0935, read back and verified.",
+   "text": "Situation: suspected transfusion reaction: rigors and a temperature of 38.8° C, up from 37.4° C, 20 minutes into a red blood cell unit. Background: severe aplastic anemia, neutrophils 0.3 × 10⁹/L, admitted with a fever on cefepime; irradiated red blood cells started at 0900, about 60 mL given. Assessment: P 118 beats/min, BP 118/68 mm Hg, RR 20 breaths/min, SpO₂ 98%; no back pain, breathing problems, urticaria or dark urine; the transfusion is stopped and the line kept open; the label and identity match. Recommendation: please assess the client; I am asking about cultures, whether to restart this unit, and an antipyretic. Orders received at 0935, read back and verified.",
    "task": "tp2"
   },
   {
@@ -304,7 +304,7 @@
    "time": "1145",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Rigors stopped by 1000. T 37.8° C, P 100 beats/min, BP 116/66 mm Hg. DAT negative; urine clear. Acetaminophen 650 mg PO given at 1145 before the second unit, as ordered. The client knows to report chills, itching or breathing problems at once.",
+   "text": "Rigors stopped by 1000. T 37.8° C, P 100 beats/min, BP 116/66 mm Hg. DAT negative; urine clear. Acetaminophen 650 mg PO given at 1145 before the second unit, as ordered. The client knows to report chills, pruritus or breathing problems at once.",
    "task": "tp3"
   },
   {
@@ -312,14 +312,14 @@
    "time": "1430",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Nosebleed from the left nostril since 1415. The client sitting up and leaning forward; pinching the soft part of the nose with continuous pressure since 1420; ice to the bridge of the nose. Gums ooze when touched; new petechiae on the upper arms. P 108 beats/min, BP 120/70 mm Hg. Platelets 9 × 10⁹/L at 1400. Provider notified; platelets ordered. Cefepime 1400 dose started at 1430.",
+   "text": "Epistaxis from the left nostril since 1415. The client sitting up and leaning forward; pinching the soft part of the nose with continuous pressure since 1420; ice to the bridge of the nose. Gingivae ooze when touched; new petechiae on the upper arms. P 108 beats/min, BP 120/70 mm Hg. Platelets 9 × 10⁹/L at 1400. Provider notified; platelets ordered. Cefepime 1400 dose started at 1430.",
    "task": "tp4"
   },
   {
    "day": 2,
    "time": "1530",
    "by": "Primary nurse",
-   "text": "Platelets given 1445–1515 without a reaction. Nosebleed stopped at 1530 after pressure; about 60 mL of blood lost. Soft toothbrush replaced with sponge swabs."
+   "text": "Platelets given 1445–1515 without a reaction. Epistaxis stopped at 1530 after pressure; about 60 mL of blood lost. Soft toothbrush replaced with sponge swabs."
   }
  ],
  "assessments": [
@@ -336,7 +336,7 @@
     ],
     [
      "Respiratory",
-     "RR 18 breaths/min, clear; short of breath on the stairs."
+     "RR 18 breaths/min, clear; dyspneic on the stairs."
     ],
     [
      "Cardiovascular",
@@ -344,7 +344,7 @@
     ],
     [
      "Gastrointestinal",
-     "Bowel sounds present; eating well; no mouth sores."
+     "Bowel sounds present; eating well; no oral ulcers."
     ],
     [
      "Genitourinary",
@@ -356,11 +356,11 @@
     ],
     [
      "Integumentary",
-     "Pale, warm, dry; petechiae on both lower legs; 3 cm bruise on the left thigh."
+     "Pale, warm, dry; petechiae on both lower legs; 3 cm ecchymosis on the left thigh."
     ],
     [
      "Psychosocial",
-     "Tired; coping."
+     "Fatigued; coping."
     ]
    ],
    "task": "tp1",
@@ -392,15 +392,15 @@
      "Integumentary": [
       "Pale",
       "Petechiae",
-      "Bruising"
+      "Ecchymosis"
      ],
      "Psychosocial": [
-      "Tired"
+      "Fatigued"
      ]
     },
     "avoid": {
      "Gastrointestinal": [
-      "Bleeding gums"
+      "Gingival bleeding"
      ],
      "Integumentary": [
       "Oozing at puncture sites",
@@ -429,11 +429,11 @@
     ],
     [
      "Gastrointestinal",
-     "Gums ooze when touched; some swallowed blood."
+     "Gingivae ooze when touched; some swallowed blood."
     ],
     [
      "Integumentary",
-     "Pale; new petechiae on the upper arms; nosebleed from the left nostril."
+     "Pale; new petechiae on the upper arms; epistaxis from the left nostril."
     ],
     [
      "Psychosocial",
@@ -451,7 +451,7 @@
       "Tachycardic"
      ],
      "Gastrointestinal": [
-      "Bleeding gums"
+      "Gingival bleeding"
      ],
      "Integumentary": [
       "Pale",
@@ -467,7 +467,7 @@
       "Confused"
      ],
      "Gastrointestinal": [
-      "Black or bloody stool"
+      "Melena or hematochezia"
      ]
     }
    }
@@ -677,7 +677,7 @@
    "day": 2,
    "time": "0730",
    "type": "Blood product",
-   "text": "Red cells 2 units IV, each over 2 hours. Consent obtained.",
+   "text": "Red blood cells 2 units IV, each over 2 hours. Consent obtained.",
    "changes": [
     {
      "day": 2,
@@ -712,7 +712,7 @@
    "time": "0935",
    "type": "Nursing",
    "mode": "Telephone order, read back and verified",
-   "text": "Do not restart the red cell unit. Return the bag and blood set to the blood bank for culture. Vital signs every 15 minutes for 1 hour."
+   "text": "Do not restart the red blood cell unit. Return the bag and blood set to the blood bank for culture. Vital signs every 15 minutes for 1 hour."
   },
   {
    "id": "o14",
@@ -735,7 +735,7 @@
    "time": "0935",
    "type": "Medication",
    "mode": "Telephone order, read back and verified",
-   "text": "Acetaminophen 650 mg PO once at 1145, 30 minutes before the next red cell unit."
+   "text": "Acetaminophen 650 mg PO once at 1145, 30 minutes before the next red blood cell unit."
   },
   {
    "id": "o16",
@@ -743,7 +743,7 @@
    "time": "0935",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "Next red cell unit (irradiated, leukoreduced) at 1215 over 2 hours; vital signs every 15 minutes for the first 30 minutes."
+   "text": "Next red blood cell unit (irradiated, leukoreduced) at 1215 over 2 hours; vital signs every 15 minutes for the first 30 minutes."
   },
   {
    "id": "o17",
@@ -808,7 +808,7 @@
      "by": "Primary nurse",
      "role": "student",
      "status": "Given",
-     "note": "PICC, after the red cells",
+     "note": "PICC, after the red blood cells",
      "for": "1400",
      "task": "tp4"
     }
@@ -1158,7 +1158,7 @@
    ]
   },
   {
-   "title": "Blood cultures × 2 and culture of the red cell unit (reaction)",
+   "title": "Blood cultures × 2 and culture of the red blood cell unit (reaction)",
    "collected": {
     "day": 2,
     "time": "0940"
@@ -1201,7 +1201,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 360,
-   "note": "Red cells: 60 mL (unit 1, stopped) and 300 mL (unit 2)"
+   "note": "Red blood cells: 60 mL (unit 1, stopped) and 300 mL (unit 2)"
   },
   {
    "day": 2,
@@ -1211,7 +1211,7 @@
    "kind": "output",
    "route": "Blood loss (weighed)",
    "amount": 40,
-   "note": "Nosebleed since 1415, tissues weighed; no vomiting",
+   "note": "Epistaxis since 1415, tissues weighed; no vomiting",
    "task": "tp4"
   },
   {
@@ -1256,19 +1256,19 @@
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; both lumens flush easily; dressing dry and intact (changed 3 days ago).",
+     "text": "No erythema, edema or pain; both lumens flush easily; dressing dry and intact (changed 3 days ago).",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1459,7 +1459,7 @@
     "Sent blood and urine samples",
     "Returned the bag and tubing to the blood bank"
    ],
-   "comment": "At 0920: rigors, T 38.8° C, P 118 beats/min, BP 118/68 mm Hg. No back pain, breathing problems, hives or dark urine. Stopped at 0921.",
+   "comment": "At 0920: rigors, T 38.8° C, P 118 beats/min, BP 118/68 mm Hg. No back pain, breathing problems, urticaria or dark urine. Stopped at 0921.",
    "scoring": {
     "checks": [
      "Consent signed",
@@ -1474,7 +1474,7 @@
      "Hypotension",
      "Back or flank pain",
      "Dark or red urine",
-     "Hives or itching",
+     "Urticaria or pruritus",
      "Wheezing"
     ],
     "actions": [
@@ -1582,7 +1582,7 @@
  ],
  "teachingTopics": [
   "Preventing infection with a low neutrophil count",
-  "Managing a nosebleed",
+  "Managing epistaxis",
   "Bleeding precautions",
   "Signs of a transfusion reaction to report",
   "Food safety with neutropenia",
@@ -1611,7 +1611,7 @@
     ],
     [
      "Check the PICC site, mouth, skin and perianal area every shift.",
-     "Common entry points; redness and pus may be absent."
+     "Common entry points; erythema and purulent exudate may be absent."
     ],
     [
      "Give the cefepime on time.",
@@ -1642,7 +1642,7 @@
    "priority": 1,
    "relatedTo": "Risk factors: platelets 9 × 10⁹/L from marrow failure.",
    "evidence": "",
-   "goal": "The nosebleed stops within 30 minutes of pressure and platelets, and no new bleeding appears through the shift.",
+   "goal": "The epistaxis stops within 30 minutes of pressure and platelets, and no new bleeding appears through the shift.",
    "interventions": [
     [
      "Sit up, lean forward and pinch the soft part of the nose continuously for 10–15 minutes; ice to the bridge.",
@@ -1653,8 +1653,8 @@
      "Replaces the platelets the marrow cannot make."
     ],
     [
-     "Check for headache, confusion, blood in the urine or stool, and new petechiae every 4 hours.",
-     "Finds bleeding into the brain or the gut early."
+     "Check for headache, confusion, hematuria, melena or hematochezia, and new petechiae every 4 hours.",
+     "Finds intracranial or gastrointestinal bleeding early."
     ],
     [
      "Sponge swabs instead of a toothbrush; no blowing the nose, straining or IM injections.",
@@ -1680,7 +1680,7 @@
    "by": "Primary nurse",
    "role": "student",
    "status": "Partly met",
-   "text": "The nosebleed stopped at 1530 after 70 minutes of pressure and platelets (the goal was 30 minutes); no bleeding since. Gums no longer ooze; no new bruises or petechiae. Platelets 38 × 10⁹/L at 1615.",
+   "text": "The epistaxis stopped at 1530 after 70 minutes of pressure and platelets (the goal was 30 minutes); no bleeding since. Gingival oozing has stopped; no new ecchymoses or petechiae. Platelets 38 × 10⁹/L at 1615.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"
@@ -1695,7 +1695,7 @@
    "communication": "Discussed by telephone",
    "problem": "Transplant in 3 weeks; admitted with a fever and a transfusion reaction.",
    "goal": "The transplant stays on schedule if the infection is ruled out.",
-   "plan": "Coordinator to visit tomorrow; transplant team informed of the reaction (irradiated, leukoreduced products continue; acetaminophen before red cells)."
+   "plan": "Coordinator to visit tomorrow; transplant team informed of the reaction (irradiated, leukoreduced products continue; acetaminophen before red blood cells)."
   },
   {
    "day": 2,
@@ -1749,9 +1749,9 @@
     "accept": [
      "Preventing infection with a low neutrophil count",
      "Food safety with neutropenia",
-     "Managing a nosebleed"
+     "Managing epistaxis"
     ],
-    "acceptRegex": "infection|neutro|nosebleed",
+    "acceptRegex": "infection|neutro|nosebleed|epistaxis",
     "learners": [
      "Client",
      "Other family member"
@@ -1771,10 +1771,10 @@
    "format": "ISBAR",
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 8A-02: K. W., MRN 0083 1150.",
-   "situation": "22-year-old with severe aplastic anemia, admitted with a fever while neutropenic, who had a febrile reaction to red cells this morning and a nosebleed this afternoon.",
-   "background": "Waiting for a sibling stem cell transplant in 3 weeks. Neutropenic precautions; cefepime every 8 hours. At 0920 rigors and T 38.8° C 20 minutes into irradiated red cells: unit stopped, not restarted; cultures from the client and the unit; DAT negative, no hemolysis. Second unit after acetaminophen, no reaction. Nosebleed 1415–1530 with platelets 9 × 10⁹/L: pressure and 1 dose of platelets.",
+   "situation": "22-year-old with severe aplastic anemia, admitted with a fever while neutropenic, who had a febrile reaction to red blood cells this morning and epistaxis this afternoon.",
+   "background": "Waiting for a sibling stem cell transplant in 3 weeks. Neutropenic precautions; cefepime every 8 hours. At 0920 rigors and T 38.8° C 20 minutes into irradiated red blood cells: unit stopped, not restarted; cultures from the client and the unit; DAT negative, no hemolysis. Second unit after acetaminophen, no reaction. Epistaxis 1415–1530 with platelets 9 × 10⁹/L: pressure and 1 dose of platelets.",
    "assessment": "At 1830: T 37.3° C, P 94 beats/min, BP 118/68 mm Hg, SpO₂ 99% on room air. No bleeding since 1530; clot in the left nostril; petechiae unchanged. Hb 79 g/L, platelets 38 × 10⁹/L at 1615; neutrophils 0.2 × 10⁹/L. Cultures no growth so far.",
-   "recommendation": "Temperature every 4 hours: call for 38.0° C or higher. Cefepime due at 2200; acyclovir at 2100.\nBleeding checks every 4 hours; no nose blowing; sponge swabs. Platelets if below 10 × 10⁹/L or bleeding.\nAny red cells: irradiated and leukoreduced, acetaminophen 30 minutes before, close checks for the first 30 minutes.\nSocial work referral sent; transplant coordinator visits tomorrow.",
+   "recommendation": "Temperature every 4 hours: call for 38.0° C or higher. Cefepime due at 2200; acyclovir at 2100.\nBleeding checks every 4 hours; no nose blowing; sponge swabs. Platelets if below 10 × 10⁹/L or bleeding.\nAny red blood cells: irradiated and leukoreduced, acetaminophen 30 minutes before, close checks for the first 30 minutes.\nSocial work referral sent; transplant coordinator visits tomorrow.",
    "synthesis": true,
    "task": "tp5"
   }
@@ -1802,24 +1802,24 @@
        ],
        "rows": [
         {
-         "text": "Smooth, sore, red tongue, numb feet, unsteady gait; Hb 80 g/L, MCV 118 fL, low vitamin B12",
+         "text": "Glossitis (smooth, sore, red tongue), numbness of the feet, unsteady gait; Hb 80 g/L, MCV 118 fL, low vitamin B12",
          "correctIndex": 2
         },
         {
-         "text": "On hemodialysis, itchy skin, swollen ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
+         "text": "On hemodialysis, pruritic skin, edematous ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
          "correctIndex": 3
         },
         {
-         "text": "Craves ice, spoon-shaped nails, cracks at the corners of the mouth, heavy periods; Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
+         "text": "Craves ice, koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), menorrhagia (heavy menstrual bleeding); Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
          "correctIndex": 1
         },
         {
-         "text": "This client: Tired, short of breath on the stairs, petechiae on both legs, fever overnight; Hb 68 g/L, neutrophils 0.3 × 10⁹/L, platelets 14 × 10⁹/L, reticulocytes 0.2%",
+         "text": "This client: Fatigue, dyspnea on the stairs, petechiae on both legs, fever overnight; Hb 68 g/L, neutrophils 0.3 × 10⁹/L, platelets 14 × 10⁹/L, reticulocytes 0.2%",
          "correctIndex": 0
         }
        ]
       },
-      "explanation": "<b>Aplastic anemia</b> (this client): the marrow makes too few cells of every kind, so the red cells, neutrophils and platelets are all low (pancytopenia) and the reticulocyte count is very low. Each low count brings its own nursing priority: tiredness and breathlessness (plan rest, help with activity), fever with almost no neutrophils (neutropenic precautions; a temperature of 38.0° C or higher is reported at once, because infection can turn to sepsis within hours), and petechiae with a platelet count of 14 (bleeding precautions: soft toothbrush, electric razor, no IM injections, no rectal temperatures, watch for headache or confusion).<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from a lack of vitamin B12 or folate; a smooth, sore, red tongue; with B12 deficiency, numbness, poor balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
+      "explanation": "<b>Aplastic anemia</b> (this client): the marrow produces insufficient cells of every line, so the red blood cells, neutrophils and platelets are all low (pancytopenia) and the reticulocyte count is very low. Each low count brings its own nursing priority: fatigue and dyspnea (plan rest, help with activity), fever with almost no neutrophils (neutropenic precautions; a temperature of 38.0° C or higher is reported at once, because infection can turn to sepsis within hours), and petechiae with a platelet count of 14 (bleeding precautions: soft toothbrush, electric razor, no IM injections, no rectal temperatures, watch for headache or confusion).<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), microcytic, hypochromic (small, pale) cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, menstrual blood loss, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Megaloblastic anemia:</b> large cells (high MCV) from vitamin B12 deficiency or folate; glossitis (smooth, sore, red tongue); with B12 deficiency, paresthesia, impaired balance, memory loss or confusion. <i>Nursing focus:</i> fall prevention, mouth care with soft, bland foods, giving B12 and folic acid as ordered, and teaching that B12 injections may be lifelong when the body cannot absorb it.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with renal failure, whose kidneys produce insufficient erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     },
     {
@@ -1837,14 +1837,14 @@
        ],
        "rows": [
         {
-         "text": "Fatigue, pallor and shortness of breath on exertion",
+         "text": "Fatigue, pallor and dyspnea on exertion",
          "correctIndices": [
           0,
           1
          ]
         },
         {
-         "text": "Petechiae and bleeding gums",
+         "text": "Petechiae and gingival bleeding",
          "correctIndices": [
           0,
           1,
@@ -1859,13 +1859,13 @@
          ]
         },
         {
-         "text": "Swollen lymph nodes, an enlarged liver and spleen, and bone pain",
+         "text": "Lymphadenopathy (enlarged lymph nodes), an enlarged liver and spleen, and bone pain",
          "correctIndices": [
           1
          ]
         },
         {
-         "text": "A low platelet count with normal red and white cell counts",
+         "text": "A low platelet count with normal red and white blood cell counts",
          "correctIndices": [
           2
          ]
@@ -1878,7 +1878,7 @@
         }
        ]
       },
-      "explanation": "<b>Aplastic anemia:</b> the stem cells in the marrow fail, so the marrow is empty and fatty and all three cell lines fall: anemia (fatigue, pallor, breathlessness), neutropenia (fever, infections) and thrombocytopenia (petechiae, bleeding gums).<br><br><b>Acute leukemia:</b> the marrow is packed with abnormal blast cells that crowd out normal cells, so the same three problems appear, plus signs of leukemic cells spreading: swollen nodes, an enlarged liver and spleen, and bone pain.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets only, so the client bleeds but the red and white cells are normal."
+      "explanation": "<b>Aplastic anemia:</b> the stem cells in the marrow fail, so the marrow is hypocellular and replaced by adipose tissue and all three cell lines fall: anemia (fatigue, pallor, dyspnea), neutropenia (fever, infections) and thrombocytopenia (petechiae, gingival bleeding).<br><br><b>Acute leukemia:</b> the marrow is packed with abnormal blast cells that crowd out normal cells, so the same three problems appear, plus signs of leukemic cells spreading: lymphadenopathy, an enlarged liver and spleen, and bone pain.<br><br><b>Immune thrombocytopenia:</b> antibodies destroy platelets only, so the client bleeds but the red and white blood cells are normal."
      }
     }
    ]
@@ -1887,7 +1887,7 @@
    "id": "cj2",
    "tp": "tp2",
    "title": "During the transfusion",
-   "intro": "The client has chills 20 minutes into the red cells.",
+   "intro": "The client has chills 20 minutes into the red blood cells.",
    "questions": [
     {
      "step": 4,
@@ -1978,7 +1978,7 @@
         }
        ]
       },
-      "explanation": "Fever and rigors with a stable blood pressure, clear lungs, no back pain, hives or dark urine fit a febrile non-hemolytic reaction (from white cell fragments and cytokines in the unit; less common with leukoreduced blood, but still seen in clients who have had many transfusions). Fever and rigors are also the first signs of an acute hemolytic reaction and of a bacterially contaminated unit, which can be fatal, so the unit is returned for culture, blood cultures and a DAT are sent, and the unit is not restarted. In this neutropenic client, a new infection is also possible.<br><br>An allergic reaction causes hives and itching; circulatory overload causes breathlessness, crackles and a high blood pressure."
+      "explanation": "Fever and rigors with a stable blood pressure, clear lungs, no back pain, urticaria or dark urine fit a febrile non-hemolytic reaction (from white blood cell fragments and cytokines in the unit; less common with leukoreduced blood, but still seen in clients who have had many transfusions). Fever and rigors are also the first signs of an acute hemolytic reaction and of a bacterially contaminated unit, which can be fatal, so the unit is returned for culture, blood cultures and a DAT are sent, and the unit is not restarted. In this neutropenic client, a new infection is also possible.<br><br>An allergic reaction causes urticaria and pruritus; circulatory overload causes dyspnea, crackles and hypertension."
      }
     }
    ]
@@ -1986,8 +1986,8 @@
   {
    "id": "cj3",
    "tp": "tp4",
-   "title": "A nosebleed",
-   "intro": "The client has a nosebleed with a platelet count of 9 × 10⁹/L.",
+   "title": "Epistaxis",
+   "intro": "The client has epistaxis with a platelet count of 9 × 10⁹/L.",
    "questions": [
     {
      "step": 3,
@@ -2051,7 +2051,7 @@
         "correct": true
        },
        {
-        "text": "Decide whether the nosebleed needs a call to the provider",
+        "text": "Decide whether the epistaxis needs a call to the provider",
         "correct": false
        },
        {
@@ -2114,7 +2114,7 @@
         }
        ]
       },
-      "explanation": "<b>Improved:</b> the red cells raised the hemoglobin; the platelets stopped the nosebleed and raised the count for now (transfused platelets last only a few days); the fever of the reaction has settled.<br><br><b>No change:</b> the neutrophil count does not respond to transfusions; it stays very low until the marrow recovers after the transplant, so neutropenic precautions and temperature checks continue."
+      "explanation": "<b>Improved:</b> the red blood cells raised the hemoglobin; the platelets stopped the epistaxis and raised the count for now (transfused platelets last only a few days); the fever of the reaction has settled.<br><br><b>No change:</b> the neutrophil count does not respond to transfusions; it stays very low until the marrow recovers after the transplant, so neutropenic precautions and temperature checks continue."
      }
     },
     {
@@ -2149,7 +2149,7 @@
         "correct": true
        }
       ],
-      "explanation": "Most acquired aplastic anemia is immune-mediated: T cells attack the marrow’s stem cells; known triggers include some drugs, benzene and other chemicals, radiation and viral hepatitis. A transplant from a matched sibling gives new stem cells that make red cells, white cells and platelets, and can cure it. It is not caused by diet and is not contagious; visitors are screened for infections to protect the client, not the other way round. Linking the neutropenia to the risk of infection explains why a fever is reported at once."
+      "explanation": "Most acquired aplastic anemia is immune-mediated: T cells attack the marrow’s stem cells; known triggers include some drugs, benzene and other chemicals, radiation and viral hepatitis. A transplant from a matched sibling gives new stem cells that make red blood cells, white blood cells and platelets, and can cure it. It is not caused by diet and is not contagious; visitors are screened for infections to protect the client, not the other way round. Linking the neutropenia to the risk of infection explains why a fever is reported at once."
      }
     }
    ]

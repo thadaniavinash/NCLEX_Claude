@@ -1,12 +1,12 @@
 {
  "id": "thalassemia-transfusion-day",
- "version": 3,
+ "version": 4,
  "title": "Beta-thalassemia major, transfusion day",
  "course": "NURS 1021",
  "topic": "Blood disorders: thalassemia",
  "draft": true,
- "authorReview": "New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale. Accuracy review (25 Dec 2026): two notes no longer mention times later than the note.",
- "summary": "A 19-year-old with beta-thalassemia major gets hives during the monthly red cell transfusion; the cardiac MRI shows iron in the heart.",
+ "authorReview": "New scenario (blood disorders: thalassemia). Please review: beta-thalassemia major, pre-transfusion Hb 82 g/L, ferritin 2850 µg/L, cardiac MRI T2* 14 ms, missed deferasirox doses; the allergic reaction at 0945 (hives and itching only), diphenhydramine 25 mg IV at 1015 and the same unit restarted at half rate at 1030 on the provider’s order (two answer-key transfusion records); drowsiness and fall precautions after diphenhydramine; deferasirox 1260 mg (about 24 mg/kg) with deferoxamine added 5 nights a week; amenorrhea and low bone density referred to endocrinology; the differential matrix; pharmacy entry and teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale. Accuracy review (25 Dec 2026): two notes no longer mention times later than the note. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 19-year-old with beta-thalassemia major gets urticaria during the monthly red blood cell transfusion; the cardiac MRI shows iron in the heart.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 8A-06 on the hematology unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of a 2-day stay.",
-  "The client has beta-thalassemia major and has needed red cell transfusions every 3–4 weeks since infancy. Yesterday the client had a cardiac MRI and endocrine tests; today is the monthly transfusion of 2 units. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client has beta-thalassemia major and has needed red blood cell transfusions every 3–4 weeks since infancy. Yesterday the client had a cardiac MRI and endocrine tests; today is the monthly transfusion of 2 units. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -88,8 +88,8 @@
    "field": "allergies",
    "value": [
     {
-     "agent": "Red cell transfusion",
-     "reaction": "hives (allergic reaction, Day 2)"
+     "agent": "Red blood cell transfusion",
+     "reaction": "urticaria (allergic reaction, Day 2)"
     }
    ]
   }
@@ -103,8 +103,8 @@
     "Monitor: P 96 beats/min, regular; BP 106/62 mm Hg; SpO₂ 99% on room air. Oral temperature 36.7° C. Respirations 16 breaths/min; breath sounds clear.",
     "Alert and oriented. Skin pale with a bronze-grey tinge; sclerae slightly yellow. Prominent cheekbones and forehead. Capillary refill under 3 seconds. Soft systolic murmur. No edema.",
     "The spleen was removed at age 12. The liver edge is felt 3 cm below the ribs. Bowel sounds present; ate breakfast.",
-    "Voiding clear yellow urine. Short for age (154 cm); periods stopped a year ago.",
-    "The 22 G IV in the left forearm (inserted at 0700) has no redness, swelling or pain; it flushes easily; the dressing is dry and intact.",
+    "Voiding clear yellow urine. Short for age (154 cm); amenorrhea for 12 months.",
+    "The 22 G IV in the left forearm (inserted at 0700) has no erythema, edema or pain; it flushes easily; the dressing is dry and intact.",
     "Walks steadily without help. Skin intact.",
     "Deferasirox 1260 mg and folic acid 5 mg are due at 0800. The client says, “Honestly I skip the deferasirox a few times a week. It upsets my stomach.”"
    ]
@@ -116,7 +116,7 @@
     "You and the primary nurse checked the first unit at the bedside at 0910; everything matched. You started it at 0915 at 150 mL/h.",
     "Before the transfusion (0910): T 36.7° C, P 94 beats/min, RR 16 breaths/min, BP 106/62 mm Hg, SpO₂ 99% on room air.",
     "At 15 minutes (0930): T 36.7° C, P 94 beats/min, RR 16 breaths/min, BP 108/62 mm Hg, SpO₂ 99%. No symptoms.",
-    "At 0945 the client is scratching the chest and arms. Raised red wheals on the upper chest, neck and both forearms. T 36.8° C, P 100 beats/min, RR 18 breaths/min, BP 110/64 mm Hg, SpO₂ 99%. No wheeze or stridor; breathing comfortably; lips and tongue not swollen; no dizziness, back pain or chills. About 75 mL has run in.",
+    "At 0945 the client is scratching the chest and arms. Raised red wheals on the upper chest, neck and both forearms. T 36.8° C, P 100 beats/min, RR 18 breaths/min, BP 110/64 mm Hg, SpO₂ 99%. No wheeze or stridor; breathing comfortably; lips and tongue not edematous; no dizziness, back pain or chills. About 75 mL has run in.",
     "The primary nurse stopped the transfusion at 0946 and kept the vein open with 0.9% sodium chloride and new tubing; you stayed with the client. The label and identity match on a second check."
    ]
   },
@@ -127,7 +127,7 @@
     "The client is drowsy but rousable and says, “The itch is gone. I feel sleepy.” The wheals have faded to faint pink marks.",
     "Monitor: P 92 beats/min, BP 108/64 mm Hg, SpO₂ 99% on room air. Oral temperature 36.7° C. Respirations 16 breaths/min; no wheeze.",
     "Diphenhydramine 25 mg IV was given at 1015. The same unit was restarted at 1030 at 75 mL/h, as ordered.",
-    "Before the restart (1028): T 36.7° C, P 90 beats/min, RR 16 breaths/min, BP 108/62 mm Hg, SpO₂ 99%. At 15 minutes (1045): T 36.7° C, P 92 beats/min, RR 16 breaths/min, BP 108/64 mm Hg, SpO₂ 99%. No new hives or itching.",
+    "Before the restart (1028): T 36.7° C, P 90 beats/min, RR 16 breaths/min, BP 108/62 mm Hg, SpO₂ 99%. At 15 minutes (1045): T 36.7° C, P 92 beats/min, RR 16 breaths/min, BP 108/64 mm Hg, SpO₂ 99%. No new urticaria or pruritus.",
     "The client wants to get up to the bathroom alone."
    ]
   },
@@ -135,7 +135,7 @@
    "day": 2,
    "time": "1530",
    "text": [
-    "The client is awake and sitting up. No hives or itching since 1015. The second unit (started 1310) finished at 1500 without a reaction.",
+    "The client is awake and sitting up. No urticaria or pruritus since 1015. The second unit (started 1310) finished at 1500 without a reaction.",
     "Monitor: P 84 beats/min, BP 112/66 mm Hg, SpO₂ 99% on room air. Oral temperature 36.6° C. Respirations 16 breaths/min; breath sounds clear, no crackles.",
     "Alert and oriented. Lips and nail beds pinker. No edema. Voiding.",
     "The hematologist explained the MRI at 1430: there is iron in the heart muscle. The client is quiet and says, “So the deferasirox actually matters. I didn’t know it could hurt my heart.”"
@@ -154,7 +154,7 @@
    "text": [
     "The client is resting, alert, and practising with the deferoxamine pump and the needle set with the mother.",
     "Monitor: P 82 beats/min, BP 112/64 mm Hg, SpO₂ 99% on room air. Oral temperature 36.6° C. Respirations 16 breaths/min.",
-    "No hives. IV site clean. Drank 1200 mL and voided 1050 mL today."
+    "No urticaria. IV site clean. Drank 1200 mL and voided 1050 mL today."
    ]
   }
  ],
@@ -172,11 +172,11 @@
     ],
     [
      "History",
-     "Beta-thalassemia major diagnosed at 9 months (Hb electrophoresis: no HbA, HbF 96%). Red cells every 3–4 weeks since infancy. Splenectomy at age 12. Deferasirox since age 4; adherence poor for the past year (about 4 doses a week). No previous transfusion reactions."
+     "Beta-thalassemia major diagnosed at 9 months (Hb electrophoresis: no HbA, HbF 96%). Red blood cells every 3–4 weeks since infancy. Splenectomy at age 12. Deferasirox since age 4; adherence poor for the past year (about 4 doses a week). No previous transfusion reactions."
     ],
     [
      "Endocrine",
-     "Periods stopped 12 months ago. Bone density low for age (Z-score −2.3). Fasting glucose 6.4 mmol/L."
+     "Amenorrhea for 12 months. Bone density low for age (Z-score −2.3). Fasting glucose 6.4 mmol/L."
     ],
     [
      "Medications",
@@ -188,7 +188,7 @@
     ],
     [
      "Plan",
-     "Cardiac MRI and echocardiogram Day 1. Red cells 2 units Day 2 (phenotype-matched). Endocrinology referral. Review chelation after the MRI."
+     "Cardiac MRI and echocardiogram Day 1. Red blood cells 2 units Day 2 (phenotype-matched). Endocrinology referral. Review chelation after the MRI."
     ]
    ]
   },
@@ -201,7 +201,7 @@
    "sections": [
     [
      "Called at 1000",
-     "Hives and itching on the chest, neck and forearms 30 minutes into the first unit (about 75 mL). BP 110/64 mm Hg, SpO₂ 99%, no wheeze, no swelling of the lips or tongue, afebrile."
+     "Urticaria and pruritus on the chest, neck and forearms 30 minutes into the first unit (about 75 mL). BP 110/64 mm Hg, SpO₂ 99%, no wheeze, no edema of the lips or tongue, afebrile."
     ],
     [
      "Assessment",
@@ -209,7 +209,7 @@
     ],
     [
      "Plan",
-     "Diphenhydramine 25 mg IV. Restart the same unit at half the rate once the hives fade, with vital signs at restart and at 15 minutes. Stop again and call for any wheeze, swelling, low blood pressure or worsening hives. Record the reaction; consider premedication before future transfusions."
+     "Diphenhydramine 25 mg IV. Restart the same unit at half the rate once the urticaria fades, with vital signs at restart and at 15 minutes. Stop again and call for any wheeze, edema, hypotension or worsening urticaria. Record the reaction; consider premedication before future transfusions."
     ]
    ]
   },
@@ -247,7 +247,7 @@
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 19-year-old in 8A-06 with beta-thalassemia major, here for the monthly transfusion of 2 units today. Background: transfusions every 3–4 weeks since infancy; splenectomy; deferasirox with poor adherence; cardiac MRI yesterday, results pending; periods stopped a year ago. Assessment: P 96 beats/min, BP 106/62 mm Hg; pale and tired; slept well. IV inserted at 0700. Hb 82 g/L at 0600. Recommendation: red cells crossmatched and ready at 0900; deferasirox and folic acid at 0800; penicillin V at 0800."
+   "text": "Situation: 19-year-old in 8A-06 with beta-thalassemia major, here for the monthly transfusion of 2 units today. Background: transfusions every 3–4 weeks since infancy; splenectomy; deferasirox with poor adherence; cardiac MRI yesterday, results pending; amenorrhea for 12 months. Assessment: P 96 beats/min, BP 106/62 mm Hg; pale and fatigued; slept well. IV inserted at 0700. Hb 82 g/L at 0600. Recommendation: red blood cells crossmatched and ready at 0900; deferasirox and folic acid at 0800; penicillin V at 0800."
   },
   {
    "day": 2,
@@ -262,7 +262,7 @@
    "time": "0950",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 0945, 30 minutes into the first unit (about 75 mL): itching and raised wheals on the upper chest, neck and forearms. T 36.8° C, P 100 beats/min, BP 110/64 mm Hg, RR 18 breaths/min, SpO₂ 99%. No wheeze, stridor, lip or tongue swelling, dizziness, chills or back pain. Transfusion stopped at 0946; vein kept open with 0.9% sodium chloride and new tubing; label and identity rechecked: they match.",
+   "text": "At 0945, 30 minutes into the first unit (about 75 mL): pruritus and raised wheals on the upper chest, neck and forearms. T 36.8° C, P 100 beats/min, BP 110/64 mm Hg, RR 18 breaths/min, SpO₂ 99%. No wheeze, stridor, lip or tongue edema, dizziness, chills or back pain. Transfusion stopped at 0946; vein kept open with 0.9% sodium chloride and new tubing; label and identity rechecked: they match.",
    "task": "tp2"
   },
   {
@@ -272,7 +272,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: hives and itching on the chest, neck and forearms 30 minutes into the first red cell unit. Background: beta-thalassemia major, transfused every 3–4 weeks, no previous reactions; about 75 mL given at 150 mL/h. Assessment: BP 110/64 mm Hg, P 100 beats/min, SpO₂ 99%, T 36.8° C; no wheeze, no swelling of the lips or tongue, breathing comfortably; transfusion stopped and the line kept open. I think this is a mild allergic reaction. Recommendation: I am asking for an antihistamine and whether to restart this unit. Orders received at 1005, read back and verified.",
+   "text": "Situation: urticaria and pruritus on the chest, neck and forearms 30 minutes into the first red blood cell unit. Background: beta-thalassemia major, transfused every 3–4 weeks, no previous reactions; about 75 mL given at 150 mL/h. Assessment: BP 110/64 mm Hg, P 100 beats/min, SpO₂ 99%, T 36.8° C; no wheeze, no edema of the lips or tongue, breathing comfortably; transfusion stopped and the line kept open. I think this is a mild allergic reaction. Recommendation: I am asking for an antihistamine and whether to restart this unit. Orders received at 1005, read back and verified.",
    "task": "tp2"
   },
   {
@@ -280,14 +280,14 @@
    "time": "1100",
    "by": "Primary nurse",
    "role": "student",
-   "text": "Diphenhydramine 25 mg IV given at 1015. Hives faded by 1025. Same unit restarted at 1030 at 75 mL/h; no hives or itching at 15 minutes. Drowsy but rousable; P 92 beats/min, BP 108/64 mm Hg, SpO₂ 99%. Bed in the low position, call bell within reach; asked to call before getting up because of the drowsiness. Blood bank informed of the reaction.",
+   "text": "Diphenhydramine 25 mg IV given at 1015. Urticaria faded by 1025. Same unit restarted at 1030 at 75 mL/h; no urticaria or pruritus at 15 minutes. Drowsy but rousable; P 92 beats/min, BP 108/64 mm Hg, SpO₂ 99%. Bed in the low position, call bell within reach; asked to call before getting up because of the drowsiness. Blood bank informed of the reaction.",
    "task": "tp3"
   },
   {
    "day": 2,
    "time": "1315",
    "by": "Primary nurse",
-   "text": "First unit completed at 1250 without further hives. Second unit started at 1310 at 150 mL/h after the bedside check."
+   "text": "First unit completed at 1250 without further urticaria. Second unit started at 1310 at 150 mL/h after the bedside check."
   },
   {
    "day": 2,
@@ -295,7 +295,7 @@
    "by": "Primary nurse",
    "role": "student",
    "title": "Reassessment",
-   "text": "Both units given; the second without a reaction (1310–1500). P 84 beats/min, BP 112/66 mm Hg, RR 16 breaths/min, SpO₂ 99%, T 36.6° C. Breath sounds clear, no edema. No hives since 1015; alert, no longer drowsy. The client understands the MRI shows iron in the heart and wants to learn the new night-time pump.",
+   "text": "Both units given; the second without a reaction (1310–1500). P 84 beats/min, BP 112/66 mm Hg, RR 16 breaths/min, SpO₂ 99%, T 36.6° C. Breath sounds clear, no edema. No urticaria since 1015; alert, no longer drowsy. The client understands the MRI shows iron in the heart and wants to learn the new night-time pump.",
    "task": "tp4"
   }
  ],
@@ -325,7 +325,7 @@
     ],
     [
      "Genitourinary",
-     "Voiding clear yellow urine; no periods for a year."
+     "Voiding clear yellow urine; amenorrhea for a year."
     ],
     [
      "Musculoskeletal",
@@ -337,7 +337,7 @@
     ],
     [
      "Psychosocial",
-     "Tired; wants to get to class."
+     "Fatigued; wants to get to class."
     ]
    ],
    "task": "tp1",
@@ -372,13 +372,13 @@
       "Skin intact"
      ],
      "Psychosocial": [
-      "Tired"
+      "Fatigued"
      ]
     },
     "avoid": {
      "Integumentary": [
       "Petechiae",
-      "Bruising"
+      "Ecchymosis"
      ],
      "Respiratory": [
       "Crackles"
@@ -406,7 +406,7 @@
     ],
     [
      "Integumentary",
-     "Hives faded to faint pink marks; no new wheals; no itching."
+     "Urticaria faded to faint pink marks; no new wheals; no pruritus."
     ]
    ],
    "task": "tp3",
@@ -423,7 +423,7 @@
      "Respiratory": [
       "Wheezes",
       "Laboured",
-      "Short of breath"
+      "Dyspnea"
      ],
      "Neurological": [
       "Confused"
@@ -452,7 +452,7 @@
     ],
     [
      "Integumentary",
-     "No hives; pinker lips and nail beds."
+     "No urticaria; pinker lips and nail beds."
     ],
     [
      "Psychosocial",
@@ -677,19 +677,19 @@
    "day": 1,
    "time": "0900",
    "type": "Blood product",
-   "text": "Red cells 2 units IV on Day 2 from 0900, each over 2 hours.",
+   "text": "Red blood cells 2 units IV on Day 2 from 0900, each over 2 hours.",
    "changes": [
     {
      "day": 2,
      "time": "0946",
      "status": "On hold",
-     "note": "Hives"
+     "note": "Urticaria"
     },
     {
      "day": 2,
      "time": "1005",
      "status": "Changed",
-     "note": "Restart the same unit at half rate once the hives fade"
+     "note": "Restart the same unit at half rate once the urticaria fades"
     },
     {
      "day": 2,
@@ -726,7 +726,7 @@
    "time": "1005",
    "type": "Blood product",
    "mode": "Telephone order, read back and verified",
-   "text": "When the hives have faded, restart the same unit at 75 mL/h; vital signs at the restart and at 15 minutes. Stop and call for any wheeze, swelling, low blood pressure or worse hives. Second unit at 150 mL/h if no further reaction."
+   "text": "When the urticaria has faded, restart the same unit at 75 mL/h; vital signs at the restart and at 15 minutes. Stop and call for any wheeze, edema, hypotension or worse urticaria. Second unit at 150 mL/h if no further reaction."
   },
   {
    "id": "o13",
@@ -868,14 +868,14 @@
      "time": "1015",
      "by": "Primary nurse",
      "status": "Given",
-     "note": "Hives on the chest, neck and forearms"
+     "note": "Urticaria on the chest, neck and forearms"
     }
    ]
   }
  ],
  "sbarResponse": {
   "provider": "Hematology service",
-  "says": "That sounds like a mild allergic reaction: hives only, normal pressure and breathing. Give diphenhydramine 25 mg IV now. Once the hives have faded you can restart the same unit at half the rate, 75 mL an hour, with vital signs when you restart and again at 15 minutes. If there is any wheeze, swelling of the lips or throat, a drop in blood pressure or the hives get worse, stop it and call me straight away. If the first unit finishes without trouble, run the second at 150. Let the blood bank know and add it to the allergy list. The diphenhydramine will make the client drowsy, so fall precautions.",
+  "says": "That sounds like a mild allergic reaction: urticaria only, normal pressure and breathing. Give diphenhydramine 25 mg IV now. Once the urticaria has faded you can restart the same unit at half the rate, 75 mL an hour, with vital signs when you restart and again at 15 minutes. If there is any wheeze, edema of the lips or throat, a drop in blood pressure or the urticaria worsens, stop it and call me straight away. If the first unit finishes without trouble, run the second at 150. Let the blood bank know and add it to the allergy list. The diphenhydramine will make the client drowsy, so fall precautions.",
   "orders": [
    "o11",
    "o12",
@@ -1031,7 +1031,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 590,
-   "note": "Red cells, 2 units"
+   "note": "Red blood cells, 2 units"
   },
   {
    "day": 2,
@@ -1069,19 +1069,19 @@
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1258,7 +1258,7 @@
    "volume": 75,
    "reaction": "Suspected reaction",
    "signs": [
-    "Hives or itching"
+    "Urticaria or pruritus"
    ],
    "actions": [
     "Stopped the transfusion",
@@ -1268,7 +1268,7 @@
     "Notified the provider",
     "Rechecked the label and the client’s identity"
    ],
-   "comment": "At 0945: hives on the chest, neck and forearms with itching. BP 110/64 mm Hg, SpO₂ 99%, no wheeze or swelling of the lips or tongue. Stopped at 0946.",
+   "comment": "At 0945: urticaria on the chest, neck and forearms with pruritus. BP 110/64 mm Hg, SpO₂ 99%, no wheeze or edema of the lips or tongue. Stopped at 0946.",
    "scoring": {
     "checks": [
      "Consent signed",
@@ -1277,12 +1277,12 @@
      "Unit number and blood group match"
     ],
     "signs": [
-     "Hives or itching"
+     "Urticaria or pruritus"
     ],
     "avoidSigns": [
      "Wheezing",
      "Hypotension",
-     "Shortness of breath",
+     "Dyspnea",
      "Fever or chills",
      "Back or flank pain"
     ],
@@ -1330,7 +1330,7 @@
    "reaction": "No reaction",
    "signs": [],
    "actions": [],
-   "comment": "Restarted at half the rate after diphenhydramine 25 mg IV at 1015, as ordered; hives faded by 1025. No hives or itching at 15 minutes.",
+   "comment": "Restarted at half the rate after diphenhydramine 25 mg IV at 1015, as ordered; urticaria faded by 1025. No urticaria or pruritus at 15 minutes.",
    "scoring": {
     "checks": [
      "Order checked",
@@ -1453,7 +1453,7 @@
    "goal": "By discharge, the client explains why chelation protects the heart, sets up the deferoxamine pump correctly, and makes a plan to take deferasirox every day.",
    "interventions": [
     [
-     "Explain how transfused iron builds up in the heart, liver and glands, using the MRI result.",
+     "Explain how transfused iron accumulates in the heart, liver and glands, using the MRI result.",
      "Understanding the risk supports adherence."
     ],
     [
@@ -1582,9 +1582,9 @@
    "format": "ISBAR",
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 8A-06: S. R., MRN 0091 4407.",
-   "situation": "19-year-old with beta-thalassemia major who had a mild allergic reaction (hives) to the first red cell unit today; both units given; iron in the heart on MRI.",
-   "background": "Transfused every 3–4 weeks since infancy; splenectomy (penicillin V). Hb 82 g/L before. Hives at 0945 (about 75 mL in): stopped, diphenhydramine 25 mg IV at 1015, same unit restarted at half rate at 1030 and completed; second unit 1310–1500, no reaction. Reaction added to the allergy list and reported to the blood bank. Cardiac MRI T2* 14 ms, ferritin 2850 µg/L; missing deferasirox doses.",
-   "assessment": "At 1830: T 36.6° C, P 82 beats/min, BP 112/64 mm Hg, SpO₂ 99% on room air. No hives; breath sounds clear. Alert, no longer drowsy. Learned the deferoxamine pump with the mother (one prompt).",
+   "situation": "19-year-old with beta-thalassemia major who had a mild allergic reaction (hives) to the first red blood cell unit today; both units given; iron in the heart on MRI.",
+   "background": "Transfused every 3–4 weeks since infancy; splenectomy (penicillin V). Hb 82 g/L before. Urticaria at 0945 (about 75 mL in): stopped, diphenhydramine 25 mg IV at 1015, same unit restarted at half rate at 1030 and completed; second unit 1310–1500, no reaction. Reaction added to the allergy list and reported to the blood bank. Cardiac MRI T2* 14 ms, ferritin 2850 µg/L; missing deferasirox doses.",
+   "assessment": "At 1830: T 36.6° C, P 82 beats/min, BP 112/64 mm Hg, SpO₂ 99% on room air. No urticaria; breath sounds clear. Alert, no longer drowsy. Learned the deferoxamine pump with the mother (one prompt).",
    "recommendation": "First deferoxamine dose by pump at 2000 over 10 hours: supervise the set-up and check the site at 2200.\nPenicillin V at 2000.\nCBC in the morning before discharge; pharmacist visit tomorrow.\nFuture transfusions: diphenhydramine 30 minutes before the first unit.",
    "synthesis": true,
    "task": "tp5"
@@ -1613,15 +1613,15 @@
        ],
        "rows": [
         {
-         "text": "On hemodialysis, itchy skin, swollen ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
+         "text": "On hemodialysis, pruritic skin, edematous ankles; Hb 90 g/L, MCV 90 fL, creatinine 520 µmol/L",
          "correctIndex": 3
         },
         {
-         "text": "Craves ice, spoon-shaped nails, cracks at the corners of the mouth, heavy periods; Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
+         "text": "Craves ice, koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), menorrhagia (heavy menstrual bleeding); Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
          "correctIndex": 1
         },
         {
-         "text": "This client: Bronze-grey skin, prominent cheekbones, enlarged liver, periods stopped, transfused every 3–4 weeks; Hb 82 g/L, MCV 70 fL, ferritin 2850 µg/L",
+         "text": "This client: Bronze-grey skin, prominent cheekbones, enlarged liver, amenorrhea, transfused every 3–4 weeks; Hb 82 g/L, MCV 70 fL, ferritin 2850 µg/L",
          "correctIndex": 0
         },
         {
@@ -1630,7 +1630,7 @@
         }
        ]
       },
-      "explanation": "<b>Beta-thalassemia major</b> (this client): almost no HbA is made, so the red cells are small (low MCV) and are destroyed in the marrow; the overworked marrow enlarges the cheekbones and forehead. Unlike iron deficiency, the ferritin is high: transfused iron cannot be excreted, so it builds up in the skin (bronze tinge), liver, glands (periods stopped) and heart. <i>Nursing focus:</i> a safe transfusion, support with chelation (the client skips doses), and watching for heart failure and arrhythmias from iron in the heart; iron supplements are never given.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Sickle cell disease:</b> normal-sized cells, a high reticulocyte count and jaundice from ongoing hemolysis, and painful vaso-occlusive crises. <i>Nursing focus:</i> prompt pain relief, fluids, incentive spirometry, and watching for acute chest syndrome, infection and stroke.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with kidney failure, whose kidneys make too little erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
+      "explanation": "<b>Beta-thalassemia major</b> (this client): almost no HbA is made, so the red blood cells are small (low MCV) and are destroyed in the marrow; the overworked marrow enlarges the cheekbones and forehead. Unlike iron deficiency, the ferritin is high: transfused iron cannot be excreted, so it accumulates in the skin (bronze tinge), liver, glands (amenorrhea) and heart. <i>Nursing focus:</i> a safe transfusion, support with chelation (the client skips doses), and watching for heart failure and arrhythmias from iron in the heart; iron supplements are never given.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), microcytic, hypochromic (small, pale) cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, menstrual blood loss, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Sickle cell disease:</b> normal-sized cells, a high reticulocyte count and jaundice from ongoing hemolysis, and painful vaso-occlusive crises. <i>Nursing focus:</i> prompt pain relief, fluids, incentive spirometry, and watching for acute chest syndrome, infection and stroke.<br><br><b>Anemia of chronic kidney disease:</b> normal-sized cells in a client with renal failure, whose kidneys produce insufficient erythropoietin. <i>Nursing focus:</i> check the blood pressure before each dose of an erythropoiesis-stimulating agent (they raise it), give IV iron as ordered at dialysis, help the client keep to the fluid limit, and protect the fistula arm (no blood pressure or blood draws).<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     },
     {
@@ -1661,7 +1661,7 @@
          ]
         },
         {
-         "text": "Bronze-grey skin, diabetes and missed periods",
+         "text": "Bronze-grey skin, diabetes and amenorrhea",
          "correctIndices": [
           1
          ]
@@ -1673,13 +1673,13 @@
          ]
         },
         {
-         "text": "Small, pale red cells (low MCV)",
+         "text": "Microcytic, hypochromic red blood cells (low MCV)",
          "correctIndices": [
           0
          ]
         },
         {
-         "text": "An irregular heartbeat and heart failure",
+         "text": "Arrhythmias and heart failure",
          "correctIndices": [
           1
          ]
@@ -1693,7 +1693,7 @@
         }
        ]
       },
-      "explanation": "<b>Beta-thalassemia major:</b> too few beta chains, so the red cells are small and pale and break down early (jaundice, pigment gallstones); the marrow expands to compensate, widening the facial bones.<br><br><b>Iron overload:</b> each unit of red cells adds iron the body cannot excrete; it deposits in the skin (bronze colour), the pancreas (diabetes), the pituitary (missed periods, delayed puberty) and the heart (arrhythmias, heart failure, the main cause of death). This is what chelation prevents.<br><br><b>Sickle cell disease:</b> sickled cells break down (jaundice, gallstones) and block small vessels (pain crises). Both hemoglobin disorders cause anemia with fatigue and pallor."
+      "explanation": "<b>Beta-thalassemia major:</b> insufficient beta-globin chains, so the red blood cells are microcytic and hypochromic and hemolyze early (jaundice, pigment gallstones); the marrow expands to compensate, widening the facial bones.<br><br><b>Iron overload:</b> each unit of red blood cells adds iron the body cannot excrete; it deposits in the skin (bronze colour), the pancreas (diabetes), the pituitary (amenorrhea, delayed puberty) and the heart (arrhythmias, heart failure, the main cause of death). This is what chelation prevents.<br><br><b>Sickle cell disease:</b> sickled cells hemolyze (jaundice, cholelithiasis) and occlude small vessels (pain crises). Both hemoglobin disorders cause anemia with fatigue and pallor."
      }
     }
    ]
@@ -1702,14 +1702,14 @@
    "id": "cj2",
    "tp": "tp2",
    "title": "During the transfusion",
-   "intro": "The client has hives 30 minutes into the first unit.",
+   "intro": "The client has urticaria 30 minutes into the first unit.",
    "questions": [
     {
      "step": 4,
      "question": {
       "type": "matrix_mc",
       "preamble": "",
-      "stem": "The client has hives and itching with BP 110/64 mm Hg, SpO₂ 99% and no wheeze. For each action, specify whether it is indicated or not indicated now.",
+      "stem": "The client has urticaria and pruritus with BP 110/64 mm Hg, SpO₂ 99% and no wheeze. For each action, specify whether it is indicated or not indicated now.",
       "matrix": {
        "firstColumnHeader": "Nursing action",
        "columns": [
@@ -1738,12 +1738,12 @@
          "correctIndex": 1
         },
         {
-         "text": "Look for swelling of the lips, tongue or throat",
+         "text": "Look for edema of the lips, tongue or throat",
          "correctIndex": 0
         }
        ]
       },
-      "explanation": "<b>Indicated:</b> any suspected reaction is stopped first. Hives can be the first sign of anaphylaxis, so the nurse checks the airway, breathing, blood pressure and for swelling of the lips, tongue or throat, then notifies the provider and keeps the line open with 0.9% sodium chloride.<br><br><b>Not indicated:</b> epinephrine is for anaphylaxis (wheeze, stridor, swelling, low blood pressure), which this client does not have. A unit is restarted only on the provider’s order, after an antihistamine and once the hives fade; restarting without an order could expose the client to a more severe reaction."
+      "explanation": "<b>Indicated:</b> any suspected reaction is stopped first. Urticaria can be the first sign of anaphylaxis, so the nurse checks the airway, breathing, blood pressure and for edema of the lips, tongue or throat, then notifies the provider and keeps the line open with 0.9% sodium chloride.<br><br><b>Not indicated:</b> epinephrine is for anaphylaxis (wheeze, stridor, edema, hypotension), which this client does not have. A unit is restarted only on the provider’s order, after an antihistamine and once the urticaria fades; restarting without an order could expose the client to a more severe reaction."
      }
     }
    ]
@@ -1778,7 +1778,7 @@
         "correct": false
        },
        {
-        "text": "Stop the unit again and call if wheeze or swelling appears",
+        "text": "Stop the unit again and call if wheeze or edema appears",
         "correct": true
        },
        {
@@ -1786,7 +1786,7 @@
         "correct": false
        }
       ],
-      "explanation": "<b>Correct:</b> a restarted unit is watched like a new one, with vital signs at the restart and at 15 minutes. Diphenhydramine causes drowsiness, so the client is at risk of falling. The reaction is recorded so future transfusions can be planned (premedication). If wheeze, swelling or low blood pressure appear, the reaction is getting worse: stop and call.<br><br><b>Incorrect:</b> medications need an order; premedication for future transfusions was ordered later. The rate stays at the ordered 75 mL/h for this unit; speeding up does not make up time safely."
+      "explanation": "<b>Correct:</b> a restarted unit is watched like a new one, with vital signs at the restart and at 15 minutes. Diphenhydramine causes drowsiness, so the client is at risk of falling. The reaction is recorded so future transfusions can be planned (premedication). If wheeze, edema or hypotension appear, the reaction is worsening: stop and call.<br><br><b>Incorrect:</b> medications need an order; premedication for future transfusions was ordered later. The rate stays at the ordered 75 mL/h for this unit; speeding up does not make up time safely."
      }
     }
    ]
@@ -1832,7 +1832,7 @@
         }
        ]
       },
-      "explanation": "<b>Understanding:</b> the body has no way to excrete iron, so each unit (about 200 mg of iron) adds to the load in the heart, liver and glands; cardiac iron causes heart failure and arrhythmias, the main cause of death in thalassemia major. Deferoxamine can affect hearing and vision, so yearly checks are needed.<br><br><b>Needs more teaching:</b> deferoxamine is added to deferasirox, not instead of it; both are needed every day planned. Iron supplements add to the overload and must never be taken; the tiredness is from the anemia, which the transfusions treat."
+      "explanation": "<b>Understanding:</b> the body has no way to excrete iron, so each unit (about 200 mg of iron) adds to the load in the heart, liver and glands; cardiac iron causes heart failure and arrhythmias, the main cause of death in thalassemia major. Deferoxamine can affect hearing and vision, so yearly checks are needed.<br><br><b>Needs more teaching:</b> deferoxamine is added to deferasirox, not instead of it; both are needed every day planned. Iron supplements add to the overload and must never be taken; the fatigue is from the anemia, which the transfusions treat."
      }
     },
     {

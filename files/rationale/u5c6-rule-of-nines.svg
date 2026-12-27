@@ -64,9 +64,9 @@
     <text x="258" y="129">Chest + abdomen:</text>
     <text x="258" y="144">partial thickness</text>
     <rect x="236" y="162" width="16" height="16" fill="#7c2d12" stroke="#475569"/>
-    <text x="258" y="175">Right arm, all the</text>
-    <text x="258" y="190">way round: full</text>
-    <text x="258" y="205">thickness</text>
+    <text x="258" y="175">Right arm,</text>
+    <text x="258" y="190">circumferential:</text>
+    <text x="258" y="205">full thickness</text>
   </g>
 
   <rect x="20" y="428" width="560" height="34" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>

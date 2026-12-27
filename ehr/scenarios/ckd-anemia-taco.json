@@ -1,12 +1,12 @@
 {
  "id": "ckd-anemia-taco",
- "version": 3,
+ "version": 4,
  "title": "Anemia of chronic kidney disease, circulatory overload",
  "course": "NURS 1021",
  "topic": "Blood disorders: anemia of chronic kidney disease",
  "draft": true,
- "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each. Accuracy review (25 Dec 2026): the teaching now says darbepoetin is given every 2 weeks at dialysis; one note was retimed.",
- "summary": "A 67-year-old on hemodialysis with anemia of chronic kidney disease becomes breathless during a red cell transfusion on a non-dialysis day.",
+ "authorReview": "New scenario (blood disorders: anemia of CKD). Please review: hemodialysis Monday/Wednesday/Friday, missed darbepoetin doses, Hb 71 g/L with ferritin 420 µg/L and transferrin saturation 0.22; red cells on a non-dialysis day at 100 mL/h from 0930 (weight 2.2 kg above the dry weight); TACO at 1030 (SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins, BNP) and the answer-key reaction record; urgent dialysis with 2.5 L ultrafiltration and the rest of the red cells during dialysis; darbepoetin and iron sucrose restarted at dialysis; the differential and TACO vs TRALI checkpoints; the dietitian referral and fluid teaching. RN-focus revision (Dec 2026): the opening checkpoint now matches clients described by bedside findings (with a few key results) to the type of anemia, rows in a random order, with the nursing focus of each type in the rationale; the TACO vs TRALI question now asks why the nursing care differs and its rationale gives the nursing actions for each. Accuracy review (25 Dec 2026): the teaching now says darbepoetin is given every 2 weeks at dialysis; one note was retimed. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
+ "summary": "A 67-year-old on hemodialysis with anemia of chronic kidney disease becomes dyspneic during a red blood cell transfusion on a non-dialysis day.",
  "handoffFormat": "ISBAR",
  "debrief": "after-submit",
  "checkpointMode": "practice",
@@ -18,7 +18,7 @@
  },
  "brief": [
   "You are a nursing student caring for the client in room 5C-11 on the medical unit with the client’s primary nurse, from 0700 to 1900 on Day 2 of the admission (a Tuesday).",
-  "The client has kidney failure treated with hemodialysis on Monday, Wednesday and Friday, and was admitted yesterday with fatigue and breathlessness on exertion from anemia. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
+  "The client has renal failure treated with hemodialysis on Monday, Wednesday and Friday, and was admitted yesterday with fatigue and dyspnea on exertion from anemia. Begin with the shift report in the nursing notes, then review the provider notes, orders, MAR and results.",
   "The chart moves forward through the shift. At each time point, assess the client at the bedside and chart what you find; the Summary lists what to chart at each time point. Entries signed “Primary nurse” are the nurse’s charting between your assessments.",
   "Plan the client’s care as you go: a nursing care plan and its evaluation, the interprofessional plan, teaching, and the handoff report to the evening nurse at the end of the shift."
  ],
@@ -71,7 +71,7 @@
   "allergies": [
    {
     "agent": "Contrast dye (iodinated)",
-    "reaction": "hives"
+    "reaction": "urticaria"
    }
   ],
   "isolation": "None",
@@ -83,7 +83,7 @@
    "day": 1,
    "time": "1600"
   },
-  "diagnosis": "Symptomatic anemia of chronic kidney disease; kidney failure on hemodialysis",
+  "diagnosis": "Symptomatic anemia of chronic kidney disease; renal failure on hemodialysis",
   "attending": "Internal medicine service"
  },
  "bannerChanges": [],
@@ -94,11 +94,11 @@
    "text": [
     "The client is sitting on the side of the bed and says, “I’m worn out. Walking to the bathroom makes me puff.” No pain.",
     "Monitor: P 96 beats/min, regular; BP 158/88 mm Hg (right arm); SpO₂ 95% on room air. Oral temperature 36.8° C. Respirations 20 breaths/min; fine crackles at both bases.",
-    "Alert and oriented. Skin pale, dry, with scratch marks on the forearms (itching). Capillary refill under 3 seconds. 1+ pitting edema of both ankles. Neck veins not distended sitting up.",
-    "Left forearm arteriovenous fistula: thrill felt and bruit heard; no redness. A sign above the bed: “No blood pressure, IV or blood draws in the left arm.”",
+    "Alert and oriented. Skin pale, dry, with excoriations (scratch marks) on the forearms (pruritus). Capillary refill under 3 seconds. 1+ pitting edema of both ankles. Neck veins not distended sitting up.",
+    "Left forearm arteriovenous fistula: thrill felt and bruit heard; no erythema. A sign above the bed: “No blood pressure, IV or blood draws in the left arm.”",
     "Makes about 100 mL of urine a day; voided 40 mL at 0630. Bowel sounds present; ate half the renal breakfast. Weight this morning 78.2 kg (dry weight 76.0 kg; last dialysis Monday).",
-    "The 20 G IV in the right hand has no redness, swelling or pain; it flushes easily; the dressing is dry and intact.",
-    "The client walks with a cane, steady but slow; tired after a few metres; knows to call for help. Moves in bed independently.",
+    "The 20 G IV in the right hand has no erythema, edema or pain; it flushes easily; the dressing is dry and intact.",
+    "The client walks with a cane, steady but slow; fatigued after a few metres; knows to call for help. Moves in bed independently.",
     "Amlodipine 10 mg and sevelamer 800 mg (with breakfast) are due at 0800."
    ]
   },
@@ -110,7 +110,7 @@
     "Before the transfusion (0925): T 36.8° C, P 94 beats/min, RR 20 breaths/min, BP 156/86 mm Hg, SpO₂ 95% on room air.",
     "At 15 minutes (0945): T 36.8° C, P 94 beats/min, RR 20 breaths/min, BP 158/88 mm Hg, SpO₂ 95%. No symptoms.",
     "At 1030 the client is sitting bolt upright, breathing fast, and says, “I can’t get my breath; I can’t lie down.” A cough with frothy white sputum.",
-    "At 1030: T 37.0° C, P 114 beats/min, RR 30 breaths/min, BP 184/100 mm Hg, SpO₂ 88% on room air. Crackles to the middle of both lungs. Neck veins distended at 45 degrees. No hives, itching, back pain or chills.",
+    "At 1030: T 37.0° C, P 114 beats/min, RR 30 breaths/min, BP 184/100 mm Hg, SpO₂ 88% on room air. Crackles to the middle of both lungs. Neck veins distended at 45 degrees. No urticaria, pruritus, back pain or chills.",
     "About 100 mL has run in. The primary nurse stopped the transfusion at 1031 and kept the vein open with 0.9% sodium chloride at the lowest rate with new tubing; you raised the head of the bed and applied oxygen at 4 L/min (SpO₂ 92%). The label and identity match on a second check."
    ]
   },
@@ -132,7 +132,7 @@
     "Monitor: P 88 beats/min, BP 138/80 mm Hg, SpO₂ 95% on 1 L/min. Oral temperature 36.8° C. Respirations 18 breaths/min; fine crackles at the bases only.",
     "Alert and oriented. Neck veins flat at 45 degrees. Ankle edema trace. Skin warm and pale.",
     "Fistula: needle sites covered with gauze, dry, no bleeding; thrill and bruit present.",
-    "Dialysis report: 2.5 L of fluid removed; weight 75.7 kg after dialysis. The rest of the first unit was discarded; a new red cell unit was given during dialysis without a reaction. Darbepoetin and iron sucrose given IV at dialysis."
+    "Dialysis report: 2.5 L of fluid removed; weight 75.7 kg after dialysis. The rest of the first unit was discarded; a new red blood cell unit was given during dialysis without a reaction. Darbepoetin and iron sucrose given IV at dialysis."
    ]
   },
   {
@@ -162,11 +162,11 @@
    "sections": [
     [
      "Reason for admission",
-     "Fatigue for 3 weeks and breathlessness after a few steps."
+     "Fatigue for 3 weeks and dyspnea after a few steps."
     ],
     [
      "History",
-     "Kidney failure from diabetic nephropathy; hemodialysis for 2 years (Monday, Wednesday, Friday) through a left forearm fistula. Type 2 diabetes, hypertension, heart failure with preserved ejection fraction. Darbepoetin 60 mcg IV every 2 weeks at dialysis; the last three doses were missed while the client was away for a family funeral. No bleeding; stool negative for blood."
+     "Renal failure from diabetic nephropathy; hemodialysis for 2 years (Monday, Wednesday, Friday) through a left forearm fistula. Type 2 diabetes, hypertension, heart failure with preserved ejection fraction. Darbepoetin 60 mcg IV every 2 weeks at dialysis; the last three doses were missed while the client was away for a family funeral. No bleeding; stool negative for blood."
     ],
     [
      "Medications",
@@ -182,7 +182,7 @@
     ],
     [
      "Assessment and plan",
-     "Symptomatic anemia of CKD after missed darbepoetin. Transfuse 1 unit of red cells on Day 2 over 3 hours, watching for fluid overload; restart darbepoetin and iron sucrose at Wednesday’s dialysis. Renal diet, fluid 1 L/day."
+     "Symptomatic anemia of CKD after missed darbepoetin. Transfuse 1 unit of red blood cells on Day 2 over 3 hours, watching for fluid overload; restart darbepoetin and iron sucrose at Wednesday’s dialysis. Renal diet, fluid 1 L/day."
     ]
    ]
   },
@@ -195,15 +195,15 @@
    "sections": [
     [
      "Called at 1040",
-     "Breathless 60 minutes into the red cells (about 100 mL): SpO₂ 88% on room air, RR 30 breaths/min, BP 184/100 mm Hg, P 114 beats/min, crackles to the middle of both lungs, distended neck veins, frothy sputum; afebrile."
+     "Dyspneic 60 minutes into the red blood cells (about 100 mL): SpO₂ 88% on room air, RR 30 breaths/min, BP 184/100 mm Hg, P 114 beats/min, crackles to the middle of both lungs, jugular venous distension, frothy sputum; afebrile."
     ],
     [
      "Assessment",
-     "Transfusion-associated circulatory overload in a client who makes almost no urine and was already 2.2 kg above the dry weight. TRALI unlikely: hypertensive, afebrile, distended neck veins."
+     "Transfusion-associated circulatory overload in a client who makes almost no urine and was already 2.2 kg above the dry weight. TRALI unlikely: hypertensive, afebrile, jugular venous distension."
     ],
     [
      "Plan",
-     "Do not restart the unit. Sit upright, oxygen to SpO₂ 92% or higher. Furosemide will not work (anuric): urgent dialysis with fluid removal today (nephrology agrees), with a new red cell unit given during dialysis. Chest X-ray, BNP, potassium."
+     "Do not restart the unit. Sit upright, oxygen to SpO₂ 92% or higher. Furosemide will not work (anuric): urgent dialysis with fluid removal today (nephrology agrees), with a new red blood cell unit given during dialysis. Chest X-ray, BNP, potassium."
     ]
    ]
   },
@@ -216,7 +216,7 @@
    "sections": [
     [
      "Treatment",
-     "Hemodialysis 1230–1600 (3.5 hours). Ultrafiltration 2.5 L. Red cells 1 unit given during dialysis. Darbepoetin 60 mcg IV and iron sucrose 100 mg IV given."
+     "Hemodialysis 1230–1600 (3.5 hours). Ultrafiltration 2.5 L. Red blood cells 1 unit given during dialysis. Darbepoetin 60 mcg IV and iron sucrose 100 mg IV given."
     ],
     [
      "Result",
@@ -234,21 +234,21 @@
    "day": 1,
    "time": "1630",
    "by": "Evening nurse",
-   "text": "Admitted at 1600 from the dialysis clinic referral. Pale and tired. Fistula thrill and bruit present. Renal diet and 1 L fluid limit explained."
+   "text": "Admitted at 1600 from the dialysis clinic referral. Pale and fatigued. Fistula thrill and bruit present. Renal diet and 1 L fluid limit explained."
   },
   {
    "day": 2,
    "time": "0700",
    "by": "Night nurse",
    "title": "Shift report",
-   "text": "Situation: 67-year-old in 5C-11 with anemia of kidney failure, Hb 71 g/L, tired and breathless on exertion. Background: hemodialysis Monday, Wednesday, Friday; missed darbepoetin doses; heart failure with preserved ejection fraction; contrast allergy. Assessment: BP 160/88 mm Hg, SpO₂ 95% on room air, fine crackles at the bases, 1+ ankle edema; weight 78.2 kg (dry weight 76.0 kg). Slept upright on two pillows. Recommendation: red cells ordered for this morning over 3 hours; no BP or IV in the left arm; amlodipine and sevelamer at 0800."
+   "text": "Situation: 67-year-old in 5C-11 with anemia of renal failure, Hb 71 g/L, fatigued and dyspneic on exertion. Background: hemodialysis Monday, Wednesday, Friday; missed darbepoetin doses; heart failure with preserved ejection fraction; contrast allergy. Assessment: BP 160/88 mm Hg, SpO₂ 95% on room air, fine crackles at the bases, 1+ ankle edema; weight 78.2 kg (dry weight 76.0 kg). Slept upright on two pillows. Recommendation: red blood cells ordered for this morning over 3 hours; no BP or IV in the left arm; amlodipine and sevelamer at 0800."
   },
   {
    "day": 2,
    "time": "0830",
    "by": "Primary nurse",
    "role": "student",
-   "text": "The client reports fatigue and breathlessness walking to the bathroom. T 36.8° C, P 96 beats/min, BP 158/88 mm Hg (right arm), SpO₂ 95% on room air. Fine crackles at both bases; 1+ ankle edema. Fistula thrill and bruit present. Weight 78.2 kg, 2.2 kg above the dry weight. Pale skin with scratch marks. Consent for the red cells signed.",
+   "text": "The client reports fatigue and dyspnea walking to the bathroom. T 36.8° C, P 96 beats/min, BP 158/88 mm Hg (right arm), SpO₂ 95% on room air. Fine crackles at both bases; 1+ ankle edema. Fistula thrill and bruit present. Weight 78.2 kg, 2.2 kg above the dry weight. Pale skin with excoriations (scratch marks). Consent for the red blood cells signed.",
    "task": "tp1"
   },
   {
@@ -256,7 +256,7 @@
    "time": "1035",
    "by": "Primary nurse",
    "role": "student",
-   "text": "At 1030, 60 minutes into the red cells (about 100 mL): sudden breathlessness and orthopnea, frothy white sputum, RR 30 breaths/min, SpO₂ 88% on room air, BP 184/100 mm Hg, P 114 beats/min, T 37.0° C; crackles to the middle of both lungs; neck veins distended. Transfusion stopped at 1031; vein kept open at the lowest rate with new tubing; head of the bed raised with the legs down; oxygen 4 L/min, SpO₂ 92%. Label and identity match.",
+   "text": "At 1030, 60 minutes into the red blood cells (about 100 mL): sudden dyspnea and orthopnea, frothy white sputum, RR 30 breaths/min, SpO₂ 88% on room air, BP 184/100 mm Hg, P 114 beats/min, T 37.0° C; crackles to the middle of both lungs; neck veins distended. Transfusion stopped at 1031; vein kept open at the lowest rate with new tubing; head of the bed raised with the legs down; oxygen 4 L/min, SpO₂ 92%. Label and identity match.",
    "task": "tp2"
   },
   {
@@ -266,7 +266,7 @@
    "role": "student",
    "kind": "sbar",
    "title": "SBAR call to the provider",
-   "text": "Situation: suspected transfusion reaction: sudden breathlessness 60 minutes into a red cell unit, SpO₂ 88% on room air, BP 184/100 mm Hg. Background: kidney failure on hemodialysis, makes about 100 mL of urine a day, last dialysis Monday, 2.2 kg above the dry weight; heart failure; Hb 71 g/L; about 100 mL given at 100 mL/h. Assessment: RR 30 breaths/min, P 114 beats/min, T 37.0° C, crackles to the middle of both lungs, distended neck veins, frothy sputum; SpO₂ 92% on 4 L/min sitting upright; transfusion stopped. I think this is circulatory overload. Recommendation: please assess the client now; I am asking whether the client needs urgent dialysis, and for a chest X-ray. Orders received at 1045, read back and verified.",
+   "text": "Situation: suspected transfusion reaction: sudden dyspnea 60 minutes into a red blood cell unit, SpO₂ 88% on room air, BP 184/100 mm Hg. Background: renal failure on hemodialysis, makes about 100 mL of urine a day, last dialysis Monday, 2.2 kg above the dry weight; heart failure; Hb 71 g/L; about 100 mL given at 100 mL/h. Assessment: RR 30 breaths/min, P 114 beats/min, T 37.0° C, crackles to the middle of both lungs, jugular venous distension, frothy sputum; SpO₂ 92% on 4 L/min sitting upright; transfusion stopped. I think this is circulatory overload. Recommendation: please assess the client now; I am asking whether the client needs urgent dialysis, and for a chest X-ray. Orders received at 1045, read back and verified.",
    "task": "tp2"
   },
   {
@@ -289,7 +289,7 @@
    "by": "Primary nurse",
    "role": "student",
    "title": "Reassessment",
-   "text": "Back from dialysis at 1615: 2.5 L removed; weight 75.7 kg. P 88 beats/min, BP 138/80 mm Hg, RR 18 breaths/min, SpO₂ 95% on 1 L/min, T 36.8° C. Fine crackles at the bases only; neck veins flat; trace ankle edema. Fistula needle sites dry; thrill and bruit present. Red cells given during dialysis without a reaction. The client says breathing is much easier.",
+   "text": "Back from dialysis at 1615: 2.5 L removed; weight 75.7 kg. P 88 beats/min, BP 138/80 mm Hg, RR 18 breaths/min, SpO₂ 95% on 1 L/min, T 36.8° C. Fine crackles at the bases only; no jugular venous distension; trace ankle edema. Fistula needle sites dry; thrill and bruit present. Red blood cells given during dialysis without a reaction. The client says breathing is much easier.",
    "task": "tp4"
   }
  ],
@@ -307,11 +307,11 @@
     ],
     [
      "Respiratory",
-     "RR 20 breaths/min, unlaboured at rest; fine crackles at both bases; short of breath on exertion."
+     "RR 20 breaths/min, unlaboured at rest; fine crackles at both bases; dyspneic on exertion."
     ],
     [
      "Cardiovascular",
-     "P 96 beats/min, regular; 1+ ankle edema; neck veins flat sitting up; fistula thrill and bruit present."
+     "P 96 beats/min, regular; 1+ ankle edema; no jugular venous distension sitting up; fistula thrill and bruit present."
     ],
     [
      "Gastrointestinal",
@@ -327,11 +327,11 @@
     ],
     [
      "Integumentary",
-     "Pale, dry; scratch marks on the forearms."
+     "Pale, dry; excoriations (scratch marks) on the forearms."
     ],
     [
      "Psychosocial",
-     "Tired."
+     "Fatigued."
     ]
    ],
    "task": "tp1",
@@ -343,7 +343,7 @@
      ],
      "Respiratory": [
       "Crackles",
-      "Short of breath"
+      "Dyspnea"
      ],
      "Cardiovascular": [
       "Regular rhythm",
@@ -361,14 +361,14 @@
       "Dry"
      ],
      "Psychosocial": [
-      "Tired"
+      "Fatigued"
      ]
     },
     "avoid": {
      "Cardiovascular": [
       "Fistula thrill or bruit absent",
       "No edema",
-      "Neck veins distended"
+      "Jugular venous distension"
      ],
      "Respiratory": [
       "Breath sounds clear"
@@ -409,12 +409,12 @@
     "expect": {
      "Respiratory": [
       "Crackles",
-      "Short of breath",
+      "Dyspnea",
       "Oxygen in use"
      ],
      "Cardiovascular": [
       "Tachycardic",
-      "Neck veins distended",
+      "Jugular venous distension",
       "Edema",
       "Fistula thrill and bruit present"
      ],
@@ -457,7 +457,7 @@
     ],
     [
      "Cardiovascular",
-     "P 88 beats/min; neck veins flat; trace ankle edema; fistula thrill and bruit present."
+     "P 88 beats/min; no jugular venous distension; trace ankle edema; fistula thrill and bruit present."
     ],
     [
      "Integumentary",
@@ -484,7 +484,7 @@
     },
     "avoid": {
      "Cardiovascular": [
-      "Neck veins distended",
+      "Jugular venous distension",
       "Fistula thrill or bruit absent",
       "Tachycardic"
      ],
@@ -689,7 +689,7 @@
    "day": 1,
    "time": "1700",
    "type": "Blood product",
-   "text": "Red cells 1 unit IV on Day 2 at 0930, over 3 hours (100 mL/h). Watch for fluid overload.",
+   "text": "Red blood cells 1 unit IV on Day 2 at 0930, over 3 hours (100 mL/h). Watch for fluid overload.",
    "changes": [
     {
      "day": 2,
@@ -705,7 +705,7 @@
    "time": "1045",
    "type": "Nursing",
    "mode": "Telephone order, read back and verified",
-   "text": "Do not restart the red cells; return the bag to the blood bank. Sit upright. Vital signs and SpO₂ every 15 minutes until dialysis."
+   "text": "Do not restart the red blood cells; return the bag to the blood bank. Sit upright. Vital signs and SpO₂ every 15 minutes until dialysis."
   },
   {
    "id": "o11",
@@ -751,7 +751,7 @@
    "time": "1045",
    "type": "Consult",
    "mode": "Telephone order, read back and verified",
-   "text": "Nephrology: urgent hemodialysis with ultrafiltration today; red cells 1 unit to be given during dialysis.",
+   "text": "Nephrology: urgent hemodialysis with ultrafiltration today; red blood cells 1 unit to be given during dialysis.",
    "changes": [
     {
      "day": 2,
@@ -907,7 +907,7 @@
  ],
  "sbarResponse": {
   "provider": "Internal medicine service",
-  "says": "I agree, this is circulatory overload, not TRALI: the pressure is up, there is no fever and the neck veins are full. Do not restart that unit; send it back to the blood bank. Keep the client sitting upright and give oxygen up to 6 L to keep the saturation at 92% or more. Furosemide will not help: there is almost no urine. I have spoken to nephrology; they will dialyze today with fluid removal and give a new unit of red cells during dialysis. Get a portable chest X-ray, a BNP, potassium and a DAT, and vital signs every 15 minutes until the client goes to dialysis. Call me if the saturation stays below 90%.",
+  "says": "I agree, this is circulatory overload, not TRALI: the pressure is up, there is no fever and the neck veins are full. Do not restart that unit; send it back to the blood bank. Keep the client sitting upright and give oxygen up to 6 L to keep the saturation at 92% or more. Furosemide will not help: there is almost no urine. I have spoken to nephrology; they will dialyze today with fluid removal and give a new unit of red blood cells during dialysis. Get a portable chest X-ray, a BNP, potassium and a DAT, and vital signs every 15 minutes until the client goes to dialysis. Call me if the saturation stays below 90%.",
   "orders": [
    "o10",
    "o11",
@@ -1130,7 +1130,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 100,
-   "note": "Red cells, stopped at 1031"
+   "note": "Red blood cells, stopped at 1031"
   },
   {
    "day": 2,
@@ -1148,7 +1148,7 @@
    "kind": "intake",
    "route": "IV (not on a pump)",
    "amount": 300,
-   "note": "Red cells during dialysis"
+   "note": "Red blood cells during dialysis"
   },
   {
    "day": 2,
@@ -1218,26 +1218,26 @@
      "day": 2,
      "time": "0200",
      "by": "Night nurse",
-     "text": "No redness or swelling; flushed."
+     "text": "No erythema or edema; flushed."
     },
     {
      "day": 2,
      "time": "0830",
      "by": "Primary nurse",
      "role": "student",
-     "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+     "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
      "task": "tp1",
      "scoring": {
       "expect": [
-       "No redness",
-       "No swelling",
+       "No erythema",
+       "No edema",
        "No pain at the site",
        "Flushes easily",
        "Dressing dry and intact"
       ],
       "avoid": [
-       "Redness",
-       "Swelling",
+       "Erythema",
+       "Edema",
        "Pain at the site",
        "Leaking",
        "Dressing loose or wet"
@@ -1433,7 +1433,7 @@
    "volume": 100,
    "reaction": "Suspected reaction",
    "signs": [
-    "Shortness of breath",
+    "Dyspnea",
     "Crackles",
     "Hypertension",
     "Tachycardia",
@@ -1451,7 +1451,7 @@
     "Gave oxygen",
     "Returned the bag and tubing to the blood bank"
    ],
-   "comment": "At 1030: RR 30 breaths/min, SpO₂ 88% on room air, BP 184/100 mm Hg, P 114 beats/min, T 37.0° C; crackles to the middle of both lungs, distended neck veins, frothy sputum. Stopped at 1031; vein kept open at the lowest rate.",
+   "comment": "At 1030: RR 30 breaths/min, SpO₂ 88% on room air, BP 184/100 mm Hg, P 114 beats/min, T 37.0° C; crackles to the middle of both lungs, jugular venous distension, frothy sputum. Stopped at 1031; vein kept open at the lowest rate.",
    "scoring": {
     "checks": [
      "Consent signed",
@@ -1460,7 +1460,7 @@
      "Unit number and blood group match"
     ],
     "signs": [
-     "Shortness of breath",
+     "Dyspnea",
      "Crackles",
      "Hypertension",
      "Tachycardia"
@@ -1468,7 +1468,7 @@
     "avoidSigns": [
      "Hypotension",
      "Fever or chills",
-     "Hives or itching",
+     "Urticaria or pruritus",
      "Back or flank pain"
     ],
     "actions": [
@@ -1555,8 +1555,8 @@
    "role": "student",
    "problem": "Activity intolerance",
    "priority": 1,
-   "relatedTo": "Related to reduced oxygen-carrying capacity (Hb 71 g/L) from too little erythropoietin, and fluid overload.",
-   "evidence": "Breathless walking to the bathroom; fatigue; P 96 beats/min at rest.",
+   "relatedTo": "Related to reduced oxygen-carrying capacity (Hb 71 g/L) from insufficient erythropoietin, and fluid overload.",
+   "evidence": "Dyspneic walking to the bathroom; fatigue; P 96 beats/min at rest.",
    "goal": "By discharge, the client walks to the bathroom and back without stopping, with SpO₂ 92% or higher and P below 110 beats/min.",
    "interventions": [
     [
@@ -1568,12 +1568,12 @@
      "Shows tolerance and guides progress."
     ],
     [
-     "Give the red cells slowly as ordered and watch for overload.",
+     "Give the red blood cells slowly as ordered and watch for overload.",
      "Raises oxygen delivery; the client cannot excrete extra fluid."
     ],
     [
      "Walk with the cane and one person; call for help before getting up.",
-     "Prevents falls when tired and short of breath."
+     "Prevents falls when fatigued and dyspneic."
     ]
    ],
    "task": "tp1",
@@ -1597,9 +1597,9 @@
    "role": "student",
    "problem": "Excess fluid volume",
    "priority": 1,
-   "relatedTo": "Related to kidney failure (almost no urine) and a transfusion on a non-dialysis day.",
-   "evidence": "Weight 2.2 kg above the dry weight; crackles to the middle of both lungs; distended neck veins; BP 184/100 mm Hg; SpO₂ 88% on room air; BNP 1850 pg/mL.",
-   "goal": "By the end of the shift, the client breathes comfortably lying at 30 degrees, SpO₂ 92% or higher on 2 L/min or less, neck veins flat, and weight at or near the dry weight.",
+   "relatedTo": "Related to renal failure (almost no urine) and a transfusion on a non-dialysis day.",
+   "evidence": "Weight 2.2 kg above the dry weight; crackles to the middle of both lungs; jugular venous distension; BP 184/100 mm Hg; SpO₂ 88% on room air; BNP 1850 pg/mL.",
+   "goal": "By the end of the shift, the client breathes comfortably lying at 30 degrees, SpO₂ 92% or higher on 2 L/min or less, no jugular venous distension, and weight at or near the dry weight.",
    "interventions": [
     [
      "Sit upright with the legs down; oxygen to keep SpO₂ 92% or higher.",
@@ -1619,7 +1619,7 @@
     ],
     [
      "Stay with the client and explain each step.",
-     "Breathlessness causes fear, which increases oxygen demand."
+     "Dyspnea causes fear, which increases oxygen demand."
     ]
    ],
    "task": "tp3",
@@ -1642,7 +1642,7 @@
    "by": "Primary nurse",
    "role": "student",
    "status": "Met",
-   "text": "After dialysis with 2.5 L removed: weight 75.7 kg (dry weight 76.0 kg), SpO₂ 96% on room air at 1830, RR 16 breaths/min, fine crackles at the bases only, neck veins flat, BP 136/78 mm Hg. Lying at 30 degrees comfortably.",
+   "text": "After dialysis with 2.5 L removed: weight 75.7 kg (dry weight 76.0 kg), SpO₂ 96% on room air at 1830, RR 16 breaths/min, fine crackles at the bases only, no jugular venous distension, BP 136/78 mm Hg. Lying at 30 degrees comfortably.",
    "next": "Continue the plan",
    "revision": "",
    "task": "tp5"
@@ -1657,7 +1657,7 @@
    "communication": "Discussed at interprofessional rounds",
    "problem": "Missed darbepoetin doses; Hb 71 g/L.",
    "goal": "Hb 100–115 g/L without transfusion.",
-   "plan": "Darbepoetin every 2 weeks and a course of iron sucrose at dialysis; any further red cells during dialysis only."
+   "plan": "Darbepoetin every 2 weeks and a course of iron sucrose at dialysis; any further red blood cells during dialysis only."
   },
   {
    "day": 2,
@@ -1691,9 +1691,9 @@
    "readiness": [
     "Alert and able to focus",
     "Asks questions",
-    "Tired"
+    "Fatigued"
    ],
-   "barriers": "Tired after dialysis; used a measuring cup and kept it short.",
+   "barriers": "Fatigued after dialysis; used a measuring cup and kept it short.",
    "methods": [
     "Explanation",
     "Demonstration",
@@ -1732,10 +1732,10 @@
    "format": "ISBAR",
    "to": "Evening nurse",
    "identify": "Nursing student with the primary nurse, reporting to the evening nurse on the client in 5C-11: G. P., MRN 0039 7726.",
-   "situation": "67-year-old with anemia of kidney failure on hemodialysis who had transfusion-associated circulatory overload at 1030; better after urgent dialysis.",
-   "background": "Hb 71 g/L after missed darbepoetin doses. Red cells started at 0930 on a non-dialysis day, 2.2 kg above the dry weight; at 1030 SpO₂ 88%, BP 184/100 mm Hg, crackles, distended neck veins (about 100 mL given). Stopped; oxygen; chest X-ray pulmonary edema; BNP 1850. Dialysis 1230–1600: 2.5 L removed, a new unit of red cells given during dialysis, darbepoetin and iron sucrose given. Heart failure with preserved ejection fraction; diabetes; contrast allergy.",
-   "assessment": "At 1830: P 86 beats/min, BP 136/78 mm Hg, RR 16 breaths/min, SpO₂ 96% on room air, T 36.8° C. Fine crackles at the bases; neck veins flat. Weight 75.7 kg. Hb 84 g/L, potassium 4.0 mmol/L after dialysis. Fistula thrill and bruit present, needle sites dry. Fluid 600 mL of 1 L taken today.",
-   "recommendation": "Respiratory rate, SpO₂ and lung sounds every 4 hours; call for SpO₂ below 92% or breathlessness lying down.\nNo blood pressure, IV or blood draws in the left arm; check the needle sites for bleeding and the thrill and bruit.\nFluid 400 mL left for today; glargine at 2200, glucose at bedtime.\nWeight and CBC, potassium at 0600. Dietitian tomorrow; dialysis Wednesday.",
+   "situation": "67-year-old with anemia of renal failure on hemodialysis who had transfusion-associated circulatory overload at 1030; better after urgent dialysis.",
+   "background": "Hb 71 g/L after missed darbepoetin doses. Red blood cells started at 0930 on a non-dialysis day, 2.2 kg above the dry weight; at 1030 SpO₂ 88%, BP 184/100 mm Hg, crackles, jugular venous distension (about 100 mL given). Stopped; oxygen; chest X-ray pulmonary edema; BNP 1850. Dialysis 1230–1600: 2.5 L removed, a new unit of red blood cells given during dialysis, darbepoetin and iron sucrose given. Heart failure with preserved ejection fraction; diabetes; contrast allergy.",
+   "assessment": "At 1830: P 86 beats/min, BP 136/78 mm Hg, RR 16 breaths/min, SpO₂ 96% on room air, T 36.8° C. Fine crackles at the bases; no jugular venous distension. Weight 75.7 kg. Hb 84 g/L, potassium 4.0 mmol/L after dialysis. Fistula thrill and bruit present, needle sites dry. Fluid 600 mL of 1 L taken today.",
+   "recommendation": "Respiratory rate, SpO₂ and lung sounds every 4 hours; call for SpO₂ below 92% or dyspnea lying down.\nNo blood pressure, IV or blood draws in the left arm; check the needle sites for bleeding and the thrill and bruit.\nFluid 400 mL left for today; glargine at 2200, glucose at bedtime.\nWeight and CBC, potassium at 0600. Dietitian tomorrow; dialysis Wednesday.",
    "synthesis": true,
    "task": "tp5"
   }
@@ -1763,24 +1763,24 @@
        ],
        "rows": [
         {
-         "text": "Craves ice, spoon-shaped nails, cracks at the corners of the mouth, heavy periods; Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
+         "text": "Craves ice, koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), menorrhagia (heavy menstrual bleeding); Hb 86 g/L, MCV 65 fL, ferritin 3 µg/L",
          "correctIndex": 1
         },
         {
-         "text": "Fever, petechiae on the legs, gums that bleed when brushing; Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L",
+         "text": "Fever, petechiae on the legs, gingival bleeding with brushing; Hb 70 g/L, neutrophils 0.4 × 10⁹/L, platelets 12 × 10⁹/L",
          "correctIndex": 2
         },
         {
-         "text": "Mild tiredness, no bleeding, a family from the Mediterranean; Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L",
+         "text": "Mild fatigue, no bleeding, a family from the Mediterranean; Hb 104 g/L, MCV 63 fL, ferritin 160 µg/L",
          "correctIndex": 3
         },
         {
-         "text": "This client: Worn out after a few metres, itchy skin, ankle edema, left arm fistula; Hb 71 g/L, MCV 88 fL, ferritin 420 µg/L, creatinine 760 µmol/L",
+         "text": "This client: Fatigued after a few metres, pruritic skin, ankle edema, left arm fistula; Hb 71 g/L, MCV 88 fL, ferritin 420 µg/L, creatinine 760 µmol/L",
          "correctIndex": 0
         }
        ]
       },
-      "explanation": "<b>Anemia of CKD</b> (this client): the failing kidneys make too little erythropoietin, so the marrow makes too few red cells of normal size; the ferritin is normal or high. The client also carries extra fluid between dialysis sessions (edema, crackles, weight above the dry weight). <i>Nursing focus:</i> because the client has little room for extra volume, a transfusion is given slowly with close watching of the breathing, blood pressure and lungs; the fistula arm is protected; missed erythropoiesis-stimulating agent doses and the fluid limit are part of the teaching.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), spoon-shaped nails, cracks at the corners of the mouth, small, pale cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, periods, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow makes too few cells of every kind: tiredness and pallor (red cells), infection with fever (neutrophils), petechiae and bleeding gums (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
+      "explanation": "<b>Anemia of CKD</b> (this client): the failing kidneys produce insufficient erythropoietin, so the marrow produces insufficient red blood cells of normal size; the ferritin is normal or high. The client also carries extra fluid between dialysis sessions (edema, crackles, weight above the dry weight). <i>Nursing focus:</i> because the client has little room for extra volume, a transfusion is given slowly with close watching of the breathing, blood pressure and lungs; the fistula arm is protected; missed erythropoiesis-stimulating agent doses and the fluid limit are part of the teaching.<br><br><b>Iron deficiency anemia:</b> pica (craving ice or starch), koilonychia (spoon-shaped nails), angular cheilitis (cracks at the corners of the mouth), microcytic, hypochromic (small, pale) cells (low MCV) and a very low ferritin. <i>Nursing focus:</i> look for the source of blood loss (stool colour, menstrual blood loss, NSAID use); teach that oral iron is taken with vitamin C and apart from antacids, tea and milk, and that it turns stools dark; watch for a reaction during IV iron.<br><br><b>Aplastic anemia:</b> the marrow produces insufficient cells of every line: fatigue and pallor (red blood cells), infection with fever (neutrophils), petechiae and gingival bleeding (platelets). <i>Nursing focus:</i> neutropenic precautions (hand hygiene, report a temperature of 38.0° C or higher at once), bleeding precautions (soft toothbrush, electric razor, no IM injections or rectal temperatures) and planned rest.<br><br><b>Thalassemia (trait):</b> small cells too, but the ferritin is normal or high and there is no blood loss; often found on routine blood work. <i>Nursing focus:</i> iron supplements do not help and can cause iron overload; the family is offered genetic counselling.<br><br>Knowing the type of anemia tells the nurse what to assess, what to teach and which safety measures the client needs: the provider makes the diagnosis, but the nurse is often the first to notice findings that do not fit."
      }
     },
     {
@@ -1804,7 +1804,7 @@
          ]
         },
         {
-         "text": "Tiredness and muscle weakness",
+         "text": "Fatigue and muscle weakness",
          "correctIndices": [
           0,
           1
@@ -1823,7 +1823,7 @@
          ]
         },
         {
-         "text": "Shortness of breath on exertion",
+         "text": "Dyspnea on exertion",
          "correctIndices": [
           0,
           2
@@ -1837,7 +1837,7 @@
         }
        ]
       },
-      "explanation": "Three common problems of kidney failure, each with its own manifestations:<br><br><b>Anemia of CKD:</b> too little erythropoietin, so fewer red cells carry oxygen: pallor, cold intolerance, tiredness and breathlessness on exertion.<br><br><b>Hyperkalemia:</b> the kidneys cannot excrete potassium; potassium changes the electrical charge of muscle and heart cells: muscle weakness, peaked T waves and dangerous arrhythmias (an irregular pulse).<br><br><b>Fluid volume excess:</b> the kidneys cannot excrete water and salt: weight gain above the dry weight, edema, crackles and breathlessness. This is why a transfusion in this client is given slowly, with close watching of the lungs."
+      "explanation": "Three common problems of renal failure, each with its own manifestations:<br><br><b>Anemia of CKD:</b> insufficient erythropoietin, so fewer red blood cells carry oxygen: pallor, cold intolerance, fatigue and dyspnea on exertion.<br><br><b>Hyperkalemia:</b> the kidneys cannot excrete potassium; potassium changes the electrical charge of muscle and heart cells: muscle weakness, peaked T waves and dangerous arrhythmias (an irregular pulse).<br><br><b>Fluid volume excess:</b> the kidneys cannot excrete water and salt: weight gain above the dry weight, edema, crackles and dyspnea. This is why a transfusion in this client is given slowly, with close watching of the lungs."
      }
     }
    ]
@@ -1846,7 +1846,7 @@
    "id": "cj2",
    "tp": "tp2",
    "title": "During the transfusion",
-   "intro": "The client is breathless 60 minutes into the red cells.",
+   "intro": "The client is dyspneic 60 minutes into the red blood cells.",
    "questions": [
     {
      "step": 4,
@@ -1884,7 +1884,7 @@
         "correct": false
        }
       ],
-      "explanation": "<b>Correct:</b> breathlessness, hypoxemia, crackles and a high blood pressure during a transfusion are a suspected reaction (here circulatory overload): the transfusion is stopped, the client sits upright with the legs down to reduce the blood returning to the heart, oxygen is given, and the provider and blood bank are notified.<br><br><b>Incorrect:</b> lying flat with raised legs sends more blood to the lungs. Running more fluid adds to the overload; the vein is kept open at the lowest rate. Blood pressures are never taken on the fistula arm: the cuff can clot the fistula, the client’s lifeline for dialysis."
+      "explanation": "<b>Correct:</b> dyspnea, hypoxemia, crackles and hypertension during a transfusion are a suspected reaction (here circulatory overload): the transfusion is stopped, the client sits upright with the legs down to reduce the blood returning to the heart, oxygen is given, and the provider and blood bank are notified.<br><br><b>Incorrect:</b> lying flat with raised legs sends more blood to the lungs. Running more fluid adds to the overload; the vein is kept open at the lowest rate. Blood pressures are never taken on the fistula arm: the cuff can clot the fistula, the client’s lifeline for dialysis."
      }
     }
    ]
@@ -1930,7 +1930,7 @@
         }
        ]
       },
-      "explanation": "Both cause sudden breathlessness, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: high blood pressure, distended neck veins, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, low blood pressure, normal neck veins and heart size, and it does not respond to fluid removal. This client’s high blood pressure, full neck veins, BNP and response to dialysis point to TACO.<br><br><i>Nursing focus:</i> for both, the nurse stops the transfusion, keeps the line open, gives oxygen, stays with the client and notifies the provider and the blood bank. With TACO, the client sits upright with the legs down and the nurse anticipates a diuretic or, for a client on dialysis, urgent fluid removal; later units run more slowly. With TRALI, the blood pressure may need fluids and the breathing may need the rapid response team; a diuretic can make it worse. Either way, the nurse records the reaction and sends the bag and tubing to the blood bank as policy requires."
+      "explanation": "Both cause sudden dyspnea, hypoxemia and crackles during or soon after a transfusion. <b>TACO</b> is too much volume for the heart and kidneys: hypertension, jugular venous distension, a high BNP, an enlarged heart on X-ray, and improvement with diuretics or, for a client on dialysis, fluid removal. <b>TRALI</b> is lung injury from antibodies in the donor plasma: fever, hypotension, normal jugular venous pressure and heart size, and it does not respond to fluid removal. This client’s hypertension, jugular venous distension, BNP and response to dialysis point to TACO.<br><br><i>Nursing focus:</i> for both, the nurse stops the transfusion, keeps the line open, gives oxygen, stays with the client and notifies the provider and the blood bank. With TACO, the client sits upright with the legs down and the nurse anticipates a diuretic or, for a client on dialysis, urgent fluid removal; later units run more slowly. With TRALI, the blood pressure may need fluids and the breathing may need the rapid response team; a diuretic can make it worse. Either way, the nurse records the reaction and sends the bag and tubing to the blood bank as policy requires."
      }
     }
    ]
@@ -1977,7 +1977,7 @@
         }
        ]
       },
-      "explanation": "<b>Improved:</b> dialysis removed 2.5 L, bringing the weight to the dry weight, so the lungs and neck veins cleared and the oxygen could be stopped; the red cells given during dialysis raised the hemoglobin without adding volume.<br><br><b>No change:</b> the fistula still has a thrill and bruit, as it should; it is checked every shift because a fistula can clot after low blood pressure or pressure on the arm."
+      "explanation": "<b>Improved:</b> dialysis removed 2.5 L, bringing the weight to the dry weight, so the lungs and neck veins cleared and the oxygen could be stopped; the red blood cells given during dialysis raised the hemoglobin without adding volume.<br><br><b>No change:</b> the fistula still has a thrill and bruit, as it should; it is checked every shift because a fistula can clot after hypotension or pressure on the arm."
      }
     },
     {
@@ -2012,7 +2012,7 @@
         "correct": true
        }
       ],
-      "explanation": "The kidneys sense oxygen in the blood and release erythropoietin, which stimulates red cell production; failing kidneys make too little, so the marrow slows down. Erythropoiesis-stimulating agents such as darbepoetin replace the signal, and iron is given with them because the new red cells need it (the client missed doses, and the hemoglobin fell). Dialysis causes small blood losses but is not the main cause, and diet alone cannot replace the hormone. ESAs raise the blood pressure and the risk of clots, so the blood pressure is checked before each dose and the target hemoglobin is kept moderate."
+      "explanation": "The kidneys sense oxygen in the blood and release erythropoietin, which stimulates red blood cell production; failing kidneys produce insufficient erythropoietin, so the marrow slows down. Erythropoiesis-stimulating agents such as darbepoetin replace the signal, and iron is given with them because the new red blood cells need it (the client missed doses, and the hemoglobin fell). Dialysis causes small blood losses but is not the main cause, and diet alone cannot replace the hormone. ESAs raise the blood pressure and the risk of clots, so the blood pressure is checked before each dose and the target hemoglobin is kept moderate."
      }
     }
    ]

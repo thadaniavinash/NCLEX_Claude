@@ -11,12 +11,12 @@
    Shown on the Intake and output page; scored under Assessment and charting (scoring.js). */
 
 const NEWBORN_FEED_METHODS = ['Breastfeeding', 'Breastfeeding plus a supplement', 'Expressed breast milk by bottle', 'Formula by bottle', 'No feed since the last record'];
-const NEWBORN_FEEDING = ['Good latch', 'Audible swallowing', 'Sleepy, hard to wake for feeds', 'Weak suck', 'Fed for less than 10 minutes', 'Spit-up'];
+const NEWBORN_FEEDING = ['Good latch', 'Audible swallowing', 'Drowsy, difficult to wake for feeds', 'Weak suck', 'Fed for less than 10 minutes', 'Spit-up'];
 const NEWBORN_STOOLS = ['Meconium (black, sticky)', 'Transitional (green-brown)', 'Yellow, seedy'];
 const NEWBORN_JAUNDICE = ['None', 'Face and head', 'Chest and upper abdomen', 'Lower abdomen and thighs', 'Arms and lower legs', 'Palms and soles'];
 const NEWBORN_FINDINGS = [
-  'Alert when awake', 'Sleepy, rouses for care', 'Lethargic, hard to rouse', 'Irritable', 'High-pitched cry', 'Arching or stiff',
-  'Floppy, poor tone', 'Normal tone', 'Fontanelle flat and soft', 'Fontanelle sunken', 'Mucous membranes moist', 'Mucous membranes dry',
+  'Alert when awake', 'Drowsy, rouses for care', 'Lethargic, difficult to rouse', 'Irritable', 'High-pitched cry', 'Hypertonia or arching (opisthotonos)',
+  'Hypotonia (poor muscle tone)', 'Normal tone', 'Fontanelle flat and soft', 'Fontanelle sunken', 'Mucous membranes moist', 'Mucous membranes dry',
   'Skin intact', 'Rash or skin breakdown'
 ];
 const NEWBORN_PHOTO = [

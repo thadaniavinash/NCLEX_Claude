@@ -693,6 +693,8 @@ _cps = {c['id']: c for c in scenario['checkpoints']}
 for _cj, _q in PATHO.get(scenario['id'], []):
     _cps[_cj]['questions'].append(_q)
 
+from terminology import professional
+scenario = professional(scenario)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, 'w', encoding='utf-8') as f:
     json.dump(scenario, f, ensure_ascii=False, indent=1)

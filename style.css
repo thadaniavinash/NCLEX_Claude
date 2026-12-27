@@ -8315,3 +8315,6 @@ html[data-theme="dark"] .preset-chip.highlight { background: var(--surface-selec
 .ehrs-check { min-height: 26px; }
 .ehrs-check input[type="checkbox"], .ehrs-check input[type="radio"] { width: 18px; height: 18px; flex: none; position: relative; top: 4px; }
 .rich-editor-toolbar .toolbar-btn { min-width: 26px; min-height: 26px; }
+
+/* Figure captions in the rationale carry their own grey, too faint on the editor's dark text boxes. */
+html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !important; }

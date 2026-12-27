@@ -95,6 +95,9 @@ def finish(scenario, TASKS, SCORING, OPTIONAL=()):
     for cj, q in PATHO.get(scenario['id'], []):
         cps[cj]['questions'].append(q)
 
+    from terminology import professional
+    scenario = professional(scenario)
+
     # Plain-text checks that the EHR's own check (tools/check-ehr.js) also makes.
     text = json.dumps(scenario, ensure_ascii=False)
     import re
