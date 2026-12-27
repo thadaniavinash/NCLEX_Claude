@@ -80,11 +80,12 @@ def flow(name, title, rows, foot=None, loop=None):
         bw = (tw - gap * (n - 1)) / n if n > 1 else min(tw, 470 if not loop else tw); x0 = left if n > 1 else left + (tw - bw) / 2
         xs = [x0 + i * (bw + gap) + bw / 2 for i in range(n)]
         if prev:
-            up, dn = g.y, g.y + (34 if label else 24)
+            up, dn = g.y, g.y + (44 if label and len(prev) == 1 and n > 1 else 34 if label else 24)
             if len(prev) == n: [g.arrow(a, up + 2, b, dn - 1) for a, b in zip(prev, xs)]
             elif len(prev) == 1: [g.arrow(prev[0] + (b - prev[0]) * .35, up + 2, b, dn - 1) for b in xs]
             else: [g.arrow(a, up + 2, xs[0] + (a - xs[0]) * .35, dn - 1) for a in prev]
-            if label: g.t((left + right) / 2 + 12, up + 21, label, 13.5, False, SUB, 'start', True)
+            if label and len(prev) == 1 and n > 1: m = (left + right) / 2; w = width(label, 13.5) + 14; g.rect(m - w / 2, up + 3, w, 20, '#fff', None, 4); g.t(m, up + 17, label, 13.5, False, SUB, 'middle', True)
+            elif label: g.t((left + right) / 2 + 12, up + 21, label, 13.5, False, SUB, 'start', True)
             g.y = dn; label = None
         y0 = y0 or g.y; h = max(_boxh(b[0], b[1], bw) for b in r)
         for b, x in zip(r, xs): _box(g, x - bw / 2, g.y, bw, h, b[0], b[1], b[2] if len(b) > 2 else 'blue')
