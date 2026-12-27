@@ -13,6 +13,11 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
 - **Never lose question data.** Before overwriting the database, run `compare-original`/`download` to see
   what changed. Use `add` for new items, not `upload`. Don't reintroduce anything that can save a partial
   or fallback bank (see the save safeguards below).
+- **The readers are baccalaureate (BScN) nursing students preparing for the NCLEX-RN (user directive, 27 Dec 2026).** Every rationale, figure, table,
+  caption, note and piece of feedback is written at that level: professional medical and nursing terminology (see "Learning aids in the rationales"), and
+  **specific clinical examples instead of general statements** (primary prevention = immunization, helmet use; secondary = Pap smear, mammography, colonoscopy;
+  tertiary = medication administration, nursing and medical interventions). A table or diagram that explains a concept gives named examples of each category
+  and then shows how the concept applies to the client in the case.
 - **Medical content must be accurate** and nursing-focused (NCSBN clinical judgment model). Flag anything
   that needs clinician review.
 - **Don't put secrets or the user's email in the repo** (public repo). The Supabase publishable keys in the
