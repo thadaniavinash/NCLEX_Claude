@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801211",
-  "unit": "Others",
+  "unit": "Unit 11 (Endocrine Disorders)",
   "draft": true,
   "title": "University of Maryland - CS21 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 11 (Endocrine Disorders)",
+  "course": "NURS 1017",
   "screens": [
     {
       "step": 1,
@@ -115,11 +115,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS21 (thyroid storm).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. TSH 0.27 → < 0.01 mU/L (suppressed, as expected in thyroid storm), as in the CS21 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"

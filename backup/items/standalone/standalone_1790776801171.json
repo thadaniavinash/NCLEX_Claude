@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801171",
-  "unit": "Others",
+  "unit": "Unit 9 (Reproductive Disorders)",
   "draft": true,
   "title": "University of Maryland - CS17 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
   "screens": [
     {
       "step": 1,
@@ -105,11 +105,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 9 (Reproductive Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS17 (prostatectomy).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.” → “Indwelling urinary catheter draining light red urine.”.\nChanged: “Irrigation rate increased.” → “Catheter patency checked.”.\nChanged: “Ketorolac 30 mg IV push given.” → “Morphine 2 mg IV push given.”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"

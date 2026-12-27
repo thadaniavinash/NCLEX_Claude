@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801151",
-  "unit": "Others",
+  "unit": "Unit 11 (Endocrine Disorders)",
   "draft": true,
   "title": "University of Maryland - CS15 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 11 (Endocrine Disorders)",
+  "course": "NURS 1017",
   "screens": [
     {
       "step": 1,
@@ -120,11 +120,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 11 (Endocrine Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS15 (type 2 diabetes and ketoacidosis).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T02:42:50.728Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nAs in the CS15 case study, the pulse oximetry reading is now 95% on room air at 1200 and 1215 (it was 89%, then 92% on 2 L/min), and no oxygen is started. The PaO₂ is 90 mm Hg instead of 60, to match. The answers are the same (you approved this change).",
     "flaggedAt": "2026-12-27T02:45:00.000Z"

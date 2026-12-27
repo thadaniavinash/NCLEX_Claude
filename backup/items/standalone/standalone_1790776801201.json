@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801201",
-  "unit": "Others",
+  "unit": "Unit 3 (Respiratory Disorders)",
   "draft": true,
   "title": "University of Maryland - CS20 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
   "screens": [
     {
       "step": 1,
@@ -110,11 +110,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 3 (Respiratory Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS20 (tension pneumothorax).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T02:42:50.728Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nThe correct action “Obtain a STAT chest X-ray” is now “Prepare for needle decompression and chest tube insertion”, and the rationale explains why the X-ray comes afterwards, as in the CS20 case study (you approved this change).",
     "flaggedAt": "2026-12-27T02:45:00.000Z"

@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801111",
-  "unit": "Others",
+  "unit": "Unit 7 (Urinary Disorders)",
   "draft": true,
   "title": "University of Maryland - CS11 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
   "screens": [
     {
       "step": 1,
@@ -105,11 +105,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 7 (Urinary Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS11 (ESRD and dialysis): septicemia in a client on hemodialysis.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now a Health History tab and a Physical Assessment tab, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"

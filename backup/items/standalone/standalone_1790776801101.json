@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801101",
-  "unit": "Others",
+  "unit": "Unit 1 (Blood Disorders)",
   "draft": true,
   "title": "University of Maryland - CS10 Bowtie",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
   "screens": [
     {
       "step": 1,
@@ -95,11 +95,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 1 (Blood Disorders)",
   "description": "Stand-alone bow-tie for University of Maryland - CS10 (DVT II): pulmonary embolism.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Charting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. One sentence of the rationale was reworded (“the cardiac rhythm”). The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"

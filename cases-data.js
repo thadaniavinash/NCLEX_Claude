@@ -54336,11 +54336,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776800001",
-    "unit": "Others",
+    "unit": "Unit 3 (Respiratory Disorders)",
     "draft": true,
     "title": "University of Maryland - CS2 Trend",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 3 (Respiratory Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -54439,11 +54439,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Maryland Next Gen NCLEX Test Bank Project September 1, 2022; Author: Elizabeth Mackessy-Lloyd, DNP, RN, CNE, Hood University. Stand-alone trend for the Tuberculosis case (University of Maryland - CS2): changes between the first visit and the 4-week follow-up.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54451,11 +54451,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801041",
-    "unit": "Others",
+    "unit": "Unit 4 (Neoplasia)",
     "draft": true,
     "title": "University of Maryland - CS4 Trend",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 4 (Neoplasia)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -54545,11 +54545,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 4 (Neoplasia)",
     "description": "Stand-alone trend for University of Maryland - CS4 (breast cancer, lymphedema): changes over the 4-hour clinic visit.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The History and Physical table is now the Physical Assessment tab. Amoxicillin was removed from the 1130 orders, as in the CS4 case study (there are no signs of infection). “R”, “L”, “HR”, and “RR” are written out in the question and flow sheet. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54557,11 +54557,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801061",
-    "unit": "Others",
+    "unit": "Unit 2 (Cardiovascular Disorders)",
     "draft": true,
     "title": "University of Maryland - CS6 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 2 (Cardiovascular Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -54662,11 +54662,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 2 (Cardiovascular Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS6 (chest pain, myocardial infarction).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nSpO₂ changed from 93% to 88% on room air, so that oxygen is indicated.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54674,11 +54674,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801071",
-    "unit": "Others",
+    "unit": "Unit 6 (Musculoskeletal Disorders)",
     "draft": true,
     "title": "University of Maryland - CS7 Trend",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 6 (Musculoskeletal Disorders)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -54745,11 +54745,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "Stand-alone trend for University of Maryland - CS7 (compartment syndrome): neurovascular checks every 15 minutes after cast removal.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54757,11 +54757,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801091",
-    "unit": "Others",
+    "unit": "Unit 3 (Respiratory Disorders)",
     "draft": true,
     "title": "University of Maryland - CS9 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 3 (Respiratory Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -54872,11 +54872,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS9 (COPD II).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “51 mm Hg” → “56 mm Hg”.\nChanged: “72 mm Hg” → “52 mm Hg”.\nChanged: “salmeterol/fluticasone 25/250 dry powder inhaler” → “fluticasone/salmeterol 250/50 mcg dry powder inhaler”.\nThe client’s name was removed from the chart.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54884,11 +54884,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801101",
-    "unit": "Others",
+    "unit": "Unit 1 (Blood Disorders)",
     "draft": true,
     "title": "University of Maryland - CS10 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 1 (Blood Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -54979,11 +54979,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 1 (Blood Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS10 (DVT II): pulmonary embolism.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Charting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. One sentence of the rationale was reworded (“the cardiac rhythm”). The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -54991,11 +54991,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801111",
-    "unit": "Others",
+    "unit": "Unit 7 (Urinary Disorders)",
     "draft": true,
     "title": "University of Maryland - CS11 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55096,11 +55096,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 7 (Urinary Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS11 (ESRD and dialysis): septicemia in a client on hemodialysis.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Note is now a Health History tab and a Physical Assessment tab, in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55108,11 +55108,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801121",
-    "unit": "Others",
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
     "draft": true,
     "title": "University of Maryland - CS12 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55203,11 +55203,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS12 (GERD).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Administer analgesics” → “Administer a proton pump inhibitor”.\nChanged: “administers an analgesic to relieve the pain and an antiemetic” → “administers a proton pump inhibitor to reduce the stomach acid that causes the pain and an antiemetic”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe note is in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55215,11 +55215,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801131",
-    "unit": "Others",
+    "unit": "Unit 2 (Cardiovascular Disorders)",
     "draft": true,
     "title": "University of Maryland - CS13 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 2 (Cardiovascular Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55325,11 +55325,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 2 (Cardiovascular Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS13 (heart failure).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Foley catheter” → “indwelling urinary catheter”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The History and Physical table is now the Physical Assessment tab. The introduction now says “male client”, and he/his was removed. The rationale said that the pulse oximetry reading and heart sounds are stable, but the chart has only one reading and no heart sounds; that sentence was reworded. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55337,11 +55337,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801141",
-    "unit": "Others",
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
     "draft": true,
     "title": "University of Maryland - CS14 Trend",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55437,11 +55437,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
     "description": "Stand-alone trend for University of Maryland - CS14 (HIV with Pneumocystis pneumonia): response to treatment by day 2.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The rationale called a blood pressure of 138/86 mm Hg “within normal limits”; it now says that the blood pressure has changed little. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55449,11 +55449,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801151",
-    "unit": "Others",
+    "unit": "Unit 11 (Endocrine Disorders)",
     "draft": true,
     "title": "University of Maryland - CS15 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 11 (Endocrine Disorders)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -55569,11 +55569,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 11 (Endocrine Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS15 (type 2 diabetes and ketoacidosis).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-27T02:42:50.728Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nAs in the CS15 case study, the pulse oximetry reading is now 95% on room air at 1200 and 1215 (it was 89%, then 92% on 2 L/min), and no oxygen is started. The PaO₂ is 90 mm Hg instead of 60, to match. The answers are the same (you approved this change).",
       "flaggedAt": "2026-12-27T02:45:00.000Z"
@@ -55581,11 +55581,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801161",
-    "unit": "Others",
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
     "draft": true,
     "title": "University of Maryland - CS16 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55701,11 +55701,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS16 (liver failure).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55713,11 +55713,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801171",
-    "unit": "Others",
+    "unit": "Unit 9 (Reproductive Disorders)",
     "draft": true,
     "title": "University of Maryland - CS17 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -55818,11 +55818,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 9 (Reproductive Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS17 (prostatectomy).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Indwelling urinary catheter with continuous bladder irrigation draining clear, red-colored urine.” → “Indwelling urinary catheter draining light red urine.”.\nChanged: “Irrigation rate increased.” → “Catheter patency checked.”.\nChanged: “Ketorolac 30 mg IV push given.” → “Morphine 2 mg IV push given.”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55830,11 +55830,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801181",
-    "unit": "Others",
+    "unit": "Unit 6 (Musculoskeletal Disorders)",
     "draft": true,
     "title": "University of Maryland - CS18 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 6 (Musculoskeletal Disorders)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -55950,11 +55950,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 6 (Musculoskeletal Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS18 (spine surgery): surgical site infection.",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The Physical Assessment tab is marked “Day 1”, because the findings changed on Day 2. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -55962,11 +55962,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801191",
-    "unit": "Others",
+    "unit": "Unit 7 (Neurological Disorders)",
     "draft": true,
     "title": "University of Maryland - CS19 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 7 (Neurological Disorders)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -56072,11 +56072,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 7 (Neurological Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS19 (stroke).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “A 26-year-old female of Latin descent presents” → “A 26-year-old female presents”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nA pulse oximetry reading of 91% on room air was added, because oxygen is keyed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. She/her was removed. Hematocrit 0.55 → 0.40 L/L (0.55 did not fit a hemoglobin of 130 g/L) and platelets 500 → 250 × 10⁹/L, as in the CS19 case study. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"
@@ -56084,11 +56084,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801201",
-    "unit": "Others",
+    "unit": "Unit 3 (Respiratory Disorders)",
     "draft": true,
     "title": "University of Maryland - CS20 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 3 (Respiratory Disorders)",
+    "course": "NURS 1021",
     "screens": [
       {
         "step": 1,
@@ -56194,11 +56194,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 3 (Respiratory Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS20 (tension pneumothorax).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-27T02:42:50.728Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nThe correct action “Obtain a STAT chest X-ray” is now “Prepare for needle decompression and chest tube insertion”, and the rationale explains why the X-ray comes afterwards, as in the CS20 case study (you approved this change).",
       "flaggedAt": "2026-12-27T02:45:00.000Z"
@@ -56206,11 +56206,11 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790776801211",
-    "unit": "Others",
+    "unit": "Unit 11 (Endocrine Disorders)",
     "draft": true,
     "title": "University of Maryland - CS21 Bowtie",
-    "topic": "Others",
-    "course": "Others",
+    "topic": "Unit 11 (Endocrine Disorders)",
+    "course": "NURS 1017",
     "screens": [
       {
         "step": 1,
@@ -56321,11 +56321,11 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Unit 11 (Endocrine Disorders)",
     "description": "Stand-alone bow-tie for University of Maryland - CS21 (thyroid storm).",
     "availability": "all",
     "isStandalone": true,
-    "updatedAt": "2026-12-26T20:20:38.767Z",
+    "updatedAt": "2026-12-27T02:53:33.552Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. TSH 0.27 → < 0.01 mU/L (suppressed, as expected in thyroid storm), as in the CS21 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
       "flaggedAt": "2026-12-26T20:30:00.000Z"

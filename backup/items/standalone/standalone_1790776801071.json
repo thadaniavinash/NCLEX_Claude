@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801071",
-  "unit": "Others",
+  "unit": "Unit 6 (Musculoskeletal Disorders)",
   "draft": true,
   "title": "University of Maryland - CS7 Trend",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 6 (Musculoskeletal Disorders)",
+  "course": "NURS 1017",
   "screens": [
     {
       "step": 1,
@@ -71,11 +71,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "Stand-alone trend for University of Maryland - CS7 (compartment syndrome): neurovascular checks every 15 minutes after cast removal.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"

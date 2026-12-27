@@ -1,10 +1,10 @@
 {
   "id": "standalone_1790776801041",
-  "unit": "Others",
+  "unit": "Unit 4 (Neoplasia)",
   "draft": true,
   "title": "University of Maryland - CS4 Trend",
-  "topic": "Others",
-  "course": "Others",
+  "topic": "Unit 4 (Neoplasia)",
+  "course": "NURS 1017",
   "screens": [
     {
       "step": 1,
@@ -94,11 +94,11 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Unit 4 (Neoplasia)",
   "description": "Stand-alone trend for University of Maryland - CS4 (breast cancer, lymphedema): changes over the 4-hour clinic visit.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-26T20:20:38.767Z",
+  "updatedAt": "2026-12-27T02:53:33.552Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The History and Physical table is now the Physical Assessment tab. Amoxicillin was removed from the 1130 orders, as in the CS4 case study (there are no signs of infection). “R”, “L”, “HR”, and “RR” are written out in the question and flow sheet. The credit line now says “Adapted from”. The other facts and the answers are the same.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"
