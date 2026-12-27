@@ -177,33 +177,7 @@ function updateStudentUnitFilterOptions() {
   const currentVal = studentUnitFilter;
   let html = '<option value="ALL">All Units</option>';
 
-  if (studentCourseFilter === 'ALL') {
-    html += `
-      <optgroup label="NURS 1017 (Pathophysiology 1)">
-        ${CURRICULUM_COURSES["NURS 1017"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-      <optgroup label="NURS 1021 (Pathophysiology 2)">
-        ${CURRICULUM_COURSES["NURS 1021"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-      <optgroup label="Other Topics">
-        <option value="Others">Others (Unassigned)</option>
-      </optgroup>
-    `;
-  } else if (studentCourseFilter === 'NURS 1017') {
-    html += `
-      <optgroup label="NURS 1017 (Pathophysiology 1)">
-        ${CURRICULUM_COURSES["NURS 1017"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-    `;
-  } else if (studentCourseFilter === 'NURS 1021') {
-    html += `
-      <optgroup label="NURS 1021 (Pathophysiology 2)">
-        ${CURRICULUM_COURSES["NURS 1021"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-    `;
-  } else if (studentCourseFilter === 'Others') {
-    html += '<option value="Others">Others (Unassigned)</option>';
-  }
+  html += unitOptionsHTML(studentCourseFilter);
 
   unitFilter.innerHTML = html;
   const exists = Array.from(unitFilter.options).some(opt => opt.value === currentVal);
@@ -298,6 +272,7 @@ function renderSessionTopicsList() {
     'GI Disorders': 'Pancreatitis, cirrhosis, bowel obstruction, GI bleed',
     'Neurological Disorders': 'Stroke, increased ICP, seizures, neuro checks',
     'Immune disorders': 'Sepsis, anaphylaxis, infection control, immunity',
+    ...NCLEX_TOPICS,
     'Others': 'General pathophysiology, fundamentals, multisystem'
   };
 
@@ -309,6 +284,9 @@ function renderSessionTopicsList() {
   });
   CURRICULUM_COURSES["NURS 1021"].forEach(u => {
     topicsMap[u] = { cases: 0, standalone: 0, course: "NURS 1021" };
+  });
+  Object.keys(NCLEX_TOPICS).forEach(u => {
+    topicsMap[u] = { cases: 0, standalone: 0, course: "Others" };
   });
   topicsMap["Others"] = { cases: 0, standalone: 0, course: "Others" };
   
@@ -356,6 +334,10 @@ function renderSessionTopicsList() {
     if (idxA1021 !== -1) return -1;
     if (idxB1021 !== -1) return 1;
 
+    // The NCLEX topics follow in the order of the test plan
+    const topics = Object.keys(NCLEX_TOPICS);
+    if (topics.includes(a) && topics.includes(b)) return topics.indexOf(a) - topics.indexOf(b);
+
     return a.localeCompare(b, undefined, { numeric: true, sensitivity: 'base' });
   });
   container.innerHTML = '';
@@ -391,7 +373,7 @@ function renderSessionTopicsList() {
         <div>
           <div class="topic-chip-name">
             ${escapeHTML(topic)}
-            ${course && course !== 'Others' ? `<span class="topic-course-tag ${course === 'NURS 1021' ? 'course-1021' : 'course-1017'}">${escapeHTML(course)}</span>` : ''}
+            ${course && course !== 'Others' ? `<span class="topic-course-tag ${course === 'NURS 1021' ? 'course-1021' : 'course-1017'}">${escapeHTML(course)}</span>` : (NCLEX_TOPICS[topic] ? '<span class="topic-course-tag">NCLEX topic</span>' : '')}
           </div>
           <div style="font-size: 11px; color: var(--text-subtle); font-weight: normal; margin-top: 1px;">${escapeHTML(desc)}</div>
         </div>

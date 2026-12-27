@@ -34,7 +34,8 @@ function renderOverview() {
   // Coverage: every curriculum unit, including the ones with nothing yet (counts are items students can see).
   const countIn = (list, course, unit) => list.filter(i => (i.course || 'Others') === course && (i.unit || i.topic || 'Others') === unit).length;
   const coverageRows = Object.entries(CURRICULUM_COURSES).flatMap(([course, units]) => units.map(unit => ({ course, unit })))
-    .concat([{ course: 'Others', unit: 'Others' }])
+    .concat(Object.keys(NCLEX_TOPICS).concat('Others').map(unit => ({ course: 'Others', unit })))
+    .filter(({ unit }) => unit !== 'Others' || countIn(visibleCases.concat(visibleSingles, needsWork), 'Others', 'Others'))
     .map(({ course, unit }) => {
       const c = countIn(visibleCases, course, unit);
       const s = countIn(visibleSingles, course, unit);

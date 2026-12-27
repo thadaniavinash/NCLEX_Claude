@@ -59,6 +59,31 @@ const CURRICULUM_COURSES = {
   ]
 };
 
+// Questions that belong to no course unit are sorted by the NCLEX-RN test plan's Client Needs (names and order of NCSBN's 2026 plan).
+// They are stored with the course "Others" and the topic as their unit; "Others" as the unit means not sorted yet.
+const NCLEX_TOPICS = {
+  "Management of Care": "Priorities, delegation, client rights, informed consent, privacy",
+  "Safety and Infection Prevention and Control": "Precautions, falls, restraints, error prevention, disaster triage",
+  "Health Promotion and Maintenance": "Growth and aging, pregnancy and newborn care, screening, self-care",
+  "Psychosocial Integrity": "Mental health, therapeutic communication, crisis, grief, end-of-life care",
+  "Basic Care and Comfort": "Nutrition, mobility, elimination, hygiene, rest, comfort",
+  "Pharmacological and Parenteral Therapies": "Medication safety, adverse effects, IV therapy, venous access devices",
+  "Reduction of Risk Potential": "Monitoring for complications, tests, laboratory values, focused assessment",
+  "Physiological Adaptation": "Acute and chronic illness, medical emergencies, hemodynamics"
+};
+const NCLEX_TOPICS_LABEL = 'NCLEX topics';
+
+// The options of a unit list: a course's units, the NCLEX topics, or everything ('ALL').
+function unitOptionsHTML(course) {
+  const options = units => units.map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('');
+  const groups = {
+    'NURS 1017': `<optgroup label="NURS 1017 (Pathophysiology 1)">${options(CURRICULUM_COURSES['NURS 1017'])}</optgroup>`,
+    'NURS 1021': `<optgroup label="NURS 1021 (Pathophysiology 2)">${options(CURRICULUM_COURSES['NURS 1021'])}</optgroup>`,
+    'Others': `<optgroup label="${NCLEX_TOPICS_LABEL} (Client Needs)">${options(Object.keys(NCLEX_TOPICS))}<option value="Others">Not sorted yet</option></optgroup>`
+  };
+  return course === 'ALL' ? Object.values(groups).join('') : groups[course] || '';
+}
+
 let authorCurrentTab = 'cases'; // 'cases' | 'standalone'
 let authorCourseFilter = 'ALL';
 let authorUnitFilter = 'ALL';

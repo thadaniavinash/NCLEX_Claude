@@ -55,9 +55,9 @@ function refreshMetaChips() {
   const courseText = document.getElementById('case-course-chip-text');
   const unitText = document.getElementById('case-unit-chip-text');
   if (course && courseText) {
-    courseText.textContent = course.value || 'Add course';
+    courseText.textContent = (course.value === 'Others' ? NCLEX_TOPICS_LABEL : course.value) || 'Add course';
     courseText.parentElement.classList.toggle('is-empty', !course.value);
-    courseText.parentElement.title = course.value ? `Course: ${course.value}` : 'Choose the course';
+    courseText.parentElement.title = course.value ? `Course: ${courseText.textContent}` : 'Choose the course';
   }
   if (unit && unitText) {
     unitText.textContent = unit.value ? unit.value.split(' (')[0] : 'Add unit';

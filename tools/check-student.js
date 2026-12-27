@@ -287,6 +287,16 @@ const check = (name, ok, detail = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} 
   }
   await p.context().close();
 
+  /* ---- Every item sits in a unit or NCLEX topic that the lists offer ---- */
+  p = await open('index.html');
+  const lost = await p.evaluate(() => {
+    const box = document.createElement('select');
+    const offered = course => { box.innerHTML = unitOptionsHTML(course); return [...box.options].map(o => o.value); };
+    return [...caseStudies, ...standaloneQuestions].filter(i => !offered(i.course || 'Others').includes(i.unit)).map(i => `${i.title}: ${i.course} / ${i.unit}`);
+  });
+  check('every item is in a listed unit or NCLEX topic', !lost.length, lost.slice(0, 5));
+  await p.context().close();
+
   check('no page errors', !errors.length, errors);
   await browser.close();
   console.log(failures ? `\n${failures} failed` : '\nAll passed');

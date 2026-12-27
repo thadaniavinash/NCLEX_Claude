@@ -113,33 +113,7 @@ function updateAuthorUnitFilterOptions() {
   const currentVal = authorUnitFilter;
   let html = '<option value="ALL">All Units</option>';
 
-  if (authorCourseFilter === 'ALL') {
-    html += `
-      <optgroup label="NURS 1017 (Pathophysiology 1)">
-        ${CURRICULUM_COURSES["NURS 1017"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-      <optgroup label="NURS 1021 (Pathophysiology 2)">
-        ${CURRICULUM_COURSES["NURS 1021"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-      <optgroup label="Other Topics">
-        <option value="Others">Others (Unassigned)</option>
-      </optgroup>
-    `;
-  } else if (authorCourseFilter === 'NURS 1017') {
-    html += `
-      <optgroup label="NURS 1017 (Pathophysiology 1)">
-        ${CURRICULUM_COURSES["NURS 1017"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-    `;
-  } else if (authorCourseFilter === 'NURS 1021') {
-    html += `
-      <optgroup label="NURS 1021 (Pathophysiology 2)">
-        ${CURRICULUM_COURSES["NURS 1021"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('')}
-      </optgroup>
-    `;
-  } else if (authorCourseFilter === 'Others') {
-    html += '<option value="Others">Others (Unassigned)</option>';
-  }
+  html += unitOptionsHTML(authorCourseFilter);
 
   unitFilter.innerHTML = html;
   const exists = Array.from(unitFilter.options).some(opt => opt.value === currentVal);
@@ -178,6 +152,7 @@ function renderDashboard() {
 
   renderSaveStatus();
   renderAuthorReadOnlyNotice();
+  updateAuthorUnitFilterOptions();
   renderAuthorTypeFilterOptions();
   renderAuthorTable('cases');
   renderAuthorTable('standalone');
@@ -323,7 +298,7 @@ function renderAuthorTable(kind) {
       ? `<span class="badge-course-1017">NURS 1017</span>`
       : item.course === 'NURS 1021'
         ? `<span class="badge-course-1021">NURS 1021</span>`
-        : `<span class="badge-course-other">Unassigned</span>`;
+        : `<span class="badge-course-other">${NCLEX_TOPICS[item.unit] ? 'NCLEX topic' : 'Unassigned'}</span>`;
     const unitBadge = `<span class="badge-unit">${escapeHTML(item.unit || item.topic || 'Others')}</span>`;
     let thirdColumn;
     if (kind === 'cases') {
@@ -620,13 +595,7 @@ function populateEditorUnitSelect(selectedCourse, selectedUnit) {
   if (!unitSelect) return;
 
   let html = '<option value="">Unit: Select Unit</option>';
-  if (selectedCourse === 'NURS 1017' && CURRICULUM_COURSES["NURS 1017"]) {
-    html += CURRICULUM_COURSES["NURS 1017"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('');
-  } else if (selectedCourse === 'NURS 1021' && CURRICULUM_COURSES["NURS 1021"]) {
-    html += CURRICULUM_COURSES["NURS 1021"].map(u => `<option value="${escapeHTML(u)}">${escapeHTML(u)}</option>`).join('');
-  } else {
-    html += '<option value="Others">Others</option>';
-  }
+  html += unitOptionsHTML(selectedCourse || 'Others');
   unitSelect.innerHTML = html;
   if (selectedUnit) {
     unitSelect.value = selectedUnit;

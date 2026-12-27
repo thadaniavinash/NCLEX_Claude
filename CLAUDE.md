@@ -73,7 +73,9 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
 `draft: true` hides a finished item from students (set by the dashboard's Duplicate and "Hide from students").
 IDs: `case_<13 digits>` / `standalone_<13 digits>`; NURS 1017 cases use `case_17823<unit>000<n>`
 (for example Unit 3 Case 4 = `case_1782370000004`). `topic` and `disorder` currently equal `unit`; units are listed in
-`CURRICULUM_COURSES` (`js/state.js`). Case studies have 6 screens following the clinical judgment steps
+`CURRICULUM_COURSES` (`js/state.js`). Questions that belong to no unit are sorted by the eight NCLEX-RN Client Needs categories (user request,
+27 Dec 2026; names of NCSBN's 2026 test plan): course `Others` (shown as "NCLEX topics"), unit = the category (`NCLEX_TOPICS` in `js/state.js`; all unit
+lists come from `unitOptionsHTML`); unit `Others` = not sorted yet. The 56 questions: `drafts/build_nclex_topics.py`. Case studies have 6 screens following the clinical judgment steps
 (recognize cues, analyze cues, prioritize hypotheses, generate solutions, take action, evaluate outcomes).
 
 Each screen: `{ step, leftContent: { intro, tabs: [{ id, title, content(HTML) }] }, question }`.

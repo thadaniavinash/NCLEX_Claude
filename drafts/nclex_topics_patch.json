@@ -1,0 +1,1514 @@
+[
+ {
+  "row": "standalone",
+  "id": "standalone_1781535796380",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1781535796380",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1781535796380",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000001",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000001",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000001",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000002",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000002",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000002",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000003",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000003",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000003",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000004",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000004",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000004",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000005",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000005",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000005",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000006",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000006",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000006",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000007",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000007",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000007",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000008",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000008",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000008",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000009",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000009",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000009",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000010",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000010",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000010",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000011",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000011",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000011",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000012",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000012",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000012",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000013",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000013",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000013",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000014",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000014",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000014",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000015",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000015",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000015",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000016",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000016",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000016",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000017",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000017",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000017",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000018",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000018",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000018",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000019",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000019",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000019",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000020",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000020",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000020",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000021",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000021",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000021",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000022",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000022",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000022",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000023",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Health Promotion and Maintenance"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000023",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Health Promotion and Maintenance"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000023",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Health Promotion and Maintenance"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000024",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000024",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000024",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Reduction of Risk Potential"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000025",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000025",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000025",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000026",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000026",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000026",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000027",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000027",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000027",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000028",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000028",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000028",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000029",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000029",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000029",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000030",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000030",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000030",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000031",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000031",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000031",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000032",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000032",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000032",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000033",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000033",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000033",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000034",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000034",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000034",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000035",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000035",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000035",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000036",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000036",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000036",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000037",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000037",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000037",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000038",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000038",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000038",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000039",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000039",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000039",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000040",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000040",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000040",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000041",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000041",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000041",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000042",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000042",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000042",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000043",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000043",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000043",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000044",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000044",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000044",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Psychosocial Integrity"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000045",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000045",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000045",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000046",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000046",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000046",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000047",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000047",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000047",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000048",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000048",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000048",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000049",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000049",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000049",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000050",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000050",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000050",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Physiological Adaptation"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000051",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000051",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000051",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Pharmacological and Parenteral Therapies"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000052",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000052",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000052",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Management of Care"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000053",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000053",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000053",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000054",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000054",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000054",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Safety and Infection Prevention and Control"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000055",
+  "path": [
+   "unit"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000055",
+  "path": [
+   "topic"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790300000055",
+  "path": [
+   "disorder"
+  ],
+  "before": "Others",
+  "after": "Basic Care and Comfort"
+ }
+]

@@ -95,7 +95,7 @@ function renderReviewPage() {
   all.filter(i => reviewPage.kind === 'ALL' || (reviewPage.kind === 'standalone') === isStandaloneItem(i))
     .forEach(i => { const k = reviewUnitKey(i); units.set(k, (units.get(k) || 0) + 1); });
   if (reviewPage.unit !== 'ALL' && !units.has(reviewPage.unit)) reviewPage.unit = 'ALL';
-  const unitName = k => { const [course, unit] = k.split('|'); return course === 'Others' ? 'Others' : `${course} · ${unit}`; };
+  const unitName = k => { const [course, unit] = k.split('|'); return course === 'Others' ? unit : `${course} · ${unit}`; };
   const shown = reviewShownItems();
   const kinds = [['ALL', 'Case studies and questions'], ['cases', 'Case studies'], ['standalone', 'Stand-alone questions']];
 
