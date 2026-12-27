@@ -224,6 +224,16 @@ already in `backup/ehr/`). Fragment-style notes and he/she in the older cases ar
 writing: a note never mentions a time later than its own; urine totals match the hourly output; one red cell unit raises Hb
 by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and °F pairs match; the rationale agrees with the key.
 
+## Learning aids in the rationales (Dec 2026, user request)
+
+Every case study (except "Lower Extremity Fracture") has drawings, flow charts, tables, timelines, charts or memory aids added to its rationales.
+**Only add: no existing word of a rationale is removed.** One script per unit, `drafts/rationales/u<course>_<unit>.py` → `drafts/rationales_<course>_unit<n>_patch.json` + SVGs in `files/rationale/`.
+- `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
+  `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
+- Style (user decision): original drawings only, never cartoon-like and no 3D-model look: clean dark outlines, flat colour, labels with leader lines; short plain sentences, SI units, Canadian spelling.
+- New case studies: add learning aids the same way. Look at every new SVG before publishing (text overflow, crossing lines), then checks → commit and push → workflow `patch` → `download`.
+- A figure fits a phone but its text is small there; tapping it opens it full size.
+
 ## User decisions so far
 
 - Keep `files/ECG1.jpg`. The incomplete items (two empty "New Case Study", empty "New Stand-alone
