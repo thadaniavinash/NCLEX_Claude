@@ -1,0 +1,683 @@
+[
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   0,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<p><br></p><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<p><br></p><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   1,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table><p><br></p>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table><p><br></p>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "matrix"
+  ],
+  "before": {
+   "rows": [
+    {
+     "text": "Client is overweight",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Medication list",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Recent travel to Asia",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Extended travel with a group",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Temperature",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Blood pressure",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Cough",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Pain characteristics",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    }
+   ],
+   "columns": [
+    "Associated",
+    "Not associated"
+   ],
+   "firstColumnHeader": "Assessment Finding"
+  },
+  "after": {
+   "rows": [
+    {
+     "text": "BMI of 30",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Medication list",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Recent travel to Asia",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Extended travel with a group",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Temperature",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Blood pressure",
+     "correctIndex": 1,
+     "correctIndices": [
+      1
+     ]
+    },
+    {
+     "text": "Cough",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    },
+    {
+     "text": "Pain characteristics",
+     "correctIndex": 0,
+     "correctIndices": [
+      0
+     ]
+    }
+   ],
+   "columns": [
+    "Associated",
+    "Not associated"
+   ],
+   "firstColumnHeader": "Assessment Finding"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Asia is a high-risk area for tuberculosis, and living in close quarters with others (extended travel with a tour group) is a risk factor. The elevated temperature, cough, and chest pain are signs and symptoms of tuberculosis.<br>Being overweight, the home medication list, and the blood pressure are not associated with tuberculosis infection.",
+  "after": "Asia is a high-risk area for tuberculosis, and living in close quarters with others (extended travel with a tour group) is a risk factor. The elevated temperature, cough, and chest pain are signs and symptoms of tuberculosis.<br>A BMI of 30, the home medication list, and the blood pressure are not associated with tuberculosis infection."
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   2,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table><p><br></p>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table><p><br></p>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   3,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table><p><br></p>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table><p><br></p>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   4,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table><p><br></p>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table><p><br></p>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "screens",
+   5,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "progress_1790769567553",
+    "title": "Progress Notes",
+    "content": "<p>The client returned for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. The client reports missing several doses of medication. The client continues to have a productive cough and reports being tired most days. The client rates pain with the cough at 3/10. The lungs are clear, with a few scattered crackles. Vital signs: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. The repeat WBC count is 9.0 × 10<sup>9</sup>/L. The chest X-ray shows a mild pleural effusion in the right base.</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr></tbody></table><p><br></p>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_1790769567553",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1000:</span><span class=\"nurse-note-text\">The client reports recent extended travel to Asia with a tour group. The client reports coughing, mild fatigue, and loss of appetite since returning 3 weeks ago and rates chest pain with coughing at 4/10. The client has taken an over-the-counter cough medication with limited results. Lung sounds are diminished bilaterally, with crackles in the bases.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1100:</span><span class=\"nurse-note-text\">A chest X-ray was done, and blood was drawn for laboratory tests.</span></p>"
+   },
+   {
+    "id": "meds_1790769567553",
+    "title": "Home Medications",
+    "content": "<p>Hydrochlorothiazide 50 mg PO once daily for hypertension</p><p>Atorvastatin 40 mg PO once daily for hyperlipidemia</p><p>Almotriptan 12.5 mg PO as needed for migraine headache</p>"
+   },
+   {
+    "id": "labs_1790769567553",
+    "title": "Laboratory and Diagnostic Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.0 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">358 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.35 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin A1c (HbA1c)</b><br>&lt; 5.7%</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">6.0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">5.7 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Aspartate aminotransferase (AST)</b><br>15–37 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">21 U/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sputum culture</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Pending</td></tr></tbody></table><table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Diagnostic Study</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Chest X-ray</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Moderate bilateral pleural effusion</td></tr></tbody></table>"
+   },
+   {
+    "id": "orders_1790769567553",
+    "title": "Orders",
+    "content": "<p>Rifapentine 1200 mg PO daily</p><p>Moxifloxacin 400 mg PO daily</p><p>Isoniazid 300 mg PO daily</p><p>Pyrazinamide 2000 mg PO daily</p>"
+   },
+   {
+    "id": "progress_1790769567553",
+    "title": "Progress Notes",
+    "content": "<p>The client returned for a follow-up appointment 4 weeks after being diagnosed with a tuberculosis infection. The client reports missing several doses of medication. The client continues to have a productive cough and reports being tired most days. The client rates pain with the cough at 3/10. The lungs are clear, with a few scattered crackles. Vital signs: T 37.1° C, P 80 beats/min, RR 22 breaths/min, BP 144/88 mm Hg, pulse oximetry reading 95% on room air. The repeat WBC count is 9.0 × 10<sup>9</sup>/L. The chest X-ray shows a mild pleural effusion in the right base.</p>"
+   },
+   {
+    "id": "tab_1790891389748",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th placeholder=\"Setting and time, e.g. Campus Clinic 1000\" style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Outpatient clinic, 0900</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.8° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">78 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">20 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">120/76 mm Hg (sitting); 118/72 mm Hg (standing)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse Oximetry Reading (SpO<sub>2</sub>)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% (room air)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Weight</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95 kg (210 lb)</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Body mass index (BMI)</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30</td></tr></tbody></table><p><br></p>"
+   }
+  ]
+ },
+ {
+  "row": "cases",
+  "id": "case_1790769567553",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Complains of pain in chest of 4/10 on coughing.” → “Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases.”.\nScreen 2: “click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection” → “click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom)”.\nScreen 2: columns are now “Associated / Not associated”, because fever, cough and chest pain are signs and symptoms, not risk factors.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “She” was removed from an option on screen 4.\nTo decide: screen 2 has the row “Client is overweight” (not associated), but the chart gives no weight or BMI. I did not make one up. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:23:00.000Z"
+  },
+  "after": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nIsoniazid is shown as 300 mg PO daily (the source said 1000 mg, above the maximum). Confirm the regimen and dose.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Complains of pain in chest of 4/10 on coughing.” → “Complains of pain in chest of 4/10 on coughing. Lung sounds diminished bilaterally, with crackles in the bases.”.\nScreen 2: “click to specify if the finding is a risk factor or is not a risk factor for tuberculosis infection” → “click to specify if the finding is associated or not associated with tuberculosis infection (a risk factor, sign or symptom)”.\nScreen 2: columns are now “Associated / Not associated”, because fever, cough and chest pain are signs and symptoms, not risk factors.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “She” was removed from an option on screen 4.\nTo decide: screen 2 has the row “Client is overweight” (not associated), but the chart gives no weight or BMI. I did not make one up. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nWeight 95 kg (210 lb) and BMI 30 were added to the Vital Signs tab on every screen, from the CS2 stand-alone trend (same client). On screen 2, the row “Client is overweight” is now “BMI of 30”, and the rationale matches. The answers are the same (you approved this change).",
+   "flaggedAt": "2026-12-27T02:45:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "screens",
+   0,
+   "leftContent",
+   "tabs"
+  ],
+  "before": [
+   {
+    "id": "nn_umd15b",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. Oxygen was started at 2 L/min by nasal cannula. The capillary glucose is 24.4 mmol/L.</span></p>"
+   },
+   {
+    "id": "hx_nn_1",
+    "title": "Health History",
+    "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 to complete the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+   },
+   {
+    "id": "pa_nn_1",
+    "title": "Physical Assessment",
+    "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
+   },
+   {
+    "id": "vs_umd15b",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1200</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.5° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.5° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">118 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">115 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">32 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97/66 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98/70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse oximetry reading</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">89% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">92% on 2 L/min NC</td></tr></tbody></table>"
+   },
+   {
+    "id": "meds_umd15b",
+    "title": "Medications",
+    "content": "<p>Empagliflozin 10 mg PO daily</p><p>Sitagliptin/metformin 50 mg/1000 mg PO daily</p><p>Valsartan 160 mg PO daily</p>"
+   },
+   {
+    "id": "labs_umd15b",
+    "title": "Laboratory Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">60 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">25 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urea (BUN)</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L; Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">168 &micro;mol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.37 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.7 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Ketones, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Positive</td></tr></tbody></table>"
+   }
+  ],
+  "after": [
+   {
+    "id": "nn_umd15b",
+    "title": "Nurses' Notes",
+    "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1200:</span><span class=\"nurse-note-text\">The client was brought to the emergency department by the client's wife because of a change in mental status. The health history and physical assessment were completed, and vital signs were taken.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">1215:</span><span class=\"nurse-note-text\">The client voided 30 mL of dark amber urine, which was sent for urinalysis. Blood was drawn for a comprehensive metabolic panel, CBC, and ABG. An IV of normal saline was started. The capillary glucose is 24.4 mmol/L.</span></p>"
+   },
+   {
+    "id": "hx_nn_1",
+    "title": "Health History",
+    "content": "<p><b>Reason for visit:</b> The client's wife reports that the client woke at 0600 to complete the usual morning routine. At about 1100, the client became unaware of the surroundings, began sweating profusely, and had slurred speech. This is a change from the client's baseline.</p><p><b>Medical history:</b> The client has type 2 diabetes.</p>"
+   },
+   {
+    "id": "pa_nn_1",
+    "title": "Physical Assessment",
+    "content": "<p><b>Weight:</b> 93 kg (205 lb).</p><p><b>Neurological:</b> The client is awake and alert. The pupils are equal and reactive to light.</p><p><b>Respiratory:</b> Breath sounds are clear. Respirations are deep and rapid, and the breath has a fruity odor.</p><p><b>Cardiovascular:</b> The cardiac monitor shows sinus tachycardia.</p>"
+   },
+   {
+    "id": "vs_umd15b",
+    "title": "Vital Signs",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\"></th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1200</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>T</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.5° C</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">37.5° C</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>P</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">118 beats/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">115 beats/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>RR</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">32 breaths/min</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">30 breaths/min</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>BP</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">97/66 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">98/70 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Pulse oximetry reading</b></td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% on room air</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">95% on room air</td></tr></tbody></table>"
+   },
+   {
+    "id": "meds_umd15b",
+    "title": "Medications",
+    "content": "<p>Empagliflozin 10 mg PO daily</p><p>Sitagliptin/metformin 50 mg/1000 mg PO daily</p><p>Valsartan 160 mg PO daily</p>"
+   },
+   {
+    "id": "labs_umd15b",
+    "title": "Laboratory Results",
+    "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1215</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Arterial pH</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">7.20</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaO<sub>2</sub></b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">90 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>PaCO<sub>2</sub></b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">25 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>)</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">10 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Urea (BUN)</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">12.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L; Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">168 &micro;mol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>0.38–0.50 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">0.37 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L; Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">4.7 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 &times; 10<sup>9</sup>/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Potassium</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">3.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Sodium</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">140 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\"><b>Ketones, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; min-width:80px; background:white; color:#1e293b;\">Positive</td></tr></tbody></table>"
+   }
+  ]
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nAs in the CS15 case study, the pulse oximetry reading is now 95% on room air at 1200 and 1215 (it was 89%, then 92% on 2 L/min), and no oxygen is started. The PaO₂ is 90 mm Hg instead of 60, to match. The answers are the same (you approved this change).",
+   "flaggedAt": "2026-12-27T02:45:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The vital signs, absent breath sounds, and tracheal deviation indicate the client is developing a tension pneumothorax. The nurse calls the rapid response team so emergency treatment (needle decompression and a chest tube) can be given. A STAT chest X-ray can help confirm the diagnosis, but it must not delay decompression.<br>Improved respiratory status (breath sounds) and hemodynamic status (blood pressure and pulse) are the best indicators that the tension pneumothorax has resolved. Pain may stay elevated because of the rib fractures. Blood gases are obtained as needed; if the respiratory status improves, another blood gas may not be needed.",
+  "after": "The vital signs, absent breath sounds, and tracheal deviation indicate the client is developing a tension pneumothorax. The nurse calls the rapid response team and prepares the equipment and the client for needle decompression, followed by chest tube insertion. Tension pneumothorax is recognized from the assessment findings, so treatment does not wait for a chest X-ray; the X-ray is obtained after the chest tube is placed.<br>Improved respiratory status (breath sounds) and hemodynamic status (blood pressure and pulse) are the best indicators that the tension pneumothorax has resolved. Pain may stay elevated because of the rib fractures. Blood gases are obtained as needed; if the respiratory status improves, another blood gas may not be needed."
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "bowtieActions"
+  ],
+  "before": [
+   {
+    "text": "Administer a diuretic",
+    "correct": false
+   },
+   {
+    "text": "Obtain a STAT chest X-ray",
+    "correct": true
+   },
+   {
+    "text": "Administer a fluid bolus",
+    "correct": false
+   },
+   {
+    "text": "Call the rapid response team",
+    "correct": true
+   },
+   {
+    "text": "Prepare for intubation",
+    "correct": false
+   }
+  ],
+  "after": [
+   {
+    "text": "Administer a diuretic",
+    "correct": false
+   },
+   {
+    "text": "Prepare for needle decompression and chest tube insertion",
+    "correct": true
+   },
+   {
+    "text": "Administer a fluid bolus",
+    "correct": false
+   },
+   {
+    "text": "Call the rapid response team",
+    "correct": true
+   },
+   {
+    "text": "Prepare for intubation",
+    "correct": false
+   }
+  ]
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801201",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “80 mm Hg” → “62 mm Hg”.\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus a Physical Assessment tab. The introduction now says that the nurse is caring for the client. “Muffled heart sounds” (a sign of cardiac tamponade, one of the wrong choices) is now “The jugular veins are distended”, as in the CS20 case study. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nThe correct action “Obtain a STAT chest X-ray” is now “Prepare for needle decompression and chest tube insertion”, and the rationale explains why the X-ray comes afterwards, as in the CS20 case study (you approved this change).",
+   "flaggedAt": "2026-12-27T02:45:00.000Z"
+  }
+ }
+]
