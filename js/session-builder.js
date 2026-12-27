@@ -790,6 +790,9 @@ function initRichTextEditors() {
     } else if (btn.classList.contains('table-insert-btn')) {
       openTableSizePicker(btn, editor);
       return;
+    } else if (btn.classList.contains('figure-text-btn')) {
+      FigureEditor.open(editor); // js/figure-editor.js
+      return;
     } else if (btn.dataset.noteAct) {
       noteToolbarAction(btn.dataset.noteAct);
       return;

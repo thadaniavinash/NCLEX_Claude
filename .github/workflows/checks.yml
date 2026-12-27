@@ -33,6 +33,7 @@ jobs:
           - { name: Content warnings, script: check-warnings.js }
           - { name: Exam timer and feedback, script: check-student.js }
           - { name: Keyboard and screen reader, script: check-accessibility.js }
+          - { name: Figures and tables in rationales, script: check-figures.js }
           - { name: Every question in the bank, script: check.js }
     steps:
       - uses: actions/checkout@v5

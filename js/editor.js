@@ -388,7 +388,7 @@ function setEditorDirty(dirty) {
 }
 
 // Clicks that only change what is shown, not the content.
-const EDITOR_VIEW_ONLY_CONTROLS = '#add-tab-btn, .symbol-menu-btn, .list-menu-btn, #editor-pane-divider, [data-notes-mode], [data-preview-mode], .toolbar-expand-btn, .cloze-paste-toggle, .table-insert-btn, #editor-preview-btn, #editor-preview-close, [data-theme-toggle], #editor-save-btn, #editor-export-btn, #editor-play-btn, #editor-back-btn, #editor-more-btn, #editor-more-menu button, #editor-desc-btn, #editor-ready-btn, #editor-ready-pop button, #editor-review-btn, #editor-checks-btn, [data-check-screen], [data-review-action="changes"], .editor-modal-overlay button';
+const EDITOR_VIEW_ONLY_CONTROLS = '#add-tab-btn, .symbol-menu-btn, .list-menu-btn, #editor-pane-divider, [data-notes-mode], [data-preview-mode], .toolbar-expand-btn, .cloze-paste-toggle, .table-insert-btn, .figure-text-btn, #editor-preview-btn, #editor-preview-close, [data-theme-toggle], #editor-save-btn, #editor-export-btn, #editor-play-btn, #editor-back-btn, #editor-more-btn, #editor-more-menu button, #editor-desc-btn, #editor-ready-btn, #editor-ready-pop button, #editor-review-btn, #editor-checks-btn, [data-check-screen], [data-review-action="changes"], .editor-modal-overlay button';
 
 // The chart pane's share of the width (per browser, remembered): drag the divider, arrow keys move
 // it by 5%, double-click resets to half and half.
@@ -451,7 +451,7 @@ function initEditorPaneDivider() {
 function initEditorChangeTracking() {
   const view = document.getElementById('editor-view');
   const mark = e => {
-    if (!currentCase || e.target.closest('#editor-preview-panel, [data-theme-toggle], .editor-modal-overlay, #editor-more-menu, #editor-ready-pop')) return;
+    if (!currentCase || e.target.closest('#editor-preview-panel, [data-theme-toggle], .editor-modal-overlay, #figure-editor, #editor-more-menu, #editor-ready-pop')) return;
     if (!editorDirty) setEditorDirty(true);
   };
   view.addEventListener('input', mark);

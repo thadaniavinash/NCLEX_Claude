@@ -38,18 +38,11 @@ LEVELS = [
     ('Tertiary prevention', 'Disease or injury is established. Goal: treat it, limit complications and disability, prevent recurrence.', 'red',
      ['Medication administration: insulin, antihypertensives, anticoagulants, chemotherapy', 'Nursing interventions: wound care, repositioning, glucose monitoring', 'Medical or surgical treatment: dialysis, coronary bypass', 'Cardiac, stroke or pulmonary rehabilitation', 'Self-management teaching, such as diabetic foot care'])]
 def prevention(name, ex):
-    """Three bands, one per level: what it is, general clinical examples, and what it was in this case."""
-    g = Svg('Levels of prevention: clinical examples'); L, R, wl, wr, z = 16, 330, 300, 238, 14
-    bh = lambda items, w: sum(len(wrap(i, z, w - 30)) * z * 1.27 + 5 for i in items)
-    for (nm, goal, col, gen), case in zip(LEVELS, ex):
-        s, l, bo = C[col]; y = g.y; hh = len(wrap(goal, z, W - 56)) * z * 1.27 + 36; h = max(bh(gen, wl), bh(case, wr)) + 36
-        g.rect(L, y, W - 32, hh + h, l, bo); g.rect(L, y, W - 32, hh, s); g.t(L + 12, y + 22, nm.upper(), 16, True, '#fff'); g.para(L + 12, y + 27, goal, W - 56, z, False, '#fff')
-        y += hh; g.line(f'M{R - 8},{y + 10} V{y + h - 10}', bo, 1.5)
-        for x, w, t, items in ((L, wl, 'Examples', gen), (R - 8, wr, 'In this case', case)):
-            g.t(x + 12, y + 21, t, 14.5, True, s); yy = y + 27
-            for i in items: g.circle(x + 16, yy + 10, 2.6, s); yy = g.para(x + 26, yy, i, w - 30, z) + 5
-        g.y = y + h + 10
-    g.y -= 10; return g.save(name, 'Ask: is the disease present? Not yet = primary. Not known, so the client is screened = secondary. Yes, it is established = tertiary.')
+    """One row per level: what it is, general clinical examples, and what it was in this case (an HTML table)."""
+    from figkit import _tab, _td, _ul, _B
+    head = [_td(h, C['navy'][0], '#ffffff', f'{_B} width: {w}%;', 'th') for h, w in (('Level', 28), ('Examples', 40), ('In this case', 32))]
+    rows = [[_td(f'<b>{nm}</b><br>{goal}', C[col][0], '#ffffff'), _td(_ul(gen), C[col][1]), _td(_ul(case), C[col][1])] for (nm, goal, col, gen), case in zip(LEVELS, ex)]
+    return _tab(name, 'Levels of prevention: clinical examples', head, rows, 'Ask: is the disease present? Not yet = primary. Not known, so the client is screened = secondary. Yes, it is established = tertiary.')
 def joint():
     g = Svg('Joint pathology in rheumatoid arthritis'); y = g.y; bone, cart, st = '#efe3cb', '#9fc7e6', '#8a7a5c'
     for ox, ra in ((0, 0), (292, 1)):

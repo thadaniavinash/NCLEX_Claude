@@ -30,6 +30,21 @@ const TABLE_TEMPLATES = {
   }
 };
 
+// Ready-made tables for the rationale (the chart's tables have no place there).
+const RATIONALE_TABLE_TEMPLATES = {
+  comparison: {
+    label: 'Compare conditions',
+    header: ['', { hint: 'First condition' }, { hint: 'Second condition' }],
+    rows: ['Pathophysiology', 'Clinical manifestations', 'Nursing care'].map(r => [`<b>${r}</b>`, '', ''])
+  },
+  examples: {
+    label: 'Categories with examples',
+    header: ['Category', 'Clinical examples', 'In this case'],
+    rows: Array.from({ length: 3 }, () => [{ hint: 'Category' }, '', ''])
+  }
+};
+const tableTemplatesFor = editor => editor && editor.closest('.explanation-group') ? RATIONALE_TABLE_TEMPLATES : TABLE_TEMPLATES;
+
 function tableCellHTML(tag, cell) {
   const style = tag === 'th' ? TABLE_HEADER_STYLE : TABLE_CELL_STYLE;
   const hint = cell && typeof cell === 'object' ? ` placeholder="${escapeHTML(cell.hint)}"` : '';
@@ -48,7 +63,7 @@ function blankTableHTML(rows, cols) {
 }
 
 function templateTableHTML(key) {
-  const t = TABLE_TEMPLATES[key];
+  const t = TABLE_TEMPLATES[key] || RATIONALE_TABLE_TEMPLATES[key];
   return buildTableHTML(t.header, t.rows);
 }
 
@@ -341,6 +356,8 @@ function updateTableTools() {
   if (anchor && anchor.nextElementSibling !== bar) anchor.after(bar);
   else if (!anchor && editor.previousElementSibling !== bar) editor.before(bar);
   bar.classList.remove('hidden');
+  // Tables of a rationale explain; only chart tables take another set of readings.
+  bar.querySelector('[data-table-action="add-reading"]').hidden = Boolean(editor.closest('.explanation-group'));
   updateTableCellHint(cell);
 }
 
@@ -586,8 +603,12 @@ function handleTableKeydown(e) {
   const cell = currentEditableCell();
   if (!cell) return;
   if (e.key === 'Enter') {
-    // One cell holds one entry; Enter starts a new line inside it (as in the existing charts).
+    // One cell holds one entry; Enter starts a new line inside it (as in the existing charts). In a bulleted
+    // list inside a cell it starts the next bullet, as everywhere else.
     if (e.shiftKey) return;
+    const at = window.getSelection().getRangeAt(0).startContainer;
+    const li = (at.nodeType === Node.ELEMENT_NODE ? at : at.parentElement).closest('li');
+    if (li && cell.contains(li)) return;
     e.preventDefault();
     e.stopPropagation();
     richCommand('insertLineBreak');

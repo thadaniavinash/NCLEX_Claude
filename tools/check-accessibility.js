@@ -28,6 +28,8 @@ new Function('window', fs.readFileSync(path.join(__dirname, '..', 'cases-data.js
 const typeOf = i => i.screens[0] && i.screens[0].question && i.screens[0].question.type;
 const CASES = window.NCLEX_CASES.filter((i, n) => n < 12 || i.id === 'case_1786010000004');
 const STANDALONE = window.NCLEX_STANDALONE.filter((i, n, all) => n < 12 || all.findIndex(x => typeOf(x) === typeOf(i)) === n);
+const hasFigure = s => /files\/rationale\/[\w-]+\.svg/.test(s.question.explanation || '');
+const figureCase = CASES.find(i => i.screens.some(hasFigure)), FIGURE = { id: figureCase.id, screen: figureCase.screens.findIndex(hasFigure) };
 const CASE = 'case_1786010000004', EHR = 'pneumonia-day-shift';
 
 let failures = 0, passed = 0;
@@ -83,6 +85,7 @@ const SCENES = [
   ['Editor: preview', '/?studio', async p => { await editor(CASE)(p); await p.evaluate(() => togglePreview(true)); await p.waitForTimeout(500); }],
   ['Editor: description', '/?studio', async p => { await editor(CASE)(p); await press(p, '#editor-desc-btn'); }, { dialog: '#editor-desc-modal', opener: '#editor-desc-btn' }],
   ['Editor: shortcuts', '/?studio', async p => { await editor(CASE)(p); await press(p, '#editor-more-btn'); await press(p, '#editor-shortcuts-btn'); }, { dialog: '#editor-shortcuts-modal', opener: '#editor-more-btn' }],
+  ['Editor: figure text', '/?studio', async p => { await editor(FIGURE.id)(p); await p.evaluate(i => renderEditorStep(i), FIGURE.screen); await press(p, '.figure-text-btn'); await p.waitForSelector('#figure-editor[open] textarea'); }, { dialog: '#figure-editor', opener: '.figure-text-btn' }],
   ['Editor: more menu', '/?studio', async p => { await editor(CASE)(p); await press(p, '#editor-more-btn'); }, { dialog: '#editor-more-menu', opener: '#editor-more-btn' }],
   ['Editor: readiness', '/?studio', async p => { await editor(CASE)(p); await press(p, '#editor-ready-btn'); }, { dialog: '#editor-ready-pop', opener: '#editor-ready-btn' }],
   ['Editor: review note', '/?studio', async p => { await editor(CASE)(p); await press(p, '#editor-review-btn'); }, { dialog: '#editor-review-pop', opener: '#editor-review-btn' }],

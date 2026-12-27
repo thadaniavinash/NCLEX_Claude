@@ -269,7 +269,7 @@ function openTableSizePicker(button, editor) {
   const MAX = 8;
   let cells = '';
   for (let r = 1; r <= MAX; r++) for (let c = 1; c <= MAX; c++) cells += `<button type="button" data-r="${r}" data-c="${c}" aria-label="${r} rows by ${c} columns"></button>`;
-  const templates = Object.entries(TABLE_TEMPLATES).map(([key, t]) => `<button type="button" class="table-template-btn" data-template="${key}">${t.label}</button>`).join('');
+  const templates = Object.entries(tableTemplatesFor(editor)).map(([key, t]) => `<button type="button" class="table-template-btn" data-template="${key}">${t.label}</button>`).join('');
   picker.innerHTML = `<div class="table-size-grid" style="grid-template-columns: repeat(${MAX}, 18px)">${cells}</div><div class="table-size-label">Header row + 2 rows × 2 columns</div>`
     + `<div class="table-template-list" role="group" aria-label="Ready-made tables"><span>Ready-made</span>${templates}</div>`;
   document.body.appendChild(picker);

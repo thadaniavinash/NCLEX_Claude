@@ -62,7 +62,7 @@ class Svg:
     def save(s, name, foot=None):
         s.foot(foot); h = math.ceil(s.y + 14)
         open(os.path.join(OUT, name + '.svg'), 'w', encoding='utf-8').write(
-            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s.w} {h}" width="{s.w}" height="{h}" font-family="Arial, Helvetica, sans-serif"><rect width="{s.w}" height="{h}" fill="#fff"/>' + ''.join(s.o) + '</svg>\n')
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s.w} {h}" width="{s.w}" height="{h}" font-family="Arial, Helvetica, sans-serif"><rect width="{s.w}" height="{h}" fill="#fff"/>' + _meta + ''.join(s.o) + '</svg>\n')
         return name
 def _boxh(head, sub, w, hs=15.5, ss=14):
     return (len(wrap(head, hs, w - 22, True)) * hs * 1.27 if head else 0) + (len(wrap(sub, ss, w - 22)) * ss * 1.27 + (2 if head else 0) if sub else 0) + 18
@@ -158,10 +158,39 @@ def chart(name, title, xlabels, series, ylab, ymin, ymax, band=None, foot=None, 
         x = 58; g.y += 16
         for nm, col, _ in series: g.circle(x, g.y - 5, 6, C[col][0]); g.t(x + 12, g.y, nm, 14); x += width(nm, 14) + 40
     return g.save(name, foot)
+# ------------------------------------------------------------------ tables: real HTML tables, edited by the author in the rationale box
+# (user request, 27 Dec 2026: every table, comparison and mnemonic must be editable). fig(name) returns the table instead of a picture.
+TABLES = {}
+def _e(t): return html.escape(str(t), quote=False).replace('\n', '<br>')
+def _td(c, bg='#ffffff', col='#1e293b', extra='', tag='td'): return f'<{tag} style="border: 1px solid #ccd8e0; padding: 8px; background: {bg}; color: {col}; text-align: left; vertical-align: top;{extra}">{c}</{tag}>'
+def _tab(name, title, head, rows, foot):
+    TABLES[name] = (f'<p class="rationale-table-title"><b>{_e(title)}</b></p>' + '<table class="rationale-table">' + (f'<thead><tr>{"".join(head)}</tr></thead>' if head else '')
+                    + '<tbody>' + ''.join(f'<tr>{"".join(r)}</tr>' for r in rows) + '</tbody></table>' + (f'<p class="rationale-table-note">{_e(foot)}</p>' if foot else ''))
+    return name
+def _ul(items): return '<ul>' + ''.join(f'<li>{_e(i)}</li>' for i in items) + '</ul>'
+_B = ' font-weight: 700;'
+def table(name, title, head, rows, foot=None, widths=None, colors=None, size=14):
+    colors = colors or ['navy'] * len(head); k = 100 / sum(widths) if widths else 0
+    return _tab(name, title, [_td(_e(h), C[c][0], '#ffffff', _B + (f' width: {widths[i] * k:.0f}%;' if k else ''), 'th') for i, (h, c) in enumerate(zip(head, colors))],
+                [[_td(_e(c), '#f3f5f7', C[colors[0]][0], _B) if j == 0 else _td(_e(c)) for j, c in enumerate(r)] for r in rows], foot)
+def compare(name, title, cols, foot=None, size=14.5):
+    w = f' width: {100 / len(cols):.0f}%;'
+    return _tab(name, title, [_td(f'<b>{_e(h)}</b>' + (f'<br>{_e(sub)}' if sub else ''), C[c][0], '#ffffff', ' font-weight: 400;' + w, 'th') for h, sub, c, _ in cols], [[_td(_ul(b), C[c][1]) for _, _, c, b in cols]], foot)
+def mnemonic(name, title, letters, foot=None, col='blue'):
+    return _tab(name, title, None, [[_td(_e(l), C[col][0], '#ffffff', _B + ' font-size: 18px; text-align: center; vertical-align: middle; width: 48px;'),
+                                     _td(f'<b>{_e(w)}</b>' + (f'<br>{_e(m)}' if m else ''), C[col][1])] for l, w, m in letters], foot)
+def _spec(kind, **k): return '<metadata id="figure-text">' + html.escape(json.dumps({'kind': kind, **k}, ensure_ascii=False), quote=False) + '</metadata>'
+def flow(name, title, rows, foot=None, loop=None, _draw=flow):
+    """The figure carries its own text and layout (metadata), so the studio's "Edit text" can draw it again: js/figure-kit.js."""
+    global _meta; _meta = _spec('flow', title=title, rows=rows, foot=foot, loop=loop); r = _draw(name, title, rows, foot, loop); _meta = ''; return r
+def timeline(name, title, events, foot=None, lw=118, _draw=timeline):
+    global _meta; _meta = _spec('timeline', title=title, events=events, foot=foot, lw=lw); r = _draw(name, title, events, foot, lw); _meta = ''; return r
+_meta = ''
 # ------------------------------------------------------------------ rationale HTML (written as the browser serializes it)
 LINK = 'target="_blank" rel="noopener"'
 _alts = {}
 def fig(file, alt, caption):
+    if file in TABLES: return TABLES[file] + (f'<p class="rationale-caption">{caption}</p>' if caption else '')
     f = file if '.' in file else file + '.svg'; src = 'files/rationale/' + f
     if not os.path.exists(os.path.join(ROOT, src)): raise SystemExit('missing ' + src)
     return ('<figure style="margin: 12px 0; text-align: center;">' f'<a href="{src}" {LINK}><img src="{src}" alt="{html.escape(alt)}" style="max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;"></a>'

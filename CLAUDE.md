@@ -35,7 +35,7 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
   `platform.js` (what students can see, codes; shared with the other sites, see "Platform"), `state.js` (constants, state, IndexedDB), `utils.js` (toast, escapeHTML, nurses' notes formatting,
   shuffleArray), `data.js` (sanitizing, format migrations, load, readiness rule, saving),
   `auth.js` (Supabase Auth admin sign-in), `dashboard.js` (authoring tables, admin login UI),
-  `session-builder.js`, `rich-text.js` (text box extras), `table-tools.js` (table toolbar, templates,
+  `session-builder.js`, `rich-text.js` (text box extras), `figure-kit.js` + `figure-editor.js` (text of the figures in rationales), `table-tools.js` (table toolbar, templates,
   cell hints), `lab-ranges.js` (MCC reference ranges for lab tables; each entry's `labref` is the test's address in LabRef), `notes-editor.js`, `cloze-editor.js`, `chart-continuity.js` (chart carry-forward rule),
   `editor-preview.js`, `highlight-editor.js` (highlight passage authoring), `editor-header.js` (editor top bar), `editor.js`, `player.js`, `scoring.js`, `exam-timer.js`, `report-problem.js`, `results.js`,
   `progress.js` (My progress, browser-only results), `attempts.js` (unfinished sessions saved in the browser,
@@ -207,6 +207,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
 - `node tools/check-student.js`: exam timer (simulated time), highlight feedback and reasons, Report a problem, the Share dialog's time limit.
 - `node tools/check-accessibility.js`: every page and dialog outside the exam player with axe-core (`npm install axe-core`, or `AXE=<axe.min.js>`), plus keyboard use:
   nothing mouse-only, visible focus, dialogs, keyboard-only journeys. Second address as in check-access.js; `ONLY=Editor` runs a part. About 1 minute.
+- `node tools/check-figures.js`: figure text editor, tables in rationales, and that the studio draws flow charts exactly as figkit does.
 - `node tools/check-saving.js`: sign-in and saving against a simulated Supabase (13 checks).
 - "Lower Extremity Fracture" (`case_1790621568594`, screen 4 has no correct option) is in `KNOWN_INCOMPLETE` in check.js.
 - Playwright is preinstalled (global npm); Chromium at `/opt/pw-browsers`. Block `*.supabase.co` in
@@ -233,6 +234,15 @@ by about 10 g/L; conventional units (mg/dL, mEq/L) are converted to SI; °C and 
 
 Every case study (except "Lower Extremity Fracture") has drawings, flow charts, tables, timelines, charts or memory aids added to its rationales.
 **Only add: no existing word of a rationale is removed.** One script per unit, `drafts/rationales/u<course>_<unit>.py` → `drafts/rationales_<course>_unit<n>_patch.json` + SVGs in `files/rationale/`.
+- **The author edits the wording of every figure and table (user request, 27 Dec 2026), so the bank is the source, not the unit scripts.** Never overwrite
+  a rationale from a script without comparing it with the live version first; `--revise` no longer applies to items with tables.
+  - Tables, comparisons, mnemonics and prevention levels are **HTML tables** (`rationale-table`, `rationale-table-title`, `-note`, `rationale-caption`; colours
+    inline in the cells), edited in the rationale box with the table bar. Never draw a table as a picture: `table()`, `compare()`, `mnemonic()` in figkit
+    return HTML. The 149 pictures were converted with `drafts/build_editable_tables.py` → `drafts/editable_tables_patch.json`.
+  - Drawings and flow charts: "Edit figure text" (`js/figure-editor.js`). Flow charts and timelines carry their text in the SVG (`<metadata id="figure-text">`)
+    and are laid out again by `js/figure-kit.js`, a port of `flow()`/`timeline()`: change both together. Other drawings: each label is a field, wrapped again
+    in its place. An edited picture is stored in the rationale (`data:image/svg+xml`), with the first file in `data-original` ("Restore the original").
+  - The rationale's Table button has its own ready-made tables (`RATIONALE_TABLE_TEMPLATES`). Students: a click on a figure opens it larger (`#figure-viewer`).
 - **Professional terminology everywhere (user decision, 27 Dec 2026: the readers are BScN nursing students).** Figure titles, labels, captions, alt text,
   rationales, charts, questions, answer choices and EHR scenarios use medical and nursing terms, never everyday words: dyspnea, edema, erythema, ecchymosis,
   epistaxis, pruritus, urticaria, red blood cells (or erythrocytes), thrombus, "Clinical manifestations of bone marrow failure" (not "When the bone marrow stops").
@@ -244,7 +254,7 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
 - Style (user decision): original drawings only, never cartoon-like and no 3D-model look: clean dark outlines, flat colour, labels with leader lines; short plain sentences, SI units, Canadian spelling.
 - New case studies: add learning aids the same way. Look at every new SVG before publishing (text overflow, crossing lines), then checks → commit and push → workflow `patch` → `download`.
-- A figure fits a phone but its text is small there; tapping it opens it full size.
+- A figure fits a phone but its text is small there; tapping it opens it larger. Tables are real text on a phone and scroll sideways when too wide.
 
 ## User decisions so far
 

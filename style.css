@@ -8318,3 +8318,68 @@ html[data-theme="dark"] .preset-chip.highlight { background: var(--surface-selec
 
 /* Figure captions in the rationale carry their own grey, too faint on the editor's dark text boxes. */
 html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !important; }
+
+/* ---- Tables, notes and captions of a rationale (HTML written by drafts/rationales/figkit.py and by the author) ----
+   The cells carry their own colours, the same in both themes. */
+.rationale-table { width: 100%; border-collapse: collapse; margin: 6px 0 8px; font-size: 13px; line-height: 1.4; color: #1e293b; background: #ffffff; overflow-wrap: break-word; }
+.feedback-explanation .rationale-table ul, .rich-text-editor .rationale-table ul { margin: 0 !important; padding-left: 16px !important; }
+.feedback-explanation .rationale-table li:last-child, .rich-text-editor .rationale-table li:last-child { margin-bottom: 0 !important; }
+.feedback-explanation .rationale-table-title, .rationale-table-title { margin: 14px 0 6px; color: var(--brand-text); }
+.feedback-explanation .rationale-table-note, .rationale-table-note { margin: 0 0 8px; padding: 8px 12px; border-left: 3px solid var(--brand); background: var(--surface-muted); color: var(--text); }
+.feedback-explanation .rationale-caption, .rationale-caption { margin: 0 0 12px; font-size: 12px; color: var(--text-muted); }
+/* Phones: long words may hyphenate; a table that is still too wide scrolls sideways on its own. */
+@media (max-width: 640px) {
+  .rationale-table { font-size: 12px; hyphens: auto; -webkit-hyphens: auto; }
+  .feedback-explanation .rationale-table, .feedback-explanation .nclex-editor-table { display: block; overflow-x: auto; }
+  .rationale-table th, .rationale-table td { padding: 6px !important; }
+}
+.feedback-explanation figure a { cursor: zoom-in; }
+
+/* ---- Edit figure text (js/figure-editor.js) ---- */
+.explanation-group .rich-text-editor[contenteditable="true"] figure img[src*="svg"] { cursor: pointer; }
+.explanation-group .rich-text-editor[contenteditable="true"] figure img[src*="svg"]:hover { outline: 2px solid var(--brand); outline-offset: 2px; }
+.figure-edit-pill { position: fixed; z-index: 900; min-height: 32px; padding: 4px 12px; border: 1px solid var(--brand); border-radius: 16px; background: var(--brand); color: var(--text-on-brand); font: 600 var(--fs-body-sm)/1.2 var(--font-body); cursor: pointer; box-shadow: var(--shadow-md, 0 4px 12px rgba(15, 23, 42, .25)); }
+.figure-edit-pill.hidden { display: none; }
+.figure-editor { width: min(1180px, calc(100vw - 32px)); max-width: none; height: min(880px, calc(100vh - 32px)); max-height: none; margin: auto; padding: 0; border: 0; border-radius: 14px; background: var(--surface); color: var(--text); box-shadow: var(--shadow-lg); }
+.figure-editor::backdrop, .figure-viewer::backdrop { background: rgba(15, 23, 42, .5); }
+.figure-editor-in { display: flex; flex-direction: column; height: 100%; }
+.figure-editor-head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-4); padding: var(--space-4) var(--space-5); border-bottom: 1px solid var(--border); }
+.figure-editor-head h3 { margin: 0; font-size: 17px; color: var(--text); }
+.figure-editor-head p { margin: 2px 0 0; font-size: var(--fs-body-sm); color: var(--text-muted); }
+.figure-editor-nav { display: flex; gap: var(--space-2); }
+.figure-editor-nav[hidden] { display: none; }
+.figure-editor-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 420px); }
+.figure-editor-picture { overflow: auto; padding: var(--space-4); background: var(--surface-sunken); }
+.figure-editor-picture svg { display: block; width: 100%; max-width: 720px; height: auto; margin: 0 auto; border: 1px solid var(--border); border-radius: 6px; }
+.figure-editor-picture text { cursor: pointer; }
+.figure-mark { fill: rgba(29, 95, 158, .14); stroke: #1d5f9e; stroke-width: 1.5; pointer-events: none; }
+.figure-editor-fields { overflow: auto; padding: var(--space-4); border-left: 1px solid var(--border); }
+.figure-editor-tip { margin: 0 0 var(--space-3); font-size: var(--fs-body-sm); color: var(--text-muted); }
+.figure-field { display: block; margin-bottom: 10px; }
+.figure-field span { display: block; margin-bottom: 3px; font-size: var(--fs-sm); font-weight: 600; color: var(--text-secondary); }
+.figure-field textarea { display: block; width: 100%; box-sizing: border-box; min-height: 34px; padding: 7px 10px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--surface); color: var(--text); font: var(--fs-body)/1.4 var(--font-body); resize: none; overflow: hidden; }
+.figure-field textarea:focus { outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+.figure-step { margin: 0 0 var(--space-3); padding: 10px 12px 6px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-muted); }
+.figure-step legend { padding: 0 6px; font-size: var(--fs-sm); font-weight: 700; color: var(--brand-text); }
+.figure-box + .figure-box { margin-top: var(--space-2); padding-top: 10px; border-top: 1px dashed var(--border-strong); }
+.figure-step-tools { display: flex; justify-content: flex-end; gap: var(--space-2); }
+.figure-step-tools button { min-height: 28px; padding: 2px 8px; border: 0; border-radius: 6px; background: transparent; color: var(--brand-text); font: 600 var(--fs-sm)/1.2 var(--font-body); cursor: pointer; }
+.figure-step-tools button:hover { background: var(--surface-sunken); }
+.figure-editor-note { margin: 0; padding: 8px var(--space-5); font-size: var(--fs-body-sm); color: var(--text-secondary); }
+.figure-editor-note:empty { display: none; }
+.figure-editor-note.is-warning { background: var(--warning-bg); color: var(--warning-text); }
+.figure-editor-foot { display: flex; align-items: center; gap: var(--space-2); padding: var(--space-3) var(--space-5); border-top: 1px solid var(--border); }
+.figure-editor-foot span { flex: 1; }
+.figure-editor .btn { height: 36px; padding: 0 16px; border-radius: 8px; font-size: var(--fs-body-sm); font-weight: 600; background: var(--surface); border: 1px solid var(--border-strong); color: var(--text); }
+.figure-editor .btn:hover { background: var(--surface-sunken); }
+.figure-editor .btn-primary, .figure-editor .btn-primary:hover { background: var(--brand); border-color: var(--brand); color: var(--text-on-brand); }
+.figure-editor .btn:disabled { opacity: .45; cursor: default; }
+.figure-viewer { width: min(1000px, calc(100vw - 16px)); max-width: none; max-height: calc(100vh - 16px); margin: auto; padding: 8px; border: 0; border-radius: 10px; background: #ffffff; }
+.figure-viewer-close { display: block; margin: 0 0 6px auto; min-height: 36px; padding: 4px 14px; border: 1px solid #94a3b8; border-radius: 6px; background: #ffffff; color: #1e293b; font: 600 14px/1.2 var(--font-body); cursor: pointer; }
+.figure-viewer-scroll { overflow: auto; max-height: calc(100vh - 90px); }
+.figure-viewer-scroll img { display: block; width: 100%; min-width: 640px; height: auto; }
+@media (max-width: 860px) {
+  .figure-editor-body { display: block; overflow: auto; }
+  .figure-editor-picture { position: sticky; top: 0; z-index: 1; max-height: 40vh; }
+  .figure-editor-fields { border-left: 0; overflow: visible; }
+}
