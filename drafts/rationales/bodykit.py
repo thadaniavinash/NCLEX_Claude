@@ -46,7 +46,7 @@ def body(g, cx, y, k, organs, hair='#6b5a4e'):
     d = HALF; full = d + ' ' + _mir(d)
     g.o.append(f'<g transform="translate({cx},{y}) scale({k})">')
     if organs is not None:
-        g.o.append(P(d + ' L0,86 Z', SKIN, 'none', 0) + P(_mir(d) + ' L0,86 Z', SKIN, 'none', 0) + P('M0,86 V294', 'none', SKIN, 2) + P(full, 'none', O, 3))
+        g.o.append(P(d + ' L0,86 Z', SKIN, 'none', 0) + P(_mir(d) + ' L0,86 Z', SKIN, 'none', 0) + P('M0,88 V292', 'none', SKIN, 5) + P(full, 'none', O, 3))
         sh = 'M0,258 H58 C61,276 62,300 60,330 C46,336 24,336 10,330 C6,318 3,304 0,298'
         op = .35 if {'bladder', 'gut', 'uterus', 'muscle', 'bones', 'marrow', 'vessels', 'nerves', 'joints'} & set(organs) else 1
         g.o.append(f'<g opacity="{op}">'); g.o.append(P(sh + ' Z', '#8fabc4', 'none', 0) + P(_mir(sh) + ' Z', '#8fabc4', 'none', 0) + P(sh + ' ' + _mir(sh), 'none', O, 2.4) + P('M0,298 L0,300', 'none', O, 3)); g.o.append('</g>')

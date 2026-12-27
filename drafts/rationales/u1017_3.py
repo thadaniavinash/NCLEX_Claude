@@ -9,13 +9,6 @@ def gowers():
     X = 516; person(g, dict(head=(X + 12, b - 168), neck=(X + 2, b - 148), sh=(X, b - 142), el=(X - 14, b - 116), ha=(X + 4, b - 96), hip=(X + 2, b - 98), kn=(X + 4, b - 50), an=(X - 2, b - 4), to=(X + 14, b), kn2=(X + 12, b - 50), an2=(X + 12, b - 4), to2=(X + 28, b)), **kw)
     for x, n, t in ((80, 1, 'Rolls onto hands and knees'), (232, 2, 'Pushes the hips up, hands on the floor'), (378, 3, 'Walks the hands up the thighs'), (518, 4, 'Reaches standing')): g.circle(x, b + 30, 12, C['navy'][0]); g.t(x, b + 35, str(n), 14, True, '#fff', 'middle'); g.para(x, b + 46, t, 134, 14, False, INK, 'middle')
     g.y = b + 112; return g.save('u3-gowers', 'Why: the hip and thigh muscles are weak, so the arms do the work. Watch how a child gets up from the floor and time it.')
-def face(g, x, y, fas):
-    g.o.append(f'<g transform="translate({x},{y})">' + P('M0,-86 C48,-86 70,-50 68,-8 C67,34 40,74 0,78 C-40,74 -67,34 -68,-8 C-70,-50 -48,-86 0,-86 Z', SKIN, O, 3) + P('M-70,-10 C-82,-16 -82,18 -66,18 M70,-10 C82,-16 82,18 66,18', SKIN, O, 2.6) + P('M-66,-26 C-64,-70 -36,-94 4,-90 C40,-88 64,-62 66,-28 C52,-58 30,-70 6,-70 C-22,-70 -52,-56 -66,-26 Z', '#7a5a41', O, 2.2))
-    w = 13 if fas else 19
-    for s in (-1, 1):
-        cx = s * 29; g.o.append(P(f'M{cx-w},0 C{cx-w*.4:.0f},{-9} {cx+w*.4:.0f},{-9} {cx+w},0 C{cx+w*.4:.0f},7 {cx-w*.4:.0f},7 {cx-w},0 Z', '#fff', O, 2) + f'<circle cx="{cx}" cy="-1" r="6" fill="#5b4632"/><circle cx="{cx}" cy="-1" r="2.6" fill="#111"/>' + P(f'M{cx-17},-20 C{cx-6},-25 {cx+6},-25 {cx+17},-20', 'none', '#7a5a41', 3))
-    g.o.append(P('M-8,26 C-12,32 -4,35 0,32 C4,35 12,32 8,26', 'none', O, 2.2) + ('' if fas else P('M-4,37 V46 M4,37 V46', 'none', SKIND, 3)))
-    g.o.append(P('M-18,54 C-8,51 8,51 18,54 C8,56 -8,56 -18,54 Z' if fas else 'M-19,54 C-10,45 -4,45 0,49 C4,45 10,45 19,54 C8,56 -8,56 -19,54 Z', '#d98984', O, 1.6) + P('M-18,54 C-10,63 10,63 18,54', '#e3a09a', O, 1.6) + '</g>')
 def fas():
     g = Svg('Facial signs of fetal alcohol exposure'); y = g.y + 100; face(g, 110, y, False); face(g, 340, y, True); g.t(110, y + 104, 'Typical features', 15, True, C['green'][0], 'middle'); g.t(340, y + 104, 'Fetal alcohol exposure', 15, True, C['red'][0], 'middle')
     for (px, py), yy, h, t in (((381, -2), -70, 'Small eye openings', 'short palpebral fissures'), ((341, 42), 0, 'Smooth philtrum', 'no groove under the nose'), ((354, 53), 58, 'Thin upper lip', 'narrow red border')):

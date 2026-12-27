@@ -30,3 +30,10 @@ def key(g, items, y=None, size=14):
     y = y or g.y; x = 20
     for col, t in items: g.rect(x, y, 15, 15, C[col][1], C[col][0], 3, 1.5); g.t(x + 21, y + 12.5, t, size); x += 40 + width(t, size)
     g.y = y + 22
+def face(g, x, y, fas):
+    g.o.append(f'<g transform="translate({x},{y})">' + P('M0,-86 C48,-86 70,-50 68,-8 C67,34 40,74 0,78 C-40,74 -67,34 -68,-8 C-70,-50 -48,-86 0,-86 Z', SKIN, O, 3) + P('M-70,-10 C-82,-16 -82,18 -66,18 M70,-10 C82,-16 82,18 66,18', SKIN, O, 2.6) + P('M-66,-26 C-64,-70 -36,-94 4,-90 C40,-88 64,-62 66,-28 C52,-58 30,-70 6,-70 C-22,-70 -52,-56 -66,-26 Z', '#7a5a41', O, 2.2))
+    w = 13 if fas else 19
+    for s in (-1, 1):
+        cx = s * 29; g.o.append(P(f'M{cx-w},0 C{cx-w*.4:.0f},{-9} {cx+w*.4:.0f},{-9} {cx+w},0 C{cx+w*.4:.0f},7 {cx-w*.4:.0f},7 {cx-w},0 Z', '#fff', O, 2) + f'<circle cx="{cx}" cy="-1" r="6" fill="#5b4632"/><circle cx="{cx}" cy="-1" r="2.6" fill="#111"/>' + P(f'M{cx-17},-20 C{cx-6},-25 {cx+6},-25 {cx+17},-20', 'none', '#7a5a41', 3))
+    g.o.append(P('M-8,26 C-12,32 -4,35 0,32 C4,35 12,32 8,26', 'none', O, 2.2) + ('' if fas else P('M-4,37 V46 M4,37 V46', 'none', SKIND, 3)))
+    g.o.append(P('M-18,54 C-8,51 8,51 18,54 C8,56 -8,56 -18,54 Z' if fas else 'M-19,54 C-10,45 -4,45 0,49 C4,45 10,45 19,54 C8,56 -8,56 -19,54 Z', '#d98984', O, 1.6) + P('M-18,54 C-10,63 10,63 18,54', '#e3a09a', O, 1.6) + '</g>')

@@ -81,6 +81,7 @@ def flow(name, title, rows, foot=None, loop=None):
         xs = [x0 + i * (bw + gap) + bw / 2 for i in range(n)]
         if prev:
             up, dn = g.y, g.y + (44 if label and len(prev) == 1 and n > 1 else 34 if label else 24)
+            assert len(prev) == n or 1 in (len(prev), n), 'arrows: rows of different sizes'
             if len(prev) == n: [g.arrow(a, up + 2, b, dn - 1) for a, b in zip(prev, xs)]
             elif len(prev) == 1: [g.arrow(prev[0] + (b - prev[0]) * .35, up + 2, b, dn - 1) for b in xs]
             else: [g.arrow(a, up + 2, xs[0] + (a - xs[0]) * .35, dn - 1) for a in prev]
@@ -169,6 +170,14 @@ def ul(*i): return '<ul>' + ''.join(f'<li>{x}</li>' for x in i) + '</ul>'
 _adds = {}
 def add(cid, screen, *parts): _adds.setdefault((cid, screen), []).extend(parts)
 NOTE = 'Learning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screen{s} {l}. Answer keys, options and charts were not changed.'
+def photo(file, caption=None):
+    """a licensed photograph already used in the bank: the same figure block with its credit"""
+    import re
+    for i in bank.load()[0]:
+        for s in i['screens']:
+            for m in re.findall(r'<figure.*?</figure>', s['question'].get('explanation') or '', re.S):
+                if '/' + file in m: return re.sub(r'(<figcaption[^>]*>).*?(Photo:)', lambda k: k[1] + caption + ' ' + k[2], m, flags=re.S) if caption else m
+    raise KeyError(file)
 def done(name, when='2026-12-27T20:00:00.000Z'):
     cases, single = bank.load(); patch = []; by = {i['id']: i for i in cases}
     for cid in dict.fromkeys(k[0] for k in _adds):
@@ -176,6 +185,7 @@ def done(name, when='2026-12-27T20:00:00.000Z'):
         for n in scr:
             q = it['screens'][n - 1]['question']; b = q['explanation']; new = ''.join(_adds[(cid, n)])
             assert 'Learning aid' not in b or True
+            if new[:200] in b: raise SystemExit(f'{cid} screen {n}: already added')
             a = b + new; assert a.startswith(b)
             patch.append({'row': 'cases', 'id': cid, 'path': ['screens', n - 1, 'question', 'explanation'], 'before': b, 'after': a}); q['explanation'] = a
         note = NOTE.format(s='s' if len(scr) > 1 else '', l=', '.join(map(str, scr))); old = it.get('authorReview')
