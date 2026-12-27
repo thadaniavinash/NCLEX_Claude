@@ -67,7 +67,7 @@
         },
         "footnote": "&copy; NCSBN. Adapted from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has reviewed the Nurses' Notes from 3 weekly home visits.",
-        "explanation": "Over 2 weeks the client gained only 100 g. A 2-month-old is expected to gain about 150 to 210 g a <b>week</b>, so this is poor weight gain (failure to thrive) from too little energy intake. The client is alert and hydrated, so treatment can start at home with close follow-up.<br><br><b>Complete a feeding log:</b> with breastfeeding on demand, it is hard to know how much the client takes. A log of the time, length and number of feeds and of wet diapers shows the pattern.<br><br><b>Fortify the breast milk:</b> adding measured calories to expressed milk raises the energy intake and keeps the benefits of breast milk.<br><br><b>Not first steps:</b> replacing breast milk with formula for 2 weeks is a bigger change than needed before fortified milk has been tried, and it can lower the milk supply. Raising the parent’s own caloric intake does not directly correct the client’s intake. A gastrostomy tube is an invasive step, considered only when simpler measures fail."
+        "explanation": "Over 2 weeks the client gained only 100 g. A 2-month-old is expected to gain about 150 to 210 g a <b>week</b>, so this is poor weight gain (failure to thrive) from insufficient energy intake. The client is alert and hydrated, so treatment can start at home with close follow-up.<br><br><b>Complete a feeding log:</b> with breastfeeding on demand, it is hard to know how much the client takes. A log of the time, length and number of feeds and of wet diapers shows the pattern.<br><br><b>Fortify the breast milk:</b> adding measured calories to expressed milk raises the energy intake and keeps the benefits of breast milk.<br><br><b>Not first steps:</b> replacing breast milk with formula for 2 weeks is a bigger change than needed before fortified milk has been tried, and it can lower the milk supply. Raising the parent’s own caloric intake does not directly correct the client’s intake. A gastrostomy tube is an invasive step, considered only when simpler measures fail."
       },
       "leftContent": {
         "tabs": [
@@ -83,9 +83,9 @@
   ],
   "disorder": "Basic Care and Comfort",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nNotes from 3 visits were added (please check the values). The weight now rises too slowly (+100 g in 2 weeks) instead of falling by 12.5%, because a loss that large would need same-day medical assessment, not home measures. The lethargy was removed. Credit line: “Adapted from”.",
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nNotes from 3 visits were added (please check the values). The weight now rises too slowly (+100 g in 2 weeks) instead of falling by 12.5%, because a loss that large would need same-day medical assessment, not home measures. The lethargy was removed. Credit line: “Adapted from”. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-25"
   }
 }

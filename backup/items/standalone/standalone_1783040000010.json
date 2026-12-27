@@ -47,15 +47,15 @@
           {
             "id": "tab_u4_10_assess",
             "title": "Nursing Assessment",
-            "content": "<p><b>Mouth:</b> The client has Grade 3 oral mucositis, with extensive, painful, bleeding ulcers.</p><p><b>Vascular access:</b> A tunneled central venous catheter is in place in the right internal jugular vein. There is mild redness at the exit site.</p><p><b>Complete blood count:</b> Absolute neutrophil count (ANC) 0.21 × 10⁹/L; lymphocytes 0.4 × 10⁹/L; platelets 32 × 10⁹/L.</p>"
+            "content": "<p><b>Mouth:</b> The client has Grade 3 oral mucositis, with extensive, painful, bleeding ulcers.</p><p><b>Vascular access:</b> A tunneled central venous catheter is in place in the right internal jugular vein. There is mild erythema at the exit site.</p><p><b>Complete blood count:</b> Absolute neutrophil count (ANC) 0.21 × 10⁹/L; lymphocytes 0.4 × 10⁹/L; platelets 32 × 10⁹/L.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-26T14:22:54.562Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “ANC 210 cells/mcL” → “ANC 0.21 × 10⁹/L”.\nChanged: “Lymphocytes 400 cells/mcL” → “Lymphocytes 0.4 × 10⁹/L”.\nChanged: “Platelets 32,000/mcL” → “Platelets 32 × 10⁹/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Nursing Assessment is in full sentences; the findings and values are the same.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “ANC 210 cells/mcL” → “ANC 0.21 × 10⁹/L”.\nChanged: “Lymphocytes 400 cells/mcL” → “Lymphocytes 0.4 × 10⁹/L”.\nChanged: “Platelets 32,000/mcL” → “Platelets 32 × 10⁹/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Nursing Assessment is in full sentences; the findings and values are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T14:25:00.000Z"
   }
 }

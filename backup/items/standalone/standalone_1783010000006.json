@@ -12,15 +12,15 @@
       "question": {
         "stem": "The nurse is reviewing the wound clinic assessment note for a client with diabetes mellitus. Click to highlight the <b>3 findings</b> in the clinical note that indicate the dangerous development of <b>wet gangrene</b> requiring urgent surgical consultation.",
         "type": "highlight",
-        "highlightText": "The client arrived for a scheduled foot check. {The right second toe has dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is swollen and tense, with foul-smelling purulent drainage|correct}. {Crepitus is palpated along the top of the forefoot, with audible crackling under the skin|correct}. {The temperature is 36.6° C and the heart rate is 74 beats/min}. {The surrounding skin is hot and purplish, with red streaks spreading rapidly up the ankle|correct}. {Capillary refill in the left foot is 2 seconds}.",
+        "highlightText": "The client arrived for a scheduled foot check. {The right second toe has dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is edematous and tense, with malodorous purulent drainage|correct}. {Crepitus is palpated along the top of the forefoot, with audible crackling under the skin|correct}. {The temperature is 36.6° C and the heart rate is 74 beats/min}. {The surrounding skin is hot and purplish, with red streaks spreading rapidly up the ankle|correct}. {Capillary refill in the left foot is 2 seconds}.",
         "maxCorrectSelections": 3,
         "preamble": "The wound care nurse is assessing a chronic diabetic ischemic foot ulcer for signs of acute infectious gangrene.",
-        "explanation": "Dry gangrene is characterized by slow coagulative necrosis where tissue becomes dry, shriveled, dark brown/black with a clear line of demarcation from healthy tissue, usually without bacterial superinfection. In contrast, wet gangrene (liquefactive necrosis superinfected with pathogenic, gas-forming bacteria such as Clostridium or mixed anaerobes) features rapid spread, edema, foul-smelling purulence, hot spreading erythema/lymphangitis, and subcutaneous crepitus (gas in tissues). Wet gangrene is an immediate surgical emergency due to high risk of sepsis and limb loss.<br><br><b>Not signs of wet gangrene:</b> the dry, shriveled right second toe with a clear line of demarcation and no drainage is dry gangrene. The normal temperature and heart rate do not point to wet gangrene; they also do not rule it out, because a client with diabetes may have a severe foot infection without a fever. Capillary refill of 2 seconds in the left foot is normal.",
+        "explanation": "Dry gangrene is characterized by slow coagulative necrosis where tissue becomes dry, shriveled, dark brown/black with a clear line of demarcation from healthy tissue, usually without bacterial superinfection. In contrast, wet gangrene (liquefactive necrosis superinfected with pathogenic, gas-forming bacteria such as Clostridium or mixed anaerobes) features rapid spread, edema, malodorous purulence, hot spreading erythema/lymphangitis, and subcutaneous crepitus (gas in tissues). Wet gangrene is an immediate surgical emergency due to high risk of sepsis and limb loss.<br><br><b>Not signs of wet gangrene:</b> the dry, shriveled right second toe with a clear line of demarcation and no drainage is dry gangrene. The normal temperature and heart rate do not point to wet gangrene; they also do not rule it out, because a client with diabetes may have a severe foot infection without a fever. Capillary refill of 2 seconds in the left foot is normal.",
         "highlightTabs": [
           {
             "id": "ht_standalone_1783010000006_1",
             "title": "Nurses' Notes",
-            "content": "The client arrived for a scheduled foot check. {The right second toe has dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is swollen and tense, with foul-smelling purulent drainage|correct}. {Crepitus is palpated along the top of the forefoot, with audible crackling under the skin|correct}. {The temperature is 36.6° C and the heart rate is 74 beats/min}. {The surrounding skin is hot and purplish, with red streaks spreading rapidly up the ankle|correct}. {Capillary refill in the left foot is 2 seconds}."
+            "content": "The client arrived for a scheduled foot check. {The right second toe has dry, dark brown, shriveled tissue with a distinct line of demarcation and no drainage}. {The adjacent third toe is edematous and tense, with malodorous purulent drainage|correct}. {Crepitus is palpated along the top of the forefoot, with audible crackling under the skin|correct}. {The temperature is 36.6° C and the heart rate is 74 beats/min}. {The surrounding skin is hot and purplish, with red streaks spreading rapidly up the ankle|correct}. {Capillary refill in the left foot is 2 seconds}."
           }
         ],
         "highlightReasons": [
@@ -29,8 +29,8 @@
             "reason": "Dry gangrene: dry, shriveled tissue with a clear border and no drainage."
           },
           {
-            "phrase": "The adjacent third toe is swollen and tense, with foul-smelling purulent drainage",
-            "reason": "Swelling with foul-smelling pus shows infected, dying tissue."
+            "phrase": "The adjacent third toe is edematous and tense, with malodorous purulent drainage",
+            "reason": "Edema with malodorous purulent exudate shows infected, necrotic tissue."
           },
           {
             "phrase": "Crepitus is palpated along the top of the forefoot, with audible crackling under the skin",
@@ -56,15 +56,15 @@
           {
             "id": "tab_u1_6_note",
             "title": "Clinical Progress Note",
-            "content": "<p>The client reports chills and throbbing in the foot that began 24 hours ago and are getting worse. Inspection shows both chronic ischemic changes and acute infectious changes in the right forefoot.</p>"
+            "content": "<p>The client reports chills and throbbing in the foot that began 24 hours ago and are worsening. Inspection shows both chronic ischemic changes and acute infectious changes in the right forefoot.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T22:05:12.111Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThree wrong choices were added (the dry toe, the temperature and heart rate, the capillary refill); every choice was correct before. The rationale now explains them. The wording of the note is unchanged.\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe clinic note and the highlight passage are in full sentences; the same three phrases are correct. The reasons shown after Submit follow the new wording.",
+    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThree wrong choices were added (the dry toe, the temperature and heart rate, the capillary refill); every choice was correct before. The rationale now explains them. The wording of the note is unchanged.\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe clinic note and the highlight passage are in full sentences; the same three phrases are correct. The reasons shown after Submit follow the new wording. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-25T23:30:00.000Z"
   }
 }

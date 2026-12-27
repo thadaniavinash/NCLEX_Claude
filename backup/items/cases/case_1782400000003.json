@@ -12,7 +12,7 @@
         "type": "select_all",
         "options": [
           {
-            "text": "Redness and swelling extending 2 cm onto the forefoot",
+            "text": "Erythema and edema extending 2 cm onto the forefoot",
             "correct": true
           },
           {
@@ -20,7 +20,7 @@
             "correct": false
           },
           {
-            "text": "Purulent, foul-smelling drainage",
+            "text": "Purulent, malodorous drainage",
             "correct": true
           },
           {
@@ -53,7 +53,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Require follow-up:</b><br><br><b>Bone visible (or felt with a probe) at the base of a foot ulcer</b> strongly suggests that the infection has reached the bone (osteomyelitis).<br><br><b>Purulent, foul-smelling drainage and spreading redness and swelling</b> show active infection of the soft tissue around the ulcer. A swollen, red, “sausage-shaped” toe is typical when the bone underneath is infected.<br><br><b>Fever</b> shows a systemic response to the infection.<br><br><b>High blood glucose:</b> infection raises stress hormones (cortisol, catecholamines), which raise blood glucose. Persistent hyperglycemia in turn impairs neutrophil function and wound healing, so the two worsen each other.<br><br><b>Walking barefoot</b> on an insensate foot puts pressure and trauma on the ulcer. The client's lack of pain is not reassuring: peripheral neuropathy removes the warning sign, so infection can advance unnoticed.<br><br><b>Do not need follow-up:</b> the blood pressure is acceptable, the husband's help is a strength, metformin is the client's usual medication, and the left foot is intact. The weaker right dorsalis pedis pulse is worth noting as a sign of reduced blood flow."
+        "explanation": "<b>Require follow-up:</b><br><br><b>Bone visible (or felt with a probe) at the base of a foot ulcer</b> strongly suggests that the infection has reached the bone (osteomyelitis).<br><br><b>Purulent, malodorous drainage and spreading erythema and edema</b> show active infection of the soft tissue around the ulcer. An edematous, erythematous, “sausage-shaped” toe is typical when the bone underneath is infected.<br><br><b>Fever</b> shows a systemic response to the infection.<br><br><b>High blood glucose:</b> infection raises stress hormones (cortisol, catecholamines), which raise blood glucose. Persistent hyperglycemia in turn impairs neutrophil function and wound healing, so the two worsen each other.<br><br><b>Walking barefoot</b> on an insensate foot puts pressure and trauma on the ulcer. The client's lack of pain is not reassuring: peripheral neuropathy removes the warning sign, so infection can advance unnoticed.<br><br><b>Do not need follow-up:</b> the blood pressure is acceptable, the husband's help is a strength, metformin is the client's usual medication, and the left foot is intact. The weaker right dorsalis pedis pulse is worth noting as a sign of reduced blood flow."
       },
       "leftContent": {
         "tabs": [
@@ -70,7 +70,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -153,14 +153,14 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 1 1500, the Laboratory Results and the Diagnostic Results.",
-        "explanation": "<b>Risk factors:</b> poorly controlled diabetes (HbA1c 9.4%) impairs white blood cell function and healing. Neuropathy (loss of protective sensation) lets ulcers form and worsen unnoticed. Reduced arterial blood flow (weak pedal pulse) delivers less oxygen, white blood cells and antibiotic to the tissue.<br><br><b>Local signs:</b> purulent drainage shows infection at the site. The MRI shows marrow edema early, while plain X-rays show bone destruction (cortical erosion) and new bone laid down by the periosteum only after 10 to 14 days of infection.<br><br><b>Systemic signs:</b> fever and a raised WBC count reflect the body's response to infection. ESR and CRP are also raised (ESR 92 mm/h, CRP 118 mg/L); a very high ESR in a diabetic foot ulcer suggests osteomyelitis, and both are followed to judge the response to treatment.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/foot-ulcer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/foot-ulcer.svg\" alt=\"Flow chart: high glucose harms nerves, arteries and white cells; ulcer; bacteria reach the bone; sepsis.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">How the ulcer became a bone infection.</figcaption></figure>"
+        "explanation": "<b>Risk factors:</b> poorly controlled diabetes (HbA1c 9.4%) impairs white blood cell function and healing. Neuropathy (loss of protective sensation) lets ulcers form and worsen unnoticed. Reduced arterial blood flow (weak pedal pulse) delivers less oxygen, white blood cells and antibiotic to the tissue.<br><br><b>Local signs:</b> purulent drainage shows infection at the site. The MRI shows marrow edema early, while plain X-rays show bone destruction (cortical erosion) and new bone laid down by the periosteum only after 10 to 14 days of infection.<br><br><b>Systemic signs:</b> fever and a raised WBC count reflect the body's response to infection. ESR and CRP are also raised (ESR 92 mm/h, CRP 118 mg/L); a very high ESR in a diabetic foot ulcer suggests osteomyelitis, and both are followed to judge the response to treatment.<p><b>Pathophysiology</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/foot-ulcer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/foot-ulcer.svg\" alt=\"Flow chart: hyperglycemia causes neuropathy, arterial disease and leukocyte dysfunction; ulcer; contiguous spread to bone; sepsis.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Progression from foot ulcer to osteomyelitis.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is erythematous, edematous, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -170,7 +170,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -185,7 +185,7 @@
           {
             "id": "dx",
             "title": "Diagnostic Results",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue swelling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue edema.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
           }
         ],
         "intro": "The home care nurse is visiting a 61-year-old female client with type 2 diabetes for care of a foot ulcer."
@@ -197,7 +197,7 @@
         "stem": "Complete the following sentences by choosing from the lists of options.",
         "type": "dropdown_cloze",
         "cloze": {
-          "text": "Bacteria reached the client's bone by [[drop0]]. Inside the rigid bone, the inflammatory exudate [[drop1]]. Areas of dead bone, called [[drop2]], are hard for white blood cells and antibiotics to reach. The nurse's priority at this time is to monitor for [[drop3]].",
+          "text": "Bacteria reached the client's bone by [[drop0]]. Inside the rigid bone, the inflammatory exudate [[drop1]]. Areas of necrotic bone, called [[drop2]], are hard for white blood cells and antibiotics to reach. The nurse's priority at this time is to monitor for [[drop3]].",
           "dropdowns": [
             {
               "options": [
@@ -278,14 +278,14 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Routes of infection:</b> bacteria reach bone in three ways. (a) <b>Contiguous spread</b> from nearby infected tissue, as here from a diabetic foot ulcer or a pressure injury. (b) <b>Hematogenous spread</b> through the bloodstream, most common in children (metaphysis of long bones) and in the vertebrae of older adults. (c) <b>Direct inoculation</b> through an open fracture, surgery or a penetrating wound. <i>Staphylococcus aureus</i> is the most common organism.<br><br><b>Why bone infection is hard to cure:</b> bone cannot swell. Pus and edema inside the rigid bone raise pressure, compress the small blood vessels and cut off the blood supply, so bone dies (ischemic necrosis). Pus can lift the periosteum, stripping more blood supply.<br><br><b>Sequestrum and involucrum:</b> a <b>sequestrum</b> is a piece of dead, avascular bone that harbours bacteria out of reach of white blood cells and antibiotics. The body walls it off with new bone, the <b>involucrum</b>. This is why osteomyelitis can become chronic and why long courses of antibiotics, and sometimes removal of dead bone, are needed. Osteophytes are bone spurs of osteoarthritis; tophi are urate deposits of gout.<br><br><b>Priority:</b> the client has fever, a raised WBC count, and blood cultures pending. Spread of the infection into the bloodstream (<b>sepsis</b>) is the most immediate threat to life. Fat embolism and compartment syndrome are complications of fractures, and osteoporosis is not an acute problem.<p><b>Look inside the bone</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-osteomyelitis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-osteomyelitis.svg\" alt=\"Cut through an infected bone: pus under pressure, dead bone (sequestrum), new bone (involucrum) and a sinus tract.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Inside an infected bone.</figcaption></figure>"
+        "explanation": "<b>Routes of infection:</b> bacteria reach bone in three ways. (a) <b>Contiguous spread</b> from nearby infected tissue, as here from a diabetic foot ulcer or a pressure injury. (b) <b>Hematogenous spread</b> through the bloodstream, most common in children (metaphysis of long bones) and in the vertebrae of older adults. (c) <b>Direct inoculation</b> through an open fracture, surgery or a penetrating wound. <i>Staphylococcus aureus</i> is the most common organism.<br><br><b>Why bone infection is hard to cure:</b> bone cannot expand. Purulent exudate and edema inside the rigid bone raise pressure, compress the small blood vessels and cut off the blood supply, causing ischemic necrosis of bone. Purulent exudate can lift the periosteum, stripping more blood supply.<br><br><b>Sequestrum and involucrum:</b> a <b>sequestrum</b> is a piece of dead, avascular bone that harbours bacteria out of reach of white blood cells and antibiotics. The body walls it off with new bone, the <b>involucrum</b>. This is why osteomyelitis can become chronic and why long courses of antibiotics, and sometimes removal of necrotic bone, are needed. Osteophytes are bone spurs of osteoarthritis; tophi are urate deposits of gout.<br><br><b>Priority:</b> the client has fever, a raised WBC count, and blood cultures pending. Spread of the infection into the bloodstream (<b>sepsis</b>) is the most immediate threat to life. Fat embolism and compartment syndrome are complications of fractures, and osteoporosis is not an acute problem.<p><b>Bone pathology</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-osteomyelitis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-osteomyelitis.svg\" alt=\"Section of an infected bone: purulent exudate under pressure, necrotic bone (sequestrum), new bone (involucrum) and a sinus tract.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Changes in chronic osteomyelitis.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is erythematous, edematous, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -295,7 +295,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -310,7 +310,7 @@
           {
             "id": "dx",
             "title": "Diagnostic Results",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue swelling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue edema.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
           }
         ],
         "intro": "The home care nurse is visiting a 61-year-old female client with type 2 diabetes for care of a foot ulcer."
@@ -367,7 +367,7 @@
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is erythematous, edematous, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -377,7 +377,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -392,7 +392,7 @@
           {
             "id": "dx",
             "title": "Diagnostic Results",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue swelling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue edema.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
           }
         ],
         "intro": "The home care nurse is visiting a 61-year-old female client with type 2 diabetes for care of a foot ulcer."
@@ -469,14 +469,14 @@
           "firstColumnHeader": "Instruction"
         },
         "preamble": "",
-        "explanation": "<b>Appropriate:</b> scrubbing the hub (“scrub the hub”) removes bacteria before each access and prevents central line infection. Keeping the dressing dry protects the site. Fever, chills, or redness, swelling or pain at the site or in the arm can mean line infection or a clot and are reported at once. Offloading and protective footwear protect the healing foot. Glucose records help the team adjust diabetes management, because good control supports healing.<br><br><b>Not appropriate:</b> blood pressure cuffs, tourniquets and blood draws are avoided on the arm with the PICC (they can damage the catheter or the vein). Soaking macerates the wound. Missing doses lowers the drug level in bone and allows the infection to persist or become chronic.<p><b>Prevent, notice, act</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/picc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/picc.svg\" alt=\"Table of PICC problems: infection, clot, blocked line, air embolism, line moved out, with signs and actions.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">What to teach and what to report.</figcaption></figure>"
+        "explanation": "<b>Appropriate:</b> scrubbing the hub (“scrub the hub”) removes bacteria before each access and prevents central line infection. Keeping the dressing dry protects the site. Fever, chills, or erythema, edema or pain at the site or in the arm can mean line infection or thrombosis and are reported at once. Offloading and protective footwear protect the healing foot. Glucose records help the team adjust diabetes management, because good control supports healing.<br><br><b>Not appropriate:</b> blood pressure cuffs, tourniquets and blood draws are avoided on the arm with the PICC (they can damage the catheter or the vein). Soaking macerates the wound. Missing doses lowers the drug level in bone and allows the infection to persist or become chronic.<p><b>PICC complications</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/picc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/picc.svg\" alt=\"Table of PICC complications: infection, DVT, occlusion, air embolism, migration, with findings and actions.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Teaching points and findings to report.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is erythematous, edematous, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -486,7 +486,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -501,7 +501,7 @@
           {
             "id": "dx",
             "title": "Diagnostic Results",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue swelling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue edema.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
           }
         ],
         "intro": "The home care nurse is visiting a 61-year-old female client with type 2 diabetes for care of a foot ulcer."
@@ -536,7 +536,7 @@
               ]
             },
             {
-              "text": "Red, swollen, tender left upper arm, 3 cm larger than the right",
+              "text": "Erythematous, edematous, tender left upper arm, 3 cm larger than the right",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -571,14 +571,14 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 42 1000, the Vital Signs from Day 42, and the Laboratory Results from Day 42.",
-        "explanation": "<b>Effective:</b> no fever and a normal WBC count; CRP and ESR falling steadily (ESR falls more slowly than CRP); a smaller, clean ulcer with healthy granulation tissue; improved glucose control; and correct line care by the husband.<br><br><b>Not effective:</b> walking in socks puts pressure on the ulcer and exposes the insensate foot to injury; the nurse reinforces wearing the offloading boot. A red, swollen, tender arm with a larger circumference on the PICC side suggests a catheter-related deep vein thrombosis or phlebitis; the nurse does not use the line until it is assessed and reports the finding to the provider promptly."
+        "explanation": "<b>Effective:</b> no fever and a normal WBC count; CRP and ESR falling steadily (ESR falls more slowly than CRP); a smaller, clean ulcer with healthy granulation tissue; improved glucose control; and correct line care by the husband.<br><br><b>Not effective:</b> walking in socks puts pressure on the ulcer and exposes the insensate foot to injury; the nurse reinforces wearing the offloading boot. An erythematous, edematous, tender arm with a larger circumference on the PICC side suggests a catheter-related deep vein thrombosis or phlebitis; the nurse does not use the line until it is assessed and reports the finding to the provider promptly."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is red, swollen, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 42 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home at the end of 6 weeks of IV antibiotics. The ulcer measures 0.8 × 0.6 cm, with pink granulation tissue and no drainage. The redness and swelling of the toe have resolved. The fasting glucose readings are 6 to 8 mmol/L. The client's husband demonstrated scrubbing the hub for 15 seconds before connecting the infusion. The client states, “I walk to the mailbox in socks so the foot can breathe.” The left upper arm is red, swollen, and tender along the PICC, and its circumference is 3 cm larger than that of the right arm.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 0930:</span><span class=\"nurse-note-text\">The nurse visited the client at home for care of a foot ulcer. The health history and physical assessment were completed. The dressing was changed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client was admitted to the medical unit from the clinic. The right great toe is erythematous, edematous, and warm. The ulcer was dressed, and blood cultures were drawn. A bone biopsy of the proximal phalanx is scheduled.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 3 1000:</span><span class=\"nurse-note-text\">The bone biopsy grew methicillin-sensitive <i>Staphylococcus aureus</i>. The blood cultures are negative. A peripherally inserted central catheter (PICC) was placed in the left arm for 6 weeks of IV antibiotic therapy at home. The client and the client's husband will learn to give the infusions. The client does not bear weight on the right foot and uses an offloading boot and a walker, as prescribed.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 42 1000:</span><span class=\"nurse-note-text\">The nurse visited the client at home at the end of 6 weeks of IV antibiotics. The ulcer measures 0.8 × 0.6 cm, with pink granulation tissue and no drainage. The erythema and edema of the toe have resolved. The fasting glucose readings are 6 to 8 mmol/L. The client's husband demonstrated scrubbing the hub for 15 seconds before connecting the infusion. The client states, “I walk to the mailbox in socks so the foot can breathe.” The left upper arm is erythematous, edematous, and tender along the PICC, and its circumference is 3 cm larger than that of the right arm.</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -588,7 +588,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, foul-smelling drainage on the dressing. The great toe is red and swollen, and the redness and swelling extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
+            "content": "<p><b>Right foot:</b> The ulcer measures 2.0 × 1.5 cm and is deeper than at the last visit. Bone is visible at its base. There is purulent, malodorous drainage on the dressing. The great toe is erythematous and edematous, and the erythema and edema extend 2 cm onto the forefoot.</p><p><b>Left foot:</b> The skin is intact, with no calluses.</p><p><b>Circulation:</b> The dorsalis pedis pulse is 1+ in the right foot and 2+ in the left foot.</p>"
           },
           {
             "id": "vs",
@@ -603,7 +603,7 @@
           {
             "id": "dx",
             "title": "Diagnostic Results",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue swelling.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1400:</span><span class=\"nurse-note-text\"><b>X-ray, right foot:</b> erosion of the cortex of the proximal phalanx of the great toe with periosteal reaction; soft-tissue edema.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1530:</span><span class=\"nurse-note-text\"><b>Monofilament test:</b> no sensation at 8 of 10 sites on both feet (loss of protective sensation).</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1700:</span><span class=\"nurse-note-text\"><b>MRI, right foot:</b> bone marrow edema of the proximal phalanx of the great toe, continuous with the plantar ulcer. Consistent with osteomyelitis.</span></p>"
           }
         ],
         "intro": "The home care nurse is visiting a 61-year-old female client with type 2 diabetes for care of a foot ulcer."
@@ -613,8 +613,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "61-year-old female client with type 2 diabetes and peripheral neuropathy whose plantar ulcer spreads to the bone of the great toe (contiguous osteomyelitis); risk factors and local/systemic signs, sequestrum and involucrum, sepsis risk, home IV therapy via a PICC and evaluation after 6 weeks.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: “scrub the hub” time (15 seconds) follows common practice; your agency's policy may differ.\nScreen 6: the arm finding is keyed as a possible PICC-related thrombosis/phlebitis to report.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On Day 42, the reported remark about walking to the mailbox in socks is now a full quotation (“I walk to the mailbox in socks so the foot can breathe”). She/her was removed. The facts and answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 2, 3, 5. Answer keys, options and charts were not changed.",
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 5: “scrub the hub” time (15 seconds) follows common practice; your agency's policy may differ.\nScreen 6: the arm finding is keyed as a possible PICC-related thrombosis/phlebitis to report.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. On Day 42, the reported remark about walking to the mailbox in socks is now a full quotation (“I walk to the mailbox in socks so the foot can breathe”). She/her was removed. The facts and answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 2, 3, 5. Answer keys, options and charts were not changed. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-27T20:00:00.000Z"
   },
-  "updatedAt": "2026-12-27T04:27:55.365Z"
+  "updatedAt": "2026-12-27T18:17:31.829Z"
 }

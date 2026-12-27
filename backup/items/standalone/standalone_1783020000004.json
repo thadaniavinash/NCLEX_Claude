@@ -75,15 +75,15 @@
           {
             "id": "tab_u2_4_assess",
             "title": "Physical Therapy Assessment",
-            "content": "<p><b>Muscle size:</b> The right gastrocnemius and quadriceps muscles are visibly much smaller than on the left. The mid-calf circumference is 31 cm on the right and 37 cm on the left.</p><p><b>Strength and movement:</b> Muscle strength in the right leg is 3/5. Passive dorsiflexion of the right ankle is limited to neutral (0 degrees).</p><p><b>Skin:</b> The skin of the right leg is intact, with no swelling or erythema.</p>"
+            "content": "<p><b>Muscle size:</b> The right gastrocnemius and quadriceps muscles are visibly much smaller than on the left. The mid-calf circumference is 31 cm on the right and 37 cm on the left.</p><p><b>Strength and movement:</b> Muscle strength in the right leg is 3/5. Passive dorsiflexion of the right ankle is limited to neutral (0 degrees).</p><p><b>Skin:</b> The skin of the right leg is intact, with no edema or erythema.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-26T00:13:52.754Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe Physical Therapy Assessment is in full sentences under three headings; the findings are the same.",
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe Physical Therapy Assessment is in full sentences under three headings; the findings are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T00:15:00.000Z"
   }
 }

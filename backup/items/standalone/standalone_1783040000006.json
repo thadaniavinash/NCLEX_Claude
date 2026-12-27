@@ -16,7 +16,7 @@
         "maxCorrectSelections": 4,
         "options": [],
         "preamble": "The primary care clinic nurse is screening an adult client for early signs and symptoms of malignancy using the CAUTION mnemonic.",
-        "explanation": "The American Cancer Society's CAUTION mnemonic outlines key warning signs: C = Change in bowel or bladder habits (ribbon-like stools/constipation); A = A sore that does not heal (non-healing lip ulcer); U = Unusual bleeding or discharge; T = Thickening or lump in breast or elsewhere (firm breast lump); I = Indigestion or difficulty swallowing; O = Obvious change in wart or mole; N = Nagging cough or hoarseness (persistent hoarseness/cough > 3 months). Normal blood pressure, normal urinalysis, and intact visual acuity are non-neoplastic general physical exam findings.",
+        "explanation": "The American Cancer Society's CAUTION mnemonic outlines key warning signs: C = Change in bowel or bladder habits (ribbon-like stools/constipation); A = A sore that does not heal (non-healing lip ulcer); U = Unusual bleeding or discharge; T = Thickening or lump in breast or elsewhere (firm breast mass); I = Indigestion or difficulty swallowing; O = Obvious change in wart or mole; N = Nagging cough or hoarseness (persistent hoarseness/cough > 3 months). Normal blood pressure, normal urinalysis, and intact visual acuity are non-neoplastic general physical exam findings.",
         "highlightTabs": [
           {
             "id": "ht_standalone_1783040000006_1",
@@ -67,9 +67,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T14:22:54.562Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction, the Provider Encounter Note and the first two sentences of the highlight passage are in full sentences. The phrases that students highlight are unchanged.",
+    "note": "Highlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction, the Provider Encounter Note and the first two sentences of the highlight passage are in full sentences. The phrases that students highlight are unchanged. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T14:25:00.000Z"
   }
 }

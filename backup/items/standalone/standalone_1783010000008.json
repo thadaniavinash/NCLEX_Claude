@@ -40,7 +40,7 @@
           ]
         },
         "preamble": "The nurse is reviewing pathology slides and clinical correlations of irreversible cell death.",
-        "explanation": "1. Coagulative necrosis is the default pattern for ischemic tissue death in all solid organs except the brain (e.g. myocardial infarction, renal infarction); structural cell architecture is preserved for several days as acid denatures proteins. 2. Liquefactive necrosis occurs predominantly in the brain/CNS (rich in lipids and lytic enzymes, where rapid enzymatic dissolution liquefies tissue into pus/cyst fluid) and in bacterial abscesses. 3. Caseous necrosis is characteristic of tuberculosis, presenting as amorphous, soft, friable, 'cheesy' debris enclosed within granulomas. 4. Fat necrosis occurs with enzymatic destruction of adipose tissue (e.g., acute pancreatitis releasing lipases that split triglycerides into fatty acids, which bind calcium to form visible chalky-white soaps)."
+        "explanation": "1. Coagulative necrosis is the default pattern for ischemic tissue death in all solid organs except the brain (e.g. myocardial infarction, renal infarction); structural cell architecture is preserved for several days as acid denatures proteins. 2. Liquefactive necrosis occurs predominantly in the brain/CNS (rich in lipids and lytic enzymes, where rapid enzymatic dissolution liquefies tissue into purulent exudate/cyst fluid) and in bacterial abscesses. 3. Caseous necrosis is characteristic of tuberculosis, presenting as amorphous, soft, friable, 'cheesy' debris enclosed within granulomas. 4. Fat necrosis occurs with enzymatic destruction of adipose tissue (e.g., acute pancreatitis releasing lipases that split triglycerides into fatty acids, which bind calcium to form visible chalky-white soaps)."
       },
       "leftContent": {
         "intro": "The clinical nurse educator is leading a pathology conference on patterns of necrosis resulting from different injurious mechanisms across organ systems.",
@@ -53,5 +53,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "authorReview": {
+    "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-27T00:00:00.000Z"
+  }
 }

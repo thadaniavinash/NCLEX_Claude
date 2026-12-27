@@ -13,7 +13,7 @@
         "type": "bowtie",
         "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;Liver Failure&rdquo; medical-surgical faculty case study, stand-alone bow-tie (Mary DiBartolo, PhD, RN-BC, CNE, FGSA, FAAN, Salisbury University, September 1, 2022; revised April 17, 2023). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies). Laboratory values shown in SI units.",
         "preamble": "",
-        "explanation": "Based on the neurologic status (confusion and agitation) and the elevated ammonia level, the client is experiencing hepatic encephalopathy. Interventions include lactulose to lower the ammonia level and safety precautions to prevent injury until the confusion and agitation subside; the neurologic status and serum ammonia show the response.<br>Furosemide may be ordered, but its purpose is to reduce the ascites. Sedatives are contraindicated in liver failure. Education about alcohol cessation waits until the client is more stable and readiness can be assessed.",
+        "explanation": "Based on the neurologic status (confusion and agitation) and the elevated ammonia level, the client is experiencing hepatic encephalopathy. Interventions include lactulose to lower the ammonia level and safety precautions to prevent injury until the confusion and agitation subside; the neurologic status and serum ammonia show the response.<br>Furosemide may be ordered, but its purpose is to reduce the ascites. Sedatives are contraindicated in hepatic failure. Education about alcohol cessation waits until the client is more stable and readiness can be assessed.",
         "bowtieParams": [
           {
             "text": "Serum glucose",
@@ -121,12 +121,12 @@
     }
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
-  "description": "Stand-alone bow-tie for University of Maryland - CS16 (liver failure).",
+  "description": "Stand-alone bow-tie for University of Maryland - CS16 (hepatic failure).",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T02:53:33.552Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

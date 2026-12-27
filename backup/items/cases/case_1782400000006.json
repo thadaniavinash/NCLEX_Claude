@@ -12,7 +12,7 @@
         "type": "highlight",
         "options": [],
         "preamble": "",
-        "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats the hypertension.<p><b>Look at the hands</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-hands.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-hands.svg\" alt=\"Two hands. Rheumatoid arthritis: PIP, MCP and wrist swollen. Osteoarthritis: DIP and PIP with bony bumps.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Heberden nodes are on the end joints.</figcaption></figure>",
+        "explanation": "<b>Consistent with osteoarthritis (OA):</b><br><br><b>Pain with use that eases with rest</b> and worsens through the day: the damaged joint surfaces hurt under load. In late disease pain may also occur at rest and at night.<br><br><b>Short morning stiffness</b> (usually under 30 minutes) after rest, which loosens with movement.<br><br><b>Crepitus:</b> grating from roughened cartilage and bone surfaces moving against each other.<br><br><b>Heberden nodes:</b> bony enlargements (osteophytes) of the distal interphalangeal joints; Bouchard nodes affect the proximal interphalangeal joints.<br><br><b>Risk factors:</b> obesity (more load on weight-bearing joints, plus inflammatory substances from fat tissue) and years of repeated kneeling or joint stress. Age and previous joint injury are other major risk factors.<br><br><b>Not consistent with OA:</b> unswollen MCP joints and wrists, a normal temperature and no weight loss argue against an inflammatory, systemic arthritis such as rheumatoid arthritis. Ramipril treats the hypertension.<p><b>Joint distribution</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-hands.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-hands.svg\" alt=\"Two hands. Rheumatoid arthritis: PIP, MCP and wrist synovitis. Osteoarthritis: DIP and PIP with bony nodules.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Heberden nodes affect the DIP joints.</figcaption></figure>",
         "highlightTabs": [
           {
             "id": "ht1",
@@ -22,7 +22,7 @@
           {
             "id": "ht2",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> {Weight 102 kg, BMI 33.|correct}</p><p><b>Vital signs:</b> {The temperature is 36.7° C.}</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. {Grating (crepitus) is felt and heard when the knee bends.|correct}</p><p><b>Hands:</b> {There are hard, bony enlargements on the end joints (DIP) of both index fingers.|correct} {The MCP joints and wrists are not swollen or warm.}</p>"
+            "content": "<p><b>Body measurements:</b> {Weight 102 kg, BMI 33.|correct}</p><p><b>Vital signs:</b> {The temperature is 36.7° C.}</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. {Grating (crepitus) is felt and heard when the knee bends.|correct}</p><p><b>Hands:</b> {There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers.|correct} {The MCP joints and wrists are not swollen or warm.}</p>"
           }
         ],
         "maxCorrectSelections": null,
@@ -56,7 +56,7 @@
             "reason": "Roughened cartilage and bone surfaces grate against each other."
           },
           {
-            "phrase": "There are hard, bony enlargements on the end joints (DIP) of both index fingers.",
+            "phrase": "There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers.",
             "reason": "Heberden nodes: bony growths on the end finger joints."
           },
           {
@@ -80,7 +80,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -142,7 +142,7 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Diagnostic Results and the Laboratory Results.",
-        "explanation": "<b>Loss of articular cartilage</b> is the central change in OA. Chondrocytes fail to keep up with the breakdown of the cartilage matrix (driven by mechanical load and enzymes), so the cartilage softens, fissures and wears away. The joint space on X-ray is the cartilage, so its narrowing (here on the medial side, which carries the most load) shows cartilage loss.<br><br><b>Bone remodeling:</b> as cartilage is lost, the bone underneath takes the load. It thickens and becomes dense (subchondral sclerosis), and joint fluid forced into cracks forms cysts. At the joint margins, new bone grows as spurs (osteophytes), which limit motion and, in the fingers, form Heberden and Bouchard nodes.<br><br><b>Secondary synovial inflammation:</b> fragments of cartilage irritate the synovium, which produces a mild, cool effusion after activity. This inflammation is local and mild, so the ESR and CRP are normal and the RF is negative, unlike in rheumatoid arthritis. The normal uric acid argues against gout.<p><b>Look inside the joint</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-joints.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-joints.svg\" alt=\"Three joints: osteoarthritis with worn cartilage and spurs, gout with crystals, septic arthritis with pus.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Osteoarthritis is on the left.</figcaption></figure>"
+        "explanation": "<b>Loss of articular cartilage</b> is the central change in OA. Chondrocytes fail to keep up with the breakdown of the cartilage matrix (driven by mechanical load and enzymes), so the cartilage softens, fissures and wears away. The joint space on X-ray is the cartilage, so its narrowing (here on the medial side, which carries the most load) shows cartilage loss.<br><br><b>Bone remodeling:</b> as cartilage is lost, the bone underneath takes the load. It thickens and becomes dense (subchondral sclerosis), and joint fluid forced into cracks forms cysts. At the joint margins, new bone grows as spurs (osteophytes), which limit motion and, in the fingers, form Heberden and Bouchard nodes.<br><br><b>Secondary synovial inflammation:</b> fragments of cartilage irritate the synovium, which produces a mild, cool effusion after activity. This inflammation is local and mild, so the ESR and CRP are normal and the RF is negative, unlike in rheumatoid arthritis. The normal uric acid argues against gout.<p><b>Joint pathology</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-joints.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-joints.svg\" alt=\"Three joints: osteoarthritis with cartilage loss and osteophytes, gout with crystals, septic arthritis with purulent effusion.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Osteoarthritis is on the left.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -159,7 +159,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -195,11 +195,11 @@
                   "correct": false
                 },
                 {
-                  "text": "kidney stones",
+                  "text": "renal calculi (kidney stones)",
                   "correct": false
                 },
                 {
-                  "text": "liver injury",
+                  "text": "hepatic injury",
                   "correct": true
                 }
               ],
@@ -259,7 +259,7 @@
           ]
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 60 1000, the Vital Signs from Day 60, and the Laboratory Results from Day 60.",
-        "explanation": "<b>Liver injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of liver injury rises. The raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> the client is not taking NSAIDs and reports no dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts the client at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/acetaminophen.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/acetaminophen.svg\" alt=\"Flow chart: too much acetaminophen makes toxic NAPQI, liver cells die, then jaundice and confusion.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The danger is silent at first.</figcaption></figure>"
+        "explanation": "<b>Hepatic injury:</b> 2 × 500 mg six times a day (6 g) plus 650 mg at night is about 6.6 g of acetaminophen a day, well above the usual maximum of 4 g a day (lower, often 3 g or less, for older adults and people who drink alcohol regularly). Alcohol depletes glutathione, which the liver needs to detoxify an acetaminophen metabolite, so the risk of hepatic injury rises. The raised ALT is already a warning. Hidden acetaminophen in combination cold and flu products is a common cause of accidental overdose. The nurse reports this to the provider at once.<br><br><b>Not the priority:</b> the client is not taking NSAIDs and reports no dark stools, so GI bleeding is not suggested; blood pressure and stiffness need follow-up but are not urgent.<br><br><b>Falls:</b> a knee that “gives way” (from pain, quadriceps weakness and joint instability) on the stairs, without a walking aid, puts the client at high risk of a fall and fracture. Age adds to the risk but is not the cause here. The cold and flu tablet may cause drowsiness, but the knee instability is the main factor.<p><b>Pathophysiology</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/acetaminophen.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/acetaminophen.svg\" alt=\"Flow chart: excess acetaminophen forms toxic NAPQI, causing hepatocellular necrosis, then jaundice and encephalopathy.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Early hepatotoxicity is asymptomatic.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -276,7 +276,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -332,7 +332,7 @@
             "correct": true
           },
           {
-            "text": "Apply warmth before activity to ease stiffness, and a cold pack after activity if the knee swells",
+            "text": "Apply warmth before activity to ease stiffness, and a cold pack after activity if knee swelling develops",
             "correct": true
           },
           {
@@ -341,7 +341,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Correct:</b> checking labels prevents hidden acetaminophen overdose. A cane is held in the hand opposite the affected knee and moved forward with it, which shifts weight off the painful knee and widens the base of support. Heat relaxes muscles and eases stiffness before activity; cold reduces swelling and pain after activity. Low-impact aerobic exercise and quadriceps strengthening stabilize the knee and reduce pain without overloading it. Every kilogram of weight lost removes about 4 kg of load from the knee with each step.<br><br><b>Incorrect:</b> a cane on the same side as the bad knee does not unload it. Complete rest causes stiffness, muscle weakness and further loss of function. Deep squats and kneeling load the damaged cartilage heavily. A pillow under the knee is comfortable but encourages a flexion contracture.<p><b>Memory aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/cane.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/cane.svg\" alt=\"Body drawing with a painful right knee and a cane in the left hand; COAL: cane, opposite, affected, last.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">COAL: cane opposite affected leg.</figcaption></figure>"
+        "explanation": "<b>Correct:</b> checking labels prevents hidden acetaminophen overdose. A cane is held in the hand opposite the affected knee and moved forward with it, which shifts weight off the painful knee and widens the base of support. Heat relaxes muscles and eases stiffness before activity; cold reduces edema and pain after activity. Low-impact aerobic exercise and quadriceps strengthening stabilize the knee and reduce pain without overloading it. Every kilogram of weight lost removes about 4 kg of load from the knee with each step.<br><br><b>Incorrect:</b> a cane on the same side as the bad knee does not unload it. Complete rest causes stiffness, muscle weakness and further loss of function. Deep squats and kneeling load the damaged cartilage heavily. A pillow under the knee is comfortable but encourages a flexion contracture.<p><b>Memory aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/cane.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/cane.svg\" alt=\"Body drawing with a painful right knee and a cane in the left hand; COAL: cane, opposite, affected, last.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">COAL: cane opposite affected leg.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -358,7 +358,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -444,7 +444,7 @@
           "firstColumnHeader": "Nursing Action"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 400 0800 and the Vital Signs from Day 400.",
-        "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets the client take part in early walking and range-of-motion exercise. Cold therapy reduces swelling and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of blood clots, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change the postoperative care.<p><b>Do and do not</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-knee.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-knee.svg\" alt=\"After a knee replacement: do ankle pumps, walk early, keep the knee straight; do not put a pillow under the knee.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The first days after surgery.</figcaption></figure>"
+        "explanation": "<b>Indicated:</b> neurovascular checks detect nerve or vascular injury and compartment problems early. Ankle pumps and sequential compression devices promote venous return and help prevent deep vein thrombosis, a major risk after knee replacement. Pain relief before physiotherapy lets the client take part in early walking and range-of-motion exercise. Cold therapy reduces edema and pain.<br><br><b>Contraindicated:</b> a pillow under the knee holds it flexed and can cause a flexion contracture; the knee is kept straight when resting (a pillow may go under the calf and heel if the leg is elevated). Bed rest increases the risk of venous thromboembolism, pneumonia and stiffness; walking usually starts on the day of surgery or the day after.<br><br><b>Nonessential:</b> hand X-rays do not change the postoperative care.<p><b>Recommended and contraindicated</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u6-knee.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u6-knee.svg\" alt=\"After total knee arthroplasty: ankle pumps, early ambulation, knee extension; no pillow under the knee.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Early postoperative care.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -461,7 +461,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -497,7 +497,7 @@
               ]
             },
             {
-              "text": "Warm, swollen, tender right calf, 3 cm larger than the left",
+              "text": "Warm, edematous, tender right calf, 3 cm larger than the left",
               "correctIndex": 1,
               "correctIndices": [
                 1
@@ -525,7 +525,7 @@
               ]
             },
             {
-              "text": "Incision healed, with no redness or drainage",
+              "text": "Incision healed, with no erythema or drainage",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -546,14 +546,14 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "The nurse has reviewed the Nurses' Notes from Day 442 1000 and 1015 and the Vital Signs from Day 442.",
-        "explanation": "<b>Effective:</b> good range of motion (about 90° to 110° of flexion is a usual goal at this stage), a healed incision, safe use of the cane on the correct side with no falls, weight loss, and safe use of acetaminophen.<br><br><b>Not effective:</b> a warm, swollen, tender calf that is larger than the other suggests a deep vein thrombosis, which can lead to a pulmonary embolism. The nurse does not massage the calf, has the client rest, and reports the finding to the provider immediately. Sleeping with a pillow under the knee risks a flexion contracture and loss of the extension gained in therapy; the nurse reteaches keeping the knee straight."
+        "explanation": "<b>Effective:</b> good range of motion (about 90° to 110° of flexion is a usual goal at this stage), a healed incision, safe use of the cane on the correct side with no falls, weight loss, and safe use of acetaminophen.<br><br><b>Not effective:</b> a warm, edematous, tender calf that is larger than the other suggests a deep vein thrombosis, which can lead to a pulmonary embolism. The nurse does not massage the calf, has the client rest, and reports the finding to the provider immediately. Sleeping with a pillow under the knee risks a flexion contracture and loss of the extension gained in therapy; the nurse reteaches keeping the knee straight."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 6 weeks after surgery. The right knee bends to 105° and extends fully. The incision has healed, with no redness or drainage. The client walks with a cane in the left hand and has had no falls. The weight is 96 kg (it was 102 kg). The right calf is warm, swollen, and tender, and its circumference is 3 cm larger than that of the left calf. The client reports that the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">The client states, “I check labels and keep track of my acetaminophen.” The client also states, “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1000:</span><span class=\"nurse-note-text\">The client arrived at the clinic for assessment of right knee pain. The health history and physical assessment were completed. An X-ray and blood tests were ordered by the provider.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 60 1000:</span><span class=\"nurse-note-text\">The client is seen for a follow-up visit. The client reports that the knee “gave way” on the stairs last week and that grabbing the railing prevented a fall. The client does not use a cane. The client takes two 500-mg acetaminophen tablets every 4 hours while awake (six times a day) “because the label dose doesn't touch the pain,” and a night-time cold and flu tablet that contains acetaminophen 650 mg. The client drinks 3 beers most evenings. The client reports no abdominal pain or dark stools.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 400 0800:</span><span class=\"nurse-note-text\">One year later, conservative care no longer controlled the pain, and the client had a right total knee arthroplasty yesterday. It is postoperative day 1. The dressing on the right knee is dry and intact. The right foot is warm, the pedal pulses are 2+, and sensation and movement are intact. The client rates the pain 4/10 with movement after IV analgesia. Sequential compression devices are on both legs. The physiotherapist will help the client walk with a walker this morning.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1000:</span><span class=\"nurse-note-text\">The client is seen in the clinic 6 weeks after surgery. The right knee bends to 105° and extends fully. The incision has healed, with no erythema or drainage. The client walks with a cane in the left hand and has had no falls. The weight is 96 kg (it was 102 kg). The right calf is warm, edematous, and tender, and its circumference is 3 cm larger than that of the left calf. The client reports that the calf started aching 2 days ago.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 442 1015:</span><span class=\"nurse-note-text\">The client states, “I check labels and keep track of my acetaminophen.” The client also states, “I still sleep with a pillow under my right knee; it feels better.”</span></p>"
           },
           {
             "id": "hx_nn_1",
@@ -563,7 +563,7 @@
           {
             "id": "pa_nn_1",
             "title": "Physical Assessment",
-            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements on the end joints (DIP) of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
+            "content": "<p><b>Body measurements:</b> Weight 102 kg, BMI 33.</p><p><b>Vital signs:</b> The temperature is 36.7° C.</p><p><b>Right knee:</b> The knee is slightly enlarged and bony, with a small, cool effusion. Flexion is limited to 100°. Grating (crepitus) is felt and heard when the knee bends.</p><p><b>Hands:</b> There are hard, bony enlargements at the distal interphalangeal (DIP) joints of both index fingers. The MCP joints and wrists are not swollen or warm.</p>"
           },
           {
             "id": "vs",
@@ -588,8 +588,8 @@
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
   "description": "68-year-old male client, a retired carpenter with obesity, with osteoarthritis of the right knee and Heberden nodes; cartilage loss, bone remodeling and secondary synovitis, acetaminophen overuse and fall risk, self-management teaching, and nursing care and evaluation after a total knee arthroplasty.",
   "authorReview": {
-    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. On screen 3, the correct option now says “drinks alcohol most evenings” (it said daily), to match the chart. He/his was removed. The facts and answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 3, 4, 5. Answer keys, options and charts were not changed.",
+    "note": "New case written by Claude on 14 Oct 2026 to fill a Unit 6 gap; please review before using it with students:\nScreen 3: acetaminophen maximum stated as 4 g/day, lower (often 3 g or less) for older adults and regular alcohol use; adjust to your course's reference.\nScreen 4: the “1 kg lost = about 4 kg less load on the knee” figure comes from Messier et al. (2005).\nScreen 6: knee flexion goal at 6 weeks (about 90°–110°) varies by surgeon.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 is now in those two tabs, with the same phrases, answers and reasons in the new wording. On screen 3, the correct option now says “drinks alcohol most evenings” (it said daily), to match the chart. He/his was removed. The facts and answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 3, 4, 5. Answer keys, options and charts were not changed. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-27T20:00:00.000Z"
   },
-  "updatedAt": "2026-12-27T04:27:55.365Z"
+  "updatedAt": "2026-12-27T18:17:31.829Z"
 }

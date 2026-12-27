@@ -1,7 +1,7 @@
 {
   "id": "pneumonia-day-shift",
   "published": true,
-  "updated_at": "2026-12-25T04:56:04.83801+00:00",
+  "updated_at": "2026-12-27T18:18:04.068992+00:00",
   "data": {
     "id": "pneumonia-day-shift",
     "io": [
@@ -750,7 +750,7 @@
           {
             "by": "Night nurse",
             "day": 2,
-            "text": "No redness or swelling; flushes easily; dressing dry and intact.",
+            "text": "No erythema or edema; flushes easily; dressing dry and intact.",
             "time": "0000"
           },
           {
@@ -758,19 +758,19 @@
             "day": 2,
             "role": "student",
             "task": "tp1",
-            "text": "No redness, swelling or pain; flushes easily; dressing dry and intact.",
+            "text": "No erythema, edema or pain; flushes easily; dressing dry and intact.",
             "time": "0830",
             "scoring": {
               "avoid": [
-                "Redness",
-                "Swelling",
+                "Erythema",
+                "Edema",
                 "Pain at the site",
                 "Leaking",
                 "Dressing loose or wet"
               ],
               "expect": [
-                "No redness",
-                "No swelling",
+                "No erythema",
+                "No edema",
                 "No pain at the site",
                 "Flushes easily",
                 "Dressing dry and intact"
@@ -1318,8 +1318,8 @@
           "Monitor: P 106 beats/min, BP 118/70 mm Hg, SpO₂ 92% on 2 L/min by nasal cannula. Tympanic temperature 38.4° C. You count respirations at 24 breaths/min, slightly laboured.",
           "Coarse crackles and bronchial breath sounds over the right lower posterior chest; the other lung fields are clear. Cough productive of thick, rust-coloured sputum. Right-sided chest pain on deep breathing, 3/10.",
           "Alert and oriented to person, place and time. Skin warm and flushed; mucous membranes dry. Capillary refill under 3 seconds; no edema. Bowel sounds present; abdomen soft. The client voided 120 mL of dark amber urine at 0730.",
-          "The 20 G IV in the left forearm has no redness, swelling or pain; it flushes easily and the dressing is dry and intact.",
-          "The client has not fallen in the past 3 months and walks only to the bathroom, with one person to steady a weak gait; the client knows to call for help. The client turns in bed without help but tires quickly, has eaten little for 2 days, and the gown is damp with sweat at times. Sensation is intact."
+          "The 20 G IV in the left forearm has no erythema, edema or pain; it flushes easily and the dressing is dry and intact.",
+          "The client has not fallen in the past 3 months and walks only to the bathroom, with one person to steady a weak gait; the client knows to call for help. The client turns in bed without help but fatigues quickly, has eaten little for 2 days, and the gown is damp with diaphoresis at times. Sensation is intact."
         ],
         "time": "0800"
       },
@@ -1336,7 +1336,7 @@
         "text": [
           "The call light is on. The client says, “I can’t catch my breath.”",
           "Monitor: P 118 beats/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Tympanic temperature 38.9° C. Respirations 28 breaths/min with accessory muscle use.",
-          "Crackles over the right lower posterior chest, unchanged; no crackles elsewhere. Skin hot and diaphoretic. Alert and oriented, more tired. Chest pain 4/10 on deep breathing.",
+          "Crackles over the right lower posterior chest, unchanged; no crackles elsewhere. Skin hot and diaphoretic. Alert and oriented, more fatigued. Chest pain 4/10 on deep breathing.",
           "Last void at 1045: 80 mL of dark amber urine."
         ],
         "time": "1100"
@@ -1367,7 +1367,7 @@
           "Crackles over the right lower posterior chest, fewer than at 1400. Cough productive of thick, rust-coloured sputum. Chest pain 2/10 on deep breathing. The client reaches 1000 mL on the incentive spirometer and has used it each hour since 1530.",
           "Alert and oriented. Mucous membranes moist. Voided 220 mL of yellow urine at 1800.",
           "The client asks, “My sugar has never been this high. Is that the infection? I don’t really know what to do with my diabetes when I’m sick.”",
-          "Ceftriaxone 1 g IV is due at 1830; the IV in the left forearm has no redness or swelling and flushes easily. The blood culture identification is still pending."
+          "Ceftriaxone 1 g IV is due at 1830; the IV in the left forearm has no erythema or edema and flushes easily. The blood culture identification is still pending."
         ],
         "time": "1830"
       }
@@ -1439,7 +1439,7 @@
       "codeStatus": "Full code"
     },
     "summary": "A 68-year-old client admitted overnight with right lower lobe pneumonia shows early signs of sepsis during the day shift.",
-    "version": 5,
+    "version": 6,
     "weights": [
       {
         "by": "Evening nurse",
@@ -1514,7 +1514,7 @@
         "readiness": [
           "Alert and able to focus",
           "Wants to learn",
-          "Tired"
+          "Fatigued"
         ],
         "evaluation": "The client reached 1000 mL and explained, “It keeps my lungs open so the infection clears.” The spouse will remind the client each hour."
       }
@@ -1943,7 +1943,7 @@
               "Warm",
               "Flushed",
               "Mucous membranes dry",
-              "IV site without redness or swelling"
+              "IV site without erythema or edema"
             ],
             "Cardiovascular": [
               "Tachycardic",
@@ -1979,7 +1979,7 @@
           ],
           [
             "Integumentary",
-            "Warm, flushed, dry mucous membranes. Skin intact. Peripheral IV left forearm: no redness or swelling."
+            "Warm, flushed, dry mucous membranes. Skin intact. Peripheral IV left forearm: no erythema or edema."
           ],
           [
             "Pain",
@@ -2019,7 +2019,7 @@
               "Laboured",
               "Accessory muscle use",
               "Crackles",
-              "Short of breath",
+              "Dyspnea",
               "Oxygen in use"
             ],
             "Neurological": [
@@ -2046,7 +2046,7 @@
           ],
           [
             "Neurological",
-            "Alert and oriented; more tired."
+            "Alert and oriented; more fatigued."
           ],
           [
             "Integumentary",
@@ -2240,7 +2240,7 @@
                 ]
               },
               "preamble": "",
-              "explanation": "In a client with pneumonia, a new low blood pressure (94/58 mm Hg, MAP 70) with a rising heart rate (118 beats/min), a rising temperature (38.9° C), a faster respiratory rate and falling urine output (80 mL of dark amber urine at 1045) point to <b>sepsis</b>: the infection is causing a systemic response with poor perfusion.<br><br><b>Fluid volume overload</b> is unlikely: the blood pressure is low, the crackles are unchanged and only in the right lower lobe, and there is no edema. <b>Pulmonary embolism</b> can cause tachycardia and low SpO₂, but the client is on enoxaparin, and the fever, the known consolidation and the falling urine output are better explained by the infection. <b>Hypoglycemia</b> does not fit: the glucose has been high (11.8 mmol/L).<br><br>The chest pain on deep breathing and the crackles are part of the pneumonia and were present this morning; they do not show the new change."
+              "explanation": "In a client with pneumonia, new hypotension (94/58 mm Hg, MAP 70) with a rising heart rate (118 beats/min), a rising temperature (38.9° C), an increased respiratory rate and falling urine output (80 mL of dark amber urine at 1045) point to <b>sepsis</b>: the infection is causing a systemic response with poor perfusion.<br><br><b>Fluid volume overload</b> is unlikely: the blood pressure is low, the crackles are unchanged and only in the right lower lobe, and there is no edema. <b>Pulmonary embolism</b> can cause tachycardia and low SpO₂, but the client is on enoxaparin, and the fever, the known consolidation and the falling urine output are better explained by the infection. <b>Hypoglycemia</b> does not fit: the glucose has been high (11.8 mmol/L).<br><br>The chest pain on deep breathing and the crackles are part of the pneumonia and were present this morning; they do not show the new change."
             }
           },
           {
@@ -2267,7 +2267,7 @@
                 }
               ],
               "preamble": "",
-              "explanation": "The SpO₂ is 89% on 2 L/min with accessory muscle use. Breathing comes first, and an existing order allows oxygen up to 4 L/min to keep the SpO₂ at 92–96%, so the nurse increases the oxygen right away (and raises the head of the bed). The nurse then calls the provider with an SBAR report: the new low blood pressure needs the provider’s orders, but calling does not correct the hypoxemia in the meantime.<br><br>Pushing 500 mL of oral fluid on a client who is short of breath is not safe or effective treatment for low blood pressure. Blood cultures were drawn before the first antibiotic dose; more are not ordered and would not come before oxygenation."
+              "explanation": "The SpO₂ is 89% on 2 L/min with accessory muscle use. Breathing comes first, and an existing order allows oxygen up to 4 L/min to keep the SpO₂ at 92–96%, so the nurse increases the oxygen right away (and raises the head of the bed). The nurse then calls the provider with an SBAR report: the new hypotension needs the provider’s orders, but calling does not correct the hypoxemia in the meantime.<br><br>Pushing 500 mL of oral fluid on a client who is dyspneic is not safe or effective treatment for hypotension. Blood cultures were drawn before the first antibiotic dose; more are not ordered and would not come before oxygenation."
             }
           },
           {
@@ -2291,7 +2291,7 @@
                     ]
                   },
                   {
-                    "text": "Low blood pressure, a fast pulse and a lactate above 2 mmol/L",
+                    "text": "Hypotension, tachycardia and a lactate above 2 mmol/L",
                     "correctIndices": [
                       1
                     ]
@@ -2310,7 +2310,7 @@
                     ]
                   },
                   {
-                    "text": "Distended neck veins and swollen ankles",
+                    "text": "Distended neck veins and edematous ankles",
                     "correctIndices": [
                       2
                     ]
@@ -2324,7 +2324,7 @@
                 "firstColumnHeader": "Clinical manifestation"
               },
               "preamble": "",
-              "explanation": "<b>Bacterial pneumonia:</b> bacteria fill the alveoli with fluid, white cells and blood (consolidation): fever, a productive cough (rust-coloured with pneumococcus), crackles, and sharp pleuritic pain when the inflamed pleura rubs on breathing. In older adults, new confusion may be the first or only sign.<br><br><b>Sepsis:</b> the body’s response to the infection injures its own tissues: the vessels dilate and leak, so the blood pressure falls and the pulse rises; poorly perfused tissue makes lactate; the brain is poorly perfused (new confusion).<br><br><b>Heart failure:</b> the heart cannot move the blood forward, so it backs up into the lungs (crackles, shortness of breath) and the veins (distended neck veins, ankle edema). Crackles alone do not tell infection from fluid; the nurse looks at the whole picture, which is why fluid boluses are given with the lungs checked during and after."
+              "explanation": "<b>Bacterial pneumonia:</b> bacteria fill the alveoli with fluid, white blood cells and blood (consolidation): fever, a productive cough (rust-coloured with pneumococcus), crackles, and sharp pleuritic pain when the inflamed pleura rubs on breathing. In older adults, new confusion may be the first or only sign.<br><br><b>Sepsis:</b> the body’s response to the infection injures its own tissues: the vessels dilate and leak, so the blood pressure falls and the pulse rises; poorly perfused tissue makes lactate; the brain is poorly perfused (new confusion).<br><br><b>Heart failure:</b> the heart cannot move the blood forward, so it backs up into the lungs (crackles, dyspnea) and the veins (jugular venous distension, ankle edema). Crackles alone do not tell infection from fluid; the nurse looks at the whole picture, which is why fluid boluses are given with the lungs checked during and after."
             }
           }
         ]
@@ -2507,7 +2507,7 @@
                 }
               ],
               "preamble": "",
-              "explanation": "Teaching that explains <i>why</i> (the pathogenesis and the client’s own risk factors) helps the client act on it. Pneumonia develops when microorganisms reach the alveoli and overcome the lung’s defences: the cough reflex, the mucus and cilia that sweep germs out, and the white cells. This client has two risk factors that weaken those defences: diabetes (high glucose impairs white cell function) and a 30 pack-year smoking history (damaged cilia). Age over 65 is a third. Vaccines (pneumococcal, influenza) prevent the most common causes, and the client’s pneumococcal vaccine status is unknown.<br><br>Cold or wet hair does not cause pneumonia. One episode does not give immunity. Stopping antibiotics early lets the infection return and encourages resistant bacteria."
+              "explanation": "Teaching that explains <i>why</i> (the pathogenesis and the client’s own risk factors) helps the client act on it. Pneumonia develops when microorganisms reach the alveoli and overcome the lung’s defences: the cough reflex, the mucus and cilia that clear microorganisms, and the white blood cells. This client has two risk factors that weaken those defences: diabetes (high glucose impairs white blood cell function) and a 30 pack-year smoking history (damaged cilia). Age over 65 is a third. Vaccines (pneumococcal, influenza) prevent the most common causes, and the client’s pneumococcal vaccine status is unknown.<br><br>Cold or wet hair does not cause pneumonia. One episode does not give immunity. Stopping antibiotics early lets the infection return and encourages resistant bacteria."
             }
           }
         ]
@@ -2549,7 +2549,7 @@
         "time": "1700"
       }
     ],
-    "authorReview": "New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use. RN-focus revision (Dec 2026): a delegation question (what to assign to a UCP during the bolus) was added to the 1130 checkpoint.",
+    "authorReview": "New scenario (stages 1–6). Stage 6 added the scoring details of the answer key: the assessment findings each assessment should mark (and findings that contradict the bedside), the IV-site findings, the accepted care-plan problems and priorities (gas exchange at 0845; shock or fluid volume at 1400), the diabetes educator referral, and the teaching topic, learners and teach-back; lisinopril at 0900 accepts given or held. Stage 5 added four clinical judgment checkpoints (0800 findings that need follow-up, 1100 sepsis and the first action, 1130 the next hour of care, 1845 evaluation), with rationales to review. Stage 4 added the afternoon to 1845 (vital signs, repeat lactate, oxygen weaned to 3 L/min, supper glucose and insulin, acetaminophen at 1430, ceftriaxone due 1830), the care plans and their evaluations, the interprofessional entries (respiratory therapy, pharmacy, dietitian, physiotherapy), the teaching need at 1500 and the ISBAR handoff; the answer-key care plans, teaching record, diabetes educator referral and handoff need review. Lisinopril at 0900 (BP 118/70 mm Hg, rising creatinine, poor intake): the key gives it per the hold parameter; holding it and telling the provider is also defensible, and both are accepted in the scoring. Clinical values, orders, the correction-insulin scale, the timeline and the charting tasks with their answer-key entries need clinician review before class use. RN-focus revision (Dec 2026): a delegation question (what to assign to a UCP during the bolus) was added to the 1130 checkpoint. Terminology (27 Dec 2026): everyday words were replaced with medical and nursing terms (for example erythema, edema, dyspnea, ecchymosis, epistaxis, urticaria, red blood cells); no finding, order, value or answer was changed.",
     "nursingNotes": [
       {
         "by": "Evening nurse",
@@ -2589,7 +2589,7 @@
         "day": 2,
         "role": "student",
         "task": "tp2",
-        "text": "The client reports being more short of breath. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called.",
+        "text": "The client reports being more dyspneic. T 38.9° C, P 118 beats/min, RR 28 breaths/min, BP 94/58 mm Hg, SpO₂ 89% on 2 L/min. Oxygen increased to 4 L/min per order; SpO₂ 93%. Head of the bed raised to 45°. Provider to be called.",
         "time": "1105"
       },
       {
@@ -2675,11 +2675,11 @@
         "sections": [
           [
             "Reason for admission",
-            "Cough, fever and shortness of breath for 3 days."
+            "Cough, fever and dyspnea for 3 days."
           ],
           [
             "History of present illness",
-            "The client is a 68-year-old with type 2 diabetes and hypertension who reports 3 days of cough with rust-coloured sputum, fever to 38.9° C at home, chills, right-sided chest pain on deep breathing and increasing shortness of breath. Oral intake has been poor for 2 days. No hospital stay or antibiotics in the past 90 days."
+            "The client is a 68-year-old with type 2 diabetes and hypertension who reports 3 days of cough with rust-coloured sputum, fever to 38.9° C at home, chills, right-sided chest pain on deep breathing and increasing dyspnea. Oral intake has been poor for 2 days. No hospital stay or antibiotics in the past 90 days."
           ],
           [
             "Past history",
@@ -2724,7 +2724,7 @@
         "sections": [
           [
             "Subjective",
-            "The client slept poorly because of coughing and is still short of breath with activity."
+            "The client slept poorly because of coughing and is still dyspneic with activity."
           ],
           [
             "Objective",
@@ -2753,7 +2753,7 @@
           ],
           [
             "Assessment",
-            "Possible sepsis from right lower lobe pneumonia, with low blood pressure and falling urine output."
+            "Possible sepsis from right lower lobe pneumonia, with hypotension and falling urine output."
           ],
           [
             "Plan",
@@ -2848,7 +2848,7 @@
       {
         "by": "Pharmacist",
         "day": 2,
-        "goal": "Safe doses while kidney function changes.",
+        "goal": "Safe doses while renal function changes.",
         "plan": "Estimated creatinine clearance about 70 mL/min: no change to ceftriaxone, azithromycin or enoxaparin. Acetaminophen maximum 3 g a day. Metformin stays on hold. Recheck if the creatinine keeps rising.",
         "time": "1000",
         "problem": "Creatinine up to 112 µmol/L; age 68.",

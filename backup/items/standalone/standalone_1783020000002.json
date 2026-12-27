@@ -42,7 +42,7 @@
         "explanation": "BPH is characterized by pathologic hyperplasia—an increase in the total number of cells in the transition (periurethral) zone of the prostate gland, driven predominantly by dihydrotestosterone (DHT) stimulation. As the transitional tissue expands, it compresses the prostatic urethra, leading to mechanical bladder outlet obstruction, urinary hesitancy, diminished stream caliber, nocturia, post-void dribbling, and incomplete bladder emptying with elevated post-void residual volume. BPH is a benign proliferative disorder and does not represent an obligatory malignant lesion."
       },
       "leftContent": {
-        "intro": "A 68-year-old male client visits the outpatient urology clinic and reports increasing difficulty voiding, waking 4 to 5 times a night to urinate, and a feeling that the bladder never empties completely.",
+        "intro": "A 68-year-old male client visits the outpatient urology clinic and reports increasing difficulty voiding, nocturia 4 to 5 times a night, and a feeling that the bladder never empties completely.",
         "tabs": [
           {
             "id": "tab_u2_2_uro",
@@ -53,9 +53,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T00:13:52.754Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the assessment are in full sentences, without he/she; the findings are the same.",
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the assessment are in full sentences, without he/she; the findings are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T00:15:00.000Z"
   }
 }

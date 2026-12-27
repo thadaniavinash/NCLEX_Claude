@@ -17,7 +17,7 @@
           "Triggering factor (hypoxia, dehydration, cold, or acidosis) lowers local oxygen tension in systemic capillaries",
           "Deoxygenated sickle hemoglobin (HbS) molecules polymerize into rigid, insoluble crystalline rod-like chains",
           "Erythrocytes deform into rigid, crescent-shaped sickle cells with increased membrane adherence",
-          "Inflexible sickled red cells adhere to vascular endothelium and aggregate, causing microvascular occlusion",
+          "Inflexible sickled red blood cells adhere to vascular endothelium and aggregate, causing microvascular occlusion",
           "Downstream tissue ischemia and cellular infarction occur, triggering intense inflammatory pain and necrosis"
         ],
         "preamble": "The hematology unit nurse is reviewing the pathophysiology of sickle cell crisis while planning care for an admitted client.",
@@ -35,9 +35,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T13:35:14.598Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Hemoglobin 6.8 g/dL (baseline 8.5)” → “Hemoglobin 68 g/L (baseline 85)”.\nChanged: “Hematocrit 21%” → “Hematocrit 0.21 L/L”.\nChanged: “Total Bilirubin 3.8 mg/dL” → “Total Bilirubin 65 µmol/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Assessment is tidied (the pain is in a full sentence); the values are the same.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Hemoglobin 6.8 g/dL (baseline 8.5)” → “Hemoglobin 68 g/L (baseline 85)”.\nChanged: “Hematocrit 21%” → “Hematocrit 0.21 L/L”.\nChanged: “Total Bilirubin 3.8 mg/dL” → “Total Bilirubin 65 µmol/L”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Admission Assessment is tidied (the pain is in a full sentence); the values are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T14:30:00.000Z"
   }
 }

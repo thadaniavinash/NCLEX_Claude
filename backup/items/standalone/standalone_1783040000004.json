@@ -70,7 +70,7 @@
         "explanation": "Febrile neutropenia (fever ≥ 38.3° C or ≥ 38.0° C sustained for 1 hour with ANC < 0.5 × 10⁹/L) is a medical emergency requiring rapid intervention to prevent overwhelming sepsis and septic shock. Key nursing actions include immediately obtaining blood cultures (at least two sets, including central line lumens and peripheral stick) prior to starting antibiotics, followed by prompt administration of prescribed broad-spectrum antipseudomonal IV antibiotics (e.g., cefepime or piperacillin-tazobactam) within 60 minutes of arrival. Rectal temperatures and NSAIDs/aspirin are strictly contraindicated (due to mucosal trauma/bleeding risk). Monitoring includes serial vital signs (temperature, BP) and serial CBC with ANC."
       },
       "leftContent": {
-        "intro": "A 54-year-old client undergoing induction chemotherapy for acute myeloid leukemia presents on post-chemotherapy day 10 with chills, shaking rigors, and lightheadedness.",
+        "intro": "A 54-year-old client undergoing induction chemotherapy for acute myeloid leukemia presents on post-chemotherapy day 10 with chills, rigors, and lightheadedness.",
         "tabs": [
           {
             "id": "tab_u4_4_vitals",
@@ -81,9 +81,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T14:22:54.562Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “(800/mcL)” → removed.\nChanged: “= 120/mcL” → “= 0.12 × 10⁹/L”.\nChanged: “Hemoglobin 9.1 g/dL” → “Hemoglobin 91 g/L”.\nChanged: “Platelets 45,000/mcL” → “Platelets 45 × 10⁹/L”.\nChanged: “ANC < 500 cells/mcL” → “ANC < 0.5 × 10⁹/L”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Vital Signs & CBC tab is tidied (“10^9/L” is now 10⁹/L); the values are the same.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “(800/mcL)” → removed.\nChanged: “= 120/mcL” → “= 0.12 × 10⁹/L”.\nChanged: “Hemoglobin 9.1 g/dL” → “Hemoglobin 91 g/L”.\nChanged: “Platelets 45,000/mcL” → “Platelets 45 × 10⁹/L”.\nChanged: “ANC < 500 cells/mcL” → “ANC < 0.5 × 10⁹/L”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe Vital Signs & CBC tab is tidied (“10^9/L” is now 10⁹/L); the values are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T14:25:00.000Z"
   }
 }

@@ -37,7 +37,7 @@
             "correct": true
           },
           {
-            "text": "Cough and runny nose for 5 days",
+            "text": "Cough and rhinorrhea (runny nose) for 5 days",
             "correct": false
           },
           {
@@ -46,7 +46,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "<b>Follow up now:</b><br>• <b>Drowsiness and disorientation (Option 3):</b> the brain is affected by dehydration, acidosis or poor perfusion. The client may not protect the airway while vomiting and may fall.<br>• <b>Fast pulse and low blood pressure (Options 4 and 5):</b> large fluid losses from urine and vomiting have lowered the circulating volume, and the heart is trying to compensate.<br>• <b>Deep, fast breathing (Option 8):</b> with clear lungs and a fruity breath odour, this suggests Kussmaul respirations, the body’s attempt to blow off acid as carbon dioxide.<br>• <b>Very high glucose (Option 6):</b> with weeks of thirst and frequent urination, it points to new diabetes with diabetic ketoacidosis.<br>• <b>Possible pregnancy (Option 2):</b> an ectopic pregnancy can also cause abdominal pain and shock, and pregnancy changes the choice of medications and imaging, so a pregnancy test is needed early.<br><br><b>Can wait:</b> a mild respiratory infection (Option 7) may have triggered the crisis, but it does not threaten life at this moment. A soft abdomen without guarding (Option 1) is reassuring; the abdominal pain is reassessed as the client is treated.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka.svg\" alt=\"Flow chart: no insulin leads to dehydration and shock on one side, ketones and Kussmaul breathing on the other.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where each finding comes from.</figcaption></figure>"
+        "explanation": "<b>Follow up now:</b><br>• <b>Drowsiness and disorientation (Option 3):</b> the brain is affected by dehydration, acidosis or poor perfusion. The client may not protect the airway while vomiting and may fall.<br>• <b>Tachycardia and hypotension (Options 4 and 5):</b> large fluid losses from urine and vomiting have lowered the circulating volume, and the heart is trying to compensate.<br>• <b>Deep, rapid (Kussmaul) respirations (Option 8):</b> with clear lungs and a fruity breath odour, this suggests Kussmaul respirations, the body’s attempt to blow off acid as carbon dioxide.<br>• <b>Very high glucose (Option 6):</b> with weeks of polydipsia and polyuria, it points to new diabetes with diabetic ketoacidosis.<br>• <b>Possible pregnancy (Option 2):</b> an ectopic pregnancy can also cause abdominal pain and shock, and pregnancy changes the choice of medications and imaging, so a pregnancy test is needed early.<br><br><b>Can wait:</b> a mild respiratory infection (Option 7) may have triggered the crisis, but it does not threaten life at this moment. A soft abdomen without guarding (Option 1) is reassuring; the abdominal pain is reassessed as the client is treated.<p><b>Pathophysiology</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka.svg\" alt=\"Flow chart: insulin deficiency leads to osmotic diuresis, dehydration and shock on one side, ketoacidosis and Kussmaul respirations on the other.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The origin of each clinical manifestation.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -58,12 +58,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -98,7 +98,7 @@
               ]
             },
             {
-              "text": "Fast pulse",
+              "text": "Tachycardia",
               "correctIndex": 0,
               "correctIndices": [
                 0,
@@ -107,7 +107,7 @@
               ]
             },
             {
-              "text": "Weeks of thirst and frequent urination",
+              "text": "Weeks of polydipsia and polyuria",
               "correctIndex": 0,
               "correctIndices": [
                 0
@@ -123,7 +123,7 @@
               ]
             },
             {
-              "text": "Fast breathing",
+              "text": "Tachypnea",
               "correctIndex": 0,
               "correctIndices": [
                 0,
@@ -140,7 +140,7 @@
           "firstColumnHeader": "Finding"
         },
         "preamble": "",
-        "explanation": "<b>Diabetic ketoacidosis (DKA):</b> without insulin, glucose cannot enter most cells and builds up in the blood. The extra glucose pulls water into the urine, causing frequent urination, thirst and dehydration, and the pulse speeds up. The body burns fat instead and produces ketones, which are acids; they cause vomiting, abdominal pain and deep, fast breathing.<br><br><b>Ruptured appendix:</b> pain usually starts near the umbilicus and moves to the right lower quadrant, often with vomiting. After rupture, infection spreads in the abdomen, and the fever, pain and early sepsis raise the pulse and the respiratory rate.<br><br><b>Ruptured ectopic pregnancy:</b> bleeding into the abdomen causes pain, sometimes felt in the shoulder. Blood loss raises the pulse and the respiratory rate, and nausea or vomiting may be present.<br><br><b>What sets DKA apart:</b> the very high glucose and the weeks of thirst and frequent urination. The other findings overlap, so the nurse keeps assessing for all three until the results are back.<p><b>See the difference</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/belly-three.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/belly-three.svg\" alt=\"Three abdomens: pain all over in DKA, lower right in appendicitis, one low side in ectopic pregnancy.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where the pain is.</figcaption></figure>"
+        "explanation": "<b>Diabetic ketoacidosis (DKA):</b> without insulin, glucose cannot enter most cells and accumulates in the blood. The extra glucose pulls water into the urine, causing polyuria, polydipsia and dehydration, and tachycardia develops. The body burns fat instead and produces ketones, which are acids; they cause vomiting, abdominal pain and deep, rapid (Kussmaul) respirations.<br><br><b>Ruptured appendix:</b> pain usually starts near the umbilicus and moves to the right lower quadrant, often with vomiting. After rupture, infection spreads in the abdomen, and the fever, pain and early sepsis raise the pulse and the respiratory rate.<br><br><b>Ruptured ectopic pregnancy:</b> bleeding into the abdomen causes pain, sometimes felt in the shoulder. Blood loss raises the pulse and the respiratory rate, and nausea or vomiting may be present.<br><br><b>What sets DKA apart:</b> the very high glucose and the weeks of polydipsia and polyuria. The other findings overlap, so the nurse keeps assessing for all three until the results are back.<p><b>Differential assessment</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/belly-three.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/belly-three.svg\" alt=\"Three abdomens: diffuse pain in DKA, right lower quadrant in appendicitis, unilateral pelvic pain in ectopic pregnancy.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Location of the pain.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -152,12 +152,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -213,7 +213,7 @@
           ]
         },
         "preamble": "",
-        "explanation": "<b>Hypovolemic shock from fluid loss:</b> weeks of heavy urination and a day of vomiting have emptied the circulation. The <b>vital signs</b> show it: P 132 beats/min and BP 86/54 mm Hg, supported by dry mucous membranes and a capillary refill of 4 seconds.<br><br><b>Less likely:</b> peritonitis usually makes the abdomen rigid and very tender, and this abdomen is soft. Bleeding from an ectopic pregnancy is possible until the pregnancy test is back, but it would not explain the glucose level or the weeks of thirst. Abdominal pain and a late period do not by themselves show how well the client is perfusing."
+        "explanation": "<b>Hypovolemic shock from fluid loss:</b> weeks of polyuria and a day of vomiting have depleted the circulating volume. The <b>vital signs</b> show it: P 132 beats/min and BP 86/54 mm Hg, supported by dry mucous membranes and a capillary refill of 4 seconds.<br><br><b>Less likely:</b> peritonitis usually makes the abdomen rigid and very tender, and this abdomen is soft. Bleeding from an ectopic pregnancy is possible until the pregnancy test is back, but it would not explain the glucose level or the weeks of polydipsia. Abdominal pain and a late period do not by themselves show how well the client is perfusing."
       },
       "leftContent": {
         "tabs": [
@@ -225,12 +225,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -280,7 +280,7 @@
           "firstColumnHeader": "Potential Order"
         },
         "preamble": "The nurse has reviewed the Laboratory Results from 1040. The client is diagnosed with diabetic ketoacidosis.",
-        "explanation": "<b>Expected:</b> an insulin infusion stops ketone production and lowers the glucose gradually. The glucose is checked every hour to guide the infusion and to find hypoglycemia early. Insulin and the correction of acidosis move potassium back into the cells, so the level can fall quickly; frequent electrolytes and heart monitoring detect this before a dysrhythmia occurs.<br><br><b>Not expected:</b> the potassium of 5.6 mmol/L is misleading. Acidosis and the lack of insulin have moved potassium out of the cells, while the body’s total supply has been lost in the urine; a medication that removes potassium could cause dangerous hypokalemia. Dextrose is not needed while the glucose is 32.6 mmol/L. It is usually added later, when the glucose has fallen to about 14 mmol/L, so that the insulin can continue until the ketones have cleared.<br><br><b>Nursing focus:</b> before starting the insulin infusion, the nurse checks the potassium result and questions the order if the potassium is low (below about 3.5 mmol/L).<p><b>The right order</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka-care.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka-care.svg\" alt=\"Timeline of DKA care: fluid, potassium, insulin, dextrose, then subcutaneous insulin.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why dextrose is not started now.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka-potassium.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka-potassium.svg\" alt=\"Two cells: before insulin, potassium is outside; after insulin, it moves into the cell and the blood level falls.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why potassium is checked every 2 to 4 hours.</figcaption></figure>"
+        "explanation": "<b>Expected:</b> an insulin infusion stops ketone production and lowers the glucose gradually. The glucose is checked every hour to guide the infusion and to find hypoglycemia early. Insulin and the correction of acidosis move potassium back into the cells, so the level can fall quickly; frequent electrolytes and heart monitoring detect this before a dysrhythmia occurs.<br><br><b>Not expected:</b> the potassium of 5.6 mmol/L is misleading. Acidosis and the lack of insulin have moved potassium out of the cells, while the body’s total supply has been lost in the urine; a medication that removes potassium could cause dangerous hypokalemia. Dextrose is not needed while the glucose is 32.6 mmol/L. It is usually added later, when the glucose has fallen to about 14 mmol/L, so that the insulin can continue until the ketones have cleared.<br><br><b>Nursing focus:</b> before starting the insulin infusion, the nurse checks the potassium result and questions the order if the potassium is low (below about 3.5 mmol/L).<p><b>Sequence of care</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka-care.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka-care.svg\" alt=\"Timeline of DKA care: fluid, potassium, insulin, dextrose, then subcutaneous insulin.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why dextrose is not indicated yet.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dka-potassium.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dka-potassium.svg\" alt=\"Two cells: before insulin, potassium is extracellular; after insulin, it shifts into the cell and the serum level falls.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Rationale for measuring potassium every 2 to 4 hours.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -292,12 +292,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -319,7 +319,7 @@
         "stem": "Click to highlight the order that the nurse should carry out <b>first</b>.",
         "type": "highlight",
         "preamble": "The nurse has reviewed the Orders from 1050. IV access is in place.",
-        "explanation": "<b>First: the 0.9% sodium chloride bolus.</b> The client is in or close to hypovolemic shock (P 132 beats/min, BP 86/54 mm Hg). Rapid isotonic fluid restores the circulation, and it also starts to lower the glucose by dilution and by letting the kidneys clear more of it.<br><br><b>Then:</b><br>• <b>Insulin infusion:</b> essential, but given after fluids are running and the potassium has been checked. Insulin moves glucose and water into the cells, which could lower the blood pressure further in a client who has not had fluids.<br>• <b>Hourly glucose:</b> a value was obtained a few minutes ago.<br>• <b>NPO:</b> protects a drowsy, vomiting client from aspiration; it does not correct the shock.<br>• <b>Sodium chloride 250 mL/h:</b> continues after the bolus.<br>• <b>Dextrose 50%:</b> only if hypoglycemia occurs.",
+        "explanation": "<b>First: the 0.9% sodium chloride bolus.</b> The client is in or close to hypovolemic shock (P 132 beats/min, BP 86/54 mm Hg). Rapid isotonic fluid restores the circulation, and it also starts to lower the glucose by dilution and by increasing its renal clearance.<br><br><b>Then:</b><br>• <b>Insulin infusion:</b> essential, but given after fluids are running and the potassium has been checked. Insulin moves glucose and water into the cells, which could lower the blood pressure further in a client who has not had fluids.<br>• <b>Hourly glucose:</b> a value was obtained a few minutes ago.<br>• <b>NPO:</b> protects a drowsy, vomiting client from aspiration; it does not correct the shock.<br>• <b>Sodium chloride 250 mL/h:</b> continues after the bolus.<br>• <b>Dextrose 50%:</b> only if hypoglycemia occurs.",
         "maxCorrectSelections": 1,
         "highlightTabs": [
           {
@@ -365,12 +365,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -419,7 +419,7 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses’ Notes from Day 4 1000.",
-        "explanation": "<b>Effective teaching:</b> illness releases stress hormones that raise the glucose and make insulin work less well, so ketones can form within hours.<br>• Testing for ketones when the glucose stays high (Option 4) finds ketoacidosis early.<br>• Checking the glucose every 2 to 4 hours (Option 5) shows whether the insulin dose needs adjusting.<br>• Drinking fluids often (Option 1) prevents dehydration and helps the kidneys clear glucose and ketones.<br><br><b>More teaching is needed:</b><br>• Skipping insulin (Option 2) is a common cause of ketoacidosis. In type 1 diabetes the body makes no insulin, so insulin is always needed, even when the client is not eating; the dose may change.<br>• Cutting out carbohydrates (Option 3) makes the body burn more fat and produce more ketones. If solid food is not tolerated, the client takes carbohydrates as fluids, such as juice or regular soft drinks.<br><br>The client should call the health care provider or go to the emergency department for vomiting that does not stop, moderate or large ketones, or a glucose that stays high.<p><b>Memory aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sick-day.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sick-day.svg\" alt=\"SICK: sugar, insulin, carbohydrates and fluids, ketones.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Four rules for the refrigerator door.</figcaption></figure>"
+        "explanation": "<b>Effective teaching:</b> illness releases stress hormones that raise the glucose and make insulin work less well, so ketones can form within hours.<br>• Testing for ketones when the glucose stays high (Option 4) finds ketoacidosis early.<br>• Checking the glucose every 2 to 4 hours (Option 5) shows whether the insulin dose needs adjusting.<br>• Drinking fluids often (Option 1) prevents dehydration and helps the kidneys clear glucose and ketones.<br><br><b>More teaching is needed:</b><br>• Skipping insulin (Option 2) is a common cause of ketoacidosis. In type 1 diabetes the body makes no insulin, so insulin is always needed, even when the client is not eating; the dose may change.<br>• Cutting out carbohydrates (Option 3) makes the body burn more fat and produce more ketones. If solid food is not tolerated, the client takes carbohydrates as fluids, such as juice or regular soft drinks.<br><br>The client should call the health care provider or go to the emergency department for vomiting that does not stop, moderate or large ketones, or a glucose that stays high.<p><b>Memory aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sick-day.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sick-day.svg\" alt=\"SICK: sugar, insulin, carbohydrates and fluids, ketones.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Four sick day rules.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -431,12 +431,12 @@
           {
             "id": "hh",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and a runny nose for 5 days. For the past 6 weeks the client has been very thirsty and has passed large amounts of urine, including at night.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
+            "content": "<p><b>Reason for visit:</b> Vomiting and weakness since yesterday. The client has vomited 5 times and reports a steady ache over the whole abdomen, rated 4/10.</p><p><b>Recent health:</b> The client reports a cough and rhinorrhea (runny nose) for 5 days. For the past 6 weeks the client has had polydipsia (excessive thirst) and polyuria (large urine volumes), including nocturia.</p><p><b>Reproductive history:</b> The last menstrual period was 7 weeks ago. The client has not taken a pregnancy test.</p><p><b>Medical history and medications:</b> No known health problems and no regular medications. A sibling has type 1 diabetes mellitus.</p><p><b>Social history:</b> The client does not smoke, drink alcohol or use other substances.</p>"
           },
           {
             "id": "pa",
             "title": "Physical Assessment",
-            "content": "<p><b>Neurologic:</b> The client is sleepy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
+            "content": "<p><b>Neurologic:</b> The client is drowsy, wakes to voice, and is oriented to person and place but not to time.</p><p><b>Respiratory:</b> Breathing is deep and fast, and the breath has a fruity odour. Breath sounds are clear.</p><p><b>Cardiovascular:</b> The skin and mucous membranes are dry. Capillary refill is 4 seconds.</p><p><b>Gastrointestinal:</b> The abdomen is soft, with no guarding or rebound tenderness. Bowel sounds are present.</p>"
           },
           {
             "id": "vs",
@@ -459,11 +459,11 @@
     }
   ],
   "disorder": "Unit 11 (Endocrine Disorders)",
-  "description": "A 22-year-old client with weeks of thirst and frequent urination who arrives vomiting and drowsy in diabetic ketoacidosis, from recognition through fluid resuscitation and insulin therapy to sick-day teaching.",
+  "description": "A 22-year-old client with weeks of polydipsia and polyuria who arrives vomiting and drowsy in diabetic ketoacidosis, from recognition through fluid resuscitation and insulin therapy to sick-day teaching.",
   "availability": "all",
-  "updatedAt": "2026-12-27T04:35:08.158Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 4, 6. Answer keys, options and charts were not changed.",
+    "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe whole case study was rewritten in our own words (chart, questions, options and rationales) because the earlier wording resembled a commercial question bank. The six steps, question types and teaching points are the same; the client’s details and values are new. Bicarbonate, pH, ketone and pregnancy test results were added.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 4, 6. Answer keys, options and charts were not changed. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-27T20:00:00.000Z"
   }
 }

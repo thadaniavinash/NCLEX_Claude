@@ -42,7 +42,7 @@
         "explanation": "Impetigo is a highly contagious, superficial bacterial skin infection localized to the epidermis, most commonly caused by Staphylococcus aureus and/or Group A Streptococcus (Streptococcus pyogenes). It begins as small erythematous macules that evolve into thin-walled vesicles and pustules. These rupture easily, leaving an exudative red base that dries to form characteristic thick, golden-yellow 'honey-colored' crusts, commonly around the mouth and nares. Pruritus is common, prompting scratching that facilitates autoinoculation to other body sites. Because it is confined to the epidermis above the basement membrane, it resolves without scarring unless secondarily infected. It does not cause fascial necrosis or gas gangrene."
       },
       "leftContent": {
-        "intro": "A 4-year-old child who attends daycare has had sores around the mouth and nose for 4 days, and they are getting worse.",
+        "intro": "A 4-year-old child who attends daycare has had lesions around the mouth and nose for 4 days, and they are worsening.",
         "tabs": [
           {
             "id": "tab_u5_2_derm",
@@ -53,9 +53,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T16:11:03.388Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermatological Exam tab are in full sentences; the findings are the same.",
+    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermatological Exam tab are in full sentences; the findings are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T15:30:00.000Z"
   }
 }

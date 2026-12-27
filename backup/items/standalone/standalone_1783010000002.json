@@ -39,15 +39,15 @@
           {
             "id": "tab_u1_2_triage",
             "title": "Triage Intake",
-            "content": "<p><b>Reason for visit:</b> The client reports severe shortness of breath and chest soreness that is worse with breathing.</p><p><b>Vital signs:</b> T 37.8° C, P 108 beats/min, RR 26 breaths/min, BP 142/86 mm Hg, SpO<sub>2</sub> 89% on room air</p><p><b>Physical assessment:</b> The client is breathing rapidly, with intercostal retractions. Coarse expiratory wheezes are heard on both sides.</p>"
+            "content": "<p><b>Reason for visit:</b> The client reports severe dyspnea and chest soreness that is worse with breathing.</p><p><b>Vital signs:</b> T 37.8° C, P 108 beats/min, RR 26 breaths/min, BP 142/86 mm Hg, SpO<sub>2</sub> 89% on room air</p><p><b>Physical assessment:</b> The client is tachypneic, with intercostal retractions. Coarse expiratory wheezes are heard on both sides.</p>"
           }
         ]
       }
     }
   ],
-  "updatedAt": "2026-12-25T22:05:12.111Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe triage notes and the answer choices are in full sentences; the facts are the same.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe triage notes and the answer choices are in full sentences; the facts are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-25T23:30:00.000Z"
   }
 }

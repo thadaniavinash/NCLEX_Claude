@@ -34,7 +34,7 @@
         "explanation": "Approximately 40–50% of children with Down syndrome have congenital heart defects, most commonly an endocardial cushion defect / complete atrioventricular (AV) septal defect. As pulmonary vascular resistance naturally drops in the first 2 to 4 months of life, massive left-to-right shunting develops, causing high pulmonary blood flow, tachypnea, feeding diaphoresis, poor weight gain (failure to thrive), and hepatomegaly from congestive heart failure. The data trend shows worsening tachypnea, elevated BNP, poor weight velocity, and hepatomegaly consistent with AVSD heart failure."
       },
       "leftContent": {
-        "intro": "A 4-month-old infant with karyotype-confirmed Trisomy 21 (47,XY,+21) is brought for routine monitoring. Parents report the infant feeds slowly, sweats profusely around the forehead during bottle feedings, and breathes very fast.",
+        "intro": "A 4-month-old infant with karyotype-confirmed Trisomy 21 (47,XY,+21) is brought for routine monitoring. Parents report the infant feeds slowly, has profuse diaphoresis of the forehead during bottle feedings, and is tachypneic.",
         "tabs": [
           {
             "id": "tab_u3_9_trend",
@@ -45,9 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “poor weight velocity, and cardiomegaly consistent” → “poor weight velocity, and hepatomegaly consistent”.",
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “poor weight velocity, and cardiomegaly consistent” → “poor weight velocity, and hepatomegaly consistent”. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-25"
   }
 }

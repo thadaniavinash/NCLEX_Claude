@@ -20,17 +20,17 @@
             "correct": false
           },
           {
-            "text": "5-year-old child with Ewing sarcoma who is receiving external radiation and the irradiated area appears reddened",
+            "text": "5-year-old child with Ewing sarcoma who is receiving external radiation and the irradiated area appears erythematous",
             "correct": false
           },
           {
-            "text": "6-year-old child with a right long-leg cast whose toes on the affected extremity are swollen and cool to the touch",
+            "text": "6-year-old child with a right long-leg cast whose toes on the affected extremity are edematous and cool to the touch",
             "correct": true
           }
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse in a community-based setting has received the following telephone messages.",
-        "explanation": "Swollen, cool toes distal to a cast (Option 4) are signs of neurovascular compromise and possible compartment syndrome from a cast that is too tight, an urgent, limb-threatening complication requiring the first callback. Irritability when awakened for periodic neuro checks after a concussion (Option 1) is an expected part of monitoring, and being arousable is a reassuring sign. Thin yellow drainage and spreading perioral/nasal eruptions (Option 2) are the expected clinical picture of impetigo contagiosa. Redness of the skin in an irradiated area (Option 3) is an expected, anticipated side effect of external radiation therapy."
+        "explanation": "Edematous, cool toes distal to a cast (Option 4) are signs of neurovascular compromise and possible compartment syndrome from a cast that is too tight, an urgent, limb-threatening complication requiring the first callback. Irritability when awakened for periodic neuro checks after a concussion (Option 1) is an expected part of monitoring, and being arousable is a reassuring sign. Thin yellow drainage and spreading perioral/nasal eruptions (Option 2) are the expected clinical picture of impetigo contagiosa. Erythema of the skin in an irradiated area (Option 3) is an expected, anticipated side effect of external radiation therapy."
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "authorReview": {
+    "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-27T00:00:00.000Z"
+  }
 }

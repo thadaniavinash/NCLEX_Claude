@@ -71,19 +71,19 @@
         },
         "footnote": "Adapted from the Maryland Next Gen NCLEX Test Bank Project, University of Maryland School of Nursing: &ldquo;HIV with an Opportunistic Infection&rdquo; medical-surgical faculty case study, stand-alone trend (Denyce Watties-Daniels, DNP, RN, Coppin State University, September 1, 2022). Available at https://www.nursing.umaryland.edu/mnwc/initiatives/nextgen-nclex/nextgen-nclex-library/ (Faculty Case Studies).",
         "preamble": "The nurse reassesses the client on day 2.",
-        "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer short of breath, and the pain has resolved.<br>The blood pressure has changed little (138/86 mm Hg on day 1 and 134/80 mm Hg on day 2)."
+        "explanation": "On admission, the client&rsquo;s temperature, pulse, and respirations were elevated and the pulse oximetry reading was low. On day 2, the temperature, pulse, and pulse oximetry reading are within normal limits, the respiratory rate is lower, the cough has decreased, the client is no longer dyspneic, and the pain has resolved.<br>The blood pressure has changed little (138/86 mm Hg on day 1 and 134/80 mm Hg on day 2)."
       },
       "leftContent": {
         "tabs": [
           {
             "id": "nn_umd14t",
             "title": "Nurses' Notes",
-            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed, and vital signs were taken. Oxygen and antibiotics were started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client is resting in bed and sleeping at intervals. The client has a frequent dry cough. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client is afebrile. The lungs are slightly congested. The client has no shortness of breath and is coughing less frequently. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p>"
+            "content": "<p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1100:</span><span class=\"nurse-note-text\">The client was admitted with respiratory distress. The health history and physical assessment were completed, and vital signs were taken. Oxygen and antibiotics were started.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 1 1500:</span><span class=\"nurse-note-text\">The client is resting in bed and sleeping at intervals. The client has a frequent dry cough. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p><p class=\"nurse-note-row\"><span class=\"nurse-note-time\">Day 2 0800:</span><span class=\"nurse-note-text\">The client is afebrile. The lungs are slightly congested. The client has no dyspnea and is coughing less frequently. The skin is warm and dry. An IV of 0.9% sodium chloride is infusing in the right arm at 75 mL/hr.</span></p>"
           },
           {
             "id": "hx_nn_1",
             "title": "Health History",
-            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and shortness of breath. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
+            "content": "<p><b>Reason for visit:</b> The client reports a dry cough, fever, fatigue, and dyspnea. The symptoms did not improve after 3 days of over-the-counter medications.</p><p><b>Medical history:</b> The client has been HIV positive for 3 years.</p><p><b>Medications:</b> The client has taken antiretroviral medications since the diagnosis of HIV but recently stopped taking them after being laid off from a job.</p>"
           },
           {
             "id": "pa_nn_1",
@@ -104,9 +104,9 @@
   "description": "Stand-alone trend for University of Maryland - CS14 (HIV with Pneumocystis pneumonia): response to treatment by day 2.",
   "availability": "all",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T02:53:33.552Z",
+  "updatedAt": "2026-12-27T18:17:31.829Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The rationale called a blood pressure of 138/86 mm Hg “within normal limits”; it now says that the blood pressure has changed little. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The rationale called a blood pressure of 138/86 mm Hg “within normal limits”; it now says that the blood pressure has changed little. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
     "flaggedAt": "2026-12-26T20:30:00.000Z"
   }
 }

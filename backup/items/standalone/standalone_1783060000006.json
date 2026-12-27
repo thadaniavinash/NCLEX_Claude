@@ -16,7 +16,7 @@
             "correct": true
           },
           {
-            "text": "a swollen, red joint",
+            "text": "an edematous, erythematous joint",
             "correct": true
           },
           {
@@ -38,7 +38,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing a client with suspected gout.",
-        "explanation": "An elevated serum uric acid level (hyperuricemia), a swollen and red joint, and pain with movement of the affected joint are all classic gout findings, reflecting acute monoarticular inflammatory arthritis from urate crystal deposition. Fatigue is a nonspecific finding not characteristic of gout. Gout causes a warm, not cool, joint, so extremities cool to touch (Option 4) do not support the diagnosis. Dairy intolerance (Option 6) is unrelated to gout."
+        "explanation": "An elevated serum uric acid level (hyperuricemia), a swollen, erythematous joint, and pain with movement of the affected joint are all classic gout findings, reflecting acute monoarticular inflammatory arthritis from urate crystal deposition. Fatigue is a nonspecific finding not characteristic of gout. Gout causes a warm, not cool, joint, so extremities cool to touch (Option 4) do not support the diagnosis. Dairy intolerance (Option 6) is unrelated to gout."
       },
       "leftContent": {
         "tabs": [],
@@ -47,5 +47,10 @@
     }
   ],
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "authorReview": {
+    "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-27T00:00:00.000Z"
+  }
 }
