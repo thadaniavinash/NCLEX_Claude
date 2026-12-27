@@ -33,7 +33,7 @@
           }
         ],
         "preamble": "The nurse has reviewed the Nurses' Notes and the Vital Signs.",
-        "explanation": "Signs are clinical manifestations that can be objectively measured by the nurse. Symptoms are clinical manifestations that can only be described by the client (and cannot be objectively measured by the nurse)."
+        "explanation": "Signs are clinical manifestations that can be objectively measured by the nurse. Symptoms are clinical manifestations that can only be described by the client (and cannot be objectively measured by the nurse).<p><b>Sort them quickly</b></p><p>Ask: “Could I see, hear or measure this without the client telling me?” If yes, it is a sign.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1c1-signs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1c1-signs.svg\" alt=\"Two columns. Signs: vomiting, loose stools, temperature 37.8 degrees, pulse 102, dry lips. Symptoms: nausea, cramping, fatigue, pain.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Signs and symptoms in this case.</figcaption></figure><p>Vomiting is a sign because it can be seen. Nausea is a symptom because only the client can feel it. The two often come together, so they are easy to mix up.</p>"
       },
       "leftContent": {
         "tabs": [
@@ -135,7 +135,7 @@
           }
         ],
         "preamble": "On Tuesday morning, the campus clinic nurse reviews the clinic log and contacts the residence. The nurse has reviewed the Epidemiologic Data. The cause of the illness has not been confirmed.",
-        "explanation": "The incubation period is the time from exposure to symptom onset. Incidence refers to new cases during a specified period. Prevalence refers to all current cases at a point in time or during a defined period."
+        "explanation": "The incubation period is the time from exposure to symptom onset. Incidence refers to new cases during a specified period. Prevalence refers to all current cases at a point in time or during a defined period.<p><b>Picture it</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1-bathtub.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1-bathtub.svg\" alt=\"A bathtub. The tap is incidence, 12 new cases. The water is prevalence, 13 students ill now. The drains are recovery and death.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The bathtub picture of incidence and prevalence, used in epidemiology.</figcaption></figure><ul><li><b>Incubation period:</b> 8 to 20 hours from the shared dinner to the first symptoms.</li><li><b>Incidence (12):</b> only the new cases since Monday.</li><li><b>Prevalence (13):</b> the 12 new cases plus the first client.</li></ul>"
       },
       "leftContent": {
         "tabs": [
@@ -182,7 +182,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "The observed number exceeds the expected number in a defined place and time, and many affected students share an exposure. This supports prioritizing a possible outbreak for investigation. A hypothesis guides action but is not the same as a confirmed diagnosis."
+        "explanation": "The observed number exceeds the expected number in a defined place and time, and many affected students share an exposure. This supports prioritizing a possible outbreak for investigation. A hypothesis guides action but is not the same as a confirmed diagnosis.<p><b>Why this is an outbreak</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1c1-spread.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1c1-spread.svg\" alt=\"Table of endemic, outbreak, epidemic and pandemic with meanings and examples.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">How far and how many: four words that are often confused.</figcaption></figure><p><b>Why not the other choices</b></p><ul><li><b>A final diagnosis from symptoms alone:</b> many germs and toxins cause vomiting and diarrhea. Testing is still pending.</li><li><b>A pandemic:</b> this affects one residence, not many countries.</li><li><b>Unrelated cases:</b> a shared place, time and meal link them. Nurses act on the pattern before the cause is known.</li></ul>"
       },
       "leftContent": {
         "tabs": [
@@ -264,7 +264,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "Primary prevention is the elimination of risk factors for the development of the disease/condition. Secondary prevention is the early detection/screening of the disease/condition. Tertiary prevention is any nursing/medical intervention once the disease/condition develops."
+        "explanation": "Primary prevention is the elimination of risk factors for the development of the disease/condition. Secondary prevention is the early detection/screening of the disease/condition. Tertiary prevention is any nursing/medical intervention once the disease/condition develops.<p><b>Picture it</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1c1-prevention.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1c1-prevention.svg\" alt=\"Primary prevention: hand hygiene and cleaning. Secondary: finding new cases early. Tertiary: follow-up for students who are ill.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The three levels of prevention, with the actions in this case.</figcaption></figure><p>Memory aid: <b>P</b>rimary = <b>P</b>revent, <b>S</b>econdary = <b>S</b>creen, <b>T</b>ertiary = <b>T</b>reat.</p>"
       },
       "leftContent": {
         "tabs": [
@@ -319,7 +319,7 @@
           }
         ],
         "preamble": "",
-        "explanation": "These interventions implement surveillance, prevention, early assessment, client education, and communication within agency/public-health policies. The nurse should not claim an unconfirmed cause or stop monitoring after a single client starts to improve."
+        "explanation": "These interventions implement surveillance, prevention, early assessment, client education, and communication within agency/public-health policies. The nurse should not claim an unconfirmed cause or stop monitoring after a single client starts to improve.<p><b>The steps in order</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1c1-response.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1c1-response.svg\" alt=\"Flow chart: notice, report, protect others and care for the ill, keep the log, name the cause only when confirmed.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The nurse’s part in a possible outbreak.</figcaption></figure><p><b>Why not the other choices</b></p><ul><li><b>Stopping surveillance</b> when one student feels better would miss new cases during the incubation period.</li><li><b>Announcing a final cause</b> before testing is complete could spread wrong information and delay the right control measures.</li></ul>"
       },
       "leftContent": {
         "tabs": [
@@ -374,7 +374,7 @@
           }
         ],
         "preamble": "The nurse has reviewed the Follow-Up Data (After 7 Days).",
-        "explanation": "Based on the follow-up data, the incidence is zero since there are no new cases. Since only two students are currently ill, the prevalence has also decreased. Morbidity is the presence of a disease state and since only two students are currently symptomatic, it has decreased. Since the incidence, prevalence, and morbidity have decreased, the interventions most likely have been effective. Etiology is the cause of a disease and has no relationship to the incidence of the disease. Prevalence is not zero because two students currently have the disease."
+        "explanation": "Based on the follow-up data, the incidence is zero since there are no new cases. Since only two students are currently ill, the prevalence has also decreased. Morbidity is the presence of a disease state and since only two students are currently symptomatic, it has decreased. Since the incidence, prevalence, and morbidity have decreased, the interventions most likely have been effective. Etiology is the cause of a disease and has no relationship to the incidence of the disease. Prevalence is not zero because two students currently have the disease.<p><b>Compare the numbers</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u1c1-followup.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u1c1-followup.svg\" alt=\"Table comparing the peak with day 7: incidence 12 to 0, prevalence 13 to 2, morbidity lower, no deaths.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Peak and follow-up side by side.</figcaption></figure>"
       },
       "leftContent": {
         "tabs": [
@@ -406,9 +406,9 @@
   "disorder": "Unit 1 (Introduction to Pathophysiology)",
   "description": "A case study for formative review of NURS 1017 Unit 1",
   "availability": "all",
-  "updatedAt": "2026-12-25T22:05:12.111Z",
+  "updatedAt": "2026-12-27T04:13:43.784Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Which of the following finding by the nurse are classified as signs?” → “Which of the following findings are classified as signs? Select all that apply.”.\nScreen 4: “for the develop of” → “for the development of”.\nScreen 5: “implement now. Select” → “implement now? Select”.\n“patient” → “client”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe 1000 and 1015 Nurses' Notes and the introduction are in full sentences, without he/she; times are written 1800 and 0200. Screen 1 showed its question twice; the first copy is now “The nurse has reviewed the Nurses' Notes and the Vital Signs.”.",
-    "flaggedAt": "2026-12-25T23:30:00.000Z"
+    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “Which of the following finding by the nurse are classified as signs?” → “Which of the following findings are classified as signs? Select all that apply.”.\nScreen 4: “for the develop of” → “for the development of”.\nScreen 5: “implement now. Select” → “implement now? Select”.\n“patient” → “client”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nNames removed: people are now called “the client”, “the newborn”, “the mother” and so on. Please read it once through for flow.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe 1000 and 1015 Nurses' Notes and the introduction are in full sentences, without he/she; times are written 1800 and 0200. Screen 1 showed its question twice; the first copy is now “The nurse has reviewed the Nurses' Notes and the Vital Signs.”.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 3, 4, 5, 6. Answer keys, options and charts were not changed.",
+    "flaggedAt": "2026-12-27T20:00:00.000Z"
   }
 }
