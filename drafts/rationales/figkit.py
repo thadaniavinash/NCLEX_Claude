@@ -150,7 +150,9 @@ def chart(name, title, xlabels, series, ylab, ymin, ymax, band=None, foot=None, 
         for k, ln in enumerate(l.split('\n')): g.t(X(i), y1 + 20 + 17 * k, ln, 13.5, k == 0, INK, 'middle')
     for nm, col, vals in series:
         c = C[col][0]; pts = [(X(i), Y(v), v) for i, v in enumerate(vals) if v is not None]; g.line('M' + ' L'.join(f'{a:.1f},{b:.1f}' for a, b, _ in pts), c, 3)
-        for a, b, v in pts: g.circle(a, b, 5, c, '#fff', 2); g.t(a, b - 11, fmt.format(v), 14, True, c, 'middle')
+        for k, (a, b, v) in enumerate(pts):  # below the point when another line runs just above it
+            low = any(o is not vals and len(o) == len(vals) and o[i] is not None and 0 < b - Y(o[i]) < 26 for _, _, o in series for i in [vals.index(v)])
+            g.circle(a, b, 5, c, '#fff', 2); g.t(a, b + (20 if low else -11), fmt.format(v), 14, True, c, 'middle')
     g.y = y1 + 20 + 17 * max(l.count('\n') for l in xlabels) + 8
     if len(series) > 1:
         x = 58; g.y += 16

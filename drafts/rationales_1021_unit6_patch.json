@@ -1,0 +1,329 @@
+[
+ {
+  "row": "cases",
+  "id": "case_1781741217820",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Nausea, loss of appetite, and the vomiting, fever, and constipation for the past 2 weeks are highlighted because they are classic symptoms of appendicitis and other acute intra-abdominal inflammatory processes. The abdominal pain description is highlighted because pain rated 7/10, present for a full week, and attributed by the client to a single kick a week earlier is disproportionate to a single minor blunt-trauma event and instead suggests an evolving intra-abdominal process such as appendicitis, bowel obstruction, or an unrecognized traumatic injury (for example, to the spleen). The full vital sign set — T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, and pulse oximetry 98% — is highlighted as one finding because the fever signals an infectious or inflammatory process, and together with the mildly elevated pulse and respiratory rate it reflects an early systemic response to that process, even though the pulse, respiratory rate, and oxygen saturation are each close to normal in isolation. Two weeks of vomiting with a poor appetite also puts the client at risk of dehydration. Playing soccer with the child once a week is background information. No significant past medical or surgical history, the BMI of 32, and the client's social alcohol and cigarette use are baseline/lifestyle information, not acute findings, and do not require follow-up.",
+  "after": "Nausea, loss of appetite, and the vomiting, fever, and constipation for the past 2 weeks are highlighted because they are classic symptoms of appendicitis and other acute intra-abdominal inflammatory processes. The abdominal pain description is highlighted because pain rated 7/10, present for a full week, and attributed by the client to a single kick a week earlier is disproportionate to a single minor blunt-trauma event and instead suggests an evolving intra-abdominal process such as appendicitis, bowel obstruction, or an unrecognized traumatic injury (for example, to the spleen). The full vital sign set — T 39.7° C, P 92 beats/min, RR 22 breaths/min, BP 130/86 mm Hg, and pulse oximetry 98% — is highlighted as one finding because the fever signals an infectious or inflammatory process, and together with the mildly elevated pulse and respiratory rate it reflects an early systemic response to that process, even though the pulse, respiratory rate, and oxygen saturation are each close to normal in isolation. Two weeks of vomiting with a poor appetite also puts the client at risk of dehydration. Playing soccer with the child once a week is background information. No significant past medical or surgical history, the BMI of 32, and the client's social alcohol and cigarette use are baseline/lifestyle information, not acute findings, and do not require follow-up.<p><b>See the abdomen</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/quadrants.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/quadrants.svg\" alt=\"Abdomen in four quadrants with the organs and typical causes of pain in each.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Place, movement and timing of the pain.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1781741217820",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Decreased appetite is consistent with bowel obstruction and appendicitis (both cause visceral inflammation or distension that suppresses appetite) but is not a typical finding of an isolated ruptured spleen, so appetite is checked under Bowel Obstruction and Appendicitis only. Pain level is checked under all 3 disease processes because bowel obstruction, appendicitis, and a ruptured spleen can each cause significant abdominal pain — obstruction from bowel wall distension, appendicitis from localized peritoneal irritation, and splenic rupture from hemoperitoneum and capsular stretch. Bowel pattern (constipation) is checked under Bowel Obstruction and Appendicitis, since mechanical obstruction directly halts stool passage and appendicitis commonly causes an associated ileus with constipation, while an isolated splenic injury does not typically alter bowel pattern. Gastrointestinal symptoms such as nausea and vomiting are checked under Bowel Obstruction and Appendicitis, both of which commonly trigger vomiting through bowel distension or peritoneal irritation, whereas an isolated splenic rupture (a vascular/hemorrhagic injury) does not typically produce prominent nausea and vomiting on its own.",
+  "after": "Decreased appetite is consistent with bowel obstruction and appendicitis (both cause visceral inflammation or distension that suppresses appetite) but is not a typical finding of an isolated ruptured spleen, so appetite is checked under Bowel Obstruction and Appendicitis only. Pain level is checked under all 3 disease processes because bowel obstruction, appendicitis, and a ruptured spleen can each cause significant abdominal pain — obstruction from bowel wall distension, appendicitis from localized peritoneal irritation, and splenic rupture from hemoperitoneum and capsular stretch. Bowel pattern (constipation) is checked under Bowel Obstruction and Appendicitis, since mechanical obstruction directly halts stool passage and appendicitis commonly causes an associated ileus with constipation, while an isolated splenic injury does not typically alter bowel pattern. Gastrointestinal symptoms such as nausea and vomiting are checked under Bowel Obstruction and Appendicitis, both of which commonly trigger vomiting through bowel distension or peritoneal irritation, whereas an isolated splenic rupture (a vascular/hemorrhagic injury) does not typically produce prominent nausea and vomiting on its own.<p><b>Side by side</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/acute-abd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/acute-abd.svg\" alt=\"Table comparing appendicitis, bowel obstruction and ruptured spleen.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Three causes of a painful abdomen.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1781741217820",
+  "path": [
+   "screens",
+   4,
+   "question",
+   "explanation"
+  ],
+  "before": "The CT scan confirms acute gangrenous appendicitis with a calcified appendicolith, and the follow-up scan — ordered after the client's sudden pain relief, which can signal that the appendix has ruptured and relieved pressure-related pain — confirms free intraperitoneal fluid consistent with a ruptured appendix. The nurse should insert a nasogastric (NG) tube, not a rectal tube or indwelling urethral catheter, to decompress the stomach, reduce nausea/vomiting, and reduce aspiration risk before surgery. An anti-infective (antibiotic) medication is the priority prescription to request, over an analgesic or antipyretic, because a ruptured appendix has caused peritoneal contamination and the client is at immediate risk for progression to sepsis/septic shock; treating the underlying infection takes priority, though analgesics and antipyretics may also ultimately be given for comfort. The client should be prepared for surgery within 6 hours, not 8 or 24 hours, because a ruptured appendix with free peritoneal fluid is a surgical emergency — delaying surgery further increases the risk of worsening sepsis and peritoneal contamination.",
+  "after": "The CT scan confirms acute gangrenous appendicitis with a calcified appendicolith, and the follow-up scan — ordered after the client's sudden pain relief, which can signal that the appendix has ruptured and relieved pressure-related pain — confirms free intraperitoneal fluid consistent with a ruptured appendix. The nurse should insert a nasogastric (NG) tube, not a rectal tube or indwelling urethral catheter, to decompress the stomach, reduce nausea/vomiting, and reduce aspiration risk before surgery. An anti-infective (antibiotic) medication is the priority prescription to request, over an analgesic or antipyretic, because a ruptured appendix has caused peritoneal contamination and the client is at immediate risk for progression to sepsis/septic shock; treating the underlying infection takes priority, though analgesics and antipyretics may also ultimately be given for comfort. The client should be prepared for surgery within 6 hours, not 8 or 24 hours, because a ruptured appendix with free peritoneal fluid is a surgical emergency — delaying surgery further increases the risk of worsening sepsis and peritoneal contamination.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/appendix.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/appendix.svg\" alt=\"Flow chart: blocked appendix, infection, burst with sudden relief, peritonitis.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why less pain was bad news.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1781741217820",
+  "path": [
+   "screens",
+   5,
+   "question",
+   "explanation"
+  ],
+  "before": "Incentive spirometry use (Option 4) and performance of leg exercises (Option 6) are expected, appropriate postoperative behaviors that indicate the client is progressing as expected: incentive spirometry and coughing/deep breathing reduce the risk of atelectasis and pneumonia, and leg exercises reduce the risk of venous thromboembolism during a period of reduced mobility after surgery. A clear liquid diet (Option 1) alone is not evidence of expected progress; how oral intake is advanced depends on the client's bowel and abdominal assessment findings, which in this case remain abnormal. A boardlike (rigid) abdomen (Option 2), rebound tenderness (Option 3), and diminished bowel sounds (Option 5) are concerning findings, not expected ones, after surgery for a ruptured appendix; a boardlike abdomen and rebound tenderness suggest ongoing peritoneal irritation or a new complication such as an abscess, and diminished bowel sounds can indicate a postoperative ileus. All 3 require follow-up rather than indicating expected progress.",
+  "after": "Incentive spirometry use (Option 4) and performance of leg exercises (Option 6) are expected, appropriate postoperative behaviors that indicate the client is progressing as expected: incentive spirometry and coughing/deep breathing reduce the risk of atelectasis and pneumonia, and leg exercises reduce the risk of venous thromboembolism during a period of reduced mobility after surgery. A clear liquid diet (Option 1) alone is not evidence of expected progress; how oral intake is advanced depends on the client's bowel and abdominal assessment findings, which in this case remain abnormal. A boardlike (rigid) abdomen (Option 2), rebound tenderness (Option 3), and diminished bowel sounds (Option 5) are concerning findings, not expected ones, after surgery for a ruptured appendix; a boardlike abdomen and rebound tenderness suggest ongoing peritoneal irritation or a new complication such as an abscess, and diminished bowel sounds can indicate a postoperative ileus. All 3 require follow-up rather than indicating expected progress.<p><b>Memory aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/postop-w.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/postop-w.svg\" alt=\"Five Ws of fever after surgery: wind, water, walking, wound, wonder drugs.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">What the exercises prevent.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1781741217820",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same two tabs, with the same phrases, answers and reasons. The NCSBN credit line now says “Adapted from” on every screen. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:16:00.000Z"
+  },
+  "after": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “attributed by the client to a single kick 9 days earlier” → “attributed by the client to a single kick a week earlier”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 1 key: nausea and “vomiting, fever, and constipation for the past 2 weeks” are now also correct. The NCSBN credit line now says “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. The passage students highlight on screen 1 uses the same two tabs, with the same phrases, answers and reasons. The NCSBN credit line now says “Adapted from” on every screen. The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 5, 6. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Diminished breath sounds in the left lung fields (Option 1) require follow-up, since combined with the trauma history they raise concern for a hemothorax. Left shoulder pain (Option 7) requires follow-up because it can represent Kehr's sign, referred pain from diaphragmatic irritation caused by bleeding from a splenic injury, not just the client's old rotator cuff history. The laboratory results (Option 2) require follow-up: the hemoglobin of 90 g/L and hematocrit of 0.27 L/L are well below normal, consistent with ongoing blood loss, and the WBC of 19.0 × 10⁹/L reflects an acute inflammatory/traumatic response. The abdominal assessment findings (Option 4) require follow-up: LUQ bruising, tenderness, guarding, and dullness to percussion over the spleen's location are classic signs of splenic injury with possible intra-abdominal bleeding. The pulse, respirations, and blood pressure (Option 6) require follow-up because tachycardia (116), tachypnea (24), and hypotension (90/50) together are early signs of hypovolemic shock from blood loss. A productive cough (Option 5) is a nonspecific finding already reflected in the more specific lung sounds finding above, and the temperature and pulse oximetry reading (Option 3) are within normal limits and do not require follow-up.",
+  "after": "Diminished breath sounds in the left lung fields (Option 1) require follow-up, since combined with the trauma history they raise concern for a hemothorax. Left shoulder pain (Option 7) requires follow-up because it can represent Kehr's sign, referred pain from diaphragmatic irritation caused by bleeding from a splenic injury, not just the client's old rotator cuff history. The laboratory results (Option 2) require follow-up: the hemoglobin of 90 g/L and hematocrit of 0.27 L/L are well below normal, consistent with ongoing blood loss, and the WBC of 19.0 × 10⁹/L reflects an acute inflammatory/traumatic response. The abdominal assessment findings (Option 4) require follow-up: LUQ bruising, tenderness, guarding, and dullness to percussion over the spleen's location are classic signs of splenic injury with possible intra-abdominal bleeding. The pulse, respirations, and blood pressure (Option 6) require follow-up because tachycardia (116), tachypnea (24), and hypotension (90/50) together are early signs of hypovolemic shock from blood loss. A productive cough (Option 5) is a nonspecific finding already reflected in the more specific lung sounds finding above, and the temperature and pulse oximetry reading (Option 3) are within normal limits and do not require follow-up.<p><b>See the abdomen</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/quadrants.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/quadrants.svg\" alt=\"Abdomen in four quadrants with the organs and typical causes of pain in each.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left upper quadrant, left shoulder.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Given blunt trauma to the left flank/rib cage with LUQ bruising, tenderness, diminished left breath sounds, tachycardia, and hypotension, the client is at risk for a splenic laceration (Option 4, the organ most often injured by blunt left-flank/rib trauma), a hemothorax (Option 2, given the diminished left lung sounds and chest discomfort with deep breathing), and bowel perforation (Option 3, a recognized complication of blunt abdominal trauma). A stroke (Option 1) is not a typical consequence of blunt torso trauma. A pulmonary embolism (Option 5) is not an immediate risk from this acute injury itself. An abdominal aortic aneurysm (Option 6) is a degenerative vascular condition that develops over time, not something caused by an acute traumatic injury.",
+  "after": "Given blunt trauma to the left flank/rib cage with LUQ bruising, tenderness, diminished left breath sounds, tachycardia, and hypotension, the client is at risk for a splenic laceration (Option 4, the organ most often injured by blunt left-flank/rib trauma), a hemothorax (Option 2, given the diminished left lung sounds and chest discomfort with deep breathing), and bowel perforation (Option 3, a recognized complication of blunt abdominal trauma). A stroke (Option 1) is not a typical consequence of blunt torso trauma. A pulmonary embolism (Option 5) is not an immediate risk from this acute injury itself. An abdominal aortic aneurysm (Option 6) is a degenerative vascular condition that develops over time, not something caused by an acute traumatic injury.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/spleen.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/spleen.svg\" alt=\"Flow chart: blow to the left ribs, blood in the belly, falling volume, shock.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The numbers are this client’s.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "screens",
+   3,
+   "question",
+   "explanation"
+  ],
+  "before": "Intravenous fluids are indicated to begin resuscitating a client with signs of hypovolemic shock from a splenic laceration. A serum type and screen is indicated to prepare for a likely blood transfusion and anticipated surgery. Chest percussion therapy is not indicated: it is contraindicated with a hemothorax and recent rib trauma, since it can worsen bleeding and cause significant pain. Insertion of an NG tube is indicated given the client's abdominal fullness and nausea and the likelihood of surgery, to decompress the stomach and reduce aspiration risk. Administration of prescribed pain medication is indicated to treat the client's reported 6/10 pain.",
+  "after": "Intravenous fluids are indicated to begin resuscitating a client with signs of hypovolemic shock from a splenic laceration. A serum type and screen is indicated to prepare for a likely blood transfusion and anticipated surgery. Chest percussion therapy is not indicated: it is contraindicated with a hemothorax and recent rib trauma, since it can worsen bleeding and cause significant pain. Insertion of an NG tube is indicated given the client's abdominal fullness and nausea and the likelihood of surgery, to decompress the stomach and reduce aspiration risk. Administration of prescribed pain medication is indicated to treat the client's reported 6/10 pain.<p><b>How much blood?</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/shock-class.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/shock-class.svg\" alt=\"Table of blood loss with pulse, blood pressure, mind and urine.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Which row fits this client?</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "screens",
+   4,
+   "question",
+   "explanation"
+  ],
+  "before": "Verifying that the surgeon has marked the surgical site, performing a medication reconciliation, inserting a peripheral VAD, and assessing the client's previous experience with surgery and anesthesia are all standard nursing pre-operative preparation tasks. Providing ice chips is inappropriate because the client needs to be NPO before surgery. Obtaining consent and informing the client about the risks and benefits of the surgery are the surgeon's/prescriber's responsibility, not the nurse's, and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of consenting, and a substitute decision-maker (usually a parent) consents if not. Asking the client's parents to leave while the plan of care is discussed is inappropriate for a minor client; parents/guardians should be included in care planning discussions, not excluded. The surgeon marks the site, with the client taking part; the nurse checks that this was done as part of the surgical safety checklist.",
+  "after": "Verifying that the surgeon has marked the surgical site, performing a medication reconciliation, inserting a peripheral VAD, and assessing the client's previous experience with surgery and anesthesia are all standard nursing pre-operative preparation tasks. Providing ice chips is inappropriate because the client needs to be NPO before surgery. Obtaining consent and informing the client about the risks and benefits of the surgery are the surgeon's/prescriber's responsibility, not the nurse's, and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of consenting, and a substitute decision-maker (usually a parent) consents if not. Asking the client's parents to leave while the plan of care is discussed is inappropriate for a minor client; parents/guardians should be included in care planning discussions, not excluded. The surgeon marks the site, with the client taking part; the nurse checks that this was done as part of the surgical safety checklist.<p><b>Whose job?</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/preop-role.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/preop-role.svg\" alt=\"Two lists: what the surgeon does and what the nurse does before surgery.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The nurse witnesses; the surgeon explains.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "screens",
+   5,
+   "question",
+   "explanation"
+  ],
+  "before": "Declining to use the incentive spirometer because of left-sided chest pain, combined with maximal PCA use every hour and continued nausea and vomiting, indicates worsening status: poorly controlled pain that prevents deep breathing raises the risk of atelectasis and pneumonia, and ongoing nausea/vomiting despite heavy analgesic use is not the expected postoperative trajectory by day 3. Ambulating with minimal assistance, clear bilateral breath sounds, an appropriately functioning (tidaling) chest tube drainage system, adequate urine output, and a clean, dry, intact incision without erythema, edema, or drainage are all reassuring, expected findings that do not indicate worsening.",
+  "after": "Declining to use the incentive spirometer because of left-sided chest pain, combined with maximal PCA use every hour and continued nausea and vomiting, indicates worsening status: poorly controlled pain that prevents deep breathing raises the risk of atelectasis and pneumonia, and ongoing nausea/vomiting despite heavy analgesic use is not the expected postoperative trajectory by day 3. Ambulating with minimal assistance, clear bilateral breath sounds, an appropriately functioning (tidaling) chest tube drainage system, adequate urine output, and a clean, dry, intact incision without erythema, edema, or drainage are all reassuring, expected findings that do not indicate worsening.<p><b>Think ahead</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/no-spleen.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/no-spleen.svg\" alt=\"Why infection is dangerous without a spleen, and what to teach.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">For the days after surgery and for life.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000002",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: the single correct phrase is now two correct answers (the incentive spirometer; the PCA use with nausea and vomiting), and five wrong choices were added (ambulation, breath sounds, tidaling, urine output, incision). The question is now worth 2 points instead of 1. The wording of the note is unchanged. Credit line: “Adapted from”.\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe History and Physical table is now set out under headings, and all notes are in full sentences. The passage students highlight on screen 6 has the same phrases, answers and reasons. The NCSBN credit line now says “Adapted from” on every screen.\nScreen 3 rationale: “borderline pulse oximetry” removed, because the reading is 98% (normal). The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:16:00.000Z"
+  },
+  "after": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nScreen 1: “orthoscopic” → “arthroscopic”.\nAll screens: “Tidaling of the water chamber” → “Tidaling in the water-seal chamber”.\nScreen 6: “Client refuses to use” → “Client declines to use”.\nScreen 6: “Refusing to use” → “Declining to use”.\nScreen 5: “and legally a minor client's parent or guardian must give consent, not the 17-year-old client.” → “and in Ontario there is no minimum age of consent: the surgeon decides whether the 17-year-old client is capable of …”.\nConventional units removed or converted: SI units only.\nScreen 6: the answer marks “{ … |correct}” no longer show in the chart tab.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: “Mark the surgical site” is now “Verify that the surgeon has marked the surgical site” (still correct). Credit line: “Adapted from”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 6: the single correct phrase is now two correct answers (the incentive spirometer; the PCA use with nausea and vomiting), and five wrong choices were added (ambulation, breath sounds, tidaling, urine output, incision). The question is now worth 2 points instead of 1. The wording of the note is unchanged. Credit line: “Adapted from”.\nScreen 6: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe History and Physical table is now set out under headings, and all notes are in full sentences. The passage students highlight on screen 6 has the same phrases, answers and reasons. The NCSBN credit line now says “Adapted from” on every screen.\nScreen 3 rationale: “borderline pulse oximetry” removed, because the reading is 98% (normal). The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 4, 5, 6. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000003",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The client reports worsening epigastric pain that has continued for 2 weeks. The client avoids foods that make the pain worse and notes that alcohol can aggravate the pain. However, these actions to decrease pain are not of concern at this time. Epigastric pain combined with confirmed H. pylori would be of immediate concern to the nurse because this type of bacteria can cause a number of stomach disorders, including cancer, if not treated promptly. Any treatment that is initiated would need to be carefully adhered to and followed up. However, this client has been living in a car, and may not desire or be able to follow up, which would be of immediate concern to the nurse. Having anorexia would be expected for a client who has epigastric pain, so this finding is not of immediate concern to the nurse, especially because the client's weight has been stable. The client's peripheral oxygen saturation level is normal and is not of concern. Although the client may have depression, this mental health problem is not of immediate concern but could be important later if it impacts the treatment plan.",
+  "after": "The client reports worsening epigastric pain that has continued for 2 weeks. The client avoids foods that make the pain worse and notes that alcohol can aggravate the pain. However, these actions to decrease pain are not of concern at this time. Epigastric pain combined with confirmed H. pylori would be of immediate concern to the nurse because this type of bacteria can cause a number of stomach disorders, including cancer, if not treated promptly. Any treatment that is initiated would need to be carefully adhered to and followed up. However, this client has been living in a car, and may not desire or be able to follow up, which would be of immediate concern to the nurse. Having anorexia would be expected for a client who has epigastric pain, so this finding is not of immediate concern to the nurse, especially because the client's weight has been stable. The client's peripheral oxygen saturation level is normal and is not of concern. Although the client may have depression, this mental health problem is not of immediate concern but could be important later if it impacts the treatment plan.<p><b>See the damage</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ulcer-depth.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ulcer-depth.svg\" alt=\"Three cuts through the stomach wall: gastritis, ulcer reaching a vessel, and perforation.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">What can happen without treatment.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000003",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "H. pylori may be found in clients who have gastritis, peptic ulcer disease, or gastric cancer. The client has not experienced weight loss, which commonly occurs in those who have gastric cancer. Therefore, the client likely has either gastritis or peptic ulcer disease, which are both manifested by epigastric pain. The client was also started on a regimen of PPI-triple therapy, which is a combination of a proton pump inhibitor and two antibiotics specifically prescribed to treat H. pylori. Cholecystitis is not associated with H. pylori and is characterized by right upper quadrant pain that occurs most often after eating fatty foods. Pancreatitis is also not associated with H. pylori and is characterized by left upper quadrant pain.",
+  "after": "H. pylori may be found in clients who have gastritis, peptic ulcer disease, or gastric cancer. The client has not experienced weight loss, which commonly occurs in those who have gastric cancer. Therefore, the client likely has either gastritis or peptic ulcer disease, which are both manifested by epigastric pain. The client was also started on a regimen of PPI-triple therapy, which is a combination of a proton pump inhibitor and two antibiotics specifically prescribed to treat H. pylori. Cholecystitis is not associated with H. pylori and is characterized by right upper quadrant pain that occurs most often after eating fatty foods. Pancreatitis is also not associated with H. pylori and is characterized by left upper quadrant pain.<p><b>Side by side</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ulcer-types.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ulcer-types.svg\" alt=\"Table comparing stomach ulcer, duodenal ulcer, gallbladder and pancreas pain.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Ask about food, night and movement.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000003",
+  "path": [
+   "screens",
+   2,
+   "question",
+   "explanation"
+  ],
+  "before": "The assessment findings support that the client has hypovolemia (dehydration) because the client's blood pressure is low and heart rate is high to compensate for the fluid deficit by circulating less blood more often through the body. The client has lost body fluids, sodium, and potassium because of vomiting. Inadequate blood volume exerts less pressure on the walls of arterial vessels, causing a decrease in blood pressure. Although the client's pain is important to address, it can be managed once the fluid volume state is corrected. The client's vomiting can also be managed once the fluid abnormalities are addressed. The client is not at risk for fluid overload. Although hematemesis and disorientation are related to hypovolemia, hypotension and tachycardia provide direct evidence of hypovolemia.",
+  "after": "The assessment findings support that the client has hypovolemia (dehydration) because the client's blood pressure is low and heart rate is high to compensate for the fluid deficit by circulating less blood more often through the body. The client has lost body fluids, sodium, and potassium because of vomiting. Inadequate blood volume exerts less pressure on the walls of arterial vessels, causing a decrease in blood pressure. Although the client's pain is important to address, it can be managed once the fluid volume state is corrected. The client's vomiting can also be managed once the fluid abnormalities are addressed. The client is not at risk for fluid overload. Although hematemesis and disorientation are related to hypovolemia, hypotension and tachycardia provide direct evidence of hypovolemia.<p><b>Read the signs</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dry-signs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dry-signs.svg\" alt=\"Table of signs of fluid loss and why they happen.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each sign has a reason.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000003",
+  "path": [
+   "screens",
+   5,
+   "question",
+   "explanation"
+  ],
+  "before": "All of the listed current client findings are improving, demonstrating that the client is progressing. The client's systolic blood pressure is well above 100 mm Hg, and the pain level has decreased from an 8/10 to a 4/10 on a pain scale of 0 to 10 (the worst possible pain). Sodium, potassium, and BUN values have all normalized, and the SpO2 is at a normal of 95% or greater for the client's age.",
+  "after": "All of the listed current client findings are improving, demonstrating that the client is progressing. The client's systolic blood pressure is well above 100 mm Hg, and the pain level has decreased from an 8/10 to a 4/10 on a pain scale of 0 to 10 (the worst possible pain). Sodium, potassium, and BUN values have all normalized, and the SpO2 is at a normal of 95% or greater for the client's age.<p><b>Teaching aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/hpylori.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/hpylori.svg\" alt=\"Five rules for curing H. pylori.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Teaching before discharge.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1786060000003",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “10-day course of PPI-triple therapy” → “14-day course of PPI-triple therapy”.\nScreen 2: “a combination of three antibiotics specifically prescribed” → “a combination of a proton pump inhibitor and two antibiotics specifically prescribed”.\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. Abbreviations such as RA, NC and NS are written out, also in the options. “Oriented × 2” now reads “oriented to person and place only”.\nThe introduction no longer names gastritis/peptic ulcer disease, because that is the answer on screen 2.\nLaboratory Tests: the L (low) flag on the red blood cells was removed, because 4.2 is within the range shown (4.2–5.7). The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:16:00.000Z"
+  },
+  "after": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nAll screens: “10-day course of PPI-triple therapy” → “14-day course of PPI-triple therapy”.\nScreen 2: “a combination of three antibiotics specifically prescribed” → “a combination of a proton pump inhibitor and two antibiotics specifically prescribed”.\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. Abbreviations such as RA, NC and NS are written out, also in the options. “Oriented × 2” now reads “oriented to person and place only”.\nThe introduction no longer names gastritis/peptic ulcer disease, because that is the answer on screen 2.\nLaboratory Tests: the L (low) flag on the red blood cells was removed, because 4.2 is within the range shown (4.2–5.7). The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 3, 6. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800012",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Epigastric pain and vomiting can be seen with all three problems. GERD and cholecystitis can cause chest pain that may mimic a heart attack.<br>GERD may cause a chronic cough after meals or when lying down at night.",
+  "after": "Epigastric pain and vomiting can be seen with all three problems. GERD and cholecystitis can cause chest pain that may mimic a heart attack.<br>GERD may cause a chronic cough after meals or when lying down at night.<p><b>Side by side</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/epig-three.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/epig-three.svg\" alt=\"Table comparing reflux, peptic ulcer and cholecystitis.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Three problems that overlap.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800012",
+  "path": [
+   "screens",
+   2,
+   "question",
+   "explanation"
+  ],
+  "before": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that interferes with sleep at night, and a history of intermittent chest pain.",
+  "after": "The client shows clinical manifestations of gastroesophageal reflux disease: epigastric pain and nausea and vomiting after eating, a chronic cough, pain that interferes with sleep at night, and a history of intermittent chest pain.<p><b>See the valve</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/gerd-valve.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/gerd-valve.svg\" alt=\"Two stomachs: closed valve; and open valve with acid moving up.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why it hurts after eating and at night.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800012",
+  "path": [
+   "screens",
+   4,
+   "question",
+   "explanation"
+  ],
+  "before": "The client should avoid foods and drinks that trigger reflux, typically fatty foods and caffeinated and carbonated beverages. Small meals decrease pressure on the lower esophageal sphincter, and eating close to bedtime should be avoided. Maintaining a healthy weight and sleeping with the head of the bed elevated are recommended.<br>Aspirin is contraindicated because it irritates the lining of the esophagus and stomach. Sleeping on the right side tends to worsen reflux (the left side is preferred).",
+  "after": "The client should avoid foods and drinks that trigger reflux, typically fatty foods and caffeinated and carbonated beverages. Small meals decrease pressure on the lower esophageal sphincter, and eating close to bedtime should be avoided. Maintaining a healthy weight and sleeping with the head of the bed elevated are recommended.<br>Aspirin is contraindicated because it irritates the lining of the esophagus and stomach. Sleeping on the right side tends to worsen reflux (the left side is preferred).<p><b>Teaching aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/gerd-life.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/gerd-life.svg\" alt=\"What to do and what to avoid with reflux.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A list for the client.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800012",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The passage students highlight on screen 1 matches the new note, with the same phrases, answers and reasons. “Him” was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:23:00.000Z"
+  },
+  "after": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nAn ECG and troponin are now ordered and documented as normal, so chest pain is ruled out before GERD is diagnosed.\nMorphine replaced by pantoprazole 40 mg IV; screen 4 option \"Administer analgesics\" is now \"Administer a proton pump inhibitor\".\nPotassium replacement ordered and started for K 3.0 mmol/L.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 1: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. The passage students highlight on screen 1 matches the new note, with the same phrases, answers and reasons. “Him” was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 2, 3, 5. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The most concerning findings are the dyspnea, from ascites pressing on the diaphragm and limiting lung expansion, and the decline in neurologic function (drowsy and dozing off and on, oriented to person only, agitated).<br>The BUN is slightly elevated, likely from dehydration. A low serum albumin is expected with cirrhosis and the malnutrition of alcohol use disorder. The blood pressure is only mildly elevated.",
+  "after": "The most concerning findings are the dyspnea, from ascites pressing on the diaphragm and limiting lung expansion, and the decline in neurologic function (drowsy and dozing off and on, oriented to person only, agitated).<br>The BUN is slightly elevated, likely from dehydration. A low serum albumin is expected with cirrhosis and the malnutrition of alcohol use disorder. The blood pressure is only mildly elevated.<p><b>Head to toe</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/cirrhosis.svg\" alt=\"Body map of cirrhosis: brain, eyes, skin, hands, esophagus, spleen, ascites and legs.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The two most urgent signs are at the top and in the middle.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Ascites, a complication of portal hypertension and the low albumin of cirrhosis, increases the abdominal girth, causes bulging flanks and peripheral edema, and can compromise breathing (dyspnea, a low pulse oximetry reading).<br>The deterioration in neurologic status (drowsiness and agitation) results from the increased ammonia level causing hepatic encephalopathy.",
+  "after": "Ascites, a complication of portal hypertension and the low albumin of cirrhosis, increases the abdominal girth, causes bulging flanks and peripheral edema, and can compromise breathing (dyspnea, a low pulse oximetry reading).<br>The deterioration in neurologic status (drowsiness and agitation) results from the increased ammonia level causing hepatic encephalopathy.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ascites.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ascites.svg\" alt=\"Flow chart: portal pressure and low albumin leak fluid; kidneys keep salt and water.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The ascites column explained.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "screens",
+   2,
+   "question",
+   "explanation"
+  ],
+  "before": "Hepatic encephalopathy is a common complication of cirrhosis caused by the liver&rsquo;s inability to detoxify protein by-products. The resulting increase in ammonia is toxic to the central nervous system. Abnormal neurologic findings such as confusion, lethargy, dozing off and on, restlessness, and agitation are common indicators.",
+  "after": "Hepatic encephalopathy is a common complication of cirrhosis caused by the liver&rsquo;s inability to detoxify protein by-products. The resulting increase in ammonia is toxic to the central nervous system. Abnormal neurologic findings such as confusion, lethargy, dozing off and on, restlessness, and agitation are common indicators.<p><b>How deep?</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/he-stages.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/he-stages.svg\" alt=\"Table of four grades of hepatic encephalopathy.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the same words every shift.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "screens",
+   3,
+   "question",
+   "explanation"
+  ],
+  "before": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so the liver cannot make enough glucose, and the fasting glucose is already 3.9 mmol/L.",
+  "after": "Interventions focus on treating both the ascites and the hepatic encephalopathy: neuro assessments, pulse oximetry, daily weights and abdominal girth, a low-sodium diet, and lactulose to lower the ammonia level.<br>Ibuprofen and other NSAIDs are contraindicated in cirrhosis (they increase the risk of bleeding and kidney injury; acetaminophen up to about 2 g a day is the preferred antipyretic), sedatives are contraindicated, as is placing the client flat in bed when dyspneic from ascites. Point-of-care glucose checks are indicated: the client is malnourished with alcohol use disorder, so the liver cannot make enough glucose, and the fasting glucose is already 3.9 mmol/L.<p><b>How it works</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/lactulose.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/lactulose.svg\" alt=\"Flow chart: lactulose traps ammonia, which leaves in soft stools.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Diarrhea is the plan, up to a point.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "screens",
+   4,
+   "question",
+   "explanation"
+  ],
+  "before": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.<br><br><b>Note:</b> the key follows the faculty authors. In practice, the nurse would clarify the IV furosemide and the normal saline with the provider before giving them: a diuretic can worsen hepatic encephalopathy by lowering the blood volume and the potassium, and saline adds sodium in a client with ascites.",
+  "after": "The priorities are to reduce the ammonia level with the first dose of lactulose, to promote prompt diuresis of the excess fluid with IV furosemide, and to improve oxygenation by increasing the oxygen to keep the pulse oximetry reading at 95% or greater.<br>The other orders (routine assessments, diet, daily weight and girth, the IV, and the daily spironolactone) are carried out as scheduled.<br><br><b>Note:</b> the key follows the faculty authors. In practice, the nurse would clarify the IV furosemide and the normal saline with the provider before giving them: a diuretic can worsen hepatic encephalopathy by lowering the blood volume and the potassium, and saline adds sodium in a client with ascites.<p><b>Checklist</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/he-trigger.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/he-trigger.svg\" alt=\"Five triggers: bleeding, infection, constipation, dehydration and low potassium, sedatives.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Treat the trigger as well as the ammonia.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800016",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, and “VS” in the orders (also on screen 5) now reads “Vital signs”. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:23:00.000Z"
+  },
+  "after": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: the acetaminophen row is now ibuprofen (contraindicated in cirrhosis); acetaminophen ≤ 2 g/day is preferred.\nScreen 4: point-of-care glucose is now Indicated (malnourished, glucose 3.9 mmol/L).\nMetoprolol XL replaced by propranolol 20 mg twice daily (nonselective beta-blocker for portal hypertension).\nNo creatinine is charted; consider adding one.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nScreen 5: a note was added to the rationale about furosemide in hepatic encephalopathy and saline in ascites. The key was not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nScreen 5: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. He/his was removed, and “VS” in the orders (also on screen 5) now reads “Vital signs”. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 3, 4, 5. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ }
+]

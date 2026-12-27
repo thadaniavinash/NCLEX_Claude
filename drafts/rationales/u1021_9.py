@@ -1,0 +1,20 @@
+from posekit import *
+A = 'case_1790776800017'
+def urine():
+    g = Svg('Urine after prostate surgery: read the colour'); y = g.y
+    for i, (n, c, t, col) in enumerate((('Yellow', '#f3dc6b', 'Goal', 'green'), ('Light pink', '#f3b3a6', 'Expected, first days', 'green'), ('Red', '#dd6a5c', 'Check again soon, encourage fluid if allowed', 'amber'), ('Bright red, thick', '#c01f22', 'Arterial bleeding: call NOW', 'red'), ('Dark, with clots', '#6e1a1e', 'Catheter may block: check flow', 'red'))):
+        x = 16 + i * 115.5; g.rect(x, y, 106, 222, '#fff', C[col][2]); cx = x + 53; g.o.append(f'<path d="M{cx-26},{y+14} V{y+104} C{cx-26},{y+118} {cx+26},{y+118} {cx+26},{y+104} V{y+14}" fill="#f5f9fc"/>' + f'<path d="M{cx-26},{y+36} V{y+104} C{cx-26},{y+118} {cx+26},{y+118} {cx+26},{y+104} V{y+36} Z" fill="{c}"/>'); g.line(f'M{cx-32},{y+12} H{cx+32} M{cx-26},{y+14} V{y+104} C{cx-26},{y+118} {cx+26},{y+118} {cx+26},{y+104} V{y+14}', '#5d7fa3', 2.6)
+        if i == 4: [g.o.append(f'<ellipse cx="{cx+a}" cy="{y+b}" rx="{r}" ry="{r*.7}" fill="#2b0a0c"/>') for a, b, r in ((-10, 100, 8), (9, 104, 9), (4, 88, 6), (-12, 78, 5))]
+        z = g.para(cx, y + 122, n, 98, 14.5, True, C[col][0], 'middle'); g.para(cx, z + 2, t, 98, 13.5, False, INK, 'middle', lh=1.12)
+    g.y = y + 230; return g.save('urine-colour', 'This client: light red, red, slightly red, then BRIGHT RED again. Bleeding that returns is the warning.')
+urine()
+chart('m17-trend', 'One hour after surgery', ['1315', '1330', '1345', '1415'], [('Pulse', 'red', [85, 88, 102, 124]), ('Systolic BP', 'blue', [145, 130, 110, 95])], 'pulse in beats/min, BP in mm Hg', 60, 160, None, 'The lines CROSS: when the pulse is higher than the systolic BP (shock index above 1), think of serious blood loss.')
+flow('bleed-comp', 'How the body hides blood loss', [('Blood is lost', '', 'red'), ('Pulse rises, vessels tighten', 'BP still looks normal; skin cool, urine falls', 'amber'), ('The reserve runs out', 'BP falls, confusion, SpO₂ falls', 'red'), ('Organs fail', 'Kidney, heart, brain', 'purple')], 'Catch it at step 2. Look UNDER the client too: blood runs to the back and into the belly.')
+table('postop-three', 'Low SpO₂ and confusion after surgery', ['', 'Bleeding', 'Fluid overload', 'Embolism'], [['BP', 'Low', 'High', 'Low if large'], ['Pulse', 'Fast, weak', 'Fast, bounding', 'Fast'], ['Neck veins', 'Flat', 'Bulging', 'Bulging if large'], ['Lungs', 'Clear', 'Crackles', 'Often clear'], ['Clue', 'Bright red urine, Hb falls', 'Weight up, swelling', 'Sudden chest pain, one swollen leg'], ['Fluid?', 'YES', 'NO: stop and report', 'With care']], None, [.8, 1.2, 1.2, 1.3], ['navy', 'red', 'blue', 'purple'])
+flow('catheter-block', 'The catheter stays in: keep it draining', [('Little or no urine, belly tight, strong urge', '', 'amber'), ('Check for kinks, loops, bag below the bladder', '', 'blue'), ('Bladder scan or gentle irrigation only as ordered', 'The new join is fragile', 'purple'), ('Never remove or replace it: call the surgeon', '', 'red')], 'Nothing by rectum: no enema, suppository or rectal temperature. Stool softener, no straining.')
+Fig = lambda f, a, cp, h: (head(h), fig(f, a, cp))
+add(A, 1, *Fig('m17-trend', 'Line chart: pulse rises from 85 to 124 while systolic pressure falls from 145 to 95.', 'Read the trend, not one value.', 'See the trend'), fig('urine-colour', 'Five containers: yellow, light pink, red, bright red, dark with clots, with the action for each.', 'What each colour means.'))
+add(A, 2, *Fig('postop-three', 'Table comparing bleeding, fluid overload and pulmonary embolism after surgery.', 'Same confusion, different care.', 'Side by side'))
+add(A, 3, *Fig('bleed-comp', 'Flow chart: blood lost, pulse rises, reserve runs out, organs fail.', 'Why the pressure falls late.', 'Follow the steps'))
+add(A, 4, *Fig('catheter-block', 'Flow chart: signs of a blocked catheter, check for kinks, irrigate only as ordered, never remove it.', 'Why the catheter stays and enemas are out.', 'Protect the new join'))
+done('1021_unit9')

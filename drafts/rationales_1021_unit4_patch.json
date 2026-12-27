@@ -1,0 +1,77 @@
+[
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "As HIV replicates, the CD4 count declines because the virus destroys CD4 T cells. When the CD4 count falls below 500 cells/&micro;L, the person becomes susceptible to opportunistic infections, and a count below 200 cells/&micro;L means the client&rsquo;s HIV infection has progressed to AIDS. The elevated WBC count indicates that the client has an infection.<br>The hematocrit, platelets, potassium, and sodium are within normal limits.",
+  "after": "As HIV replicates, the CD4 count declines because the virus destroys CD4 T cells. When the CD4 count falls below 500 cells/&micro;L, the person becomes susceptible to opportunistic infections, and a count below 200 cells/&micro;L means the client&rsquo;s HIV infection has progressed to AIDS. The elevated WBC count indicates that the client has an infection.<br>The hematocrit, platelets, potassium, and sodium are within normal limits.<p><b>See the trend</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/cd4-line.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/cd4-line.svg\" alt=\"Chart: over about 10 years without treatment, CD4 falls below 200 while the virus rises.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where this client is.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "screens",
+   1,
+   "question",
+   "explanation"
+  ],
+  "before": "Discontinuing HIV medications allows the viral load to increase. As the viral load increases, the CD4 T-cell count decreases, making the client vulnerable to opportunistic infections; AIDS is diagnosed when the CD4 count falls below 200 cells/&micro;L.<br>Taking antiretroviral medications, the client&rsquo;s age, and the use of over-the-counter medications are not risks for opportunistic infection.",
+  "after": "Discontinuing HIV medications allows the viral load to increase. As the viral load increases, the CD4 T-cell count decreases, making the client vulnerable to opportunistic infections; AIDS is diagnosed when the CD4 count falls below 200 cells/&micro;L.<br>Taking antiretroviral medications, the client&rsquo;s age, and the use of over-the-counter medications are not risks for opportunistic infection.<p><b>Follow the steps</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/hiv-stop.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/hiv-stop.svg\" alt=\"Flow chart: medication stopped, virus multiplies, CD4 destroyed, opportunistic infection.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">How this pneumonia started.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "screens",
+   3,
+   "question",
+   "explanation"
+  ],
+  "before": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP.",
+  "after": "Clinical manifestations of <i>Pneumocystis</i> pneumonia include fever, chills, and flu-like symptoms. Oxygen supports the respiratory compromise, and an antipyretic reduces the fever. Trimethoprim/sulfamethoxazole is effective against PCP. A social work consult is needed because the client is out of work and facing a long-term illness.<br>Vancomycin is not effective against <i>Pneumocystis</i>, a fungus. PCP does not cause a sore throat, so lidocaine gargles are not indicated, and the client has no history of cardiovascular illness, so a stress test is not indicated. Acetaminophen is used for the fever because the creatinine is raised, and NSAIDs such as ibuprofen can harm the kidneys. Because the client is hypoxemic, a corticosteroid (prednisone) is usually added to trimethoprim/sulfamethoxazole for moderate to severe PCP.<p><b>What to watch</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/pjp-care.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/pjp-care.svg\" alt=\"Table of treatments for Pneumocystis pneumonia and what the nurse watches.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each treatment needs its own check.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "screens",
+   4,
+   "question",
+   "explanation"
+  ],
+  "before": "Hand washing is a major strategy to prevent infection, and untreated water carries waterborne diseases. Clients with HIV should be tested routinely for tuberculosis and sexually transmitted infections, and a yearly influenza vaccine is recommended for immunocompromised clients. Regular viral load testing shows how well the treatment is controlling the virus, and a daily antiretroviral regimen preserves immune function and reduces complications.<br>Repeat HIV tests are not needed once the diagnosis is made, and a monthly CBC is not needed.",
+  "after": "Hand washing is a major strategy to prevent infection, and untreated water carries waterborne diseases. Clients with HIV should be tested routinely for tuberculosis and sexually transmitted infections, and a yearly influenza vaccine is recommended for immunocompromised clients. Regular viral load testing shows how well the treatment is controlling the virus, and a daily antiretroviral regimen preserves immune function and reduces complications.<br>Repeat HIV tests are not needed once the diagnosis is made, and a monthly CBC is not needed.<p><b>Side by side</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/oi-list.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/oi-list.svg\" alt=\"Table of opportunistic infections, signs and prevention.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why each teaching point matters.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "screens",
+   5,
+   "question",
+   "explanation"
+  ],
+  "before": "The statements showing understanding reflect behaviors that control infection and maintain health with HIV: recognizing the meaning of a low CD4 count, avoiding crowds, hand hygiene, safe sex, staying current with vaccinations, good nutrition, and completing the full course of antibiotics.<br>Protective measures such as wearing a mask in crowded settings continue while the CD4 count is low, even when the client feels better. Repeat HIV tests are not needed once HIV has been diagnosed.",
+  "after": "The statements showing understanding reflect behaviors that control infection and maintain health with HIV: recognizing the meaning of a low CD4 count, avoiding crowds, hand hygiene, safe sex, staying current with vaccinations, good nutrition, and completing the full course of antibiotics.<br>Protective measures such as wearing a mask in crowded settings continue while the CD4 count is low, even when the client feels better. Repeat HIV tests are not needed once HIV has been diagnosed.<p><b>Teaching aid</b></p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/hiv-home.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/hiv-home.svg\" alt=\"Five habits: routine, two tests, safer sex, vaccines, food and water.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A list for the client.</figcaption></figure>"
+ },
+ {
+  "row": "cases",
+  "id": "case_1790776800014",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. “His” was removed from an option on screen 2.\nScreen 4 rationale: “without insurance” removed, because the chart does not say so. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T19:23:00.000Z"
+  },
+  "after": {
+   "note": "Changed by Claude on 14 Oct 2026; please double-check:\nScreen 4: ibuprofen replaced by acetaminophen (raised creatinine); rationale mentions adjunct corticosteroids for hypoxemic PCP.\nSodium changed from 148 to 144 mmol/L (it was not keyed as concerning).\nScreen 6 \"I can stop wearing a mask when I feel better = no understanding\" kept. Please confirm.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe first note is now a short note plus Health History and Physical Assessment tabs (on every screen); the other notes are in full sentences. “His” was removed from an option on screen 2.\nScreen 4 rationale: “without insurance” removed, because the chart does not say so. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nLearning aids added to the rationales (diagrams, comparisons, mnemonics or extra explanation; every word that was there is kept): please check the added figures and text on screens 1, 2, 4, 5, 6. Answer keys, options and charts were not changed.",
+   "flaggedAt": "2026-12-27T20:00:00.000Z"
+  }
+ }
+]
