@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000037",
-  "unit": "Others",
+  "unit": "Pharmacological and Parenteral Therapies",
   "title": "Peripheral VAD Insertion Technique (MCQ)",
-  "topic": "Others",
+  "topic": "Pharmacological and Parenteral Therapies",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Pharmacological and Parenteral Therapies",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is a simple, widely endorsed technique with no downside” → “is a simple, commonly used technique”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
     "flaggedAt": "2026-12-25T21:00:00.000Z"

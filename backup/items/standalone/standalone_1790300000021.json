@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000021",
-  "unit": "Others",
+  "unit": "Safety and Infection Prevention and Control",
   "title": "Infection Control - Impetigo Parent Teaching (MCQ)",
-  "topic": "Others",
+  "topic": "Safety and Infection Prevention and Control",
   "course": "Others",
   "screens": [
     {
@@ -38,6 +38,7 @@
       }
     }
   ],
-  "disorder": "Others",
-  "isStandalone": true
+  "disorder": "Safety and Infection Prevention and Control",
+  "isStandalone": true,
+  "updatedAt": "2026-12-27T03:06:03.984Z"
 }

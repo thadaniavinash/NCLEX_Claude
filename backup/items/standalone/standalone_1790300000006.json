@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000006",
-  "unit": "Others",
+  "unit": "Basic Care and Comfort",
   "title": "Pediatric Nutrition - Infant Feeding Pattern Follow-up (MCQ)",
-  "topic": "Others",
+  "topic": "Basic Care and Comfort",
   "course": "Others",
   "screens": [
     {
@@ -38,6 +38,7 @@
       }
     }
   ],
-  "disorder": "Others",
-  "isStandalone": true
+  "disorder": "Basic Care and Comfort",
+  "isStandalone": true,
+  "updatedAt": "2026-12-27T03:06:03.984Z"
 }

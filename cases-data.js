@@ -48948,7 +48948,7 @@ window.NCLEX_STANDALONE = [
   {
     "id": "standalone_1781535796380",
     "title": "GI Disorders (MCQ)",
-    "topic": "Others",
+    "topic": "Reduction of Risk Potential",
     "screens": [
       {
         "step": 1,
@@ -48982,13 +48982,13 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Reduction of Risk Potential",
     "description": "",
     "availability": "all",
     "isStandalone": true,
     "course": "Others",
-    "unit": "Others",
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "unit": "Reduction of Risk Potential",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “acute pancreatitis, The nurse is” → “acute pancreatitis. The nurse is”.\nChanged: “Rapid onset of acute stabbing pain in right lower quadrant of the abdomen suggests acute pancreatitis.” → “Rapid onset of acute stabbing pain in the right lower quadrant of the abdomen suggests appendicitis.”.\nChanged: “is a form of mechanical obstruction of the intestine” → “is a functional (non-mechanical) obstruction of the intestine: peristalsis stops, although nothing blocks the bowel”.\nChanged: “Pain Pain that” → “Pain that”.",
       "flaggedAt": "2026-12-25"
@@ -51835,9 +51835,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000001",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Maternal-Newborn - Labor Stage Prioritization (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -51873,9 +51873,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Management of Care",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
       "flaggedAt": "2026-12-25T21:00:00.000Z"
@@ -51883,9 +51883,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000002",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Immune-Infection Control - Varicella Precautions (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -51921,14 +51921,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000003",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - Unit Transfer Appropriateness (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -51964,14 +51965,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000004",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - First Assessment Across Client Situations (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52007,14 +52009,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000005",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Delegation - Appropriate UAP Task Assignment (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52050,14 +52053,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000006",
-    "unit": "Others",
+    "unit": "Basic Care and Comfort",
     "title": "Pediatric Nutrition - Infant Feeding Pattern Follow-up (MCQ)",
-    "topic": "Others",
+    "topic": "Basic Care and Comfort",
     "course": "Others",
     "screens": [
       {
@@ -52093,14 +52097,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Basic Care and Comfort",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000007",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Legal-Ethical - Client Privacy Violation (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52136,14 +52141,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000008",
-    "unit": "Others",
+    "unit": "Reduction of Risk Potential",
     "title": "Pediatric Neuro - Concussion Observation Significance (MCQ)",
-    "topic": "Others",
+    "topic": "Reduction of Risk Potential",
     "course": "Others",
     "screens": [
       {
@@ -52179,9 +52185,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Reduction of Risk Potential",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
       "flaggedAt": "2026-12-25T21:00:00.000Z"
@@ -52189,9 +52195,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000009",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - Same-Day Surgery First Assessment (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52227,14 +52233,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000010",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - Home-Health First Visit (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52270,9 +52277,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Management of Care",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
       "flaggedAt": "2026-12-25T21:00:00.000Z"
@@ -52280,9 +52287,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000011",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - First Assessment Across Client Situations 2 (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52318,9 +52325,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Management of Care",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
       "flaggedAt": "2026-12-25T21:00:00.000Z"
@@ -52328,9 +52335,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000012",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Pertussis Care Planning (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52366,14 +52373,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000013",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Precaution Type Teaching Evaluation (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52409,14 +52417,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000014",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Safety - Extrinsic Fall Risk Factors (SATA)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52456,14 +52465,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000015",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Impetigo Contact Precautions (SATA)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52503,14 +52513,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000016",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Tuberculosis Isolation Evaluation (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52546,14 +52557,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000017",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Measles Room Assignment (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52589,14 +52601,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000018",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Precaution Violation Identification (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52632,9 +52645,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Safety and Infection Prevention and Control",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Mycoplasma pneumoniae (Option 4) is managed with standard precautions in most settings and does not require the door to …” → “Mycoplasma pneumonia (Option 4) requires droplet precautions; the door may stay open, because droplets do not remain …”.",
       "flaggedAt": "2026-12-25"
@@ -52642,9 +52655,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000019",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Safety - Restraint Use Client Teaching (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52680,14 +52693,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000020",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Tuberculosis Plan of Care (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52723,14 +52737,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000021",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Impetigo Parent Teaching (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52766,14 +52781,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000022",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Bioterrorism Agent Transmission Teaching (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -52809,14 +52825,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Safety and Infection Prevention and Control",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000023",
-    "unit": "Others",
+    "unit": "Health Promotion and Maintenance",
     "title": "Health Promotion for Clients Over 65 (MCQ)",
-    "topic": "Others",
+    "topic": "Health Promotion and Maintenance",
     "course": "Others",
     "screens": [
       {
@@ -52852,14 +52869,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Health Promotion and Maintenance",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000024",
-    "unit": "Others",
+    "unit": "Reduction of Risk Potential",
     "title": "Older Adult Postoperative Priority Need (MCQ)",
-    "topic": "Others",
+    "topic": "Reduction of Risk Potential",
     "course": "Others",
     "screens": [
       {
@@ -52895,14 +52913,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Reduction of Risk Potential",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000025",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "End-of-Life Comfort Care Caregiver Teaching (MCQ)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -52938,14 +52957,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000026",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Legal-Ethical - Informed Consent Validity (SATA)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -52985,14 +53005,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000027",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "Crisis Intervention - Sexual Assault Response (SATA)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -53032,14 +53053,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000028",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "Pediatric Dysfunctional Grieving Indicator (MCQ)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -53075,14 +53097,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000029",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Medication Safety - Unfamiliar Dosage Verification (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53118,14 +53141,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000030",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Neuroleptic Malignant Syndrome Priority Finding (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53161,14 +53185,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000031",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Lithium Client Teaching Evaluation (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53204,14 +53229,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000032",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Haloperidol Immediate Follow-up Finding (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53247,14 +53273,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000033",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Informed Consent Staff Education (SATA)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53294,14 +53321,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000034",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Care Prioritization - First Assist Among 4 Clients (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53337,14 +53365,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000035",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "IV Site Sharp Pain and Slowed Infusion (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53380,14 +53409,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000036",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Central VAD Blood Specimen Collection Evaluation (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53423,14 +53453,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000037",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Peripheral VAD Insertion Technique (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53466,9 +53497,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Pharmacological and Parenteral Therapies",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T19:43:00.400Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is a simple, widely endorsed technique with no downside” → “is a simple, commonly used technique”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
       "flaggedAt": "2026-12-25T21:00:00.000Z"
@@ -53476,9 +53507,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000038",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "Psychiatric - Schizophrenia Next Intervention (MCQ)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -53514,14 +53545,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000039",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Airborne Precautions Room Placement (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -53557,9 +53589,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Safety and Infection Prevention and Control",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:55:11.531Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nThe presentation now fits tuberculosis (4 weeks of cough, blood-streaked sputum, night sweats, weight loss). Credit line: “Adapted from”.",
       "flaggedAt": "2026-12-25"
@@ -53567,9 +53599,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000040",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - Alcohol-Based Hand Rub Staff Education (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -53605,9 +53637,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Safety and Infection Prevention and Control",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: ““Use after contact with body excretions that do not cause your hands to be visibly soiled.”” → ““Use instead of soap and water when your hands are visibly soiled.””.\nChanged: “Option 4 describes an appropriate use of alcohol-based hand rub as well, but is not the single best answer here; this item …” → “Hands that are visibly soiled (Option 4) are washed with soap and water, because alcohol-based hand rub does not work well …”.",
       "flaggedAt": "2026-12-25"
@@ -53615,9 +53647,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000041",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Leadership - UAP Delegation of Positioning Task (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53653,14 +53685,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000042",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "Psychiatric - Support Group Priority to Intervene (MCQ)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -53696,14 +53729,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000043",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Psychiatric - Client Rights and Staff Boundary Violation (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53739,14 +53773,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000044",
-    "unit": "Others",
+    "unit": "Psychosocial Integrity",
     "title": "Psychiatric - Milieu De-escalation During Medication Pass (MCQ)",
-    "topic": "Others",
+    "topic": "Psychosocial Integrity",
     "course": "Others",
     "screens": [
       {
@@ -53782,14 +53817,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Psychosocial Integrity",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000045",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Legal - Informed Consent Staff Education (SATA)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53829,14 +53865,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000046",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Safety - Wrong IV Fluid Infusing First Action (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -53872,14 +53909,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Pharmacological and Parenteral Therapies",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000047",
-    "unit": "Others",
+    "unit": "Physiological Adaptation",
     "title": "Maternal-Newborn - Umbilical Cord Prolapse Priority Action (MCQ)",
-    "topic": "Others",
+    "topic": "Physiological Adaptation",
     "course": "Others",
     "screens": [
       {
@@ -53915,9 +53953,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Physiological Adaptation",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “lie on her left side” → “lie on the left side”.",
       "flaggedAt": "2026-12-25"
@@ -53925,9 +53963,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000048",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Legal - Informed Consent Follow-up Situations (SATA)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -53971,14 +54009,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000049",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Psychiatric - Transfer to Unlocked Unit Recommendation (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -54014,14 +54053,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000050",
-    "unit": "Others",
+    "unit": "Physiological Adaptation",
     "title": "Trauma - MVC Multi-Injury Priority Finding (MCQ)",
-    "topic": "Others",
+    "topic": "Physiological Adaptation",
     "course": "Others",
     "screens": [
       {
@@ -54057,14 +54097,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Physiological Adaptation",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000051",
-    "unit": "Others",
+    "unit": "Pharmacological and Parenteral Therapies",
     "title": "Documentation - Peripheral VAD Charting Example (MCQ)",
-    "topic": "Others",
+    "topic": "Pharmacological and Parenteral Therapies",
     "course": "Others",
     "screens": [
       {
@@ -54100,9 +54141,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Pharmacological and Parenteral Therapies",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “describes a correct safety action but is flagged here for clinician review, since it is also a defensible answer to this item.” → “is a correct safety action, but the entry does not record the device that was inserted (gauge) or where it was inserted.”.",
       "flaggedAt": "2026-12-25"
@@ -54110,9 +54151,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000052",
-    "unit": "Others",
+    "unit": "Management of Care",
     "title": "Leadership - Collaborative Conflict Resolution Example (MCQ)",
-    "topic": "Others",
+    "topic": "Management of Care",
     "course": "Others",
     "screens": [
       {
@@ -54148,14 +54189,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
-    "isStandalone": true
+    "disorder": "Management of Care",
+    "isStandalone": true,
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000053",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Infection Control - TB Contact Investigation (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -54191,9 +54233,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Safety and Infection Prevention and Control",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:36:02.397Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is not standard TB practice in the United States, where the BCG vaccine is not routinely used.” → “is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities.”.",
       "flaggedAt": "2026-12-25"
@@ -54201,9 +54243,9 @@ window.NCLEX_STANDALONE = [
   },
   {
     "id": "standalone_1790300000054",
-    "unit": "Others",
+    "unit": "Safety and Infection Prevention and Control",
     "title": "Disaster Triage - Priority Client (MCQ)",
-    "topic": "Others",
+    "topic": "Safety and Infection Prevention and Control",
     "course": "Others",
     "screens": [
       {
@@ -54239,15 +54281,15 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Safety and Infection Prevention and Control",
     "isStandalone": true,
-    "updatedAt": "2026-10-01T23:05:05.131Z"
+    "updatedAt": "2026-12-27T03:06:03.984Z"
   },
   {
     "id": "standalone_1790300000055",
-    "unit": "Others",
+    "unit": "Basic Care and Comfort",
     "title": "Breastfed Infant Failure to Thrive (Drag-Word Cloze)",
-    "topic": "Others",
+    "topic": "Basic Care and Comfort",
     "course": "Others",
     "screens": [
       {
@@ -54326,9 +54368,9 @@ window.NCLEX_STANDALONE = [
         }
       }
     ],
-    "disorder": "Others",
+    "disorder": "Basic Care and Comfort",
     "isStandalone": true,
-    "updatedAt": "2026-12-25T04:55:11.531Z",
+    "updatedAt": "2026-12-27T03:06:03.984Z",
     "authorReview": {
       "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nNotes from 3 visits were added (please check the values). The weight now rises too slowly (+100 g in 2 weeks) instead of falling by 12.5%, because a loss that large would need same-day medical assessment, not home measures. The lethargy was removed. Credit line: “Adapted from”.",
       "flaggedAt": "2026-12-25"

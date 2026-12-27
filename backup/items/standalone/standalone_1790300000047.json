@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000047",
-  "unit": "Others",
+  "unit": "Physiological Adaptation",
   "title": "Maternal-Newborn - Umbilical Cord Prolapse Priority Action (MCQ)",
-  "topic": "Others",
+  "topic": "Physiological Adaptation",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Physiological Adaptation",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “lie on her left side” → “lie on the left side”.",
     "flaggedAt": "2026-12-25"

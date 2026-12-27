@@ -1,7 +1,7 @@
 {
   "id": "standalone_1781535796380",
   "title": "GI Disorders (MCQ)",
-  "topic": "Others",
+  "topic": "Reduction of Risk Potential",
   "screens": [
     {
       "step": 1,
@@ -35,13 +35,13 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Reduction of Risk Potential",
   "description": "",
   "availability": "all",
   "isStandalone": true,
   "course": "Others",
-  "unit": "Others",
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "unit": "Reduction of Risk Potential",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “acute pancreatitis, The nurse is” → “acute pancreatitis. The nurse is”.\nChanged: “Rapid onset of acute stabbing pain in right lower quadrant of the abdomen suggests acute pancreatitis.” → “Rapid onset of acute stabbing pain in the right lower quadrant of the abdomen suggests appendicitis.”.\nChanged: “is a form of mechanical obstruction of the intestine” → “is a functional (non-mechanical) obstruction of the intestine: peristalsis stops, although nothing blocks the bowel”.\nChanged: “Pain Pain that” → “Pain that”.",
     "flaggedAt": "2026-12-25"

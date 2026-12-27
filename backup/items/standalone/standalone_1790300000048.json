@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000048",
-  "unit": "Others",
+  "unit": "Management of Care",
   "title": "Legal - Informed Consent Follow-up Situations (SATA)",
-  "topic": "Others",
+  "topic": "Management of Care",
   "course": "Others",
   "screens": [
     {
@@ -46,6 +46,7 @@
       }
     }
   ],
-  "disorder": "Others",
-  "isStandalone": true
+  "disorder": "Management of Care",
+  "isStandalone": true,
+  "updatedAt": "2026-12-27T03:06:03.984Z"
 }

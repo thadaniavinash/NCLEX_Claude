@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000018",
-  "unit": "Others",
+  "unit": "Safety and Infection Prevention and Control",
   "title": "Infection Control - Precaution Violation Identification (MCQ)",
-  "topic": "Others",
+  "topic": "Safety and Infection Prevention and Control",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Safety and Infection Prevention and Control",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “Mycoplasma pneumoniae (Option 4) is managed with standard precautions in most settings and does not require the door to …” → “Mycoplasma pneumonia (Option 4) requires droplet precautions; the door may stay open, because droplets do not remain …”.",
     "flaggedAt": "2026-12-25"

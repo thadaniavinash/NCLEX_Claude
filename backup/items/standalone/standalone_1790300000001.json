@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000001",
-  "unit": "Others",
+  "unit": "Management of Care",
   "title": "Maternal-Newborn - Labor Stage Prioritization (MCQ)",
-  "topic": "Others",
+  "topic": "Management of Care",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Management of Care",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T19:43:00.400Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
     "flaggedAt": "2026-12-25T21:00:00.000Z"

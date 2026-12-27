@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000055",
-  "unit": "Others",
+  "unit": "Basic Care and Comfort",
   "title": "Breastfed Infant Failure to Thrive (Drag-Word Cloze)",
-  "topic": "Others",
+  "topic": "Basic Care and Comfort",
   "course": "Others",
   "screens": [
     {
@@ -81,9 +81,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Basic Care and Comfort",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:55:11.531Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Changed by Claude, 25 Dec 2026, after your answers; please check:\nNotes from 3 visits were added (please check the values). The weight now rises too slowly (+100 g in 2 weeks) instead of falling by 12.5%, because a loss that large would need same-day medical assessment, not home measures. The lethargy was removed. Credit line: “Adapted from”.",
     "flaggedAt": "2026-12-25"

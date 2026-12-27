@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000053",
-  "unit": "Others",
+  "unit": "Safety and Infection Prevention and Control",
   "title": "Infection Control - TB Contact Investigation (MCQ)",
-  "topic": "Others",
+  "topic": "Safety and Infection Prevention and Control",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Safety and Infection Prevention and Control",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is not standard TB practice in the United States, where the BCG vaccine is not routinely used.” → “is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities.”.",
     "flaggedAt": "2026-12-25"

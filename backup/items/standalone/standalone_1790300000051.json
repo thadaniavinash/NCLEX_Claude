@@ -1,8 +1,8 @@
 {
   "id": "standalone_1790300000051",
-  "unit": "Others",
+  "unit": "Pharmacological and Parenteral Therapies",
   "title": "Documentation - Peripheral VAD Charting Example (MCQ)",
-  "topic": "Others",
+  "topic": "Pharmacological and Parenteral Therapies",
   "course": "Others",
   "screens": [
     {
@@ -38,9 +38,9 @@
       }
     }
   ],
-  "disorder": "Others",
+  "disorder": "Pharmacological and Parenteral Therapies",
   "isStandalone": true,
-  "updatedAt": "2026-12-25T04:36:02.397Z",
+  "updatedAt": "2026-12-27T03:06:03.984Z",
   "authorReview": {
     "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “describes a correct safety action but is flagged here for clinician review, since it is also a defensible answer to this item.” → “is a correct safety action, but the entry does not record the device that was inserted (gauge) or where it was inserted.”.",
     "flaggedAt": "2026-12-25"
