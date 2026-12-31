@@ -257,6 +257,10 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   apply them when they write a scenario (`professional()`), `drafts/build_terminology_fixes.py` applied them to the bank (`drafts/terminology_patch.json`).
 - Named clinical examples in tables and current-practice corrections (31 Dec 2026): `drafts/build_table_examples.py` → `drafts/table_examples_patch.json`. It edits the live
   tables in place (add to a cell, add a row, list item or note); use it as the model for the next change to tables.
+- **Stand-alone questions (user approved the style 31 Dec 2026): ONE pathophysiology hook per question** (mnemonic, word link, drawing, pattern picture, ordered words), no lists of
+  nursing interventions, then a green line `<p class="rationale-strategy"><b>Exam strategy:</b> …</p>` that shows how to use the hook on that question type. The aim is to help the student pass
+  the NGN NCLEX. Helpers `drafts/rationales/sakit.py` (`aid(id, figure or table, alt, caption, strategy)`, `finish()`), new drawings `files/rationale/sa-*.svg`. NURS 1017 Units 1 to 5 (52 questions):
+  `sa1017_1to5.py` → `drafts/standalone_aids_1017_patch.json`. Next: other units, only where the question turns on pathophysiology (skip delegation, consent, client rights).
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.

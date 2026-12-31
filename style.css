@@ -8326,6 +8326,7 @@ html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !impo
 .feedback-explanation .rationale-table li:last-child, .rich-text-editor .rationale-table li:last-child { margin-bottom: 0 !important; }
 .feedback-explanation .rationale-table-title, .rationale-table-title { margin: 14px 0 6px; color: var(--brand-text); }
 .feedback-explanation .rationale-table-note, .rationale-table-note { margin: 0 0 8px; padding: 8px 12px; border-left: 3px solid var(--brand); background: var(--surface-muted); color: var(--text); }
+.feedback-explanation .rationale-strategy, .rationale-strategy { margin: 12px 0; padding: 8px 12px; border-left: 3px solid var(--success); background: var(--success-bg-subtle); color: var(--text); }
 .feedback-explanation .rationale-caption, .rationale-caption { margin: 0 0 12px; font-size: 12px; color: var(--text-muted); }
 /* Phones: long words may hyphenate; a table that is still too wide scrolls sideways on its own. */
 @media (max-width: 640px) {
