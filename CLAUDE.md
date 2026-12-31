@@ -18,6 +18,10 @@ Work is committed and pushed directly to `main` here; GitHub Pages serves `main`
   **specific clinical examples instead of general statements** (primary prevention = immunization, helmet use; secondary = Pap smear, mammography, colonoscopy;
   tertiary = medication administration, nursing and medical interventions). A table or diagram that explains a concept gives named examples of each category
   and then shows how the concept applies to the client in the case.
+- **Sources (user directive, 31 Dec 2026).** Rationales support the learning, understanding and remediation of BScN students. Check content against current
+  best-practice nursing guidelines (Canadian first: Diabetes Canada, Hypertension Canada, CCS, Canadian TB Standards, Choosing Wisely Canada, Canadian Blood Services)
+  and reputable medical-surgical textbooks (OpenStax *Medical-Surgical Nursing*; Lewis's *Medical-Surgical Nursing in Canada*, which the tools cannot open: ask the
+  user when it matters). **Pathophysiology is verified against the Merck Manual Professional Edition or Medscape.**
 - **Medical content must be accurate** and nursing-focused (NCSBN clinical judgment model). Flag anything
   that needs clinician review.
 - **Don't put secrets or the user's email in the repo** (public repo). The Supabase publishable keys in the
@@ -251,6 +255,8 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   An unusual term gets a short explanation in brackets the first time: "micrographia (small handwriting)". Everyday words stay only in quoted speech and in advice
   addressed to the client ("Report bleeding gums"). Joints are "swollen" (as in "swollen joint count"). The rules are in `drafts/terminology.py`: the EHR generators
   apply them when they write a scenario (`professional()`), `drafts/build_terminology_fixes.py` applied them to the bank (`drafts/terminology_patch.json`).
+- Named clinical examples in tables and current-practice corrections (31 Dec 2026): `drafts/build_table_examples.py` → `drafts/table_examples_patch.json`. It edits the live
+  tables in place (add to a cell, add a row, list item or note); use it as the model for the next change to tables.
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
