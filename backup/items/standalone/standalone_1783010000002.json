@@ -31,7 +31,7 @@
           }
         ],
         "preamble": "The triage nurse is documenting physical assessment data in the electronic health record.",
-        "explanation": "A clinical sign is an objective finding that can be directly observed, measured, or verified by the healthcare provider through physical examination, diagnostic tools, or laboratory measurement (e.g., auscultated wheezes, blood pressure, fever). Subjective symptoms are personal perceptions or sensations verbalized exclusively by the client (e.g., dyspnea, nausea, fatigue, pain intensity)."
+        "explanation": "A clinical sign is an objective finding that can be directly observed, measured, or verified by the healthcare provider through physical examination, diagnostic tools, or laboratory measurement (e.g., auscultated wheezes, blood pressure, fever). Subjective symptoms are personal perceptions or sensations verbalized exclusively by the client (e.g., dyspnea, nausea, fatigue, pain intensity).<p class=\"rationale-table-title\"><b>SIgn = I See It. SYmptom = Say it.</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>SIGN (objective)</b><br>the nurse sees, hears, feels or measures it</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>SYMPTOM (subjective)</b><br>only the client can say it</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Expiratory wheezes on auscultation</li><li>Temperature 38.6° C</li><li>BP 88/50 mm Hg</li><li>Edema, cyanosis, petechiae</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Dyspnea: “I feel short of breath”</li><li>Pain rated 7 out of 10</li><li>Nausea, dizziness, fatigue</li><li>Pruritus</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">A number does not make a finding objective: a pain rating is still what the client SAYS.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at the verb. “States”, “describes”, “reports” and “rates” introduce symptoms. “Auscultated”, “palpated” and “measured” introduce signs.</p>"
       },
       "leftContent": {
         "intro": "A 64-year-old client presents to the emergency department accompanied by a spouse, reporting worsening respiratory difficulty over the last 72 hours.",
@@ -45,9 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "updatedAt": "2026-12-31T23:17:36.120Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe triage notes and the answer choices are in full sentences; the facts are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
-    "flaggedAt": "2026-12-25T23:30:00.000Z"
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: “An 64-year-old” → “A 64-year-old”.\n\nCharting by Claude, 25 Dec 2026; please check:\nThe triage notes and the answer choices are in full sentences; the facts are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

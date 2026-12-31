@@ -31,7 +31,7 @@
           }
         ],
         "preamble": "The burn intensive care unit nurse is titrating Lactated Ringer's resuscitation fluid based on hourly physiologic parameters.",
-        "explanation": "In adult thermal burn resuscitation, hourly urine output is the gold standard clinical indicator of adequate renal and visceral end-organ perfusion. The universal resuscitation target for an adult is 0.5 to 1.0 mL/kg/hr (for a 70-kg client, 35 to 70 mL/hr). The 4-hour trend shows initial oliguria (15 mL/hr at Hour 1) progressively improving and stabilizing within the target therapeutic window (45 mL/hr at Hour 3, 55 mL/hr at Hour 4) accompanied by normalization of heart rate and mean arterial pressure. This confirms effective fluid restoration without evidence of hypoperfusion or fluid overload; the nurse should maintain the current titrated rate."
+        "explanation": "In adult thermal burn resuscitation, hourly urine output is the gold standard clinical indicator of adequate renal and visceral end-organ perfusion. The universal resuscitation target for an adult is 0.5 to 1.0 mL/kg/hr (for a 70-kg client, 35 to 70 mL/hr). The 4-hour trend shows initial oliguria (15 mL/hr at Hour 1) progressively improving and stabilizing within the target therapeutic window (45 mL/hr at Hour 3, 55 mL/hr at Hour 4) accompanied by normalization of heart rate and mean arterial pressure. This confirms effective fluid restoration without evidence of hypoperfusion or fluid overload; the nurse should maintain the current titrated rate.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-urine.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-urine.svg\" alt=\"Gauge of urine output for a 70-kg adult with the client’s hourly values moving from too little into the target range.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The client’s hourly urine output on the 70-kg gauge.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Calculate the target from the weight BEFORE you read the options (70 kg: 35 to 70 mL/h). Hours 3 and 4 are inside it and every other trend improves, so the action is to continue.</p>"
       },
       "leftContent": {
         "intro": "A 70-kg adult is admitted to the burn unit following a 40% TBSA scald burn. Fluid resuscitation is initiated with Lactated Ringer's solution titrated hourly.",
@@ -45,5 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2026-12-31T23:17:36.120Z",
+  "authorReview": {
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

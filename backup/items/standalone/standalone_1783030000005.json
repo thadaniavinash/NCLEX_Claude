@@ -31,7 +31,7 @@
           }
         ],
         "preamble": "The prenatal genetics nurse is providing preconception counseling to a couple.",
-        "explanation": "Marfan syndrome follows an autosomal dominant inheritance pattern. An individual with the condition is heterozygous (Aa), possessing one mutated FBN1 allele and one normal allele, while the unaffected partner possesses two normal alleles (aa). During meiosis, the affected parent has a 50% (1 in 2) chance of passing the dominant mutated allele (A) and a 50% chance of passing the normal allele (a) with each pregnancy, independent of gender."
+        "explanation": "Marfan syndrome follows an autosomal dominant inheritance pattern. An individual with the condition is heterozygous (Aa), possessing one mutated FBN1 allele and one normal allele, while the unaffected partner possesses two normal alleles (aa). During meiosis, the affected parent has a 50% (1 in 2) chance of passing the dominant mutated allele (A) and a 50% chance of passing the normal allele (a) with each pregnancy, independent of gender.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-dominant.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-dominant.svg\" alt=\"Punnett square of an affected heterozygous parent and an unaffected parent: half of the squares are affected.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Risk for each child of one affected parent.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count the altered copies in the parents. ONE affected parent, dominant = 50%. TWO healthy carriers, recessive = 25%. The sex of the child does not matter when the gene is autosomal.</p>"
       },
       "leftContent": {
         "intro": "A 28-year-old female client and a male partner are seen for preconception genetic counseling. The client was diagnosed with Marfan syndrome at age 16 and has arachnodactyly, mild aortic root dilation, and lens subluxation. The partner has no chronic medical conditions and no family history of genetic disease.",
@@ -45,9 +45,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T13:35:14.598Z",
+  "updatedAt": "2026-12-31T23:17:36.120Z",
   "authorReview": {
-    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction, one line of the pedigree and the question are in full sentences without he/she; the facts are the same.",
-    "flaggedAt": "2026-12-26T14:30:00.000Z"
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction, one line of the pedigree and the question are in full sentences without he/she; the facts are the same.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

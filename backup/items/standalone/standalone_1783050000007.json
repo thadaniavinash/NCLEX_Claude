@@ -16,7 +16,7 @@
         "maxCorrectSelections": 5,
         "options": [],
         "preamble": "The dermatology oncology nurse is assessing a pigmented cutaneous lesion using the ABCDE screening framework.",
-        "explanation": "The ABCDE criteria for melanoma include: A = Asymmetry (one half does not match the other); B = Border irregularity (scalloped, notched, or poorly defined edges); C = Color variegation (heterogeneous mixture of brown, black, blue, white, or red); D = Diameter > 6 mm (pencil eraser size); E = Evolving (lesion changing in size, shape, or color over time). Surrounding non-dysplastic freckles, normal vital signs, and negative systemic review are non-melanoma findings.",
+        "explanation": "The ABCDE criteria for melanoma include: A = Asymmetry (one half does not match the other); B = Border irregularity (scalloped, notched, or poorly defined edges); C = Color variegation (heterogeneous mixture of brown, black, blue, white, or red); D = Diameter > 6 mm (pencil eraser size); E = Evolving (lesion changing in size, shape, or color over time). Surrounding non-dysplastic freckles, normal vital signs, and negative systemic review are non-melanoma findings.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/abcde.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/abcde.svg\" alt=\"ABCDE of a pigmented lesion: asymmetry, border, colour, diameter and evolving, benign beside suspicious.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The ABCDE rule, benign beside suspicious.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> There are five letters and five findings: give each letter one phrase. If two phrases seem to fit one letter, read again. E (Evolving) is often hidden in the client’s own report.</p>",
         "highlightTabs": [
           {
             "id": "ht_standalone_1783050000007_1",
@@ -71,9 +71,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T16:11:03.388Z",
+  "updatedAt": "2026-12-31T23:17:36.120Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermoscopy Examination tab are in full sentences. The highlight passage was already in full sentences and is unchanged.",
-    "flaggedAt": "2026-12-26T15:30:00.000Z"
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nThe fifth ABCDE finding (E, evolving: “grew and changed over the last 4 months”) is now a correct answer; it could not be selected before. “four findings” → “five findings”.\n\nHighlight feedback by Claude, 25 Dec 2026; please check:\nThe question: a short reason was written for each phrase students can highlight, from the existing rationale. Students see it after Submit; edit them under “Reasons shown after Submit”.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Dermoscopy Examination tab are in full sentences. The highlight passage was already in full sentences and is unchanged.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

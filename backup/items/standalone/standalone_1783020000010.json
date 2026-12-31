@@ -39,7 +39,7 @@
           }
         ],
         "preamble": "The nurse educator is reviewing cellular pathology with graduate nurses on an acute medical unit.",
-        "explanation": "Apoptosis is programmed, gene-directed cell death requiring ATP. It involves cell condensation/shrinkage, caspase cascade activation, internucleosomal DNA cleavage, and packaging of cellular contents into intact membrane-bound apoptotic bodies displaying phosphatidylserine for phagocytic clearance without membrane rupture or inflammatory response. In contrast, necrosis is passive, accidental cell death caused by severe injury/ischemia, marked by cell swelling (oncosis), plasma membrane rupture, spilling of intracellular enzymes into systemic circulation, and induction of an intense acute inflammatory reaction."
+        "explanation": "Apoptosis is programmed, gene-directed cell death requiring ATP. It involves cell condensation/shrinkage, caspase cascade activation, internucleosomal DNA cleavage, and packaging of cellular contents into intact membrane-bound apoptotic bodies displaying phosphatidylserine for phagocytic clearance without membrane rupture or inflammatory response. In contrast, necrosis is passive, accidental cell death caused by severe injury/ischemia, marked by cell swelling (oncosis), plasma membrane rupture, spilling of intracellular enzymes into systemic circulation, and induction of an intense acute inflammatory reaction.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u2-necrosis-apoptosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u2-necrosis-apoptosis.svg\" alt=\"Necrosis: the cell swells, ruptures and causes inflammation. Apoptosis: the cell shrinks into apoptotic bodies that are phagocytosed without inflammation.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Necrosis and apoptosis step by step.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The distractors swap the two columns. If contents LEAK (troponin, amylase) it is necrosis; if the process is ORDERLY and needs ATP it is apoptosis.</p>"
       },
       "leftContent": {
         "intro": "During clinical teaching on an acute medical floor, the nurse compares tissue recovery in a client with physiologic involution versus a client with acute myocardial infarction.",
@@ -52,5 +52,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-31T23:17:36.120Z",
+  "authorReview": {
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

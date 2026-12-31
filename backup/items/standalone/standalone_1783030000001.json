@@ -39,7 +39,7 @@
           }
         ],
         "preamble": "The pediatric pulmonary nurse is evaluating an 18-month-old toddler referred following repeated episodes of wheezing, chronic productive cough, and failure to thrive.",
-        "explanation": "Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene (commonly F508del), which codes for an epithelial cAMP-regulated chloride channel. Defective chloride transport and subsequent hyperabsorption of sodium/water result in viscous, dehydrated secretions in multiple exocrine organs. Key manifestations include recurrent lower respiratory tract infections (especially Pseudomonas), bronchiole mucus plugging, bronchiectasis, exocrine pancreatic duct blockage leading to malabsorption of fats/proteins and fat-soluble vitamins (A, D, E, K), steatorrhea, failure to thrive, and elevated sweat chloride (≥ 60 mmol/L). It does not cause direct urinary calcium wasting."
+        "explanation": "Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene (commonly F508del), which codes for an epithelial cAMP-regulated chloride channel. Defective chloride transport and subsequent hyperabsorption of sodium/water result in viscous, dehydrated secretions in multiple exocrine organs. Key manifestations include recurrent lower respiratory tract infections (especially Pseudomonas), bronchiole mucus plugging, bronchiectasis, exocrine pancreatic duct blockage leading to malabsorption of fats/proteins and fat-soluble vitamins (A, D, E, K), steatorrhea, failure to thrive, and elevated sweat chloride (≥ 60 mmol/L). It does not cause direct urinary calcium wasting.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-cf.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-cf.svg\" alt=\"Body map of cystic fibrosis: lungs, pancreas, sweat glands and bowel.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One defective chloride channel, four sites.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each option ask “Is this a duct or gland blocked by thick secretions, or salty sweat?” If neither, as with renal calcium loss, leave it out.</p>"
       },
       "leftContent": {
         "intro": "An 18-month-old toddler presents with a chronic moist cough, frequent loose greasy stools, and weight persistently below the 3rd percentile despite an insatiable appetite.",
@@ -53,9 +53,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "updatedAt": "2026-12-31T23:17:36.120Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nOne unit now matches the other: “100 mcg/g” is written “100 µg/g”. The introduction and the test report are unchanged. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
-    "flaggedAt": "2026-12-26T14:30:00.000Z"
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nOne unit now matches the other: “100 mcg/g” is written “100 µg/g”. The introduction and the test report are unchanged. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

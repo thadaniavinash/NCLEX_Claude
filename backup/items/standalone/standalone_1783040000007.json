@@ -42,7 +42,7 @@
           ]
         },
         "preamble": "The clinical cancer genetics nurse is reviewing molecular oncology principles with graduate nursing students.",
-        "explanation": "Proto-oncogenes normally promote physiological cell growth and survival; when mutated into oncogenes via gain-of-function mutations (point mutations, amplifications, translocations), a single altered allele produces hyperactive proteins (e.g., KRAS, HER2/neu) driving autonomous cell proliferation. In contrast, tumor suppressor genes (e.g., TP53, RB1, BRCA1/BRCA2) normally serve as negative regulators of the cell cycle, DNA repair caretakers, or apoptosis triggers; cancer development typically requires loss-of-function mutations in both alleles ('two-hit hypothesis') leading to uncontrolled cell survival and genomic instability."
+        "explanation": "Proto-oncogenes normally promote physiological cell growth and survival; when mutated into oncogenes via gain-of-function mutations (point mutations, amplifications, translocations), a single altered allele produces hyperactive proteins (e.g., KRAS, HER2/neu) driving autonomous cell proliferation. In contrast, tumor suppressor genes (e.g., TP53, RB1, BRCA1/BRCA2) normally serve as negative regulators of the cell cycle, DNA repair caretakers, or apoptosis triggers; cancer development typically requires loss-of-function mutations in both alleles ('two-hit hypothesis') leading to uncontrolled cell survival and genomic instability.<p class=\"rationale-table-title\"><b>The accelerator and the brakes</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>ONCOGENE</b><br>the accelerator is stuck ON</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>TUMOUR SUPPRESSOR</b><br>the BRakes fail</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Gain of function</li><li>ONE altered copy is enough</li><li>KRAS, HER2, MYC</li><li>The protein says “GO”: growth signal, receptor</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Loss of function</li><li>Usually BOTH copies must be lost (two hits)</li><li>BRCA1, BRCA2, RB1, TP53</li><li>The protein says “STOP”: checkpoint, DNA repair, apoptosis</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">BRAKES: BRCA, RB1 and p53 stop the cell. When the brakes fail, damaged DNA is copied.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> You do not need to memorize every gene: read what the protein DOES. “Growth signal” or “receptor” = oncogene. “Halts”, “restricts” or “repairs” = tumour suppressor.</p>"
       },
       "leftContent": {
         "intro": "The molecular pathology department provides genetic profiling for clients with suspected hereditary and somatic malignancies.",
@@ -55,5 +55,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-31T23:17:36.120Z",
+  "authorReview": {
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

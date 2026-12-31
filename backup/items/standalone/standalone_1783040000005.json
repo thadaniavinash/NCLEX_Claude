@@ -20,7 +20,7 @@
           "Progressive laryngeal edema, dyspnea, stridor, and cerebral venous hypertension leading to headache and altered mental status"
         ],
         "preamble": "The clinical nurse specialist is conducting a clinical conference on thoracic oncologic emergencies.",
-        "explanation": "SVC syndrome occurs when an expanding intrathoracic malignancy (e.g., non-small cell lung cancer, small cell lung cancer, or lymphoma) or mediastinal lymphadenopathy compresses the thin-walled superior vena cava. This impedes venous drainage from the upper body into the right heart, driving elevated retrograde venous pressure. This results in classic facial, periorbital, and bilateral upper extremity edema, cyanosis, plethora, and engorged superficial collateral veins on the anterior chest wall. With worsening obstruction, life-threatening laryngeal edema, dyspnea, stridor, and cerebral edema with neurological compromise ensue."
+        "explanation": "SVC syndrome occurs when an expanding intrathoracic malignancy (e.g., non-small cell lung cancer, small cell lung cancer, or lymphoma) or mediastinal lymphadenopathy compresses the thin-walled superior vena cava. This impedes venous drainage from the upper body into the right heart, driving elevated retrograde venous pressure. This results in classic facial, periorbital, and bilateral upper extremity edema, cyanosis, plethora, and engorged superficial collateral veins on the anterior chest wall. With worsening obstruction, life-threatening laryngeal edema, dyspnea, stridor, and cerebral edema with neurological compromise ensue.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-svc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-svc.svg\" alt=\"Upper body with a tumour pressing on the superior vena cava and four numbered steps: compression, blocked return, edema of the face and neck, airway and brain edema.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Progression of superior vena cava syndrome.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Order the steps from the block outward: cause, blocked flow, visible edema, then the life-threatening signs (stridor, altered mental status) last.</p>"
       },
       "leftContent": {
         "intro": "A 58-year-old client with carcinoma of the right upper lobe of the lung reports that shirt collars have become tighter, that the face is edematous on waking, and that dyspnea is worse when bending forward.",
@@ -34,9 +34,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "updatedAt": "2026-12-31T23:17:36.120Z",
   "authorReview": {
-    "note": "Charting by Claude, 26 Dec 2026; please check:\nThe introduction and the Physical Examination tab are in full sentences; the findings are the same. “Non-pitting facial plethora” (plethora is redness, not swelling) is now “red and swollen”. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
-    "flaggedAt": "2026-12-26T14:25:00.000Z"
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe introduction and the Physical Examination tab are in full sentences; the findings are the same. “Non-pitting facial plethora” (plethora is redness, not swelling) is now “red and swollen”. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

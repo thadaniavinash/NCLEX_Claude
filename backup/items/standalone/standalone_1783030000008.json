@@ -44,7 +44,7 @@
           ]
         },
         "preamble": "The nursing faculty is assessing student knowledge of hereditary patterns and chromosomal aberrations.",
-        "explanation": "Cystic fibrosis is autosomal recessive (both alleles mutated). Marfan syndrome is autosomal dominant (single mutated allele sufficient). Hemophilia A is X-linked recessive (primarily affects hemizygous males). Down syndrome (Trisomy 21) and Turner syndrome (Monosomy X) are chromosomal aneuploidies resulting from nondisjunction during gametogenesis or early mitotic division."
+        "explanation": "Cystic fibrosis is autosomal recessive (both alleles mutated). Marfan syndrome is autosomal dominant (single mutated allele sufficient). Hemophilia A is X-linked recessive (primarily affects hemizygous males). Down syndrome (Trisomy 21) and Turner syndrome (Monosomy X) are chromosomal aneuploidies resulting from nondisjunction during gametogenesis or early mitotic division.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-genes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-genes.svg\" alt=\"Four panels: autosomal dominant, autosomal recessive, X-linked recessive and aneuploidy, with family patterns and examples.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Four patterns of transmission.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Single defective copy”, “carrier parents”, “mostly males” and “extra or missing chromosome” each point to one column.</p>"
       },
       "leftContent": {
         "intro": "The clinical team is classifying pediatric genetic referrals to determine specialized diagnostic testing and family genetic counseling requirements.",
@@ -57,5 +57,10 @@
         ]
       }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-31T23:17:36.120Z",
+  "authorReview": {
+    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }
