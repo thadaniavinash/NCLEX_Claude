@@ -27,11 +27,19 @@
     },
     "question": {
      "type": "select_all",
-     "preamble": "The nurse is assessing a client with bone marrow suppression. The platelet count is 14 × 10⁹/L.",
+     "preamble": "The nurse is assessing a client with bone marrow suppression. The platelet count is 14 × 10⁹/L (reference range: 130–380 × 10⁹/L).",
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Petechiae on the lower legs",
+       "text": "Bleeding into the knee joint",
+       "correct": false
+      },
+      {
+       "text": "Black, gangrenous toes",
+       "correct": false
+      },
+      {
+       "text": "Epistaxis",
        "correct": true
       },
       {
@@ -43,27 +51,19 @@
        "correct": true
       },
       {
-       "text": "Deep hematoma in the thigh muscle",
-       "correct": false
-      },
-      {
        "text": "Ecchymoses without known injury",
        "correct": true
       },
       {
-       "text": "Epistaxis",
+       "text": "Deep hematoma in the thigh muscle",
+       "correct": false
+      },
+      {
+       "text": "Petechiae on the lower legs",
        "correct": true
-      },
-      {
-       "text": "Black, gangrenous toes",
-       "correct": false
-      },
-      {
-       "text": "Bleeding into the knee joint",
-       "correct": false
       }
      ],
-     "explanation": "<p>Platelets form the first plug (primary hemostasis). When platelets are few or do not function, bleeding is <b>superficial</b>: skin and mucous membranes. The normal platelet count is 150 to 400 × 10⁹/L.</p><p><b>Correct</b></p><ul><li>(Option 1) Petechiae are the hallmark of thrombocytopenia: without enough platelets, tiny capillary leaks are not plugged.</li><li>(Option 2) Menorrhagia is another form of mucosal bleeding.</li><li>(Option 3) Mucous membranes have a dense, fragile capillary network, so gingival bleeding is typical.</li><li>(Option 5) Spontaneous bruising is common when the platelet count is very low.</li><li>(Option 6) The nasal mucosa bleeds easily when the platelet plug cannot form.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Deep muscle bleeding points to a coagulation factor deficiency, not to a low platelet count.</li><li>(Option 7) Gangrene results from thrombosis (for example in DIC), not from a lack of platelets.</li><li>(Option 8) Hemarthrosis is the hallmark of a coagulation factor deficiency such as hemophilia.</li></ul><p class=\"rationale-table-title\"><b>Two patterns of bleeding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Platelet problem</b><br>primary hemostasis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Coagulation factor problem</b><br>secondary hemostasis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Superficial: skin and mucous membranes</li><li>Petechiae, gingival bleeding, epistaxis, menorrhagia</li><li>Example: thrombocytopenia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Deep: joints, muscles, soft tissue</li><li>Hemarthrosis, large hematomas</li><li>Example: hemophilia A and B</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Platelets: Petechiae. Factors: joints and muscles.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option “superficial or deep?” Keep the superficial bleeding for a platelet problem and drop the joint and muscle bleeding.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
+     "explanation": "<p>Platelets form the first plug (primary hemostasis). When platelets are few or do not function, bleeding is <b>superficial</b>: skin and mucous membranes. The reference range of the platelet count is 130 to 380 × 10⁹/L. Spontaneous bleeding becomes likely when the count is very low.</p><p><b>Correct</b></p><ul><li>(Option 3) The nasal mucosa bleeds easily when the platelet plug cannot form.</li><li>(Option 4) Menorrhagia is another form of mucosal bleeding.</li><li>(Option 5) Mucous membranes have a dense, fragile capillary network, so gingival bleeding is typical.</li><li>(Option 6) Spontaneous bruising is common when the platelet count is very low.</li><li>(Option 8) Petechiae are the hallmark of thrombocytopenia: without enough platelets, tiny capillary leaks are not plugged.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Hemarthrosis is the hallmark of a coagulation factor deficiency such as hemophilia.</li><li>(Option 2) Gangrene results from thrombosis (for example in DIC), not from a lack of platelets.</li><li>(Option 7) Deep muscle bleeding points to a coagulation factor deficiency, not to a low platelet count.</li></ul><p class=\"rationale-table-title\"><b>Two patterns of bleeding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Platelet problem</b><br>primary hemostasis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Coagulation factor problem</b><br>secondary hemostasis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Superficial: skin and mucous membranes</li><li>Petechiae, gingival bleeding, epistaxis, menorrhagia</li><li>Example: thrombocytopenia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Deep: joints, muscles, soft tissue</li><li>Hemarthrosis, large hematomas</li><li>Example: hemophilia A and B</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Platelets: Petechiae. Factors: joints and muscles.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option “superficial or deep?” Keep the superficial bleeding for a platelet problem and drop the joint and muscle bleeding.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
     }
    }
   ]
@@ -100,15 +100,11 @@
      "stem": "Which of the following clinical manifestations are described correctly? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Ecchymosis: a raised lesion that blanches with pressure",
-       "correct": false
-      },
-      {
        "text": "Menorrhagia: excessive menstrual bleeding",
        "correct": true
       },
       {
-       "text": "Hemarthrosis: bleeding into a joint",
+       "text": "Melena: black, tarry stools",
        "correct": true
       },
       {
@@ -116,26 +112,30 @@
        "correct": false
       },
       {
+       "text": "Ecchymosis: a raised lesion that blanches with pressure",
+       "correct": false
+      },
+      {
        "text": "Hemoptysis: vomiting of blood",
        "correct": false
       },
       {
-       "text": "Melena: black, tarry stools",
+       "text": "Petechiae: flat, pinpoint red or purple spots that do not blanch",
        "correct": true
       },
       {
-       "text": "Petechiae: flat, pinpoint red or purple spots that do not blanch",
+       "text": "Hemarthrosis: bleeding into a joint",
        "correct": true
       }
      ],
-     "explanation": "<p>The size, the depth and the site of the bleeding give each manifestation its name, and the name points to the cause.</p><p><b>Correct</b></p><ul><li>(Option 2) It is a frequent cause of iron deficiency anemia and may be the first sign of a bleeding disorder.</li><li>(Option 3) This is the hallmark of severe hemophilia.</li><li>(Option 6) Hemoglobin is digested on its way through the intestine. Melena usually indicates <b>upper</b> gastrointestinal bleeding.</li><li>(Option 7) Blood has left the capillary, so pressing on the spot does not make it fade.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) An ecchymosis (bruise) is a flat, larger area of bleeding into the skin and does not blanch. A raised collection of blood is a hematoma.</li><li>(Option 4) Hematuria is blood in the urine. Bright red blood passed from the rectum is hematochezia.</li><li>(Option 5) Hemoptysis is coughing up blood from the respiratory tract. Vomiting blood is hematemesis.</li></ul><p class=\"rationale-table-title\"><b>Look-alike bleeding terms</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What it means</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Do not confuse with</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoptysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood coughed up (respiratory tract)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematemesis: blood vomited (upper GI tract)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Melena</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Black, tarry stool (usually upper GI)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematochezia: bright red blood (usually lower GI)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Petechiae</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pinpoint, 1 to 2 mm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ecchymosis: a larger bruise</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematoma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Raised collection of blood in the tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemarthrosis: blood in a joint</td></tr></tbody></table><p class=\"rationale-table-note\">hemo-PTYSIS: think “spit”. hemat-EMESIS: vomit.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read each option as two halves, the term and the definition. Both halves have to be right.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
+     "explanation": "<p>The size, the depth and the site of the bleeding give each manifestation its name, and the name points to the cause.</p><p><b>Correct</b></p><ul><li>(Option 1) It is a frequent cause of iron deficiency anemia and may be the first sign of a bleeding disorder.</li><li>(Option 2) Hemoglobin is digested on its way through the intestine. Melena usually indicates <b>upper</b> gastrointestinal bleeding.</li><li>(Option 6) Blood has left the capillary, so pressing on the spot does not make it fade.</li><li>(Option 7) This is the hallmark of severe hemophilia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hematuria is blood in the urine. Bright red blood passed from the rectum is hematochezia.</li><li>(Option 4) An ecchymosis (bruise) is a flat, larger area of bleeding into the skin and does not blanch. A raised collection of blood is a hematoma.</li><li>(Option 5) Hemoptysis is coughing up blood from the respiratory tract. Vomiting blood is hematemesis.</li></ul><p class=\"rationale-table-title\"><b>Look-alike bleeding terms</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What it means</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Do not confuse with</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoptysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood coughed up (respiratory tract)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematemesis: blood vomited (upper GI tract)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Melena</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Black, tarry stool (usually upper GI)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematochezia: bright red blood (usually lower GI)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Petechiae</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pinpoint, 1 to 2 mm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ecchymosis: a larger bruise</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematoma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Raised collection of blood in the tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemarthrosis: blood in a joint</td></tr></tbody></table><p class=\"rationale-table-note\">hemo-PTYSIS: think “spit”. hemat-EMESIS: vomit.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read each option as two halves, the term and the definition. Both halves have to be right.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
     }
    }
   ]
  },
  {
   "id": "standalone_1785010000003",
-  "title": "Unit 1 SATA 3: Coagulation tests in severe hemophilia A",
+  "title": "Unit 1 SATA 3: Interpreting coagulation tests",
   "course": "NURS 1021",
   "unit": "Unit 1 (Blood Disorders)",
   "topic": "Unit 1 (Blood Disorders)",
@@ -157,39 +157,49 @@
     "step": 1,
     "leftContent": {
      "intro": "",
-     "tabs": []
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">240 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prothrombin time (PT)</b><br>10–14 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">12 s</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Activated partial thromboplastin time (aPTT)</b><br>22–30 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">82 s</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Fibrinogen</b><br>1.5–4.0 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.8 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>D-dimer</b><br>&lt; 600 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">210 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Factor VIII activity</b><br>50%–150%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Less than 1%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Factor IX activity</b><br>50%–150%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96%</td></tr></tbody></table>"
+      }
+     ]
     },
     "question": {
      "type": "select_all",
-     "preamble": "The nurse is reviewing the laboratory results of a client with severe hemophilia A who has no other condition.",
-     "stem": "Which of the following results would the nurse expect? <b>Select all that apply.</b>",
+     "preamble": "The nurse is caring for a 24-year-old male client who has had repeated bleeding into the knees since early childhood. The nurse reviews the Laboratory Results.",
+     "stem": "Which of the following interpretations of the results are correct? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "PT of 12 seconds",
+       "text": "The results are consistent with severe hemophilia A.",
        "correct": true
       },
       {
-       "text": "Fibrinogen of 0.6 g/L",
+       "text": "The results are consistent with hemophilia B.",
        "correct": false
       },
       {
-       "text": "Factor IX activity below 1% of normal",
-       "correct": false
-      },
-      {
-       "text": "Markedly elevated D-dimer",
-       "correct": false
-      },
-      {
-       "text": "Platelet count of 240 × 10⁹/L",
+       "text": "The normal platelet count makes petechiae an unlikely finding.",
        "correct": true
       },
       {
-       "text": "aPTT of 82 seconds",
+       "text": "The normal PT shows that the extrinsic pathway is intact.",
        "correct": true
+      },
+      {
+       "text": "The results indicate disseminated intravascular coagulation (DIC).",
+       "correct": false
+      },
+      {
+       "text": "The prolonged aPTT points to a problem in the intrinsic pathway.",
+       "correct": true
+      },
+      {
+       "text": "The results show that the bleeding is caused by too few platelets.",
+       "correct": false
       }
      ],
-     "explanation": "<p>Factor VIII and factor IX belong to the <b>intrinsic</b> pathway. When either is missing, only the test of that pathway, the aPTT, is prolonged.</p><p><b>Correct</b></p><ul><li>(Option 1) The PT (reference range 10 to 14 seconds) tests the extrinsic pathway (factor VII). It is normal in hemophilia.</li><li>(Option 5) Hemophilia affects a coagulation factor, not the platelets, so the count is normal (150 to 400 × 10⁹/L).</li><li>(Option 6) The aPTT (reference range 22 to 30 seconds) tests the intrinsic pathway, which contains factor VIII, so it is prolonged.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Fibrinogen (normal 1.5 to 4.0 g/L) is consumed in DIC and falls in severe hepatic disease. It is normal in hemophilia.</li><li>(Option 3) Factor IX is deficient in hemophilia B. In hemophilia A, factor VIII is deficient.</li><li>(Option 4) D-dimer rises when fibrin clots are formed and broken down, as in DIC or venous thrombosis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/coagulation.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/coagulation.svg\" alt=\"Coagulation cascade with the tests of each pathway: aPTT for the intrinsic, PT and INR for the extrinsic, both for the common pathway\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where each test looks. Hemophilia prolongs the aPTT only.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Place the missing factor in its pathway first. One pathway affected means one test affected; if every test is abnormal, think of DIC.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+     "explanation": "<p>Factor VIII and factor IX belong to the <b>intrinsic</b> pathway. When either is missing, only the test of that pathway, the aPTT, is prolonged. The factor levels then show which type of hemophilia it is.</p><p><b>Correct</b></p><ul><li>(Option 1) Factor VIII activity is below 1%, which defines severe hemophilia A. Repeated hemarthrosis is its hallmark.</li><li>(Option 3) Petechiae result from too few or poorly functioning platelets. This client’s primary hemostasis is normal.</li><li>(Option 4) The PT tests the extrinsic pathway (tissue factor and factor VII), which hemophilia does not affect.</li><li>(Option 6) The aPTT tests the intrinsic pathway, which contains factors VIII and IX.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) In hemophilia B, factor IX is deficient. This client’s factor IX activity is normal. The bleeding pattern alone cannot tell the two apart.</li><li>(Option 5) In acute DIC, platelets and fibrinogen are low, the PT is usually prolonged and the D-dimer is markedly elevated.</li><li>(Option 7) The platelet count is within the reference range. Joint bleeding points to a coagulation factor deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/coagulation.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/coagulation.svg\" alt=\"Coagulation cascade with the tests of each pathway: aPTT for the intrinsic, PT and INR for the extrinsic, both for the common pathway\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where each test looks. Hemophilia prolongs the aPTT only.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Place the missing factor in its pathway first. One pathway affected means one test affected; if every test is abnormal, think of DIC.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
     }
    }
   ]
@@ -226,23 +236,7 @@
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Yellow sclerae and an enlarged spleen",
-       "correct": false
-      },
-      {
-       "text": "Prolonged bleeding from a cut inside the lip",
-       "correct": true
-      },
-      {
-       "text": "Petechiae over the chest and abdomen",
-       "correct": false
-      },
-      {
        "text": "Swollen, painful knee without a known injury",
-       "correct": true
-      },
-      {
-       "text": "Large hematoma on the forehead after a minor fall",
        "correct": true
       },
       {
@@ -250,11 +244,27 @@
        "correct": true
       },
       {
+       "text": "Petechiae over the chest and abdomen",
+       "correct": false
+      },
+      {
        "text": "Thigh swelling with refusal to bear weight",
        "correct": true
+      },
+      {
+       "text": "Prolonged bleeding from a cut inside the lip",
+       "correct": true
+      },
+      {
+       "text": "Large hematoma on the forehead after a minor fall",
+       "correct": true
+      },
+      {
+       "text": "Yellow sclerae and an enlarged spleen",
+       "correct": false
       }
      ],
-     "explanation": "<p>In hemophilia A, factor VIII is deficient and too little fibrin forms. The platelet plug is normal but weak, so bleeding is <b>deep, prolonged or delayed</b>. With less than 1% of normal factor activity, bleeding is spontaneous.</p><p><b>Correct</b></p><ul><li>(Option 2) A small cut keeps bleeding, or starts again hours later, because no stable fibrin clot forms.</li><li>(Option 4) Spontaneous hemarthrosis is the <b>hallmark</b> of severe hemophilia. It often begins when the child starts to walk.</li><li>(Option 5) Minor trauma causes large, deep hematomas because the platelet plug is not stabilized by fibrin.</li><li>(Option 6) In severe hemophilia, bleeding usually begins soon after birth, for example at circumcision.</li><li>(Option 7) Bleeding into a large muscle causes pain, swelling and loss of function.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Jaundice and splenomegaly suggest a hemolytic disorder such as thalassemia major.</li><li>(Option 3) Petechiae indicate a platelet problem. Platelet number and function are normal in hemophilia.</li></ul><p class=\"rationale-table-title\"><b>Less factor, less trauma needed</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Severity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Factor VIII or IX activity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical bleeding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 1%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spontaneous: joints and muscles, from infancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">1% to 5%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After minimal trauma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More than 5%, up to 49%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After surgery or tooth extraction</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia A = factor VIII (eight). Hemophilia B = factor IX: B comes after A, nine comes after eight. The manifestations are identical.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Hemophilia bleeds into the “big spaces”: joints and muscles. If petechiae are among the options, they belong to platelets.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+     "explanation": "<p>In hemophilia A, factor VIII is deficient and too little fibrin forms. The platelet plug is normal but weak, so bleeding is <b>deep, prolonged or delayed</b>. With less than 1% of normal factor activity, bleeding is spontaneous.</p><p><b>Correct</b></p><ul><li>(Option 1) Spontaneous hemarthrosis is the <b>hallmark</b> of severe hemophilia. It often begins when the child starts to walk.</li><li>(Option 2) In severe hemophilia, bleeding usually begins soon after birth, for example at circumcision.</li><li>(Option 4) Bleeding into a large muscle causes pain, swelling and loss of function.</li><li>(Option 5) A small cut keeps bleeding, or starts again hours later, because no stable fibrin clot forms.</li><li>(Option 6) Minor trauma causes large, deep hematomas because the platelet plug is not stabilized by fibrin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Petechiae indicate a platelet problem. Platelet number and function are normal in hemophilia.</li><li>(Option 7) Jaundice and splenomegaly suggest a hemolytic disorder such as thalassemia major.</li></ul><p class=\"rationale-table-title\"><b>Less factor, less trauma needed</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Severity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Factor VIII or IX activity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical bleeding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 1%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spontaneous: joints and muscles, from infancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">1% to 5%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After minimal trauma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More than 5%, up to 49%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After surgery or tooth extraction</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia A = factor VIII (eight). Hemophilia B = factor IX: B comes after A, nine comes after eight. The manifestations are identical.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Hemophilia bleeds into the “big spaces”: joints and muscles. If petechiae are among the options, they belong to platelets.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
     }
    }
   ]
@@ -291,15 +301,11 @@
      "stem": "Which of the following statements about the inheritance of hemophilia A are accurate? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "If the first son is affected, the next son will not be.",
-       "correct": false
-      },
-      {
-       "text": "The affected gene is located on the X chromosome.",
+       "text": "Hemophilia A can occur without a family history.",
        "correct": true
       },
       {
-       "text": "Hemophilia A can occur without a family history.",
+       "text": "Each son has a 50% chance of having hemophilia A.",
        "correct": true
       },
       {
@@ -307,19 +313,23 @@
        "correct": false
       },
       {
-       "text": "Each son has a 50% chance of having hemophilia A.",
+       "text": "Each daughter has a 50% chance of being a carrier.",
        "correct": true
+      },
+      {
+       "text": "The affected gene is located on the X chromosome.",
+       "correct": true
+      },
+      {
+       "text": "If the first son is affected, the next son will not be.",
+       "correct": false
       },
       {
        "text": "The unaffected father can pass hemophilia A to a son.",
        "correct": false
-      },
-      {
-       "text": "Each daughter has a 50% chance of being a carrier.",
-       "correct": true
       }
      ],
-     "explanation": "<p>Hemophilia A and B are <b>X-linked recessive</b> disorders. Females are usually carriers and males are usually affected.</p><p><b>Correct</b></p><ul><li>(Option 2) The genes for factor VIII and factor IX are both on the X chromosome, so hemophilia A and B are both X-linked recessive.</li><li>(Option 3) A new (spontaneous) variant accounts for many cases, so a negative family history does not exclude hemophilia.</li><li>(Option 5) A son receives one of the carrier’s two X chromosomes. If it carries the variant, no second X can compensate.</li><li>(Option 7) A daughter always receives a normal X from the unaffected father and may receive the variant X from the mother.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The risk is the same, 50%, for every son.</li><li>(Option 4) A daughter would need the variant on both X chromosomes, which requires an affected father. Some carriers do have low factor levels and mild bleeding.</li><li>(Option 6) A son receives the father’s Y chromosome, so father-to-son transmission does not occur.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u3-xlinked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u3-xlinked.svg\" alt=\"Punnett square of a carrier mother and an unaffected father: each daughter has a 50% chance of being a carrier, each son a 50% chance of being affected\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">X-linked recessive inheritance: carrier mother, unaffected father.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the Punnett square before reading the options. Reject any option with “all” and any option in which one pregnancy changes the risk of the next.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+     "explanation": "<p>Hemophilia A and B are <b>X-linked recessive</b> disorders. Females are usually carriers and males are usually affected.</p><p><b>Correct</b></p><ul><li>(Option 1) A new (spontaneous) variant accounts for many cases, so a negative family history does not exclude hemophilia.</li><li>(Option 2) A son receives one of the carrier’s two X chromosomes. If it carries the variant, no second X can compensate.</li><li>(Option 4) A daughter always receives a normal X from the unaffected father and may receive the variant X from the mother.</li><li>(Option 5) The genes for factor VIII and factor IX are both on the X chromosome, so hemophilia A and B are both X-linked recessive.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) A daughter would need the variant on both X chromosomes, which requires an affected father. Some carriers do have low factor levels and mild bleeding.</li><li>(Option 6) The risk is the same, 50%, for every son.</li><li>(Option 7) A son receives the father’s Y chromosome, so father-to-son transmission does not occur.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u3-xlinked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u3-xlinked.svg\" alt=\"Punnett square of a carrier mother and an unaffected father: each daughter has a 50% chance of being a carrier, each son a 50% chance of being affected\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">X-linked recessive inheritance: carrier mother, unaffected father.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the Punnett square before reading the options. Reject any option with “all” and any option in which one pregnancy changes the risk of the next.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
     }
    }
   ]
@@ -360,6 +370,18 @@
        "correct": false
       },
       {
+       "text": "Warm, swollen knee",
+       "correct": true
+      },
+      {
+       "text": "Tingling and tightness in the knee before swelling appears",
+       "correct": true
+      },
+      {
+       "text": "Knee held in a flexed position",
+       "correct": true
+      },
+      {
        "text": "Decreased range of motion",
        "correct": true
       },
@@ -368,23 +390,11 @@
        "correct": false
       },
       {
-       "text": "Tingling and tightness in the knee before swelling appears",
-       "correct": true
-      },
-      {
        "text": "Petechiae around both knees",
        "correct": false
-      },
-      {
-       "text": "Knee held in a flexed position",
-       "correct": true
-      },
-      {
-       "text": "Warm, swollen knee",
-       "correct": true
       }
      ],
-     "explanation": "<p>Hemarthrosis is bleeding from the synovial vessels into the joint space. Repeated bleeds cause chronic synovitis and destroy the cartilage (<b>hemophilic arthropathy</b>), so early recognition matters. Hemophilia B (factor IX) has the same manifestations as hemophilia A.</p><p><b>Correct</b></p><ul><li>(Option 2) Pressure and pain inside the capsule limit movement.</li><li>(Option 4) Many clients recognize this early sensation (aura). Pain often begins before other signs of bleeding.</li><li>(Option 6) Slight flexion gives the distended joint more room and relieves the pain.</li><li>(Option 7) Blood distends the joint capsule and irritates the synovium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Symmetrical small-joint swelling is typical of rheumatoid arthritis. A bleed usually affects one large joint: knee, ankle or elbow.</li><li>(Option 3) These are Heberden nodes, found in osteoarthritis.</li><li>(Option 5) Petechiae are a sign of a platelet disorder.</li></ul><p class=\"rationale-table-title\"><b>A bleeding JOINT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">J</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Just one large joint</b><br>Knee, ankle or elbow</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Odd feeling first</b><br>Tingling or tightness: the aura</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Increasing pain and swelling</b><br>Warm, tense joint</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Not able to extend</b><br>Held in flexion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tomorrow’s damage</b><br>Repeated bleeds lead to arthropathy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for one large joint with a sudden onset. Symmetrical, small or chronic joint findings describe arthritis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+     "explanation": "<p>Hemarthrosis is bleeding from the synovial vessels into the joint space. Repeated bleeds cause chronic synovitis and destroy the cartilage (<b>hemophilic arthropathy</b>), so early recognition matters. Hemophilia B (factor IX) has the same manifestations as hemophilia A.</p><p><b>Correct</b></p><ul><li>(Option 2) Blood distends the joint capsule and irritates the synovium.</li><li>(Option 3) Many clients recognize this early sensation (aura). Pain often begins before other signs of bleeding.</li><li>(Option 4) Slight flexion gives the distended joint more room and relieves the pain.</li><li>(Option 5) Pressure and pain inside the capsule limit movement.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Symmetrical small-joint swelling is typical of rheumatoid arthritis. A bleed usually affects one large joint: knee, ankle or elbow.</li><li>(Option 6) These are Heberden nodes, found in osteoarthritis.</li><li>(Option 7) Petechiae are a sign of a platelet disorder.</li></ul><p class=\"rationale-table-title\"><b>A bleeding JOINT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">J</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Just one large joint</b><br>Knee, ankle or elbow</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Odd feeling first</b><br>Tingling or tightness: the aura</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Increasing pain and swelling</b><br>Warm, tense joint</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Not able to extend</b><br>Held in flexion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tomorrow’s damage</b><br>Repeated bleeds lead to arthropathy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for one large joint with a sudden onset. Symmetrical, small or chronic joint findings describe arthritis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
     }
    }
   ]
@@ -421,11 +431,7 @@
      "stem": "Which of the following clients are at increased risk for disseminated intravascular coagulation (DIC)? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "A client with multiple injuries and burns",
-       "correct": true
-      },
-      {
-       "text": "A client with controlled hypertension",
+       "text": "A client with beta-thalassemia trait",
        "correct": false
       },
       {
@@ -433,27 +439,31 @@
        "correct": true
       },
       {
-       "text": "A pregnant client with placental abruption",
+       "text": "A client with multiple injuries and burns",
        "correct": true
       },
       {
-       "text": "A client with beta-thalassemia trait",
-       "correct": false
+       "text": "A client with gram-negative sepsis",
+       "correct": true
       },
       {
-       "text": "A client with iron deficiency anemia due to menorrhagia",
-       "correct": false
+       "text": "A pregnant client with placental abruption",
+       "correct": true
       },
       {
        "text": "A client with an acute hemolytic transfusion reaction",
        "correct": true
       },
       {
-       "text": "A client with gram-negative sepsis",
-       "correct": true
+       "text": "A client with controlled hypertension",
+       "correct": false
+      },
+      {
+       "text": "A client with iron deficiency anemia due to menorrhagia",
+       "correct": false
       }
      ],
-     "explanation": "<p>DIC is never a primary disease: it is always triggered by another serious condition. The common step is <b>exposure of the blood to tissue factor</b>, which activates coagulation throughout the circulation.</p><p><b>Correct</b></p><ul><li>(Option 1) Severe tissue damage releases tissue factor into the blood.</li><li>(Option 3) Malignant cells release tissue factor. Adenocarcinomas (for example, of the pancreas) can do the same.</li><li>(Option 4) Placental tissue rich in tissue factor enters the maternal circulation.</li><li>(Option 7) Massive intravascular hemolysis from ABO incompatibility activates coagulation.</li><li>(Option 8) Endotoxin makes monocytes and endothelial cells express tissue factor. Infection is a leading cause of DIC.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Controlled hypertension does not expose the blood to tissue factor.</li><li>(Option 5) The trait causes a mild microcytic anemia and no activation of coagulation.</li><li>(Option 6) Chronic blood loss depletes iron, not coagulation factors.</li></ul><p class=\"rationale-table-title\"><b>Causes of DIC: STOP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sepsis and shock</b><br>For example, gram-negative bacteremia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Trauma and transfusion reaction</b><br>Major injuries, burns, ABO incompatibility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Obstetric complications</b><br>Placental abruption, amniotic fluid embolism, retained dead fetus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proliferation (cancer)</b><br>Acute promyelocytic leukemia, adenocarcinoma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Choose the clients who are critically ill with tissue damage. Stable, chronic conditions are the distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
+     "explanation": "<p>DIC is never a primary disease: it is always triggered by another serious condition. The common step is <b>exposure of the blood to tissue factor</b>, which activates coagulation throughout the circulation.</p><p><b>Correct</b></p><ul><li>(Option 2) Malignant cells release tissue factor. Adenocarcinomas (for example, of the pancreas) can do the same.</li><li>(Option 3) Severe tissue damage releases tissue factor into the blood.</li><li>(Option 4) Endotoxin makes monocytes and endothelial cells express tissue factor. Infection is a leading cause of DIC.</li><li>(Option 5) Placental tissue rich in tissue factor enters the maternal circulation.</li><li>(Option 6) Massive intravascular hemolysis from ABO incompatibility activates coagulation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The trait causes a mild microcytic anemia and no activation of coagulation.</li><li>(Option 7) Controlled hypertension does not expose the blood to tissue factor.</li><li>(Option 8) Chronic blood loss depletes iron, not coagulation factors.</li></ul><p class=\"rationale-table-title\"><b>Causes of DIC: STOP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sepsis and shock</b><br>For example, gram-negative bacteremia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Trauma and transfusion reaction</b><br>Major injuries, burns, ABO incompatibility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Obstetric complications</b><br>Placental abruption, amniotic fluid embolism, retained dead fetus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proliferation (cancer)</b><br>Acute promyelocytic leukemia, adenocarcinoma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Choose the clients who are critically ill with tissue damage. Stable, chronic conditions are the distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
     }
    }
   ]
@@ -490,10 +500,6 @@
      "stem": "Which of the following findings would be consistent with DIC? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Blood in the urine",
-       "correct": true
-      },
-      {
        "text": "Uterine cramping during breastfeeding",
        "correct": false
       },
@@ -506,6 +512,10 @@
        "correct": true
       },
       {
+       "text": "Blood in the urine",
+       "correct": true
+      },
+      {
        "text": "Firm uterine fundus with moderate lochia rubra",
        "correct": false
       },
@@ -514,7 +524,7 @@
        "correct": true
       }
      ],
-     "explanation": "<p>In acute DIC, coagulation is activated everywhere at once. Microthrombi form, <b>platelets and coagulation factors are used up</b>, and fibrinolysis adds to the bleeding. The client clots and bleeds simultaneously.</p><p><b>Correct</b></p><ul><li>(Option 1) Hematuria shows bleeding at a site unrelated to the surgical wound in the abdomen.</li><li>(Option 3) Persistent bleeding from several unrelated puncture sites is the hallmark of acute DIC.</li><li>(Option 4) Platelets are consumed in clots, so bleeding into the skin appears.</li><li>(Option 6) Microthrombi occlude small vessels, so ischemia occurs at the same time as bleeding.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Oxytocin released during breastfeeding contracts the uterus. This is expected.</li><li>(Option 5) This is expected in the first hours after birth.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dic.svg\" alt=\"Flow chart of disseminated intravascular coagulation: systemic activation of coagulation leads to microvascular thrombosis, consumption of platelets and factors, and fibrinolysis, and then to hemorrhage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One trigger, two opposite results: thrombosis and hemorrhage.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the expected findings after a birth from the abnormal ones. Then keep both the bleeding and the ischemia: in DIC they occur together.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
+     "explanation": "<p>In acute DIC, coagulation is activated everywhere at once. Microthrombi form, <b>platelets and coagulation factors are used up</b>, and fibrinolysis adds to the bleeding. The client clots and bleeds simultaneously.</p><p><b>Correct</b></p><ul><li>(Option 2) Persistent bleeding from several unrelated puncture sites is the hallmark of acute DIC.</li><li>(Option 3) Platelets are consumed in clots, so bleeding into the skin appears.</li><li>(Option 4) Hematuria shows bleeding at a site unrelated to the surgical wound in the abdomen.</li><li>(Option 6) Microthrombi occlude small vessels, so ischemia occurs at the same time as bleeding.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Oxytocin released during breastfeeding contracts the uterus. This is expected.</li><li>(Option 5) This is expected in the first hours after birth.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/dic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/dic.svg\" alt=\"Flow chart of disseminated intravascular coagulation: systemic activation of coagulation leads to microvascular thrombosis, consumption of platelets and factors, and fibrinolysis, and then to hemorrhage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One trigger, two opposite results: thrombosis and hemorrhage.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the expected findings after a birth from the abnormal ones. Then keep both the bleeding and the ischemia: in DIC they occur together.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
     }
    }
   ]
@@ -551,14 +561,6 @@
      "stem": "Which of the following findings most likely result from thrombosis? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Bleeding from the gums",
-       "correct": false
-      },
-      {
-       "text": "Black, tarry stools",
-       "correct": false
-      },
-      {
        "text": "Black, gangrenous areas on the toes",
        "correct": true
       },
@@ -567,7 +569,11 @@
        "correct": false
       },
       {
-       "text": "Cold, cyanotic fingertips",
+       "text": "Bleeding from the gums",
+       "correct": false
+      },
+      {
+       "text": "Oliguria with a rising serum creatinine",
        "correct": true
       },
       {
@@ -575,11 +581,15 @@
        "correct": false
       },
       {
-       "text": "Oliguria with a rising serum creatinine",
+       "text": "Black, tarry stools",
+       "correct": false
+      },
+      {
+       "text": "Cold, cyanotic fingertips",
        "correct": true
       }
      ],
-     "explanation": "<p>The manifestations of DIC fall into two groups. <b>Thrombosis starves organs of blood</b> (ischemia and organ failure). <b>Hemorrhage follows</b> when platelets, fibrinogen and other factors have been consumed.</p><p><b>Correct</b></p><ul><li>(Option 3) Prolonged occlusion of the skin vessels causes necrosis.</li><li>(Option 5) Microthrombi occlude the digital vessels (acrocyanosis).</li><li>(Option 7) Microthrombi in the glomerular capillaries reduce filtration. Hypotension in sepsis can add to the injury.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Mucosal bleeding results from the consumption of platelets.</li><li>(Option 2) Melena indicates hemorrhage in the gastrointestinal tract.</li><li>(Option 4) Blood leaks into the skin because platelets and coagulation factors are depleted.</li><li>(Option 6) Hematuria is a sign of hemorrhage.</li></ul><p class=\"rationale-table-title\"><b>DIC: two groups of manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Thrombosis</b><br>tissue without blood</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemorrhage</b><br>blood outside the vessels</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: cyanotic digits, gangrene</li><li>Kidneys: oliguria</li><li>Brain: confusion, ischemic stroke</li><li>Lungs: dyspnea, hypoxemia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: petechiae, ecchymoses, oozing sites</li><li>Urinary tract: hematuria</li><li>Brain: intracranial hemorrhage</li><li>GI tract: melena, hematemesis</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is blood escaping, or is tissue starving?” Escaping blood is hemorrhage; cold, cyanotic or failing tissue is thrombosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
+     "explanation": "<p>The manifestations of DIC fall into two groups. <b>Thrombosis starves organs of blood</b> (ischemia and organ failure). <b>Hemorrhage follows</b> when platelets, fibrinogen and other factors have been consumed.</p><p><b>Correct</b></p><ul><li>(Option 1) Prolonged occlusion of the skin vessels causes necrosis.</li><li>(Option 4) Microthrombi in the glomerular capillaries reduce filtration. Hypotension in sepsis can add to the injury.</li><li>(Option 7) Microthrombi occlude the digital vessels (acrocyanosis).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Blood leaks into the skin because platelets and coagulation factors are depleted.</li><li>(Option 3) Mucosal bleeding results from the consumption of platelets.</li><li>(Option 5) Hematuria is a sign of hemorrhage.</li><li>(Option 6) Melena indicates hemorrhage in the gastrointestinal tract.</li></ul><p class=\"rationale-table-title\"><b>DIC: two groups of manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Thrombosis</b><br>tissue without blood</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemorrhage</b><br>blood outside the vessels</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: cyanotic digits, gangrene</li><li>Kidneys: oliguria</li><li>Brain: confusion, ischemic stroke</li><li>Lungs: dyspnea, hypoxemia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: petechiae, ecchymoses, oozing sites</li><li>Urinary tract: hematuria</li><li>Brain: intracranial hemorrhage</li><li>GI tract: melena, hematemesis</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is blood escaping, or is tissue starving?” Escaping blood is hemorrhage; cold, cyanotic or failing tissue is thrombosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
     }
    }
   ]
@@ -616,7 +626,15 @@
      "stem": "Which of the following factors in the history could have caused the aplastic anemia? <b>Select all that apply.</b>",
      "options": [
       {
+       "text": "Occupational exposure to benzene",
+       "correct": true
+      },
+      {
        "text": "Radiation therapy to the pelvis and spine",
+       "correct": true
+      },
+      {
+       "text": "An episode of hepatitis 2 months ago",
        "correct": true
       },
       {
@@ -624,27 +642,19 @@
        "correct": false
       },
       {
-       "text": "A vegan diet without supplements",
-       "correct": false
-      },
-      {
-       "text": "Occupational exposure to benzene",
-       "correct": true
-      },
-      {
-       "text": "Chronic bleeding from a peptic ulcer",
-       "correct": false
-      },
-      {
        "text": "Fanconi anemia",
        "correct": true
       },
       {
-       "text": "An episode of hepatitis 2 months ago",
-       "correct": true
+       "text": "A vegan diet without supplements",
+       "correct": false
+      },
+      {
+       "text": "Chronic bleeding from a peptic ulcer",
+       "correct": false
       }
      ],
-     "explanation": "<p>In aplastic anemia the <b>stem cells of the bone marrow</b> are destroyed by toxic, radiation or (most often) immune-mediated injury, and fat replaces the marrow. In about half of cases no cause is found.</p><p><b>Correct</b></p><ul><li>(Option 1) Ionizing radiation destroys dividing cells in the bone marrow.</li><li>(Option 4) Benzene is directly toxic to the hematopoietic stem cells.</li><li>(Option 6) This is an inherited form of bone marrow failure.</li><li>(Option 7) Aplastic anemia can follow hepatitis, often with negative tests for the known hepatitis viruses. Epstein-Barr virus is another viral cause.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Gastrectomy reduces the absorption of vitamin B12 and iron. It does not damage the bone marrow stem cells.</li><li>(Option 3) This leads to vitamin B12 deficiency and megaloblastic anemia.</li><li>(Option 5) This leads to iron deficiency anemia.</li></ul><p class=\"rationale-table-title\"><b>What empties the marrow</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Toxic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Benzene, antineoplastic medications, ionizing radiation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Viral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epstein-Barr virus, after an episode of hepatitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells attack the stem cells: the usual mechanism in acquired disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Inherited</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fanconi anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Unknown</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About half of all cases</td></tr></tbody></table><p class=\"rationale-table-note\">Aplastic: the FACTORY is empty. In the other anemias of this unit, a raw material is missing or the finished cells are destroyed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the factor injures the “factory” (the marrow) or removes a “raw material” (iron, B12, folate). Only injury to the factory causes aplastic anemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aplastic Anemia</a></p>"
+     "explanation": "<p>In aplastic anemia the <b>stem cells of the bone marrow</b> are destroyed by toxic, radiation or (most often) immune-mediated injury, and fat replaces the marrow. In about half of cases no cause is found.</p><p><b>Correct</b></p><ul><li>(Option 1) Benzene is directly toxic to the hematopoietic stem cells.</li><li>(Option 2) Ionizing radiation destroys dividing cells in the bone marrow.</li><li>(Option 3) Aplastic anemia can follow hepatitis, often with negative tests for the known hepatitis viruses. Epstein-Barr virus is another viral cause.</li><li>(Option 5) This is an inherited form of bone marrow failure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Gastrectomy reduces the absorption of vitamin B12 and iron. It does not damage the bone marrow stem cells.</li><li>(Option 6) This leads to vitamin B12 deficiency and megaloblastic anemia.</li><li>(Option 7) This leads to iron deficiency anemia.</li></ul><p class=\"rationale-table-title\"><b>What empties the marrow</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Toxic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Benzene, antineoplastic medications, ionizing radiation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Viral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epstein-Barr virus, after an episode of hepatitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells attack the stem cells: the usual mechanism in acquired disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Inherited</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fanconi anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Unknown</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About half of all cases</td></tr></tbody></table><p class=\"rationale-table-note\">Aplastic: the FACTORY is empty. In the other anemias of this unit, a raw material is missing or the finished cells are destroyed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the factor injures the “factory” (the marrow) or removes a “raw material” (iron, B12, folate). Only injury to the factory causes aplastic anemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aplastic Anemia</a></p>"
     }
    }
   ]
@@ -681,16 +691,20 @@
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Loss of vibration sense in the feet",
-       "correct": false
+       "text": "Pallor and dyspnea on exertion",
+       "correct": true
       },
       {
        "text": "Petechiae and bleeding gums",
        "correct": true
       },
       {
-       "text": "Pallor and dyspnea on exertion",
-       "correct": true
+       "text": "Marked splenomegaly",
+       "correct": false
+      },
+      {
+       "text": "Loss of vibration sense in the feet",
+       "correct": false
       },
       {
        "text": "Fever with mouth ulcers",
@@ -699,13 +713,9 @@
       {
        "text": "Yellow sclerae and dark urine",
        "correct": false
-      },
-      {
-       "text": "Marked splenomegaly",
-       "correct": false
       }
      ],
-     "explanation": "<p>Aplastic anemia causes <b>pancytopenia</b>: low red blood cells, white blood cells and platelets. Each missing cell line produces its own group of manifestations. The onset is usually insidious.</p><p><b>Correct</b></p><ul><li>(Option 2) Too few platelets: thrombocytopenia causes mucosal and skin bleeding.</li><li>(Option 3) Too few red blood cells: less oxygen is delivered to the tissues.</li><li>(Option 4) Too few neutrophils: infection is common and can be life-threatening.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a neurological sign of vitamin B12 deficiency.</li><li>(Option 5) These are signs of hemolysis. In aplastic anemia the cells are not destroyed: they are not produced.</li><li>(Option 6) The spleen is not enlarged in aplastic anemia. Splenomegaly suggests thalassemia major, leukemia or another disorder.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/marrow-empty.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/marrow-empty.svg\" alt=\"Bone marrow biopsy: normal marrow full of precursor cells beside a hypocellular marrow replaced by fat\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Aplastic anemia: fat replaces the hematopoietic cells, so all three cell lines fall.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the options against the three cell lines: anemia, infection, bleeding. An enlarged spleen or jaundice does not fit an empty marrow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aplastic Anemia</a></p>"
+     "explanation": "<p>Aplastic anemia causes <b>pancytopenia</b>: low red blood cells, white blood cells and platelets. Each missing cell line produces its own group of manifestations. The onset is usually insidious.</p><p><b>Correct</b></p><ul><li>(Option 1) Too few red blood cells: less oxygen is delivered to the tissues.</li><li>(Option 2) Too few platelets: thrombocytopenia causes mucosal and skin bleeding.</li><li>(Option 5) Too few neutrophils: infection is common and can be life-threatening.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The spleen is not enlarged in aplastic anemia. Splenomegaly suggests thalassemia major, leukemia or another disorder.</li><li>(Option 4) This is a neurological sign of vitamin B12 deficiency.</li><li>(Option 6) These are signs of hemolysis. In aplastic anemia the cells are not destroyed: they are not produced.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/marrow-empty.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/marrow-empty.svg\" alt=\"Bone marrow biopsy: normal marrow full of precursor cells beside a hypocellular marrow replaced by fat\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Aplastic anemia: fat replaces the hematopoietic cells, so all three cell lines fall.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the options against the three cell lines: anemia, infection, bleeding. An enlarged spleen or jaundice does not fit an empty marrow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aplastic Anemia</a></p>"
     }
    }
   ]
@@ -738,7 +748,7 @@
     },
     "question": {
      "type": "select_all",
-     "preamble": "The nurse is caring for a client with stage 4 chronic kidney disease and a hemoglobin of 88 g/L.",
+     "preamble": "The nurse is caring for a male client with stage 4 chronic kidney disease. The hemoglobin is 88 g/L (reference range: 125–170 g/L).",
      "stem": "Which of the following mechanisms contribute to this client’s anemia? <b>Select all that apply.</b>",
      "options": [
       {
@@ -746,11 +756,19 @@
        "correct": false
       },
       {
-       "text": "Shortened survival of red blood cells",
+       "text": "Decreased production of erythropoietin",
        "correct": true
       },
       {
+       "text": "Replacement of the bone marrow by fat",
+       "correct": false
+      },
+      {
        "text": "Blood loss related to platelet dysfunction",
+       "correct": true
+      },
+      {
+       "text": "Shortened survival of red blood cells",
        "correct": true
       },
       {
@@ -760,17 +778,9 @@
       {
        "text": "Iron held in storage and unavailable to the marrow",
        "correct": true
-      },
-      {
-       "text": "Decreased production of erythropoietin",
-       "correct": true
-      },
-      {
-       "text": "Replacement of the bone marrow by fat",
-       "correct": false
       }
      ],
-     "explanation": "<p>Anemia of chronic kidney disease is multifactorial, but <b>erythropoietin deficiency</b> is the main cause. It is usually normocytic and normochromic, with a low reticulocyte count.</p><p><b>Correct</b></p><ul><li>(Option 2) Uremic toxins shorten the life span of the red blood cells.</li><li>(Option 3) Uremia impairs platelet function. Hemodialysis and frequent blood sampling add to the loss.</li><li>(Option 5) Hepcidin rises, which blocks iron absorption and the release of stored iron.</li><li>(Option 6) This is the main cause. The kidneys produce most of the erythropoietin that stimulates the bone marrow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of pernicious anemia (vitamin B12 deficiency).</li><li>(Option 4) This is the inherited defect of beta-thalassemia.</li><li>(Option 7) This occurs in aplastic anemia. In kidney disease the marrow is intact but understimulated.</li></ul><p class=\"rationale-table-title\"><b>Kidney anemia: “EPO’S” gone</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Erythropoietin deficiency</b><br>The main cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Platelet dysfunction</b><br>Uremic bleeding, blood sampling, dialysis losses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Off-limits iron</b><br>Hepcidin keeps iron in storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Short red blood cell survival</b><br>Uremic toxins</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> More than one mechanism is correct here, so do not stop at erythropoietin. Match each wrong option to the anemia it really belongs to.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-renal-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anemia of Renal Disease</a></p>"
+     "explanation": "<p>Anemia of chronic kidney disease is multifactorial, but <b>erythropoietin deficiency</b> is the main cause. It is usually normocytic and normochromic, with a low reticulocyte count.</p><p><b>Correct</b></p><ul><li>(Option 2) This is the main cause. The kidneys produce most of the erythropoietin that stimulates the bone marrow.</li><li>(Option 4) Uremia impairs platelet function. Hemodialysis and frequent blood sampling add to the loss.</li><li>(Option 5) Uremic toxins shorten the life span of the red blood cells.</li><li>(Option 7) Hepcidin rises, which blocks iron absorption and the release of stored iron.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of pernicious anemia (vitamin B12 deficiency).</li><li>(Option 3) This occurs in aplastic anemia. In kidney disease the marrow is intact but understimulated.</li><li>(Option 6) This is the inherited defect of beta-thalassemia.</li></ul><p class=\"rationale-table-title\"><b>Kidney anemia: “EPO’S” gone</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Erythropoietin deficiency</b><br>The main cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Platelet dysfunction</b><br>Uremic bleeding, blood sampling, dialysis losses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Off-limits iron</b><br>Hepcidin keeps iron in storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Short red blood cell survival</b><br>Uremic toxins</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> More than one mechanism is correct here, so do not stop at erythropoietin. Match each wrong option to the anemia it really belongs to.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-renal-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anemia of Renal Disease</a></p>"
     }
    }
   ]
@@ -803,11 +813,11 @@
     },
     "question": {
      "type": "select_all",
-     "preamble": "The nurse is assessing a client with rheumatoid arthritis and anemia of chronic disease. The hemoglobin is 86 g/L.",
+     "preamble": "The nurse is assessing a female client with rheumatoid arthritis and anemia of chronic disease. The hemoglobin is 86 g/L (reference range: 115–155 g/L).",
      "stem": "Which of the following findings are most likely manifestations of the anemia? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Dizziness on exertion",
+       "text": "Palpitations with mild activity",
        "correct": true
       },
       {
@@ -815,27 +825,27 @@
        "correct": true
       },
       {
-       "text": "Firm, nontender nodules near the elbows",
+       "text": "Symmetrical swelling of the hand joints",
        "correct": false
+      },
+      {
+       "text": "Dizziness on exertion",
+       "correct": true
       },
       {
        "text": "Morning stiffness lasting 2 hours",
        "correct": false
       },
       {
-       "text": "Palpitations with mild activity",
-       "correct": true
-      },
-      {
        "text": "Dyspnea when climbing stairs",
        "correct": true
       },
       {
-       "text": "Symmetrical swelling of the hand joints",
+       "text": "Firm, nontender nodules near the elbows",
        "correct": false
       }
      ],
-     "explanation": "<p>Chronic inflammation (rheumatoid arthritis, chronic infection, cancer, heart failure) raises <b>hepcidin</b>, which locks iron in storage, and blunts erythropoietin. The manifestations are those of any anemia, added to those of the underlying disease.</p><p><b>Correct</b></p><ul><li>(Option 1) Oxygen delivery to the brain is reduced.</li><li>(Option 2) Less hemoglobin in the capillaries causes pallor, which is easiest to see in the conjunctivae, nail beds and palms.</li><li>(Option 5) The heart rate and stroke volume increase to compensate for the lower oxygen content of the blood.</li><li>(Option 6) Oxygen-carrying capacity is too low to meet the increased demand.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Rheumatoid nodules are an extra-articular sign of the arthritis.</li><li>(Option 4) Prolonged morning stiffness is caused by synovial inflammation.</li><li>(Option 7) This is the synovitis of rheumatoid arthritis.</li></ul><p class=\"rationale-table-title\"><b>General manifestations of anemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Reason</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestations</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Less oxygen delivered</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, weakness, dizziness, headache, difficulty concentrating, dyspnea on exertion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The heart compensates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, palpitations, systolic flow murmur</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood diverted from the skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pallor, cold intolerance</td></tr></tbody></table><p class=\"rationale-table-note\">These occur in EVERY type of anemia. The hallmark findings (tongue, nails, nerves, spleen, pain) tell the types apart.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “would any anemic client have this?” Joint findings belong to the underlying disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anemia of Chronic Disease</a></p>"
+     "explanation": "<p>Chronic inflammation (rheumatoid arthritis, chronic infection, cancer, heart failure) raises <b>hepcidin</b>, which locks iron in storage, and blunts erythropoietin. The manifestations are those of any anemia, added to those of the underlying disease.</p><p><b>Correct</b></p><ul><li>(Option 1) The heart rate and stroke volume increase to compensate for the lower oxygen content of the blood.</li><li>(Option 2) Less hemoglobin in the capillaries causes pallor, which is easiest to see in the conjunctivae, nail beds and palms.</li><li>(Option 4) Oxygen delivery to the brain is reduced.</li><li>(Option 6) Oxygen-carrying capacity is too low to meet the increased demand.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is the synovitis of rheumatoid arthritis.</li><li>(Option 5) Prolonged morning stiffness is caused by synovial inflammation.</li><li>(Option 7) Rheumatoid nodules are an extra-articular sign of the arthritis.</li></ul><p class=\"rationale-table-title\"><b>General manifestations of anemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Reason</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestations</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Less oxygen delivered</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, weakness, dizziness, headache, difficulty concentrating, dyspnea on exertion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The heart compensates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, palpitations, systolic flow murmur</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood diverted from the skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pallor, cold intolerance</td></tr></tbody></table><p class=\"rationale-table-note\">These occur in EVERY type of anemia. The hallmark findings (tongue, nails, nerves, spleen, pain) tell the types apart.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “would any anemic client have this?” Joint findings belong to the underlying disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anemia of Chronic Disease</a></p>"
     }
    }
   ]
@@ -872,20 +882,12 @@
      "stem": "Which of the following clients are at increased risk for vitamin B12 deficiency? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "A client with sickle cell trait",
-       "correct": false
-      },
-      {
        "text": "A client with heavy menstrual bleeding",
        "correct": false
       },
       {
-       "text": "A client whose terminal ileum was removed for Crohn disease",
+       "text": "A client who has eaten a vegan diet for 6 years without supplements",
        "correct": true
-      },
-      {
-       "text": "A client exposed to benzene at work",
-       "correct": false
       },
       {
        "text": "A client who eats no citrus fruit but eats meat daily",
@@ -896,15 +898,23 @@
        "correct": true
       },
       {
-       "text": "A client who had gastric bypass surgery",
+       "text": "A client exposed to benzene at work",
+       "correct": false
+      },
+      {
+       "text": "A client with sickle cell trait",
+       "correct": false
+      },
+      {
+       "text": "A client whose terminal ileum was removed for Crohn disease",
        "correct": true
       },
       {
-       "text": "A client who has eaten a vegan diet for 6 years without supplements",
+       "text": "A client who had gastric bypass surgery",
        "correct": true
       }
      ],
-     "explanation": "<p>Vitamin B12 has a long route: it is freed from food in the stomach, bound to <b>intrinsic factor</b> from the parietal cells, and absorbed in the terminal ileum. A problem at any step causes deficiency. Older adults with atrophic gastritis are also at risk.</p><p><b>Correct</b></p><ul><li>(Option 3) The complex of vitamin B12 and intrinsic factor is absorbed only in the terminal ileum.</li><li>(Option 6) This is pernicious anemia, the most common cause. Without intrinsic factor, vitamin B12 cannot be absorbed.</li><li>(Option 7) Less intrinsic factor and gastric acid are available to free and bind vitamin B12.</li><li>(Option 8) Vitamin B12 occurs naturally almost only in animal products. Body stores last for years, so the deficiency appears late.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The trait does not affect the intake or absorption of vitamin B12.</li><li>(Option 2) Chronic blood loss causes iron deficiency.</li><li>(Option 4) Benzene is a cause of aplastic anemia.</li><li>(Option 5) Meat supplies vitamin B12. Citrus fruit is a source of vitamin C and folate.</li></ul><p class=\"rationale-table-title\"><b>Follow vitamin B12 along its route</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What can go wrong</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1. Diet</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vegan diet without supplements</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2. Stomach</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pernicious anemia, atrophic gastritis, gastrectomy, gastric bypass</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3. Terminal ileum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crohn disease, ileal resection</td></tr></tbody></table><p class=\"rationale-table-note\">Without vitamin B12, DNA synthesis is impaired: the marrow releases few, large cells (megaloblastic anemia, MCV above 100 fL).</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trace the route diet, stomach, ileum. An option that does not interrupt the route is not a cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
+     "explanation": "<p>Vitamin B12 has a long route: it is freed from food in the stomach, bound to <b>intrinsic factor</b> from the parietal cells, and absorbed in the terminal ileum. A problem at any step causes deficiency. Older adults with atrophic gastritis are also at risk.</p><p><b>Correct</b></p><ul><li>(Option 2) Vitamin B12 occurs naturally almost only in animal products. Body stores last for years, so the deficiency appears late.</li><li>(Option 4) This is pernicious anemia, the most common cause. Without intrinsic factor, vitamin B12 cannot be absorbed.</li><li>(Option 7) The complex of vitamin B12 and intrinsic factor is absorbed only in the terminal ileum.</li><li>(Option 8) Less intrinsic factor and gastric acid are available to free and bind vitamin B12.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Chronic blood loss causes iron deficiency.</li><li>(Option 3) Meat supplies vitamin B12. Citrus fruit is a source of vitamin C and folate.</li><li>(Option 5) Benzene is a cause of aplastic anemia.</li><li>(Option 6) The trait does not affect the intake or absorption of vitamin B12.</li></ul><p class=\"rationale-table-title\"><b>Follow vitamin B12 along its route</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What can go wrong</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1. Diet</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vegan diet without supplements</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2. Stomach</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pernicious anemia, atrophic gastritis, gastrectomy, gastric bypass</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3. Terminal ileum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crohn disease, ileal resection</td></tr></tbody></table><p class=\"rationale-table-note\">Without vitamin B12, DNA synthesis is impaired: the marrow releases few, large cells (megaloblastic anemia, MCV above 100 fL).</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trace the route diet, stomach, ileum. An option that does not interrupt the route is not a cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
     }
    }
   ]
@@ -941,19 +951,7 @@
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Unsteady gait that is worse in the dark",
-       "correct": true
-      },
-      {
-       "text": "Paresthesia in the feet and hands",
-       "correct": true
-      },
-      {
-       "text": "Memory impairment and irritability",
-       "correct": true
-      },
-      {
-       "text": "Smooth, beefy red tongue",
+       "text": "Pale skin with a slight yellow tinge",
        "correct": true
       },
       {
@@ -965,15 +963,27 @@
        "correct": false
       },
       {
-       "text": "Decreased vibration sense in the feet",
+       "text": "Paresthesia in the feet and hands",
        "correct": true
       },
       {
-       "text": "Pale skin with a slight yellow tinge",
+       "text": "Memory impairment and irritability",
+       "correct": true
+      },
+      {
+       "text": "Unsteady gait that is worse in the dark",
+       "correct": true
+      },
+      {
+       "text": "Smooth, beefy red tongue",
+       "correct": true
+      },
+      {
+       "text": "Decreased vibration sense in the feet",
        "correct": true
       }
      ],
-     "explanation": "<p>Vitamin B12 is needed for <b>DNA synthesis</b> and to maintain <b>myelin</b>. Deficiency therefore causes megaloblastic anemia and glossitis, and also neurological damage that can become permanent.</p><p><b>Correct</b></p><ul><li>(Option 1) Loss of proprioception causes sensory ataxia. In the dark, vision can no longer compensate.</li><li>(Option 2) Damaged myelin of the peripheral nerves causes symmetrical numbness and tingling. It may appear before the anemia.</li><li>(Option 3) Vitamin B12 deficiency also affects the brain.</li><li>(Option 4) Glossitis occurs because the rapidly dividing cells of the tongue need vitamin B12 to make DNA.</li><li>(Option 7) The posterior columns of the spinal cord lose their myelin.</li><li>(Option 8) Anemia causes the pallor. Early destruction of large, defective cells raises the bilirubin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) Koilonychia is characteristic of iron deficiency.</li><li>(Option 6) Pica, including the craving for ice, is characteristic of iron deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/b12-body.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/b12-body.svg\" alt=\"Body map of the clinical manifestations of vitamin B12 deficiency: glossitis, pallor with a yellow tinge, paresthesia, memory impairment, loss of proprioception, ataxia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Blood, tongue and nerves: the three places to look.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Vitamin B12 = blood, tongue and <b>nerves</b>. Any myelin-related finding in the options belongs in the answer. Do not be put off by many correct options.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
+     "explanation": "<p>Vitamin B12 is needed for <b>DNA synthesis</b> and to maintain <b>myelin</b>. Deficiency therefore causes megaloblastic anemia and glossitis, and also neurological damage that can become permanent.</p><p><b>Correct</b></p><ul><li>(Option 1) Anemia causes the pallor. Early destruction of large, defective cells raises the bilirubin.</li><li>(Option 4) Damaged myelin of the peripheral nerves causes symmetrical numbness and tingling. It may appear before the anemia.</li><li>(Option 5) Vitamin B12 deficiency also affects the brain.</li><li>(Option 6) Loss of proprioception causes sensory ataxia. In the dark, vision can no longer compensate.</li><li>(Option 7) Glossitis occurs because the rapidly dividing cells of the tongue need vitamin B12 to make DNA.</li><li>(Option 8) The posterior columns of the spinal cord lose their myelin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Koilonychia is characteristic of iron deficiency.</li><li>(Option 3) Pica, including the craving for ice, is characteristic of iron deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/b12-body.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/b12-body.svg\" alt=\"Body map of the clinical manifestations of vitamin B12 deficiency: glossitis, pallor with a yellow tinge, paresthesia, memory impairment, loss of proprioception, ataxia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Blood, tongue and nerves: the three places to look.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Vitamin B12 = blood, tongue and <b>nerves</b>. Any myelin-related finding in the options belongs in the answer. Do not be put off by many correct options.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
     }
    }
   ]
@@ -1010,12 +1020,8 @@
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Loss of balance with the eyes closed",
+       "text": "Loss of vibration sense in the feet",
        "correct": false
-      },
-      {
-       "text": "Smooth, sore tongue",
-       "correct": true
       },
       {
        "text": "Diarrhea and loss of appetite",
@@ -1026,11 +1032,15 @@
        "correct": true
       },
       {
-       "text": "Loss of vibration sense in the feet",
+       "text": "Loss of balance with the eyes closed",
        "correct": false
+      },
+      {
+       "text": "Smooth, sore tongue",
+       "correct": true
       }
      ],
-     "explanation": "<p>Folate and vitamin B12 are both needed to make DNA, so both deficiencies cause the same megaloblastic anemia. Folate is not needed to maintain myelin, so <b>neurological manifestations point to vitamin B12</b>. Risk factors for folate deficiency are alcohol use disorder, a diet low in leafy green vegetables, celiac disease, and higher needs in pregnancy or chronic hemolysis.</p><p><b>Correct</b></p><ul><li>(Option 2) Glossitis occurs in both folate and vitamin B12 deficiency, because both impair DNA synthesis.</li><li>(Option 3) The rapidly dividing cells of the gastrointestinal mucosa are affected as well.</li><li>(Option 4) These result from the megaloblastic anemia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A positive Romberg sign reflects damage to the posterior columns, as in vitamin B12 deficiency.</li><li>(Option 5) This neurological sign points to vitamin B12 deficiency.</li></ul><p class=\"rationale-table-title\"><b>Folate or vitamin B12?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Folate deficiency</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Vitamin B12 deficiency</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Megaloblastic anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glossitis, diarrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Paresthesia, ataxia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">YES</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Body stores last</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alcohol use disorder, few leafy greens, pregnancy</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lack of intrinsic factor, vegan diet</td></tr></tbody></table><p class=\"rationale-table-note\">Folate: Foliage (leafy greens). B12: Brain and nerves.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Both deficiencies share the blood and tongue findings. Remove every nerve finding when the vitamin B12 level is normal.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
+     "explanation": "<p>Folate and vitamin B12 are both needed to make DNA, so both deficiencies cause the same megaloblastic anemia. Folate is not needed to maintain myelin, so <b>neurological manifestations point to vitamin B12</b>. Risk factors for folate deficiency are alcohol use disorder, a diet low in leafy green vegetables, celiac disease, and higher needs in pregnancy or chronic hemolysis.</p><p><b>Correct</b></p><ul><li>(Option 2) The rapidly dividing cells of the gastrointestinal mucosa are affected as well.</li><li>(Option 3) These result from the megaloblastic anemia.</li><li>(Option 5) Glossitis occurs in both folate and vitamin B12 deficiency, because both impair DNA synthesis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This neurological sign points to vitamin B12 deficiency.</li><li>(Option 4) A positive Romberg sign reflects damage to the posterior columns, as in vitamin B12 deficiency.</li></ul><p class=\"rationale-table-title\"><b>Folate or vitamin B12?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Folate deficiency</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Vitamin B12 deficiency</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Megaloblastic anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glossitis, diarrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Paresthesia, ataxia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">YES</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Body stores last</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alcohol use disorder, few leafy greens, pregnancy</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lack of intrinsic factor, vegan diet</td></tr></tbody></table><p class=\"rationale-table-note\">Folate: Foliage (leafy greens). B12: Brain and nerves.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Both deficiencies share the blood and tongue findings. Remove every nerve finding when the vitamin B12 level is normal.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
     }
    }
   ]
@@ -1067,11 +1077,7 @@
      "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "A 68-year-old client with colorectal cancer",
-       "correct": true
-      },
-      {
-       "text": "A 34-year-old client with menorrhagia",
+       "text": "A client who is 26 weeks pregnant",
        "correct": true
       },
       {
@@ -1083,19 +1089,23 @@
        "correct": false
       },
       {
+       "text": "A 68-year-old client with colorectal cancer",
+       "correct": true
+      },
+      {
+       "text": "A 34-year-old client with menorrhagia",
+       "correct": true
+      },
+      {
        "text": "A client with hereditary hemochromatosis",
        "correct": false
       },
       {
        "text": "A client with celiac disease",
        "correct": true
-      },
-      {
-       "text": "A client who is 26 weeks pregnant",
-       "correct": true
       }
      ],
-     "explanation": "<p>Iron deficiency anemia is the most common anemia. Three routes lead to it: <b>blood loss</b> (the most important in adults), <b>increased need</b>, and <b>decreased intake or absorption</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Occult bleeding from the tumour slowly depletes iron. Iron deficiency may be the first sign of the cancer.</li><li>(Option 2) Menstrual blood loss is the most common cause before menopause.</li><li>(Option 3) Cow’s milk contains little iron, reduces iron absorption and replaces iron-rich foods.</li><li>(Option 6) Damage to the duodenum, where iron is absorbed, causes malabsorption.</li><li>(Option 7) The fetus, the placenta and the larger maternal red blood cell mass increase the need for iron.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Each unit of red blood cells contains iron, so repeated transfusions cause iron overload.</li><li>(Option 5) This disorder increases iron absorption and causes iron overload.</li></ul><p class=\"rationale-table-title\"><b>Three routes to iron deficiency</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Route</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Iron lost</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menorrhagia, peptic ulcer, colorectal cancer, hemorrhoids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">More iron needed</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pregnancy, infancy, adolescence</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Less iron absorbed or eaten</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Celiac disease, gastrectomy, excess cow’s milk in a toddler</td></tr></tbody></table><p class=\"rationale-table-note\">In men and after menopause, iron deficiency means gastrointestinal bleeding until proven otherwise.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each client: losing, needing or not absorbing iron? Clients who are overloaded with iron are the trap.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
+     "explanation": "<p>Iron deficiency anemia is the most common anemia. Three routes lead to it: <b>blood loss</b> (the most important in adults), <b>increased need</b>, and <b>decreased intake or absorption</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) The fetus, the placenta and the larger maternal red blood cell mass increase the need for iron.</li><li>(Option 2) Cow’s milk contains little iron, reduces iron absorption and replaces iron-rich foods.</li><li>(Option 4) Occult bleeding from the tumour slowly depletes iron. Iron deficiency may be the first sign of the cancer.</li><li>(Option 5) Menstrual blood loss is the most common cause before menopause.</li><li>(Option 7) Damage to the duodenum, where iron is absorbed, causes malabsorption.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Each unit of red blood cells contains iron, so repeated transfusions cause iron overload.</li><li>(Option 6) This disorder increases iron absorption and causes iron overload.</li></ul><p class=\"rationale-table-title\"><b>Three routes to iron deficiency</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Route</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Iron lost</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menorrhagia, peptic ulcer, colorectal cancer, hemorrhoids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">More iron needed</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pregnancy, infancy, adolescence</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Less iron absorbed or eaten</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Celiac disease, gastrectomy, excess cow’s milk in a toddler</td></tr></tbody></table><p class=\"rationale-table-note\">In men and after menopause, iron deficiency means gastrointestinal bleeding until proven otherwise.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each client: losing, needing or not absorbing iron? Clients who are overloaded with iron are the trap.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
     }
    }
   ]
@@ -1140,11 +1150,11 @@
        "correct": false
       },
       {
-       "text": "Urge to move the legs at rest",
-       "correct": true
+       "text": "Petechiae on the ankles",
+       "correct": false
       },
       {
-       "text": "Thin, concave nails",
+       "text": "Urge to move the legs at rest",
        "correct": true
       },
       {
@@ -1152,15 +1162,15 @@
        "correct": false
       },
       {
-       "text": "Petechiae on the ankles",
-       "correct": false
+       "text": "Frequent chewing of ice",
+       "correct": true
       },
       {
-       "text": "Frequent chewing of ice",
+       "text": "Thin, concave nails",
        "correct": true
       }
      ],
-     "explanation": "<p>Without iron, hemoglobin cannot be made, so the red blood cells are small and pale (<b>microcytic, hypochromic</b>). When deficiency is severe, iron-containing enzymes also fail, which affects the nails, the mouth and the tongue. Fatigue, pallor and dyspnea on exertion occur as in every anemia.</p><p><b>Correct</b></p><ul><li>(Option 1) Angular cheilitis occurs because epithelial cells need iron-containing enzymes to renew themselves.</li><li>(Option 3) Restless legs syndrome is associated with low iron stores.</li><li>(Option 4) Koilonychia (spoon-shaped nails) is a hallmark of severe iron deficiency.</li><li>(Option 7) Pica is a craving for ice or nonfood substances such as dirt or starch. The craving for ice (pagophagia) is very characteristic of iron deficiency.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These indicate hemolysis, as in thalassemia major or sickle cell disease in a child.</li><li>(Option 5) This indicates vitamin B12 deficiency.</li><li>(Option 6) These indicate thrombocytopenia, as in aplastic anemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/iron-deficiency.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/iron-deficiency.svg\" alt=\"Body map of the clinical manifestations of iron deficiency anemia: pagophagia, glossitis, angular cheilitis, koilonychia, conjunctival pallor, tachycardia, restless legs\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hallmark findings: ice, mouth, nails and legs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Pallor and fatigue only say “anemia”. The unusual findings (ice, spoon nails, cracked lips) say “iron”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
+     "explanation": "<p>Without iron, hemoglobin cannot be made, so the red blood cells are small and pale (<b>microcytic, hypochromic</b>). When deficiency is severe, iron-containing enzymes also fail, which affects the nails, the mouth and the tongue. Fatigue, pallor and dyspnea on exertion occur as in every anemia.</p><p><b>Correct</b></p><ul><li>(Option 1) Angular cheilitis occurs because epithelial cells need iron-containing enzymes to renew themselves.</li><li>(Option 4) Restless legs syndrome is associated with low iron stores.</li><li>(Option 6) Pica is a craving for ice or nonfood substances such as dirt or starch. The craving for ice (pagophagia) is very characteristic of iron deficiency.</li><li>(Option 7) Koilonychia (spoon-shaped nails) is a hallmark of severe iron deficiency.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These indicate hemolysis, as in thalassemia major or sickle cell disease in a child.</li><li>(Option 3) These indicate thrombocytopenia, as in aplastic anemia.</li><li>(Option 5) This indicates vitamin B12 deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/iron-deficiency.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/iron-deficiency.svg\" alt=\"Body map of the clinical manifestations of iron deficiency anemia: pagophagia, glossitis, angular cheilitis, koilonychia, conjunctival pallor, tachycardia, restless legs\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hallmark findings: ice, mouth, nails and legs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Pallor and fatigue only say “anemia”. The unusual findings (ice, spoon nails, cracked lips) say “iron”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
     }
    }
   ]
@@ -1197,6 +1207,22 @@
      "stem": "Which of the following are examples of primary prevention? <b>Select all that apply.</b>",
      "options": [
       {
+       "text": "Measuring ferritin in an asymptomatic client with heavy menstrual bleeding",
+       "correct": false
+      },
+      {
+       "text": "Limiting a toddler to 750 mL of cow’s milk a day",
+       "correct": true
+      },
+      {
+       "text": "Receiving a red blood cell transfusion for severe anemia",
+       "correct": false
+      },
+      {
+       "text": "Offering iron-rich foods to an infant from about 6 months of age",
+       "correct": true
+      },
+      {
        "text": "Taking a prenatal vitamin that contains iron during pregnancy",
        "correct": true
       },
@@ -1205,27 +1231,11 @@
        "correct": false
       },
       {
-       "text": "Limiting a toddler to 750 mL of cow’s milk a day",
-       "correct": true
-      },
-      {
-       "text": "Offering iron-rich foods to an infant from about 6 months of age",
-       "correct": true
-      },
-      {
        "text": "Eating lentils together with red peppers or oranges",
        "correct": true
-      },
-      {
-       "text": "Receiving a red blood cell transfusion for severe anemia",
-       "correct": false
-      },
-      {
-       "text": "Measuring ferritin in an asymptomatic client with heavy menstrual bleeding",
-       "correct": false
       }
      ],
-     "explanation": "<p><b>Primary</b> prevention stops a disease from developing. <b>Secondary</b> prevention finds it early through screening. <b>Tertiary</b> prevention treats established disease and limits complications.</p><p><b>Correct</b></p><ul><li>(Option 1) It meets the increased need before a deficiency develops.</li><li>(Option 3) More than this displaces iron-rich foods and reduces iron absorption.</li><li>(Option 4) Iron stores from birth are nearly used up by 6 months. Meat and iron-fortified cereal prevent a deficiency.</li><li>(Option 5) Vitamin C increases the absorption of non-heme (plant) iron.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The disease is already present: this is treatment.</li><li>(Option 6) This treats established disease and limits its complications (<b>tertiary</b> level).</li><li>(Option 7) This is <b>secondary</b> prevention: it detects a deficiency early, before manifestations appear.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention: iron deficiency</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Purpose</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent it</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron-rich diet with vitamin C, prenatal vitamin with iron, iron-rich first foods</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Find it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemoglobin and ferritin screening in pregnancy or with menorrhagia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Treat it, limit harm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron replacement, transfusion, treatment of the source of bleeding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is the client well, being tested, or already ill?” Well = primary, being tested = secondary, already ill = tertiary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
+     "explanation": "<p><b>Primary</b> prevention stops a disease from developing. <b>Secondary</b> prevention finds it early through screening. <b>Tertiary</b> prevention treats established disease and limits complications.</p><p><b>Correct</b></p><ul><li>(Option 2) More than this displaces iron-rich foods and reduces iron absorption.</li><li>(Option 4) Iron stores from birth are nearly used up by 6 months. Meat and iron-fortified cereal prevent a deficiency.</li><li>(Option 5) It meets the increased need before a deficiency develops.</li><li>(Option 7) Vitamin C increases the absorption of non-heme (plant) iron.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>secondary</b> prevention: it detects a deficiency early, before manifestations appear.</li><li>(Option 3) This treats established disease and limits its complications (<b>tertiary</b> level).</li><li>(Option 6) The disease is already present: this is treatment.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention: iron deficiency</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Purpose</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent it</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron-rich diet with vitamin C, prenatal vitamin with iron, iron-rich first foods</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Find it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemoglobin and ferritin screening in pregnancy or with menorrhagia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Treat it, limit harm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron replacement, transfusion, treatment of the source of bleeding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is the client well, being tested, or already ill?” Well = primary, being tested = secondary, already ill = tertiary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
     }
    }
   ]
@@ -1262,18 +1272,6 @@
      "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Yellow sclerae",
-       "correct": true
-      },
-      {
-       "text": "Prominent forehead and cheekbones",
-       "correct": true
-      },
-      {
-       "text": "Bleeding into the knee joint",
-       "correct": false
-      },
-      {
        "text": "Petechiae on the legs",
        "correct": false
       },
@@ -1282,7 +1280,19 @@
        "correct": true
       },
       {
+       "text": "Bleeding into the knee joint",
+       "correct": false
+      },
+      {
        "text": "Pallor and slow growth",
+       "correct": true
+      },
+      {
+       "text": "Prominent forehead and cheekbones",
+       "correct": true
+      },
+      {
+       "text": "Yellow sclerae",
        "correct": true
       },
       {
@@ -1290,7 +1300,7 @@
        "correct": false
       }
      ],
-     "explanation": "<p>In beta-thalassemia, too few beta-globin chains are produced. The excess <b>alpha chains</b> precipitate and destroy the red blood cells in the marrow and spleen. Manifestations of thalassemia major usually appear between 6 and 24 months of age, as fetal hemoglobin (which has no beta chains) declines.</p><p><b>Correct</b></p><ul><li>(Option 1) Hemolysis releases bilirubin.</li><li>(Option 2) The marrow expands in an attempt to make more red blood cells. The skull and facial bones widen, which is a <b>hallmark</b> of thalassemia major.</li><li>(Option 5) The spleen removes abnormal red blood cells and also produces blood cells, so it enlarges, often massively.</li><li>(Option 6) Severe chronic anemia limits the oxygen and energy available for growth.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hemarthrosis is the hallmark of hemophilia.</li><li>(Option 4) Petechiae result from thrombocytopenia, for example in aplastic anemia.</li><li>(Option 7) Dactylitis is an early manifestation of sickle cell disease.</li></ul><p class=\"rationale-table-title\"><b>From missing chains to manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the nurse sees</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Little normal hemoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe microcytic anemia: pallor, fatigue, slow growth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemolysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice, gallstones, splenomegaly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The marrow expands</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Frontal bossing, prominent cheekbones, fragile bones</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Iron accumulates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Later: heart failure, cirrhosis, endocrine disorders</td></tr></tbody></table><p class=\"rationale-table-note\">FACE, SPLEEN, YELLOW: the marrow works overtime, the spleen is overloaded, the cells break down.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Bone changes plus a large spleen in a young child point to thalassemia. Pain points to sickle cell disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
+     "explanation": "<p>In beta-thalassemia, too few beta-globin chains are produced. The excess <b>alpha chains</b> precipitate and destroy the red blood cells in the marrow and spleen. Manifestations of thalassemia major usually appear between 6 and 24 months of age, as fetal hemoglobin (which has no beta chains) declines.</p><p><b>Correct</b></p><ul><li>(Option 2) The spleen removes abnormal red blood cells and also produces blood cells, so it enlarges, often massively.</li><li>(Option 4) Severe chronic anemia limits the oxygen and energy available for growth.</li><li>(Option 5) The marrow expands in an attempt to make more red blood cells. The skull and facial bones widen, which is a <b>hallmark</b> of thalassemia major.</li><li>(Option 6) Hemolysis releases bilirubin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Petechiae result from thrombocytopenia, for example in aplastic anemia.</li><li>(Option 3) Hemarthrosis is the hallmark of hemophilia.</li><li>(Option 7) Dactylitis is an early manifestation of sickle cell disease.</li></ul><p class=\"rationale-table-title\"><b>From missing chains to manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the nurse sees</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Little normal hemoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe microcytic anemia: pallor, fatigue, slow growth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemolysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice, gallstones, splenomegaly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The marrow expands</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Frontal bossing, prominent cheekbones, fragile bones</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Iron accumulates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Later: heart failure, cirrhosis, endocrine disorders</td></tr></tbody></table><p class=\"rationale-table-note\">FACE, SPLEEN, YELLOW: the marrow works overtime, the spleen is overloaded, the cells break down.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Bone changes plus a large spleen in a young child point to thalassemia. Pain points to sickle cell disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
     }
    }
   ]
@@ -1327,19 +1337,7 @@
      "stem": "Which of the following statements about beta-thalassemia are accurate? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Sons are affected more often than daughters.",
-       "correct": false
-      },
-      {
-       "text": "People with the trait usually have no symptoms.",
-       "correct": true
-      },
-      {
-       "text": "It is caused by a diet low in iron.",
-       "correct": false
-      },
-      {
-       "text": "Carrier screening can identify parents at risk before pregnancy.",
+       "text": "Each pregnancy has a 25% chance of resulting in a child with thalassemia major.",
        "correct": true
       },
       {
@@ -1347,11 +1345,23 @@
        "correct": true
       },
       {
-       "text": "Each pregnancy has a 25% chance of resulting in a child with thalassemia major.",
+       "text": "People with the trait usually have no symptoms.",
        "correct": true
+      },
+      {
+       "text": "Sons are affected more often than daughters.",
+       "correct": false
+      },
+      {
+       "text": "Carrier screening can identify parents at risk before pregnancy.",
+       "correct": true
+      },
+      {
+       "text": "It is caused by a diet low in iron.",
+       "correct": false
       }
      ],
-     "explanation": "<p>Beta-thalassemia is an <b>autosomal recessive</b> disorder of hemoglobin production. Two affected genes cause severe disease (major); one affected gene causes the trait (minor).</p><p><b>Correct</b></p><ul><li>(Option 2) One working beta-globin gene is enough. The usual finding is a mild microcytic anemia.</li><li>(Option 4) A complete blood count and hemoglobin analysis detect most carriers of beta-thalassemia, so parents can receive genetic counselling.</li><li>(Option 5) Ancestry is the main risk factor and guides who is offered screening.</li><li>(Option 6) In autosomal recessive inheritance, each child of two carriers has a 25% chance of being affected, 50% of being a carrier and 25% of being unaffected.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The gene is on chromosome 11, not on a sex chromosome, so both sexes are affected equally.</li><li>(Option 3) Thalassemia is inherited. Both conditions cause microcytic anemia, which is why they are confused.</li></ul><p class=\"rationale-table-title\"><b>Inheritance of the Unit 1 disorders</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Risk for each child</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemophilia A and B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">X-linked recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Carrier mother: 50% of sons affected, 50% of daughters carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Beta-thalassemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sickle cell disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia is on the X. Hemoglobin disorders are not.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> First decide the pattern of inheritance. “More often in sons” fits only an X-linked disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
+     "explanation": "<p>Beta-thalassemia is an <b>autosomal recessive</b> disorder of hemoglobin production. Two affected genes cause severe disease (major); one affected gene causes the trait (minor).</p><p><b>Correct</b></p><ul><li>(Option 1) In autosomal recessive inheritance, each child of two carriers has a 25% chance of being affected, 50% of being a carrier and 25% of being unaffected.</li><li>(Option 2) Ancestry is the main risk factor and guides who is offered screening.</li><li>(Option 3) One working beta-globin gene is enough. The usual finding is a mild microcytic anemia.</li><li>(Option 5) A complete blood count and hemoglobin analysis detect most carriers of beta-thalassemia, so parents can receive genetic counselling.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The gene is on chromosome 11, not on a sex chromosome, so both sexes are affected equally.</li><li>(Option 6) Thalassemia is inherited. Both conditions cause microcytic anemia, which is why they are confused.</li></ul><p class=\"rationale-table-title\"><b>Inheritance of the Unit 1 disorders</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Risk for each child</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemophilia A and B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">X-linked recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Carrier mother: 50% of sons affected, 50% of daughters carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Beta-thalassemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sickle cell disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia is on the X. Hemoglobin disorders are not.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> First decide the pattern of inheritance. “More often in sons” fits only an X-linked disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
     }
    }
   ]
@@ -1388,27 +1398,19 @@
      "stem": "Which of the following findings are manifestations of the disease? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Ulcers around the ankles",
+       "text": "Severe pain in the back and long bones",
        "correct": true
-      },
-      {
-       "text": "Spoon-shaped nails",
-       "correct": false
       },
       {
        "text": "Prolonged bleeding after a minor cut",
        "correct": false
       },
       {
-       "text": "Yellow sclerae",
-       "correct": true
-      },
-      {
        "text": "Sudden weakness on one side of the body",
        "correct": true
       },
       {
-       "text": "Severe pain in the back and long bones",
+       "text": "Priapism",
        "correct": true
       },
       {
@@ -1416,11 +1418,19 @@
        "correct": true
       },
       {
-       "text": "Priapism",
+       "text": "Ulcers around the ankles",
        "correct": true
+      },
+      {
+       "text": "Yellow sclerae",
+       "correct": true
+      },
+      {
+       "text": "Spoon-shaped nails",
+       "correct": false
       }
      ],
-     "explanation": "<p>Hemoglobin S polymerizes when it gives up its oxygen, and the red blood cell becomes rigid and crescent-shaped. Two processes explain every manifestation: <b>vaso-occlusion</b> (ischemia and pain) and <b>hemolysis</b> (anemia and jaundice).</p><p><b>Correct</b></p><ul><li>(Option 1) Poor microcirculation leads to chronic skin ulcers.</li><li>(Option 4) Sickled cells are fragile. Chronic hemolysis raises the bilirubin.</li><li>(Option 5) Occlusion of a cerebral artery causes an ischemic stroke, which can occur even in children.</li><li>(Option 6) Pain from vaso-occlusion is the <b>hallmark</b>. Sickled cells block small vessels and the bone becomes ischemic.</li><li>(Option 7) Dactylitis (hand-foot syndrome) is often the first manifestation, from about 6 months of age as fetal hemoglobin falls.</li><li>(Option 8) Sickled cells obstruct the outflow of blood from the corpora cavernosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Koilonychia is a sign of iron deficiency.</li><li>(Option 3) Prolonged bleeding suggests a disorder of hemostasis. Coagulation is not deficient in sickle cell disease.</li></ul><p class=\"rationale-table-title\"><b>Two processes explain sickle cell disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Vaso-occlusion</b><br>cells block vessels</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolysis</b><br>cells break</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Bone and back pain</li><li>Dactylitis</li><li>Acute chest syndrome</li><li>Stroke, priapism</li><li>Damaged, shrunken spleen: risk of infection</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Anemia: pallor, fatigue</li><li>Jaundice</li><li>Gallstones</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Sickled cells BLOCK and BREAK.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option: could a blocked vessel or a broken cell explain it? If yes, select it, even if that makes six correct answers.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
+     "explanation": "<p>Hemoglobin S polymerizes when it gives up its oxygen, and the red blood cell becomes rigid and crescent-shaped. Two processes explain every manifestation: <b>vaso-occlusion</b> (ischemia and pain) and <b>hemolysis</b> (anemia and jaundice).</p><p><b>Correct</b></p><ul><li>(Option 1) Pain from vaso-occlusion is the <b>hallmark</b>. Sickled cells block small vessels and the bone becomes ischemic.</li><li>(Option 3) Occlusion of a cerebral artery causes an ischemic stroke, which can occur even in children.</li><li>(Option 4) Sickled cells obstruct the outflow of blood from the corpora cavernosa.</li><li>(Option 5) Dactylitis (hand-foot syndrome) is often the first manifestation, from about 6 months of age as fetal hemoglobin falls.</li><li>(Option 6) Poor microcirculation leads to chronic skin ulcers.</li><li>(Option 7) Sickled cells are fragile. Chronic hemolysis raises the bilirubin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Prolonged bleeding suggests a disorder of hemostasis. Coagulation is not deficient in sickle cell disease.</li><li>(Option 8) Koilonychia is a sign of iron deficiency.</li></ul><p class=\"rationale-table-title\"><b>Two processes explain sickle cell disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Vaso-occlusion</b><br>cells block vessels</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolysis</b><br>cells break</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Bone and back pain</li><li>Dactylitis</li><li>Acute chest syndrome</li><li>Stroke, priapism</li><li>Damaged, shrunken spleen: risk of infection</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Anemia: pallor, fatigue</li><li>Jaundice</li><li>Gallstones</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Sickled cells BLOCK and BREAK.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option: could a blocked vessel or a broken cell explain it? If yes, select it, even if that makes six correct answers.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
     }
    }
   ]
@@ -1457,6 +1467,14 @@
      "stem": "Which of the following factors increase the risk of a crisis? <b>Select all that apply.</b>",
      "options": [
       {
+       "text": "Dehydration",
+       "correct": true
+      },
+      {
+       "text": "Exposure to cold",
+       "correct": true
+      },
+      {
        "text": "Annual influenza immunization",
        "correct": false
       },
@@ -1465,23 +1483,15 @@
        "correct": true
       },
       {
-       "text": "Exposure to cold",
-       "correct": true
+       "text": "Eating foods rich in folate",
+       "correct": false
       },
       {
        "text": "Respiratory infection",
        "correct": true
-      },
-      {
-       "text": "Dehydration",
-       "correct": true
-      },
-      {
-       "text": "Eating foods rich in folate",
-       "correct": false
       }
      ],
-     "explanation": "<p>Any factor that <b>removes oxygen</b>, <b>concentrates hemoglobin S</b> or <b>slows the blood flow</b> promotes sickling. Often no trigger is found. Avoiding triggers and preventing infection are primary prevention of a crisis.</p><p><b>Correct</b></p><ul><li>(Option 2) The lower oxygen pressure deoxygenates hemoglobin S.</li><li>(Option 3) Vasoconstriction slows the blood flow, so the cells lose more oxygen in the capillaries.</li><li>(Option 4) Fever, inflammation and hypoxemia all promote sickling and adhesion of the cells.</li><li>(Option 5) Water leaves the red blood cell, so hemoglobin S becomes more concentrated and polymerizes more easily.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Immunization is primary prevention: it lowers the risk of an infection that could trigger a crisis.</li><li>(Option 6) Folate supports the production of new red blood cells and does not cause sickling.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-sickle.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-sickle.svg\" alt=\"Sequence of a sickle cell crisis: trigger, chains of hemoglobin S, sickle shape, adhesion to the endothelium, ischemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From trigger to pain.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “does this lower oxygen, dry the cell or slow the flow?” An option that prevents infection or supports red blood cell production does the opposite.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
+     "explanation": "<p>Any factor that <b>removes oxygen</b>, <b>concentrates hemoglobin S</b> or <b>slows the blood flow</b> promotes sickling. Often no trigger is found. Avoiding triggers and preventing infection are primary prevention of a crisis.</p><p><b>Correct</b></p><ul><li>(Option 1) Water leaves the red blood cell, so hemoglobin S becomes more concentrated and polymerizes more easily.</li><li>(Option 2) Vasoconstriction slows the blood flow, so the cells lose more oxygen in the capillaries.</li><li>(Option 4) The lower oxygen pressure deoxygenates hemoglobin S.</li><li>(Option 6) Fever, inflammation and hypoxemia all promote sickling and adhesion of the cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Immunization is primary prevention: it lowers the risk of an infection that could trigger a crisis.</li><li>(Option 5) Folate supports the production of new red blood cells and does not cause sickling.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-sickle.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-sickle.svg\" alt=\"Sequence of a sickle cell crisis: trigger, chains of hemoglobin S, sickle shape, adhesion to the endothelium, ischemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From trigger to pain.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “does this lower oxygen, dry the cell or slow the flow?” An option that prevents infection or supports red blood cell production does the opposite.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
     }
    }
   ]
@@ -1518,6 +1528,10 @@
      "stem": "Which of the following pregnancies are at risk for Rh hemolytic disease of the newborn? <b>Select all that apply.</b>",
      "options": [
       {
+       "text": "Rh-negative client carrying an Rh-negative fetus",
+       "correct": false
+      },
+      {
        "text": "Rh-negative client, second pregnancy, no Rh immune globulin after the first Rh-positive birth",
        "correct": true
       },
@@ -1530,15 +1544,11 @@
        "correct": false
       },
       {
-       "text": "Rh-negative client carrying an Rh-negative fetus",
-       "correct": false
-      },
-      {
        "text": "Rh-negative client with a miscarriage at 14 weeks last year and no Rh immune globulin",
        "correct": true
       }
      ],
-     "explanation": "<p>Rh hemolytic disease requires an <b>Rh-negative mother who is already sensitized</b> and an <b>Rh-positive fetus</b>. The first exposure forms the antibodies; the next Rh-positive fetus is harmed. ABO and other blood group antibodies can also cause hemolytic disease, usually milder with ABO.</p><p><b>Correct</b></p><ul><li>(Option 1) The first birth exposed the client to Rh-positive cells. The antibodies now cross the placenta and destroy the red blood cells of the second fetus.</li><li>(Option 5) Fetal blood can enter the maternal circulation during a miscarriage, abortion, abdominal trauma or amniocentesis, and cause sensitization.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) An Rh-positive client already has the Rh antigen and does not form antibodies against it.</li><li>(Option 3) There is no sign of sensitization, and prophylaxis was given on time.</li><li>(Option 4) The fetal red blood cells have no Rh antigen for the antibodies to attack.</li></ul><p class=\"rationale-table-title\"><b>Preventing Rh hemolytic disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rh immune globulin for an Rh-negative client at about 28 weeks, within 72 hours after the birth of an Rh-positive newborn, and after a miscarriage, bleeding or amniocentesis: it prevents antibodies from forming</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood group, Rh type and antibody screen at the first prenatal visit: finds clients at risk or already sensitized</td></tr></tbody></table><p class=\"rationale-table-note\">Mother MINUS, baby PLUS, and a PREVIOUS exposure: all three are needed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check three things in each option: mother Rh-negative, fetus Rh-positive, earlier exposure without protection. If one is missing, the option is wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
+     "explanation": "<p>Rh hemolytic disease requires an <b>Rh-negative mother who is already sensitized</b> and an <b>Rh-positive fetus</b>. The first exposure forms the antibodies; the next Rh-positive fetus is harmed. ABO and other blood group antibodies can also cause hemolytic disease, usually milder with ABO.</p><p><b>Correct</b></p><ul><li>(Option 2) The first birth exposed the client to Rh-positive cells. The antibodies now cross the placenta and destroy the red blood cells of the second fetus.</li><li>(Option 5) Fetal blood can enter the maternal circulation during a miscarriage, abortion, abdominal trauma or amniocentesis, and cause sensitization.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The fetal red blood cells have no Rh antigen for the antibodies to attack.</li><li>(Option 3) An Rh-positive client already has the Rh antigen and does not form antibodies against it.</li><li>(Option 4) There is no sign of sensitization, and prophylaxis was given on time.</li></ul><p class=\"rationale-table-title\"><b>Preventing Rh hemolytic disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rh immune globulin for an Rh-negative client at about 28 weeks, within 72 hours after the birth of an Rh-positive newborn, and after a miscarriage, bleeding or amniocentesis: it prevents antibodies from forming</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood group, Rh type and antibody screen at the first prenatal visit: finds clients at risk or already sensitized</td></tr></tbody></table><p class=\"rationale-table-note\">Mother MINUS, baby PLUS, and a PREVIOUS exposure: all three are needed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check three things in each option: mother Rh-negative, fetus Rh-positive, earlier exposure without protection. If one is missing, the option is wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
     }
    }
   ]
@@ -1575,24 +1585,16 @@
      "stem": "Which of the following findings would be consistent with this condition? <b>Select all that apply.</b>",
      "options": [
       {
-       "text": "Enlarged liver and spleen",
-       "correct": true
-      },
-      {
-       "text": "Bluish hands and feet with a pink trunk",
-       "correct": false
-      },
-      {
        "text": "Pale mucous membranes",
-       "correct": true
-      },
-      {
-       "text": "Generalized edema",
        "correct": true
       },
       {
        "text": "Tiny white papules on the nose",
        "correct": false
+      },
+      {
+       "text": "Enlarged liver and spleen",
+       "correct": true
       },
       {
        "text": "Jaundice of the face and chest",
@@ -1601,9 +1603,17 @@
       {
        "text": "Lethargy and poor feeding",
        "correct": true
+      },
+      {
+       "text": "Bluish hands and feet with a pink trunk",
+       "correct": false
+      },
+      {
+       "text": "Generalized edema",
+       "correct": true
       }
      ],
-     "explanation": "<p>Maternal anti-Rh antibodies (IgG) cross the placenta and destroy the fetal red blood cells. After birth the placenta no longer clears the bilirubin, so it rises quickly. Very high unconjugated bilirubin enters the brain and causes <b>kernicterus</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) These organs destroy the antibody-coated cells and produce new red blood cells (extramedullary hematopoiesis).</li><li>(Option 3) Maternal antibodies destroy the newborn’s red blood cells and cause anemia.</li><li>(Option 4) In severe disease (hydrops fetalis), anemia causes heart failure and low albumin, and fluid leaks into the tissues.</li><li>(Option 6) Jaundice in the <b>first 24 hours</b> is the hallmark and is always pathological. The immature liver cannot conjugate the large bilirubin load.</li><li>(Option 7) These can result from anemia or be early signs of acute bilirubin encephalopathy.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Acrocyanosis is common and normal in the first day or two after birth.</li><li>(Option 5) Milia are harmless and disappear on their own.</li></ul><p class=\"rationale-table-title\"><b>Newborn jaundice: ask “how old?”</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolytic disease</b><br>pathological</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Physiological jaundice</b><br>expected</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears within the first 24 hours</li><li>Bilirubin rises quickly</li><li>Pallor, enlarged liver and spleen, edema</li><li>Risk of kernicterus</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears after 24 hours, usually on day 2 or 3</li><li>Bilirubin rises slowly and falls again</li><li>The newborn feeds well and looks well</li><li>No anemia</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Day ONE is never fun: jaundice in the first 24 hours is always pathological.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the age first. Jaundice at 10 hours is abnormal; physiological jaundice appears after 24 hours. Then remove the normal newborn findings.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
+     "explanation": "<p>Maternal anti-Rh antibodies (IgG) cross the placenta and destroy the fetal red blood cells. After birth the placenta no longer clears the bilirubin, so it rises quickly. Very high unconjugated bilirubin enters the brain and causes <b>kernicterus</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Maternal antibodies destroy the newborn’s red blood cells and cause anemia.</li><li>(Option 3) These organs destroy the antibody-coated cells and produce new red blood cells (extramedullary hematopoiesis).</li><li>(Option 4) Jaundice in the <b>first 24 hours</b> is the hallmark and is always pathological. The immature liver cannot conjugate the large bilirubin load.</li><li>(Option 5) These can result from anemia or be early signs of acute bilirubin encephalopathy.</li><li>(Option 7) In severe disease (hydrops fetalis), anemia causes heart failure and low albumin, and fluid leaks into the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Milia are harmless and disappear on their own.</li><li>(Option 6) Acrocyanosis is common and normal in the first day or two after birth.</li></ul><p class=\"rationale-table-title\"><b>Newborn jaundice: ask “how old?”</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolytic disease</b><br>pathological</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Physiological jaundice</b><br>expected</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears within the first 24 hours</li><li>Bilirubin rises quickly</li><li>Pallor, enlarged liver and spleen, edema</li><li>Risk of kernicterus</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears after 24 hours, usually on day 2 or 3</li><li>Bilirubin rises slowly and falls again</li><li>The newborn feeds well and looks well</li><li>No anemia</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Day ONE is never fun: jaundice in the first 24 hours is always pathological.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the age first. Jaundice at 10 hours is abnormal; physiological jaundice appears after 24 hours. Then remove the normal newborn findings.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
     }
    }
   ]

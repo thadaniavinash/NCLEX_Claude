@@ -11,7 +11,7 @@ Y, N = True, False
 # ------------------------------------------------------------------ 1
 outcome('Hemostasis, coagulation and patterns of bleeding')
 q('Bleeding pattern in thrombocytopenia', 'manifestations',
-  ('The nurse is assessing a client with bone marrow suppression. The platelet count is 14 × 10⁹/L.', 'Which of the following findings would the nurse expect?'),
+  ('The nurse is assessing a client with bone marrow suppression. The platelet count is 14 × 10⁹/L (reference range: 130–380 × 10⁹/L).', 'Which of the following findings would the nurse expect?'),
   [(Y, 'Petechiae on the lower legs', 'Petechiae are the hallmark of thrombocytopenia: without enough platelets, tiny capillary leaks are not plugged.'),
    (Y, 'Bleeding from the gums', 'Mucous membranes have a dense, fragile capillary network, so gingival bleeding is typical.'),
    (Y, 'Epistaxis', 'The nasal mucosa bleeds easily when the platelet plug cannot form.'),
@@ -20,7 +20,7 @@ q('Bleeding pattern in thrombocytopenia', 'manifestations',
    (N, 'Bleeding into the knee joint', 'Hemarthrosis is the hallmark of a coagulation factor deficiency such as hemophilia.'),
    (N, 'Deep hematoma in the thigh muscle', 'Deep muscle bleeding points to a coagulation factor deficiency, not to a low platelet count.'),
    (N, 'Black, gangrenous toes', 'Gangrene results from thrombosis (for example in DIC), not from a lack of platelets.')],
-  'Platelets form the first plug (primary hemostasis). When platelets are few or do not function, bleeding is <b>superficial</b>: skin and mucous membranes. The normal platelet count is 150 to 400 × 10⁹/L.',
+  'Platelets form the first plug (primary hemostasis). When platelets are few or do not function, bleeding is <b>superficial</b>: skin and mucous membranes. The reference range of the platelet count is 130 to 380 × 10⁹/L. Spontaneous bleeding becomes likely when the count is very low.',
   fig(compare('sata-bleed', 'Two patterns of bleeding', [('Platelet problem', 'primary hemostasis', 'red', ['Superficial: skin and mucous membranes', 'Petechiae, gingival bleeding, epistaxis, menorrhagia', 'Example: thrombocytopenia']),
       ('Coagulation factor problem', 'secondary hemostasis', 'blue', ['Deep: joints, muscles, soft tissue', 'Hemarthrosis, large hematomas', 'Example: hemophilia A and B'])], 'Platelets: Petechiae. Factors: joints and muscles.'), '', ''),
   'Ask of each option “superficial or deep?” Keep the superficial bleeding for a platelet problem and drop the joint and muscle bleeding.', R['hemo'])
@@ -37,17 +37,20 @@ q('Naming bleeding manifestations', 'manifestations',
   fig(table('sata-terms', 'Look-alike bleeding terms', ['Term', 'What it means', 'Do not confuse with'], [['Hemoptysis', 'Blood coughed up (respiratory tract)', 'Hematemesis: blood vomited (upper GI tract)'], ['Melena', 'Black, tarry stool (usually upper GI)', 'Hematochezia: bright red blood (usually lower GI)'],
       ['Petechiae', 'Pinpoint, 1 to 2 mm', 'Ecchymosis: a larger bruise'], ['Hematoma', 'Raised collection of blood in the tissue', 'Hemarthrosis: blood in a joint']], 'hemo-PTYSIS: think “spit”. hemat-EMESIS: vomit.'), '', ''),
   'Read each option as two halves, the term and the definition. Both halves have to be right.', R['hemo'])
-q('Coagulation tests in severe hemophilia A', 'tests',
-  ('The nurse is reviewing the laboratory results of a client with severe hemophilia A who has no other condition.', 'Which of the following results would the nurse expect?'),
-  [(Y, 'aPTT of 82 seconds', 'The aPTT (reference range 22 to 30 seconds) tests the intrinsic pathway, which contains factor VIII, so it is prolonged.'),
-   (Y, 'PT of 12 seconds', 'The PT (reference range 10 to 14 seconds) tests the extrinsic pathway (factor VII). It is normal in hemophilia.'),
-   (Y, 'Platelet count of 240 × 10⁹/L', 'Hemophilia affects a coagulation factor, not the platelets, so the count is normal (150 to 400 × 10⁹/L).'),
-   (N, 'Factor IX activity below 1% of normal', 'Factor IX is deficient in hemophilia B. In hemophilia A, factor VIII is deficient.'),
-   (N, 'Fibrinogen of 0.6 g/L', 'Fibrinogen (normal 1.5 to 4.0 g/L) is consumed in DIC and falls in severe hepatic disease. It is normal in hemophilia.'),
-   (N, 'Markedly elevated D-dimer', 'D-dimer rises when fibrin clots are formed and broken down, as in DIC or venous thrombosis.')],
-  'Factor VIII and factor IX belong to the <b>intrinsic</b> pathway. When either is missing, only the test of that pathway, the aPTT, is prolonged.',
+q('Interpreting coagulation tests', 'tests',
+  ('The nurse is caring for a 24-year-old male client who has had repeated bleeding into the knees since early childhood. The nurse reviews the Laboratory Results.', 'Which of the following interpretations of the results are correct?'),
+  [(Y, 'The results are consistent with severe hemophilia A.', 'Factor VIII activity is below 1%, which defines severe hemophilia A. Repeated hemarthrosis is its hallmark.'),
+   (Y, 'The prolonged aPTT points to a problem in the intrinsic pathway.', 'The aPTT tests the intrinsic pathway, which contains factors VIII and IX.'),
+   (Y, 'The normal PT shows that the extrinsic pathway is intact.', 'The PT tests the extrinsic pathway (tissue factor and factor VII), which hemophilia does not affect.'),
+   (Y, 'The normal platelet count makes petechiae an unlikely finding.', 'Petechiae result from too few or poorly functioning platelets. This client’s primary hemostasis is normal.'),
+   (N, 'The results are consistent with hemophilia B.', 'In hemophilia B, factor IX is deficient. This client’s factor IX activity is normal. The bleeding pattern alone cannot tell the two apart.'),
+   (N, 'The results indicate disseminated intravascular coagulation (DIC).', 'In acute DIC, platelets and fibrinogen are low, the PT is usually prolonged and the D-dimer is markedly elevated.'),
+   (N, 'The results show that the bleeding is caused by too few platelets.', 'The platelet count is within the reference range. Joint bleeding points to a coagulation factor deficiency.')],
+  'Factor VIII and factor IX belong to the <b>intrinsic</b> pathway. When either is missing, only the test of that pathway, the aPTT, is prolonged. The factor levels then show which type of hemophilia it is.',
   fig('coagulation', 'Coagulation cascade with the tests of each pathway: aPTT for the intrinsic, PT and INR for the extrinsic, both for the common pathway', 'Where each test looks. Hemophilia prolongs the aPTT only.'),
-  'Place the missing factor in its pathway first. One pathway affected means one test affected; if every test is abnormal, think of DIC.', R['hemophilia'])
+  'Place the missing factor in its pathway first. One pathway affected means one test affected; if every test is abnormal, think of DIC.', R['hemophilia'],
+  tabs=[labs([('Platelet count', '130–380 × 10⁹/L', '240 × 10⁹/L'), ('Prothrombin time (PT)', '10–14 s', '12 s'), ('Activated partial thromboplastin time (aPTT)', '22–30 s', '82 s'), ('Fibrinogen', '1.5–4.0 g/L', '2.8 g/L'),
+              ('D-dimer', '&lt; 600 µg/L', '210 µg/L'), ('Factor VIII activity', '50%–150%', 'Less than 1%'), ('Factor IX activity', '50%–150%', '96%')])])
 
 # ------------------------------------------------------------------ 2
 outcome('Hemophilia A and B')
@@ -156,7 +159,7 @@ q('Manifestations of pancytopenia', 'manifestations',
 # ------------------------------------------------------------------ 4b
 outcome('Anemia of chronic disease and chronic kidney disease')
 q('Why chronic kidney disease causes anemia', 'pathogenesis',
-  ('The nurse is caring for a client with stage 4 chronic kidney disease and a hemoglobin of 88 g/L.', 'Which of the following mechanisms contribute to this client’s anemia?'),
+  ('The nurse is caring for a male client with stage 4 chronic kidney disease. The hemoglobin is 88 g/L (reference range: 125–170 g/L).', 'Which of the following mechanisms contribute to this client’s anemia?'),
   [(Y, 'Decreased production of erythropoietin', 'This is the main cause. The kidneys produce most of the erythropoietin that stimulates the bone marrow.'),
    (Y, 'Shortened survival of red blood cells', 'Uremic toxins shorten the life span of the red blood cells.'),
    (Y, 'Iron held in storage and unavailable to the marrow', 'Hepcidin rises, which blocks iron absorption and the release of stored iron.'),
@@ -168,7 +171,7 @@ q('Why chronic kidney disease causes anemia', 'pathogenesis',
   fig(mnemonic('sata-epo', 'Kidney anemia: “EPO’S” gone', [('E', 'Erythropoietin deficiency', 'The main cause'), ('P', 'Platelet dysfunction', 'Uremic bleeding, blood sampling, dialysis losses'), ('O', 'Off-limits iron', 'Hepcidin keeps iron in storage'), ('S', 'Short red blood cell survival', 'Uremic toxins')], None, 'blue'), '', ''),
   'More than one mechanism is correct here, so do not stop at erythropoietin. Match each wrong option to the anemia it really belongs to.', R['ckd'])
 q('Anemia of chronic disease in rheumatoid arthritis', 'manifestations',
-  ('The nurse is assessing a client with rheumatoid arthritis and anemia of chronic disease. The hemoglobin is 86 g/L.', 'Which of the following findings are most likely manifestations of the anemia?'),
+  ('The nurse is assessing a female client with rheumatoid arthritis and anemia of chronic disease. The hemoglobin is 86 g/L (reference range: 115–155 g/L).', 'Which of the following findings are most likely manifestations of the anemia?'),
   [(Y, 'Pale conjunctivae', 'Less hemoglobin in the capillaries causes pallor, which is easiest to see in the conjunctivae, nail beds and palms.'),
    (Y, 'Dyspnea when climbing stairs', 'Oxygen-carrying capacity is too low to meet the increased demand.'),
    (Y, 'Palpitations with mild activity', 'The heart rate and stroke volume increase to compensate for the lower oxygen content of the blood.'),

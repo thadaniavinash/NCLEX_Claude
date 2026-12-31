@@ -362,6 +362,8 @@ One code opens a whole set of stand-alone questions, for practising together in 
   **Content rules (user):** pathophysiology only: etiology, risk factors, primary and secondary prevention, brief pathogenesis and, for most questions,
   (hallmark) clinical manifestations. **No nursing interventions, no pharmacology.** NCLEX style; stems start with "The nurse" where possible, otherwise "The student nurse is studying...".
 - Generators `drafts/sata/unit<n>.py` with `satakit.py` → `drafts/sata/<set id>.json` (a list; the workflow's `add` accepts it). Items are `draft: true` + `authorReview`.
+  **Laboratory values (user decision, 31 Dec 2026; NCSBN's FAQ: every numeric value comes with its reference range, exhibits are tabs):** three or more results go in a
+  Laboratory Results tab (`labs()`), one or two in the question with "(reference range: ...)"; ranges from `js/lab-ranges.js`, sex stated when the range depends on it. No "Exhibit" button.
   Rationale: brief pathophysiology, a reason per option "(Option N)", one hook, exam strategy, Merck link. `node drafts/sata/build_key_pdf.js <set.json> <out.pdf>` = answer key for the user (never commit it).
 - `js/question-sets.js`: a set is not stored; each question carries `set: { id, order, outcome }`. Code `S-` + hash of the set id. The code opens the set's page (view `set`, `?code=S-...`): outcomes to
   tick, Practice or Exam. Attempts `set:<id>:<mode>`; results show a score by learning outcome. Studio: `./?studio&page=sets` (Share, Preview, order, "Show in Practise" = draft off/on for the whole set, used after the class). Hidden sets still open with their code. A duplicate of a question leaves the set.
