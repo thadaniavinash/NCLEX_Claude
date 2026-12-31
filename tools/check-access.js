@@ -92,13 +92,13 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   check('damaged settings are read safely', rules.junk && rules.onlyTrue && rules.down === 0, JSON.stringify(rules));
   const resolved = await page.evaluate(async () => {
     const out = {};
-    for (const t of ['C-7KD4M', 'c 7kd4m', 'c7kd4m, Q-22222', '7KD4M', 'L-8T8KX', 'l 8t8kx', 'E-7KD4M', 'V-VXQUT', 'H7KD4M', 'L-22222', 'C-7KD4M L-8T8KX', 'hello', '',
+    for (const t of ['C-7KD4M', 'c 7kd4m', 'c7kd4m, Q-22222', '7KD4M', 's 7kd4m', 'L-8T8KX', 'l 8t8kx', 'E-7KD4M', 'V-VXQUT', 'H7KD4M', 'L-22222', 'C-7KD4M L-8T8KX', 'hello', '',
       'https://thadaniavinash.github.io/?code=C-7KD4M&mode=test', 'thadaniavinash.github.io/NCLEX_Claude/?case=case_1', 'https://evil.example/?code=C-7KD4M', 'javascript:alert(1)']) {
       const r = await Platform.resolve(t); out[t] = r.url ? r.url.replace(Platform.HOME, '/') : 'error';
     }
     return out;
   });
-  const want = { 'C-7KD4M': '/NCLEX_Claude/?code=C-7KD4M', 'c 7kd4m': '/NCLEX_Claude/?code=C-7KD4M', 'c7kd4m, Q-22222': '/NCLEX_Claude/?code=C-7KD4M,Q-22222', '7KD4M': '/NCLEX_Claude/?code=7KD4M',
+  const want = { 'C-7KD4M': '/NCLEX_Claude/?code=C-7KD4M', 'c 7kd4m': '/NCLEX_Claude/?code=C-7KD4M', 'c7kd4m, Q-22222': '/NCLEX_Claude/?code=C-7KD4M,Q-22222', '7KD4M': '/NCLEX_Claude/?code=7KD4M', 's 7kd4m': '/NCLEX_Claude/?code=S-7KD4M',
     'L-8T8KX': '/anatomy-physiology-virtual-labs/chapters/chapter-19/lab-01/', 'l 8t8kx': '/anatomy-physiology-virtual-labs/chapters/chapter-19/lab-01/', 'E-7KD4M': '/NCLEX_Claude/ehr/?code=E-7KD4M',
     'V-VXQUT': '/anatomy-physiology-virtual-labs/lab-values/?code=V-VXQUT', 'H7KD4M': '/NCLEX_Claude/ehr/?class=H7KD4M', 'L-22222': 'error', 'C-7KD4M L-8T8KX': 'error', 'hello': 'error', '': 'error',
     'https://thadaniavinash.github.io/?code=C-7KD4M&mode=test': '/NCLEX_Claude/?code=C-7KD4M&mode=test', 'thadaniavinash.github.io/NCLEX_Claude/?case=case_1': '/NCLEX_Claude/?case=case_1',
@@ -210,7 +210,7 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   check('nothing saved yet: the EHR start page stays open', (await ehrStart()).length === total);
   settings(v => { delete v.apps; v.labs = { x: { hidden: true } }; });
   check('only a lab hidden: the EHR start page stays open', (await ehrStart()).length === total);
-  const classCodes = await student.evaluate(() => Array.from({ length: 400 }, newClassCode).filter(c => /^[CQLEV]/.test(c) || c.length !== 6));
+  const classCodes = await student.evaluate(() => Array.from({ length: 400 }, newClassCode).filter(c => /^[CQSLEV]/.test(c) || c.length !== 6));
   check('class codes never look like item codes', classCodes.length === 0);
 
   /* ---------- Students: landing page, labs, LabRef ---------- */

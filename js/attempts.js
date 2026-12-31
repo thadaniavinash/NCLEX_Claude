@@ -5,6 +5,7 @@
    and removed when its results are shown. Two kinds are kept (ATTEMPT_STORAGE_KEY):
    - link sessions (a case study or question opened from a link the author shared), one per item and
      mode, key "link:<id>:<mode>". Reopening the link offers "Continue where you left off?".
+   - question sets, one per set and mode, key "set:<id>:<mode>" (js/question-sets.js).
    - the latest session started from the Practise page, key "portal"; the Practise page shows a
      "Continue your session" banner.
    Only item ids are stored (not question content). A saved session is dropped when one of its items
@@ -143,6 +144,8 @@ function resumeSavedAttempt(saved) {
   if (!items) return false;
   if (saved.key === 'portal') {
     startCompiledSession(items.filter(i => !i.isStandalone), items.filter(i => i.isStandalone), saved.mode, null, true);
+  } else if (saved.key.startsWith('set:')) {
+    if (!resumeSet(saved, items)) return false;
   } else {
     const mode = saved.mode === 'test' ? 'test' : 'review';
     startPlayer(items[0], { mode, isRemediation: false, allowBacktrack: mode !== 'test', source: 'link',

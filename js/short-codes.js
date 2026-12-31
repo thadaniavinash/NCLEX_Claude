@@ -6,7 +6,7 @@
    nothing is stored in the database. The characters leave out 0, 1, I, L and O, which are easy to
    misread on a slide. Typing is forgiving: any case, with or without the hyphen or the letter.
    Several codes typed together (separated by spaces or commas) open as one session, which is how a set
-   of stand-alone questions is shared. tools/check.js fails if two items ever share a code. */
+   of stand-alone questions is shared. A question set has one code of its own, "S-" (js/question-sets.js). tools/check.js fails if two items ever share a code. */
 
 const SHORT_CODE_ALPHABET = '23456789ABCDEFGHJKMNPQRSTUVWXYZ'; // 31 characters
 const SHORT_CODE_LENGTH = 5;
@@ -59,17 +59,23 @@ function findItemByShortCode(text) {
 const LINK_ID_PARAMS = ['case', 'caseId', 'cases', 'id', 'standalone', 'question', 'q'];
 
 // What a student typed or pasted into the Home page's "Open" box: one or more codes, or a link.
-// Returns { items, mode and time (from a link's &mode=test&time=12, otherwise null), unknown: [what matched nothing] }.
+// Returns { items, set (when a question set, and nothing else, was asked for), mode and time (from a link's
+// &mode=test&time=12, otherwise null), unknown: [what matched nothing] }.
 function parseOpenRequest(text) {
   const items = [];
   const unknown = [];
+  const sets = [];
+  let others = 0;
   let mode = null;
   let time = null;
   const add = item => { if (item && !items.includes(item)) items.push(item); };
+  const addSet = set => { sets.push(set); set.items.forEach(add); };
+  const byCode = c => findSetByCode(c) || findItemByShortCode(c);
+  const addFound = x => { if (!x) return; if (x.outcomes) addSet(x); else { others++; add(x); } };
   const byId = id => findBankItem(id) || caseStudies.concat(standaloneQuestions).find(i => i.id.toLowerCase() === String(id).toLowerCase());
 
   // "C 7KD4M" and "C - 7KD4M" are one code, not two words.
-  const joined = String(text || '').replace(/(^|[\s,;])([CQ])\s*[-–]?\s+([A-Z0-9]{5})(?=$|[\s,;])/gi, '$1$2$3');
+  const joined = String(text || '').replace(/(^|[\s,;])([CQS])\s*[-–]?\s+([A-Z0-9]{5})(?=$|[\s,;])/gi, '$1$2$3');
   joined.split(/[\s,;]+/).filter(Boolean).forEach(token => {
     if (/[?=/]/.test(token) || /^https?:/i.test(token)) {
       let url = null;
@@ -78,12 +84,12 @@ function parseOpenRequest(text) {
       if (url && /^(test|exam)$/i.test(url.searchParams.get('mode') || '')) mode = 'test';
       if (url) time = examTimeParam(url.searchParams.get('time'));
       const codes = url ? url.searchParams.getAll('code').flatMap(v => v.split(',')).filter(Boolean) : [];
-      const found = ids.map(byId).concat(codes.map(findItemByShortCode)).filter(Boolean);
-      if (found.length) found.forEach(add); else unknown.push(token);
+      const found = ids.map(byId).concat(codes.map(byCode)).filter(Boolean);
+      if (found.length) found.forEach(addFound); else unknown.push(token);
       return;
     }
-    const item = findItemByShortCode(token) || (/^(case|standalone)_\d+$/i.test(token) ? byId(token) : null);
-    if (item) add(item); else unknown.push(token);
+    const item = byCode(token) || (/^(case|standalone)_\d+$/i.test(token) ? byId(token) : null);
+    if (item) addFound(item); else unknown.push(token);
   });
-  return { items, mode, time, unknown };
+  return { items, set: sets.length === 1 && !others ? sets[0] : null, mode, time, unknown };
 }

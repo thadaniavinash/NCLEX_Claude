@@ -11,13 +11,14 @@
 let shareDialog = null; // { title, kind, code, links: [{ mode, name, badge, text, url }], ... }
 let shareQrMode = null;
 
+// `item`: a case study, a question or a question set.
 function studentLink(item, mode, time) {
-  return Platform.shareUrl(itemShortCode(item), mode, time);
+  return Platform.shareUrl(item.outcomes ? setCode(item) : itemShortCode(item), mode, time);
 }
 
 // The Exam link's time limit: the student chooses (nothing in the link), minutes, or none.
 function shareTimeHTML(item) {
-  const { standard, extra } = examMinutes((item.screens || []).length || 1);
+  const { standard, extra } = examMinutes((item.outcomes ? item.items : item.screens || []).length || 1);
   const options = [['', 'Student chooses'], [standard, minutesText(standard)], [extra, minutesText(extra)], [0, 'No limit']];
   return `<div class="share-time" role="group" aria-label="Time limit">
       <span class="share-time-label">Time limit</span>
@@ -85,6 +86,7 @@ function shareStatusHTML(item, fromEditor) {
 
 // `item`: a case study or question; otherwise null and opts says what is shared:
 //   { title, kind, code, note }      something with a code
+//   { set }                        a question set (js/question-sets.js)
 //   { address, name }                a page of the site: its QR code only
 function openShareDialog(item, opts = {}) {
   closeShareDialog();
@@ -96,6 +98,12 @@ function openShareDialog(item, opts = {}) {
     codeText: 'Students type it on the landing page, and it opens in Practice mode. Several question codes typed together open as one session, which is the way to share a set of stand-alone questions.',
     links: SHARE_MODES.map(m => ({ ...m, url: studentLink(item, m.mode) })),
     foot: 'Each student\'s answers are saved on their own device, so a refresh or a closed tab does not lose them. Nothing is sent to you.'
+  } : opts.set ? {
+    item: opts.set, title: opts.set.title, kind: `${opts.set.items.length} questions`, code: setCode(opts.set),
+    notes: `<p class="share-note info">${opts.set.items.every(q => q.draft !== true) ? 'Also in the practice sessions students build (when NCLEX prep is switched on).' : 'Hidden from practice sessions. Only students with the code or link can open it.'}</p>`,
+    codeText: 'One code for the whole set. Students type it on the landing page, then choose all the learning outcomes or only those you are practising today.',
+    links: SHARE_MODES.map(m => ({ ...m, url: studentLink(opts.set, m.mode) })),
+    foot: 'Each student\'s answers are saved on their own device. Nothing is sent to you.'
   } : opts.address ? {
     title: opts.name, kind: opts.address.replace(/^https:\/\/|\/$/g, ''), notes: '',
     links: [{ mode: 'link', name: 'Address', badge: '', text: 'Students open this page and choose or type what to do.', url: opts.address }]

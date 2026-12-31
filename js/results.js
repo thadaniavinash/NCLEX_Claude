@@ -25,6 +25,7 @@ function initResultsEvents() {
 // otherwise the student portal.
 function leaveSession() {
   if (sessionConfig.source === 'studio') { switchView('dashboard'); return; }
+  if (sessionConfig.source === 'set') { switchView('set'); return; }
   if (sessionConfig.source === 'link' && !sessionConfig.progressRecorded) { showPausedLinkSession(); return; }
   switchView('home');
 }
@@ -109,6 +110,7 @@ function loadResultsView() {
   document.getElementById('results-score').textContent = `${totalScore} / ${totalMax}`;
   document.getElementById('results-percentage').textContent = `${percent}%`;
   
+  renderSetResults();
   const list = document.getElementById('results-breakdown-list');
   list.innerHTML = '';
   
@@ -116,7 +118,7 @@ function loadResultsView() {
     const sc = playerScores[idx] || { score: 0, max: 1 };
     const typeLabel = getQuestionTypeLabel(s.question.type || '') || 'Question';
     const isStepStandalone = currentCase.isStandalone || s.isStandalone;
-    const contextLabel = isStepStandalone ? 'Stand-alone Question' : (s.caseTitle || currentCase.title || `Screen ${idx + 1}`);
+    const contextLabel = s.outcome || isStepStandalone ? s.outcome || 'Stand-alone Question' : (s.caseTitle || currentCase.title || `Screen ${idx + 1}`);
     
     let badgeClass = 'incorrect';
     let badgeText = 'Incorrect';
@@ -168,7 +170,7 @@ function loadResultsView() {
   // A case study opened from a shared link ends here (no way into the rest of the bank from it).
   const backBtn = document.getElementById('results-dashboard-btn');
   if (backBtn) {
-    backBtn.textContent = fromStudio ? 'Back to Question bank' : 'Home';
+    backBtn.textContent = fromStudio ? 'Back to Question bank' : sessionConfig.source === 'set' ? 'Back to the set' : 'Home';
   }
   const retryBtn = document.getElementById('results-retry-btn');
   if (retryBtn) retryBtn.textContent = sessionConfig.source === 'link' ? 'Try again' : 'Retry These Questions';

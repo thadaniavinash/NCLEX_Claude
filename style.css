@@ -8384,3 +8384,31 @@ html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !impo
   .figure-editor-picture { position: sticky; top: 0; z-index: 1; max-height: 40vh; }
   .figure-editor-fields { border-left: 0; overflow: visible; }
 }
+
+/* ================= QUESTION SETS (js/question-sets.js) ================= */
+.set-page { max-width: 760px; }
+.set-card-head { display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-3); }
+.set-card-head .app-card-title { flex: 1; margin: 0; }
+.set-resume { display: flex; align-items: center; gap: var(--space-3); }
+.set-outcomes { display: flex; flex-direction: column; }
+.set-outcome { display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch-target); padding: var(--space-2) 0; border-top: 1px solid var(--border-subtle); cursor: pointer; }
+.set-outcome:first-child { border-top: 0; }
+.set-outcome input { flex: none; width: 20px; height: 20px; accent-color: var(--brand); }
+.set-outcome-name { flex: 1; min-width: 0; color: var(--text); }
+.set-outcome-count { flex: none; color: var(--text-muted); font-size: var(--fs-body-sm); }
+#set-mode-title { margin-bottom: var(--space-3); }
+.set-start { margin-top: var(--space-4); }
+.set-details summary { min-height: var(--touch-target); display: flex; align-items: center; color: var(--brand-text); font-weight: 600; cursor: pointer; }
+.set-details summary::before { content: "▸"; margin-right: var(--space-2); }
+.set-details[open] summary::before { content: "▾"; }
+.set-details h3 { margin: var(--space-4) 0 0; color: var(--text-secondary); font-size: var(--fs-body-sm); font-weight: 600; }
+.set-questions { margin: 0; padding: 0; list-style: none; }
+.set-questions li { display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2) 0; border-bottom: 1px solid var(--border-subtle); }
+.set-questions strong { font-weight: 500; }
+
+@media (max-width: 600px) {
+  .set-outcome { flex-wrap: wrap; gap: 0 var(--space-3); }
+  .set-outcome-count { flex-basis: 100%; padding-left: 32px; }
+  .set-card-head, .set-questions li { flex-wrap: wrap; }
+  .set-card-head .access-main, .set-questions .access-main { flex-basis: 100%; }
+}

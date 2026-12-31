@@ -56,6 +56,9 @@ const EHR_SECTIONS = ['assignment', 'worklist', 'summary', 'orders', 'data', 'pr
 const EHR_FORMS = ['vitals', 'assessment', 'note', 'io', 'glucose', 'line', 'respiratory', 'risk-morse', 'risk-braden', 'careplan', 'ipcp', 'teaching', 'handoff', 'sbar'];
 
 // [name, address, what to do first, { dialog, opener: checks focus and Esc, noDark: one theme only }]
+// The first questions of the bank as a set (sets are in the questions themselves: js/question-sets.js).
+const makeSet = () => { standaloneQuestions.slice(0, 5).forEach((q, i) => { q.set = { id: 'set_a11y', order: i + 1, outcome: i < 3 ? 'First outcome' : 'Second outcome' }; }); };
+
 const SCENES = [
   ['Home', '/', view('home')],
   ['Practise', '/', view('student')],
@@ -71,6 +74,8 @@ const SCENES = [
   ['Question bank: stand-alone', '/?studio', async p => { await view('dashboard')(p); await p.evaluate(() => switchAuthorTab('standalone')); }],
   ['Question bank: row menu', '/?studio', async p => { await view('dashboard')(p); await press(p, '.btn-author-more'); }, { dialog: '#author-row-menu', opener: '.btn-author-more' }],
   ['To review', '/?studio', view('review')],
+  ['Question sets', '/?studio', async p => { await p.evaluate(makeSet); await view('sets')(p); await p.click('.set-details summary'); }],
+  ['Question set (students)', '/', async p => { await p.evaluate(makeSet); await p.evaluate(() => openSetPage(questionSets()[0])); }],
   ['EHR scenarios', '/?studio', async p => { await view('ehr')(p); await p.waitForTimeout(400); }],
   ...['settings', 'client', 'timepoints', 'chart', 'key', 'checkpoints', 'check', 'json'].map((tab, i) => [`EHR scenario editor: ${tab}`, '/?studio', async p => {
     await view('ehr')(p); await p.waitForTimeout(300); await p.evaluate(id => openEhrEditor(id), EHR); await p.waitForTimeout(500);

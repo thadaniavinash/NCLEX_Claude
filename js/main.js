@@ -33,6 +33,7 @@ async function initApp() {
   initProgressEvents();
   initOverviewEvents();
   initReviewPage();
+  initQuestionSets();
   initContentChecks();
   initEhrStudioEvents();
   initStudentAccessEvents();
@@ -85,6 +86,7 @@ async function initApp() {
   if (codeParam) {
     const req = parseOpenRequest(codeParam);
     if (req.items.length && !req.unknown.length) {
+      if (req.set) { openSetPage(req.set, linkMode, linkTime); return; } // a question set has a page of its own
       markInitialLinkEntry();
       if (req.items.length === 1) startLinkSession(req.items[0], linkMode, linkTime);
       else startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), linkMode, linkTime);
@@ -116,10 +118,10 @@ if (document.readyState === 'loading') {
 
 // Screens inside the app frame (top bar + sidebar) and the area whose navigation they show.
 // The exam player and the editor fill the whole window instead.
-const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', overview: 'studio', review: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
+const SHELL_VIEWS = { home: 'student', student: 'student', progress: 'student', results: 'student', paused: 'student', set: 'student', sets: 'studio', overview: 'studio', review: 'studio', dashboard: 'studio', ehr: 'studio', ehredit: 'studio', access: 'studio', labs: 'studio', values: 'studio' };
 
 // The page's name in the browser tab (Home keeps the site's name and tagline).
-const VIEW_TITLES = { student: 'Practise', progress: 'My progress', results: 'Results', overview: 'Overview', review: 'To review', dashboard: 'Question bank', ehr: 'EHR scenarios', ehredit: 'Edit an EHR scenario', access: 'Student access', labs: 'Virtual labs', values: 'Lab values', editor: 'Edit' };
+const VIEW_TITLES = { student: 'Practise', progress: 'My progress', results: 'Results', overview: 'Overview', review: 'To review', dashboard: 'Question bank', set: 'Question set', sets: 'Question sets', ehr: 'EHR scenarios', ehredit: 'Edit an EHR scenario', access: 'Student access', labs: 'Virtual labs', values: 'Lab values', editor: 'Edit' };
 
 // Whether this visitor may use the Practise page (see studentPortalOpen in js/state.js).
 function studentPortalOpenForViewer() {
@@ -145,7 +147,7 @@ function switchView(viewId) {
   if (shell) {
     shell.classList.toggle('hidden', !area);
     if (area) shell.dataset.area = area;
-    const navId = ['results', 'paused'].includes(viewId) ? 'home' : viewId === 'ehredit' ? 'ehr' : viewId;
+    const navId = ['results', 'paused', 'set'].includes(viewId) ? 'home' : viewId === 'ehredit' ? 'ehr' : viewId;
     shell.querySelectorAll('[data-nav]').forEach(b => {
       if (b.dataset.nav === navId) b.setAttribute('aria-current', 'page');
       else b.removeAttribute('aria-current');
@@ -171,6 +173,10 @@ function switchView(viewId) {
     renderOverview();
   } else if (viewId === 'review') {
     renderReviewPage();
+  } else if (viewId === 'set') {
+    renderSetPage();
+  } else if (viewId === 'sets') {
+    renderSetsStudio();
   } else if (viewId === 'ehr') {
     renderEhrScenarios();
   } else if (viewId === 'ehredit') {

@@ -58,8 +58,9 @@ function renderHomeContinue(attempts) {
     const n = answeredCount(a);
     const pct = Math.round(n / Math.max(1, a.total) * 100);
     const one = items.length === 1 ? items[0] : null;
-    const kind = !one ? 'Session' : (one.isStandalone ? 'Question' : 'Case study');
-    const title = one ? (one.title || 'Untitled') : `${items.length} items`;
+    const isSet = a.key.startsWith('set:');
+    const kind = isSet ? 'Question set' : !one ? 'Session' : (one.isStandalone ? 'Question' : 'Case study');
+    const title = isSet ? a.title : one ? (one.title || 'Untitled') : `${items.length} items`;
     const where = one && one.course && one.course !== 'Others' ? `${one.course} · ${unitParts(one.unit || one.topic).num}` : '';
     return `
       <div class="home-continue-row">
@@ -141,7 +142,7 @@ function openFromHome() {
   if (req.unknown.length) {
     const what = req.unknown.map(u => u.length > 40 ? `${u.slice(0, 40)}…` : u).join(', ');
     showHomeOpenMessage(req.unknown.length === 1 && !/[?=/]/.test(req.unknown[0])
-      ? `No case study or question has the code ${what}. Check it with your instructor. Codes start with C (case study) or Q (question) and never use the letters O, I or L.`
+      ? `Nothing here has the code ${what}. Check it with your instructor. Codes start with C (case study), Q (question) or S (question set) and never use the letters O, I or L.`
       : `This does not match any case study or question: ${what}. Check it with your instructor.`);
     input.focus();
     return;
@@ -149,7 +150,9 @@ function openFromHome() {
   showHomeOpenMessage('');
   const mode = req.mode || homeOpenMode();
   input.value = '';
-  if (req.items.length === 1) {
+  if (req.set) {
+    openSetPage(req.set, mode, req.time);
+  } else if (req.items.length === 1) {
     startLinkSession(req.items[0], mode, req.time);
   } else {
     startCompiledSession(req.items.filter(i => !isStandaloneItem(i)), req.items.filter(isStandaloneItem), mode, req.time);

@@ -209,6 +209,7 @@ Both sessions push to `main`, so pull (rebase) before pushing.
   2026 content sync it also reports 2 stand-alone items whose chart tab the editor changes on save.)
 - `node tools/check-access.js`: Student access, codes, what each site shows (see "Platform").
 - `node tools/check-review.js`: To review page, comparisons, which version is kept as "before".
+- `node tools/check-sets.js`: question sets (S- codes, the set's page, sessions, results by learning outcome, the studio page).
 - `node tools/check-warnings.js`: content warnings (rules, studio pages), and the list for the current bank.
 - `node tools/check-student.js`: exam timer (simulated time), highlight feedback and reasons, Report a problem, the Share dialog's time limit.
 - `node tools/check-accessibility.js`: every page and dialog outside the exam player with axe-core (`npm install axe-core`, or `AXE=<axe.min.js>`), plus keyboard use:
@@ -342,14 +343,25 @@ lab, and one authoring site for everything. Plan and mock-ups approved by the us
   once (`saveAccessChange`: newest settings + one change, `rev` check).
 - One Share dialog (`js/share-link.js`): code, link, QR. New links go through the front door
   (`thadaniavinash.github.io/?code=C-7KD4M&mode=test`); older links (`?case=`, `?standalone=`, `ehr/?case=`, `?test=`) still work.
-- Codes: `C-` `Q-` (js/short-codes.js), `L-` labs, `E-` EHR scenarios, `V-` lab values (id `lab-values` = the whole list),
-  all hashed from ids, nothing stored. EHR class codes (6 characters) never start with C, Q, E or V.
+- Codes: `C-` `Q-` `S-` (js/short-codes.js; `S-` = question set), `L-` labs, `E-` EHR scenarios, `V-` lab values (id `lab-values` = the whole list),
+  all hashed from ids, nothing stored. EHR class codes (6 characters) never start with C, Q, S, E or V.
 - Labs: `labs/labs.json` in the labs repository is the one list (landing page, labs page, studio). A new lab = its folder +
   an entry there + a picture in `labs/images/`.
 - Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
   and no description on the landing page; each app described as a whole.
 - Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's
   files plus links to the two other repositories) it also checks the landing page, code-only page, labs and LabRef.
+
+## Question sets (31 Dec 2026, user request)
+
+One code opens a whole set of stand-alone questions, for practising together in class (instead of 25 codes).
+- User's plan: a set of about 25 select-all-that-apply (SATA) questions for each NURS 1021 unit, from the unit's learning outcomes (Unit 2 about 35).
+  **Content rules (user):** pathophysiology only: etiology, risk factors, primary and secondary prevention, brief pathogenesis and, for most questions,
+  (hallmark) clinical manifestations. **No nursing interventions, no pharmacology.** NCLEX style; stems start with "The nurse" where possible, otherwise "The student nurse is studying...".
+- Generators `drafts/sata/unit<n>.py` with `satakit.py` → `drafts/sata/<set id>.json` (a list; the workflow's `add` accepts it). Items are `draft: true` + `authorReview`.
+  Rationale: brief pathophysiology, a reason per option "(Option N)", one hook, exam strategy, Merck link. `node drafts/sata/build_key_pdf.js <set.json> <out.pdf>` = answer key for the user (never commit it).
+- `js/question-sets.js`: a set is not stored; each question carries `set: { id, order, outcome }`. Code `S-` + hash of the set id. The code opens the set's page (view `set`, `?code=S-...`): outcomes to
+  tick, Practice or Exam. Attempts `set:<id>:<mode>`; results show a score by learning outcome. Studio: `./?studio&page=sets` (Share, Preview, order, "Show in Practise" = draft off/on for the whole set, used after the class). Hidden sets still open with their code. A duplicate of a question leaves the set.
 
 ## Front door (November 2026; user chose direction B "Study desk" + A's sign-in page)
 

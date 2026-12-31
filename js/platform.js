@@ -21,7 +21,7 @@
      unreachable  the database can't be reached: students get the code box only
 
    Codes: a letter, a hyphen and five characters worked out from the item's id (js/short-codes.js)
-     C- case study   Q- stand-alone question   L- virtual lab   E- EHR scenario   V- lab value
+     C- case study   Q- stand-alone question   S- question set   L- virtual lab   E- EHR scenario   V- lab value
    A class code of the EHR has six characters and never starts with one of those letters. */
 
 window.Platform = (function () {
@@ -123,7 +123,7 @@ window.Platform = (function () {
   // "l 8t8kx", "L-8T8KX", "L8T8KX" -> { letter: 'L', body: '8T8KX' }, or null.
   function parseCode(text) {
     const s = String(text || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
-    return /^[CQLEV][2-9A-HJKMNP-Z]{5}$/.test(s) ? { letter: s[0], body: s.slice(1) } : null;
+    return /^[CQSLEV][2-9A-HJKMNP-Z]{5}$/.test(s) ? { letter: s[0], body: s.slice(1) } : null;
   }
 
   // Exam conditions, with the time limit in minutes when the author set one (0 = none).
@@ -165,7 +165,7 @@ window.Platform = (function () {
   // -> { url } to open, or { error } to show.
   async function resolve(text, mode, time) {
     // "C 7KD4M" and "C - 7KD4M" are one code, not two words.
-    const typed = String(text || '').trim().replace(/(^|[\s,;])([CQLEV])\s*[-–]?\s+([A-Z0-9]{5})(?=$|[\s,;])/gi, '$1$2-$3');
+    const typed = String(text || '').trim().replace(/(^|[\s,;])([CQSLEV])\s*[-–]?\s+([A-Z0-9]{5})(?=$|[\s,;])/gi, '$1$2-$3');
     if (!typed) return { error: HELP };
 
     if (/^https?:\/\//i.test(typed) || /^[\w.-]+\.\w+\//.test(typed)) {
@@ -192,10 +192,10 @@ window.Platform = (function () {
       const what = bad[0].length > 30 ? `${bad[0].slice(0, 30)}…` : bad[0];
       return { error: `“${what}” is not a code. Codes look like C-7KD4M and never use 0, 1, I or O. Check it with your instructor.` };
     }
-    if (codes.every(c => c.letter === 'C' || c.letter === 'Q')) {
+    if (codes.every(c => 'CQS'.includes(c.letter))) {
       return { url: `${NCLEX}?code=${codes.map(c => `${c.letter}-${c.body}`).join(',')}${examSuffix(mode, time)}` };
     }
-    if (codes.length > 1) return { error: 'Open one code at a time. Only case study and question codes (C and Q) can be typed together.' };
+    if (codes.length > 1) return { error: 'Open one code at a time. Only case study, question and set codes (C, Q and S) can be typed together.' };
     const { letter, body } = codes[0];
     if (letter === 'E') return { url: `${EHR}?code=E-${body}` };
     if (letter === 'V') return { url: `${VALUES}?code=V-${body}` };

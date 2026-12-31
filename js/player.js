@@ -546,7 +546,7 @@ function renderQuestionNavigatorList() {
     // Title / Context label
     const typeLabel = (step.question.type || 'Question').toUpperCase().replace(/_/g, ' ');
     const isStepStandalone = currentCase.isStandalone || step.isStandalone;
-    const contextLabel = isStepStandalone ? 'Stand-alone Question' : (step.caseTitle || currentCase.title || `Case Study Screen ${step.step || (idx + 1)}`);
+    const contextLabel = isStepStandalone ? escapeHTML(step.outcome || 'Stand-alone Question') : (step.caseTitle || currentCase.title || `Case Study Screen ${step.step || (idx + 1)}`);
 
     let badgeClass = 'badge-incomplete';
     let badgeText = 'Incomplete';

@@ -305,8 +305,9 @@ async function add() {
   const bank = await readBank(NEW_URL, NEW_KEY);
   if (!Array.isArray(bank.cases) || !Array.isArray(bank.standalone)) throw new Error('The database rows are missing.');
   const touched = new Set();
-  for (const file of files) {
-    const item = JSON.parse(fs.readFileSync(path.resolve(REPO_DIR, file), 'utf8'));
+  // A file holds one item, or a list of them (a question set).
+  const items = files.flatMap(file => [].concat(JSON.parse(fs.readFileSync(path.resolve(REPO_DIR, file), 'utf8'))).map(item => ({ file, item })));
+  for (const { file, item } of items) {
     if (!item.id || !Array.isArray(item.screens) || !item.screens.length) throw new Error(`${file} is not a case study or stand-alone question.`);
     if ([...bank.cases, ...bank.standalone].some(x => x.id === item.id)) throw new Error(`${item.id} is already in the database; not added.`);
     const key = item.isStandalone ? 'standalone' : 'cases';

@@ -4,8 +4,10 @@
      practice site   ./                  Home
                      ./?page=progress    My progress
                      ./?page=practise    Practise (session builder)
+                     ./?code=S-7KD4M     a question set (js/question-sets.js)
      studio          ./?studio           Overview   (./?author=1 and ./?studio=1 still work)
                      ./?studio&page=bank Question bank
+                     ./?studio&page=sets Question sets
                      ./?studio&page=review To review (items with a note to the author)
                      ./?studio&page=ehr  EHR scenarios (&edit=<id>: the scenario editor)
                      ./?studio&page=access, labs, values   Student access, Virtual labs, Lab values
@@ -22,8 +24,10 @@ const ROUTED_VIEWS = {
   home: '',
   progress: 'page=progress',
   student: 'page=practise',
+  set: '',
   overview: 'studio',
   dashboard: 'studio&page=bank',
+  sets: 'studio&page=sets',
   review: 'studio&page=review',
   ehr: 'studio&page=ehr',
   ehredit: 'studio&page=ehr',
@@ -42,6 +46,10 @@ function urlForView(view) {
   if (view === 'signin') view = (typeof signinReturnView !== 'undefined' && ROUTED_VIEWS[signinReturnView] !== undefined) ? signinReturnView : 'overview';
   const q = ROUTED_VIEWS[view];
   if (view === 'ehredit' && typeof ehrStudio !== 'undefined' && ehrStudio.editId) return `${window.location.pathname}?${q}&edit=${encodeURIComponent(ehrStudio.editId)}`;
+  if (view === 'set' && findQuestionSet(setPage.id)) {
+    const exam = setPage.mode === 'test' ? `&mode=test${setPage.time == null ? '' : `&time=${setPage.time}`}` : '';
+    return `${window.location.pathname}?code=${setCode(findQuestionSet(setPage.id))}${exam}`;
+  }
   return window.location.pathname + (q ? `?${q}` : '');
 }
 
@@ -58,9 +66,11 @@ function viewFromUrl(search) {
       if (params.get('edit') && typeof ehrStudio !== 'undefined') { ehrStudio.editId = params.get('edit'); return 'ehredit'; }
       return 'ehr';
     }
-    if (['review', 'access', 'labs', 'values'].includes(page)) return page;
+    if (['sets', 'review', 'access', 'labs', 'values'].includes(page)) return page;
     return page === 'bank' ? 'dashboard' : 'overview';
   }
+  const set = findSetByCode(params.get('code'));
+  if (set) { setPage.id = set.id; return 'set'; }
   if (page === 'progress') return 'progress';
   if (page === 'practise' || page === 'practice') return 'student';
   return 'home';

@@ -83,6 +83,7 @@ function sessionScreenSources() {
 }
 
 function describeSession(questions) {
+  if (currentCase.setId) return currentCase.title;
   const items = [...new Set(questions.map(q => q.item))];
   if (items.length === 1) return questions[0].title;
   const units = [...new Set(questions.map(q => courseUnitKey(q.course, q.unit)))];

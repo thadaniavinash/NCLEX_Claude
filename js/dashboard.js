@@ -457,6 +457,7 @@ function duplicateAuthorItem(kind, item) {
   copy.id = (kind === 'cases' ? 'case_' : 'standalone_') + Date.now();
   copy.title = `${item.title || AUTHOR_TABLES[kind].untitled} (copy)`;
   copy.draft = true;
+  delete copy.set; // a copy is not in the question set
   copy.updatedAt = new Date().toISOString();
   list.splice(list.indexOf(item) + 1, 0, copy);
   saveAuthorBank(kind);
