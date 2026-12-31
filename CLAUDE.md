@@ -261,7 +261,10 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
 - **Stand-alone questions (user approved the style 31 Dec 2026): ONE pathophysiology hook per question** (mnemonic, word link, drawing, pattern picture, ordered words), no lists of
   nursing interventions, then a green line `<p class="rationale-strategy"><b>Exam strategy:</b> …</p>` that shows how to use the hook on that question type. The aim is to help the student pass
   the NGN NCLEX. Helpers `drafts/rationales/sakit.py` (`aid(id, figure or table, alt, caption, strategy)`, `finish()`), new drawings `files/rationale/sa-*.svg`. NURS 1017 Units 1 to 5 (52 questions):
-  `sa1017_1to5.py` → `drafts/standalone_aids_1017_patch.json`. Next: other units, only where the question turns on pathophysiology (skip delegation, consent, client rights).
+  `sa1017_1to5.py` → `drafts/standalone_aids_1017_patch.json`.
+  **Then teaching figures as well (user request, 31 Dec 2026):** flow charts, diagrams and illustrations wherever they help remediation, "realistic and professional and not cartoon like".
+  Realistic drawings use `drafts/rationales/realkit.py` (`Real`: tissue light and texture from SVG filters, `organ`, `tube`, `rbc`, `label`, `key`); files `files/rationale/real-*.svg`, flow charts
+  `sa-f-*.svg`. No drawn people. `sakit.extra(id, figures)` / `finish_extra()` puts figures before the Exam strategy line of a question that already has its aid (`sa1017_1to5_figures.py`).
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
