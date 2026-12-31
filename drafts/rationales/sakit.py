@@ -28,6 +28,23 @@ def finish(name, fixes=(), when='2026-12-31T20:00:00.000Z'):
     json.dump(patch, open(os.path.join(HERE, '..', f'standalone_aids_{name}_patch.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     print(name, len(AIDS), 'questions,', len(patch), 'changes')
     if '--apply' in sys.argv: bank.save(cases, single)
+# ---- extra teaching figures (user request, 31 Dec 2026: flow charts, diagrams and realistic illustrations besides the memory aid) ----
+EXTRA = {}
+def extra(i, *figs): EXTRA.setdefault(i, []).extend(figs)
+XNOTE = 'Teaching figure(s) added to the rationale before the “Exam strategy” line (flow chart, diagram or realistic illustration; every word that was there is kept): please check them. The question, the options and the answer key were not changed.'
+def finish_extra(name, when='2026-12-31T23:00:00.000Z'):
+    cases, single = bank.load(); by = {i['id']: i for i in single}; patch = []; mark = '<p class="rationale-strategy">'
+    for i, figs in EXTRA.items():
+        it = by[i]; q = it['screens'][0]['question']; b = q['explanation']; assert b.count(mark) == 1, i
+        for f in figs:
+            for src in re.findall(r'src="([^"]+)"', f):
+                if src in b: raise SystemExit(f'{i}: {src} is already there')
+        a = b.replace(mark, ''.join(figs) + mark); o = it.get('authorReview'); rev = {'note': XNOTE + ('\n\n' + o['note'] if o and o.get('note') else ''), 'flaggedAt': when}
+        patch += [{'row': 'standalone', 'id': i, 'path': ['screens', 0, 'question', 'explanation'], 'before': b, 'after': a}, {'row': 'standalone', 'id': i, 'path': ['authorReview'], 'before': o, 'after': rev}]
+        q['explanation'] = a; it['authorReview'] = rev
+    json.dump(patch, open(os.path.join(HERE, '..', f'standalone_figures_{name}_patch.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print(name, len(EXTRA), 'questions,', sum(map(len, EXTRA.values())), 'figures')
+    if '--apply' in sys.argv: bank.save(cases, single)
 # ---- small drawing helpers -------------------------------------------------------------------------------------------------------------
 CELL, EDGE, NUC = '#f8d5c2', '#a4634a', '#7a56a8'
 def panel(g, x, y, w, h, title, col, sub=None):
