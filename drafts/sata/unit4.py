@@ -71,7 +71,7 @@ q('Laboratory evidence of acute inflammation', 'tests',
   'These tests are <b>sensitive but not specific</b>. They show that inflammation is present. They do not show where it is or what causes it.',
   F('tests', 'Flow chart from macrophages to interleukin-6, the liver, C-reactive protein and fibrinogen', 'One cytokine, two tests.'),
   'Compare each result with its range first. A normal result is never evidence of a disorder.', R['mol'],
-  tabs=[labs([('White blood cell (WBC) count', '3.5–10.5 × 10⁹/L', '17.2 × 10⁹/L'), ('Neutrophils, absolute', '2.0–7.5 × 10⁹/L', '14.1 × 10⁹/L'), ('Eosinophils', '0–0.5 × 10⁹/L', '0.2 × 10⁹/L'), ('Hemoglobin', 'Female: 123–157 g/L', '134 g/L'), ('C-reactive protein', '≤ 10 mg/L', '124 mg/L'), ('Erythrocyte sedimentation rate (ESR)', 'Female: 0–20 mm/h', '46 mm/h')])])
+  tabs=[labs([('White blood cell (WBC) count', '3.5–10.5 × 10⁹/L', '17.2 × 10⁹/L'), ('Neutrophils, absolute', '2.0–7.5 × 10⁹/L', '14.1 × 10⁹/L'), ('Eosinophils', '0–0.5 × 10⁹/L', '0.2 × 10⁹/L'), ('Hemoglobin', 'Female: 115–155 g/L', '134 g/L'), ('C-reactive protein', '≤ 10 mg/L', '124 mg/L'), ('Erythrocyte sedimentation rate (ESR)', 'Female: 0–20 mm/h', '46 mm/h')])])
 q('Interpreting tests of the immune response', 'tests',
   ('The nurse is reviewing tests of the immune response.', 'Which of the following interpretations are correct?'),
   [(Y, 'A high level of IgM to a virus suggests a recent infection.', 'IgM is the first antibody of a primary response.'),
