@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000001",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 1,
+    "outcome": "The inflammatory response"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 1: Events of acute inflammation",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following events explain these findings? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Memory B lymphocytes produce the first antibodies.",
+            "correct": false
+          },
+          {
+            "text": "The arterioles dilate.",
+            "correct": true
+          },
+          {
+            "text": "Histamine is released from mast cells.",
+            "correct": true
+          },
+          {
+            "text": "Collagen forms a mature scar.",
+            "correct": false
+          },
+          {
+            "text": "Neutrophils move from the blood into the tissue.",
+            "correct": true
+          },
+          {
+            "text": "The capillaries become less permeable to protein.",
+            "correct": false
+          },
+          {
+            "text": "Gaps form between the endothelial cells.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who cut a hand on broken glass 6 hours ago. The skin around the cut is red, warm and swollen.",
+        "explanation": "<p>Acute inflammation is the <b>innate, nonspecific</b> response to injury or infection. It dilutes toxins, brings phagocytes to the site and prepares the tissue for repair.</p><p><b>Correct</b></p><ul><li>(Option 2) More blood flows to the site. This causes the erythema and the heat.</li><li>(Option 3) Mast cells lie beside the small vessels. They release stored histamine within seconds of the injury.</li><li>(Option 5) They roll along the endothelium, adhere to it, pass through the wall and follow chemical signals (chemotaxis).</li><li>(Option 7) The capillaries and venules become more permeable, so that fluid and protein leak into the tissue. This causes the edema.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This belongs to <b>adaptive</b> immunity, which needs days. Inflammation is innate and begins at once.</li><li>(Option 4) Scar tissue belongs to the last phase of healing, which takes weeks to months.</li><li>(Option 6) The opposite occurs. Protein leaves the vessels and draws water with it.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-inflam.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-inflam.svg\" alt=\"Small vessel during acute inflammation: a mast cell, a dilated vessel with gaps, and neutrophils that leave the vessel and ingest bacteria\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Vascular events come first, cellular events follow.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Put a clock on each option. Six hours fits vessels and neutrophils. Antibodies need days, and scars need weeks.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

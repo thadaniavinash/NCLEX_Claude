@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785040000025",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 25,
+    "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 25: Manifestations of Hashimoto thyroiditis",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Based on the laboratory results, which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Intolerance to cold",
+            "correct": true
+          },
+          {
+            "text": "Dry skin and coarse hair",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 118 beats/min with a fine tremor",
+            "correct": false
+          },
+          {
+            "text": "Constipation",
+            "correct": true
+          },
+          {
+            "text": "Painless enlargement of the thyroid gland",
+            "correct": true
+          },
+          {
+            "text": "Protruding eyes",
+            "correct": false
+          },
+          {
+            "text": "Weight gain with a poor appetite",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with Hashimoto thyroiditis.",
+        "explanation": "<p>T lymphocytes and autoantibodies destroy the thyroid follicles. Free T₄ is low and TSH is high: <b>primary hypothyroidism</b>. Early in the disorder, a short period of hyperthyroidism can occur when stored hormone leaks from the damaged follicles.</p><p><b>Correct</b></p><ul><li>(Option 1) The metabolic rate falls, so the body produces less heat.</li><li>(Option 2) The renewal of the epidermis and hair slows.</li><li>(Option 4) Thyroid hormone stimulates peristalsis. A deficiency slows it.</li><li>(Option 5) Lymphocytes fill the gland, and the high TSH level stimulates it. The goitre is firm and rubbery.</li><li>(Option 7) The body uses less energy and retains some fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) These findings indicate <b>excess</b> thyroid hormone. Bradycardia is expected here.</li><li>(Option 6) Exophthalmos is a finding of <b>Graves disease</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hashi.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hashi.svg\" alt=\"Normal thyroid follicles beside a gland that is filled with lymphocytes and has few small follicles\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Lymphocytes replace the follicles.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-thyroid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-thyroid.svg\" alt=\"Flow chart from the destruction of thyroid follicles to a low T4, a high TSH and goitre\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why the TSH and the free T₄ move in opposite directions.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low hormone = everything is slow, cold and dry. Choose the slow findings and reject the fast ones.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hashimoto-thyroiditis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hashimoto Thyroiditis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyrotropin (thyroid-stimulating hormone)</b><br>0.34–5.60 mIU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28.4 mIU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyroxine, free (FT4)</b><br>7.0–17.0 pmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 pmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyroid peroxidase antibody</b><br>< 35 IU/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">620 IU/mL</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

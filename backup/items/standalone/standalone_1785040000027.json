@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000027",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 27,
+    "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 27: Manifestations of severe combined immunodeficiency",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypocalcemic seizures with a congenital heart defect",
+            "correct": false
+          },
+          {
+            "text": "Chronic diarrhea with poor weight gain",
+            "correct": true
+          },
+          {
+            "text": "No thymic shadow on the chest radiograph",
+            "correct": true
+          },
+          {
+            "text": "Pneumocystis jirovecii pneumonia",
+            "correct": true
+          },
+          {
+            "text": "Lymphocyte count that is far below the range for age",
+            "correct": true
+          },
+          {
+            "text": "Persistent oral candidiasis",
+            "correct": true
+          },
+          {
+            "text": "Wheals within minutes of a feed of cow’s milk",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing an infant aged 4 months with suspected severe combined immunodeficiency (SCID).",
+        "explanation": "<p>In SCID, <b>T lymphocytes are absent or do not function</b>. Without help from T cells, B cells cannot make effective antibodies. Both arms of adaptive immunity fail. Newborn screening in many Canadian provinces finds the disorder before the first infection (secondary prevention).</p><p><b>Correct</b></p><ul><li>(Option 2) Repeated infections and malabsorption cause growth faltering.</li><li>(Option 3) The thymus is normally large in an infant. In SCID it is very small.</li><li>(Option 4) This opportunistic infection occurs only when T cell immunity is severely impaired.</li><li>(Option 5) Lymphopenia is the key finding and can be seen on a complete blood count.</li><li>(Option 6) T lymphocytes control fungal infections.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These findings suggest <b>DiGeorge syndrome</b>.</li><li>(Option 7) This suggests an IgE-mediated allergy.</li></ul><p class=\"rationale-table-title\"><b>The organism points to the missing cell</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If the infant has</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Think of</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Because</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Candida, Pneumocystis, severe viral infections from the first months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells destroy infected cells and control fungi</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pneumococcus, Haemophilus influenzae after about 6 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Maternal IgG has disappeared, and the infant makes none</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Both groups of infections</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Combined deficiency (SCID)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells need the help of T cells</td></tr></tbody></table><p class=\"rationale-table-note\">Maternal IgG protects most infants for the first months.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Severe and very early (before 6 months) = T cells are involved. After 6 months, bacterial only = B cells.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/severe-combined-immunodeficiency-scid\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Severe Combined Immunodeficiency</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

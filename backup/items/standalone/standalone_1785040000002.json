@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785040000002",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 2,
+    "outcome": "The inflammatory response"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 2: Inflammatory exudates",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following descriptions are matched with the correct type of exudate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Thick, sticky fluid that forms adhesions: serous",
+            "correct": false
+          },
+          {
+            "text": "Pale pink, watery fluid on a surgical dressing: serosanguineous",
+            "correct": true
+          },
+          {
+            "text": "Thick, yellow-green fluid from an abscess: purulent",
+            "correct": true
+          },
+          {
+            "text": "Thin, yellow fluid without an odour: purulent",
+            "correct": false
+          },
+          {
+            "text": "Bright red, bloody fluid: fibrinous",
+            "correct": false
+          },
+          {
+            "text": "Clear, straw-coloured, watery fluid in a blister: serous",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing the drainage from several wounds.",
+        "explanation": "<p>The type of exudate shows how severe the inflammation is. The larger the endothelial gaps, the more protein and the more cells leave the vessel.</p><p><b>Correct</b></p><ul><li>(Option 2) This is serous fluid with a small number of red blood cells.</li><li>(Option 3) Pus contains neutrophils, dead tissue and bacteria. It usually indicates a bacterial infection.</li><li>(Option 6) Serous exudate has few cells and little protein. It indicates mild inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>fibrinous</b> exudate. It is rich in fibrinogen and indicates more severe inflammation.</li><li>(Option 4) Thin and yellow is serous. Pus is thick, opaque and often malodorous.</li><li>(Option 5) This is <b>hemorrhagic</b> (sanguineous) exudate, which indicates damaged blood vessels.</li></ul><p class=\"rationale-table-title\"><b>Read the exudate</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Appearance</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Contains</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear, watery, straw-coloured</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid, little protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blister from a superficial partial-thickness burn</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serosanguineous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pale pink, watery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid and a few red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New surgical incision</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fibrinous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thick, sticky</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Much fibrin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pericarditis, peritoneal adhesions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Purulent</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thick, yellow-green, opaque</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils, bacteria, dead tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abscess</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemorrhagic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Red, bloody</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe trauma to the tissue</td></tr></tbody></table><p class=\"rationale-table-note\">From top to bottom, the vessels generally leak larger things: water, a few cells, fibrin, white blood cells, blood.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Cover the word after the colon, name the exudate yourself, and then compare.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

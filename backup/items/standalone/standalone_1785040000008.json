@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000008",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 8,
+    "outcome": "The healing process by primary and secondary intention"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 8: Healing by primary intention",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are characteristics of this type of healing? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The tissue regains its full original strength within 2 weeks.",
+            "correct": false
+          },
+          {
+            "text": "Epithelial cells seal the surface within a few days.",
+            "correct": true
+          },
+          {
+            "text": "The scar is thin.",
+            "correct": true
+          },
+          {
+            "text": "The wound heals from the base upward.",
+            "correct": false
+          },
+          {
+            "text": "A small amount of granulation tissue forms.",
+            "correct": true
+          },
+          {
+            "text": "The wound edges are close together.",
+            "correct": true
+          },
+          {
+            "text": "Strong contraction pulls the edges together.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client with a clean surgical incision that was closed with sutures 2 days ago.",
+        "explanation": "<p>In healing by <b>primary (first) intention</b>, there is minimal loss of tissue and the edges are approximated. Examples are a sutured incision and a small, clean cut.</p><p><b>Correct</b></p><ul><li>(Option 2) Under ideal conditions, a thin barrier forms within 12 to 24 hours.</li><li>(Option 3) A small defect needs little collagen.</li><li>(Option 5) There is little lost tissue to replace.</li><li>(Option 6) Approximated edges leave only a narrow gap to fill.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) At 2 weeks, the strength is only a small part of normal. It reaches about 80% after 3 months and never returns to 100%.</li><li>(Option 4) This describes healing by <b>secondary</b> intention.</li><li>(Option 7) Contraction is important in large open wounds. In this wound, the edges already meet.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-healing.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-healing.svg\" alt=\"A sutured wound and an open wound, a few days and several weeks after the injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The size of the gap decides how the wound heals.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary = Put together. If the edges meet, think small, quick and thin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The healing process by primary and secondary intention). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000017",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 17,
+    "outcome": "Factors that impair the immune response"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 17: Factors that impair the immune response",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with protein-energy undernutrition",
+            "correct": true
+          },
+          {
+            "text": "A client who received an influenza vaccine last week",
+            "correct": false
+          },
+          {
+            "text": "A newborn who was born at 29 weeks",
+            "correct": true
+          },
+          {
+            "text": "A client aged 84 years",
+            "correct": true
+          },
+          {
+            "text": "A client with seasonal allergic rhinitis",
+            "correct": false
+          },
+          {
+            "text": "A client who had cytotoxic chemotherapy 10 days ago",
+            "correct": true
+          },
+          {
+            "text": "A client who had a splenectomy",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying clients at risk of infection because of an impaired immune response.",
+        "explanation": "<p>The immune response can fail because cells are <b>not produced, are lost, or do not function</b>. Many of these factors are secondary, which means that they are acquired.</p><p><b>Correct</b></p><ul><li>(Option 1) Protein and zinc are needed to produce lymphocytes, antibodies and complement.</li><li>(Option 3) Most maternal IgG crosses the placenta in the third trimester, so this newborn received little.</li><li>(Option 4) The thymus produces fewer new T lymphocytes with age (immunosenescence).</li><li>(Option 6) The bone marrow is suppressed. The neutrophil count is usually lowest 7 to 14 days after treatment.</li><li>(Option 7) The spleen removes encapsulated bacteria such as Streptococcus pneumoniae from the blood.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) An inactivated vaccine stimulates the immune system. It does not suppress it.</li><li>(Option 5) This is an <b>exaggerated</b> response, not a deficient one.</li></ul><p class=\"rationale-table-title\"><b>What is missing?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Defence</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lost or weakened by</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical infections</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin and mucosa</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burns, catheters, pressure injuries</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Staphylococci, gram-negative bacteria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chemotherapy, leukemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria, Candida, Aspergillus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Antibodies (B cells)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nephrotic syndrome, myeloma, prematurity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Encapsulated bacteria: sinusitis, pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">T cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV, corticosteroids, transplant medications, age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Viruses, fungi, Pneumocystis, tuberculosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Splenectomy, sickle cell disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumococcal and meningococcal sepsis</td></tr></tbody></table><p class=\"rationale-table-note\">The type of infection points to the missing defence.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Allergy and autoimmunity = too much or misdirected. Immunodeficiency = too little. The question asks only for “too little”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Immunodeficiency Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that impair the immune response). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

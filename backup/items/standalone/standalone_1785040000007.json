@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000007",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 7,
+    "outcome": "Local and systemic manifestations of inflammation"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 7: Systemic manifestations of inflammation",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate a <b>systemic</b> response? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Tenderness when the left calf is touched",
+            "correct": false
+          },
+          {
+            "text": "Marked fatigue",
+            "correct": true
+          },
+          {
+            "text": "Loss of appetite",
+            "correct": true
+          },
+          {
+            "text": "Temperature of 38.9° C",
+            "correct": true
+          },
+          {
+            "text": "Erythema of the left shin",
+            "correct": false
+          },
+          {
+            "text": "Edema around the left ankle",
+            "correct": false
+          },
+          {
+            "text": "Heart rate of 108 beats/min",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with cellulitis of the left lower leg.",
+        "explanation": "<p>Inflammation becomes systemic when cytokines from the site enter the <b>blood</b> and act on the brain, the bone marrow and the liver.</p><p><b>Correct</b></p><ul><li>(Option 2) Malaise and fatigue are effects of circulating cytokines.</li><li>(Option 3) Cytokines act on the brain and reduce the appetite.</li><li>(Option 4) Interleukin-1, interleukin-6 and TNF raise the hypothalamic set point through prostaglandin E₂.</li><li>(Option 7) Fever raises the metabolic rate. The heart rate rises by about 10 beats/min or more for each degree Celsius.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Pain at the site is a local sign.</li><li>(Option 5) Erythema at the site is a local sign.</li><li>(Option 6) Edema from the leak of fluid at the site is a local sign.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-fever.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-fever.svg\" alt=\"Flow chart from cytokines in the blood to the hypothalamus, the brain, the bone marrow and the liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Three cytokines, three targets.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Three options name the left leg. An option with an address is local.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Fever</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Local and systemic manifestations of inflammation). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

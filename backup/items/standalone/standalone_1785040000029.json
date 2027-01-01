@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000029",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 29,
+    "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 29: Manifestations of acute HIV infection",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with <b>acute</b> HIV infection? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Enlarged lymph nodes in the neck and axillae",
+            "correct": true
+          },
+          {
+            "text": "Sore throat",
+            "correct": true
+          },
+          {
+            "text": "Maculopapular rash on the trunk",
+            "correct": true
+          },
+          {
+            "text": "Loss of more than 10% of body weight with chronic diarrhea",
+            "correct": false
+          },
+          {
+            "text": "Cytomegalovirus retinitis",
+            "correct": false
+          },
+          {
+            "text": "Purple lesions of Kaposi sarcoma",
+            "correct": false
+          },
+          {
+            "text": "Fever",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who was exposed to HIV 3 weeks ago.",
+        "explanation": "<p>Acute HIV infection (acute retroviral syndrome) usually begins <b>2 to 4 weeks</b> after exposure and lasts for a few days to several weeks. The viral load is very high, so the client is <b>highly contagious</b>, although an antibody test may still be negative.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus multiplies in the lymphoid tissue.</li><li>(Option 2) Acute HIV infection resembles infectious mononucleosis or influenza.</li><li>(Option 3) A generalized rash is common and helps to distinguish this illness from influenza.</li><li>(Option 7) The virus multiplies rapidly, and cytokines are released.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) HIV wasting syndrome is a manifestation of AIDS.</li><li>(Option 5) This opportunistic infection occurs when the CD4⁺ count is very low, usually below 50 cells/µL.</li><li>(Option 6) This cancer is a manifestation of <b>AIDS</b> and occurs years later without treatment.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hivcourse.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hivcourse.svg\" alt=\"Graph of the CD4 count and the viral load during acute infection, clinical latency and AIDS\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The first peak of the viral load is the acute infection.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the time in the stem. Three weeks = a flu-like illness. Opportunistic infections and cancers need years.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

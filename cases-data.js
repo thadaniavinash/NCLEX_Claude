@@ -62981,5 +62981,1959 @@ window.NCLEX_STANDALONE = [
       "flaggedAt": "2027-01-01T20:00:00.000Z"
     },
     "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000001",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 1,
+      "outcome": "The inflammatory response"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 1: Events of acute inflammation",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following events explain these findings? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Memory B lymphocytes produce the first antibodies.",
+              "correct": false
+            },
+            {
+              "text": "The arterioles dilate.",
+              "correct": true
+            },
+            {
+              "text": "Histamine is released from mast cells.",
+              "correct": true
+            },
+            {
+              "text": "Collagen forms a mature scar.",
+              "correct": false
+            },
+            {
+              "text": "Neutrophils move from the blood into the tissue.",
+              "correct": true
+            },
+            {
+              "text": "The capillaries become less permeable to protein.",
+              "correct": false
+            },
+            {
+              "text": "Gaps form between the endothelial cells.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who cut a hand on broken glass 6 hours ago. The skin around the cut is red, warm and swollen.",
+          "explanation": "<p>Acute inflammation is the <b>innate, nonspecific</b> response to injury or infection. It dilutes toxins, brings phagocytes to the site and prepares the tissue for repair.</p><p><b>Correct</b></p><ul><li>(Option 2) More blood flows to the site. This causes the erythema and the heat.</li><li>(Option 3) Mast cells lie beside the small vessels. They release stored histamine within seconds of the injury.</li><li>(Option 5) They roll along the endothelium, adhere to it, pass through the wall and follow chemical signals (chemotaxis).</li><li>(Option 7) The capillaries and venules become more permeable, so that fluid and protein leak into the tissue. This causes the edema.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This belongs to <b>adaptive</b> immunity, which needs days. Inflammation is innate and begins at once.</li><li>(Option 4) Scar tissue belongs to the last phase of healing, which takes weeks to months.</li><li>(Option 6) The opposite occurs. Protein leaves the vessels and draws water with it.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-inflam.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-inflam.svg\" alt=\"Small vessel during acute inflammation: a mast cell, a dilated vessel with gaps, and neutrophils that leave the vessel and ingest bacteria\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Vascular events come first, cellular events follow.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Put a clock on each option. Six hours fits vessels and neutrophils. Antibodies need days, and scars need weeks.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000002",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 2,
+      "outcome": "The inflammatory response"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 2: Inflammatory exudates",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following descriptions are matched with the correct type of exudate? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Thick, sticky fluid that forms adhesions: serous",
+              "correct": false
+            },
+            {
+              "text": "Pale pink, watery fluid on a surgical dressing: serosanguineous",
+              "correct": true
+            },
+            {
+              "text": "Thick, yellow-green fluid from an abscess: purulent",
+              "correct": true
+            },
+            {
+              "text": "Thin, yellow fluid without an odour: purulent",
+              "correct": false
+            },
+            {
+              "text": "Bright red, bloody fluid: fibrinous",
+              "correct": false
+            },
+            {
+              "text": "Clear, straw-coloured, watery fluid in a blister: serous",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing the drainage from several wounds.",
+          "explanation": "<p>The type of exudate shows how severe the inflammation is. The larger the endothelial gaps, the more protein and the more cells leave the vessel.</p><p><b>Correct</b></p><ul><li>(Option 2) This is serous fluid with a small number of red blood cells.</li><li>(Option 3) Pus contains neutrophils, dead tissue and bacteria. It usually indicates a bacterial infection.</li><li>(Option 6) Serous exudate has few cells and little protein. It indicates mild inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>fibrinous</b> exudate. It is rich in fibrinogen and indicates more severe inflammation.</li><li>(Option 4) Thin and yellow is serous. Pus is thick, opaque and often malodorous.</li><li>(Option 5) This is <b>hemorrhagic</b> (sanguineous) exudate, which indicates damaged blood vessels.</li></ul><p class=\"rationale-table-title\"><b>Read the exudate</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Appearance</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Contains</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear, watery, straw-coloured</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid, little protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blister from a superficial partial-thickness burn</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serosanguineous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pale pink, watery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid and a few red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New surgical incision</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fibrinous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thick, sticky</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Much fibrin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pericarditis, peritoneal adhesions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Purulent</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thick, yellow-green, opaque</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils, bacteria, dead tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abscess</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemorrhagic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Red, bloody</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe trauma to the tissue</td></tr></tbody></table><p class=\"rationale-table-note\">From top to bottom, the vessels generally leak larger things: water, a few cells, fibrin, white blood cells, blood.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Cover the word after the colon, name the exudate yourself, and then compare.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000003",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 3,
+      "outcome": "The inflammatory response"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 3: Acute and chronic inflammation",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are features of <b>chronic</b> inflammation? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Tissue destruction and repair occur at the same time.",
+              "correct": true
+            },
+            {
+              "text": "Neutrophils are the main cells.",
+              "correct": false
+            },
+            {
+              "text": "Granulomas may form around the cause.",
+              "correct": true
+            },
+            {
+              "text": "Fibrosis may replace the normal tissue.",
+              "correct": true
+            },
+            {
+              "text": "It resolves within a few days.",
+              "correct": false
+            },
+            {
+              "text": "Macrophages and lymphocytes are the main cells.",
+              "correct": true
+            },
+            {
+              "text": "Marked edema with protein-rich exudate is the dominant finding.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the difference between acute and chronic inflammation.",
+          "explanation": "<p>Inflammation becomes chronic when the cause is <b>not removed</b>: a persistent infection, a foreign substance such as silica, or an autoimmune disorder.</p><p><b>Correct</b></p><ul><li>(Option 1) Enzymes and cytokines damage the tissue while fibroblasts try to repair it.</li><li>(Option 3) Macrophages wall off a substance or an organism that they cannot destroy, as in tuberculosis.</li><li>(Option 4) Fibroblasts deposit collagen. The organ may lose its function, as in cirrhosis.</li><li>(Option 6) These cells replace the neutrophils when the cause persists.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Neutrophils dominate the first 24 to 48 hours of <b>acute</b> inflammation.</li><li>(Option 5) Acute inflammation is short, usually less than 2 weeks. Chronic inflammation continues for months or years.</li><li>(Option 7) Exudation is the hallmark of acute inflammation. Cells and fibrosis dominate in the chronic form.</li></ul><p class=\"rationale-table-title\"><b>Acute or chronic?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset and duration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minutes to days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weeks to years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Macrophages, lymphocytes, plasma cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dominant feature</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vasodilation, edema, exudate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tissue destruction, fibrosis, granuloma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cellulitis, appendicitis, sprained ankle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rheumatoid arthritis, tuberculosis, Crohn disease</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Neutrophils are Now; Macrophages stay for Months.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort the options by cell and by time. Neutrophils, days and edema = acute. Macrophages, months and fibrosis = chronic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000004",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 4,
+      "outcome": "Diagnostic tests of inflammation and immunity"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 4: Laboratory evidence of acute inflammation",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following results are consistent with acute bacterial inflammation? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Neutrophil count",
+              "correct": true
+            },
+            {
+              "text": "Erythrocyte sedimentation rate",
+              "correct": true
+            },
+            {
+              "text": "Hemoglobin",
+              "correct": false
+            },
+            {
+              "text": "Eosinophil count",
+              "correct": false
+            },
+            {
+              "text": "White blood cell count",
+              "correct": true
+            },
+            {
+              "text": "C-reactive protein",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a female client with fever and pain in the right lower quadrant of the abdomen.",
+          "explanation": "<p>These tests are <b>sensitive but not specific</b>. They show that inflammation is present. They do not show where it is or what causes it.</p><p><b>Correct</b></p><ul><li>(Option 1) Neutrophilia is typical of a bacterial infection.</li><li>(Option 2) A higher level of fibrinogen makes the red blood cells stack together and sink faster.</li><li>(Option 5) The bone marrow releases more leukocytes in response to cytokines (leukocytosis).</li><li>(Option 6) Interleukin-6 makes the liver produce more CRP within hours.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The result is within the reference range and is not a marker of acute inflammation.</li><li>(Option 4) The result is within the reference range. A high count suggests an allergic or parasitic disorder.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-tests.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-tests.svg\" alt=\"Flow chart from macrophages to interleukin-6, the liver, C-reactive protein and fibrinogen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One cytokine, two tests.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Compare each result with its range first. A normal result is never evidence of a disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/molecular-components-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Molecular Components of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">17.2 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Neutrophils, absolute</b><br>2.0–7.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.1 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Eosinophils</b><br>0–0.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.2 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Female: 123–157 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>C-reactive protein</b><br>≤ 10 mg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">124 mg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Erythrocyte sedimentation rate (ESR)</b><br>Female: 0–20 mm/h</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">46 mm/h</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Diagnostic tests of inflammation and immunity). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000005",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 5,
+      "outcome": "Diagnostic tests of inflammation and immunity"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 5: Interpreting tests of the immune response",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following interpretations are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A low CD4⁺ T lymphocyte count indicates impaired cell-mediated immunity.",
+              "correct": true
+            },
+            {
+              "text": "A high level of IgE suggests an allergic or parasitic disorder.",
+              "correct": true
+            },
+            {
+              "text": "A positive antinuclear antibody (ANA) test confirms systemic lupus erythematosus.",
+              "correct": false
+            },
+            {
+              "text": "A high level of IgM to a virus suggests a recent infection.",
+              "correct": true
+            },
+            {
+              "text": "IgG to measles without IgM indicates an acute infection.",
+              "correct": false
+            },
+            {
+              "text": "Low complement (C3 and C4) levels can indicate an active immune complex disorder.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing tests of the immune response.",
+          "explanation": "<p>Each test shows one part of the immune system: <b>antibodies</b> (B lymphocytes), <b>T lymphocytes</b>, <b>complement</b> or <b>autoantibodies</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) CD4⁺ cells coordinate the response. HIV infection destroys them.</li><li>(Option 2) IgE binds to mast cells and basophils and takes part in the defence against parasitic worms.</li><li>(Option 4) IgM is the first antibody of a primary response.</li><li>(Option 6) Immune complexes use up complement, as in active systemic lupus erythematosus.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The ANA test is sensitive but not specific. It is also positive in other autoimmune disorders and in some healthy people.</li><li>(Option 5) IgG alone indicates a <b>past</b> infection or immunization.</li></ul><p class=\"rationale-table-title\"><b>The five antibodies: GAMED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgG: Gestation and long-term memory</b><br>The most abundant; the only one that crosses the placenta</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgA: At the openings</b><br>Saliva, tears, breast milk, intestinal and bronchial secretions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgM: iMmediate</b><br>The first antibody, and the largest</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgE: Eosinophils and allergy</b><br>On mast cells and basophils; allergic reactions and worms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgD: on the Dormant B cell</b><br>A receptor on naive B lymphocytes</td></tr></tbody></table><p class=\"rationale-table-note\">M comes first (“iMmediate”). G stays (“Goes on”).</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Watch the absolute words. “Confirms” is rarely true for a screening test.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/molecular-components-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Molecular Components of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Diagnostic tests of inflammation and immunity). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000006",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 6,
+      "outcome": "Local and systemic manifestations of inflammation"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 6: Local manifestations of inflammation",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are <b>local</b> manifestations of inflammation? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Malaise",
+              "correct": false
+            },
+            {
+              "text": "Erythema over the lateral malleolus",
+              "correct": true
+            },
+            {
+              "text": "Warmth of the overlying skin",
+              "correct": true
+            },
+            {
+              "text": "Leukocytosis",
+              "correct": false
+            },
+            {
+              "text": "Limited movement because of pain",
+              "correct": true
+            },
+            {
+              "text": "Edema around the joint",
+              "correct": true
+            },
+            {
+              "text": "Fever",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client who sprained an ankle 3 hours ago.",
+          "explanation": "<p>Local manifestations are limited to the <b>site</b> of the injury. Two events cause most of them: vasodilation and increased vascular permeability.</p><p><b>Correct</b></p><ul><li>(Option 2) Vasodilation brings more blood to the surface. In darker skin, the colour may be purple or darker than the surrounding skin.</li><li>(Option 3) The increased flow brings blood from the core of the body.</li><li>(Option 5) Bradykinin and prostaglandins stimulate the nerve endings, and the edema presses on them. Loss of function is the fifth cardinal sign.</li><li>(Option 6) Protein-rich fluid leaks through the endothelial gaps.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Malaise is a systemic effect of cytokines on the brain.</li><li>(Option 4) The bone marrow releases leukocytes into the circulation. This is systemic.</li><li>(Option 7) Cytokines in the blood raise the set point of the hypothalamus. This is systemic.</li></ul><p class=\"rationale-table-title\"><b>The five cardinal signs: SHRED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Swelling</b><br>Fluid and protein leak from the vessels</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Heat</b><br>Vasodilation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Redness (erythema)</b><br>Vasodilation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Exquisite pain</b><br>Bradykinin, prostaglandins, pressure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Disuse (loss of function)</b><br>Pain and edema</td></tr></tbody></table><p class=\"rationale-table-note\">Latin: tumor, calor, rubor, dolor, functio laesa.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-inflam.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-inflam.svg\" alt=\"Small vessel during acute inflammation: a mast cell, a dilated vessel with gaps, and neutrophils that leave the vessel and ingest bacteria\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The vascular events behind the five signs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Can I put my hand on it at the site?” If yes, it is local.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Local and systemic manifestations of inflammation). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000007",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 7,
+      "outcome": "Local and systemic manifestations of inflammation"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 7: Systemic manifestations of inflammation",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings indicate a <b>systemic</b> response? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Tenderness when the left calf is touched",
+              "correct": false
+            },
+            {
+              "text": "Marked fatigue",
+              "correct": true
+            },
+            {
+              "text": "Loss of appetite",
+              "correct": true
+            },
+            {
+              "text": "Temperature of 38.9° C",
+              "correct": true
+            },
+            {
+              "text": "Erythema of the left shin",
+              "correct": false
+            },
+            {
+              "text": "Edema around the left ankle",
+              "correct": false
+            },
+            {
+              "text": "Heart rate of 108 beats/min",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with cellulitis of the left lower leg.",
+          "explanation": "<p>Inflammation becomes systemic when cytokines from the site enter the <b>blood</b> and act on the brain, the bone marrow and the liver.</p><p><b>Correct</b></p><ul><li>(Option 2) Malaise and fatigue are effects of circulating cytokines.</li><li>(Option 3) Cytokines act on the brain and reduce the appetite.</li><li>(Option 4) Interleukin-1, interleukin-6 and TNF raise the hypothalamic set point through prostaglandin E₂.</li><li>(Option 7) Fever raises the metabolic rate. The heart rate rises by about 10 beats/min or more for each degree Celsius.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Pain at the site is a local sign.</li><li>(Option 5) Erythema at the site is a local sign.</li><li>(Option 6) Edema from the leak of fluid at the site is a local sign.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-fever.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-fever.svg\" alt=\"Flow chart from cytokines in the blood to the hypothalamus, the brain, the bone marrow and the liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Three cytokines, three targets.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Three options name the left leg. An option with an address is local.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/biology-of-infectious-disease/fever\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Fever</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Local and systemic manifestations of inflammation). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000008",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 8,
+      "outcome": "The healing process by primary and secondary intention"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 8: Healing by primary intention",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are characteristics of this type of healing? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The tissue regains its full original strength within 2 weeks.",
+              "correct": false
+            },
+            {
+              "text": "Epithelial cells seal the surface within a few days.",
+              "correct": true
+            },
+            {
+              "text": "The scar is thin.",
+              "correct": true
+            },
+            {
+              "text": "The wound heals from the base upward.",
+              "correct": false
+            },
+            {
+              "text": "A small amount of granulation tissue forms.",
+              "correct": true
+            },
+            {
+              "text": "The wound edges are close together.",
+              "correct": true
+            },
+            {
+              "text": "Strong contraction pulls the edges together.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with a clean surgical incision that was closed with sutures 2 days ago.",
+          "explanation": "<p>In healing by <b>primary (first) intention</b>, there is minimal loss of tissue and the edges are approximated. Examples are a sutured incision and a small, clean cut.</p><p><b>Correct</b></p><ul><li>(Option 2) Under ideal conditions, a thin barrier forms within 12 to 24 hours.</li><li>(Option 3) A small defect needs little collagen.</li><li>(Option 5) There is little lost tissue to replace.</li><li>(Option 6) Approximated edges leave only a narrow gap to fill.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) At 2 weeks, the strength is only a small part of normal. It reaches about 80% after 3 months and never returns to 100%.</li><li>(Option 4) This describes healing by <b>secondary</b> intention.</li><li>(Option 7) Contraction is important in large open wounds. In this wound, the edges already meet.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-healing.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-healing.svg\" alt=\"A sutured wound and an open wound, a few days and several weeks after the injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The size of the gap decides how the wound heals.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary = Put together. If the edges meet, think small, quick and thin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The healing process by primary and secondary intention). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000009",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 9,
+      "outcome": "The healing process by primary and secondary intention"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 9: Healing by secondary intention",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would the nurse expect during normal healing? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Black, leathery tissue that covers the base",
+              "correct": false
+            },
+            {
+              "text": "Beefy red, moist, granular tissue in the base",
+              "correct": true
+            },
+            {
+              "text": "A thin, hairline scar",
+              "correct": false
+            },
+            {
+              "text": "Thick, green exudate with a foul odour",
+              "correct": false
+            },
+            {
+              "text": "A longer healing time than that of a sutured incision",
+              "correct": true
+            },
+            {
+              "text": "New pink epithelium that advances from the edges",
+              "correct": true
+            },
+            {
+              "text": "A wound that becomes smaller as the edges contract",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with a stage 3 pressure injury on the sacrum. The wound is healing by secondary intention.",
+          "explanation": "<p>In healing by <b>secondary intention</b>, tissue has been lost and the edges cannot be approximated. The wound fills with granulation tissue from the base, and then contracts and epithelializes.</p><p><b>Correct</b></p><ul><li>(Option 2) Granulation tissue contains new capillaries and fibroblasts. It bleeds easily because the capillaries are fragile.</li><li>(Option 5) A large defect needs much more new tissue.</li><li>(Option 6) Epithelial cells migrate inward over the granulation tissue.</li><li>(Option 7) Myofibroblasts pull the edges toward the centre.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is eschar (necrotic tissue). It shows that the tissue is dead, and healing cannot progress.</li><li>(Option 3) A large defect heals with a wide scar.</li><li>(Option 4) This suggests infection, which prolongs the inflammatory phase.</li></ul><p class=\"rationale-table-title\"><b>Phases of wound healing</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Time</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What is seen</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemostasis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minutes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Platelets and fibrin form a clot</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bleeding stops</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Inflammation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Up to about day 3 to 5</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils, then macrophages, clean the wound</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Erythema, edema, warmth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Proliferation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About day 3 to week 3</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibroblasts make collagen; new capillaries grow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Red granulation tissue, new epithelium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Remodelling</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Week 3 to 1 year or longer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Collagen is reorganized</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Scar becomes paler and flatter</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: “Healing Is Perfectly Regulated.” Large wounds stay longer in each phase.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-healing.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-healing.svg\" alt=\"A sutured wound and an open wound, a few days and several weeks after the injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right-hand side: the large defect fills from the base.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the colours: red = growing, yellow-green = infection or slough, black = dead.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The healing process by primary and secondary intention). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000010",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 10,
+      "outcome": "Factors that delay healing"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 10: Risk factors for delayed healing",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk of delayed wound healing? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Smoking of 20 cigarettes a day",
+              "correct": true
+            },
+            {
+              "text": "Type 2 diabetes with persistent hyperglycemia",
+              "correct": true
+            },
+            {
+              "text": "Long-term corticosteroid therapy",
+              "correct": true
+            },
+            {
+              "text": "Age of 24 years",
+              "correct": false
+            },
+            {
+              "text": "Body mass index of 23 kg/m²",
+              "correct": false
+            },
+            {
+              "text": "Low intake of protein and vitamin C",
+              "correct": true
+            },
+            {
+              "text": "Peripheral artery disease",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the health history of a client who will have abdominal surgery.",
+          "explanation": "<p>Healing needs four things: <b>oxygen, nutrients, working immune cells and a clean wound</b>. A factor that removes one of them delays healing.</p><p><b>Correct</b></p><ul><li>(Option 1) Nicotine constricts the vessels, and carbon monoxide displaces oxygen from hemoglobin.</li><li>(Option 2) High glucose impairs the neutrophils. Microvascular disease reduces the supply of oxygen.</li><li>(Option 3) Corticosteroids suppress inflammation, the activity of fibroblasts and the synthesis of collagen.</li><li>(Option 6) Both are needed to make collagen.</li><li>(Option 7) Ischemic tissue lacks oxygen, nutrients and leukocytes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Healing slows with <b>advanced</b> age.</li><li>(Option 5) This is in the normal range. Obesity and undernutrition delay healing.</li></ul><p class=\"rationale-table-title\"><b>Why the wound DIDN’T HEAL</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diabetes</b><br>Hyperglycemia, microvascular disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Infection</b><br>Keeps the wound in the inflammatory phase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Drugs</b><br>Corticosteroids, chemotherapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nutrition</b><br>Low protein, vitamin C or zinc</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tissue necrosis</b><br>Dead tissue blocks new tissue</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hypoxia</b><br>Smoking, arterial disease, anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Excess tension</b><br>Obesity, coughing, edema</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Another wound or illness</b><br>Competes for nutrients; kidney disease, cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low temperature</b><br>Constricts the vessels</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each factor ask: “Does it reduce oxygen, food or defence?” If it does none of these, leave it out.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that delay healing). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000011",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 11,
+      "outcome": "Factors that delay healing"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 11: Manifestations of impaired healing",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings indicate that healing is impaired? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Edges that are dry and approximated",
+              "correct": false
+            },
+            {
+              "text": "Pain at the incision that is increasing each day",
+              "correct": true
+            },
+            {
+              "text": "Slight pruritus along the incision",
+              "correct": false
+            },
+            {
+              "text": "A firm ridge under the incision",
+              "correct": false
+            },
+            {
+              "text": "New purulent drainage",
+              "correct": true
+            },
+            {
+              "text": "Erythema that has spread 4 cm from the edges since yesterday",
+              "correct": true
+            },
+            {
+              "text": "Separation of the edges over 3 cm",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing an abdominal incision on the sixth day after surgery.",
+          "explanation": "<p>Normal inflammation <b>peaks early and then fades</b>. By day 6 the wound should be in the proliferative phase. Signs that increase at this time suggest infection or a wound that is failing.</p><p><b>Correct</b></p><ul><li>(Option 2) Pain from a healing wound decreases.</li><li>(Option 5) Pus indicates a bacterial infection.</li><li>(Option 6) Increasing erythema after the first days suggests infection, not normal inflammation.</li><li>(Option 7) This is dehiscence. It is most common about 5 to 10 days after surgery, before the collagen is strong.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the expected finding.</li><li>(Option 3) Mild pruritus is common during proliferation.</li><li>(Option 4) A healing ridge is new collagen. It is expected from about day 5 to 9. Its <b>absence</b> is a concern.</li></ul><p class=\"rationale-table-title\"><b>Incision on day 6: expected or not?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Expected</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Impaired healing</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythema</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Narrow line at the edges, fading</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spreading, warm</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Drainage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, or scant and serous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Purulent, or a sudden gush of pink fluid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Edges</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Approximated, firm ridge beneath</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Separated (dehiscence) or soft, without a ridge</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreasing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increasing</td></tr></tbody></table><p class=\"rationale-table-note\">A sudden gush of serosanguineous fluid can announce dehiscence.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at the trend, not only at the sign. Better each day = healing. Worse each day = problem.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that delay healing). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000012",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 12,
+      "outcome": "Types of hypersensitivity responses"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 12: Manifestations of anaphylaxis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with anaphylaxis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Erythema and edema limited to the site of the sting",
+              "correct": false
+            },
+            {
+              "text": "Blood pressure of 76/42 mm Hg",
+              "correct": true
+            },
+            {
+              "text": "Generalized urticaria",
+              "correct": true
+            },
+            {
+              "text": "Stridor",
+              "correct": true
+            },
+            {
+              "text": "Crampy abdominal pain and vomiting",
+              "correct": true
+            },
+            {
+              "text": "Vesicles that appear 2 days later",
+              "correct": false
+            },
+            {
+              "text": "Wheezing",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who was stung by a wasp 10 minutes ago.",
+          "explanation": "<p>Anaphylaxis is a <b>systemic type I hypersensitivity reaction</b>. Two or more body systems are usually affected within minutes to a few hours. Hypotension alone after a known allergen is enough to suspect it.</p><p><b>Correct</b></p><ul><li>(Option 2) Widespread vasodilation and leakage of plasma cause distributive shock.</li><li>(Option 3) Plasma leaks into the dermis. Skin findings are common, but they are absent in some clients.</li><li>(Option 4) Laryngeal edema narrows the upper airway.</li><li>(Option 5) The smooth muscle of the intestine contracts.</li><li>(Option 7) Histamine and leukotrienes constrict the bronchi.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>local</b> reaction.</li><li>(Option 6) A delay of days suggests a type IV reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-anaph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-anaph.svg\" alt=\"Flow chart from re-exposure to an allergen to bronchospasm, vasodilation, shock and airway obstruction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The same mediators act on every organ that contains mast cells.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count the systems: skin, airway, circulation, intestine. Findings far from the sting mean that the reaction is systemic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anaphylaxis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000013",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 13,
+      "outcome": "Types of hypersensitivity responses"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 13: Pathogenesis of type I hypersensitivity",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements explain the reaction? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Sensitized T lymphocytes needed 2 days to reach the site.",
+              "correct": false
+            },
+            {
+              "text": "Immune complexes deposited in the blood vessels.",
+              "correct": false
+            },
+            {
+              "text": "IgE attached to the surface of mast cells.",
+              "correct": true
+            },
+            {
+              "text": "The first exposure sensitized the immune system.",
+              "correct": true
+            },
+            {
+              "text": "The allergen linked the IgE molecules on re-exposure.",
+              "correct": true
+            },
+            {
+              "text": "Mast cells released histamine and leukotrienes.",
+              "correct": true
+            },
+            {
+              "text": "IgG bound to antigens on the surface of red blood cells.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client who developed anaphylaxis after eating peanuts. The client states, “I ate peanuts last year and nothing happened.”",
+          "explanation": "<p>A type I reaction needs <b>two exposures</b>. The first produces IgE. The next releases the mediators within minutes. Common triggers are foods, insect venom, medications and latex.</p><p><b>Correct</b></p><ul><li>(Option 3) The mast cells then carried the antibody and waited for the next exposure.</li><li>(Option 4) B lymphocytes made IgE against the peanut protein. Sensitization causes no symptoms.</li><li>(Option 5) Cross-linking of IgE is the trigger for degranulation.</li><li>(Option 6) These mediators cause vasodilation, vascular leakage, bronchospasm and mucus secretion.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of a <b>type IV</b> reaction.</li><li>(Option 2) This is the mechanism of a <b>type III</b> reaction.</li><li>(Option 7) This is the mechanism of a <b>type II</b> reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The wrong options belong to the other three panels.</figcaption></figure><p class=\"rationale-table-title\"><b>Types I to IV: ACID</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Anaphylactic and Atopic (type I)</b><br>IgE: anaphylaxis, allergic rhinitis, allergic asthma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Cytotoxic (type II)</b><br>IgG or IgM on a cell: ABO transfusion reaction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immune complex (type III)</b><br>Serum sickness, systemic lupus erythematosus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Delayed (type IV)</b><br>T cells: contact dermatitis, tuberculin skin test</td></tr></tbody></table><p class=\"rationale-table-note\">Put the letters in order: I, II, III, IV.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Write ACID on your note board before you read the options. It solves most hypersensitivity questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/overview-of-allergic-and-atopic-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Allergic and Atopic Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000014",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 14,
+      "outcome": "Types of hypersensitivity responses"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 14: Type II (cytotoxic) hypersensitivity",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions are caused by a <b>type II</b> (cytotoxic) hypersensitivity reaction? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Seasonal allergic rhinitis",
+              "correct": false
+            },
+            {
+              "text": "Acute hemolysis after a transfusion of ABO-incompatible red blood cells",
+              "correct": true
+            },
+            {
+              "text": "Myasthenia gravis",
+              "correct": true
+            },
+            {
+              "text": "Hemolytic disease of the newborn caused by Rh incompatibility",
+              "correct": true
+            },
+            {
+              "text": "Poison ivy dermatitis",
+              "correct": false
+            },
+            {
+              "text": "Warm autoimmune hemolytic anemia",
+              "correct": true
+            },
+            {
+              "text": "Poststreptococcal glomerulonephritis",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing clients with immune-mediated disorders.",
+          "explanation": "<p>In a type II reaction, IgG or IgM binds to an antigen that is <b>fixed to a cell or tissue</b>. Complement, phagocytes or natural killer cells then destroy the target, or the antibody changes its function.</p><p><b>Correct</b></p><ul><li>(Option 2) Preformed IgM binds to the donor cells, and complement destroys them within minutes.</li><li>(Option 3) Antibodies bind to the acetylcholine receptors of the muscle and block or destroy them.</li><li>(Option 4) Maternal IgG crosses the placenta and binds to the fetal red blood cells.</li><li>(Option 6) IgG binds to the client’s own red blood cells, which the spleen then removes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>type I</b> reaction, mediated by IgE.</li><li>(Option 5) This is a <b>type IV</b> reaction, mediated by T lymphocytes.</li><li>(Option 7) This is a <b>type III</b> reaction. Immune complexes deposit in the glomeruli.</li></ul><p class=\"rationale-table-title\"><b>Type II: find the target cell</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Target of the antibody</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ABO transfusion reaction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Donor red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intravascular hemolysis, fever, flank pain, hemoglobinuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemolytic disease of the newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fetal red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, jaundice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Autoimmune hemolytic anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Own red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, jaundice, splenomegaly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune thrombocytopenia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Own platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Petechiae, bleeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Myasthenia gravis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acetylcholine receptors</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Muscle weakness that increases with use</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Graves disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">TSH receptors (stimulated, not destroyed)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperthyroidism</td></tr></tbody></table><p class=\"rationale-table-note\">Type II = antibody + cell. Type III = antibody + free antigen.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Type II is the upper right panel.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Is one kind of cell or receptor the target?” If yes, it is type II.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/overview-of-allergic-and-atopic-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Allergic and Atopic Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000015",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 15,
+      "outcome": "Types of hypersensitivity responses"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 15: Manifestations of serum sickness",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Urticarial rash",
+              "correct": true
+            },
+            {
+              "text": "Pain in several joints",
+              "correct": true
+            },
+            {
+              "text": "Stridor within 10 minutes of the first dose",
+              "correct": false
+            },
+            {
+              "text": "Fever",
+              "correct": true
+            },
+            {
+              "text": "Hemoglobinuria during a blood transfusion",
+              "correct": false
+            },
+            {
+              "text": "Enlarged lymph nodes",
+              "correct": true
+            },
+            {
+              "text": "Vesicles limited to the skin under a metal watch",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client who began a course of amoxicillin 9 days ago. The provider suspects serum sickness, a type III hypersensitivity reaction.",
+          "explanation": "<p>The antibodies need about <b>7 to 10 days</b> to form. They bind to the medication in the blood, and the complexes deposit in joints, skin and kidneys. The reaction usually resolves within 1 to 2 weeks after the medication is stopped.</p><p><b>Correct</b></p><ul><li>(Option 1) Immune complexes deposit in the small vessels of the skin.</li><li>(Option 2) Immune complexes deposit in the synovium (arthralgia).</li><li>(Option 4) Immune complexes activate complement, and inflammatory mediators enter the blood.</li><li>(Option 6) The immune response is active in the lymph nodes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This onset indicates a <b>type I</b> reaction.</li><li>(Option 5) This indicates acute hemolysis, a <b>type II</b> reaction.</li><li>(Option 7) This indicates allergic contact dermatitis, a <b>type IV</b> reaction.</li></ul><p class=\"rationale-table-title\"><b>Where the complexes settle</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Place</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Small vessels of the skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urticaria, palpable purpura</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Joints</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arthralgia, arthritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glomeruli</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Proteinuria, hematuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Whole body</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, lymphadenopathy</td></tr></tbody></table><p class=\"rationale-table-note\">Other type III disorders: systemic lupus erythematosus and poststreptococcal glomerulonephritis.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Type III is the lower left panel.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the clock: minutes = type I, days to weeks with fever and sore joints = type III, 1 to 3 days at the contact site = type IV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/drug-hypersensitivity\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Drug Hypersensitivity</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000016",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 16,
+      "outcome": "Types of hypersensitivity responses"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 16: Allergic contact dermatitis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Erythema with small vesicles",
+              "correct": true
+            },
+            {
+              "text": "Onset about 2 days after the jeans were worn",
+              "correct": true
+            },
+            {
+              "text": "Intense pruritus",
+              "correct": true
+            },
+            {
+              "text": "Swelling of the lips and tongue",
+              "correct": false
+            },
+            {
+              "text": "A rash that matches the shape of the button",
+              "correct": true
+            },
+            {
+              "text": "Wheals that disappear within an hour",
+              "correct": false
+            },
+            {
+              "text": "A high level of nickel-specific IgE",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client who has a rash on the abdomen under the metal button of a pair of jeans. The provider suspects allergic contact dermatitis.",
+          "explanation": "<p>Allergic contact dermatitis is a <b>type IV (delayed, cell-mediated)</b> reaction. Primary prevention is to avoid the first contacts with the allergen. After sensitization, avoiding the allergen prevents recurrence.</p><p><b>Correct</b></p><ul><li>(Option 1) T cell cytokines cause edema between the cells of the epidermis, which forms vesicles.</li><li>(Option 2) Sensitized T lymphocytes need 24 to 72 hours to reach the skin.</li><li>(Option 3) Allergic contact dermatitis is more pruritic than painful.</li><li>(Option 5) The reaction begins where the allergen touches the skin. Nickel is the most common contact allergen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Angioedema suggests a type I reaction or another mediator, not contact dermatitis of the abdomen.</li><li>(Option 6) Urticaria that comes and goes quickly is a <b>type I</b> reaction.</li><li>(Option 7) No antibodies take part in a type IV reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-contact.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-contact.svg\" alt=\"Flow chart from the first contact and sensitization to the next contact and a rash after 24 to 72 hours\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The tuberculin skin test uses the same mechanism and is read after 48 to 72 hours.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Delayed, and drawn where it touched: two clues for type IV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/dermatologic-disorders/dermatitis/contact-dermatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Contact Dermatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000017",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 17,
+      "outcome": "Factors that impair the immune response"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 17: Factors that impair the immune response",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A client with protein-energy undernutrition",
+              "correct": true
+            },
+            {
+              "text": "A client who received an influenza vaccine last week",
+              "correct": false
+            },
+            {
+              "text": "A newborn who was born at 29 weeks",
+              "correct": true
+            },
+            {
+              "text": "A client aged 84 years",
+              "correct": true
+            },
+            {
+              "text": "A client with seasonal allergic rhinitis",
+              "correct": false
+            },
+            {
+              "text": "A client who had cytotoxic chemotherapy 10 days ago",
+              "correct": true
+            },
+            {
+              "text": "A client who had a splenectomy",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is identifying clients at risk of infection because of an impaired immune response.",
+          "explanation": "<p>The immune response can fail because cells are <b>not produced, are lost, or do not function</b>. Many of these factors are secondary, which means that they are acquired.</p><p><b>Correct</b></p><ul><li>(Option 1) Protein and zinc are needed to produce lymphocytes, antibodies and complement.</li><li>(Option 3) Most maternal IgG crosses the placenta in the third trimester, so this newborn received little.</li><li>(Option 4) The thymus produces fewer new T lymphocytes with age (immunosenescence).</li><li>(Option 6) The bone marrow is suppressed. The neutrophil count is usually lowest 7 to 14 days after treatment.</li><li>(Option 7) The spleen removes encapsulated bacteria such as Streptococcus pneumoniae from the blood.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) An inactivated vaccine stimulates the immune system. It does not suppress it.</li><li>(Option 5) This is an <b>exaggerated</b> response, not a deficient one.</li></ul><p class=\"rationale-table-title\"><b>What is missing?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Defence</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lost or weakened by</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical infections</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin and mucosa</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burns, catheters, pressure injuries</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Staphylococci, gram-negative bacteria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chemotherapy, leukemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria, Candida, Aspergillus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Antibodies (B cells)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nephrotic syndrome, myeloma, prematurity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Encapsulated bacteria: sinusitis, pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">T cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV, corticosteroids, transplant medications, age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Viruses, fungi, Pneumocystis, tuberculosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Splenectomy, sickle cell disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumococcal and meningococcal sepsis</td></tr></tbody></table><p class=\"rationale-table-note\">The type of infection points to the missing defence.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Allergy and autoimmunity = too much or misdirected. Immunodeficiency = too little. The question asks only for “too little”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Immunodeficiency Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that impair the immune response). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000018",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 18,
+      "outcome": "Factors that impair the immune response"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 18: Manifestations that suggest an immunodeficiency",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings suggest an immunodeficiency? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "One episode of acute otitis media that resolved",
+              "correct": false
+            },
+            {
+              "text": "Oral candidiasis that persists in a child aged 3 years",
+              "correct": true
+            },
+            {
+              "text": "Six colds during the first year in daycare",
+              "correct": false
+            },
+            {
+              "text": "Sneezing and itchy eyes every spring",
+              "correct": false
+            },
+            {
+              "text": "Two episodes of pneumonia within 1 year",
+              "correct": true
+            },
+            {
+              "text": "Chronic diarrhea with poor weight gain",
+              "correct": true
+            },
+            {
+              "text": "A brother who died of an infection in infancy",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing children at a community clinic.",
+          "explanation": "<p>Infections suggest an immunodeficiency when they are more frequent, more severe, longer or more unusual than expected.</p><p><b>Correct</b></p><ul><li>(Option 2) Candida after infancy, without a cause such as antibiotics, suggests a defect of the T cells.</li><li>(Option 5) Infections that are serious and recurrent are a warning sign.</li><li>(Option 6) Repeated intestinal infections cause malabsorption and growth faltering.</li><li>(Option 7) Many primary immunodeficiencies are inherited, often in an X-linked pattern.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A single common infection is not a warning sign.</li><li>(Option 3) Frequent, mild viral infections are expected when a young child meets new viruses.</li><li>(Option 4) This suggests allergic rhinitis.</li></ul><p class=\"rationale-table-title\"><b>Infections that SPUR further testing</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Severe</b><br>Sepsis, meningitis, hospital admission</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Persistent</b><br>Does not resolve with usual therapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Unusual</b><br>Pneumocystis, or Candida in an older child</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Recurrent</b><br>Two or more pneumonias in a year</td></tr></tbody></table><p class=\"rationale-table-note\">Early recognition is secondary prevention.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Common, mild and resolved = normal childhood. Severe, persistent, unusual, recurrent = SPUR.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Approach to the Patient With Suspected Immunodeficiency</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that impair the immune response). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000019",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 19,
+      "outcome": "The meaning of an autoimmune disorder"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 19: Concept of autoimmunity",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about autoimmune disorders are accurate? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Periods of exacerbation and remission are common.",
+              "correct": true
+            },
+            {
+              "text": "Tolerance to self-antigens has been lost.",
+              "correct": true
+            },
+            {
+              "text": "The immune system attacks the body’s own tissues.",
+              "correct": true
+            },
+            {
+              "text": "The disorder can be transmitted to close contacts.",
+              "correct": false
+            },
+            {
+              "text": "The client’s immune system is unable to produce antibodies.",
+              "correct": false
+            },
+            {
+              "text": "Most of these disorders are more common in women.",
+              "correct": true
+            },
+            {
+              "text": "Genetic and environmental factors interact.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client who was told that the diagnosis is an autoimmune disorder.",
+          "explanation": "<p>The normal immune system tolerates the self and attacks the foreign. In an <b>autoimmune disorder</b>, this distinction fails. The damage occurs through type II, III or IV hypersensitivity, never through type I.</p><p><b>Correct</b></p><ul><li>(Option 1) The activity of the immune response changes over time, as in systemic lupus erythematosus.</li><li>(Option 2) Self-reactive lymphocytes are normally deleted or controlled by regulatory T cells.</li><li>(Option 3) Autoantibodies or self-reactive T lymphocytes recognize a self-antigen as foreign.</li><li>(Option 6) Sex hormones and genes on the X chromosome are thought to contribute.</li><li>(Option 7) HLA genes increase the susceptibility. Infection, ultraviolet light or smoking may trigger the disorder.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Autoimmune disorders are not infectious.</li><li>(Option 5) This describes an <b>immunodeficiency</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-tolerance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-tolerance.svg\" alt=\"Flow chart from genetic susceptibility and an environmental trigger to organ-specific and systemic disorders\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two conditions are needed: susceptibility and a trigger.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> AUTO = self. Too little immunity, or an infection that spreads, is a different disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/autoimmune-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The meaning of an autoimmune disorder). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000020",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 20,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 20: Organ-specific and systemic autoimmune disorders",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following disorders are <b>organ specific</b>? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Multiple sclerosis",
+              "correct": true
+            },
+            {
+              "text": "Hashimoto thyroiditis",
+              "correct": true
+            },
+            {
+              "text": "Rheumatoid arthritis",
+              "correct": false
+            },
+            {
+              "text": "Systemic lupus erythematosus",
+              "correct": false
+            },
+            {
+              "text": "Pernicious anemia",
+              "correct": true
+            },
+            {
+              "text": "Type 1 diabetes",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the classification of autoimmune disorders.",
+          "explanation": "<p>The location of the <b>self-antigen</b> decides the manifestations. An antigen in one organ causes an organ-specific disorder. An antigen that is found everywhere causes a systemic disorder.</p><p><b>Correct</b></p><ul><li>(Option 1) The target is the myelin of the central nervous system.</li><li>(Option 2) The target is the thyroid gland.</li><li>(Option 5) The targets are the parietal cells of the stomach and intrinsic factor.</li><li>(Option 6) The target is the beta cells of the pancreas.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The joints are affected most, but the disorder is systemic. It can also affect the lungs, the vessels and the eyes.</li><li>(Option 4) The targets are nuclear antigens, which are present in every cell with a nucleus. Many organs are affected.</li></ul><p class=\"rationale-table-title\"><b>Three autoimmune disorders compared</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Systemic lupus erythematosus</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Multiple sclerosis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hashimoto thyroiditis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Class</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Systemic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Organ specific</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Organ specific</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Target</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nuclear antigens such as double-stranded DNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myelin of the CNS</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thyroid peroxidase, thyroglobulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main mechanism</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Type III, with some type II</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (type IV), with B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (type IV) and autoantibodies (type II)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman of childbearing age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman aged 20 to 40</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman; more common with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Malar rash, arthritis, nephritis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Optic neuritis, paresthesia, spasticity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless goitre, hypothyroidism</td></tr></tbody></table><p class=\"rationale-table-note\">All three are more common in women.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Could I point to one organ?” The word “systemic” in lupus gives the answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/autoimmune-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000021",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 21,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 21: Manifestations of systemic lupus erythematosus",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Erythema over the cheeks and nose that spares the nasolabial folds",
+              "correct": true
+            },
+            {
+              "text": "Pain and swelling in the small joints of both hands",
+              "correct": true
+            },
+            {
+              "text": "Sharp chest pain on inspiration",
+              "correct": true
+            },
+            {
+              "text": "Foamy urine",
+              "correct": true
+            },
+            {
+              "text": "Thickened, tight skin of the fingers and face",
+              "correct": false
+            },
+            {
+              "text": "Ulcers on the hard palate",
+              "correct": true
+            },
+            {
+              "text": "Silvery scales over the elbows and knees",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client aged 26 years with suspected systemic lupus erythematosus (SLE).",
+          "explanation": "<p>Autoantibodies bind to nuclear antigens that are released from dying cells. The <b>immune complexes</b> deposit in the skin, joints, kidneys and serous membranes (type III). Antibodies against blood cells (type II) cause cytopenias.</p><p><b>Correct</b></p><ul><li>(Option 1) The malar (butterfly) rash is the hallmark. Sunlight makes it worse.</li><li>(Option 2) Joint symptoms occur in about 90% of clients. The joints are usually not eroded.</li><li>(Option 3) Inflammation of the serous membranes causes pleuritis or pericarditis.</li><li>(Option 4) Foam suggests proteinuria from lupus nephritis.</li><li>(Option 6) Oral ulcers are common and often painless.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This is the typical finding in <b>systemic sclerosis</b> (scleroderma).</li><li>(Option 7) This is the typical finding in <b>psoriasis</b>.</li></ul><p class=\"rationale-table-title\"><b>Manifestations of SLE: SOAP BRAIN MD</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Serositis</b><br>Pleuritis, pericarditis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oral ulcers</b><br>Often painless, on the palate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Arthritis</b><br>Two or more joints, usually without erosion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Photosensitivity</b><br>Rash after exposure to sunlight</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood disorders</b><br>Anemia, leukopenia, thrombocytopenia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Renal disorder</b><br>Proteinuria, red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Antinuclear antibodies</b><br>Positive in more than 95%</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immunologic tests</b><br>Anti-dsDNA, anti-Smith</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Neurologic disorder</b><br>Seizures, psychosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Malar rash</b><br>Butterfly over cheeks and nose</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Discoid rash</b><br>Round, scarring plaques</td></tr></tbody></table><p class=\"rationale-table-note\">The letters MD stand for the two rashes: Malar and Discoid.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Lupus affects many systems. Choose widely, but reject the hallmark of another skin disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/systemic-lupus-erythematosus-sle\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Systemic Lupus Erythematosus</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000022",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 22,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 22: Laboratory results in active lupus nephritis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions do the results support? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The client has antibodies that are highly specific for SLE.",
+              "correct": true
+            },
+            {
+              "text": "The immune complexes are using up complement.",
+              "correct": true
+            },
+            {
+              "text": "The white blood cell count indicates a bacterial infection.",
+              "correct": false
+            },
+            {
+              "text": "The client has an increased risk of bleeding.",
+              "correct": true
+            },
+            {
+              "text": "The disorder is affecting the kidneys.",
+              "correct": true
+            },
+            {
+              "text": "The disorder is in remission.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a female client with systemic lupus erythematosus (SLE).",
+          "explanation": "<p>In active SLE, antibodies go <b>up</b> and complement and blood cells go <b>down</b>. Many clients with lupus nephritis have no symptoms, so the urine is tested regularly (secondary prevention of kidney failure).</p><p><b>Correct</b></p><ul><li>(Option 1) Anti-double-stranded DNA is uncommon in other disorders. Its level often rises with disease activity.</li><li>(Option 2) A low C3 level indicates that complement is being consumed by an active type III reaction.</li><li>(Option 4) The platelet count is low because autoantibodies bind to the platelets.</li><li>(Option 5) Protein leaks through the damaged glomeruli, and the creatinine level has risen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The count is low. Leukopenia, mainly of lymphocytes, is typical of active SLE.</li><li>(Option 6) Low complement, positive anti-dsDNA and proteinuria indicate an active disorder.</li></ul><p class=\"rationale-table-title\"><b>Two tests for lupus</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Test</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Sensitive or specific?</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Use</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Antinuclear antibodies (ANA)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sensitive: positive in more than 95% of clients with SLE, but also in other disorders and healthy people</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A negative result makes SLE unlikely</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Anti-double-stranded DNA, anti-Smith</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Specific: seldom positive in other disorders</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A positive result supports the diagnosis</td></tr></tbody></table><p class=\"rationale-table-note\">SnNout: a SeNsitive test that is Negative rules OUT. SpPin: a SPecific test that is Positive rules IN.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Mark each result as high or low before you read the options. Then ask which system each abnormal result belongs to.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/systemic-lupus-erythematosus-sle\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Systemic Lupus Erythematosus</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Antinuclear antibodies (ANA)</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Positive, 1:640</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Anti-double-stranded DNA antibodies</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Complement C3</b><br>0.90–1.80 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.42 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.8 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">84 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">118 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin to creatinine ratio, urine</b><br>≤ 2.0 g/mol Cr</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 g/mol Cr</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000023",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 23,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 23: Manifestations of multiple sclerosis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hyperactive deep tendon reflexes",
+              "correct": true
+            },
+            {
+              "text": "Loss of vision in one eye with pain on movement of the eye",
+              "correct": true
+            },
+            {
+              "text": "Weakness that is worse after a hot bath",
+              "correct": true
+            },
+            {
+              "text": "Tremor at rest with a shuffling gait",
+              "correct": false
+            },
+            {
+              "text": "Ascending weakness with absent reflexes",
+              "correct": false
+            },
+            {
+              "text": "Urinary urgency",
+              "correct": true
+            },
+            {
+              "text": "Tingling in the legs that lasted 2 weeks and then resolved",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client aged 31 years with suspected multiple sclerosis (MS).",
+          "explanation": "<p>In MS, immune cells destroy the <b>myelin of the central nervous system</b> in scattered plaques. The manifestations are separated in time and in place, because each plaque affects a different pathway.</p><p><b>Correct</b></p><ul><li>(Option 1) The upper motor neurons in the CNS are affected, which also causes spasticity.</li><li>(Option 2) Optic neuritis is often the first manifestation.</li><li>(Option 3) Heat slows conduction in demyelinated axons (Uhthoff phenomenon).</li><li>(Option 6) Plaques in the spinal cord disturb the control of the bladder.</li><li>(Option 7) Paresthesia with remission is typical of the relapsing-remitting pattern.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) These findings indicate <b>Parkinson disease</b>. The tremor of MS occurs with movement (intention tremor).</li><li>(Option 5) These findings indicate <b>Guillain-Barré syndrome</b>, which affects the peripheral nerves.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-myelin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-myelin.svg\" alt=\"A healthy axon with myelin, and an axon that has lost its myelin and conducts poorly\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Plaques slow or block the impulse.</figcaption></figure><p class=\"rationale-table-title\"><b>Find the plaque</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site of the plaque</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Optic nerve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painful loss of vision in one eye</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brainstem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diplopia, nystagmus, vertigo</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cerebellum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ataxia, intention tremor, scanning speech</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spastic weakness, paresthesia, urinary urgency, constipation</td></tr></tbody></table><p class=\"rationale-table-note\">Lhermitte sign: an electric sensation down the spine when the neck is flexed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> MS = central: reflexes up, muscle tone up. Reflexes that are absent point to the peripheral nerves.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Sclerosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000024",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 24,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 24: Risk factors for multiple sclerosis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are risk factors for this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Cigarette smoking",
+              "correct": true
+            },
+            {
+              "text": "A sister with MS",
+              "correct": true
+            },
+            {
+              "text": "Onset after 70 years of age",
+              "correct": false
+            },
+            {
+              "text": "Childhood in a temperate climate, such as in Canada",
+              "correct": true
+            },
+            {
+              "text": "Previous infectious mononucleosis",
+              "correct": true
+            },
+            {
+              "text": "Low vitamin D level",
+              "correct": true
+            },
+            {
+              "text": "Male sex",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the health history of a client who was recently diagnosed with multiple sclerosis (MS).",
+          "explanation": "<p>The cause of MS is not known. The current view is that an <b>environmental trigger</b> activates self-reactive lymphocytes in a person with a <b>genetic susceptibility</b>. These cells cross the blood-brain barrier and attack myelin.</p><p><b>Correct</b></p><ul><li>(Option 1) Smoking increases the risk and is also associated with faster progression. It can be changed.</li><li>(Option 2) The risk is higher in first-degree relatives, but MS is not inherited in a simple pattern.</li><li>(Option 4) MS is more common far from the equator. Canada has one of the highest rates in the world.</li><li>(Option 5) Infection with Epstein-Barr virus is strongly associated with MS.</li><li>(Option 6) Less exposure to sunlight lowers vitamin D, which helps to regulate the immune system.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The onset is usually between 20 and 40 years.</li><li>(Option 7) Women are affected about two to three times as often as men.</li></ul><p class=\"rationale-table-title\"><b>Risk factors for MS: MYELIN</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Mononucleosis</b><br>Epstein-Barr virus infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">Y</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Young adult</b><br>Onset at 20 to 40 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Equator: far away</b><br>Temperate climate, little sunlight, low vitamin D</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ladies</b><br>Women more often than men</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Inherited susceptibility</b><br>HLA genes, an affected relative</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nicotine</b><br>Cigarette smoking: a modifiable risk factor</td></tr></tbody></table><p class=\"rationale-table-note\">Primary prevention: not smoking.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the typical client: a young woman in a northern country. Options that contradict this picture are distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Sclerosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000025",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 25,
+      "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 25: Manifestations of Hashimoto thyroiditis",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Based on the laboratory results, which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Intolerance to cold",
+              "correct": true
+            },
+            {
+              "text": "Dry skin and coarse hair",
+              "correct": true
+            },
+            {
+              "text": "Heart rate of 118 beats/min with a fine tremor",
+              "correct": false
+            },
+            {
+              "text": "Constipation",
+              "correct": true
+            },
+            {
+              "text": "Painless enlargement of the thyroid gland",
+              "correct": true
+            },
+            {
+              "text": "Protruding eyes",
+              "correct": false
+            },
+            {
+              "text": "Weight gain with a poor appetite",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with Hashimoto thyroiditis.",
+          "explanation": "<p>T lymphocytes and autoantibodies destroy the thyroid follicles. Free T₄ is low and TSH is high: <b>primary hypothyroidism</b>. Early in the disorder, a short period of hyperthyroidism can occur when stored hormone leaks from the damaged follicles.</p><p><b>Correct</b></p><ul><li>(Option 1) The metabolic rate falls, so the body produces less heat.</li><li>(Option 2) The renewal of the epidermis and hair slows.</li><li>(Option 4) Thyroid hormone stimulates peristalsis. A deficiency slows it.</li><li>(Option 5) Lymphocytes fill the gland, and the high TSH level stimulates it. The goitre is firm and rubbery.</li><li>(Option 7) The body uses less energy and retains some fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) These findings indicate <b>excess</b> thyroid hormone. Bradycardia is expected here.</li><li>(Option 6) Exophthalmos is a finding of <b>Graves disease</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hashi.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hashi.svg\" alt=\"Normal thyroid follicles beside a gland that is filled with lymphocytes and has few small follicles\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Lymphocytes replace the follicles.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-thyroid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-thyroid.svg\" alt=\"Flow chart from the destruction of thyroid follicles to a low T4, a high TSH and goitre\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why the TSH and the free T₄ move in opposite directions.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low hormone = everything is slow, cold and dry. Choose the slow findings and reject the fast ones.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/hashimoto-thyroiditis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hashimoto Thyroiditis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyrotropin (thyroid-stimulating hormone)</b><br>0.34–5.60 mIU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28.4 mIU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyroxine, free (FT4)</b><br>7.0–17.0 pmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 pmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Thyroid peroxidase antibody</b><br>< 35 IU/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">620 IU/mL</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000026",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 26,
+      "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 26: Secondary immunodeficiency",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients have a <b>secondary</b> immunodeficiency? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A child with DiGeorge syndrome",
+              "correct": false
+            },
+            {
+              "text": "A client with HIV infection",
+              "correct": true
+            },
+            {
+              "text": "A client with multiple myeloma",
+              "correct": true
+            },
+            {
+              "text": "A boy with X-linked agammaglobulinemia",
+              "correct": false
+            },
+            {
+              "text": "A client with nephrotic syndrome",
+              "correct": true
+            },
+            {
+              "text": "An infant with severe combined immunodeficiency (SCID)",
+              "correct": false
+            },
+            {
+              "text": "A client who takes immunosuppressants after a kidney transplant",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing clients with an immunodeficiency.",
+          "explanation": "<p>A <b>primary</b> immunodeficiency is genetic: the immune system was never complete. A <b>secondary</b> immunodeficiency is acquired: a disease, a medication or undernutrition damages a normal immune system. Secondary forms are much more common.</p><p><b>Correct</b></p><ul><li>(Option 2) The virus destroys CD4⁺ T lymphocytes that were normal before the infection.</li><li>(Option 3) The malignant plasma cells crowd out the cells that produce normal antibodies.</li><li>(Option 5) IgG is lost in the urine.</li><li>(Option 7) The medications suppress the T lymphocytes on purpose.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A deletion on chromosome 22 prevents normal development of the thymus. It is <b>primary</b>.</li><li>(Option 4) A mutation stops the development of B lymphocytes. It is <b>primary</b>.</li><li>(Option 6) SCID is caused by a genetic mutation. It is <b>primary</b>.</li></ul><p class=\"rationale-table-title\"><b>Primary immunodeficiencies: what is missing?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Missing</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical manifestations</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Selective IgA deficiency (the most common)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">IgA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often none; sinus and intestinal infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">X-linked agammaglobulinemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Boys: bacterial infections after about 6 months, very small tonsils</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">DiGeorge syndrome</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (small thymus)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypocalcemia, congenital heart defects, distinct facial features</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe combined immunodeficiency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells, with absent or ineffective B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe infections in the first months of life</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Common variable immunodeficiency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Antibodies</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recurrent sinusitis and pneumonia, usually from age 20 to 40</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Primary = Programmed in the genes. Secondary = Something else caused it.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Was the immune system normal before?” Yes = secondary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Immunodeficiency Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000027",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 27,
+      "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 27: Manifestations of severe combined immunodeficiency",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypocalcemic seizures with a congenital heart defect",
+              "correct": false
+            },
+            {
+              "text": "Chronic diarrhea with poor weight gain",
+              "correct": true
+            },
+            {
+              "text": "No thymic shadow on the chest radiograph",
+              "correct": true
+            },
+            {
+              "text": "Pneumocystis jirovecii pneumonia",
+              "correct": true
+            },
+            {
+              "text": "Lymphocyte count that is far below the range for age",
+              "correct": true
+            },
+            {
+              "text": "Persistent oral candidiasis",
+              "correct": true
+            },
+            {
+              "text": "Wheals within minutes of a feed of cow’s milk",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing an infant aged 4 months with suspected severe combined immunodeficiency (SCID).",
+          "explanation": "<p>In SCID, <b>T lymphocytes are absent or do not function</b>. Without help from T cells, B cells cannot make effective antibodies. Both arms of adaptive immunity fail. Newborn screening in many Canadian provinces finds the disorder before the first infection (secondary prevention).</p><p><b>Correct</b></p><ul><li>(Option 2) Repeated infections and malabsorption cause growth faltering.</li><li>(Option 3) The thymus is normally large in an infant. In SCID it is very small.</li><li>(Option 4) This opportunistic infection occurs only when T cell immunity is severely impaired.</li><li>(Option 5) Lymphopenia is the key finding and can be seen on a complete blood count.</li><li>(Option 6) T lymphocytes control fungal infections.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These findings suggest <b>DiGeorge syndrome</b>.</li><li>(Option 7) This suggests an IgE-mediated allergy.</li></ul><p class=\"rationale-table-title\"><b>The organism points to the missing cell</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If the infant has</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Think of</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Because</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Candida, Pneumocystis, severe viral infections from the first months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells destroy infected cells and control fungi</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pneumococcus, Haemophilus influenzae after about 6 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Maternal IgG has disappeared, and the infant makes none</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Both groups of infections</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Combined deficiency (SCID)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells need the help of T cells</td></tr></tbody></table><p class=\"rationale-table-note\">Maternal IgG protects most infants for the first months.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Severe and very early (before 6 months) = T cells are involved. After 6 months, bacterial only = B cells.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/severe-combined-immunodeficiency-scid\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Severe Combined Immunodeficiency</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000028",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 28,
+      "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 28: Transmission of HIV",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are routes of transmission? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Sharing of dishes and cutlery",
+              "correct": false
+            },
+            {
+              "text": "From mother to child during pregnancy, birth or breastfeeding",
+              "correct": true
+            },
+            {
+              "text": "Anal intercourse without a condom",
+              "correct": true
+            },
+            {
+              "text": "Sharing of needles and syringes",
+              "correct": true
+            },
+            {
+              "text": "Hugging or shaking hands",
+              "correct": false
+            },
+            {
+              "text": "Mosquito bites",
+              "correct": false
+            },
+            {
+              "text": "Vaginal intercourse without a condom",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is teaching a community group about the primary prevention of HIV infection.",
+          "explanation": "<p>Transmission requires contact of <b>infected blood, semen, vaginal or rectal secretions, or human milk</b> with a mucous membrane, damaged skin or the bloodstream. A person whose viral load stays undetectable does not transmit HIV through sexual contact (U = U).</p><p><b>Correct</b></p><ul><li>(Option 2) Without treatment, the virus is transmitted in about 15% to 45% of cases.</li><li>(Option 3) The rectal mucosa is thin and tears easily. This is the sexual activity with the highest risk.</li><li>(Option 4) Infected blood is injected directly into the vein.</li><li>(Option 7) The virus is present in semen and vaginal secretions. Another sexually transmitted infection increases the risk.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) HIV is not transmitted by saliva on objects.</li><li>(Option 5) Intact skin is an effective barrier.</li><li>(Option 6) HIV does not survive or multiply in insects.</li></ul><p class=\"rationale-table-title\"><b>Body fluids that transmit HIV: BBSV</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood</b><br>Shared needles, needle-stick injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Breast milk</b><br>Mother to infant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Semen</b><br>Including pre-seminal fluid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">V</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Vaginal and rectal secretions</b><br>Sexual contact, birth</td></tr></tbody></table><p class=\"rationale-table-note\">Not by sweat, tears, saliva, urine, coughing or insects.</p><p class=\"rationale-table-title\"><b>Levels of prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms, sterile injection equipment, pre-exposure prophylaxis, treatment that keeps the viral load undetectable</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV testing of people at risk and in every pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of opportunistic infections in people with HIV</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for two things: one of the four fluids, and a way into the body. If one is missing, there is no transmission.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000029",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 29,
+      "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 29: Manifestations of acute HIV infection",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with <b>acute</b> HIV infection? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Enlarged lymph nodes in the neck and axillae",
+              "correct": true
+            },
+            {
+              "text": "Sore throat",
+              "correct": true
+            },
+            {
+              "text": "Maculopapular rash on the trunk",
+              "correct": true
+            },
+            {
+              "text": "Loss of more than 10% of body weight with chronic diarrhea",
+              "correct": false
+            },
+            {
+              "text": "Cytomegalovirus retinitis",
+              "correct": false
+            },
+            {
+              "text": "Purple lesions of Kaposi sarcoma",
+              "correct": false
+            },
+            {
+              "text": "Fever",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who was exposed to HIV 3 weeks ago.",
+          "explanation": "<p>Acute HIV infection (acute retroviral syndrome) usually begins <b>2 to 4 weeks</b> after exposure and lasts for a few days to several weeks. The viral load is very high, so the client is <b>highly contagious</b>, although an antibody test may still be negative.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus multiplies in the lymphoid tissue.</li><li>(Option 2) Acute HIV infection resembles infectious mononucleosis or influenza.</li><li>(Option 3) A generalized rash is common and helps to distinguish this illness from influenza.</li><li>(Option 7) The virus multiplies rapidly, and cytokines are released.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) HIV wasting syndrome is a manifestation of AIDS.</li><li>(Option 5) This opportunistic infection occurs when the CD4⁺ count is very low, usually below 50 cells/µL.</li><li>(Option 6) This cancer is a manifestation of <b>AIDS</b> and occurs years later without treatment.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hivcourse.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hivcourse.svg\" alt=\"Graph of the CD4 count and the viral load during acute infection, clinical latency and AIDS\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The first peak of the viral load is the acute infection.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the time in the stem. Three weeks = a flu-like illness. Opportunistic infections and cancers need years.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785040000030",
+    "set": {
+      "id": "set_1021_u4_sata",
+      "order": 30,
+      "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+    },
+    "unit": "Unit 4 (Inflammation and Immune Disorders)",
+    "draft": true,
+    "title": "Unit 4 SATA 30: Progression to AIDS",
+    "topic": "Unit 4 (Inflammation and Immune Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings indicate that the client now has AIDS? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A positive HIV antibody test",
+              "correct": false
+            },
+            {
+              "text": "Generalized lymphadenopathy",
+              "correct": false
+            },
+            {
+              "text": "Pneumocystis jirovecii pneumonia",
+              "correct": true
+            },
+            {
+              "text": "The CD4⁺ T-cell count at diagnosis",
+              "correct": false
+            },
+            {
+              "text": "Candidiasis of the esophagus",
+              "correct": true
+            },
+            {
+              "text": "The latest CD4⁺ T-cell count",
+              "correct": true
+            },
+            {
+              "text": "Kaposi sarcoma",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the chart of a client with untreated HIV infection.",
+          "explanation": "<p>AIDS is the advanced stage of HIV infection. It is defined by a <b>CD4⁺ count below 200 cells/µL</b> or by an <b>AIDS-defining illness</b>. Without treatment, it develops after a median of about 10 years. National case reporting in Canada uses the illness only, not the count.</p><p><b>Correct</b></p><ul><li>(Option 3) This opportunistic infection is an AIDS-defining illness.</li><li>(Option 5) Candida that extends into the esophagus is an AIDS-defining illness.</li><li>(Option 6) A count below 200 cells/µL meets the definition of AIDS.</li><li>(Option 7) This cancer is caused by human herpesvirus 8 and is an AIDS-defining illness.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This shows HIV <b>infection</b>. Most people with HIV do not have AIDS.</li><li>(Option 2) Enlarged lymph nodes are common in the early stages of HIV infection.</li><li>(Option 4) This count was below the range, but it was above 200 cells/µL.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hivcourse.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hivcourse.svg\" alt=\"Graph of the CD4 count and the viral load during acute infection, clinical latency and AIDS\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">AIDS begins where the blue line crosses 200.</figcaption></figure><p class=\"rationale-table-title\"><b>The lower the count, the rarer the organism</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">CD4⁺ count</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What can appear</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Above 500 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually no manifestations, or lymphadenopathy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">200 to 500 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Oral candidiasis, herpes zoster, pulmonary tuberculosis, bacterial pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Below 200 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumocystis pneumonia, esophageal candidiasis, toxoplasmosis, cryptococcal meningitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Below 50 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cytomegalovirus retinitis, disseminated Mycobacterium avium complex</td></tr></tbody></table><p class=\"rationale-table-note\">Pneumocystis is now classified as a fungus. Many of these infections are reactivated, not new.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> HIV positive is not the same as AIDS. Look for a count below 200 or an illness that a healthy immune system would prevent.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">At diagnosis</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">6 years later</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Today</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>CD4 T-cell count</b><br>500–2000 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">430 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">290 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">140 cells/µL</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lymphocytes</b><br>Male: 0.8–3.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.6 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.1 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.7 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HIV-1 RNA (viral load)</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">32 000 copies/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">58 000 copies/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">310 000 copies/mL</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-01T23:00:00.000Z"
+    },
+    "isStandalone": true
   }
 ];

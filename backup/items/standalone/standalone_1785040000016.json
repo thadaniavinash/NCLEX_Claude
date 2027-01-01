@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000016",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 16,
+    "outcome": "Types of hypersensitivity responses"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 16: Allergic contact dermatitis",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Erythema with small vesicles",
+            "correct": true
+          },
+          {
+            "text": "Onset about 2 days after the jeans were worn",
+            "correct": true
+          },
+          {
+            "text": "Intense pruritus",
+            "correct": true
+          },
+          {
+            "text": "Swelling of the lips and tongue",
+            "correct": false
+          },
+          {
+            "text": "A rash that matches the shape of the button",
+            "correct": true
+          },
+          {
+            "text": "Wheals that disappear within an hour",
+            "correct": false
+          },
+          {
+            "text": "A high level of nickel-specific IgE",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client who has a rash on the abdomen under the metal button of a pair of jeans. The provider suspects allergic contact dermatitis.",
+        "explanation": "<p>Allergic contact dermatitis is a <b>type IV (delayed, cell-mediated)</b> reaction. Primary prevention is to avoid the first contacts with the allergen. After sensitization, avoiding the allergen prevents recurrence.</p><p><b>Correct</b></p><ul><li>(Option 1) T cell cytokines cause edema between the cells of the epidermis, which forms vesicles.</li><li>(Option 2) Sensitized T lymphocytes need 24 to 72 hours to reach the skin.</li><li>(Option 3) Allergic contact dermatitis is more pruritic than painful.</li><li>(Option 5) The reaction begins where the allergen touches the skin. Nickel is the most common contact allergen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Angioedema suggests a type I reaction or another mediator, not contact dermatitis of the abdomen.</li><li>(Option 6) Urticaria that comes and goes quickly is a <b>type I</b> reaction.</li><li>(Option 7) No antibodies take part in a type IV reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-contact.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-contact.svg\" alt=\"Flow chart from the first contact and sensitization to the next contact and a rash after 24 to 72 hours\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The tuberculin skin test uses the same mechanism and is read after 48 to 72 hours.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Delayed, and drawn where it touched: two clues for type IV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/dermatologic-disorders/dermatitis/contact-dermatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Contact Dermatitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

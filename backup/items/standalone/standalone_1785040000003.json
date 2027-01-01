@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000003",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 3,
+    "outcome": "The inflammatory response"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 3: Acute and chronic inflammation",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are features of <b>chronic</b> inflammation? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Tissue destruction and repair occur at the same time.",
+            "correct": true
+          },
+          {
+            "text": "Neutrophils are the main cells.",
+            "correct": false
+          },
+          {
+            "text": "Granulomas may form around the cause.",
+            "correct": true
+          },
+          {
+            "text": "Fibrosis may replace the normal tissue.",
+            "correct": true
+          },
+          {
+            "text": "It resolves within a few days.",
+            "correct": false
+          },
+          {
+            "text": "Macrophages and lymphocytes are the main cells.",
+            "correct": true
+          },
+          {
+            "text": "Marked edema with protein-rich exudate is the dominant finding.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the difference between acute and chronic inflammation.",
+        "explanation": "<p>Inflammation becomes chronic when the cause is <b>not removed</b>: a persistent infection, a foreign substance such as silica, or an autoimmune disorder.</p><p><b>Correct</b></p><ul><li>(Option 1) Enzymes and cytokines damage the tissue while fibroblasts try to repair it.</li><li>(Option 3) Macrophages wall off a substance or an organism that they cannot destroy, as in tuberculosis.</li><li>(Option 4) Fibroblasts deposit collagen. The organ may lose its function, as in cirrhosis.</li><li>(Option 6) These cells replace the neutrophils when the cause persists.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Neutrophils dominate the first 24 to 48 hours of <b>acute</b> inflammation.</li><li>(Option 5) Acute inflammation is short, usually less than 2 weeks. Chronic inflammation continues for months or years.</li><li>(Option 7) Exudation is the hallmark of acute inflammation. Cells and fibrosis dominate in the chronic form.</li></ul><p class=\"rationale-table-title\"><b>Acute or chronic?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset and duration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minutes to days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weeks to years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Macrophages, lymphocytes, plasma cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dominant feature</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vasodilation, edema, exudate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tissue destruction, fibrosis, granuloma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cellulitis, appendicitis, sprained ankle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rheumatoid arthritis, tuberculosis, Crohn disease</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Neutrophils are Now; Macrophages stay for Months.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort the options by cell and by time. Neutrophils, days and edema = acute. Macrophages, months and fibrosis = chronic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The inflammatory response). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

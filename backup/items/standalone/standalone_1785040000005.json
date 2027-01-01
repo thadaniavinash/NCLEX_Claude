@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785040000005",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 5,
+    "outcome": "Diagnostic tests of inflammation and immunity"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 5: Interpreting tests of the immune response",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following interpretations are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A low CD4⁺ T lymphocyte count indicates impaired cell-mediated immunity.",
+            "correct": true
+          },
+          {
+            "text": "A high level of IgE suggests an allergic or parasitic disorder.",
+            "correct": true
+          },
+          {
+            "text": "A positive antinuclear antibody (ANA) test confirms systemic lupus erythematosus.",
+            "correct": false
+          },
+          {
+            "text": "A high level of IgM to a virus suggests a recent infection.",
+            "correct": true
+          },
+          {
+            "text": "IgG to measles without IgM indicates an acute infection.",
+            "correct": false
+          },
+          {
+            "text": "Low complement (C3 and C4) levels can indicate an active immune complex disorder.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing tests of the immune response.",
+        "explanation": "<p>Each test shows one part of the immune system: <b>antibodies</b> (B lymphocytes), <b>T lymphocytes</b>, <b>complement</b> or <b>autoantibodies</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) CD4⁺ cells coordinate the response. HIV infection destroys them.</li><li>(Option 2) IgE binds to mast cells and basophils and takes part in the defence against parasitic worms.</li><li>(Option 4) IgM is the first antibody of a primary response.</li><li>(Option 6) Immune complexes use up complement, as in active systemic lupus erythematosus.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The ANA test is sensitive but not specific. It is also positive in other autoimmune disorders and in some healthy people.</li><li>(Option 5) IgG alone indicates a <b>past</b> infection or immunization.</li></ul><p class=\"rationale-table-title\"><b>The five antibodies: GAMED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgG: Gestation and long-term memory</b><br>The most abundant; the only one that crosses the placenta</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgA: At the openings</b><br>Saliva, tears, breast milk, intestinal and bronchial secretions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgM: iMmediate</b><br>The first antibody, and the largest</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgE: Eosinophils and allergy</b><br>On mast cells and basophils; allergic reactions and worms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>IgD: on the Dormant B cell</b><br>A receptor on naive B lymphocytes</td></tr></tbody></table><p class=\"rationale-table-note\">M comes first (“iMmediate”). G stays (“Goes on”).</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Watch the absolute words. “Confirms” is rarely true for a screening test.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/molecular-components-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Molecular Components of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Diagnostic tests of inflammation and immunity). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

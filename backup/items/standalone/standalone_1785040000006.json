@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000006",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 6,
+    "outcome": "Local and systemic manifestations of inflammation"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 6: Local manifestations of inflammation",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are <b>local</b> manifestations of inflammation? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Malaise",
+            "correct": false
+          },
+          {
+            "text": "Erythema over the lateral malleolus",
+            "correct": true
+          },
+          {
+            "text": "Warmth of the overlying skin",
+            "correct": true
+          },
+          {
+            "text": "Leukocytosis",
+            "correct": false
+          },
+          {
+            "text": "Limited movement because of pain",
+            "correct": true
+          },
+          {
+            "text": "Edema around the joint",
+            "correct": true
+          },
+          {
+            "text": "Fever",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client who sprained an ankle 3 hours ago.",
+        "explanation": "<p>Local manifestations are limited to the <b>site</b> of the injury. Two events cause most of them: vasodilation and increased vascular permeability.</p><p><b>Correct</b></p><ul><li>(Option 2) Vasodilation brings more blood to the surface. In darker skin, the colour may be purple or darker than the surrounding skin.</li><li>(Option 3) The increased flow brings blood from the core of the body.</li><li>(Option 5) Bradykinin and prostaglandins stimulate the nerve endings, and the edema presses on them. Loss of function is the fifth cardinal sign.</li><li>(Option 6) Protein-rich fluid leaks through the endothelial gaps.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Malaise is a systemic effect of cytokines on the brain.</li><li>(Option 4) The bone marrow releases leukocytes into the circulation. This is systemic.</li><li>(Option 7) Cytokines in the blood raise the set point of the hypothalamus. This is systemic.</li></ul><p class=\"rationale-table-title\"><b>The five cardinal signs: SHRED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Swelling</b><br>Fluid and protein leak from the vessels</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Heat</b><br>Vasodilation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Redness (erythema)</b><br>Vasodilation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Exquisite pain</b><br>Bradykinin, prostaglandins, pressure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Disuse (loss of function)</b><br>Pain and edema</td></tr></tbody></table><p class=\"rationale-table-note\">Latin: tumor, calor, rubor, dolor, functio laesa.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-inflam.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-inflam.svg\" alt=\"Small vessel during acute inflammation: a mast cell, a dilated vessel with gaps, and neutrophils that leave the vessel and ingest bacteria\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The vascular events behind the five signs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Can I put my hand on it at the site?” If yes, it is local.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/overview-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Local and systemic manifestations of inflammation). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

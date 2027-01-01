@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000014",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 14,
+    "outcome": "Types of hypersensitivity responses"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 14: Type II (cytotoxic) hypersensitivity",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions are caused by a <b>type II</b> (cytotoxic) hypersensitivity reaction? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Seasonal allergic rhinitis",
+            "correct": false
+          },
+          {
+            "text": "Acute hemolysis after a transfusion of ABO-incompatible red blood cells",
+            "correct": true
+          },
+          {
+            "text": "Myasthenia gravis",
+            "correct": true
+          },
+          {
+            "text": "Hemolytic disease of the newborn caused by Rh incompatibility",
+            "correct": true
+          },
+          {
+            "text": "Poison ivy dermatitis",
+            "correct": false
+          },
+          {
+            "text": "Warm autoimmune hemolytic anemia",
+            "correct": true
+          },
+          {
+            "text": "Poststreptococcal glomerulonephritis",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing clients with immune-mediated disorders.",
+        "explanation": "<p>In a type II reaction, IgG or IgM binds to an antigen that is <b>fixed to a cell or tissue</b>. Complement, phagocytes or natural killer cells then destroy the target, or the antibody changes its function.</p><p><b>Correct</b></p><ul><li>(Option 2) Preformed IgM binds to the donor cells, and complement destroys them within minutes.</li><li>(Option 3) Antibodies bind to the acetylcholine receptors of the muscle and block or destroy them.</li><li>(Option 4) Maternal IgG crosses the placenta and binds to the fetal red blood cells.</li><li>(Option 6) IgG binds to the client’s own red blood cells, which the spleen then removes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>type I</b> reaction, mediated by IgE.</li><li>(Option 5) This is a <b>type IV</b> reaction, mediated by T lymphocytes.</li><li>(Option 7) This is a <b>type III</b> reaction. Immune complexes deposit in the glomeruli.</li></ul><p class=\"rationale-table-title\"><b>Type II: find the target cell</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Target of the antibody</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ABO transfusion reaction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Donor red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intravascular hemolysis, fever, flank pain, hemoglobinuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemolytic disease of the newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fetal red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, jaundice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Autoimmune hemolytic anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Own red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, jaundice, splenomegaly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune thrombocytopenia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Own platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Petechiae, bleeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Myasthenia gravis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acetylcholine receptors</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Muscle weakness that increases with use</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Graves disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">TSH receptors (stimulated, not destroyed)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperthyroidism</td></tr></tbody></table><p class=\"rationale-table-note\">Type II = antibody + cell. Type III = antibody + free antigen.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Type II is the upper right panel.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Is one kind of cell or receptor the target?” If yes, it is type II.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/overview-of-allergic-and-atopic-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Allergic and Atopic Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

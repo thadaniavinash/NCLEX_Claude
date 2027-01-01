@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000028",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 28,
+    "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 28: Transmission of HIV",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are routes of transmission? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Sharing of dishes and cutlery",
+            "correct": false
+          },
+          {
+            "text": "From mother to child during pregnancy, birth or breastfeeding",
+            "correct": true
+          },
+          {
+            "text": "Anal intercourse without a condom",
+            "correct": true
+          },
+          {
+            "text": "Sharing of needles and syringes",
+            "correct": true
+          },
+          {
+            "text": "Hugging or shaking hands",
+            "correct": false
+          },
+          {
+            "text": "Mosquito bites",
+            "correct": false
+          },
+          {
+            "text": "Vaginal intercourse without a condom",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is teaching a community group about the primary prevention of HIV infection.",
+        "explanation": "<p>Transmission requires contact of <b>infected blood, semen, vaginal or rectal secretions, or human milk</b> with a mucous membrane, damaged skin or the bloodstream. A person whose viral load stays undetectable does not transmit HIV through sexual contact (U = U).</p><p><b>Correct</b></p><ul><li>(Option 2) Without treatment, the virus is transmitted in about 15% to 45% of cases.</li><li>(Option 3) The rectal mucosa is thin and tears easily. This is the sexual activity with the highest risk.</li><li>(Option 4) Infected blood is injected directly into the vein.</li><li>(Option 7) The virus is present in semen and vaginal secretions. Another sexually transmitted infection increases the risk.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) HIV is not transmitted by saliva on objects.</li><li>(Option 5) Intact skin is an effective barrier.</li><li>(Option 6) HIV does not survive or multiply in insects.</li></ul><p class=\"rationale-table-title\"><b>Body fluids that transmit HIV: BBSV</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood</b><br>Shared needles, needle-stick injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Breast milk</b><br>Mother to infant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Semen</b><br>Including pre-seminal fluid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">V</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Vaginal and rectal secretions</b><br>Sexual contact, birth</td></tr></tbody></table><p class=\"rationale-table-note\">Not by sweat, tears, saliva, urine, coughing or insects.</p><p class=\"rationale-table-title\"><b>Levels of prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms, sterile injection equipment, pre-exposure prophylaxis, treatment that keeps the viral load undetectable</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV testing of people at risk and in every pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of opportunistic infections in people with HIV</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for two things: one of the four fluids, and a way into the body. If one is missing, there is no transmission.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

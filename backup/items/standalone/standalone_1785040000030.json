@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785040000030",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 30,
+    "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 30: Progression to AIDS",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate that the client now has AIDS? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A positive HIV antibody test",
+            "correct": false
+          },
+          {
+            "text": "Generalized lymphadenopathy",
+            "correct": false
+          },
+          {
+            "text": "Pneumocystis jirovecii pneumonia",
+            "correct": true
+          },
+          {
+            "text": "The CD4⁺ T-cell count at diagnosis",
+            "correct": false
+          },
+          {
+            "text": "Candidiasis of the esophagus",
+            "correct": true
+          },
+          {
+            "text": "The latest CD4⁺ T-cell count",
+            "correct": true
+          },
+          {
+            "text": "Kaposi sarcoma",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the chart of a client with untreated HIV infection.",
+        "explanation": "<p>AIDS is the advanced stage of HIV infection. It is defined by a <b>CD4⁺ count below 200 cells/µL</b> or by an <b>AIDS-defining illness</b>. Without treatment, it develops after a median of about 10 years. National case reporting in Canada uses the illness only, not the count.</p><p><b>Correct</b></p><ul><li>(Option 3) This opportunistic infection is an AIDS-defining illness.</li><li>(Option 5) Candida that extends into the esophagus is an AIDS-defining illness.</li><li>(Option 6) A count below 200 cells/µL meets the definition of AIDS.</li><li>(Option 7) This cancer is caused by human herpesvirus 8 and is an AIDS-defining illness.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This shows HIV <b>infection</b>. Most people with HIV do not have AIDS.</li><li>(Option 2) Enlarged lymph nodes are common in the early stages of HIV infection.</li><li>(Option 4) This count was below the range, but it was above 200 cells/µL.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hivcourse.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hivcourse.svg\" alt=\"Graph of the CD4 count and the viral load during acute infection, clinical latency and AIDS\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">AIDS begins where the blue line crosses 200.</figcaption></figure><p class=\"rationale-table-title\"><b>The lower the count, the rarer the organism</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">CD4⁺ count</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What can appear</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Above 500 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually no manifestations, or lymphadenopathy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">200 to 500 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Oral candidiasis, herpes zoster, pulmonary tuberculosis, bacterial pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Below 200 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumocystis pneumonia, esophageal candidiasis, toxoplasmosis, cryptococcal meningitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Below 50 cells/µL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cytomegalovirus retinitis, disseminated Mycobacterium avium complex</td></tr></tbody></table><p class=\"rationale-table-note\">Pneumocystis is now classified as a fungus. Many of these infections are reactivated, not new.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> HIV positive is not the same as AIDS. Look for a count below 200 or an illness that a healthy immune system would prevent.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/human-immunodeficiency-virus-hiv/human-immunodeficiency-virus-hiv-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Human Immunodeficiency Virus Infection</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">At diagnosis</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">6 years later</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Today</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>CD4 T-cell count</b><br>500–2000 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">430 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">290 cells/µL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">140 cells/µL</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lymphocytes</b><br>Male: 0.8–3.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.6 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.1 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.7 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>HIV-1 RNA (viral load)</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">32 000 copies/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">58 000 copies/mL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">310 000 copies/mL</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

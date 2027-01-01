@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000018",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 18,
+    "outcome": "Factors that impair the immune response"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 18: Manifestations that suggest an immunodeficiency",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest an immunodeficiency? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "One episode of acute otitis media that resolved",
+            "correct": false
+          },
+          {
+            "text": "Oral candidiasis that persists in a child aged 3 years",
+            "correct": true
+          },
+          {
+            "text": "Six colds during the first year in daycare",
+            "correct": false
+          },
+          {
+            "text": "Sneezing and itchy eyes every spring",
+            "correct": false
+          },
+          {
+            "text": "Two episodes of pneumonia within 1 year",
+            "correct": true
+          },
+          {
+            "text": "Chronic diarrhea with poor weight gain",
+            "correct": true
+          },
+          {
+            "text": "A brother who died of an infection in infancy",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing children at a community clinic.",
+        "explanation": "<p>Infections suggest an immunodeficiency when they are more frequent, more severe, longer or more unusual than expected.</p><p><b>Correct</b></p><ul><li>(Option 2) Candida after infancy, without a cause such as antibiotics, suggests a defect of the T cells.</li><li>(Option 5) Infections that are serious and recurrent are a warning sign.</li><li>(Option 6) Repeated intestinal infections cause malabsorption and growth faltering.</li><li>(Option 7) Many primary immunodeficiencies are inherited, often in an X-linked pattern.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A single common infection is not a warning sign.</li><li>(Option 3) Frequent, mild viral infections are expected when a young child meets new viruses.</li><li>(Option 4) This suggests allergic rhinitis.</li></ul><p class=\"rationale-table-title\"><b>Infections that SPUR further testing</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Severe</b><br>Sepsis, meningitis, hospital admission</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Persistent</b><br>Does not resolve with usual therapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Unusual</b><br>Pneumocystis, or Candida in an older child</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Recurrent</b><br>Two or more pneumonias in a year</td></tr></tbody></table><p class=\"rationale-table-note\">Early recognition is secondary prevention.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Common, mild and resolved = normal childhood. Severe, persistent, unusual, recurrent = SPUR.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/approach-to-the-patient-with-suspected-immunodeficiency\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Approach to the Patient With Suspected Immunodeficiency</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that impair the immune response). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

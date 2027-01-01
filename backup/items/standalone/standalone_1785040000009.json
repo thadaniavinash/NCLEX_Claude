@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000009",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 9,
+    "outcome": "The healing process by primary and secondary intention"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 9: Healing by secondary intention",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect during normal healing? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Black, leathery tissue that covers the base",
+            "correct": false
+          },
+          {
+            "text": "Beefy red, moist, granular tissue in the base",
+            "correct": true
+          },
+          {
+            "text": "A thin, hairline scar",
+            "correct": false
+          },
+          {
+            "text": "Thick, green exudate with a foul odour",
+            "correct": false
+          },
+          {
+            "text": "A longer healing time than that of a sutured incision",
+            "correct": true
+          },
+          {
+            "text": "New pink epithelium that advances from the edges",
+            "correct": true
+          },
+          {
+            "text": "A wound that becomes smaller as the edges contract",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a stage 3 pressure injury on the sacrum. The wound is healing by secondary intention.",
+        "explanation": "<p>In healing by <b>secondary intention</b>, tissue has been lost and the edges cannot be approximated. The wound fills with granulation tissue from the base, and then contracts and epithelializes.</p><p><b>Correct</b></p><ul><li>(Option 2) Granulation tissue contains new capillaries and fibroblasts. It bleeds easily because the capillaries are fragile.</li><li>(Option 5) A large defect needs much more new tissue.</li><li>(Option 6) Epithelial cells migrate inward over the granulation tissue.</li><li>(Option 7) Myofibroblasts pull the edges toward the centre.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is eschar (necrotic tissue). It shows that the tissue is dead, and healing cannot progress.</li><li>(Option 3) A large defect heals with a wide scar.</li><li>(Option 4) This suggests infection, which prolongs the inflammatory phase.</li></ul><p class=\"rationale-table-title\"><b>Phases of wound healing</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Time</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What is seen</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemostasis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minutes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Platelets and fibrin form a clot</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bleeding stops</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Inflammation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Up to about day 3 to 5</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neutrophils, then macrophages, clean the wound</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Erythema, edema, warmth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Proliferation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About day 3 to week 3</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibroblasts make collagen; new capillaries grow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Red granulation tissue, new epithelium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Remodelling</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Week 3 to 1 year or longer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Collagen is reorganized</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Scar becomes paler and flatter</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: “Healing Is Perfectly Regulated.” Large wounds stay longer in each phase.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-healing.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-healing.svg\" alt=\"A sutured wound and an open wound, a few days and several weeks after the injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right-hand side: the large defect fills from the base.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the colours: red = growing, yellow-green = infection or slough, black = dead.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The healing process by primary and secondary intention). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000015",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 15,
+    "outcome": "Types of hypersensitivity responses"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 15: Manifestations of serum sickness",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Urticarial rash",
+            "correct": true
+          },
+          {
+            "text": "Pain in several joints",
+            "correct": true
+          },
+          {
+            "text": "Stridor within 10 minutes of the first dose",
+            "correct": false
+          },
+          {
+            "text": "Fever",
+            "correct": true
+          },
+          {
+            "text": "Hemoglobinuria during a blood transfusion",
+            "correct": false
+          },
+          {
+            "text": "Enlarged lymph nodes",
+            "correct": true
+          },
+          {
+            "text": "Vesicles limited to the skin under a metal watch",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client who began a course of amoxicillin 9 days ago. The provider suspects serum sickness, a type III hypersensitivity reaction.",
+        "explanation": "<p>The antibodies need about <b>7 to 10 days</b> to form. They bind to the medication in the blood, and the complexes deposit in joints, skin and kidneys. The reaction usually resolves within 1 to 2 weeks after the medication is stopped.</p><p><b>Correct</b></p><ul><li>(Option 1) Immune complexes deposit in the small vessels of the skin.</li><li>(Option 2) Immune complexes deposit in the synovium (arthralgia).</li><li>(Option 4) Immune complexes activate complement, and inflammatory mediators enter the blood.</li><li>(Option 6) The immune response is active in the lymph nodes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This onset indicates a <b>type I</b> reaction.</li><li>(Option 5) This indicates acute hemolysis, a <b>type II</b> reaction.</li><li>(Option 7) This indicates allergic contact dermatitis, a <b>type IV</b> reaction.</li></ul><p class=\"rationale-table-title\"><b>Where the complexes settle</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Place</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Small vessels of the skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urticaria, palpable purpura</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Joints</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arthralgia, arthritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glomeruli</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Proteinuria, hematuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Whole body</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, lymphadenopathy</td></tr></tbody></table><p class=\"rationale-table-note\">Other type III disorders: systemic lupus erythematosus and poststreptococcal glomerulonephritis.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Type III is the lower left panel.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the clock: minutes = type I, days to weeks with fever and sore joints = type III, 1 to 3 days at the contact site = type IV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/drug-hypersensitivity\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Drug Hypersensitivity</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

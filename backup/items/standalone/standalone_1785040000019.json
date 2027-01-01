@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000019",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 19,
+    "outcome": "The meaning of an autoimmune disorder"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 19: Concept of autoimmunity",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about autoimmune disorders are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Periods of exacerbation and remission are common.",
+            "correct": true
+          },
+          {
+            "text": "Tolerance to self-antigens has been lost.",
+            "correct": true
+          },
+          {
+            "text": "The immune system attacks the body’s own tissues.",
+            "correct": true
+          },
+          {
+            "text": "The disorder can be transmitted to close contacts.",
+            "correct": false
+          },
+          {
+            "text": "The client’s immune system is unable to produce antibodies.",
+            "correct": false
+          },
+          {
+            "text": "Most of these disorders are more common in women.",
+            "correct": true
+          },
+          {
+            "text": "Genetic and environmental factors interact.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client who was told that the diagnosis is an autoimmune disorder.",
+        "explanation": "<p>The normal immune system tolerates the self and attacks the foreign. In an <b>autoimmune disorder</b>, this distinction fails. The damage occurs through type II, III or IV hypersensitivity, never through type I.</p><p><b>Correct</b></p><ul><li>(Option 1) The activity of the immune response changes over time, as in systemic lupus erythematosus.</li><li>(Option 2) Self-reactive lymphocytes are normally deleted or controlled by regulatory T cells.</li><li>(Option 3) Autoantibodies or self-reactive T lymphocytes recognize a self-antigen as foreign.</li><li>(Option 6) Sex hormones and genes on the X chromosome are thought to contribute.</li><li>(Option 7) HLA genes increase the susceptibility. Infection, ultraviolet light or smoking may trigger the disorder.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Autoimmune disorders are not infectious.</li><li>(Option 5) This describes an <b>immunodeficiency</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-tolerance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-tolerance.svg\" alt=\"Flow chart from genetic susceptibility and an environmental trigger to organ-specific and systemic disorders\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two conditions are needed: susceptibility and a trigger.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> AUTO = self. Too little immunity, or an infection that spreads, is a different disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/autoimmune-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: The meaning of an autoimmune disorder). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

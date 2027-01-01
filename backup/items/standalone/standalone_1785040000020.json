@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785040000020",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 20,
+    "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 20: Organ-specific and systemic autoimmune disorders",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following disorders are <b>organ specific</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Multiple sclerosis",
+            "correct": true
+          },
+          {
+            "text": "Hashimoto thyroiditis",
+            "correct": true
+          },
+          {
+            "text": "Rheumatoid arthritis",
+            "correct": false
+          },
+          {
+            "text": "Systemic lupus erythematosus",
+            "correct": false
+          },
+          {
+            "text": "Pernicious anemia",
+            "correct": true
+          },
+          {
+            "text": "Type 1 diabetes",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the classification of autoimmune disorders.",
+        "explanation": "<p>The location of the <b>self-antigen</b> decides the manifestations. An antigen in one organ causes an organ-specific disorder. An antigen that is found everywhere causes a systemic disorder.</p><p><b>Correct</b></p><ul><li>(Option 1) The target is the myelin of the central nervous system.</li><li>(Option 2) The target is the thyroid gland.</li><li>(Option 5) The targets are the parietal cells of the stomach and intrinsic factor.</li><li>(Option 6) The target is the beta cells of the pancreas.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The joints are affected most, but the disorder is systemic. It can also affect the lungs, the vessels and the eyes.</li><li>(Option 4) The targets are nuclear antigens, which are present in every cell with a nucleus. Many organs are affected.</li></ul><p class=\"rationale-table-title\"><b>Three autoimmune disorders compared</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Systemic lupus erythematosus</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Multiple sclerosis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hashimoto thyroiditis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Class</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Systemic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Organ specific</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Organ specific</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Target</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nuclear antigens such as double-stranded DNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myelin of the CNS</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thyroid peroxidase, thyroglobulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main mechanism</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Type III, with some type II</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (type IV), with B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (type IV) and autoantibodies (type II)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman of childbearing age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman aged 20 to 40</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Woman; more common with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Malar rash, arthritis, nephritis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Optic neuritis, paresthesia, spasticity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless goitre, hypothyroidism</td></tr></tbody></table><p class=\"rationale-table-note\">All three are more common in women.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Could I point to one organ?” The word “systemic” in lupus gives the answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/autoimmune-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

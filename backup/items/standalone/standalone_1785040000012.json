@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000012",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 12,
+    "outcome": "Types of hypersensitivity responses"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 12: Manifestations of anaphylaxis",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with anaphylaxis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Erythema and edema limited to the site of the sting",
+            "correct": false
+          },
+          {
+            "text": "Blood pressure of 76/42 mm Hg",
+            "correct": true
+          },
+          {
+            "text": "Generalized urticaria",
+            "correct": true
+          },
+          {
+            "text": "Stridor",
+            "correct": true
+          },
+          {
+            "text": "Crampy abdominal pain and vomiting",
+            "correct": true
+          },
+          {
+            "text": "Vesicles that appear 2 days later",
+            "correct": false
+          },
+          {
+            "text": "Wheezing",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who was stung by a wasp 10 minutes ago.",
+        "explanation": "<p>Anaphylaxis is a <b>systemic type I hypersensitivity reaction</b>. Two or more body systems are usually affected within minutes to a few hours. Hypotension alone after a known allergen is enough to suspect it.</p><p><b>Correct</b></p><ul><li>(Option 2) Widespread vasodilation and leakage of plasma cause distributive shock.</li><li>(Option 3) Plasma leaks into the dermis. Skin findings are common, but they are absent in some clients.</li><li>(Option 4) Laryngeal edema narrows the upper airway.</li><li>(Option 5) The smooth muscle of the intestine contracts.</li><li>(Option 7) Histamine and leukotrienes constrict the bronchi.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>local</b> reaction.</li><li>(Option 6) A delay of days suggests a type IV reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-anaph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-anaph.svg\" alt=\"Flow chart from re-exposure to an allergen to bronchospasm, vasodilation, shock and airway obstruction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The same mediators act on every organ that contains mast cells.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count the systems: skin, airway, circulation, intestine. Findings far from the sting mean that the reaction is systemic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/anaphylaxis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anaphylaxis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

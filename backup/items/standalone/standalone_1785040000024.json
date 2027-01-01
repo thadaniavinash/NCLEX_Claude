@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000024",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 24,
+    "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 24: Risk factors for multiple sclerosis",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are risk factors for this disorder? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          },
+          {
+            "text": "A sister with MS",
+            "correct": true
+          },
+          {
+            "text": "Onset after 70 years of age",
+            "correct": false
+          },
+          {
+            "text": "Childhood in a temperate climate, such as in Canada",
+            "correct": true
+          },
+          {
+            "text": "Previous infectious mononucleosis",
+            "correct": true
+          },
+          {
+            "text": "Low vitamin D level",
+            "correct": true
+          },
+          {
+            "text": "Male sex",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the health history of a client who was recently diagnosed with multiple sclerosis (MS).",
+        "explanation": "<p>The cause of MS is not known. The current view is that an <b>environmental trigger</b> activates self-reactive lymphocytes in a person with a <b>genetic susceptibility</b>. These cells cross the blood-brain barrier and attack myelin.</p><p><b>Correct</b></p><ul><li>(Option 1) Smoking increases the risk and is also associated with faster progression. It can be changed.</li><li>(Option 2) The risk is higher in first-degree relatives, but MS is not inherited in a simple pattern.</li><li>(Option 4) MS is more common far from the equator. Canada has one of the highest rates in the world.</li><li>(Option 5) Infection with Epstein-Barr virus is strongly associated with MS.</li><li>(Option 6) Less exposure to sunlight lowers vitamin D, which helps to regulate the immune system.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The onset is usually between 20 and 40 years.</li><li>(Option 7) Women are affected about two to three times as often as men.</li></ul><p class=\"rationale-table-title\"><b>Risk factors for MS: MYELIN</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Mononucleosis</b><br>Epstein-Barr virus infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">Y</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Young adult</b><br>Onset at 20 to 40 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Equator: far away</b><br>Temperate climate, little sunlight, low vitamin D</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ladies</b><br>Women more often than men</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Inherited susceptibility</b><br>HLA genes, an affected relative</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nicotine</b><br>Cigarette smoking: a modifiable risk factor</td></tr></tbody></table><p class=\"rationale-table-note\">Primary prevention: not smoking.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the typical client: a young woman in a northern country. Options that contradict this picture are distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Sclerosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

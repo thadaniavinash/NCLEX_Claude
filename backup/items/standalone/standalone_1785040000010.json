@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000010",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 10,
+    "outcome": "Factors that delay healing"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 10: Risk factors for delayed healing",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk of delayed wound healing? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Smoking of 20 cigarettes a day",
+            "correct": true
+          },
+          {
+            "text": "Type 2 diabetes with persistent hyperglycemia",
+            "correct": true
+          },
+          {
+            "text": "Long-term corticosteroid therapy",
+            "correct": true
+          },
+          {
+            "text": "Age of 24 years",
+            "correct": false
+          },
+          {
+            "text": "Body mass index of 23 kg/m²",
+            "correct": false
+          },
+          {
+            "text": "Low intake of protein and vitamin C",
+            "correct": true
+          },
+          {
+            "text": "Peripheral artery disease",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health history of a client who will have abdominal surgery.",
+        "explanation": "<p>Healing needs four things: <b>oxygen, nutrients, working immune cells and a clean wound</b>. A factor that removes one of them delays healing.</p><p><b>Correct</b></p><ul><li>(Option 1) Nicotine constricts the vessels, and carbon monoxide displaces oxygen from hemoglobin.</li><li>(Option 2) High glucose impairs the neutrophils. Microvascular disease reduces the supply of oxygen.</li><li>(Option 3) Corticosteroids suppress inflammation, the activity of fibroblasts and the synthesis of collagen.</li><li>(Option 6) Both are needed to make collagen.</li><li>(Option 7) Ischemic tissue lacks oxygen, nutrients and leukocytes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Healing slows with <b>advanced</b> age.</li><li>(Option 5) This is in the normal range. Obesity and undernutrition delay healing.</li></ul><p class=\"rationale-table-title\"><b>Why the wound DIDN’T HEAL</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diabetes</b><br>Hyperglycemia, microvascular disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Infection</b><br>Keeps the wound in the inflammatory phase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Drugs</b><br>Corticosteroids, chemotherapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nutrition</b><br>Low protein, vitamin C or zinc</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tissue necrosis</b><br>Dead tissue blocks new tissue</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hypoxia</b><br>Smoking, arterial disease, anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Excess tension</b><br>Obesity, coughing, edema</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Another wound or illness</b><br>Competes for nutrients; kidney disease, cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low temperature</b><br>Constricts the vessels</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each factor ask: “Does it reduce oxygen, food or defence?” If it does none of these, leave it out.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that delay healing). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

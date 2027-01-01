@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000021",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 21,
+    "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 21: Manifestations of systemic lupus erythematosus",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Erythema over the cheeks and nose that spares the nasolabial folds",
+            "correct": true
+          },
+          {
+            "text": "Pain and swelling in the small joints of both hands",
+            "correct": true
+          },
+          {
+            "text": "Sharp chest pain on inspiration",
+            "correct": true
+          },
+          {
+            "text": "Foamy urine",
+            "correct": true
+          },
+          {
+            "text": "Thickened, tight skin of the fingers and face",
+            "correct": false
+          },
+          {
+            "text": "Ulcers on the hard palate",
+            "correct": true
+          },
+          {
+            "text": "Silvery scales over the elbows and knees",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client aged 26 years with suspected systemic lupus erythematosus (SLE).",
+        "explanation": "<p>Autoantibodies bind to nuclear antigens that are released from dying cells. The <b>immune complexes</b> deposit in the skin, joints, kidneys and serous membranes (type III). Antibodies against blood cells (type II) cause cytopenias.</p><p><b>Correct</b></p><ul><li>(Option 1) The malar (butterfly) rash is the hallmark. Sunlight makes it worse.</li><li>(Option 2) Joint symptoms occur in about 90% of clients. The joints are usually not eroded.</li><li>(Option 3) Inflammation of the serous membranes causes pleuritis or pericarditis.</li><li>(Option 4) Foam suggests proteinuria from lupus nephritis.</li><li>(Option 6) Oral ulcers are common and often painless.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This is the typical finding in <b>systemic sclerosis</b> (scleroderma).</li><li>(Option 7) This is the typical finding in <b>psoriasis</b>.</li></ul><p class=\"rationale-table-title\"><b>Manifestations of SLE: SOAP BRAIN MD</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Serositis</b><br>Pleuritis, pericarditis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oral ulcers</b><br>Often painless, on the palate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Arthritis</b><br>Two or more joints, usually without erosion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Photosensitivity</b><br>Rash after exposure to sunlight</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood disorders</b><br>Anemia, leukopenia, thrombocytopenia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Renal disorder</b><br>Proteinuria, red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Antinuclear antibodies</b><br>Positive in more than 95%</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immunologic tests</b><br>Anti-dsDNA, anti-Smith</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Neurologic disorder</b><br>Seizures, psychosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Malar rash</b><br>Butterfly over cheeks and nose</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Discoid rash</b><br>Round, scarring plaques</td></tr></tbody></table><p class=\"rationale-table-note\">The letters MD stand for the two rashes: Malar and Discoid.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Lupus affects many systems. Choose widely, but reject the hallmark of another skin disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/autoimmune-rheumatic-disorders/systemic-lupus-erythematosus-sle\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Systemic Lupus Erythematosus</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

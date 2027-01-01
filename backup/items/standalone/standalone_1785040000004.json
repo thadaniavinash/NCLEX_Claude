@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785040000004",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 4,
+    "outcome": "Diagnostic tests of inflammation and immunity"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 4: Laboratory evidence of acute inflammation",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following results are consistent with acute bacterial inflammation? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Neutrophil count",
+            "correct": true
+          },
+          {
+            "text": "Erythrocyte sedimentation rate",
+            "correct": true
+          },
+          {
+            "text": "Hemoglobin",
+            "correct": false
+          },
+          {
+            "text": "Eosinophil count",
+            "correct": false
+          },
+          {
+            "text": "White blood cell count",
+            "correct": true
+          },
+          {
+            "text": "C-reactive protein",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a female client with fever and pain in the right lower quadrant of the abdomen.",
+        "explanation": "<p>These tests are <b>sensitive but not specific</b>. They show that inflammation is present. They do not show where it is or what causes it.</p><p><b>Correct</b></p><ul><li>(Option 1) Neutrophilia is typical of a bacterial infection.</li><li>(Option 2) A higher level of fibrinogen makes the red blood cells stack together and sink faster.</li><li>(Option 5) The bone marrow releases more leukocytes in response to cytokines (leukocytosis).</li><li>(Option 6) Interleukin-6 makes the liver produce more CRP within hours.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The result is within the reference range and is not a marker of acute inflammation.</li><li>(Option 4) The result is within the reference range. A high count suggests an allergic or parasitic disorder.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-tests.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-tests.svg\" alt=\"Flow chart from macrophages to interleukin-6, the liver, C-reactive protein and fibrinogen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One cytokine, two tests.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Compare each result with its range first. A normal result is never evidence of a disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/biology-of-the-immune-system/molecular-components-of-the-immune-system\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Molecular Components of the Immune System</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">17.2 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Neutrophils, absolute</b><br>2.0–7.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.1 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Eosinophils</b><br>0–0.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.2 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Female: 123–157 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>C-reactive protein</b><br>≤ 10 mg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">124 mg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Erythrocyte sedimentation rate (ESR)</b><br>Female: 0–20 mm/h</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">46 mm/h</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Diagnostic tests of inflammation and immunity). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

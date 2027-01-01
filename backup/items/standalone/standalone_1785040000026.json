@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000026",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 26,
+    "outcome": "Primary and secondary immunodeficiencies, including HIV infection and AIDS"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 26: Secondary immunodeficiency",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients have a <b>secondary</b> immunodeficiency? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A child with DiGeorge syndrome",
+            "correct": false
+          },
+          {
+            "text": "A client with HIV infection",
+            "correct": true
+          },
+          {
+            "text": "A client with multiple myeloma",
+            "correct": true
+          },
+          {
+            "text": "A boy with X-linked agammaglobulinemia",
+            "correct": false
+          },
+          {
+            "text": "A client with nephrotic syndrome",
+            "correct": true
+          },
+          {
+            "text": "An infant with severe combined immunodeficiency (SCID)",
+            "correct": false
+          },
+          {
+            "text": "A client who takes immunosuppressants after a kidney transplant",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing clients with an immunodeficiency.",
+        "explanation": "<p>A <b>primary</b> immunodeficiency is genetic: the immune system was never complete. A <b>secondary</b> immunodeficiency is acquired: a disease, a medication or undernutrition damages a normal immune system. Secondary forms are much more common.</p><p><b>Correct</b></p><ul><li>(Option 2) The virus destroys CD4⁺ T lymphocytes that were normal before the infection.</li><li>(Option 3) The malignant plasma cells crowd out the cells that produce normal antibodies.</li><li>(Option 5) IgG is lost in the urine.</li><li>(Option 7) The medications suppress the T lymphocytes on purpose.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A deletion on chromosome 22 prevents normal development of the thymus. It is <b>primary</b>.</li><li>(Option 4) A mutation stops the development of B lymphocytes. It is <b>primary</b>.</li><li>(Option 6) SCID is caused by a genetic mutation. It is <b>primary</b>.</li></ul><p class=\"rationale-table-title\"><b>Primary immunodeficiencies: what is missing?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Missing</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical manifestations</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Selective IgA deficiency (the most common)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">IgA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often none; sinus and intestinal infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">X-linked agammaglobulinemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Boys: bacterial infections after about 6 months, very small tonsils</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">DiGeorge syndrome</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells (small thymus)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypocalcemia, congenital heart defects, distinct facial features</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe combined immunodeficiency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">T cells, with absent or ineffective B cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe infections in the first months of life</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Common variable immunodeficiency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Antibodies</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recurrent sinusitis and pneumonia, usually from age 20 to 40</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Primary = Programmed in the genes. Secondary = Something else caused it.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Was the immune system normal before?” Yes = secondary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/immunodeficiency-disorders/overview-of-immunodeficiency-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Immunodeficiency Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Primary and secondary immunodeficiencies, including HIV infection and AIDS). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

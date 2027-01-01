@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000023",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 23,
+    "outcome": "Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 23: Manifestations of multiple sclerosis",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hyperactive deep tendon reflexes",
+            "correct": true
+          },
+          {
+            "text": "Loss of vision in one eye with pain on movement of the eye",
+            "correct": true
+          },
+          {
+            "text": "Weakness that is worse after a hot bath",
+            "correct": true
+          },
+          {
+            "text": "Tremor at rest with a shuffling gait",
+            "correct": false
+          },
+          {
+            "text": "Ascending weakness with absent reflexes",
+            "correct": false
+          },
+          {
+            "text": "Urinary urgency",
+            "correct": true
+          },
+          {
+            "text": "Tingling in the legs that lasted 2 weeks and then resolved",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client aged 31 years with suspected multiple sclerosis (MS).",
+        "explanation": "<p>In MS, immune cells destroy the <b>myelin of the central nervous system</b> in scattered plaques. The manifestations are separated in time and in place, because each plaque affects a different pathway.</p><p><b>Correct</b></p><ul><li>(Option 1) The upper motor neurons in the CNS are affected, which also causes spasticity.</li><li>(Option 2) Optic neuritis is often the first manifestation.</li><li>(Option 3) Heat slows conduction in demyelinated axons (Uhthoff phenomenon).</li><li>(Option 6) Plaques in the spinal cord disturb the control of the bladder.</li><li>(Option 7) Paresthesia with remission is typical of the relapsing-remitting pattern.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) These findings indicate <b>Parkinson disease</b>. The tremor of MS occurs with movement (intention tremor).</li><li>(Option 5) These findings indicate <b>Guillain-Barré syndrome</b>, which affects the peripheral nerves.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-myelin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-myelin.svg\" alt=\"A healthy axon with myelin, and an axon that has lost its myelin and conducts poorly\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Plaques slow or block the impulse.</figcaption></figure><p class=\"rationale-table-title\"><b>Find the plaque</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site of the plaque</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Optic nerve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painful loss of vision in one eye</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brainstem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diplopia, nystagmus, vertigo</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cerebellum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ataxia, intention tremor, scanning speech</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spastic weakness, paresthesia, urinary urgency, constipation</td></tr></tbody></table><p class=\"rationale-table-note\">Lhermitte sign: an electric sensation down the spine when the neck is flexed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> MS = central: reflexes up, muscle tone up. Reflexes that are absent point to the peripheral nerves.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/neurologic-disorders/demyelinating-disorders/multiple-sclerosis-ms\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Sclerosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Autoimmune disorders: SLE, multiple sclerosis and Hashimoto thyroiditis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000013",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 13,
+    "outcome": "Types of hypersensitivity responses"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 13: Pathogenesis of type I hypersensitivity",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements explain the reaction? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Sensitized T lymphocytes needed 2 days to reach the site.",
+            "correct": false
+          },
+          {
+            "text": "Immune complexes deposited in the blood vessels.",
+            "correct": false
+          },
+          {
+            "text": "IgE attached to the surface of mast cells.",
+            "correct": true
+          },
+          {
+            "text": "The first exposure sensitized the immune system.",
+            "correct": true
+          },
+          {
+            "text": "The allergen linked the IgE molecules on re-exposure.",
+            "correct": true
+          },
+          {
+            "text": "Mast cells released histamine and leukotrienes.",
+            "correct": true
+          },
+          {
+            "text": "IgG bound to antigens on the surface of red blood cells.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client who developed anaphylaxis after eating peanuts. The client states, “I ate peanuts last year and nothing happened.”",
+        "explanation": "<p>A type I reaction needs <b>two exposures</b>. The first produces IgE. The next releases the mediators within minutes. Common triggers are foods, insect venom, medications and latex.</p><p><b>Correct</b></p><ul><li>(Option 3) The mast cells then carried the antibody and waited for the next exposure.</li><li>(Option 4) B lymphocytes made IgE against the peanut protein. Sensitization causes no symptoms.</li><li>(Option 5) Cross-linking of IgE is the trigger for degranulation.</li><li>(Option 6) These mediators cause vasodilation, vascular leakage, bronchospasm and mucus secretion.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of a <b>type IV</b> reaction.</li><li>(Option 2) This is the mechanism of a <b>type III</b> reaction.</li><li>(Option 7) This is the mechanism of a <b>type II</b> reaction.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata4-hyper.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata4-hyper.svg\" alt=\"Four panels: IgE on a mast cell, antibodies on a red blood cell, immune complexes in a vessel wall, and T cells with a macrophage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The wrong options belong to the other three panels.</figcaption></figure><p class=\"rationale-table-title\"><b>Types I to IV: ACID</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Anaphylactic and Atopic (type I)</b><br>IgE: anaphylaxis, allergic rhinitis, allergic asthma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Cytotoxic (type II)</b><br>IgG or IgM on a cell: ABO transfusion reaction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immune complex (type III)</b><br>Serum sickness, systemic lupus erythematosus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Delayed (type IV)</b><br>T cells: contact dermatitis, tuberculin skin test</td></tr></tbody></table><p class=\"rationale-table-note\">Put the letters in order: I, II, III, IV.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Write ACID on your note board before you read the options. It solves most hypersensitivity questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/immunology-allergic-disorders/allergic-autoimmune-and-other-hypersensitivity-disorders/overview-of-allergic-and-atopic-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Allergic and Atopic Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Types of hypersensitivity responses). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

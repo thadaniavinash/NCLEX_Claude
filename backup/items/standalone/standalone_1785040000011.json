@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785040000011",
+  "set": {
+    "id": "set_1021_u4_sata",
+    "order": 11,
+    "outcome": "Factors that delay healing"
+  },
+  "unit": "Unit 4 (Inflammation and Immune Disorders)",
+  "draft": true,
+  "title": "Unit 4 SATA 11: Manifestations of impaired healing",
+  "topic": "Unit 4 (Inflammation and Immune Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate that healing is impaired? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Edges that are dry and approximated",
+            "correct": false
+          },
+          {
+            "text": "Pain at the incision that is increasing each day",
+            "correct": true
+          },
+          {
+            "text": "Slight pruritus along the incision",
+            "correct": false
+          },
+          {
+            "text": "A firm ridge under the incision",
+            "correct": false
+          },
+          {
+            "text": "New purulent drainage",
+            "correct": true
+          },
+          {
+            "text": "Erythema that has spread 4 cm from the edges since yesterday",
+            "correct": true
+          },
+          {
+            "text": "Separation of the edges over 3 cm",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing an abdominal incision on the sixth day after surgery.",
+        "explanation": "<p>Normal inflammation <b>peaks early and then fades</b>. By day 6 the wound should be in the proliferative phase. Signs that increase at this time suggest infection or a wound that is failing.</p><p><b>Correct</b></p><ul><li>(Option 2) Pain from a healing wound decreases.</li><li>(Option 5) Pus indicates a bacterial infection.</li><li>(Option 6) Increasing erythema after the first days suggests infection, not normal inflammation.</li><li>(Option 7) This is dehiscence. It is most common about 5 to 10 days after surgery, before the collagen is strong.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the expected finding.</li><li>(Option 3) Mild pruritus is common during proliferation.</li><li>(Option 4) A healing ridge is new collagen. It is expected from about day 5 to 9. Its <b>absence</b> is a concern.</li></ul><p class=\"rationale-table-title\"><b>Incision on day 6: expected or not?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Expected</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Impaired healing</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythema</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Narrow line at the edges, fading</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spreading, warm</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Drainage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, or scant and serous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Purulent, or a sudden gush of pink fluid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Edges</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Approximated, firm ridge beneath</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Separated (dehiscence) or soft, without a ridge</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreasing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increasing</td></tr></tbody></table><p class=\"rationale-table-note\">A sudden gush of serosanguineous fluid can announce dehiscence.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at the trend, not only at the sign. Better each day = healing. Worse each day = problem.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/lacerations\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Lacerations (wound healing)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 4 (Inflammation and Immune Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 4 SATA set (learning outcome: Factors that delay healing). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T23:00:00.000Z"
+  },
+  "isStandalone": true
+}
