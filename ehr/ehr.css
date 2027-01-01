@@ -233,6 +233,16 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .ehr-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
 .ehr-brand-name { font-family: 'Outfit', 'Inter', sans-serif; font-weight: 600; font-size: 16px; display: block; }
 .ehr-brand-sub { font-size: 11px; color: #b9d4ea; display: block; }
+/* Pages outside a chart: the light top bar of every site on the platform */
+.site-logo { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 9px; background: #fff; color: #002f5c; }
+.site-logo svg { width: 20px; height: 20px; }
+.site-top { background: var(--surface); color: var(--text); border-bottom: 1px solid var(--border-subtle); }
+.site-top .ehr-brand { color: inherit; gap: 12px; }
+.site-top .ehr-brand-name { font-size: 18px; font-weight: 700; line-height: 1.2; color: var(--brand-text-strong); }
+.site-top .ehr-brand-sub { font-size: 12px; font-weight: 500; color: var(--text-subtle); }
+.site-top .site-logo { background: var(--brand-deep); color: #fff; }
+.site-top .ehr-assignment, .site-top .ehr-saved { color: var(--text-secondary); }
+.site-top-actions { margin-left: auto; display: flex; }
 .ehr-assignment { flex: 1 1 220px; font-size: 13px; color: #dbe8f3; }
 .ehr-clock { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
 .ehr-clock-time { display: flex; flex-direction: column; }
@@ -417,6 +427,8 @@ dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
     flex: none; flex-direction: row; overflow-x: auto; border-right: 0; border-bottom: 1px solid var(--border);
     padding: 8px; gap: 4px; position: sticky; top: 0; z-index: 5;
   }
+  .site-top { flex-wrap: nowrap; }
+  .site-top .ehr-assignment, .site-top .ehr-saved { display: none; }
   .ehr-nav-title { display: none; }
   .ehr-nav-group { flex-direction: row; gap: 4px; }
   .ehr-nav-group + .ehr-nav-group { margin-top: 0; padding-left: 4px; border-left: 1px solid var(--border); }
@@ -424,6 +436,10 @@ dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
   .ehr-main { padding: 18px 14px 40px; }
   .grid-2, .choice-grid { grid-template-columns: minmax(0, 1fr); }
   .note { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .site-top .ehr-brand-name { display: none; }
+  .site-top .ehr-brand-sub { font: 700 16px/1.2 'Outfit', 'Inter', sans-serif; color: var(--brand-text-strong); }
 }
 @media print {
   .ehr-top, .ehr-nav { display: none; }

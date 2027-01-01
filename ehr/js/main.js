@@ -145,7 +145,7 @@ async function renderLanding() {
   const cards = list.map(({ scenario: s, hidden }) => `<section class="card scenario-card"><div><h2>${escapeHTML(s.title)}${hidden ? ' <span class="mine-tag">Hidden from students</span>' : ''}</h2><p class="ehr-muted">${escapeHTML(s.course || '')} · ${escapeHTML(s.summary || '')}</p></div>
         <div class="link-row"><a class="btn btn-primary" href="?case=${encodeURIComponent(s.id)}">Open</a>${author ? `<a class="btn btn-quiet" href="?case=${encodeURIComponent(s.id)}&run=1">Run this assignment</a>` : ''}</div></section>`);
   document.getElementById('app').innerHTML = `
-    <header class="ehr-top"><span class="ehr-brand"><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR</span></span></span></header>
+    ${siteTopHTML('Simulated EHR')}
     <main class="page-narrow" id="ehr-main">
       <h1>Simulated EHR</h1>
       <section class="card"><h2>New here? Watch how it works</h2><p>A narrated walkthrough of one full shift: reading the chart, charting, medications, the call to the provider, the checkpoints and finishing the shift (about 20 minutes, with speed controls and chapters).</p>
@@ -157,6 +157,7 @@ async function renderLanding() {
       ${open || author ? cards.join('') || '<p>No scenarios yet.</p>' : ''}
       ${isAdminLoggedIn || isLocalhost() ? '<section class="card"><h2>Instructor</h2><p>Open your students’ submission files, score them against the answer key and rate the written work.</p><div class="link-row"><a class="btn btn-quiet" href="?review=1">Review submissions</a></div></section>' : ''}
     </main>`;
+  mountSiteBar();
   document.getElementById('join-form').addEventListener('submit', e => {
     e.preventDefault();
     const code = normaliseCode(e.target.code.value);

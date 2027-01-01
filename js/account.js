@@ -55,6 +55,41 @@ function renderAccountButton() {
   show('signin', !isAdminLoggedIn && document.getElementById('app-shell').dataset.area === 'studio');
 }
 
+// The "Apps" menu in the top bar (js/site-bar.js). Drawn again only when who is looking, or where, changes.
+let appsMenuDrawnFor = '';
+function renderAppsMenu() {
+  const shell = document.getElementById('app-shell');
+  const inStudio = shell.dataset.area === 'studio';
+  const key = `${inStudio}/${isAuthorPreview()}`;
+  if (key === appsMenuDrawnFor) return;
+  appsMenuDrawnFor = key;
+  SiteBar.mount(document.getElementById('apps-menu'), { app: 'nclex', author: isAuthorPreview(), backToStudio: false, inStudio });
+}
+
+// From a studio page to the same thing as students see it: another app in the same tab, or NCLEX prep here.
+function viewAsStudent() {
+  const view = currentShellView();
+  const url = { access: Platform.HOME, labs: `${Platform.LABS_SITE}labs/`, values: Platform.VALUES, ehr: Platform.EHR, ehredit: Platform.EHR }[view];
+  if (url) window.location.assign(url);
+  else switchView('home');
+}
+
+// The author signed out in another tab: the studio asks to sign in, and the preview becomes a student's page.
+function onAuthorSignedOutElsewhere() {
+  applyAdminState();
+  const view = currentShellView();
+  if (SHELL_VIEWS[view] === 'studio') switchView(view);
+  else if (view === 'editor') showToast('You signed out in another tab. Sign in there again to save your changes here.', 'error');
+  else if (view !== 'signin') window.location.reload();
+}
+
+// The author signed in in another tab while this one shows the sign-in page.
+async function onAuthorSignedInElsewhere() {
+  if (currentShellView() !== 'signin') return;
+  await restoreAdminSession();
+  if (isAdminLoggedIn) finishSignIn('Signed in.');
+}
+
 function setAccountMenuOpen(open) {
   const btn = document.getElementById('account-btn');
   const menu = document.getElementById('account-menu');
@@ -75,7 +110,7 @@ function setAccountMenuOpen(open) {
 function onAccountMenuAction(action) {
   setAccountMenuOpen(false);
   if (action === 'progress') switchView('progress');
-  else if (action === 'home') switchView('home');
+  else if (action === 'home') viewAsStudent();
   else if (action === 'studio') switchView('overview');
   else if (action === 'signin') openSignIn(currentShellView() || 'overview');
   else if (action === 'signout') {
@@ -116,19 +151,19 @@ function showSignInMode(mode) {
 
 function openSignIn(returnView, mode) {
   signinReturnView = returnView || 'overview';
+  Platform.author.listen(); // signing in in another tab signs this one in too
   const stats = document.getElementById('signin-side-stats');
   if (stats && typeof caseStudies !== 'undefined' && caseStudies.length) {
     stats.textContent = `${caseStudies.length} case studies and ${standaloneQuestions.length} stand-alone questions in the bank.`;
   }
   showSignInMode(mode || 'signin');
-  document.title = `Sign in · ${APP_NAME}`;
+  document.title = `Sign in · Authoring studio · ${APP_NAME}`;
   switchView('signin');
 }
 
 function finishSignIn(message) {
   document.getElementById('signin-password').value = '';
   showToast(message, 'success');
-  document.title = `${APP_NAME} · ${APP_TAGLINE}`;
   applyAdminState();
   switchView(signinReturnView === 'signin' ? 'overview' : signinReturnView);
 }
@@ -244,7 +279,9 @@ function initAccount() {
   });
   document.querySelectorAll('[data-brand-home]').forEach(a => a.addEventListener('click', e => {
     e.preventDefault();
-    const inStudio = a.closest('#app-shell') && document.getElementById('app-shell').dataset.area === 'studio';
-    switchView(inStudio ? 'overview' : 'home');
+    switchView('home');
   }));
+  // The logo leads to the landing page of the whole platform.
+  document.querySelectorAll('[data-platform-home]').forEach(a => { a.href = Platform.HOME; });
+  document.querySelectorAll('[data-student-view]').forEach(b => b.addEventListener('click', viewAsStudent));
 }

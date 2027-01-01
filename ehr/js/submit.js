@@ -149,7 +149,7 @@ function buildSubmissionPdf(payload) {
   const showResults = s.debrief !== 'never';
   const hideCp = checkpointMode() === 'exam';
   const result = scoreShift();
-  const doc = new PdfDoc({ title: `${s.title} · ${st.name}`, footer: `${EHR_APP_NAME} · Simulated EHR · ${st.name} · ${s.title}` });
+  const doc = new PdfDoc({ title: `${s.title} · ${st.name}`, footer: `Simulated EHR · ${st.name} · ${s.title}` });
   doc.text(`${EHR_APP_NAME} · Simulated EHR`, { size: 9, color: [0.39, 0.45, 0.55], after: 2 });
   doc.heading('Shift submission', 1);
   doc.pairs([

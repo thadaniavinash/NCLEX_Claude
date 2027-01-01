@@ -25,6 +25,7 @@
    A class code of the EHR has six characters and never starts with one of those letters. */
 
 window.Platform = (function () {
+  const NAME = 'Virtual Experiential Learning for Nurses'; // the one name on every site
   const PUBLIC_HOME = 'https://thadaniavinash.github.io/';
   // Beside the other sites (GitHub Pages, or a local copy with the same folders): that place. Otherwise
   // (the studio on a local server) the published site.
@@ -104,6 +105,65 @@ window.Platform = (function () {
     if (!loaded.settings.appsChosen) return app !== 'nclex';
     return visibleApps(loaded).includes(app);
   }
+
+  /* ---------- The author's sign-in, shared by every open tab ----------
+     js/auth.js signs in and keeps the tokens in this tab's sessionStorage. Tabs pass them to each other over a
+     BroadcastChannel, never through localStorage: a new tab of any site on the platform is signed in while
+     another signed-in tab is open, and closing them all signs out (the author also uses classroom computers).
+     localStorage holds only the fact that someone signed in here, so that students' pages never wait or listen. */
+  const author = (function () {
+    const KEY = 'nclex_admin_session';
+    const FLAG = 'cjl_author_here';
+    const WAIT_MS = 400;
+    const listeners = [];
+    let channel = null;
+    let waiting = [];
+    let finding = null;
+    const flagged = () => { try { return localStorage.getItem(FLAG) === '1'; } catch (e) { return false; } };
+    const setFlag = on => { try { if (on) localStorage.setItem(FLAG, '1'); else localStorage.removeItem(FLAG); } catch (e) { /* storage blocked */ } };
+    function read() {
+      try { const s = JSON.parse(sessionStorage.getItem(KEY) || 'null'); return s && s.access_token ? s : null; } catch (e) { return null; }
+    }
+    function keep(session) {
+      try { if (session) sessionStorage.setItem(KEY, JSON.stringify(session)); else sessionStorage.removeItem(KEY); } catch (e) { /* this page only */ }
+    }
+    const notify = what => listeners.forEach(f => f(what));
+    function listen() {
+      if (channel || typeof BroadcastChannel !== 'function') return channel;
+      channel = new BroadcastChannel('cjl_author');
+      channel.onmessage = e => {
+        const m = e.data || {};
+        const mine = read();
+        if (m.type === 'ask' && mine) channel.postMessage({ type: 'session', session: mine });
+        else if (m.type === 'session' && m.session) {
+          if (waiting.length) { waiting.forEach(f => f(m.session)); waiting = []; return; }
+          if (!mine) notify('signed-in');
+          else if (m.session.expires_at > mine.expires_at) { keep(m.session); notify('renewed'); }
+        } else if (m.type === 'signed-out') { finding = null; if (mine) { keep(null); notify('signed-out'); } }
+      };
+      return channel;
+    }
+    // The session of another open tab, or null.
+    function ask() {
+      if (!flagged() || !listen()) return Promise.resolve(null);
+      return new Promise(resolve => {
+        const timer = setTimeout(() => { waiting = waiting.filter(f => f !== got); resolve(null); }, WAIT_MS);
+        const got = s => { clearTimeout(timer); resolve(s); };
+        waiting.push(got);
+        channel.postMessage({ type: 'ask' });
+      });
+    }
+    // This tab's session, or one taken over from another tab.
+    function find() {
+      const mine = read();
+      if (mine) { listen(); return Promise.resolve(mine); }
+      if (!finding) finding = ask().then(s => { if (s) keep(s); else finding = null; return s; });
+      return finding;
+    }
+    function save(session) { keep(session); setFlag(true); if (listen()) channel.postMessage({ type: 'session', session }); }
+    function signOut() { finding = null; keep(null); if (flagged() && listen()) channel.postMessage({ type: 'signed-out' }); setFlag(false); }
+    return { read, find, ask, save, signOut, forget: () => { finding = null; keep(null); }, listen, onChange: f => listeners.push(f) };
+  })();
 
   /* ---------- Codes ---------- */
 
@@ -217,6 +277,6 @@ window.Platform = (function () {
     });
   }
 
-  return { PUBLIC_HOME, HOME, NCLEX, EHR, LABS_SITE, VALUES, DB_URL, DB_KEY, APPS, VALUES_LIST_ID,
+  return { NAME, author, PUBLIC_HOME, HOME, NCLEX, EHR, LABS_SITE, VALUES, DB_URL, DB_KEY, APPS, VALUES_LIST_ID,
     normalise, load, visibleApps, startPageOpen, codeBody, code, parseCode, shareUrl, loadLabs, applyLabSettings, resolve, bindCodeForm };
 })();

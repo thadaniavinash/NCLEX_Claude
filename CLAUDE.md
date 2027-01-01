@@ -359,6 +359,15 @@ lab, and one authoring site for everything. Plan and mock-ups approved by the us
   all hashed from ids, nothing stored. EHR class codes (6 characters) never start with C, Q, S, E or V.
 - Labs: `labs/labs.json` in the labs repository is the one list (landing page, labs page, studio). A new lab = its folder +
   an entry there + a picture in `labs/images/`.
+- **One site (user request, 1 Jan 2027).** One name on every page, **"Virtual Experiential Learning for Nurses"** (`Platform.NAME`), with the app under it: NCLEX prep,
+  Simulated EHR, Virtual labs, Lab values, Authoring studio. "Clinical Judgment Lab", "A&P Virtual Labs" and "LabRef" are no longer shown (stored keys, file formats and the
+  walkthrough video keep the old name). The logo leads to the landing page (inside an open EHR chart: to the scenarios). `js/site-bar.js` (also loaded by the other two repositories) draws the
+  **Apps** menu (students: apps switched on, no menu when there is nothing to choose; author: all, marked "Off for students") and the author's **Back to studio** (to the studio page of that app).
+  Studio pages have **View as student** (`viewAsStudent`). The exam player and an open chart have no Apps menu. The labs and Lab values start pages open for the author even when switched off.
+- **One sign-in for all tabs** (`Platform.author`, js/platform.js; js/auth.js uses it): tokens stay in each tab's sessionStorage and pass between open tabs over a BroadcastChannel,
+  **never localStorage** (classroom computers): closing all tabs signs out. localStorage holds only the marker `cjl_author_here`. Renewal is one tab at a time (`navigator.locks`); signing out reaches every tab.
+  So a student link opened in the author's browser is a preview; to see exactly what a student gets, use a private window.
+- Plan agreed with the user: step 1 (this) done; 2 = Apps panel on the Overview and a grouped studio menu; 3 = short addresses `/nclex/`, `/ehr/`, `/labs/`, `/lab-values/`; 4 = the user decides about the old `/NCLEX/` and `/3D_Muscle_Labelling/` sites.
 - Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
   and no description on the landing page; each app described as a whole.
 - Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's
@@ -382,7 +391,7 @@ One code opens a whole set of stand-alone questions, for practising together in 
 
 ## Front door (November 2026; user chose direction B "Study desk" + A's sign-in page)
 
-- **Name**: "Clinical Judgment Lab", tagline "NCLEX-RN® case study practice" (`APP_NAME`, `APP_TAGLINE`,
+- **Name** (until Jan 2027; now see "One site" under Platform): "Clinical Judgment Lab", tagline "NCLEX-RN® case study practice" (`APP_NAME`, `APP_TAGLINE`,
   `TRADEMARK_NOTICE` in js/state.js; text marked `data-app-name`/`data-app-tagline`/`data-trademark` is
   filled from them). NCLEX is NCSBN's registered mark: never in the name, only descriptively, with the
   notice (Home footer, sign-in page). The exam player was not renamed.

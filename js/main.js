@@ -155,7 +155,8 @@ function switchView(viewId) {
     if (targetView && area) targetView.scrollTop = 0;
   }
   if (typeof renderAccountButton === 'function') renderAccountButton();
-  if (viewId !== 'signin') document.title = VIEW_TITLES[viewId] ? `${VIEW_TITLES[viewId]} · ${APP_NAME}` : `${APP_NAME} · ${APP_TAGLINE}`;
+  if (area) renderAppsMenu();
+  if (viewId !== 'signin') document.title = `${VIEW_TITLES[viewId] ? `${VIEW_TITLES[viewId]} · ` : ''}${area === 'studio' || viewId === 'editor' ? 'Authoring studio' : 'NCLEX prep'} · ${APP_NAME}`;
   recordViewInHistory(viewId);
   examTimerOnView(viewId);
   if (area === 'studio') refreshReviewCount();
