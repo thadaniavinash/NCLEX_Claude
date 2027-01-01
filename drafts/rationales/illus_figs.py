@@ -84,7 +84,7 @@ def inhal(nm, foot, kw):
 def inhal1(): return inhal('il-inhalation', 'Airway edema peaks at 24 to 48 hours, so early intubation is anticipated. Pulse oximetry can be falsely normal in carbon monoxide poisoning: administer 100% oxygen as ordered.', [])
 def inhal2(): return inhal('il-inhalation-2', 'Watch for stridor (high-pitched inspiratory sound): impending airway obstruction.', [])
 def zoster():
-    g = Svg('The client’s rash follows V1, the ophthalmic division'); y = g.y
+    g = Svg('Zoster rash in V1, the ophthalmic division'); y = g.y
     f = sides(g, 'zoster', 300, [('Rash stops at the midline', 'the right side is unaffected', (308, 110)), ('Hutchinson sign', 'this client also has a vesicle on the nose tip: the nasociliary branch of V1 supplies the nose tip and the eye', (305, 322), 'red')], [('V1 ophthalmic', 'forehead, scalp, upper eyelid, nose to its tip, and the eye itself', (430, 150), 'purple'), ('V2 maxillary', 'lower eyelid, cheek, upper lip', (420, 335), 'blue'), ('V3 mandibular', 'lower lip, chin, jaw, temple', (375, 440), 'green')], (50, 0, 577, 500))
     g.t(f(150, 0)[0], g.y + 6, 'client’s right', 13.5, False, SUB, 'middle'); g.t(f(480, 0)[0], g.y + 6, 'client’s left', 13.5, False, SUB, 'middle'); g.y += 12; return g.save('il-zoster-v1', 'Any V1 lesion, especially on the nose tip, suggests ocular involvement: report immediately.')
 def eye():
