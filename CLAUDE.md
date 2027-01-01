@@ -267,6 +267,12 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   `sa-f-*.svg`. No drawn people. `sakit.extra(id, figures)` / `finish_extra()` puts figures before the Exam strategy line of a question that already has its aid (`sa1017_1to5_figures.py`).
   **All 182 stand-alones are done**: `sa1017_6to11.py`, `sa1021.py`, `sa_topics.py` (`aid(..., more=[table names or (svg, alt, caption)])` adds teaching figures with the memory aid) → `drafts/standalone_aids_{1017_6to11,1021,topics}_patch.json`;
   drawings in `real_a.py` to `real_e.py` (`python3 real_b.py <function>` redraws one). Isolation precautions and their duration follow PHAC, Routine Practices and Additional Precautions, Part C, Table 5. CD4⁺ counts are written × 10⁹/L.
+- **Blended feedback (user request, 1 Jan 2027): every case study of NURS 1017 and 1021 (not "Lower Extremity Fracture") is done.** The author's reviewed version (made with another model) supplied painted
+  illustrations and clinical points; our tables, pathways and memory aids stayed. `drafts/rationales/blend.py` `run(name, A, PICS, POINT, TIP, fixes=)` swaps or adds figures, adds `<b>Clinical point:</b>` paragraphs
+  and one **Exam strategy** line on **every** screen (new case studies too); scripts `blend_<course>_<unit>.py`, patches `drafts/blend_<name>_patch.json`. It refuses to remove a word except through `fixes`.
+  Illustrations `files/rationale/il-*.svg` = a painted JPEG inside our SVG with editable labels and leader lines (`illus_figs.py`, `illus1017_6.py`; the source pictures are not in the repo).
+- **Attribution under every feedback panel (user's wording):** `FEEDBACK_ATTRIBUTION` in js/state.js; `PHOTO_CREDIT_NOTE` is added when the rationale has a credited photograph. Checked by check-student.js.
+- A database write can end in a 500 "statement timeout" (the whole row is saved at once): nothing is written; run the same `patch` again.
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.
