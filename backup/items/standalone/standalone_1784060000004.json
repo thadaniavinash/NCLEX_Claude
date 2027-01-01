@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing a client with cirrhosis.",
-        "explanation": "Spontaneous ecchymosis is a classic cirrhosis finding, resulting from decreased synthesis of clotting factors by the diseased liver. Steatorrhea (Option 1) is more characteristic of pancreatic insufficiency or malabsorption. DVT (Option 2) is not a hallmark cirrhosis finding. High fever (Option 3) is not a defining feature of cirrhosis itself, though it can occur with a complication such as spontaneous bacterial peritonitis."
+        "explanation": "Spontaneous ecchymosis is a classic cirrhosis finding, resulting from decreased synthesis of clotting factors by the diseased liver. Steatorrhea (Option 1) is more characteristic of pancreatic insufficiency or malabsorption. DVT (Option 2) is not a hallmark cirrhosis finding. High fever (Option 3) is not a defining feature of cirrhosis itself, though it can occur with a complication such as spontaneous bacterial peritonitis.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-liver.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-liver.svg\" alt=\"Flow chart: the scarred liver makes less, clears less and lets less blood through.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: Make, Clear, Let through.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-cirrhosis.svg\" alt=\"Nodular liver, dilated portal vein, esophageal varices and enlarged spleen.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One scarred organ, four consequences.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Steatorrhea is the pancreas or bile flow; fever is infection. Ask which option a liver that cannot MAKE proteins explains.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,9 +40,9 @@
   ],
   "disorder": "Unit 6 (Gastrointestinal Disorders)",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T18:17:31.829Z",
+  "updatedAt": "2027-01-01T00:01:13.171Z",
   "authorReview": {
-    "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
-    "flaggedAt": "2026-12-27T00:00:00.000Z"
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nTerminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

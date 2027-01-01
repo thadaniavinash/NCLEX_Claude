@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is planning a staff education program about the prevention of urinary tract infections (UTIs) in children.",
-        "explanation": "Complete bladder emptying (Option 2) prevents urinary stasis that allows bacteria to multiply. Adequate fluid intake (Option 3) helps flush bacteria from the urinary tract. Proper perineal cleansing technique, such as front-to-back wiping (Option 4), prevents introducing bacteria into the urethra. Noncarbonated, decaffeinated beverages (Option 5) avoid bladder irritants that carbonation and caffeine can cause. Kegel exercises (Option 1) strengthen pelvic floor muscles for continence and are not a standard pediatric UTI prevention teaching point."
+        "explanation": "Complete bladder emptying (Option 2) prevents urinary stasis that allows bacteria to multiply. Adequate fluid intake (Option 3) helps flush bacteria from the urinary tract. Proper perineal cleansing technique, such as front-to-back wiping (Option 4), prevents introducing bacteria into the urethra. Noncarbonated, decaffeinated beverages (Option 5) avoid bladder irritants that carbonation and caffeine can cause. Kegel exercises (Option 1) strengthen pelvic floor muscles for continence and are not a standard pediatric UTI prevention teaching point.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-uti.svg\" alt=\"Flow chart: bacteria from the perineum enter a short urethra, multiply in standing urine and may ascend to the kidney.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: flush, empty, wipe front to back.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option: does it wash bacteria out, empty the bladder or keep them away? Kegel exercises strengthen muscle for continence; they do none of these.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -43,5 +43,10 @@
     }
   ],
   "disorder": "Unit 7 (Urinary Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

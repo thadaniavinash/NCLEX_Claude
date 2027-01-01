@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has taken a nutritional history from parents of clients.",
-        "explanation": "The 9-month-old's diet (Option 3) requires follow-up for 2 reasons: 2% (reduced-fat) cow's milk is not recommended before 12 months of age, and 10 bottles per day is an excessive volume that can displace iron-rich solid foods and increase the risk of iron-deficiency (“milk”) anemia. Exclusive formula feeding at 5 months (Option 1) is developmentally appropriate, since solids are not introduced until around 6 months. Introducing finger foods such as crackers at 7 months (Option 2) is developmentally appropriate. A 1-year-old eating breast milk along with a variety of vegetables, fruit, and cheese (Option 4) reflects an appropriately varied diet for that age."
+        "explanation": "The 9-month-old's diet (Option 3) requires follow-up for 2 reasons: 2% (reduced-fat) cow's milk is not recommended before 12 months of age, and 10 bottles per day is an excessive volume that can displace iron-rich solid foods and increase the risk of iron-deficiency (“milk”) anemia. Exclusive formula feeding at 5 months (Option 1) is developmentally appropriate, since solids are not introduced until around 6 months. Introducing finger foods such as crackers at 7 months (Option 2) is developmentally appropriate. A 1-year-old eating breast milk along with a variety of vegetables, fruit, and cheese (Option 4) reflects an appropriately varied diet for that age.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-milk.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-milk.svg\" alt=\"Flow chart: large volumes of cow’s milk lower iron intake and absorption, irritate the bowel and lead to iron-deficiency anemia.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: milk is white because it has no iron.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check age against food. At 5 months formula alone is normal; at 7 months finger foods begin; at 9 months cow’s milk is too early, and so is 1 cup of juice (none before 12 months).</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Basic Care and Comfort",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

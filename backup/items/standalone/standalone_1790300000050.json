@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse in the emergency department (ED) is assessing a client with multiple injuries that occurred as a result of a motor vehicle collision.",
-        "explanation": "A neck hematoma (Option 3) is the highest priority because an expanding hematoma in the neck can compress the airway or major blood vessels, posing an immediate threat to life. A finger avulsion (Option 1), a forearm laceration with oozing (not actively hemorrhaging) blood (Option 2), and an open tibia-fibula fracture (Option 4) are all significant injuries but are not immediately life-threatening compared to a potential airway or major vascular compromise."
+        "explanation": "A neck hematoma (Option 3) is the highest priority because an expanding hematoma in the neck can compress the airway or major blood vessels, posing an immediate threat to life. A finger avulsion (Option 1), a forearm laceration with oozing (not actively hemorrhaging) blood (Option 2), and an open tibia-fibula fracture (Option 4) are all significant injuries but are not immediately life-threatening compared to a potential airway or major vascular compromise.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-neck.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-neck.svg\" alt=\"Section of the neck: normal airway and an airway pushed aside and flattened by a hematoma.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: edema below the jaw, airway before all.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Big, bloody limb injuries are distractors. Apply ABC: only the neck hematoma can close the AIRWAY. A slow ooze and an open fracture wait.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Physiological Adaptation",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

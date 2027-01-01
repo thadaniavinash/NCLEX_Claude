@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has taught the parent of a 9-year-old child who has been newly diagnosed with bacterial conjunctivitis.",
-        "explanation": "Cleaning the eyelids and eyelashes with soap and water before instilling eye medication (Option 2) is correct hygiene technique that removes crusted discharge and improves medication contact with the eye. Bacterial conjunctivitis typically produces purulent (thick, yellow-green) discharge, not profuse watery discharge (Option 1), which is more characteristic of viral or allergic conjunctivitis. Photophobia (Option 3) is not a typical expected finding of bacterial conjunctivitis. Corticosteroid eyedrops (Option 4) are not the treatment for bacterial conjunctivitis, which is treated with antibiotic eyedrops; corticosteroids can worsen an untreated infection."
+        "explanation": "Cleaning the eyelids and eyelashes with soap and water before instilling eye medication (Option 2) is correct hygiene technique that removes crusted discharge and improves medication contact with the eye. Bacterial conjunctivitis typically produces purulent (thick, yellow-green) discharge, not profuse watery discharge (Option 1), which is more characteristic of viral or allergic conjunctivitis. Photophobia (Option 3) is not a typical expected finding of bacterial conjunctivitis. Corticosteroid eyedrops (Option 4) are not the treatment for bacterial conjunctivitis, which is treated with antibiotic eyedrops; corticosteroids can worsen an untreated infection.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-conjunctivitis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-conjunctivitis.svg\" alt=\"Three eyes: bacterial with yellow crusted discharge, viral with watery discharge, allergic with watery discharge and pruritus.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: Bacterial = Bad, thick discharge that glues the lids. Viral and allergic = watery.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Purulent discharge blocks the drops, so clean first (inner corner outward, new wipe for each eye), then instil. “Watery”, “light sensitive” and “corticosteroid” describe other conditions.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 9 (Disorders of the Eyes and Ears)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:00:47.744Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

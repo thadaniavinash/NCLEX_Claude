@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The charge nurse has received a change-of-shift report on the following clients in labor.",
-        "explanation": "Contractions occurring every 30 seconds (Option 2) indicate uterine tachysystole, which shortens the interval available for uteroplacental perfusion between contractions and places the fetus at risk for hypoxia; this finding requires the most urgent follow-up. A mildly elevated oral temperature of 37.6° C (Option 1) is not acutely concerning and does not require immediate follow-up ahead of a more urgent finding. A respiratory rate of 26 breaths/min during active pushing in the second stage (Option 3) is an expected finding related to the work of bearing down. Contractions lasting 60 seconds in the second stage (Option 4) are within the expected duration for that stage of labor."
+        "explanation": "Contractions occurring every 30 seconds (Option 2) indicate uterine tachysystole, which shortens the interval available for uteroplacental perfusion between contractions and places the fetus at risk for hypoxia; this finding requires the most urgent follow-up. A mildly elevated oral temperature of 37.6° C (Option 1) is not acutely concerning and does not require immediate follow-up ahead of a more urgent finding. A respiratory rate of 26 breaths/min during active pushing in the second stage (Option 3) is an expected finding related to the work of bearing down. Contractions lasting 60 seconds in the second stage (Option 4) are within the expected duration for that stage of labor.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-contractions.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-contractions.svg\" alt=\"Uterine activity tracing: normal contractions every 2 to 3 minutes and tachysystole with almost no rest.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: the fetus breathes between contractions.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate FREQUENCY from DURATION. Every 30 seconds (frequency) leaves no rest; lasting 60 seconds (duration) is normal in the second stage. Tachypnea and 37.6° C are expected in labour.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,9 +40,9 @@
   ],
   "disorder": "Management of Care",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z",
+  "updatedAt": "2027-01-01T00:02:30.470Z",
   "authorReview": {
-    "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
-    "flaggedAt": "2026-12-25T21:00:00.000Z"
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

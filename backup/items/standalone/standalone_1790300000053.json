@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is caring for a client who lives with a spouse and 2 adolescent children and who has been admitted to a hospital for treatment of active pulmonary tuberculosis (TB). The local health department has been notified about the client's diagnosis.",
-        "explanation": "Contact investigation is a core public health function following a reportable TB diagnosis: the health department contacts close contacts, such as household family members, to arrange examination and testing for TB exposure (Option 2). Scheduling periodic exams of the index client's own chest and sputum (Option 1) describes ongoing monitoring of the already-diagnosed client, not the health department's contact-investigation role. Routine immunization of contacts (Option 3) is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities. Preemptively isolating asymptomatic family members at home (Option 4) is not standard practice; contacts are examined and tested, not isolated without evidence of infection."
+        "explanation": "Contact investigation is a core public health function following a reportable TB diagnosis: the health department contacts close contacts, such as household family members, to arrange examination and testing for TB exposure (Option 2). Scheduling periodic exams of the index client's own chest and sputum (Option 1) describes ongoing monitoring of the already-diagnosed client, not the health department's contact-investigation role. Routine immunization of contacts (Option 3) is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities. Preemptively isolating asymptomatic family members at home (Option 4) is not standard practice; contacts are examined and tested, not isolated without evidence of infection.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-tb-contact.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-tb-contact.svg\" alt=\"Flow chart: TB report, contact investigation, testing, then preventive treatment or treatment of active disease.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: report, find, test, treat.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Contacts without symptoms are not isolated, and BCG is not given after exposure. The health department looks for CONTACTS; the hospital follows the client.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,9 +40,9 @@
   ],
   "disorder": "Safety and Infection Prevention and Control",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z",
+  "updatedAt": "2027-01-01T00:02:30.470Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is not standard TB practice in the United States, where the BCG vaccine is not routinely used.” → “is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities.”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: “is not standard TB practice in the United States, where the BCG vaccine is not routinely used.” → “is not standard TB practice in Canada, where the BCG vaccine is used only in selected high-risk communities.”.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

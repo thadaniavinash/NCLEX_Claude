@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has attended a staff education program about caring for clients who are receiving positive pressure mechanical ventilation.",
-        "explanation": "Mechanically ventilated clients are at risk for stress ulcers and gastrointestinal bleeding (Option 2) due to the physiologic stress of critical illness; stress-ulcer prophylaxis (e.g., a proton pump inhibitor or H2 blocker) is standard care. ROM exercises (Option 1) should continue, not be avoided, to prevent contractures, pressure injury, and venous thromboembolism during ventilation. Chemical paralysis (Option 3) is reserved for specific situations such as severe ventilator dyssynchrony or ARDS, not a routine expectation for every ventilated client. Positive pressure ventilation decreases venous return and cardiac output, which activates the renin-angiotensin-aldosterone system and typically causes fluid retention and decreased urine output, not diuresis and polyuria (Option 4)."
+        "explanation": "Mechanically ventilated clients are at risk for stress ulcers and gastrointestinal bleeding (Option 2) due to the physiologic stress of critical illness; stress-ulcer prophylaxis (e.g., a proton pump inhibitor or H2 blocker) is standard care. ROM exercises (Option 1) should continue, not be avoided, to prevent contractures, pressure injury, and venous thromboembolism during ventilation. Chemical paralysis (Option 3) is reserved for specific situations such as severe ventilator dyssynchrony or ARDS, not a routine expectation for every ventilated client. Positive pressure ventilation decreases venous return and cardiac output, which activates the renin-angiotensin-aldosterone system and typically causes fluid retention and decreased urine output, not diuresis and polyuria (Option 4).<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-ppv.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-ppv.svg\" alt=\"Flow chart: positive pressure lowers venous return and cardiac output, which leads to stress ulcers and fluid retention; barotrauma is also possible.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: a ventilator pushes on the heart as well as the lungs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Follow the arrows: low kidney perfusion causes fluid RETENTION, so “diuresis and polyuria” is reversed. Paralysis is an exception, not a routine.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 3 (Respiratory Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

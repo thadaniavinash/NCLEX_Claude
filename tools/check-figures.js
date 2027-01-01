@@ -112,7 +112,12 @@ const check = (name, ok, more = '') => { if (!ok) failed++; console.log(`${ok ? 
   check('a row added to a rationale table keeps its look', t[0] === rows + 1 && t[1] === 'New row' && t[2], JSON.stringify(t));
   await page.evaluate(() => { const e = document.getElementById('question-explanation-input'); e.focus(); const r = document.createRange(); r.selectNodeContents(e); r.collapse(false); getSelection().removeAllRanges(); getSelection().addRange(r); });
   const tables = await page.locator('#question-explanation-input table').count();
-  await page.click('.explanation-group .table-insert-btn'); await page.click('#table-size-picker button[data-r="2"][data-c="3"]');
+  // With the button at the very bottom of the window, the pop-up still fits in it.
+  await page.evaluate(() => document.querySelector('.explanation-group .table-insert-btn').scrollIntoView({ block: 'end' }));
+  await page.click('.explanation-group .table-insert-btn');
+  const box = await page.evaluate(() => { const r = document.getElementById('table-size-picker').getBoundingClientRect(); return [r.top, r.bottom, innerHeight]; });
+  check('the table pop-up stays inside the window', box[0] >= 0 && box[1] <= box[2], JSON.stringify(box));
+  await page.click('#table-size-picker button[data-r="2"][data-c="3"]');
   check('Insert table works in the rationale', await page.locator('#question-explanation-input table').count() === tables + 1);
 
   // The student: the picture opens larger, also an edited one.

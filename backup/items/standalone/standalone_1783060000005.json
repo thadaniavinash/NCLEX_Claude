@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has taught about preventing osteoporosis to a 45-year-old client who has had a hysterectomy and bilateral salpingo-oophorectomy.",
-        "explanation": "Dancing is a weight-bearing exercise, and weight-bearing exercise stimulates bone formation and is a cornerstone of osteoporosis prevention, especially important after surgical menopause removes the protective effect of estrogen. Getting more rest (Option 2) and adding fiber (Option 4) are not targeted osteoporosis-prevention measures. A general multivitamin (Option 3) does not reliably provide the specific calcium and vitamin D intake that bone health requires."
+        "explanation": "Dancing is a weight-bearing exercise, and weight-bearing exercise stimulates bone formation and is a cornerstone of osteoporosis prevention, especially important after surgical menopause removes the protective effect of estrogen. Getting more rest (Option 2) and adding fiber (Option 4) are not targeted osteoporosis-prevention measures. A general multivitamin (Option 3) does not reliably provide the specific calcium and vitamin D intake that bone health requires.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-bone.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-bone.svg\" alt=\"Normal trabecular bone with thick, connected struts beside osteoporotic bone with thin, broken struts.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: bone is “use it or lose it”. Load builds it; estrogen protects it.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-osteoclast.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-osteoclast.svg\" alt=\"Flow chart: low estrogen raises RANK ligand, osteoclasts resorb more bone than is formed, fragility fractures follow.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Estrogen normally restrains osteoclasts.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “Does this put weight on the bones?” Dancing, brisk walking and stairs do. Rest, fibre and swimming do not.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 6 (Musculoskeletal Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:00:47.744Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

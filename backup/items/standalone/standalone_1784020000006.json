@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing a client who had cardiac catheterization 2 hours ago.",
-        "explanation": "A diminished (1+) pedal pulse in the extremity used for catheter access (Option 2) requires immediate follow-up because it may indicate arterial occlusion, thrombus, or a hematoma compressing blood flow -- a vascular emergency after cardiac catheterization. A blood pressure of 104/70 mm Hg (Option 1) and a heart rate of 98 beats/min (Option 3) are within expected limits. A urine output of 100 mL over 2 hours (Option 4) is approximately 50 mL/hr, an adequate output that does not require immediate follow-up."
+        "explanation": "A diminished (1+) pedal pulse in the extremity used for catheter access (Option 2) requires immediate follow-up because it may indicate arterial occlusion, thrombus, or a hematoma compressing blood flow -- a vascular emergency after cardiac catheterization. A blood pressure of 104/70 mm Hg (Option 1) and a heart rate of 98 beats/min (Option 3) are within expected limits. A urine output of 100 mL over 2 hours (Option 4) is approximately 50 mL/hr, an adequate output that does not require immediate follow-up.<p class=\"rationale-table-title\"><b>After cardiac catheterization: BLEED or BLOCK</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>BLOCK</b><br>thrombus in the artery</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>BLEED</b><br>from the puncture</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Weak or absent pulse below the site</li><li>Cool, pale, numb, painful foot</li><li>Call at once: limb at risk</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Hematoma, bruit or oozing at the site</li><li>Hidden: back or flank pain, falling BP, tachycardia</li><li>Press above the puncture site, keep flat, call</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Compare both feet, and compare with the pulse recorded before the procedure.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-artery.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-artery.svg\" alt=\"Flow chart: injury of the artery, platelets or hematoma, reduced flow, limb ischemia.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A change from the baseline pulse is the warning.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check each number against normal. BP 104/70, heart rate 98 and 50 mL of urine per hour are acceptable. The pulse of the AFFECTED limb is the finding that this procedure can cause.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Unit 2 (Cardiovascular Disorders)",
   "isStandalone": true,
-  "updatedAt": "2026-10-01T23:05:05.131Z"
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

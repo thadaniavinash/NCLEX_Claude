@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is teaching the family member of a client with moderate Alzheimer's disease (AD).",
-        "explanation": "Distraction (Option 1) is a standard de-escalation technique for agitation in AD. Calendars (Option 2) support reality orientation. Short, simple sentences with step-by-step instructions (Option 3) match the client's cognitive processing ability. A daytime exercise program (Option 5) helps regulate the sleep-wake cycle and can reduce sundowning and improve nighttime rest. Reminiscence about long-term memories (Option 4) should be encouraged, not avoided, since long-term memory is often preserved in AD and reminiscing is a validating, anxiety-reducing activity."
+        "explanation": "Distraction (Option 1) is a standard de-escalation technique for agitation in AD. Calendars (Option 2) support reality orientation. Short, simple sentences with step-by-step instructions (Option 3) match the client's cognitive processing ability. A daytime exercise program (Option 5) helps regulate the sleep-wake cycle and can reduce sundowning and improve nighttime rest. Reminiscence about long-term memories (Option 4) should be encouraged, not avoided, since long-term memory is often preserved in AD and reminiscing is a validating, anxiety-reducing activity.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-agitation.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-agitation.svg\" alt=\"Flow chart: a trigger the client cannot explain leads to agitation; the caregiver stays calm, finds the trigger, validates and distracts.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: behaviour is communication.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Keep options that make the day simpler, calmer or more familiar. The incorrect one avoids reminiscing: remote memory is a strength.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -43,5 +43,10 @@
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:00:47.744Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

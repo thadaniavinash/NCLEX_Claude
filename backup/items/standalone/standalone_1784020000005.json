@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has been made aware of the following client situations.",
-        "explanation": "A systolic blood pressure drop of more than 10 mm Hg during inspiration (here, 20 mm Hg higher during expiration than inspiration) is pulsus paradoxus, and in a client with pericarditis (Option 2) this is a concerning sign of cardiac tamponade, a life-threatening emergency requiring immediate assessment. Pursed-lip breathing after ambulation in a client with COPD (Option 1) is an expected, adaptive breathing pattern. Saturating 1 perineal pad over 5 hours after a TAH (Option 3) is an expected amount of postoperative drainage, not excessive bleeding. An increasing vital capacity in Guillain-Barré syndrome (Option 4) is a reassuring, improving sign, since a falling vital capacity is the finding that signals impending respiratory failure in this condition."
+        "explanation": "A systolic blood pressure drop of more than 10 mm Hg during inspiration (here, 20 mm Hg higher during expiration than inspiration) is pulsus paradoxus, and in a client with pericarditis (Option 2) this is a concerning sign of cardiac tamponade, a life-threatening emergency requiring immediate assessment. Pursed-lip breathing after ambulation in a client with COPD (Option 1) is an expected, adaptive breathing pattern. Saturating 1 perineal pad over 5 hours after a TAH (Option 3) is an expected amount of postoperative drainage, not excessive bleeding. An increasing vital capacity in Guillain-Barré syndrome (Option 4) is a reassuring, improving sign, since a falling vital capacity is the finding that signals impending respiratory failure in this condition.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-tamponade.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-tamponade.svg\" alt=\"Heart in a blood-filled pericardial sac beside an arterial tracing that falls by 20 mm Hg on inspiration.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: pulsus paradoxus = the Pulse Plunges when the client Pulls air in.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> In a “first assess” question, look for the option that hides a life threat behind a number. Pericarditis + a 20 mm Hg difference with breathing = tamponade. The others are expected or improving.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 2 (Cardiovascular Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

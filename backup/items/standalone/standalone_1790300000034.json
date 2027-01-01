@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has been made aware that the following 4 clients require assistance.",
-        "explanation": "New diaphoresis and nausea in a client with a spinal cord injury at T2 (above T6) are classic signs of autonomic dysreflexia, a life-threatening emergency that can rapidly progress to severe hypertension and stroke if the triggering stimulus (commonly bladder distension or bowel impaction) is not identified and relieved; this client must be seen first. Severe incisional pain (Option 1) needs treatment but is not immediately life-threatening. A disconnected catheter (Option 2) is a quick fix, not an emergency. Persistent numbness 2 days after a lumbar laminectomy (Option 3) needs evaluation but is not as acutely dangerous as untreated autonomic dysreflexia."
+        "explanation": "New diaphoresis and nausea in a client with a spinal cord injury at T2 (above T6) are classic signs of autonomic dysreflexia, a life-threatening emergency that can rapidly progress to severe hypertension and stroke if the triggering stimulus (commonly bladder distension or bowel impaction) is not identified and relieved; this client must be seen first. Severe incisional pain (Option 1) needs treatment but is not immediately life-threatening. A disconnected catheter (Option 2) is a quick fix, not an emergency. Persistent numbness 2 days after a lumbar laminectomy (Option 3) needs evaluation but is not as acutely dangerous as untreated autonomic dysreflexia.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-dysreflexia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-dysreflexia.svg\" alt=\"Flow chart: a stimulus below the injury causes severe hypertension, with bradycardia and diaphoresis above the injury.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: T6 and up, blood pressure goes up. T2 is above T6.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-catheter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-catheter.svg\" alt=\"Indwelling catheter with the collection bag below the bladder.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A kinked catheter is the most common trigger, and the fastest to fix.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Locate the level first. Injury at T6 or higher + diaphoresis + nausea = autonomic dysreflexia: a hypertensive emergency. Sit the client up, then check the bladder.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Management of Care",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

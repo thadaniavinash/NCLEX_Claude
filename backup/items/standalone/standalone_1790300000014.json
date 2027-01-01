@@ -34,7 +34,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing an older adult client who is scheduled for discharge and is at risk for falls.",
-        "explanation": "Extrinsic (environmental) fall risk factors are hazards in the client's surroundings: uneven stairs, throw rugs, and dim lighting (Options 1, 2, and 4) are all environmental hazards the nurse and client can modify. Hemiparesis (Option 3) and confusion (Option 5) are intrinsic risk factors, arising from the client's own physical and cognitive condition rather than the environment."
+        "explanation": "Extrinsic (environmental) fall risk factors are hazards in the client's surroundings: uneven stairs, throw rugs, and dim lighting (Options 1, 2, and 4) are all environmental hazards the nurse and client can modify. Hemiparesis (Option 3) and confusion (Option 5) are intrinsic risk factors, arising from the client's own physical and cognitive condition rather than the environment.<p class=\"rationale-table-title\"><b>EXtrinsic = EXternal</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>EXTRINSIC</b><br>in the environment: remove it</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>INTRINSIC</b><br>in the client: treat or support it</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Throw rugs, uneven stairs, cords</li><li>Dim lighting, wet floor</li><li>Unsafe shoes, no grab bars</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Hemiparesis, weakness, neuropathy</li><li>Confusion, delirium</li><li>Orthostatic hypotension, poor vision</li><li>Age-related slower reflexes</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Medications (sedatives, antihypertensives) act through the client’s body.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “Could I remove this from the house with my hands?” Yes = extrinsic.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -44,5 +44,9 @@
   ],
   "disorder": "Safety and Infection Prevention and Control",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

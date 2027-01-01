@@ -187,7 +187,7 @@ function openSymbolMenu(button, editor) {
   menu.innerHTML = CLINICAL_SYMBOLS.map(s => `<button type="button" role="menuitem" data-symbol-insert="${s}" title="Insert ${s}">${s}</button>`).join('');
   document.body.appendChild(menu);
   const rect = button.getBoundingClientRect();
-  menu.style.top = `${rect.bottom + 4}px`;
+  menu.style.top = `${popupTop(rect, menu)}px`;
   menu.style.left = `${Math.max(8, Math.min(rect.left, window.innerWidth - menu.offsetWidth - 8))}px`;
   menu.addEventListener('mousedown', e => e.preventDefault());
   menu.addEventListener('click', e => {
@@ -216,7 +216,7 @@ function openListMenu(button, editor) {
   menu.innerHTML = LIST_MENU_ITEMS.map(i => `<button type="button" role="menuitem" data-list-cmd="${i.cmd}">${i.label}<kbd>${i.keys}</kbd></button>`).join('');
   document.body.appendChild(menu);
   const rect = button.getBoundingClientRect();
-  menu.style.top = `${rect.bottom + 4}px`;
+  menu.style.top = `${popupTop(rect, menu)}px`;
   menu.style.left = `${Math.max(8, Math.min(rect.left, window.innerWidth - menu.offsetWidth - 8))}px`;
   menu.addEventListener('mousedown', e => e.preventDefault());
   menu.addEventListener('click', e => {
@@ -256,6 +256,13 @@ function addExpandButtons() {
   });
 }
 
+// A pop-up opens under its button, or above it when the window has no room below; it never leaves the window.
+function popupTop(rect, popup) {
+  const h = popup.offsetHeight;
+  if (rect.bottom + 4 + h <= window.innerHeight - 8) return rect.bottom + 4;
+  return Math.max(8, rect.top - 4 - h >= 8 ? rect.top - 4 - h : window.innerHeight - 8 - h);
+}
+
 /* ---- Table size picker ---- */
 
 function openTableSizePicker(button, editor) {
@@ -274,7 +281,7 @@ function openTableSizePicker(button, editor) {
     + `<div class="table-template-list" role="group" aria-label="Ready-made tables"><span>Ready-made</span>${templates}</div>`;
   document.body.appendChild(picker);
   const rect = button.getBoundingClientRect();
-  picker.style.top = `${rect.bottom + 4}px`;
+  picker.style.top = `${popupTop(rect, picker)}px`;
   picker.style.left = `${Math.min(rect.left, window.innerWidth - picker.offsetWidth - 8)}px`;
 
   const label = picker.querySelector('.table-size-label');

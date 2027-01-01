@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing the coping strategies of a client who had a myocardial infarction (MI) 3 days ago.",
-        "explanation": "Assuming, only 3 days after an MI, that the client will permanently be unable to work and support their family (Option 4) reflects catastrophic thinking and hopelessness not grounded in the client's actual prognosis, indicating ineffective coping and warranting further assessment for depression or excessive guilt. Acknowledging that quitting smoking will be difficult (Option 1) and planning to attend cardiac rehabilitation (Option 2) both reflect realistic, adaptive coping and engagement with recovery. Some difficulty believing the MI happened (Option 3) reflects an early, commonly expected stage of processing a sudden diagnosis rather than clearly ineffective coping at only 3 days out."
+        "explanation": "Assuming, only 3 days after an MI, that the client will permanently be unable to work and support their family (Option 4) reflects catastrophic thinking and hopelessness not grounded in the client's actual prognosis, indicating ineffective coping and warranting further assessment for depression or excessive guilt. Acknowledging that quitting smoking will be difficult (Option 1) and planning to attend cardiac rehabilitation (Option 2) both reflect realistic, adaptive coping and engagement with recovery. Some difficulty believing the MI happened (Option 3) reflects an early, commonly expected stage of processing a sudden diagnosis rather than clearly ineffective coping at only 3 days out.<p class=\"rationale-table-title\"><b>Coping after a myocardial infarction</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>EFFECTIVE</b><br>faces the problem</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>INEFFECTIVE</b><br>all or nothing, hopeless</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>“Stopping smoking will be difficult.”</li><li>Joins cardiac rehabilitation</li><li>Early disbelief in the first days</li><li>Asks questions, accepts help</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>“I have let down my family.” “Any longer.”</li><li>Guilt, worthlessness</li><li>Refuses information or treatment</li><li>Denial that delays care</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Depression is common after MI and raises mortality: screen for it. Most clients return to work.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Listen for absolute words: “never”, “any longer”, “no use”. Difficulty is realistic; hopelessness is not.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 2 (Cardiovascular Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

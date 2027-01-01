@@ -1,0 +1,683 @@
+[
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000001",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Weight should be borne through the hands and arms (Option 4) rather than the axillae, to prevent axillary nerve compression and radial nerve palsy ('crutch palsy'); this is a priority safety teaching point. Slippers (Option 1) do not provide adequate traction and increase fall risk; sturdy, well-fitting, non-skid shoes should be worn instead. Positioning the crutch tips 30 cm in front of the feet (Option 2) places the base of support too far forward and increases the risk of the crutches sliding out and the client falling backward; crutch tips should be placed approximately 15 cm in front of and to the side of each foot. Elbows fully extended at the hand grips (Option 3) prevents the client from adequately pushing off and controlling the crutches; the hand grips should instead be adjusted so the elbows are flexed approximately 15 to 30 degrees.",
+  "after": "Weight should be borne through the hands and arms (Option 4) rather than the axillae, to prevent axillary nerve compression and radial nerve palsy ('crutch palsy'); this is a priority safety teaching point. Slippers (Option 1) do not provide adequate traction and increase fall risk; sturdy, well-fitting, non-skid shoes should be worn instead. Positioning the crutch tips 30 cm in front of the feet (Option 2) places the base of support too far forward and increases the risk of the crutches sliding out and the client falling backward; crutch tips should be placed approximately 15 cm in front of and to the side of each foot. Elbows fully extended at the hand grips (Option 3) prevents the client from adequately pushing off and controlling the crutches; the hand grips should instead be adjusted so the elbows are flexed approximately 15 to 30 degrees.<p class=\"rationale-table-title\"><b>Crutches: your PALMs carry you</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Palms and arms</b><br>They carry the body weight, never the axillae</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Axilla free</b><br>Gap of 3 to 5 cm. Pressure injures the radial nerve: weak wrist extension (“crutch palsy”)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low bend at the elbow</b><br>15 to 30° of flexion: a straight arm cannot push off</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Margin of 15 cm</b><br>Tips about 15 cm in front of and to the side of the feet</td></tr></tbody></table><p class=\"rationale-table-note\">Any option that puts weight on the axillae or straightens the elbows is incorrect.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-crutch.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-crutch.svg\" alt=\"Crutch with four measurements: gap below the axilla, elbow flexed 15 to 30 degrees, weight on the hand grip, tip 15 cm from the foot.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Four measurements to check each time the client stands up with crutches.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the client using each option. Slippers slide, tips 30 cm ahead slide, straight elbows cannot lift the body. What remains protects the nerve.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000001",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-25T21:00:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000002",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Buck traction requires the affected leg to remain straight and in line with the pull of the traction; placing a pillow under the knee (Option 1) flexes the knee, misaligns the traction, and undermines its therapeutic effect, requiring immediate intervention. The foot being a short distance from the foot plate (Option 2) is an acceptable, expected finding. Weights hanging freely a few inches off the floor (Option 3) is the correct, expected setup. A pillow supporting the length of the lower leg while keeping the heel off the bed (Option 4) is an appropriate technique to prevent heel pressure injury without disrupting alignment.",
+  "after": "Buck traction requires the affected leg to remain straight and in line with the pull of the traction; placing a pillow under the knee (Option 1) flexes the knee, misaligns the traction, and undermines its therapeutic effect, requiring immediate intervention. The foot being a short distance from the foot plate (Option 2) is an acceptable, expected finding. Weights hanging freely a few inches off the floor (Option 3) is the correct, expected setup. A pillow supporting the length of the lower leg while keeping the heel off the bed (Option 4) is an appropriate technique to prevent heel pressure injury without disrupting alignment.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-buck.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-buck.svg\" alt=\"Leg in Buck traction: straight knee, heel off the bed, rope over a pulley and weight hanging freely.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: one straight line from the hip to the pulley. Whatever bends the line or takes up the weight stops the traction.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Require immediate intervention” means find the WRONG set-up. Trace the line of pull: only the pillow under the knee bends it.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000002",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-25T21:00:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000003",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Alendronate must be taken on an empty stomach, at least 30 minutes before the first food, beverage, or other medication of the day, and the client must remain upright for at least 30 minutes afterward to prevent esophageal irritation. Difficulty swallowing should be reported promptly, since it can signal esophagitis or ulceration. Weight-bearing exercise (Option 2) should be encouraged, not avoided, to support bone density. Nausea or vomiting should be reported to the primary health care provider, not managed by self-discontinuing the medication (Option 3).",
+  "after": "Alendronate must be taken on an empty stomach, at least 30 minutes before the first food, beverage, or other medication of the day, and the client must remain upright for at least 30 minutes afterward to prevent esophageal irritation. Difficulty swallowing should be reported promptly, since it can signal esophagitis or ulceration. Weight-bearing exercise (Option 2) should be encouraged, not avoided, to support bone density. Nausea or vomiting should be reported to the primary health care provider, not managed by self-discontinuing the medication (Option 3).<p class=\"rationale-table-title\"><b>Alendronate: 30 before, 30 upright</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the client does</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Why</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Takes it on waking with a full glass of plain water, 30 minutes before food, drinks or other medications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 1% is absorbed; calcium, coffee and food bind it</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stays upright (sitting, standing, walking) for 30 minutes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A tablet that sits in the esophagus causes a chemical burn</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Reports dysphagia, odynophagia or new pyrosis, and stops until reviewed</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Esophagitis or ulcer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Continues weight-bearing exercise, calcium and vitamin D (at another time of day)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osteoblasts need load and minerals</td></tr></tbody></table><p class=\"rationale-table-note\">Report jaw pain or new thigh pain too: rare osteonecrosis of the jaw and atypical femur fracture.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-osteoclast.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-osteoclast.svg\" alt=\"Flow chart: low estrogen raises RANK ligand, osteoclasts resorb more bone than is formed, fragility fractures follow.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Estrogen normally restrains osteoclasts.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Think of one word: esophagus. Upright, water and “report difficulty swallowing” protect it. Statements that stop exercise or stop the medication without asking are incorrect.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000003",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000004",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Posterior-approach hip precautions include avoiding hip flexion beyond 90 degrees and using an elevated toilet seat to help maintain that precaution; pre-operative skin preparation and cleansing is standard surgical teaching. Prosthesis selection is based on the hip and lower-extremity anatomy and function, not the upper extremities (Option 1). Resuming intercourse safely depends on the client's own hip positioning to avoid excessive flexion, adduction, or internal rotation, not on the partner's position (Option 5).",
+  "after": "Posterior-approach hip precautions include avoiding hip flexion beyond 90 degrees and using an elevated toilet seat to help maintain that precaution; pre-operative skin preparation and cleansing is standard surgical teaching. Prosthesis selection is based on the hip and lower-extremity anatomy and function, not the upper extremities (Option 1). Resuming intercourse safely depends on the client's own hip positioning to avoid excessive flexion, adduction, or internal rotation, not on the partner's position (Option 5).<p class=\"rationale-table-title\"><b>New hip, posterior approach: No 90, no X, no pigeon toes</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">90</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>No flexion beyond 90°</b><br>Elevated toilet seat, high chair, no bending to tie shoes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">X</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>No crossing the midline</b><br>Abduction pillow between the legs; no crossed legs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">IN</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>No internal rotation</b><br>Toes point up or slightly out</td></tr></tbody></table><p class=\"rationale-table-note\">All three movements push the prosthetic head out through the weak posterior capsule.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-hip.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-hip.svg\" alt=\"Prosthetic hip in place beside a posterior dislocation with the head outside the cup.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Sudden pain, a shortened leg and internal rotation: keep the client still and notify the surgeon.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option against 90, X and IN. The elevated toilet seat and “do not bend more than 90 degrees” are the same rule said twice, so both are correct.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000004",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000005",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Dancing is a weight-bearing exercise, and weight-bearing exercise stimulates bone formation and is a cornerstone of osteoporosis prevention, especially important after surgical menopause removes the protective effect of estrogen. Getting more rest (Option 2) and adding fiber (Option 4) are not targeted osteoporosis-prevention measures. A general multivitamin (Option 3) does not reliably provide the specific calcium and vitamin D intake that bone health requires.",
+  "after": "Dancing is a weight-bearing exercise, and weight-bearing exercise stimulates bone formation and is a cornerstone of osteoporosis prevention, especially important after surgical menopause removes the protective effect of estrogen. Getting more rest (Option 2) and adding fiber (Option 4) are not targeted osteoporosis-prevention measures. A general multivitamin (Option 3) does not reliably provide the specific calcium and vitamin D intake that bone health requires.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-bone.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-bone.svg\" alt=\"Normal trabecular bone with thick, connected struts beside osteoporotic bone with thin, broken struts.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: bone is “use it or lose it”. Load builds it; estrogen protects it.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-osteoclast.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-osteoclast.svg\" alt=\"Flow chart: low estrogen raises RANK ligand, osteoclasts resorb more bone than is formed, fragility fractures follow.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Estrogen normally restrains osteoclasts.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “Does this put weight on the bones?” Dancing, brisk walking and stairs do. Rest, fibre and swimming do not.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000005",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000006",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "An elevated serum uric acid level (hyperuricemia), a swollen, erythematous joint, and pain with movement of the affected joint are all classic gout findings, reflecting acute monoarticular inflammatory arthritis from urate crystal deposition. Fatigue is a nonspecific finding not characteristic of gout. Gout causes a warm, not cool, joint, so extremities cool to touch (Option 4) do not support the diagnosis. Dairy intolerance (Option 6) is unrelated to gout.",
+  "after": "An elevated serum uric acid level (hyperuricemia), a swollen, erythematous joint, and pain with movement of the affected joint are all classic gout findings, reflecting acute monoarticular inflammatory arthritis from urate crystal deposition. Fatigue is a nonspecific finding not characteristic of gout. Gout causes a warm, not cool, joint, so extremities cool to touch (Option 4) do not support the diagnosis. Dairy intolerance (Option 6) is unrelated to gout.<p class=\"rationale-table-title\"><b>GOUT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Great toe</b><br>First metatarsophalangeal joint (podagra) in most first attacks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>One joint, sudden Onset</b><br>Often at night</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Uric acid</b><br>High serum level supports gout; it can be normal during an attack</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tender, erythematous, warm, edematous</b><br>Pain with the lightest movement or touch</td></tr></tbody></table><p class=\"rationale-table-note\">One HOT joint with fever: septic arthritis must be excluded by joint aspiration.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-gout.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-gout.svg\" alt=\"Great toe joint with urate crystals and inflammation, and the needle-shaped crystals under polarized light.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Crystals in the joint start the inflammation.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Gout is a local, HOT inflammation. “Cool to touch” is the opposite, and fatigue is systemic (rheumatoid arthritis, lupus).</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000006",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-27T00:00:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nTerminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000007",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Occupational therapy focuses on adapting activities of daily living and teaching joint protection and energy conservation techniques; a client with RA caring for a newborn (Option 1) benefits most from OT referral to learn adaptive techniques and equipment for infant care that protect inflamed joints. The client recovering from a hip fracture (Option 2) primarily needs physical therapy for mobility and gait training, not OT. Mononucleosis (Option 3) is a self-limited viral illness managed with rest, not requiring OT. Tendonitis in an athlete (Option 4) is generally managed with physical therapy and activity modification rather than OT.",
+  "after": "Occupational therapy focuses on adapting activities of daily living and teaching joint protection and energy conservation techniques; a client with RA caring for a newborn (Option 1) benefits most from OT referral to learn adaptive techniques and equipment for infant care that protect inflamed joints. The client recovering from a hip fracture (Option 2) primarily needs physical therapy for mobility and gait training, not OT. Mononucleosis (Option 3) is a self-limited viral illness managed with rest, not requiring OT. Tendonitis in an athlete (Option 4) is generally managed with physical therapy and activity modification rather than OT.<p class=\"rationale-table-title\"><b>OT = Occupations of daily life. PT = Power and movement.</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>OCCUPATIONAL THERAPY</b><br>what the client needs to DO</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>PHYSICAL THERAPY</b><br>how the client MOVES</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Dressing, bathing, cooking, infant care, work tasks</li><li>Joint protection, energy conservation</li><li>Splints, adapted equipment, home safety</li><li>RA: lift the infant with the forearms, not the fingers</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Gait, transfers, stairs, balance</li><li>Strength, range of motion</li><li>Crutches, walker</li><li>Hip fracture: safe weight bearing</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Speech-language pathologist: swallowing, speech and communication.</p><p class=\"rationale-table-title\"><b>Why rheumatoid arthritis makes infant care hard</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens in RA</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What it means for the parent</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Autoimmune synovitis of the small joints of both hands</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fastening diapers and opening bottles is painful</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Morning stiffness longer than 1 hour</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The first feeding of the day needs help or preparation the evening before</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pannus erodes cartilage and bone: ulnar deviation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lifting with the fingers speeds deformity: scoop with the palms and forearms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fatigue, anemia of inflammation; flares are common after birth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rest periods, shared night feedings</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Find the client whose problem is a TASK, not a movement. An infant is a full day of tasks for two painful hands.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000007",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000008",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Edematous, cool toes distal to a cast (Option 4) are signs of neurovascular compromise and possible compartment syndrome from a cast that is too tight, an urgent, limb-threatening complication requiring the first callback. Irritability when awakened for periodic neuro checks after a concussion (Option 1) is an expected part of monitoring, and being arousable is a reassuring sign. Thin yellow drainage and spreading perioral/nasal eruptions (Option 2) are the expected clinical picture of impetigo contagiosa. Erythema of the skin in an irradiated area (Option 3) is an expected, anticipated side effect of external radiation therapy.",
+  "after": "Edematous, cool toes distal to a cast (Option 4) are signs of neurovascular compromise and possible compartment syndrome from a cast that is too tight, an urgent, limb-threatening complication requiring the first callback. Irritability when awakened for periodic neuro checks after a concussion (Option 1) is an expected part of monitoring, and being arousable is a reassuring sign. Thin yellow drainage and spreading perioral/nasal eruptions (Option 2) are the expected clinical picture of impetigo contagiosa. Erythema of the skin in an irradiated area (Option 3) is an expected, anticipated side effect of external radiation therapy.<p class=\"rationale-table-title\"><b>The six Ps under a cast</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Pain</b><br>EARLY: out of proportion, worse on passive stretch, not relieved by the opioid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Paresthesia</b><br>EARLY: numbness, tingling</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Pressure</b><br>Tense, edematous</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Pallor</b><br>Later: pale or dusky</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Poikilothermia</b><br>Later: cool toes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Paralysis, Pulselessness</b><br>LATE: muscle and nerve are dying</td></tr></tbody></table><p class=\"rationale-table-note\">Do not wait for a lost pulse. Muscle can be permanently injured after about 6 hours.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-cast.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-cast.svg\" alt=\"Leg in a tight cast with edematous, cool, dusky toes beside a normal leg in a cast.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The cast cannot stretch: when the leg swells inside it, the pressure closes the vessels.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Call first the client who could lose something today. Edematous and COOL means poor perfusion of a limb. Arousable after a concussion, crusting impetigo and radiation erythema are expected.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783060000008",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-27T00:00:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nTerminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the provider should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity.",
+  "after": "Although the pain has decreased and some assessments are unchanged, the extremity has become increasingly cool to the touch and the pulse is now absent. There is evidence that neurovascular compromise is still present, so the provider should be notified immediately in case the client needs a surgical fasciotomy to restore adequate perfusion to the extremity.<p class=\"rationale-table-title\"><b>Less pain is not always better news</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>IMPROVING</b><br>pressure is released</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>DETERIORATING</b><br>the nerve is dying</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Pain falls AND the pulse returns</li><li>Warm, pink, capillary refill 3 seconds or less</li><li>Sensation and movement return</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Pain falls BUT the pulse is absent</li><li>Cooler, paler</li><li>Numb: an ischemic nerve stops reporting pain</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Read the pain score together with pulse, temperature, sensation and movement.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-compartment.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-compartment.svg\" alt=\"Flow chart: edema, venous and capillary closure, ischemia, capillary leak and necrosis.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each turn of the circle raises the pressure further.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-compartment.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-compartment.svg\" alt=\"Cross-section of a leg: normal compartments and an edematous compartment that compresses vessels and nerves.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Fascia does not stretch. Pressure closes the capillaries while the artery may still have a pulse.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Do not let one number decide. Four findings (temperature, pulse, colour, sensation) against one pain score: the trend is DETERIORATING, so the next word is “notify”.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801071",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes are in full sentences. “Physician” now reads “provider” in the option and the rationale, as in the notes. The credit line now says “Adapted from”. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The client has a surgical site infection, shown by the yellow drainage on the dressing, the fever, the increased pain, and the elevated WBC count. The nurse gives acetaminophen to reduce the fever and removes the dressing to assess the surgical site for other signs of infection, then monitors the temperature (response to acetaminophen) and the WBC count (improvement or worsening of the infection).<br>Reinforcing the dressing is not appropriate, because the incision needs to be assessed. Ibuprofen is avoided after spine surgery because of the bleeding risk. The JP drain has only 10 mL and does not need to be emptied. The neurologic status, respiratory rate, and blood pressure are stable.",
+  "after": "The client has a surgical site infection, shown by the yellow drainage on the dressing, the fever, the increased pain, and the elevated WBC count. The nurse gives acetaminophen to reduce the fever and removes the dressing to assess the surgical site for other signs of infection, then monitors the temperature (response to acetaminophen) and the WBC count (improvement or worsening of the infection).<br>Reinforcing the dressing is not appropriate, because the incision needs to be assessed. Ibuprofen is avoided after spine surgery because of the bleeding risk. The JP drain has only 10 mL and does not need to be emptied. The neurologic status, respiratory rate, and blood pressure are stable.<p class=\"rationale-table-title\"><b>Read the drainage</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>EXPECTED</b><br>first days after surgery</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>INFECTION</b><br>assess the incision</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Sanguineous, then serosanguineous, then serous</li><li>Amount falls each day</li><li>Mild erythema at the edges only</li><li>Low-grade temperature on day 1</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Yellow, green or tan: purulent</li><li>Pain rises instead of falling</li><li>Temperature 38° C or higher</li><li>WBC count above 10.5 × 10⁹/L</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">This client: yellow drainage, pain 9/10, 38.4° C, WBC count 17.0 × 10⁹/L. Type 2 diabetes slows healing and weakens neutrophils.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-ssi.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-ssi.svg\" alt=\"Layers of an incision with purulent drainage, showing superficial, deep and organ or space infection.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The deeper the infection, the more serious: after spine surgery, report severe back pain or a new neurologic deficit at once.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sepsis needs signs of organ dysfunction. BP, respirations and mental status are stable here, so the infection is still LOCAL. Then choose the action that looks at the source: assess the site.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801181",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The Physical Assessment tab is marked “Day 1”, because the findings changed on Day 2. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\n°C / °F pairs that did not match were corrected.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The Physical Assessment tab is marked “Day 1”, because the findings changed on Day 2. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000001",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Encouraging reminiscence about happy memories (Option 3) is a therapeutic, validating intervention appropriate for a client with moderate Alzheimer's disease (AD) because long-term memories often remain accessible longer than short-term memory, and this approach reduces anxiety and supports self-esteem. Confronting the client during agitated or inappropriate behavior (Option 1) is not therapeutic and can escalate distress; redirection and a calm approach are preferred instead. Providing complex activity choices and asking the client to plan the day (Option 2) exceeds the executive functioning and decision-making capacity typically impaired in moderate AD; a simple, structured routine is more appropriate. Cholinesterase inhibitors (Option 4) may temporarily slow symptom progression for some clients but do not reverse or cure the underlying course of AD, making this statement inaccurate.",
+  "after": "Encouraging reminiscence about happy memories (Option 3) is a therapeutic, validating intervention appropriate for a client with moderate Alzheimer's disease (AD) because long-term memories often remain accessible longer than short-term memory, and this approach reduces anxiety and supports self-esteem. Confronting the client during agitated or inappropriate behavior (Option 1) is not therapeutic and can escalate distress; redirection and a calm approach are preferred instead. Providing complex activity choices and asking the client to plan the day (Option 2) exceeds the executive functioning and decision-making capacity typically impaired in moderate AD; a simple, structured routine is more appropriate. Cholinesterase inhibitors (Option 4) may temporarily slow symptom progression for some clients but do not reverse or cure the underlying course of AD, making this statement inaccurate.<p class=\"rationale-table-title\"><b>Alzheimer disease: last in, first out</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>LOST EARLY</b><br>new memories (hippocampus)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>LAST LONGEST</b><br>old memories (cortex) and emotion</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>What happened this morning</li><li>New names and faces</li><li>Plans, choices, schedules</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Wedding, first job, childhood</li><li>Songs, prayers, familiar tasks</li><li>How a person makes them feel</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Reminiscence uses what still works. Cholinesterase inhibitors (donepezil) may slow symptoms; they do not reverse the disease.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alzheimer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alzheimer.svg\" alt=\"Healthy brain beside an atrophied brain in Alzheimer disease, with a normal neuron and a neuron with plaques and tangles.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hippocampus, which stores new memories, is affected first.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Reject “reverse”, “confront” and anything that needs planning or new learning. Choose the option that uses REMOTE memory.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000001",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000004",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Distraction (Option 1) is a standard de-escalation technique for agitation in AD. Calendars (Option 2) support reality orientation. Short, simple sentences with step-by-step instructions (Option 3) match the client's cognitive processing ability. A daytime exercise program (Option 5) helps regulate the sleep-wake cycle and can reduce sundowning and improve nighttime rest. Reminiscence about long-term memories (Option 4) should be encouraged, not avoided, since long-term memory is often preserved in AD and reminiscing is a validating, anxiety-reducing activity.",
+  "after": "Distraction (Option 1) is a standard de-escalation technique for agitation in AD. Calendars (Option 2) support reality orientation. Short, simple sentences with step-by-step instructions (Option 3) match the client's cognitive processing ability. A daytime exercise program (Option 5) helps regulate the sleep-wake cycle and can reduce sundowning and improve nighttime rest. Reminiscence about long-term memories (Option 4) should be encouraged, not avoided, since long-term memory is often preserved in AD and reminiscing is a validating, anxiety-reducing activity.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-agitation.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-agitation.svg\" alt=\"Flow chart: a trigger the client cannot explain leads to agitation; the caregiver stays calm, finds the trigger, validates and distracts.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: behaviour is communication.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Keep options that make the day simpler, calmer or more familiar. The incorrect one avoids reminiscing: remote memory is a strength.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000004",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000005",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "A consistent daily routine (Option 1) reduces confusion and anxiety in AD. Scheduled toileting every 2 hours (Option 2) is a proactive continence strategy. Reintroducing oneself at each interaction (Option 3) accommodates impaired recognition memory and reduces fear or confusion. A clock and calendar (Option 4) support reality orientation. Keeping the television on continuously (Option 5) is not appropriate; excess background stimulation tends to increase confusion and agitation in AD rather than help, and a calm, low-stimulation environment is generally preferred.",
+  "after": "A consistent daily routine (Option 1) reduces confusion and anxiety in AD. Scheduled toileting every 2 hours (Option 2) is a proactive continence strategy. Reintroducing oneself at each interaction (Option 3) accommodates impaired recognition memory and reduces fear or confusion. A clock and calendar (Option 4) support reality orientation. Keeping the television on continuously (Option 5) is not appropriate; excess background stimulation tends to increase confusion and agitation in AD rather than help, and a calm, low-stimulation environment is generally preferred.<p class=\"rationale-table-title\"><b>The four As of Alzheimer disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">A</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What is lost</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nursing support</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Amnesia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Memory, recent first</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Same routine daily; introduce yourself each time; clock and calendar</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Aphasia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Language</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Short sentences, one question at a time, wait for the answer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Apraxia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Skilled tasks although strength is normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One-step instructions; hand over the toothbrush; toilet every 2 hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Agnosia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recognition of objects, faces and places</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pictures and labels on doors; name the object</td></tr></tbody></table><p class=\"rationale-table-note\">Add low stimulation: a television that is always on competes for attention that is already limited.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alzheimer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alzheimer.svg\" alt=\"Healthy brain beside an atrophied brain in Alzheimer disease, with a normal neuron and a neuron with plaques and tangles.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hippocampus, which stores new memories, is affected first.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Match each option to an A. If it supports memory, language, tasks or recognition, keep it. If it adds noise, reject it.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000005",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000007",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "A picture on the bathroom door (Option 2) is a well-established, effective wayfinding aid for clients with AD who have difficulty with word/symbol recognition. Location alone does not address the core safety issue with smoking (Option 1); a client with AD needs direct supervision while smoking regardless of setting, due to fire-safety risk and impaired judgment. Large group visits (Option 3) tend to overstimulate and confuse clients with AD; small, quiet visits are generally recommended instead. Unsupervised walks in the park (Option 4) raise a significant wandering and safety risk for a client with AD.",
+  "after": "A picture on the bathroom door (Option 2) is a well-established, effective wayfinding aid for clients with AD who have difficulty with word/symbol recognition. Location alone does not address the core safety issue with smoking (Option 1); a client with AD needs direct supervision while smoking regardless of setting, due to fire-safety risk and impaired judgment. Large group visits (Option 3) tend to overstimulate and confuse clients with AD; small, quiet visits are generally recommended instead. Unsupervised walks in the park (Option 4) raise a significant wandering and safety risk for a client with AD.<p class=\"rationale-table-title\"><b>Safety changes with the stage</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the client can do</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the caregiver does</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lives at home, forgets appointments, loses words</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Reminders, pill organizer, driving assessment, advance care planning</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wanders, does not find the bathroom, needs help to dress</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Picture on the bathroom door, door alarm, identification bracelet, supervised smoking and walks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Few words, incontinent, dysphagia, bedbound</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aspiration and skin precautions, comfort</td></tr></tbody></table><p class=\"rationale-table-note\">Agnosia: the word “bathroom” may mean nothing while a picture of a toilet still does.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alzheimer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alzheimer.svg\" alt=\"Healthy brain beside an atrophied brain in Alzheimer disease, with a normal neuron and a neuron with plaques and tangles.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hippocampus, which stores new memories, is affected first.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> In moderate AD, look for the word that is missing: SUPERVISION. Smoking outdoors alone and walking alone are unsafe; large groups overstimulate.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000007",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000002",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Completing tasks in the morning when the client is best rested (Option 4) reflects correct understanding of energy conservation teaching for multiple sclerosis (MS), since fatigue is a hallmark symptom that worsens as the day progresses. Bladder massage (Option 1) is not a taught or effective technique for the neurogenic bladder dysfunction seen in MS; intermittent self-catheterization or other prescribed bladder-management strategies are used instead. A hot bath in the evening (Option 2) is contraindicated because heat exposure can transiently worsen MS symptoms (Uhthoff phenomenon) through slowed nerve conduction in demyelinated fibers. Stating that blurred vision will resolve after several weeks of medication (Option 3) is inaccurate; MS is a chronic, relapsing condition, and while an acute exacerbation such as optic neuritis may improve with treatment, this is not a guaranteed or universal expected outcome.",
+  "after": "Completing tasks in the morning when the client is best rested (Option 4) reflects correct understanding of energy conservation teaching for multiple sclerosis (MS), since fatigue is a hallmark symptom that worsens as the day progresses. Bladder massage (Option 1) is not a taught or effective technique for the neurogenic bladder dysfunction seen in MS; intermittent self-catheterization or other prescribed bladder-management strategies are used instead. A hot bath in the evening (Option 2) is contraindicated because heat exposure can transiently worsen MS symptoms (Uhthoff phenomenon) through slowed nerve conduction in demyelinated fibers. Stating that blurred vision will resolve after several weeks of medication (Option 3) is inaccurate; MS is a chronic, relapsing condition, and while an acute exacerbation such as optic neuritis may improve with treatment, this is not a guaranteed or universal expected outcome.<p class=\"rationale-table-title\"><b>MS: myelin hates HEAT and overwork</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>MAKES SYMPTOMS WORSE</b><br>conduction slows</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>PROTECTS FUNCTION</b><br>conserve and cool</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Hot bath, sauna, hot weather, fever</li><li>Late-day activity after a tiring morning</li><li>Infection, stress, childbirth (postpartum)</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Chores in the morning, rest periods</li><li>Cool shower, fan, cooling vest</li><li>Exercise in a cool place, stretching</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">The return of old symptoms in heat (Uhthoff phenomenon) is temporary; it is not a new relapse.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-myelin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-myelin.svg\" alt=\"Healthy axon with impulses jumping between nodes beside an axon with damaged myelin and lymphocytes.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Without myelin the signal leaks out, slows and may stop.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two words solve many MS questions: FATIGUE (do it in the morning) and HEAT (avoid the hot bath). No treatment promises that vision will return.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000002",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000003",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Ataxia in MS reflects impaired coordination and balance from cerebellar or proprioceptive pathway involvement, and a physical therapy referral (Option 2) is the appropriate intervention to address gait, balance, and coordination training and reduce fall risk. Adding thickener to liquids (Option 1) addresses dysphagia, a different MS symptom not described here. Facing the client directly when speaking (Option 3) is an intervention for hearing loss or receptive communication difficulty, not ataxia. A picture communication board (Option 4) addresses expressive communication impairment (such as from dysarthria or aphasia), not a coordination/balance problem.",
+  "after": "Ataxia in MS reflects impaired coordination and balance from cerebellar or proprioceptive pathway involvement, and a physical therapy referral (Option 2) is the appropriate intervention to address gait, balance, and coordination training and reduce fall risk. Adding thickener to liquids (Option 1) addresses dysphagia, a different MS symptom not described here. Facing the client directly when speaking (Option 3) is an intervention for hearing loss or receptive communication difficulty, not ataxia. A picture communication board (Option 4) addresses expressive communication impairment (such as from dysarthria or aphasia), not a coordination/balance problem.<p class=\"rationale-table-title\"><b>MS: the site of the plaque decides the symptom and the referral</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site of the plaque</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestation</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Referral or support</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cerebellum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ataxia, intention tremor, nystagmus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Physical therapist: gait and balance</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brainstem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dysphagia, dysarthria, diplopia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Speech-language pathologist: swallowing, thickened liquids, communication board; eye patch</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Optic nerve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painful loss of vision (optic neuritis)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ophthalmologist, safe environment</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spasticity, urgency or retention</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Physical therapist; bladder program</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Diffuse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, slowed thinking</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Occupational therapist: energy conservation</td></tr></tbody></table><p class=\"rationale-table-note\">aTAXia: think of a taxi that cannot stay in its lane. The problem is coordination, not strength.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-myelin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-myelin.svg\" alt=\"Healthy axon with impulses jumping between nodes beside an axon with damaged myelin and lymphocytes.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In the cerebellum, slow and uneven signals make movement uncoordinated.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the medical word first: ataxia = uncoordinated movement. Then choose the option that treats movement. The other options are good care for a different plaque.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000003",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000006",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Recognizing that a simple response like “fine” may not accurately reflect what the client intends to say (Option 1) reflects correct understanding of expressive aphasia, in which producing intended language is impaired. Obtaining a picture communication board (Option 3) and arranging regular speech therapy (Option 5) are both appropriate, standard interventions for expressive aphasia. Habitually finishing the client's sentences (Option 2) is not recommended, since it can be frustrating and does not reliably reflect what the client intends to say; the client should be given time to communicate. Becoming hesitant to attempt further communication because of the client's frustration (Option 4) is an avoidant response, not an appropriate coping strategy.",
+  "after": "Recognizing that a simple response like “fine” may not accurately reflect what the client intends to say (Option 1) reflects correct understanding of expressive aphasia, in which producing intended language is impaired. Obtaining a picture communication board (Option 3) and arranging regular speech therapy (Option 5) are both appropriate, standard interventions for expressive aphasia. Habitually finishing the client's sentences (Option 2) is not recommended, since it can be frustrating and does not reliably reflect what the client intends to say; the client should be given time to communicate. Becoming hesitant to attempt further communication because of the client's frustration (Option 4) is an avoidant response, not an appropriate coping strategy.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-aphasia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-aphasia.svg\" alt=\"Left hemisphere of the brain with the Broca area, the Wernicke area and the motor cortex.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Expressive aphasia comes from the Broca area of the left frontal lobe.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Expressive = the client UNDERSTANDS. So give time, tools and therapy; do not finish the sentences, and do not take anger as a reason to stop trying.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000006",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000008",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Spinal shock causes flaccid, not spastic, paralysis below the level of injury, along with areflexia; spasticity typically develops later, after spinal shock resolves. This statement is incorrect and requires follow-up. Bowel dysfunction, bladder dysfunction, and loss of sensation below the level of injury are all accurate, expected manifestations of spinal shock.",
+  "after": "Spinal shock causes flaccid, not spastic, paralysis below the level of injury, along with areflexia; spasticity typically develops later, after spinal shock resolves. This statement is incorrect and requires follow-up. Bowel dysfunction, bladder dysfunction, and loss of sensation below the level of injury are all accurate, expected manifestations of spinal shock.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-t-spinal.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-t-spinal.svg\" alt=\"Timeline: flaccid paralysis in the first hours, reflexes return in days to weeks, spasticity in weeks to months.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Shock silences the cord; spasticity needs reflexes, so it cannot be present yet.</figcaption></figure><p class=\"rationale-table-title\"><b>Spinal shock is not neurogenic shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>SPINAL SHOCK</b><br>loss of REFLEXES</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>NEUROGENIC SHOCK</b><br>loss of SYMPATHETIC tone</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Any level of injury</li><li>Flaccid paralysis, areflexia</li><li>Urinary retention, paralytic ileus</li><li>Lasts days to weeks</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Usually injury above T6</li><li>Hypotension WITH bradycardia</li><li>Warm, dry skin below the injury</li><li>Needs fluids and vasopressors</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Follow-up is required” means find the FALSE statement. One word is wrong: spastic.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000008",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000009",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The focus of postoperative craniotomy care is monitoring for changes in status that signal increased intracranial pressure (ICP), which results from cerebral edema. At 1000, the client’s findings were expected for the immediate postoperative period: arousable and oriented, moving all extremities, intact sensory perception, and a GCS of 15. By 1500, the client shows new neurological deficits -- a decreased level of consciousness (difficult to arouse, oriented to name only, GCS down to 12), new left-sided motor weakness, aphasia (slurred, hesitant speech with word-finding difficulty), decreased sensory perception on the left, and pupils now sluggish to react -- together with abnormal respirations (RR 10 breaths/min, irregular), a rising blood pressure with a widening pulse pressure (168/62, versus 130/80 at 1000), bradycardia (HR 58 beats/min, down from 82), an elevated temperature, headache, and vomiting. This combination is characteristic of increased ICP, and the surgeon must be notified immediately. Periorbital edema and ecchymosis around the eyes are common and expected after cranial surgery and are not significant on their own. The small, dime-sized amount of dark red, dried drainage on the head dressing is a small and expected amount, which makes bleeding an unlikely cause of this decline. The temperature increase from 37.2° C to 38.1° C is mild and, by itself, does not indicate infection, and the client’s preoperative and immediate postoperative white blood cell count remains close to the expected range for the normal postoperative stress response, not a level suggestive of infection. Stroke is not a likely postoperative complication here, and the global pattern of decline (level of consciousness, vital signs, and bilateral pupil findings) together with the recent cranial surgery points to increased ICP rather than a new stroke. The nurse should notify the surgeon immediately and anticipate a prescription for an intravenous hyperosmotic agent, such as mannitol, which treats cerebral edema by drawing water out of the extracellular space of the edematous brain tissue. Vital signs and neurological status, along with intake and output, are the priority parameters to monitor to evaluate the client’s response to treatment. Obtaining blood cultures and requesting IV antibiotics, with monitoring of the white blood cell count, would be appropriate if infection were suspected, which it is not here. Requesting packed red blood cells and monitoring hemoglobin and hematocrit would be appropriate if active bleeding were suspected, which the minimal head dressing drainage does not support. A client with this degree of altered neurological status should remain NPO; testing swallowing ability would be unsafe and risks aspiration, and it is also not the relevant parameter here since the client is not having a stroke.",
+  "after": "The focus of postoperative craniotomy care is monitoring for changes in status that signal increased intracranial pressure (ICP), which results from cerebral edema. At 1000, the client’s findings were expected for the immediate postoperative period: arousable and oriented, moving all extremities, intact sensory perception, and a GCS of 15. By 1500, the client shows new neurological deficits -- a decreased level of consciousness (difficult to arouse, oriented to name only, GCS down to 12), new left-sided motor weakness, aphasia (slurred, hesitant speech with word-finding difficulty), decreased sensory perception on the left, and pupils now sluggish to react -- together with abnormal respirations (RR 10 breaths/min, irregular), a rising blood pressure with a widening pulse pressure (168/62, versus 130/80 at 1000), bradycardia (HR 58 beats/min, down from 82), an elevated temperature, headache, and vomiting. This combination is characteristic of increased ICP, and the surgeon must be notified immediately. Periorbital edema and ecchymosis around the eyes are common and expected after cranial surgery and are not significant on their own. The small, dime-sized amount of dark red, dried drainage on the head dressing is a small and expected amount, which makes bleeding an unlikely cause of this decline. The temperature increase from 37.2° C to 38.1° C is mild and, by itself, does not indicate infection, and the client’s preoperative and immediate postoperative white blood cell count remains close to the expected range for the normal postoperative stress response, not a level suggestive of infection. Stroke is not a likely postoperative complication here, and the global pattern of decline (level of consciousness, vital signs, and bilateral pupil findings) together with the recent cranial surgery points to increased ICP rather than a new stroke. The nurse should notify the surgeon immediately and anticipate a prescription for an intravenous hyperosmotic agent, such as mannitol, which treats cerebral edema by drawing water out of the extracellular space of the edematous brain tissue. Vital signs and neurological status, along with intake and output, are the priority parameters to monitor to evaluate the client’s response to treatment. Obtaining blood cultures and requesting IV antibiotics, with monitoring of the white blood cell count, would be appropriate if infection were suspected, which it is not here. Requesting packed red blood cells and monitoring hemoglobin and hematocrit would be appropriate if active bleeding were suspected, which the minimal head dressing drainage does not support. A client with this degree of altered neurological status should remain NPO; testing swallowing ability would be unsafe and risks aspiration, and it is also not the relevant parameter here since the client is not having a stroke.<p class=\"rationale-table-title\"><b>Cushing triad is the mirror image of shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>RISING ICP</b><br>Cushing triad (LATE)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>HYPOVOLEMIC SHOCK</b><br>bleeding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>BP UP, wide pulse pressure: 168/62</li><li>Heart rate DOWN: 58</li><li>Respirations slow, irregular: 10</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>BP DOWN, narrow pulse pressure</li><li>Heart rate UP</li><li>Respirations fast</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">First sign of rising ICP: a change in level of consciousness. Here the GCS fell from 15 to 12.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-icp.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-icp.svg\" alt=\"Normal brain section beside a brain with edema, compressed ventricle, midline shift and downward herniation.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The tumour site was on the right, so the weakness is on the left.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Compare the two sets of vital signs. High BP with a slow pulse cannot be bleeding or infection. A hyperosmotic agent (mannitol, hypertonic saline) draws water out of the brain, so monitor output and neurologic status.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000009",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes and the Health History are in full sentences. At 1500 the monitor said “NSR” with a heart rate of 58 beats/min, which is not normal sinus rhythm (60 to 100); it now says sinus bradycardia. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-26T17:49:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nConventional units removed or converted: SI units only.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe notes and the Health History are in full sentences. At 1500 the monitor said “NSR” with a heart rate of 58 beats/min, which is not normal sinus rhythm (60 to 100); it now says sinus bradycardia. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000010",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "<b>Condition Most Likely Experiencing</b><br>Ischemic stroke: The client exhibits classic signs of a stroke (likely in the left hemisphere), including right-sided ptosis, facial drooping, right-sided hemiparesis, and expressive aphasia. The irregular apical pulse of 126 beats/min strongly suggests atrial fibrillation, which is a major risk factor for embolic ischemic strokes.<br><br><b>Actions to Take</b><br>Administer oxygen at 2 L/min via nasal cannula: The client's pulse oximetry reading is 90% on room air, indicating mild hypoxia that needs to be corrected to prevent further brain tissue ischemia.<br>Insert a peripheral venous access device (VAD): Establishing IV access is a critical immediate step for suspected clients with suspected stroke to facilitate emergency lab draws, CT contrast administration, and potential thrombolytic therapy (e.g., tPA) or other medications.<br><br><b>Parameters to Monitor</b><br>Neurologic status: Continuous neuro assessments (such as the NIH Stroke Scale) are vital to track the progression or resolution of the client's deficits and to monitor for potential complications like increased intracranial pressure.<br>Electrocardiogram (ECG) rhythm: Because the client presented with an irregular, tachycardic apical pulse (126 beats/min), continuous ECG monitoring is necessary to evaluate the rhythm (likely atrial fibrillation) and guide rate/rhythm control interventions.",
+  "after": "<b>Condition Most Likely Experiencing</b><br>Ischemic stroke: The client exhibits classic signs of a stroke (likely in the left hemisphere), including right-sided ptosis, facial drooping, right-sided hemiparesis, and expressive aphasia. The irregular apical pulse of 126 beats/min strongly suggests atrial fibrillation, which is a major risk factor for embolic ischemic strokes.<br><br><b>Actions to Take</b><br>Administer oxygen at 2 L/min via nasal cannula: The client's pulse oximetry reading is 90% on room air, indicating mild hypoxia that needs to be corrected to prevent further brain tissue ischemia.<br>Insert a peripheral venous access device (VAD): Establishing IV access is a critical immediate step for suspected clients with suspected stroke to facilitate emergency lab draws, CT contrast administration, and potential thrombolytic therapy (e.g., tPA) or other medications.<br><br><b>Parameters to Monitor</b><br>Neurologic status: Continuous neuro assessments (such as the NIH Stroke Scale) are vital to track the progression or resolution of the client's deficits and to monitor for potential complications like increased intracranial pressure.<br>Electrocardiogram (ECG) rhythm: Because the client presented with an irregular, tachycardic apical pulse (126 beats/min), continuous ECG monitoring is necessary to evaluate the rhythm (likely atrial fibrillation) and guide rate/rhythm control interventions.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-afib.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-afib.svg\" alt=\"Flow chart: atrial fibrillation, thrombus in the left atrium, embolus to the brain, left hemisphere ischemia.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: the heart quivers, the clot travels, the opposite side of the body goes weak.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-penumbra.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-penumbra.svg\" alt=\"Brain section with a dead core, a salvageable penumbra and a blocked artery.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Treatment saves the penumbra, not the core.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> In a bow-tie, name the condition first: sudden, unilateral, with aphasia = stroke. Then pick what the first minutes need: oxygenation, IV access for CT and thrombolysis, and neurologic checks.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783070000010",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “stroke patients” → “clients with suspected stroke”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-25T21:00:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: “stroke patients” → “clients with suspected stroke”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The client is showing signs of an ischemic stroke; a combined hormonal contraceptive is a major risk factor for stroke in young adults. The nurse initiates a code stroke, which coordinates a rapid team response: an immediate CT scan to determine the type of stroke, blood work within a set time frame, and a neurology consultation, to minimize neurologic deficits. Supplemental oxygen is needed because the pulse oximetry reading is 91% on room air; it is given in stroke when the reading is below 94%.<br>Airway management is a priority because the client is at risk of dysphagia, so the nurse monitors airway patency, and reassesses the level of consciousness: a decrease indicates increased intracranial pressure or poor cerebral perfusion.",
+  "after": "The client is showing signs of an ischemic stroke; a combined hormonal contraceptive is a major risk factor for stroke in young adults. The nurse initiates a code stroke, which coordinates a rapid team response: an immediate CT scan to determine the type of stroke, blood work within a set time frame, and a neurology consultation, to minimize neurologic deficits. Supplemental oxygen is needed because the pulse oximetry reading is 91% on room air; it is given in stroke when the reading is below 94%.<br>Airway management is a priority because the client is at risk of dysphagia, so the nurse monitors airway patency, and reassesses the level of consciousness: a decrease indicates increased intracranial pressure or poor cerebral perfusion.<p class=\"rationale-table-title\"><b>Which hemisphere is injured?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>LEFT HEMISPHERE</b><br>RIGHT side weak</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>RIGHT HEMISPHERE</b><br>LEFT side weak</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Aphasia, trouble with reading and numbers</li><li>Slow, cautious; aware of the deficit</li><li>Frustration, depression</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Left-sided neglect</li><li>Impulsive, poor judgment: high fall risk</li><li>Denies or minimizes the deficit</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">This client: left-sided weakness and numbness with clear speech = right hemisphere.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-estrogen.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-estrogen.svg\" alt=\"Flow chart: estrogen and nicotine make the blood hypercoagulable and lead to an ischemic stroke.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two risk factors act together. Migraine with aura and smoking after age 35 are reasons to choose another contraceptive.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-penumbra.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-penumbra.svg\" alt=\"Brain section with a dead core, a salvageable penumbra and a blocked artery.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Treatment saves the penumbra, not the core.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Age and fitness are distractors. Sudden + unilateral = stroke until proven otherwise, so “initiate code stroke” wins. Then protect the airway: drowsiness and dysphagia come next.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801191",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “A 26-year-old female of Latin descent presents” → “A 26-year-old female presents”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nA pulse oximetry reading of 91% on room air was added, because oxygen is keyed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. She/her was removed. Hematocrit 0.55 → 0.40 L/L (0.55 did not fit a hemoglobin of 130 g/L) and platelets 500 → 250 × 10⁹/L, as in the CS19 case study. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: “A 26-year-old female of Latin descent presents” → “A 26-year-old female presents”.\n\nChanged by Claude, 25 Dec 2026, after your answers; please check:\nA pulse oximetry reading of 91% on room air was added, because oxygen is keyed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. She/her was removed. Hematocrit 0.55 → 0.40 L/L (0.55 did not fit a hemoglobin of 130 g/L) and platelets 500 → 250 × 10⁹/L, as in the CS19 case study. The other facts and the answers are the same.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783090000001",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Cleaning the eyelids and eyelashes with soap and water before instilling eye medication (Option 2) is correct hygiene technique that removes crusted discharge and improves medication contact with the eye. Bacterial conjunctivitis typically produces purulent (thick, yellow-green) discharge, not profuse watery discharge (Option 1), which is more characteristic of viral or allergic conjunctivitis. Photophobia (Option 3) is not a typical expected finding of bacterial conjunctivitis. Corticosteroid eyedrops (Option 4) are not the treatment for bacterial conjunctivitis, which is treated with antibiotic eyedrops; corticosteroids can worsen an untreated infection.",
+  "after": "Cleaning the eyelids and eyelashes with soap and water before instilling eye medication (Option 2) is correct hygiene technique that removes crusted discharge and improves medication contact with the eye. Bacterial conjunctivitis typically produces purulent (thick, yellow-green) discharge, not profuse watery discharge (Option 1), which is more characteristic of viral or allergic conjunctivitis. Photophobia (Option 3) is not a typical expected finding of bacterial conjunctivitis. Corticosteroid eyedrops (Option 4) are not the treatment for bacterial conjunctivitis, which is treated with antibiotic eyedrops; corticosteroids can worsen an untreated infection.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-conjunctivitis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-conjunctivitis.svg\" alt=\"Three eyes: bacterial with yellow crusted discharge, viral with watery discharge, allergic with watery discharge and pruritus.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: Bacterial = Bad, thick discharge that glues the lids. Viral and allergic = watery.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Purulent discharge blocks the drops, so clean first (inner corner outward, new wipe for each eye), then instil. “Watery”, “light sensitive” and “corticosteroid” describe other conditions.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783090000001",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000001",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Propylthiouracil carries a risk of agranulocytosis, so carrying emergency identification helps ensure prompt recognition and evaluation (such as a CBC) if the client develops fever or signs of infection. Agranulocytosis requires stopping the medication, not reducing the dose (Option 2). Propylthiouracil treats hyperthyroidism; as it becomes effective and the metabolism normalizes, the client would be expected to gain weight or stabilize, not continue losing weight (Option 3). Iodine intake should generally be limited, not increased, in a client on antithyroid medication (Option 4).",
+  "after": "Propylthiouracil carries a risk of agranulocytosis, so carrying emergency identification helps ensure prompt recognition and evaluation (such as a CBC) if the client develops fever or signs of infection. Agranulocytosis requires stopping the medication, not reducing the dose (Option 2). Propylthiouracil treats hyperthyroidism; as it becomes effective and the metabolism normalizes, the client would be expected to gain weight or stabilize, not continue losing weight (Option 3). Iodine intake should generally be limited, not increased, in a client on antithyroid medication (Option 4).<p class=\"rationale-table-title\"><b>PTU</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Prevents synthesis</b><br>Blocks thyroid peroxidase: less T₃ and T₄. Also less conversion of T₄ to T₃</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Throat sore or Temperature</b><br>Agranulocytosis: STOP the medication and get a CBC the same day</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dark urine, jaundice</b><br>Liver injury: stop and report</td></tr></tbody></table><p class=\"rationale-table-note\">Expected when it works: weight gain, slower pulse, less heat intolerance. It takes weeks.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-graves.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-graves.svg\" alt=\"Flow chart: antibodies stimulate the thyroid, T3 and T4 rise, metabolism rises and TSH falls.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The medication blocks synthesis; it does not remove the hormone already in the blood.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-thyroid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-thyroid.svg\" alt=\"Normal thyroid gland beside the diffusely enlarged gland of Graves disease.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A diffuse goitre with a bruit comes from constant stimulation and high blood flow.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask what happens when the thyroid SLOWS: weight goes up, not down. Agranulocytosis is a reason to STOP, never to reduce. That leaves the identification card.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000001",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000002",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Checking shoes for foreign objects protects against unnoticed injury given possible diabetic neuropathy. Avoiding crossing the legs prevents impaired circulation to the feet. Gradually breaking in new shoes over several days prevents blisters and injury. Aggressive self-filing of a bunion or callus with a coarse file (Option 2) risks skin breakdown; this should be done by a podiatrist. Ointment applied between the toes (Option 3) increases moisture and maceration risk in that area, promoting fungal infection; moisturizer should go on the tops and soles of the feet, not between the toes.",
+  "after": "Checking shoes for foreign objects protects against unnoticed injury given possible diabetic neuropathy. Avoiding crossing the legs prevents impaired circulation to the feet. Gradually breaking in new shoes over several days prevents blisters and injury. Aggressive self-filing of a bunion or callus with a coarse file (Option 2) risks skin breakdown; this should be done by a podiatrist. Ointment applied between the toes (Option 3) increases moisture and maceration risk in that area, promoting fungal infection; moisturizer should go on the tops and soles of the feet, not between the toes.<p class=\"rationale-table-title\"><b>Look after the FEET</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Feel inside the shoe</b><br>Before every wear: the foot cannot feel a stone</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Examine daily</b><br>Soles and between the toes, with a mirror</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Emollient on top, never between toes</b><br>Moist web spaces macerate and grow fungi</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Toenails straight, Trained hands for calluses</b><br>No files, blades or acids at home</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-foot.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-foot.svg\" alt=\"Flow chart: high glucose causes neuropathy and arterial disease, then an unnoticed injury, ulcer and infection.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Loss of pain removes the warning; poor flow removes the repair.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “Could this injure, wet or squeeze the foot?” Coarse file = injure, ointment between toes = wet, crossed legs = squeeze.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000002",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000003",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "Insulin pump therapy requires frequent blood glucose monitoring, typically 4 or more times daily, to safely adjust basal and bolus dosing and detect pump malfunction early; decreasing monitoring to twice daily (Option 3) is unsafe and requires follow-up. Requiring a bolus dose before meals (Option 1), using short-duration (rapid-acting) insulin in the pump (Option 2), and changing the infusion needle every 2 to 3 days (Option 4) are all accurate statements about correct insulin pump use.",
+  "after": "Insulin pump therapy requires frequent blood glucose monitoring, typically 4 or more times daily, to safely adjust basal and bolus dosing and detect pump malfunction early; decreasing monitoring to twice daily (Option 3) is unsafe and requires follow-up. Requiring a bolus dose before meals (Option 1), using short-duration (rapid-acting) insulin in the pump (Option 2), and changing the infusion needle every 2 to 3 days (Option 4) are all accurate statements about correct insulin pump use.<p class=\"rationale-table-title\"><b>Pump or injections: what happens when a dose is missed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>INSULIN PUMP</b><br>rapid-acting only</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>BASAL-BOLUS INJECTIONS</b><br>long-acting + rapid-acting</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Basal: small dose all the time</li><li>Bolus: before meals</li><li>No reserve: ketones within a few hours</li><li>Glucose at least 4 times a day, or a sensor</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Long-acting dose lasts about 24 hours</li><li>Rapid-acting before meals</li><li>A reserve stays under the skin</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Unexplained high glucose on a pump: check ketones, change the set, and give insulin by pen or syringe.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-pump.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-pump.svg\" alt=\"Graph of insulin over 24 hours: steady basal rate with a bolus peak at each meal.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Bolus with each meal, basal rate day and night: what healthy beta cells do.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Require follow-up” = find the unsafe statement. A pump needs MORE monitoring, not less.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1783110000003",
+  "path": [
+   "authorReview"
+  ],
+  "before": null,
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The laboratory results show diabetic ketoacidosis, an acute complication of diabetes: hyperglycemia, metabolic acidosis, and ketones. Treatment corrects the dehydration (normal saline bolus) and the glucose and acidosis (IV insulin infusion). The nurse closely monitors the capillary glucose to adjust the insulin, and the level of consciousness, which should improve as the cells are rehydrated and glucose moves into them.",
+  "after": "The laboratory results show diabetic ketoacidosis, an acute complication of diabetes: hyperglycemia, metabolic acidosis, and ketones. Treatment corrects the dehydration (normal saline bolus) and the glucose and acidosis (IV insulin infusion). The nurse closely monitors the capillary glucose to adjust the insulin, and the level of consciousness, which should improve as the cells are rehydrated and glucose moves into them.<p class=\"rationale-table-title\"><b>DKA or HHS?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>DKA</b><br>no insulin: ketones</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>HHS</b><br>some insulin: no ketones</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Usually type 1; hours to a day or two</li><li>Kussmaul respirations, fruity breath, abdominal pain</li><li>pH and bicarbonate LOW, ketones high</li><li>Glucose above 11.1 mmol/L, often 14 to 33</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Usually type 2, older adult; days to weeks</li><li>Profound dehydration, seizures, coma</li><li>pH near normal, few ketones</li><li>Glucose 33.3 mmol/L or higher, effective osmolality above 300 mmol/kg</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Both: osmotic diuresis, dehydration, altered mental status.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-dka.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-dka.svg\" alt=\"Flow chart: lack of insulin causes osmotic diuresis, ketoacidosis and potassium loss.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Serum potassium may look normal or high on arrival although body stores are low.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for ketones and low pH: they separate DKA from HHS. Fluids and insulin treat the cause; hourly glucose and level of consciousness show whether it is working.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801151",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Units: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nAs in the CS15 case study, the pulse oximetry reading is now 95% on room air at 1200 and 1215 (it was 89%, then 92% on 2 L/min), and no oxygen is started. The PaO₂ is 90 mm Hg instead of 60, to match. The answers are the same (you approved this change). Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-27T02:45:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. He/his was removed. The credit line now says “Adapted from”. The other facts and the answers are the same.\n\nCharting by Claude, 27 Dec 2026; please check:\nAs in the CS15 case study, the pulse oximetry reading is now 95% on room air at 1200 and 1215 (it was 89%, then 92% on 2 L/min), and no oxygen is started. The PaO₂ is 90 mm Hg instead of 60, to match. The answers are the same (you approved this change). Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "screens",
+   0,
+   "question",
+   "explanation"
+  ],
+  "before": "The client is experiencing a thyroid storm, which requires an antithyroid medication such as methimazole. To decrease the client&rsquo;s metabolic demands, the nurse promotes a calm, restful environment; cooling measures and IV fluids are also needed. Body temperature and serum thyroid levels are important parameters to monitor.<br>A warming blanket, levothyroxine, and fluid restriction would worsen the client&rsquo;s condition. Daily weights, the amount of sleep, and the WBC count are not effective ways to assess this client&rsquo;s progress.",
+  "after": "The client is experiencing a thyroid storm, which requires an antithyroid medication such as methimazole. To decrease the client&rsquo;s metabolic demands, the nurse promotes a calm, restful environment; cooling measures and IV fluids are also needed. Body temperature and serum thyroid levels are important parameters to monitor.<br>A warming blanket, levothyroxine, and fluid restriction would worsen the client&rsquo;s condition. Daily weights, the amount of sleep, and the WBC count are not effective ways to assess this client&rsquo;s progress.<p class=\"rationale-table-title\"><b>Thyroid emergencies are opposites</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>THYROID STORM</b><br>metabolism accelerates</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>MYXEDEMA CRISIS</b><br>everything slows down</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Marked hyperthermia</li><li>Tachycardia, atrial fibrillation</li><li>Agitation, delirium, diarrhea</li><li>Cool the client; methimazole or PTU</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Hypothermia</li><li>Bradycardia, hypotension</li><li>Lethargy, coma, hypoventilation</li><li>Warm slowly; IV levothyroxine</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Storm: no acetylsalicylic acid. It releases T₄ from its binding protein; use acetaminophen.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-storm.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-storm.svg\" alt=\"Flow chart: untreated hyperthyroidism and a stressor lead to thyroid storm.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A quiet, cool, dim room lowers the demand on the heart.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-thyroid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-thyroid.svg\" alt=\"Normal thyroid gland beside the diffusely enlarged gland of Graves disease.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A diffuse goitre with a bruit comes from constant stimulation and high blood flow.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Decide fast or slow. Weight loss with great appetite, palpitations and heat = FAST, so a warming blanket and levothyroxine are incorrect. Monitor what the disease raises: temperature and thyroid levels.</p>"
+ },
+ {
+  "row": "standalone",
+  "id": "standalone_1790776801211",
+  "path": [
+   "authorReview"
+  ],
+  "before": {
+   "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. TSH 0.27 → < 0.01 mU/L (suppressed, as expected in thyroid storm), as in the CS21 case study. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-26T20:30:00.000Z"
+  },
+  "after": {
+   "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: “4 kg (8 lb)” → “4 kg (9 lb)”.\n\nUnits: SI only (your rule of 25 December 2026). °F, imperial lengths and conventional laboratory units were removed or converted; weight and height keep pounds or feet/inches in brackets.\n\nCharting by Claude, 26 Dec 2026; please check:\nThe long first note is now a short note plus Health History and Physical Assessment tabs. The introduction now says that the nurse is caring for the client. TSH 0.27 → < 0.01 mU/L (suppressed, as expected in thyroid storm), as in the CS21 case study. The credit line now says “Adapted from”. The other facts and the answers are the same. Terminology (27 Dec 2026): everyday words in the chart, questions, rationales and figures were replaced with medical and nursing terms for BScN students (for example dyspnea, edema, erythema, ecchymosis, red blood cells). No finding, value, order or answer was changed.",
+   "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
+ }
+]
