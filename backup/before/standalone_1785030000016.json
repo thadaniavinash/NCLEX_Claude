@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000016",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 16,
+    "outcome": "Asthma"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 16: Manifestations of an asthma exacerbation",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Dullness over one lower lobe",
+            "correct": false
+          },
+          {
+            "text": "Chest tightness",
+            "correct": true
+          },
+          {
+            "text": "Drooling with difficulty swallowing",
+            "correct": false
+          },
+          {
+            "text": "High-pitched expiratory wheezes",
+            "correct": true
+          },
+          {
+            "text": "Prolonged expiration",
+            "correct": true
+          },
+          {
+            "text": "Clubbing of the fingers",
+            "correct": false
+          },
+          {
+            "text": "Cough that is worse at night",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a moderate exacerbation of asthma.",
+        "explanation": "<p>Three changes narrow the airway: <b>bronchospasm, mucosal edema and mucus</b>. The obstruction is variable and usually reversible, which separates asthma from COPD.</p><p><b>Correct</b></p><ul><li>(Option 2) Bronchospasm and air trapping cause this sensation.</li><li>(Option 4) Air vibrates in the narrowed bronchi. They narrow further during expiration.</li><li>(Option 5) Air leaves slowly through the narrowed airways.</li><li>(Option 7) Airway tone and inflammation vary over the day and are worst in the early morning.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Dullness suggests consolidation or effusion. In asthma, trapped air makes the chest hyperresonant.</li><li>(Option 3) These findings indicate epiglottitis.</li><li>(Option 6) Clubbing indicates a chronic disease such as cystic fibrosis, bronchiectasis or lung cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-airway.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-airway.svg\" alt=\"Cross-sections of a normal airway and of an airway in a mild and in a severe exacerbation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The lumen becomes smaller as the exacerbation worsens.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-asthma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-asthma.svg\" alt=\"Flow chart of the early and late phases of an asthma attack\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Early phase: mast cells. Late phase: eosinophils.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Asthma is an <b>expiratory</b> problem: wheeze and long expiration. Inspiratory noise (stridor) points to the upper airway.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true
+}

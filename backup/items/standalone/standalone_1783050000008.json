@@ -45,7 +45,7 @@
           ]
         },
         "preamble": "The wound and ostomy nurse specialist is conducting an educational session on integumentary terminology and morphology.",
-        "explanation": "Primary skin lesions develop as direct results of the initial disease process (macule, patch, papule, plaque, nodule, tumor, vesicle, bulla, wheal, pustule). Secondary lesions result from external trauma, evolution of a primary lesion, or wound healing/scarring (scale, crust, erosion, ulcer, fissure, lichenification, atrophy, keloid). A macule is primary flat; plaque is primary solid elevated; vesicle is primary fluid-filled; ulcer is secondary depressed tissue loss; keloid is secondary excessive collagen scar formation.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/skin-lesions.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/skin-lesions.svg\" alt=\"Cross-sections of primary lesions (macule, papule, plaque, nodule, vesicle, bulla, pustule, wheal) and secondary lesions (scale, crust, fissure, ulcer, lichenification, scar).\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Primary = the Process itself. Secondary = what happens after. A keloid is a scar that grows BEYOND the edge of the wound.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask three questions in order: Is it flat, raised or sunken? If raised, is it solid or fluid-filled? Is it scar? MAcule = MAkes no bump; PLAque = PLAteau; VEsicle = VEssel of fluid; Ulcer goes Under.</p>"
+        "explanation": "Primary skin lesions develop as direct results of the initial disease process (macule, patch, papule, plaque, nodule, tumor, vesicle, bulla, wheal, pustule). Secondary lesions result from external trauma, evolution of a primary lesion, or wound healing/scarring (scale, crust, erosion, ulcer, fissure, lichenification, atrophy, keloid). A macule is primary flat; plaque is primary solid elevated; vesicle is primary fluid-filled; ulcer is secondary depressed tissue loss; keloid is secondary excessive collagen scar formation.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-lesions.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-lesions.svg\" alt=\"Eight primary skin lesions (macule, papule, plaque, nodule, vesicle, bulla, pustule, wheal) and six secondary lesions (scale, crust, fissure, erosion, lichenification, scar).\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Primary = the Process itself. Secondary = what happens after. A keloid is a scar that grows BEYOND the edge of the wound.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask three questions in order: Is it flat, raised or sunken? If raised, is it solid or fluid-filled? Is it scar? MAcule = MAkes no bump; PLAque = PLAteau; VEsicle = VEssel of fluid; Ulcer goes Under.</p>"
       },
       "leftContent": {
         "intro": "The nursing team is completing a review of dermatological terminology to ensure accurate documentation in electronic health records.",
@@ -59,9 +59,9 @@
       }
     }
   ],
-  "updatedAt": "2026-12-31T23:17:36.120Z",
+  "updatedAt": "2027-01-01T22:32:24.412Z",
   "authorReview": {
-    "note": "Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
-    "flaggedAt": "2026-12-31T20:00:00.000Z"
+    "note": "One drawing of the rationale was replaced with one of your illustrations (labels editable). No word of the rationale, the question, the options or the answer key was changed.\n\nMemory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2027-01-02T00:30:00.000Z"
   }
 }

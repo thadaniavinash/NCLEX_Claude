@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785010000006",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 6,
+    "outcome": "Hemophilia A and B"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 6: Acute hemarthrosis",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with acute hemarthrosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Symmetrical swelling of the small joints of both hands",
+            "correct": false
+          },
+          {
+            "text": "Warm, swollen knee",
+            "correct": true
+          },
+          {
+            "text": "Tingling and tightness in the knee before swelling appears",
+            "correct": true
+          },
+          {
+            "text": "Knee held in a flexed position",
+            "correct": true
+          },
+          {
+            "text": "Decreased range of motion",
+            "correct": true
+          },
+          {
+            "text": "Bony nodules at the distal finger joints",
+            "correct": false
+          },
+          {
+            "text": "Petechiae around both knees",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 12-year-old client with hemophilia B who reports a problem with the right knee.",
+        "explanation": "<p>Hemarthrosis is bleeding from the synovial vessels into the joint space. Repeated bleeds cause chronic synovitis and destroy the cartilage (<b>hemophilic arthropathy</b>), so early recognition matters. Hemophilia B (factor IX) has the same manifestations as hemophilia A.</p><p><b>Correct</b></p><ul><li>(Option 2) Blood distends the joint capsule and irritates the synovium.</li><li>(Option 3) Many clients recognize this early sensation (aura). Pain often begins before other signs of bleeding.</li><li>(Option 4) Slight flexion gives the distended joint more room and relieves the pain.</li><li>(Option 5) Pressure and pain inside the capsule limit movement.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Symmetrical small-joint swelling is typical of rheumatoid arthritis. A bleed usually affects one large joint: knee, ankle or elbow.</li><li>(Option 6) These are Heberden nodes, found in osteoarthritis.</li><li>(Option 7) Petechiae are a sign of a platelet disorder.</li></ul><p class=\"rationale-table-title\"><b>A bleeding JOINT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">J</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Just one large joint</b><br>Knee, ankle or elbow</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Odd feeling first</b><br>Tingling or tightness: the aura</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Increasing pain and swelling</b><br>Warm, tense joint</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Not able to extend</b><br>Held in flexion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tomorrow’s damage</b><br>Repeated bleeds lead to arthropathy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for one large joint with a sudden onset. Symmetrical, small or chronic joint findings describe arthritis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "isStandalone": true
+}
