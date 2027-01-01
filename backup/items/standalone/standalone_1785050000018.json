@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000018",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 18,
+    "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 18: Manifestations of the chronic phase of CML",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Early satiety",
+            "correct": true
+          },
+          {
+            "text": "Lytic lesions of the vertebrae",
+            "correct": false
+          },
+          {
+            "text": "Fatigue and unintentional weight loss",
+            "correct": true
+          },
+          {
+            "text": "Pain in the left upper quadrant and the left shoulder",
+            "correct": true
+          },
+          {
+            "text": "Severe infection caused by a lack of neutrophils",
+            "correct": false
+          },
+          {
+            "text": "A white blood cell count that is found to be very high on a routine test",
+            "correct": true
+          },
+          {
+            "text": "Night sweats",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 64-year-old client in the chronic phase of chronic myeloid leukemia (CML).",
+        "explanation": "<p>About 85% of clients are diagnosed in the <b>chronic phase</b>. The hallmark finding is <b>splenomegaly</b>, and the blood shows neutrophils, basophils and eosinophils at all stages.</p><p><b>Correct</b></p><ul><li>(Option 1) The large spleen presses on the stomach.</li><li>(Option 3) A large mass of dividing cells increases the metabolic rate.</li><li>(Option 4) The spleen stretches its capsule and irritates the diaphragm. Shoulder pain is referred pain.</li><li>(Option 6) Many clients have no symptoms at the time of diagnosis.</li><li>(Option 7) This is also caused by the high metabolic rate.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a finding of multiple myeloma.</li><li>(Option 5) Neutrophils are plentiful and mostly functional in the chronic phase.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-smears.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-smears.svg\" alt=\"Blood smears of AML, ALL, CML and CLL\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">CML, lower left: many granulocytes of different ages, including an eosinophil (orange granules) and a basophil (dark granules).</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> For CML, connect three findings: older adult, very high granulocyte count, large spleen.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

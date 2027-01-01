@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000003",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 3,
+    "outcome": "Primary and secondary polycythemia"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 3: Relative polycythemia",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this type of polycythemia are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Extensive burns can cause the same change.",
+            "correct": true
+          },
+          {
+            "text": "The kidneys release erythropoietin because of hypoxemia.",
+            "correct": false
+          },
+          {
+            "text": "The spleen is enlarged because it stores the extra cells.",
+            "correct": false
+          },
+          {
+            "text": "The bone marrow contains a malignant clone.",
+            "correct": false
+          },
+          {
+            "text": "The plasma volume is decreased.",
+            "correct": true
+          },
+          {
+            "text": "The hematocrit falls when the plasma volume is normal again.",
+            "correct": true
+          },
+          {
+            "text": "The total red blood cell mass is normal.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with a hematocrit of 0.57 L/L (reference range: 0.38–0.50 L/L) after 3 days of severe diarrhea.",
+        "explanation": "<p>The hematocrit is a <b>fraction</b>: red blood cells divided by whole blood. It rises when the cells increase (absolute) or when the plasma decreases (relative).</p><p><b>Correct</b></p><ul><li>(Option 1) Plasma leaks out of the capillaries, and the red blood cells remain.</li><li>(Option 5) Water is lost, and the cells become more concentrated (hemoconcentration).</li><li>(Option 6) The cells are diluted to their usual concentration.</li><li>(Option 7) The marrow has not made more cells. This is why the condition is also called pseudopolycythemia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes secondary polycythemia, which is also absolute.</li><li>(Option 3) There are no extra cells in relative polycythemia.</li><li>(Option 4) This describes polycythemia vera, which is an absolute polycythemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-hct.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-hct.svg\" alt=\"Three tubes of centrifuged blood: normal, with little plasma, and with many red blood cells\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the height of the red layer, not only the percentage.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for fluid loss in the stem: diarrhea, burns or diuretics. Fluid loss points to relative polycythemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

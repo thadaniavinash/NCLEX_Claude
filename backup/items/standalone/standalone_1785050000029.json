@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000029",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 29,
+    "outcome": "Non-Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 29: Risk factors for non-Hodgkin lymphoma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are risk factors for non-Hodgkin lymphoma? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Older age",
+            "correct": true
+          },
+          {
+            "text": "Immunosuppression after a kidney transplant",
+            "correct": true
+          },
+          {
+            "text": "Chronic Helicobacter pylori gastritis",
+            "correct": true
+          },
+          {
+            "text": "Seasonal allergic rhinitis",
+            "correct": false
+          },
+          {
+            "text": "Hemophilia A",
+            "correct": false
+          },
+          {
+            "text": "HIV infection",
+            "correct": true
+          },
+          {
+            "text": "Sjögren syndrome",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health history of several clients.",
+        "explanation": "<p>Two conditions promote non-Hodgkin lymphoma: <b>immunity that is too weak</b>, as in HIV infection, and <b>lymphocytes that are stimulated for years</b>, as in chronic infection or autoimmunity.</p><p><b>Correct</b></p><ul><li>(Option 1) The incidence increases steadily with age.</li><li>(Option 2) T cells no longer control B cells that carry the Epstein-Barr virus.</li><li>(Option 3) Constant stimulation of lymphocytes can lead to lymphoma of the stomach.</li><li>(Option 6) Non-Hodgkin lymphoma is one of the most common cancers in people with HIV.</li><li>(Option 7) Chronic autoimmune stimulation of B cells increases the risk. Rheumatoid arthritis has the same effect.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This is not an established risk factor.</li><li>(Option 5) This inherited lack of factor VIII does not itself cause lymphoma.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of HIV (condoms, sterile injection equipment), hepatitis B immunization, limited exposure to pesticides</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No population screening; testing of a node that stays enlarged for more than 4 weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Immunizations and early recognition of infection in people with lymphoma</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Infections linked to lymphoma</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lymphoma</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Epstein-Barr virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burkitt lymphoma, Hodgkin lymphoma, lymphoma after a transplant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">HIV</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aggressive B-cell lymphomas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Helicobacter pylori</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gastric lymphoma (MALT lymphoma)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Human T-lymphotropic virus 1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult T-cell leukemia-lymphoma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis C virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Some B-cell lymphomas</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the condition weakens the immune system or stimulates it for years. Both increase the risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

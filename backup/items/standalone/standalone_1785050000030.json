@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000030",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 30,
+    "outcome": "Non-Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 30: Hodgkin and non-Hodgkin lymphoma compared",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements describe <b>non-Hodgkin</b> lymphoma? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "It often spreads in a non-contiguous way.",
+            "correct": true
+          },
+          {
+            "text": "The incidence has one peak in young adults and one in older adults.",
+            "correct": false
+          },
+          {
+            "text": "The biopsy shows Reed-Sternberg cells.",
+            "correct": false
+          },
+          {
+            "text": "It is the more common of the two.",
+            "correct": true
+          },
+          {
+            "text": "It usually starts in one group of nodes above the diaphragm and spreads in order.",
+            "correct": false
+          },
+          {
+            "text": "Extranodal sites, such as the bowel or the skin, are often involved.",
+            "correct": true
+          },
+          {
+            "text": "It may arise from B cells, T cells or natural killer cells.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is comparing Hodgkin lymphoma with non-Hodgkin lymphoma.",
+        "explanation": "<p>The word “Hodgkin” describes <b>one pattern</b>: one marker cell, one starting region and orderly spread. “Non-Hodgkin” contains all the other lymphomas, so it is varied and unpredictable.</p><p><b>Correct</b></p><ul><li>(Option 1) The malignant cells skip groups of nodes, so the spread is hard to predict.</li><li>(Option 4) It occurs about 8 to 9 times as often as Hodgkin lymphoma.</li><li>(Option 6) Extranodal disease is uncommon in Hodgkin lymphoma.</li><li>(Option 7) Most cases arise from B cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This bimodal pattern is typical of <b>Hodgkin</b> lymphoma. Non-Hodgkin lymphoma increases with age.</li><li>(Option 3) These cells define Hodgkin lymphoma.</li><li>(Option 5) This describes Hodgkin lymphoma.</li></ul><p class=\"rationale-table-title\"><b>Hodgkin or non-Hodgkin?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hodgkin</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Non-Hodgkin</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Marker cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Reed-Sternberg cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two peaks: 15 to 40 years and over 60 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increases with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cell of origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cell (about 85%), T cell, natural killer cell</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spread</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Contiguous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Non-contiguous</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extranodal disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Uncommon</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">B symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More common (about 40%)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less common, suggest an aggressive type</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extent at diagnosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often localized</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often widespread</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the order on the left with the scatter on the right.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Hodgkin = one cell, one place, one path. If the option says many, scattered or outside the nodes, choose non-Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000004",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 4,
+    "outcome": "Polycythemia vera"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 4: Manifestations of polycythemia vera",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Generalized pruritus after a hot shower",
+            "correct": true
+          },
+          {
+            "text": "Red, warm and painful palms and feet",
+            "correct": true
+          },
+          {
+            "text": "Fullness in the left upper quadrant of the abdomen",
+            "correct": true
+          },
+          {
+            "text": "Pale conjunctivae",
+            "correct": false
+          },
+          {
+            "text": "Ruddy, plethoric face",
+            "correct": true
+          },
+          {
+            "text": "Headache, dizziness and tinnitus",
+            "correct": true
+          },
+          {
+            "text": "Spoon-shaped nails",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 62-year-old client with polycythemia vera.",
+        "explanation": "<p>The high red cell mass makes the blood <b>viscous</b> and the vessels <b>full</b>. Most manifestations follow from slow flow, overfilled vessels or an enlarged spleen.</p><p><b>Correct</b></p><ul><li>(Option 1) Aquagenic pruritus is a hallmark and may be the earliest symptom.</li><li>(Option 2) This is erythromelalgia. Platelets clump in small vessels.</li><li>(Option 3) The spleen is enlarged and presses on the stomach.</li><li>(Option 5) The skin vessels are overfilled with red blood cells.</li><li>(Option 6) Viscous blood flows slowly through the cerebral vessels.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Pallor indicates <b>anemia</b>, which is the opposite problem.</li><li>(Option 7) Koilonychia is a finding of iron deficiency anemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-visc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-visc.svg\" alt=\"Flow chart from increased blood cells to viscous blood, full vessels and high cell turnover\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each manifestation belongs to one of three branches.</figcaption></figure><p class=\"rationale-table-title\"><b>Polycythemia vera: PRISM</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Plethora</b><br>Ruddy face and palms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Rubbing the skin</b><br>Pruritus after warm water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ischemia and thrombosis</b><br>Stroke, deep vein thrombosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Splenomegaly</b><br>Early satiety, left upper quadrant fullness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Mind and eyes</b><br>Headache, dizziness, tinnitus, blurred vision</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Too many cells = red and sluggish. Too few cells = pale and breathless. Discard the pale options.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

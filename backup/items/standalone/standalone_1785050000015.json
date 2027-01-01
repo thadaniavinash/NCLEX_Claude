@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785050000015",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 15,
+    "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 15: Interpreting a complete blood count in AML",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following manifestations should the nurse expect from these results? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Petechiae",
+            "correct": true
+          },
+          {
+            "text": "Plethoric face",
+            "correct": false
+          },
+          {
+            "text": "Dyspnea on exertion",
+            "correct": true
+          },
+          {
+            "text": "Protection from infection by the high white blood cell count",
+            "correct": false
+          },
+          {
+            "text": "Fever without an obvious source",
+            "correct": true
+          },
+          {
+            "text": "Bleeding gums",
+            "correct": true
+          },
+          {
+            "text": "Aquagenic pruritus",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a female client with newly diagnosed acute myeloid leukemia (AML).",
+        "explanation": "<p>In AML, the white blood cell count may be high, normal or low. The <b>neutrophil count</b> shows the risk of infection. Blasts of <b>20% or more</b> in the blood or bone marrow support the diagnosis of acute leukemia.</p><p><b>Correct</b></p><ul><li>(Option 1) The platelet count is very low. Spontaneous bleeding is possible.</li><li>(Option 3) The hemoglobin level is low, so less oxygen reaches the tissues.</li><li>(Option 5) The absolute neutrophil count is very low. Infection may cause fever but little pus or erythema.</li><li>(Option 6) Mucosal bleeding is typical of severe thrombocytopenia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a finding of polycythemia vera. This client is anemic.</li><li>(Option 4) Most of the cells are blasts, which cannot ingest bacteria. Look at the neutrophils.</li><li>(Option 7) This is also a finding of polycythemia vera.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-marrow.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-marrow.svg\" alt=\"Normal bone marrow beside a marrow that is filled with blasts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Many cells in the marrow, but few useful cells in the blood.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read three lines and connect each to a finding: hemoglobin = fatigue, neutrophils = infection, platelets = bleeding.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-myeloid-leukemia-aml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Myeloid Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38.0 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blasts</b><br>0%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">82%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Neutrophils, absolute</b><br>2.0–7.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.4 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Female: 115–155 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">71 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14 × 10⁹/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

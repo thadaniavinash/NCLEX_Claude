@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000028",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 28,
+    "outcome": "Non-Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 28: Manifestations of non-Hodgkin lymphoma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Painless enlarged lymph nodes in the neck and both groins",
+            "correct": true
+          },
+          {
+            "text": "Ruddy face with a very high hematocrit",
+            "correct": false
+          },
+          {
+            "text": "Auer rods in the blood smear",
+            "correct": false
+          },
+          {
+            "text": "Palpable liver and spleen",
+            "correct": true
+          },
+          {
+            "text": "Reed-Sternberg cells in the biopsy",
+            "correct": false
+          },
+          {
+            "text": "Fatigue, infections and petechiae",
+            "correct": true
+          },
+          {
+            "text": "Abdominal pain and vomiting caused by a bowel mass",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 67-year-old client with non-Hodgkin lymphoma.",
+        "explanation": "<p>Non-Hodgkin lymphoma is a <b>group of many cancers</b> of B cells (about 85%), T cells or natural killer cells. It is often widespread when it is found. B symptoms are less common than in Hodgkin lymphoma and suggest an aggressive type.</p><p><b>Correct</b></p><ul><li>(Option 1) Several distant groups of nodes are often involved at the time of diagnosis.</li><li>(Option 4) The malignant lymphocytes infiltrate these organs.</li><li>(Option 6) The lymphoma has infiltrated the bone marrow and caused pancytopenia.</li><li>(Option 7) Extranodal disease is common, especially in the gastrointestinal tract.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests polycythemia vera.</li><li>(Option 3) This is a finding of AML.</li><li>(Option 5) This is the hallmark of <b>Hodgkin</b> lymphoma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Non-Hodgkin lymphoma, right: distant groups and the bowel.</figcaption></figure><p class=\"rationale-table-title\"><b>Indolent or aggressive?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Indolent</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Aggressive</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Growth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow, over months to years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fast, over weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Example</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follicular lymphoma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diffuse large B-cell lymphoma; Burkitt lymphoma (very aggressive)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nodes that come and go, few symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapidly growing mass, B symptoms</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Widespread, several groups of nodes, or an organ outside the nodes: think of non-Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

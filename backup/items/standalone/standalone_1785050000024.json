@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000024",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 24,
+    "outcome": "Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 24: Manifestations of Hodgkin lymphoma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Night sweats and fever",
+            "correct": true
+          },
+          {
+            "text": "Tender, warm lymph nodes with a sore throat",
+            "correct": false
+          },
+          {
+            "text": "Generalized pruritus without a rash",
+            "correct": true
+          },
+          {
+            "text": "Pain in the lymph nodes after drinking alcohol",
+            "correct": true
+          },
+          {
+            "text": "Dry cough with a mediastinal mass on the chest radiograph",
+            "correct": true
+          },
+          {
+            "text": "Painless, rubbery lymph nodes in the neck",
+            "correct": true
+          },
+          {
+            "text": "Lytic bone lesions with light chains in the urine",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 24-year-old client with a new diagnosis of Hodgkin lymphoma.",
+        "explanation": "<p>Hodgkin lymphoma is a malignancy of germinal centre B cells. Its hallmark is the <b>Reed-Sternberg cell</b>. It usually starts in one group of nodes and spreads to the next group.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammatory cytokines reset the temperature.</li><li>(Option 3) Cytokines cause intense pruritus, which may occur early.</li><li>(Option 4) This finding is rare, but it strongly suggests Hodgkin lymphoma.</li><li>(Option 5) The enlarged nodes press on the airways.</li><li>(Option 6) This is the most common first finding. The nodes are not tender.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Tender nodes suggest an <b>infection</b>.</li><li>(Option 7) This suggests multiple myeloma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-reed.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-reed.svg\" alt=\"Lymph node with a large cell that has two nuclei, surrounded by lymphocytes and eosinophils\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The diagnosis is made on a biopsy of a lymph node.</figcaption></figure><p class=\"rationale-table-title\"><b>Reading a lymph node</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Infection</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lymphoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Metastatic carcinoma</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tenderness</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tender</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not tender</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not tender</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Consistency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Soft, warm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rubbery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hard</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mobility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile, later matted</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fixed</td></tr></tbody></table><p class=\"rationale-table-note\">These are typical findings, not rules. A node that stays enlarged for weeks needs investigation.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Painless is more worrying than painful. A tender node usually means infection.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

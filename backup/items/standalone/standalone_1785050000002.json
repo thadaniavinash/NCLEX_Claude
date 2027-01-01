@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000002",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 2,
+    "outcome": "Primary and secondary polycythemia"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 2: Features that separate primary from secondary polycythemia",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are typical of polycythemia vera and <b>not</b> of secondary polycythemia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "High hemoglobin level",
+            "correct": false
+          },
+          {
+            "text": "Splenomegaly",
+            "correct": true
+          },
+          {
+            "text": "Low oxygen saturation",
+            "correct": false
+          },
+          {
+            "text": "Erythropoietin level above the reference range",
+            "correct": false
+          },
+          {
+            "text": "Serum erythropoietin level below the reference range",
+            "correct": true
+          },
+          {
+            "text": "High white blood cell and platelet counts",
+            "correct": true
+          },
+          {
+            "text": "JAK2 mutation",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is comparing polycythemia vera with secondary polycythemia.",
+        "explanation": "<p>Both forms have too many red blood cells. In primary polycythemia, the <b>marrow</b> is the problem. In secondary polycythemia, the marrow is normal and obeys erythropoietin.</p><p><b>Correct</b></p><ul><li>(Option 2) The spleen enlarges because it stores and forms blood cells. This is not a feature of a simple response to hypoxia.</li><li>(Option 5) The stem cell multiplies by itself. The high red cell mass suppresses the release of the hormone.</li><li>(Option 6) The mutation affects a stem cell that forms all three cell lines (panmyelosis).</li><li>(Option 7) It is present in about 95% of clients with polycythemia vera.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This occurs in <b>both</b> forms, so it does not separate them.</li><li>(Option 3) Hypoxemia suggests a <b>secondary</b> cause, such as COPD or sleep apnea.</li><li>(Option 4) This is the typical finding of secondary polycythemia.</li></ul><p class=\"rationale-table-title\"><b>Primary or secondary?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Polycythemia vera (primary)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">JAK2 mutation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoxemia, erythropoietin-secreting tumour</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythropoietin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low (sometimes normal)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High (sometimes normal)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">White blood cells, platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often enlarged</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not enlarged</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Oxygen saturation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often low</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: in polycythemia vera, the marrow works without permission, so the erythropoietin level is low.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks for a difference. Delete every finding that both disorders share before you choose.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

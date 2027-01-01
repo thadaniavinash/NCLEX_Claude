@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000027",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 27,
+    "outcome": "Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 27: Compression by a mediastinal mass",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest compression of the <b>superior vena cava</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Distended veins over the neck and chest wall",
+            "correct": true
+          },
+          {
+            "text": "Edema of the face and neck",
+            "correct": true
+          },
+          {
+            "text": "Pitting edema of both ankles",
+            "correct": false
+          },
+          {
+            "text": "Headache that is worse when the client bends forward",
+            "correct": true
+          },
+          {
+            "text": "Unilateral calf swelling",
+            "correct": false
+          },
+          {
+            "text": "Jaundice",
+            "correct": false
+          },
+          {
+            "text": "Edema of both arms",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with lymphoma and a large mediastinal mass.",
+        "explanation": "<p>Superior vena cava syndrome is an <b>oncologic emergency</b> when the airway or the brain is affected. It occurs in both types of lymphoma and in lung cancer.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood uses collateral veins to pass the blockage.</li><li>(Option 2) Blood from the head cannot drain into the right atrium.</li><li>(Option 4) Venous congestion raises the pressure in the cerebral veins.</li><li>(Option 7) The veins of the arms also drain into the superior vena cava.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The legs drain into the <b>inferior</b> vena cava. Bilateral ankle edema suggests heart failure or a low albumin level.</li><li>(Option 5) This suggests deep vein thrombosis or blocked lymph vessels of the leg.</li><li>(Option 6) This suggests compression of the bile duct by abdominal nodes.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-svc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-svc.svg\" alt=\"Enlarged mediastinal lymph nodes that compress the superior vena cava and the bronchi, above the heart\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The congestion is above the level of the mass.</figcaption></figure><p class=\"rationale-table-title\"><b>What an enlarged node can compress</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Structure</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Superior vena cava</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Edema of the face, neck and arms, distended chest veins</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Trachea or bronchus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cough, dyspnea, wheeze or stridor</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recurrent laryngeal nerve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hoarseness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bile duct</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ureter</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydronephrosis, flank pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Back pain, leg weakness, loss of bladder control</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Name the area that drains into the vein. Superior = head, neck and arms. Inferior = abdomen and legs.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

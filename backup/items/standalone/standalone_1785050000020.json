@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000020",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 20,
+    "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 20: Comparison of the four leukemias",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "ALL is the most common leukemia in older adults.",
+            "correct": false
+          },
+          {
+            "text": "Lymphoid leukemias arise from precursors of platelets.",
+            "correct": false
+          },
+          {
+            "text": "The Philadelphia chromosome can also occur in ALL.",
+            "correct": true
+          },
+          {
+            "text": "Auer rods are found in CLL.",
+            "correct": false
+          },
+          {
+            "text": "Chronic leukemias consist mainly of cells that look mature.",
+            "correct": true
+          },
+          {
+            "text": "Without treatment, acute leukemias are fatal within weeks to months.",
+            "correct": true
+          },
+          {
+            "text": "Acute leukemias consist mainly of immature blasts.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the differences between the four main types of leukemia.",
+        "explanation": "<p>Two questions classify every leukemia. <b>How mature</b> is the cell (acute or chronic)? <b>Which line</b> does it belong to (myeloid or lymphoid)?</p><p><b>Correct</b></p><ul><li>(Option 3) It occurs mainly in adults with ALL. It is typical of CML, but it is not limited to CML.</li><li>(Option 5) The cells mature but are too many and live too long.</li><li>(Option 6) The marrow fails quickly.</li><li>(Option 7) The cells stop maturing. Blasts are 20% or more of the cells in the marrow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) In older adults, CLL and AML are the most common. ALL is the most common in children.</li><li>(Option 2) Platelets belong to the <b>myeloid</b> line. Lymphoid leukemias arise from precursors of B and T cells.</li><li>(Option 4) Auer rods are found in AML.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tree.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tree.svg\" alt=\"Maturation of blood cells from the stem cell, with the malignancy that arises at each stage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Find the stage and the line, and you have the name.</figcaption></figure><p class=\"rationale-table-title\"><b>The four leukemias in one table</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main cell</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ALL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymphoblast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child, bone pain, meningeal signs, lymphadenopathy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">AML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myeloblast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, Auer rods, gingival hypertrophy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CLL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mature B lymphocyte</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, lymphadenopathy, infections, smudge cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Granulocytes at all stages</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Philadelphia chromosome, marked splenomegaly</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the name word by word: acute = blasts, chronic = mature; lympho = B and T cells, myelo = the rest.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/overview-of-leukemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

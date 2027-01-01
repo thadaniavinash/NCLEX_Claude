@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000022",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 22,
+    "outcome": "Plasma cell myeloma (multiple myeloma)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 22: Bone destruction in multiple myeloma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Cytokines from the plasma cells activate osteoclasts.",
+            "correct": true
+          },
+          {
+            "text": "Collapse of a vertebra can compress the spinal cord.",
+            "correct": true
+          },
+          {
+            "text": "New, dense bone forms around each lesion.",
+            "correct": false
+          },
+          {
+            "text": "Parathyroid hormone is high and starts the bone loss.",
+            "correct": false
+          },
+          {
+            "text": "Calcium is released from the bone into the blood.",
+            "correct": true
+          },
+          {
+            "text": "The spine, skull, ribs and pelvis are common sites.",
+            "correct": true
+          },
+          {
+            "text": "The activity of osteoblasts is suppressed.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying how multiple myeloma damages the skeleton.",
+        "explanation": "<p>Normal bone is in balance: osteoclasts remove it and osteoblasts build it. Myeloma <b>speeds up removal and stops building</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Osteoclasts dissolve the bone.</li><li>(Option 2) New weakness of the legs or loss of bladder control is an emergency.</li><li>(Option 5) The result is hypercalcemia, which can injure the kidneys.</li><li>(Option 6) These bones contain active red marrow, where the plasma cells grow.</li><li>(Option 7) The lost bone is not replaced. This is why the lesions look like punched-out holes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Dense (osteoblastic) lesions suggest another disorder, such as metastatic prostate cancer.</li><li>(Option 4) This describes primary hyperparathyroidism. In myeloma, the high calcium level suppresses the hormone.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-myeloma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-myeloma.svg\" alt=\"Malignant plasma cells, activated osteoclasts on bone, a lytic lesion, calcium and M protein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow numbers 2 to 5.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Osteo<b>c</b>lasts <b>c</b>hew bone; osteo<b>b</b>lasts <b>b</b>uild it. Myeloma favours the cells that chew.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/plasma-cell-disorders/multiple-myeloma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Myeloma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Plasma cell myeloma (multiple myeloma)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

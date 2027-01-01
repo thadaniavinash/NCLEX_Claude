@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000010",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 10,
+    "outcome": "Chronic lymphocytic leukemia (CLL)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 10: Manifestations of CLL",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Lytic lesions of the skull",
+            "correct": false
+          },
+          {
+            "text": "Recurrent pneumonia",
+            "correct": true
+          },
+          {
+            "text": "Drenching night sweats and weight loss",
+            "correct": true
+          },
+          {
+            "text": "Palpable spleen",
+            "correct": true
+          },
+          {
+            "text": "Gingival hypertrophy",
+            "correct": false
+          },
+          {
+            "text": "No symptoms, with a high lymphocyte count on a routine test",
+            "correct": true
+          },
+          {
+            "text": "Painless enlargement of the cervical lymph nodes",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 71-year-old client with chronic lymphocytic leukemia (CLL).",
+        "explanation": "<p>CLL is the most common leukemia in adults in the Western world. It is <b>indolent</b>: the cells multiply slowly but live too long. Bone marrow failure is a late finding.</p><p><b>Correct</b></p><ul><li>(Option 2) The malignant B cells do not make effective antibodies (hypogammaglobulinemia).</li><li>(Option 3) These constitutional symptoms occur in a minority of clients, usually in progressive disease.</li><li>(Option 4) The lymphocytes accumulate in the spleen.</li><li>(Option 6) Many clients have no symptoms when the disease is found.</li><li>(Option 7) Lymphadenopathy is the most common physical finding. It is present in more than 50% of clients.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a finding of multiple myeloma.</li><li>(Option 5) Infiltration of the gums is typical of some forms of <b>AML</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-cll.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-cll.svg\" alt=\"Flow chart from the accumulation of B lymphocytes to lymphadenopathy, infection, autoimmune cytopenia and marrow failure\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The large number of lymphocytes does not protect the client.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Older adult + lymphadenopathy + lymphocytosis + few complaints = think of CLL.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Lymphocytic Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic lymphocytic leukemia (CLL)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

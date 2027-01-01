@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000026",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 26,
+    "outcome": "Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 26: Etiology and pathogenesis of Hodgkin lymphoma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Previous infection with the Epstein-Barr virus is a risk factor.",
+            "correct": true
+          },
+          {
+            "text": "The Reed-Sternberg cell is a malignant B cell with two nuclei.",
+            "correct": true
+          },
+          {
+            "text": "HIV infection increases the risk.",
+            "correct": true
+          },
+          {
+            "text": "The disease usually spreads to the adjacent group of lymph nodes.",
+            "correct": true
+          },
+          {
+            "text": "The disease can be passed on by close contact.",
+            "correct": false
+          },
+          {
+            "text": "The disease arises from plasma cells in the bone marrow.",
+            "correct": false
+          },
+          {
+            "text": "The incidence has two peaks, in young adults and in older adults.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the etiology and pathogenesis of Hodgkin lymphoma.",
+        "explanation": "<p>Most people who have had the Epstein-Barr virus never develop lymphoma. <b>No specific primary prevention</b> exists for most clients, but prevention of HIV reduces the risk. Smoking is also associated with Hodgkin lymphoma.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus is found in the malignant cells in up to half of cases.</li><li>(Option 2) Most of the other cells in the node are reactive and not malignant.</li><li>(Option 3) Reduced immunity allows virus-infected B cells to multiply.</li><li>(Option 4) The spread is contiguous and therefore predictable.</li><li>(Option 7) The first peak is between 15 and 40 years. The second is after 60 years.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) Lymphoma is not contagious.</li><li>(Option 6) This describes multiple myeloma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hodgkin lymphoma, left: one group of nodes and then the next.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-reed.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-reed.svg\" alt=\"Lymph node with a large cell that has two nuclei, surrounded by lymphocytes and eosinophils\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The malignant cell is often only about 1% of the cells in the node.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Young adult + painless node + adjacent spread + Reed-Sternberg cell = Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

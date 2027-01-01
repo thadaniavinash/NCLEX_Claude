@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000009",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 9,
+    "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 9: Etiology and epidemiology of ALL",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements by the nurse are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "“You could have prevented it with a healthier diet.”",
+            "correct": false
+          },
+          {
+            "text": "“Your other children can catch the disease.”",
+            "correct": false
+          },
+          {
+            "text": "“The genetic changes are acquired in a precursor of the lymphocytes.”",
+            "correct": true
+          },
+          {
+            "text": "“The highest incidence is between 2 and 5 years of age.”",
+            "correct": true
+          },
+          {
+            "text": "“Children with Down syndrome have a higher risk.”",
+            "correct": true
+          },
+          {
+            "text": "“The disease develops slowly over many years.”",
+            "correct": false
+          },
+          {
+            "text": "“ALL is the most common cancer in childhood.”",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is answering questions from the parents of a child with acute lymphoblastic leukemia (ALL).",
+        "explanation": "<p>Most children with ALL have <b>no known risk factor</b>. Ionizing radiation and some genetic syndromes increase the risk. Lymphoblasts are ≥ 20% of the cells in the bone marrow.</p><p><b>Correct</b></p><ul><li>(Option 3) The cell stops maturing and multiplies. Both B-cell and T-cell forms exist.</li><li>(Option 4) A second, smaller peak occurs in adults after the age of 50.</li><li>(Option 5) Trisomy 21 increases the risk of both ALL and AML.</li><li>(Option 7) It accounts for about 75% of leukemias in children.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) No measure of primary prevention is known for most children. This statement also adds to the parents’ guilt.</li><li>(Option 2) Leukemia is not contagious.</li><li>(Option 6) ALL is <b>acute</b>. The manifestations develop within days to weeks.</li></ul><p class=\"rationale-table-title\"><b>Typical age at diagnosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Leukemia</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Course</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ALL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child of 2 to 5 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days to weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">AML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult over 60 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days to weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Middle-aged or older adult, mean 66 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Years, then a blast phase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CLL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, mean 70 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many years</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: ALL = “all kids”. CLL = “comes late in life”.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Parents often ask, “Did we cause this?” Options that blame the family or call cancer contagious are wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

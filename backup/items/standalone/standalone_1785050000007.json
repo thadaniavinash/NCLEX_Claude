@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000007",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 7,
+    "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 7: Manifestations of bone marrow failure in ALL",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are caused by <b>bone marrow failure</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Fever with recurrent infections",
+            "correct": true
+          },
+          {
+            "text": "Repeated epistaxis",
+            "correct": true
+          },
+          {
+            "text": "Enlarged, painless cervical lymph nodes",
+            "correct": false
+          },
+          {
+            "text": "Petechiae on the lower extremities",
+            "correct": true
+          },
+          {
+            "text": "Enlarged liver and spleen",
+            "correct": false
+          },
+          {
+            "text": "Headache with vomiting",
+            "correct": false
+          },
+          {
+            "text": "Pallor and fatigue",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 4-year-old child with newly diagnosed acute lymphoblastic leukemia (ALL).",
+        "explanation": "<p>Lymphoblasts crowd the marrow, and the normal cells disappear. The result is <b>pancytopenia</b>. All the other manifestations come from blasts that infiltrate organs.</p><p><b>Correct</b></p><ul><li>(Option 1) The marrow makes too few neutrophils, so bacteria multiply.</li><li>(Option 2) Bleeding from mucous membranes is typical of a low platelet count.</li><li>(Option 4) The marrow makes too few platelets (thrombocytopenia).</li><li>(Option 7) The marrow makes too few red blood cells (anemia).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is also caused by infiltration.</li><li>(Option 5) This is caused by <b>infiltration</b> of the organs by lymphoblasts.</li><li>(Option 6) This suggests that the blasts have infiltrated the meninges.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-marrow.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-marrow.svg\" alt=\"Normal bone marrow beside a marrow that is filled with blasts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The blasts take the space of the normal cells.</figcaption></figure><p class=\"rationale-table-title\"><b>From the count to the finding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cells that are missing</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pallor, fatigue, tachycardia, dyspnea on exertion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, recurrent or severe infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Petechiae, ecchymoses, epistaxis, bleeding gums</td></tr></tbody></table><p class=\"rationale-table-note\">Every other finding is infiltration: nodes, liver, spleen, bone, meninges.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks about one mechanism. Sort the options into two groups: cells that are <b>missing</b> and organs that are <b>full</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

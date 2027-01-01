@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000006",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 6,
+    "outcome": "Polycythemia vera"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 6: Complications of polycythemia vera",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "For which of the following complications is the client at increased risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Ischemic stroke",
+            "correct": true
+          },
+          {
+            "text": "Pernicious anemia",
+            "correct": false
+          },
+          {
+            "text": "Gout",
+            "correct": true
+          },
+          {
+            "text": "Acute myeloid leukemia",
+            "correct": true
+          },
+          {
+            "text": "Multiple myeloma",
+            "correct": false
+          },
+          {
+            "text": "Deep vein thrombosis",
+            "correct": true
+          },
+          {
+            "text": "Gastrointestinal bleeding",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is planning the assessment of a client with untreated polycythemia vera.",
+        "explanation": "<p>The client can <b>clot and bleed</b>. The blood is viscous, but the platelets may not function well. Later, the marrow may become fibrotic (myelofibrosis) or change into acute leukemia.</p><p><b>Correct</b></p><ul><li>(Option 1) Slow, viscous blood clots in the arteries. Thrombosis is the main cause of death.</li><li>(Option 3) The rapid turnover of cells releases nucleic acids, which are broken down to uric acid.</li><li>(Option 4) The abnormal clone changes into acute leukemia in a small number of clients.</li><li>(Option 6) Venous stasis and active platelets promote thrombus formation.</li><li>(Option 7) The platelets function poorly, and peptic ulcers are common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is an autoimmune disorder of the stomach and has no relation to polycythemia vera.</li><li>(Option 5) Myeloma arises from plasma cells, which belong to the lymphoid line.</li></ul><p class=\"rationale-table-title\"><b>Complications and their mechanisms</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What may be found</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Arterial thrombosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Viscosity, active platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Facial droop, chest pain, transient vision loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Venous thrombosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stasis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unilateral calf swelling; hepatic vein thrombosis (Budd-Chiari syndrome)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal platelets, acquired von Willebrand disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Melena, epistaxis, ecchymoses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hyperuricemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High cell turnover</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gout, kidney stones</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Transformation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New mutations in the clone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myelofibrosis, acute myeloid leukemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Do not delete bleeding because you chose thrombosis. In this disorder, both are possible.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

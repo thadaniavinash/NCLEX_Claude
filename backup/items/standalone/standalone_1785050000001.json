@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000001",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 1,
+    "outcome": "Primary and secondary polycythemia"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 1: Causes of secondary polycythemia",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are causes of <b>secondary</b> polycythemia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Severe chronic obstructive pulmonary disease (COPD)",
+            "correct": true
+          },
+          {
+            "text": "Chronic kidney disease",
+            "correct": false
+          },
+          {
+            "text": "Residence at a high altitude",
+            "correct": true
+          },
+          {
+            "text": "Renal cell carcinoma that secretes erythropoietin",
+            "correct": true
+          },
+          {
+            "text": "JAK2 mutation in a hematopoietic stem cell",
+            "correct": false
+          },
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          },
+          {
+            "text": "Vitamin B₁₂ deficiency",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the health histories of several clients who have a high red blood cell count.",
+        "explanation": "<p>Secondary polycythemia is a response to <b>more erythropoietin</b>. The cause is chronic tissue hypoxia, a tumour that makes the hormone, or the use of erythropoietin or androgens, for example by athletes (doping).</p><p><b>Correct</b></p><ul><li>(Option 1) Chronic hypoxemia makes the kidneys release more erythropoietin.</li><li>(Option 3) The partial pressure of oxygen is low, so the body makes more red blood cells to carry it.</li><li>(Option 4) The level of erythropoietin is high although the tissues have enough oxygen. This is an inappropriate response.</li><li>(Option 6) Carbon monoxide occupies hemoglobin (carboxyhemoglobin), and the tissues become hypoxic.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The damaged kidneys make <b>less</b> erythropoietin. The result is anemia.</li><li>(Option 5) This causes <b>primary</b> polycythemia (polycythemia vera). The marrow multiplies without a signal.</li><li>(Option 7) DNA synthesis is impaired, which causes megaloblastic anemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-epo.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-epo.svg\" alt=\"Flow chart that compares primary polycythemia, with low erythropoietin, and secondary polycythemia, with high erythropoietin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The direction of erythropoietin separates the two forms.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of secondary polycythemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, prevention of COPD, no use of erythropoietin or androgens without a prescription</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Complete blood count and oxygen saturation in people with chronic lung disease or obstructive sleep apnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Correction of the hypoxemia to prevent complications of viscous blood</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each option, ask: does it cause hypoxia or add erythropoietin? If yes, it is secondary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

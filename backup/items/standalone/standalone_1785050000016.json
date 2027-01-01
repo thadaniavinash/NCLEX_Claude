@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785050000016",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 16,
+    "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 16: Tumour lysis syndrome",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following changes between 0800 and 2000 are consistent with tumour lysis syndrome? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Glucose",
+            "correct": false
+          },
+          {
+            "text": "Uric acid",
+            "correct": true
+          },
+          {
+            "text": "Creatinine",
+            "correct": true
+          },
+          {
+            "text": "Calcium",
+            "correct": true
+          },
+          {
+            "text": "Potassium",
+            "correct": true
+          },
+          {
+            "text": "Sodium",
+            "correct": false
+          },
+          {
+            "text": "Phosphate",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the results of a male client with acute leukemia and a very high blast count.",
+        "explanation": "<p>Tumour lysis syndrome occurs when <b>many malignant cells break down at the same time</b>. It can occur spontaneously, but it is most common soon after treatment starts. The dangers are dysrhythmias, seizures and acute kidney injury.</p><p><b>Correct</b></p><ul><li>(Option 2) Nucleic acids from the cell nuclei are broken down to uric acid.</li><li>(Option 3) Crystals of uric acid and calcium phosphate obstruct the renal tubules.</li><li>(Option 4) Calcium <b>falls</b> because it binds to the phosphate.</li><li>(Option 5) Potassium is the main cation inside cells. It is released when the blasts break down.</li><li>(Option 7) Blasts contain more phosphate than normal cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The result stays within the reference range and is not part of the syndrome.</li><li>(Option 6) The result did not change. Sodium is mainly an extracellular ion.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tls.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tls.svg\" alt=\"Flow chart from cell breakdown to high potassium, uric acid and phosphate, low calcium and kidney injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The contents of the cells enter the blood.</figcaption></figure><p class=\"rationale-table-title\"><b>Tumour lysis syndrome: PUCK</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Phosphate ↑</b><br>Binds calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Uric acid ↑</b><br>Crystals in the tubules, oliguria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Calcium ↓</b><br>Tetany, paresthesia, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Potassium (K⁺) ↑</b><br>Peaked T waves, dysrhythmias</td></tr></tbody></table><p class=\"rationale-table-note\">Only the C goes down.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each substance: is it inside the cell? If yes, it rises. Calcium is the exception.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/principles-of-cancer-therapy/management-of-adverse-effects-of-cancer-therapy\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tumor Lysis Syndrome (in Management of Adverse Effects of Cancer Therapy)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">2000</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.6 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.3 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Phosphate (PO₄)</b><br>0.81–1.58 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.40 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.60 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.24 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.78 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Uric acid</b><br>Male: 208–400 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">392 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">790 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">176 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.8 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

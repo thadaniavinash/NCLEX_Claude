@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000005",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 5,
+    "outcome": "Polycythemia vera"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 5: Pathogenesis of polycythemia vera",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "It is a myeloproliferative neoplasm that arises from one stem cell.",
+            "correct": true
+          },
+          {
+            "text": "Chronic hypoxemia starts the disorder.",
+            "correct": false
+          },
+          {
+            "text": "Red blood cells are produced without the need for erythropoietin.",
+            "correct": true
+          },
+          {
+            "text": "An acquired JAK2 mutation is present in most clients.",
+            "correct": true
+          },
+          {
+            "text": "The bone marrow is replaced by immature blasts.",
+            "correct": false
+          },
+          {
+            "text": "Only the red blood cell line is affected.",
+            "correct": false
+          },
+          {
+            "text": "The cells mature and look normal.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the pathogenesis of polycythemia vera.",
+        "explanation": "<p>Polycythemia vera is a slow, clonal disorder of the stem cell. The peak incidence is between 50 and 70 years. There is <b>no known primary prevention</b>, because the mutation is acquired by chance during life.</p><p><b>Correct</b></p><ul><li>(Option 1) All the extra cells belong to one clone.</li><li>(Option 3) This is why the serum level of the hormone is usually low.</li><li>(Option 4) JAK2 passes on the signal of erythropoietin. The mutation leaves the signal switched on.</li><li>(Option 7) The problem is the number of cells, not their maturity.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Hypoxemia causes secondary polycythemia.</li><li>(Option 5) This describes <b>acute leukemia</b>.</li><li>(Option 6) White blood cells and platelets usually increase as well.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tree.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tree.svg\" alt=\"Maturation of blood cells from the stem cell, with the malignancy that arises at each stage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Polycythemia vera arises in the myeloid line from cells that mature.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-epo.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-epo.svg\" alt=\"Flow chart that compares primary polycythemia, with low erythropoietin, and secondary polycythemia, with high erythropoietin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: the order comes from the marrow itself.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Keep two questions apart: do the cells mature? Who gives the order? In polycythemia vera, they mature, and nobody gives the order.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

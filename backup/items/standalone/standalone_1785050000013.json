@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000013",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 13,
+    "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 13: Risk factors for AML",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Seasonal influenza",
+            "correct": false
+          },
+          {
+            "text": "Down syndrome",
+            "correct": true
+          },
+          {
+            "text": "Occupational exposure to benzene",
+            "correct": true
+          },
+          {
+            "text": "Iron deficiency anemia",
+            "correct": false
+          },
+          {
+            "text": "Myelodysplastic syndrome",
+            "correct": true
+          },
+          {
+            "text": "Previous chemotherapy or radiation therapy",
+            "correct": true
+          },
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is preparing a health education session about the risk factors for acute myeloid leukemia (AML).",
+        "explanation": "<p>AML is the most common <b>acute</b> leukemia in adults, and the risk increases with age. Mutations accumulate in a stem cell until it cannot mature beyond the blast stage.</p><p><b>Correct</b></p><ul><li>(Option 2) Genetic syndromes such as trisomy 21 and Fanconi anemia increase the risk.</li><li>(Option 3) Benzene damages the DNA of stem cells. It is found in petroleum products and some industrial solvents.</li><li>(Option 5) This clonal marrow disorder often develops into AML.</li><li>(Option 6) Alkylating agents and ionizing radiation can cause a second cancer years later.</li><li>(Option 7) Tobacco smoke contains benzene and other carcinogens.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Influenza does not cause AML. Some other viruses are linked to lymphoid cancers.</li><li>(Option 4) This is caused by a lack of iron, not by a malignant clone.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention in AML</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, protective equipment and ventilation where benzene is used, avoidance of unnecessary radiation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No population screening; blood counts in people with myelodysplastic syndrome or earlier chemotherapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of infection and bleeding in people with AML</td></tr></tbody></table><p class=\"rationale-table-note\">Only a small number of cases have a known, avoidable cause.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the factor can damage DNA in the marrow. Chemicals, radiation and an abnormal clone can. A nutritional deficiency cannot.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/overview-of-leukemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000012",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 12,
+    "outcome": "Chronic lymphocytic leukemia (CLL)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 12: Immune complications of CLL",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Herpes zoster can occur because immunity is reduced.",
+            "correct": true
+          },
+          {
+            "text": "The client is at risk because the cells are blasts.",
+            "correct": false
+          },
+          {
+            "text": "A low level of immunoglobulins increases the risk of bacterial infections.",
+            "correct": true
+          },
+          {
+            "text": "The malignant B cells do not produce effective antibodies.",
+            "correct": true
+          },
+          {
+            "text": "Autoantibodies may destroy red blood cells.",
+            "correct": true
+          },
+          {
+            "text": "The disease often changes into acute myeloid leukemia.",
+            "correct": false
+          },
+          {
+            "text": "The high lymphocyte count protects the client against viruses.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is explaining to a colleague why clients with chronic lymphocytic leukemia (CLL) have problems with immunity.",
+        "explanation": "<p>CLL is a paradox: <b>many lymphocytes, little immunity</b>. The client cannot fight infections and may also attack their own blood cells.</p><p><b>Correct</b></p><ul><li>(Option 1) The defect also affects T cells, which normally keep the virus latent.</li><li>(Option 3) Hypogammaglobulinemia develops in up to two-thirds of clients. Infection is a major cause of death.</li><li>(Option 4) They look mature but do not become functional plasma cells.</li><li>(Option 5) The result is autoimmune hemolytic anemia with a positive direct antiglobulin (Coombs) test.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Blasts are the cells of acute leukemia. The cells of CLL look mature.</li><li>(Option 6) This is a risk in <b>CML</b>. CLL can change into an aggressive lymphoma (Richter transformation) in about 2% to 10% of cases.</li><li>(Option 7) The cells belong to one clone and do not function.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-cll.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-cll.svg\" alt=\"Flow chart from the accumulation of B lymphocytes to lymphadenopathy, infection, autoimmune cytopenia and marrow failure\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the amber and the red boxes: too few good antibodies, and some harmful ones.</figcaption></figure><p class=\"rationale-table-title\"><b>Levels of prevention in CLL</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No proven measure; the cause is unknown, and some cases occur in families</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening program; most early cases are found on a complete blood count that is done for another reason</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Influenza, pneumococcal and recombinant herpes zoster vaccines, and early recognition of infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count is not the same as function. Do not choose an option that assumes that leukemic cells work.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Lymphocytic Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic lymphocytic leukemia (CLL)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

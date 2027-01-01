@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000008",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 8,
+    "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 8: Infiltration of organs in ALL",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest that leukemic cells have <b>infiltrated</b> tissues outside the blood? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Oral candidiasis",
+            "correct": false
+          },
+          {
+            "text": "Painless swelling of one testis",
+            "correct": true
+          },
+          {
+            "text": "Drooping of one side of the face",
+            "correct": true
+          },
+          {
+            "text": "Bone pain with refusal to walk",
+            "correct": true
+          },
+          {
+            "text": "Abdominal fullness with a palpable spleen and liver",
+            "correct": true
+          },
+          {
+            "text": "Headache, vomiting and nuchal rigidity",
+            "correct": true
+          },
+          {
+            "text": "Ecchymoses after minor trauma",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a child with acute lymphoblastic leukemia (ALL).",
+        "explanation": "<p>Involvement of the <b>central nervous system</b> is more common in ALL than in the other leukemias. The brain and the testes are called sanctuary sites, and a relapse often starts there.</p><p><b>Correct</b></p><ul><li>(Option 2) The testis is a sanctuary site, where blasts can survive.</li><li>(Option 3) Meningeal infiltration can cause palsy of a cranial nerve.</li><li>(Option 4) The expanding marrow and the blasts under the periosteum cause pain. A limp is a common first sign.</li><li>(Option 5) Blasts accumulate in the organs of the mononuclear phagocyte system.</li><li>(Option 6) Blasts enter the meninges and raise the intracranial pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is an infection caused by reduced immunity.</li><li>(Option 7) This is caused by thrombocytopenia, not by infiltration.</li></ul><p class=\"rationale-table-title\"><b>Where lymphoblasts go</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone and periosteum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, limp, refusal to walk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lymph nodes, liver, spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless enlargement, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Meninges, cranial nerves</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Headache, vomiting, nuchal rigidity, facial palsy, diplopia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Thymus (T-cell ALL)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mediastinal mass: cough, dyspnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless, firm enlargement</td></tr></tbody></table><p class=\"rationale-table-note\">In a child with unexplained bone pain and bruising, leukemia must be excluded.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Infiltration makes things larger, painful or compressed. Cytopenia makes the client pale, bleeding or infected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

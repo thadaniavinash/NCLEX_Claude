@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000017",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 17,
+    "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 17: Pathogenesis of CML",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The Philadelphia chromosome is inherited from a parent.",
+            "correct": false
+          },
+          {
+            "text": "The cells stop at the blast stage from the beginning.",
+            "correct": false
+          },
+          {
+            "text": "The abnormal cells resist normal cell death.",
+            "correct": true
+          },
+          {
+            "text": "Parts of chromosomes 9 and 22 change places.",
+            "correct": true
+          },
+          {
+            "text": "An excess of erythropoietin starts the disease.",
+            "correct": false
+          },
+          {
+            "text": "The granulocytes can still mature.",
+            "correct": true
+          },
+          {
+            "text": "The BCR::ABL fusion gene codes for an active tyrosine kinase.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the pathogenesis of chronic myeloid leukemia (CML).",
+        "explanation": "<p>CML is defined by <b>BCR::ABL</b>. Ionizing radiation increases the risk, but most clients have no known risk factor.</p><p><b>Correct</b></p><ul><li>(Option 3) Reduced apoptosis adds to the large number of cells.</li><li>(Option 4) This reciprocal translocation, t(9;22), creates the Philadelphia chromosome.</li><li>(Option 6) The blood therefore contains every stage, from myeloblast to neutrophil.</li><li>(Option 7) The enzyme sends a growth signal that never stops.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The change is <b>acquired</b> in one stem cell. It is not passed on to children.</li><li>(Option 2) This describes acute leukemia. In CML, blasts increase only in the later phases.</li><li>(Option 5) Erythropoietin is the cause of secondary polycythemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-phil.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-phil.svg\" alt=\"Chromosomes 9 and 22 before and after the translocation, with the BCR::ABL fusion gene on the short chromosome 22\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The new, short chromosome 22 is the Philadelphia chromosome.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the words: Philadelphia, 9 and 22, BCR::ABL, tyrosine kinase, CML. If you recognize one, you know the rest.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

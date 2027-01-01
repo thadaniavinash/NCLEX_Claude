@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785050000023",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 23,
+    "outcome": "Plasma cell myeloma (multiple myeloma)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 23: Laboratory findings in multiple myeloma",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following results are consistent with multiple myeloma? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "White blood cell count",
+            "correct": false
+          },
+          {
+            "text": "Total protein",
+            "correct": true
+          },
+          {
+            "text": "Calcium",
+            "correct": true
+          },
+          {
+            "text": "Creatinine",
+            "correct": true
+          },
+          {
+            "text": "Hemoglobin",
+            "correct": true
+          },
+          {
+            "text": "Urine light chains",
+            "correct": true
+          },
+          {
+            "text": "Platelet count",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a 70-year-old male client with back pain.",
+        "explanation": "<p>The malignant clone makes <b>one antibody</b>, usually IgG or IgA. It appears as a narrow peak (M spike) on protein electrophoresis. At least 10% of the cells in the marrow are plasma cells.</p><p><b>Correct</b></p><ul><li>(Option 2) The level is high because of the monoclonal antibody (M protein).</li><li>(Option 3) The destroyed bone releases calcium.</li><li>(Option 4) Light chains block and injure the renal tubules. Hypercalcemia adds to the injury.</li><li>(Option 5) The anemia is usually normocytic.</li><li>(Option 6) These are Bence Jones proteins, which are small parts of the antibody.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The result is within the reference range. Plasma cells stay in the marrow and are rarely seen in the blood.</li><li>(Option 7) The result is within the reference range. Thrombocytopenia occurs in advanced disease.</li></ul><p class=\"rationale-table-title\"><b>From the result to CRAB</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Letter</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Calcium high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osteoclasts release calcium from bone</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Creatinine high, light chains in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Casts of light chains block the tubules</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoglobin low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Marrow is crowded; less erythropoietin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lytic lesions on the radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osteoclasts active, osteoblasts suppressed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Total protein high, M spike</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One clone makes one antibody</td></tr></tbody></table><p class=\"rationale-table-note\">A urine dipstick detects albumin. It can miss Bence Jones protein.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-myeloma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-myeloma.svg\" alt=\"Malignant plasma cells, activated osteoclasts on bone, a lytic lesion, calcium and M protein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">M protein and light chains: number 6.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> An older adult with back pain, anemia and a high calcium level: think of myeloma before you think of muscle strain.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/plasma-cell-disorders/multiple-myeloma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Myeloma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.9 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">188 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.98 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">187 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Protein, total</b><br>Age ≥ 30 y: 65–78 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine free light chains (Bence Jones protein)</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Detected</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Plasma cell myeloma (multiple myeloma)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

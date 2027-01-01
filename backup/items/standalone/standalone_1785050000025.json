@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785050000025",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 25,
+    "outcome": "Hodgkin lymphoma"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 25: B symptoms",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements by the client describe a <b>B symptom</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "“I change my pyjamas every night because they are soaked.”",
+            "correct": true
+          },
+          {
+            "text": "“I have no energy.”",
+            "correct": false
+          },
+          {
+            "text": "“My skin is very itchy.”",
+            "correct": false
+          },
+          {
+            "text": "“I lost 9 kg (20 lb) in 4 months, and I was not on a diet. I used to weigh 75 kg (165 lb).”",
+            "correct": true
+          },
+          {
+            "text": "“My temperature has been above 38° C several times, and I do not have an infection.”",
+            "correct": true
+          },
+          {
+            "text": "“The lump in my neck does not hurt.”",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is taking the health history of a client with lymphoma.",
+        "explanation": "<p>B symptoms are <b>fever, drenching night sweats and weight loss</b>. They indicate more extensive disease and a less favourable prognosis. The stage receives the letter <b>B</b> if one or more are present and the letter A if they are absent.</p><p><b>Correct</b></p><ul><li>(Option 1) Night sweats are a B symptom when they are drenching.</li><li>(Option 4) This is a loss of 12% of body weight. The criterion is an unintentional loss of more than 10% in 6 months.</li><li>(Option 5) Unexplained fever above 38° C is a B symptom.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Fatigue is common but nonspecific. It is not part of the definition.</li><li>(Option 3) Pruritus is common in Hodgkin lymphoma, but it is not one of the three B symptoms.</li><li>(Option 6) This describes lymphadenopathy, a local finding.</li></ul><p class=\"rationale-table-title\"><b>The three B symptoms: fever, night sweats, weight loss</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fever</b><br>Above 38° C, without infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Night sweats</b><br>Drenching: the clothes or sheets must be changed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weight loss</b><br>More than 10% in 6 months, unintentional</td></tr></tbody></table><p class=\"rationale-table-note\">The letter B is a label for the stage. It does not stand for B cells.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> There are only three B symptoms. Check the details: above 38° C, drenching, more than 10% in 6 months.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}

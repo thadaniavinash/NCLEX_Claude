@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785050000019",
+  "set": {
+    "id": "set_1021_u5_sata",
+    "order": 19,
+    "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "draft": true,
+  "title": "Unit 5 SATA 19: Progression to the blast phase of CML",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest progression to the <b>blast phase</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Blasts are 2% of the white blood cells.",
+            "correct": false
+          },
+          {
+            "text": "New bone pain",
+            "correct": true
+          },
+          {
+            "text": "High fever with signs of sepsis",
+            "correct": true
+          },
+          {
+            "text": "Spleen that enlarges rapidly",
+            "correct": true
+          },
+          {
+            "text": "The Philadelphia chromosome is present.",
+            "correct": false
+          },
+          {
+            "text": "Blasts are 34% of the white blood cells.",
+            "correct": true
+          },
+          {
+            "text": "New petechiae and bleeding gums",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who has had chronic myeloid leukemia (CML) for 5 years.",
+        "explanation": "<p>In the blast phase, the cells lose the ability to mature. CML then <b>behaves like an acute leukemia</b>: about two-thirds of cases are myeloid and about one-third are lymphoid.</p><p><b>Correct</b></p><ul><li>(Option 2) Blasts accumulate in the bone and other tissues.</li><li>(Option 3) The blasts replace functional neutrophils.</li><li>(Option 4) Worsening splenomegaly is a sign of progression.</li><li>(Option 6) Blasts of 20% or more in the blood or bone marrow define the blast phase.</li><li>(Option 7) The marrow is replaced by blasts, and the platelet count falls.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A low percentage is typical of the chronic phase.</li><li>(Option 5) It is present from the start in more than 90% of clients. It does not show progression.</li></ul><p class=\"rationale-table-title\"><b>The three phases of untreated CML</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Blasts</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Below 10%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Few or no symptoms, splenomegaly; lasts about 5 to 6 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Accelerated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">10% to 19%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, abnormal platelet count, more basophils, larger spleen, fever, weight loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">20% or more</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection, bleeding, bone pain: like acute leukemia</td></tr></tbody></table><p class=\"rationale-table-note\">The number to remember is 20%. It is the same for AML, ALL and the blast phase of CML.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for what is <b>new</b>. Findings that were present from the start do not show progression.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "isStandalone": true
+}
