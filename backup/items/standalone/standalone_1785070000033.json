@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000033",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 33,
+    "outcome": "Chronic kidney disease (including the stages and complications)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 33: Mineral and bone disorder in chronic kidney disease",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The parathyroid glands atrophy.",
+            "correct": false
+          },
+          {
+            "text": "The kidneys produce less calcitriol.",
+            "correct": true
+          },
+          {
+            "text": "Phosphate is retained.",
+            "correct": true
+          },
+          {
+            "text": "The risk of fractures is increased.",
+            "correct": true
+          },
+          {
+            "text": "Secondary hyperparathyroidism develops.",
+            "correct": true
+          },
+          {
+            "text": "Calcium deposits occur only in bone.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying renal osteodystrophy in clients with chronic kidney disease.",
+        "explanation": "<p>The body defends its blood calcium at the <b>cost of the bone</b>. Typical manifestations are bone pain, fractures and pruritus. Many clients have no symptoms for years.</p><p><b>Correct</b></p><ul><li>(Option 2) This is the active form of vitamin D. Less calcium is absorbed.</li><li>(Option 3) The nephrons filter too little of it.</li><li>(Option 4) PTH releases calcium from the bone, which becomes weak.</li><li>(Option 5) Low calcium, high phosphate and low calcitriol stimulate the parathyroid glands.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) They are stimulated constantly and <b>enlarge</b>.</li><li>(Option 6) Calcium and phosphate also deposit in <b>blood vessels and soft tissue</b>, which increases the cardiovascular risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-mbd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-mbd.svg\" alt=\"Flow chart from kidney failure to low calcitriol and high phosphate, hypocalcemia, hyperparathyroidism and bone disease\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the chain from the kidney to the parathyroid glands and then to the bone.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Learn the pattern as three arrows: phosphate ↑, calcium ↓, PTH ↑.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

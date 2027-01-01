@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000004",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 4,
+    "outcome": "Common clinical manifestations of kidney disease"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 4: Common manifestations of kidney disease",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are common manifestations of kidney disease? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypertension",
+            "correct": true
+          },
+          {
+            "text": "Heat intolerance with weight loss",
+            "correct": false
+          },
+          {
+            "text": "Pain between the 12th rib and the spine",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae",
+            "correct": false
+          },
+          {
+            "text": "Periorbital edema in the morning",
+            "correct": true
+          },
+          {
+            "text": "Pain that begins after a meal with a high fat content",
+            "correct": false
+          },
+          {
+            "text": "Frothy urine",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client for possible kidney disease.",
+        "explanation": "<p>The kidneys <b>filter</b>, <b>balance</b> (water, electrolytes, acid), and <b>produce hormones</b> (erythropoietin, renin, calcitriol). Many kidney diseases are silent until late, so abnormal urine or hypertension may be the only early sign.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood volume rises, and the renin-angiotensin-aldosterone system is activated.</li><li>(Option 3) This is the costovertebral angle. An enlarged or inflamed kidney stretches its capsule.</li><li>(Option 5) Retained sodium and water collect in loose tissue while the client is supine.</li><li>(Option 7) A high concentration of protein makes the urine frothy.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests hyperthyroidism.</li><li>(Option 4) Jaundice points to hemolysis or to liver or biliary disease.</li><li>(Option 6) This suggests biliary colic.</li></ul><p class=\"rationale-table-title\"><b>What healthy kidneys do: A WET BED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Acid-base balance</b><br>Failure: metabolic acidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Water balance</b><br>Failure: edema, hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Electrolyte balance</b><br>Failure: hyperkalemia, hyperphosphatemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Toxin removal</b><br>Failure: uremia, pruritus, nausea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood pressure control</b><br>Failure: hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Erythropoietin</b><br>Failure: anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Vitamin D activation</b><br>Failure: hypocalcemia, bone pain</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link each option with a function of the kidney. If no function explains the finding, look for another organ.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Common clinical manifestations of kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

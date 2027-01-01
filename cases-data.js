@@ -69291,5 +69291,2171 @@ window.NCLEX_STANDALONE = [
       "flaggedAt": "2027-01-02T14:00:00.000Z"
     },
     "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000001",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 1,
+      "outcome": "Abnormal constituents of urine"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 1: Abnormal constituents of urine",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following constituents are <b>abnormal</b> in the urine of an adult? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Ketones",
+              "correct": true
+            },
+            {
+              "text": "Urea",
+              "correct": false
+            },
+            {
+              "text": "Creatinine",
+              "correct": false
+            },
+            {
+              "text": "Sodium",
+              "correct": false
+            },
+            {
+              "text": "Protein in a large amount",
+              "correct": true
+            },
+            {
+              "text": "Glucose",
+              "correct": true
+            },
+            {
+              "text": "Nitrites",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the results of several urinalyses.",
+          "explanation": "<p>Normal urine contains water, urea, creatinine, uric acid and electrolytes. An abnormal constituent means that <b>too much was filtered</b>, <b>the filter leaks</b>, or <b>something was added</b> along the urinary tract.</p><p><b>Correct</b></p><ul><li>(Option 1) They appear when fat is the main source of energy, for example in diabetic ketoacidosis or starvation.</li><li>(Option 5) The glomerular filter normally retains albumin. Persistent proteinuria is a marker of glomerular injury.</li><li>(Option 6) The proximal tubule normally reabsorbs all filtered glucose. It appears when the blood glucose is above about 10 mmol/L.</li><li>(Option 7) Many gram-negative bacteria change urinary nitrate to nitrite.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Urea is the <b>normal</b> end product of protein metabolism. The kidneys excrete it.</li><li>(Option 3) Creatinine is a <b>normal</b> waste product of muscle. It is abnormal only when it accumulates in the blood.</li><li>(Option 4) Sodium is a <b>normal</b> constituent. Its amount varies with intake and aldosterone.</li></ul><p class=\"rationale-table-title\"><b>Abnormal constituents and their meaning</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Constituent</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Possible causes</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glucose</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Glucosuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetes mellitus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Proteinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Glomerular disease, diabetic kidney disease, preeclampsia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calculi, glomerulonephritis, cancer, infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Leukocytes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pyuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinary tract infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bacteria, nitrites</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteriuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinary tract infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ketones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ketonuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ketoacidosis, starvation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bilirubinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis, biliary obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoglobin, myoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pigmenturia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolysis, rhabdomyolysis</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: waste belongs in the urine (urea, creatinine). Nutrients and cells do not.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each option: waste product, nutrient or cell. Only waste products and electrolytes are expected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Abnormal constituents of urine). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000002",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 2,
+      "outcome": "Abnormal constituents of urine"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 2: Casts in the urine sediment",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following matches are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Muddy brown granular casts: acute tubular necrosis",
+              "correct": true
+            },
+            {
+              "text": "Red blood cell casts: glomerulonephritis",
+              "correct": true
+            },
+            {
+              "text": "White blood cell casts: cystitis",
+              "correct": false
+            },
+            {
+              "text": "White blood cell casts: pyelonephritis",
+              "correct": true
+            },
+            {
+              "text": "Hyaline casts: always a sign of kidney failure",
+              "correct": false
+            },
+            {
+              "text": "Fatty casts: nephrotic syndrome",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is comparing the microscopic findings of urine with the disorders that cause them.",
+          "explanation": "<p>A cast is a cylinder of protein (uromodulin) that forms in the distal tubule and collecting duct. Cells that are present at that moment are trapped in it.</p><p><b>Correct</b></p><ul><li>(Option 1) They consist of necrotic tubular cells.</li><li>(Option 2) Red blood cells pass through the damaged glomerulus and are moulded in the tubule.</li><li>(Option 4) The leukocytes come from the infected kidney and not from the bladder.</li><li>(Option 6) Lipids are filtered together with protein.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Casts form only in the <b>renal tubules</b>. Cystitis causes leukocytes without casts.</li><li>(Option 5) A few hyaline casts can be <b>normal</b>, for example after exercise or in concentrated urine.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-casts.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-casts.svg\" alt=\"Six urinary casts: hyaline, red blood cell, white blood cell, muddy brown granular, fatty and waxy\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The content of the cast names the injured part of the kidney.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Cast = kidney. If an option links a cast with the bladder or the urethra, it is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Abnormal constituents of urine). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000003",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 3,
+      "outcome": "Abnormal constituents of urine"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 3: Interpretation of a urinalysis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions does the urinalysis support? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The kidneys have lost the ability to concentrate urine.",
+              "correct": false
+            },
+            {
+              "text": "Bacteria are likely present in the urine.",
+              "correct": true
+            },
+            {
+              "text": "Red blood cells may be present because the mucosa is inflamed.",
+              "correct": true
+            },
+            {
+              "text": "Neutrophils are present in the urine.",
+              "correct": true
+            },
+            {
+              "text": "The client has glomerular disease with heavy proteinuria.",
+              "correct": false
+            },
+            {
+              "text": "The client has hyperglycemia above the renal threshold.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the urinalysis of a client who reports pain with urination.",
+          "explanation": "<p>A test strip gives quick evidence. <b>Nitrite</b> is specific for bacteria, and <b>leukocyte esterase</b> shows inflammation. A negative nitrite test does not exclude infection, because some organisms, such as <i>Enterococcus</i>, do not produce nitrite.</p><p><b>Correct</b></p><ul><li>(Option 2) The nitrite test is positive. Bacteria such as <i>Escherichia coli</i> change nitrate to nitrite.</li><li>(Option 3) The test for blood is positive. Hematuria is common in cystitis.</li><li>(Option 4) Leukocyte esterase is an enzyme of neutrophils. It indicates pyuria.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The specific gravity is within the reference range and near the upper limit, so the urine is concentrated.</li><li>(Option 5) The protein result is negative.</li><li>(Option 6) The glucose result is negative.</li></ul><p class=\"rationale-table-title\"><b>Reading the test strip</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Suggests</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ask</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nitrite and leukocyte esterase</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinary tract infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dysuria, frequency, fever?</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Glomerular injury</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Edema, frothy urine, hypertension?</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calculus, infection, glomerular disease, cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Is there pain? Are there clots or casts?</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glucose, ketones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetes mellitus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Polyuria, polydipsia?</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">High specific gravity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Concentrated urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low fluid intake, vomiting?</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use only the evidence that is given. Each negative result removes one option.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Nitrite, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Leukocyte esterase, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blood, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Positive</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Protein, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Negative</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, urine</b><br>Negative</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Negative</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Specific gravity, urine</b><br>1.005–1.030</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.026</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Abnormal constituents of urine). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000004",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 4,
+      "outcome": "Common clinical manifestations of kidney disease"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 4: Common manifestations of kidney disease",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are common manifestations of kidney disease? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypertension",
+              "correct": true
+            },
+            {
+              "text": "Heat intolerance with weight loss",
+              "correct": false
+            },
+            {
+              "text": "Pain between the 12th rib and the spine",
+              "correct": true
+            },
+            {
+              "text": "Yellow sclerae",
+              "correct": false
+            },
+            {
+              "text": "Periorbital edema in the morning",
+              "correct": true
+            },
+            {
+              "text": "Pain that begins after a meal with a high fat content",
+              "correct": false
+            },
+            {
+              "text": "Frothy urine",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client for possible kidney disease.",
+          "explanation": "<p>The kidneys <b>filter</b>, <b>balance</b> (water, electrolytes, acid), and <b>produce hormones</b> (erythropoietin, renin, calcitriol). Many kidney diseases are silent until late, so abnormal urine or hypertension may be the only early sign.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood volume rises, and the renin-angiotensin-aldosterone system is activated.</li><li>(Option 3) This is the costovertebral angle. An enlarged or inflamed kidney stretches its capsule.</li><li>(Option 5) Retained sodium and water collect in loose tissue while the client is supine.</li><li>(Option 7) A high concentration of protein makes the urine frothy.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests hyperthyroidism.</li><li>(Option 4) Jaundice points to hemolysis or to liver or biliary disease.</li><li>(Option 6) This suggests biliary colic.</li></ul><p class=\"rationale-table-title\"><b>What healthy kidneys do: A WET BED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Acid-base balance</b><br>Failure: metabolic acidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Water balance</b><br>Failure: edema, hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Electrolyte balance</b><br>Failure: hyperkalemia, hyperphosphatemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Toxin removal</b><br>Failure: uremia, pruritus, nausea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Blood pressure control</b><br>Failure: hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Erythropoietin</b><br>Failure: anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Vitamin D activation</b><br>Failure: hypocalcemia, bone pain</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link each option with a function of the kidney. If no function explains the finding, look for another organ.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Common clinical manifestations of kidney disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000005",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 5,
+      "outcome": "Common clinical manifestations of kidney disease"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 5: Mechanisms of kidney manifestations",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A lack of erythropoietin causes fatigue and pallor.",
+              "correct": true
+            },
+            {
+              "text": "A decreased glomerular filtration rate leads to azotemia.",
+              "correct": true
+            },
+            {
+              "text": "Retention of hydrogen ions causes metabolic alkalosis.",
+              "correct": false
+            },
+            {
+              "text": "Low renal blood flow stimulates the release of renin.",
+              "correct": true
+            },
+            {
+              "text": "Loss of albumin in the urine promotes edema.",
+              "correct": true
+            },
+            {
+              "text": "A normal creatinine level excludes kidney disease.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying why kidney disease affects the whole body.",
+          "explanation": "<p>Most manifestations come from <b>retention</b> (water, sodium, potassium, acid, urea), <b>leakage</b> (protein, red blood cells) or <b>lack of hormones</b> (erythropoietin, calcitriol).</p><p><b>Correct</b></p><ul><li>(Option 1) The bone marrow receives less stimulation, and anemia develops.</li><li>(Option 2) Urea and creatinine are not removed and accumulate in the blood.</li><li>(Option 4) Angiotensin II and aldosterone then raise the blood pressure.</li><li>(Option 5) The plasma oncotic pressure falls, and fluid moves into the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It causes metabolic <b>acidosis</b>.</li><li>(Option 6) The remaining nephrons compensate. The creatinine may stay within the reference range until about <b>half</b> of the filtration is lost.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-htn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-htn.svg\" alt=\"Flow chart from fewer nephrons to sodium retention and renin release, then hypertension and further nephron loss\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hypertension is both a cause and a result of kidney disease.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of every option: retained, leaked or not produced? Then check whether the direction is right (acidosis, not alkalosis).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Common clinical manifestations of kidney disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000006",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 6,
+      "outcome": "Polycystic kidney disease"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 6: Manifestations of ADPKD",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Palpable masses on both sides of the abdomen",
+              "correct": true
+            },
+            {
+              "text": "Hallmark symptoms at birth",
+              "correct": false
+            },
+            {
+              "text": "Hypertension",
+              "correct": true
+            },
+            {
+              "text": "Chronic flank pain",
+              "correct": true
+            },
+            {
+              "text": "Episodes of gross hematuria",
+              "correct": true
+            },
+            {
+              "text": "Small, shrunken kidneys on ultrasound",
+              "correct": false
+            },
+            {
+              "text": "Recurrent urinary tract infections",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 42-year-old client with autosomal dominant polycystic kidney disease (ADPKD).",
+          "explanation": "<p>Tubular cells grow abnormally and secrete fluid. The cysts separate from the nephrons, enlarge and compress normal tissue. About half of clients never develop symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) The kidneys can become several times larger than normal.</li><li>(Option 3) The cysts compress vessels, and the kidney releases renin. Hypertension often appears before the GFR falls.</li><li>(Option 4) The enlarged kidneys stretch the capsule.</li><li>(Option 5) A cyst bleeds or a calculus moves.</li><li>(Option 7) Urine drains poorly around the cysts.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) ADPKD usually causes symptoms in <b>adults</b>. The recessive form appears in infants.</li><li>(Option 6) This is typical of most other forms of chronic kidney disease. In ADPKD, the kidneys are <b>enlarged</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pkd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pkd.svg\" alt=\"Cross-sections of a normal kidney, a kidney with large cysts and a kidney with dilated collecting ducts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Middle panel: large cysts replace the normal tissue.</figcaption></figure><p class=\"rationale-table-title\"><b>ADPKD outside the kidney</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cerebral (berry) aneurysm: sudden, severe headache if it ruptures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Liver</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cysts; liver function is usually normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Heart</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mitral valve prolapse, aortic regurgitation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urinary tract</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calculi, infection of cysts</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Remember “large kidneys”. Most diseases that end in kidney failure shrink the kidney, but polycystic disease enlarges it.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/autosomal-dominant-polycystic-kidney-disease-adpkd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autosomal Dominant Polycystic Kidney Disease (ADPKD)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000007",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 7,
+      "outcome": "Polycystic kidney disease"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 7: Inheritance and extrarenal findings of ADPKD",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about ADPKD are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Only male children can inherit the disorder.",
+              "correct": false
+            },
+            {
+              "text": "Each child of an affected parent has a 50% risk.",
+              "correct": true
+            },
+            {
+              "text": "Two mutated alleles are needed for the disorder to appear.",
+              "correct": false
+            },
+            {
+              "text": "Most cases are caused by a mutation in the PKD1 gene.",
+              "correct": true
+            },
+            {
+              "text": "A family history of cerebral aneurysm increases the concern about an aneurysm.",
+              "correct": true
+            },
+            {
+              "text": "A diet low in fibre is the main cause.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is talking with a client with autosomal dominant polycystic kidney disease (ADPKD) who plans to have children.",
+          "explanation": "<p>Because the disorder is inherited, there is no primary prevention of the mutation. Prevention aims to <b>delay the loss of kidney function</b> and to detect complications early.</p><p><b>Correct</b></p><ul><li>(Option 2) One mutated allele is enough to cause an autosomal dominant disorder.</li><li>(Option 4) The gene codes for polycystin 1. Mutations in PKD2 cause most other cases.</li><li>(Option 5) Cerebral aneurysms are more common in ADPKD and cluster in families.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The genes lie on autosomes (chromosomes 16 and 4). All sexes are affected <b>equally</b>.</li><li>(Option 3) This describes an autosomal <b>recessive</b> disorder.</li><li>(Option 6) The cause is <b>genetic</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention in ADPKD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Genetic counselling before pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ultrasound of adult relatives who choose testing; regular blood pressure measurement</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood pressure control, no smoking, avoidance of NSAIDs; imaging for an aneurysm when the family history is positive</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Dominant = one copy Does it. Recessive = Requires two.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Change the mode of inheritance into numbers: dominant 50%, recessive 25% when both parents are carriers.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/autosomal-dominant-polycystic-kidney-disease-adpkd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autosomal Dominant Polycystic Kidney Disease (ADPKD)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000008",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 8,
+      "outcome": "Polycystic kidney disease"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 8: Autosomal dominant and recessive forms compared",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements describe the autosomal <b>recessive</b> form (ARPKD)? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Both parents are usually healthy carriers.",
+              "correct": true
+            },
+            {
+              "text": "It usually causes the first symptoms after the age of 40 years.",
+              "correct": false
+            },
+            {
+              "text": "Liver fibrosis can cause portal hypertension.",
+              "correct": true
+            },
+            {
+              "text": "The collecting ducts are dilated.",
+              "correct": true
+            },
+            {
+              "text": "It is more common than the dominant form.",
+              "correct": false
+            },
+            {
+              "text": "It usually becomes apparent in infancy or childhood.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is comparing the two forms of polycystic kidney disease.",
+          "explanation": "<p>In ARPKD, the gene for <b>fibrocystin</b> is mutated. This protein is important for the collecting ducts and the bile ducts, so the kidney <b>and</b> the liver are affected.</p><p><b>Correct</b></p><ul><li>(Option 1) Each child has a 25% risk.</li><li>(Option 3) The bile ducts develop abnormally. This is called congenital hepatic fibrosis.</li><li>(Option 4) The cysts are small and uniform, and the kidney keeps its smooth shape.</li><li>(Option 6) Enlarged kidneys may be seen on prenatal ultrasound.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes the <b>dominant</b> form.</li><li>(Option 5) It is <b>rare</b>: about 1 in 10 000, compared with about 1 in 1000 for the dominant form.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pkd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pkd.svg\" alt=\"Cross-sections of a normal kidney, a kidney with large cysts and a kidney with dilated collecting ducts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the last two panels: round cysts of all sizes, or fine, radial ducts.</figcaption></figure><p class=\"rationale-table-title\"><b>ADPKD or ARPKD?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ADPKD</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ARPKD</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infant, child</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gene</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PKD1, PKD2</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PKHD1</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Risk for a child</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">50%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">25% if both parents are carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large, irregular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, dilated collecting ducts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Other organs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cerebral aneurysm, liver cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Liver fibrosis, portal hypertension</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: aDult = Dominant. Recessive = Really young.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/overview-of-cystic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Cystic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000009",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 9,
+      "outcome": "Renal cell carcinoma"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 9: Manifestations of renal cell carcinoma",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Red blood cell casts in the urine",
+              "correct": false
+            },
+            {
+              "text": "Urgency and frequency with cloudy urine",
+              "correct": false
+            },
+            {
+              "text": "A palpable mass in the flank",
+              "correct": true
+            },
+            {
+              "text": "Early symptoms in most clients",
+              "correct": false
+            },
+            {
+              "text": "Painless hematuria",
+              "correct": true
+            },
+            {
+              "text": "Persistent flank pain",
+              "correct": true
+            },
+            {
+              "text": "Bone pain and a persistent cough",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 68-year-old client with advanced renal cell carcinoma.",
+          "explanation": "<p>The classic triad is <b>hematuria, flank pain and a palpable mass</b>, but few clients have all three. The tumour can grow into the renal vein and spread through the blood.</p><p><b>Correct</b></p><ul><li>(Option 3) This is a late finding of a large tumour.</li><li>(Option 5) This is the most common manifestation. The tumour erodes into the collecting system.</li><li>(Option 6) The tumour stretches the capsule or invades nearby tissue.</li><li>(Option 7) These suggest metastases to bone and lungs.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Casts show <b>glomerular</b> bleeding. Blood from a tumour does not form casts.</li><li>(Option 2) This suggests cystitis.</li><li>(Option 4) Most tumours are <b>silent</b> and are found by chance on imaging.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-rcc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-rcc.svg\" alt=\"Kidney with a yellow tumour in the upper pole that grows into the renal vein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The normal tissue keeps working, so the creatinine can be normal.</figcaption></figure><p class=\"rationale-table-title\"><b>Paraneoplastic findings</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Substance from the tumour</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythropoietin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Erythrocytosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">PTH-related peptide</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypercalcemia: constipation, confusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Renin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cytokines</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, weight loss, anemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Painless hematuria in an older adult means cancer until proven otherwise. Colicky pain with hematuria points to a calculus.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/renal-cell-carcinoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Renal Cell Carcinoma</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Renal cell carcinoma). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000010",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 10,
+      "outcome": "Renal cell carcinoma"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 10: Risk factors for renal cell carcinoma",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk of renal cell carcinoma? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Female sex",
+              "correct": false
+            },
+            {
+              "text": "Cigarette smoking",
+              "correct": true
+            },
+            {
+              "text": "Obesity",
+              "correct": true
+            },
+            {
+              "text": "Von Hippel-Lindau disease",
+              "correct": true
+            },
+            {
+              "text": "Long-term dialysis with acquired cystic kidney disease",
+              "correct": true
+            },
+            {
+              "text": "A single episode of cystitis",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing health histories at a community clinic.",
+          "explanation": "<p>Renal cell carcinoma is an <b>adenocarcinoma</b> of tubular cells and accounts for about 90% of malignant kidney tumours in adults. Most are diagnosed between 65 and 74 years of age. Hypertension and a first-degree relative with the disease also raise the risk.</p><p><b>Correct</b></p><ul><li>(Option 2) It approximately doubles the risk.</li><li>(Option 3) Hormonal changes and chronic inflammation contribute.</li><li>(Option 4) A tumour suppressor gene is lost, and the tumour forms many blood vessels.</li><li>(Option 5) Cells that line the acquired cysts can become malignant.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The disease is about twice as common in <b>males</b>.</li><li>(Option 6) Infection of the bladder is not a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of renal cell carcinoma</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, healthy body weight, blood pressure control</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of every painless hematuria; regular imaging in von Hippel-Lindau disease. There is no screening of the general population.</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Imaging after treatment to detect recurrence or metastases</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Two kidney cancers</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Renal cell carcinoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Wilms tumour (nephroblastoma)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child, usually under 5 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tubular cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Embryonic kidney tissue</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematuria or incidental finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abdominal mass found by a parent</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Smoking and obesity are risk factors that can be changed. They appear in many cancer questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/renal-cell-carcinoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Renal Cell Carcinoma</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Renal cell carcinoma). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000011",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 11,
+      "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 11: Manifestations of acute cystitis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Frequent voiding of small volumes",
+              "correct": true
+            },
+            {
+              "text": "Suprapubic discomfort",
+              "correct": true
+            },
+            {
+              "text": "Generalized edema",
+              "correct": false
+            },
+            {
+              "text": "Fever of 39.2° C with rigors",
+              "correct": false
+            },
+            {
+              "text": "Cloudy or pink urine",
+              "correct": true
+            },
+            {
+              "text": "Costovertebral angle tenderness",
+              "correct": false
+            },
+            {
+              "text": "Burning during urination",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 26-year-old client with acute uncomplicated cystitis.",
+          "explanation": "<p>In cystitis, the infection is limited to the <b>bladder mucosa</b>. Symptoms are local and begin suddenly. Older adults may have few urinary symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed bladder is stimulated by a small amount of urine.</li><li>(Option 2) The bladder lies behind the pubic symphysis.</li><li>(Option 5) Leukocytes make the urine cloudy, and red blood cells make it pink.</li><li>(Option 7) Urine irritates the inflamed mucosa (dysuria).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This suggests nephrotic syndrome or another glomerular disorder.</li><li>(Option 4) Systemic findings suggest <b>pyelonephritis</b>.</li><li>(Option 6) The <b>kidney</b> is inflamed in this case.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: the infection is still in the bladder.</figcaption></figure><p class=\"rationale-table-title\"><b>Lower or upper urinary tract?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cystitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pyelonephritis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Site</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Kidney and renal pelvis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysuria, frequency, urgency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Typical</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Suprapubic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flank, costovertebral angle</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever, rigors, vomiting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Absent or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Typical</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">White blood cell casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Local or systemic? The word “uncomplicated” removes fever and flank pain.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000012",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 12,
+      "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 12: Risk factors for urinary tract infection",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Use of a spermicide",
+              "correct": true
+            },
+            {
+              "text": "Prostatic hyperplasia",
+              "correct": true
+            },
+            {
+              "text": "Low estrogen level after menopause",
+              "correct": true
+            },
+            {
+              "text": "Vesicoureteral reflux in a child",
+              "correct": true
+            },
+            {
+              "text": "Voiding soon after sexual intercourse",
+              "correct": false
+            },
+            {
+              "text": "A long urethra",
+              "correct": false
+            },
+            {
+              "text": "An indwelling urinary catheter",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is identifying clients with an increased risk of urinary tract infection.",
+          "explanation": "<p><i>Escherichia coli</i> causes about 80% of infections in clients with a normal urinary tract. Most infections <b>ascend</b>. The natural defences are urine flow, complete emptying, an intact mucosa and a normal vaginal flora.</p><p><b>Correct</b></p><ul><li>(Option 1) It reduces the lactobacilli of the vagina, so <i>E. coli</i> can multiply.</li><li>(Option 2) The bladder does not empty completely, and the residual urine supports bacterial growth.</li><li>(Option 3) The mucosa becomes thin, and the vaginal pH rises.</li><li>(Option 4) Infected urine flows back to the kidney during voiding.</li><li>(Option 7) It bypasses the defences of the urethra, and bacteria form a biofilm.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) Voiding flushes bacteria from the urethra. It is a common preventive measure.</li><li>(Option 6) A long urethra <b>protects</b>. The short female urethra is a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of urinary tract infection</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adequate fluids, regular and complete emptying of the bladder, perineal hygiene from front to back, no unnecessary catheters</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One urine culture early in pregnancy, because untreated bacteriuria can lead to pyelonephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of reflux or obstruction in recurrent infections, to prevent renal scars</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Defences of the urinary tract: FLOW</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Flush</b><br>Regular voiding removes bacteria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lactobacilli</b><br>Keep the vaginal pH low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Open tract</b><br>No calculus, no prostatic obstruction, no reflux</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Wall</b><br>Intact mucosa, no catheter</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> A factor is a risk when it slows the flow, lets bacteria in or changes the normal flora.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000013",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 13,
+      "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 13: Manifestations of acute pyelonephritis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Leukocytosis",
+              "correct": true
+            },
+            {
+              "text": "White blood cell casts in the urine",
+              "correct": true
+            },
+            {
+              "text": "Tenderness over the costovertebral angle",
+              "correct": true
+            },
+            {
+              "text": "Nausea and vomiting",
+              "correct": true
+            },
+            {
+              "text": "Cola-coloured urine 2 weeks after pharyngitis",
+              "correct": false
+            },
+            {
+              "text": "Anuria",
+              "correct": false
+            },
+            {
+              "text": "Fever with rigors",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 31-year-old client with acute pyelonephritis.",
+          "explanation": "<p>Bacteria reach the renal pelvis and the interstitium. Neutrophils fill the tubules, and the tissue becomes edematous. The infection can spread to the blood (<b>urosepsis</b>). Repeated infections can leave scars.</p><p><b>Correct</b></p><ul><li>(Option 1) The bone marrow releases more neutrophils.</li><li>(Option 2) They show that the infection is in the kidney.</li><li>(Option 3) The swollen kidney stretches its capsule.</li><li>(Option 4) The kidney and the gastrointestinal tract share autonomic nerve pathways.</li><li>(Option 7) Bacteria and cytokines cause a systemic inflammatory response.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This suggests poststreptococcal <b>glomerulonephritis</b>.</li><li>(Option 6) One kidney is usually affected, and the other still works. Anuria suggests obstruction or severe kidney injury.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 4: the infection has reached the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Pyelonephritis: FLANK</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fever</b><br>With rigors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Leukocyte casts</b><br>The kidney is the source</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Angle tenderness</b><br>Costovertebral angle</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nausea</b><br>And vomiting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Kidney infection</b><br>Usually ascending, usually E. coli</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for the word that moves the infection upward: flank, costovertebral angle, rigors or casts.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000014",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 14,
+      "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 14: Pathogenesis of ascending infection",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A single uncomplicated episode usually leads to chronic kidney disease.",
+              "correct": false
+            },
+            {
+              "text": "Fimbriae allow Escherichia coli to attach to the urothelium.",
+              "correct": true
+            },
+            {
+              "text": "A calculus that obstructs the ureter increases the risk.",
+              "correct": true
+            },
+            {
+              "text": "Pregnancy increases the risk of pyelonephritis.",
+              "correct": true
+            },
+            {
+              "text": "Most infections ascend from the lower urinary tract.",
+              "correct": true
+            },
+            {
+              "text": "Most infections reach the kidney through the blood.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying how bacteria cause pyelonephritis.",
+          "explanation": "<p>The steps are <b>colonize, ascend, attach, inflame</b>. Anything that causes stasis or backward flow helps the bacteria.</p><p><b>Correct</b></p><ul><li>(Option 2) Attached bacteria are not flushed away by the urine.</li><li>(Option 3) Stasis lets bacteria multiply, and the calculus can protect them.</li><li>(Option 4) Progesterone relaxes the ureters, and the uterus compresses them.</li><li>(Option 5) Bacteria from the bowel colonize the perineum and move upward.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Most adults recover <b>completely</b>. Scars are linked with reflux, obstruction or repeated infections.</li><li>(Option 6) The hematogenous route is <b>less common</b>. An example is Staphylococcus aureus in endocarditis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the numbers from 1 to 4.</figcaption></figure><p class=\"rationale-table-title\"><b>Acute or chronic pyelonephritis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ascending bacterial infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Repeated infection with reflux or obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidney</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enlarged, edematous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, scarred</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Manifestations</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden fever, flank pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Few symptoms, hypertension, falling GFR</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Words such as “most” and “usually” must match the frequent route: ascending, not hematogenous.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000015",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 15,
+      "outcome": "Nephrolithiasis and urolithiasis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 15: Manifestations of a ureteral calculus",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pain that radiates to the groin",
+              "correct": true
+            },
+            {
+              "text": "Diaphoresis, nausea and vomiting",
+              "correct": true
+            },
+            {
+              "text": "Restlessness and frequent changes of position",
+              "correct": true
+            },
+            {
+              "text": "Dull pain behind the sternum during exertion",
+              "correct": false
+            },
+            {
+              "text": "Severe flank pain that comes in waves",
+              "correct": true
+            },
+            {
+              "text": "Blood in the urine",
+              "correct": true
+            },
+            {
+              "text": "Lying still with a rigid abdomen",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with a calculus that is obstructing the left ureter.",
+          "explanation": "<p>A calculus in the kidney is often silent. Pain starts when it <b>enters the ureter</b>, which stretches and contracts. Calculi of 5 mm or less usually pass spontaneously.</p><p><b>Correct</b></p><ul><li>(Option 1) The lower ureter and the genital region share sensory nerves.</li><li>(Option 2) Severe visceral pain stimulates the autonomic nervous system.</li><li>(Option 3) No position relieves the pain of colic.</li><li>(Option 5) The ureter contracts against the calculus (renal colic).</li><li>(Option 6) The calculus injures the mucosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This suggests myocardial ischemia.</li><li>(Option 7) This suggests <b>peritonitis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-stones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-stones.svg\" alt=\"Urinary tract with calculi in the renal pelvis, the ureter and the bladder\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: the calculus is stuck in the ureter. Number 3: the system above it is dilated.</figcaption></figure><p class=\"rationale-table-title\"><b>Movement and pain</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Renal colic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Peritonitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Behaviour</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cannot lie still</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lies still</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Waves of 20 to 60 minutes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Constant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Abdomen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Soft</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rigid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Source</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A hollow tube contracts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The peritoneum is inflamed</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Colic moves, peritonitis freezes. The behaviour of the client helps to choose between two severe pains.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urinary Calculi</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000016",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 16,
+      "outcome": "Nephrolithiasis and urolithiasis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 16: Risk factors and prevention of calculi",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A normal intake of calcium from food",
+              "correct": false
+            },
+            {
+              "text": "Primary hyperparathyroidism",
+              "correct": true
+            },
+            {
+              "text": "A diet high in sodium",
+              "correct": true
+            },
+            {
+              "text": "An intake of 2.5 to 3 L of fluid per day",
+              "correct": false
+            },
+            {
+              "text": "Work in a hot environment with little fluid intake",
+              "correct": true
+            },
+            {
+              "text": "A high urinary citrate level",
+              "correct": false
+            },
+            {
+              "text": "A previous calculus",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing several clients for the risk of calcium calculi.",
+          "explanation": "<p>Calculi need <b>supersaturation</b> (too much solute or too little water), <b>crystals</b>, and too few <b>inhibitors</b> such as citrate. Other risk factors are male sex, family history, obesity, gout and bowel disease with malabsorption.</p><p><b>Correct</b></p><ul><li>(Option 2) The blood calcium rises, and more calcium is excreted in the urine.</li><li>(Option 3) The kidneys excrete calcium together with sodium.</li><li>(Option 5) The urine becomes concentrated, and crystals form.</li><li>(Option 7) Recurrence is common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Dietary calcium binds oxalate in the bowel and is <b>protective</b>. A very low intake increases the risk.</li><li>(Option 4) Dilute urine <b>lowers</b> the risk.</li><li>(Option 6) Citrate binds calcium and <b>prevents</b> crystals. A low level is a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of calculi</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enough fluid to produce at least 2 to 2.5 L of urine per day, less sodium, moderate animal protein, normal dietary calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Analysis of a passed calculus and a search for its metabolic cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Long-term fluid and diet plan to prevent recurrence and chronic kidney disease</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Why crystals form: DRY</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dehydration</b><br>Heat, exercise, low fluid intake</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Retained urine</b><br>Stasis: obstruction, immobility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">Y</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Yield of solute is high</b><br>Calcium, oxalate, uric acid, sodium</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The calcium option is a common trap. Less dietary calcium means more free oxalate and more calculi.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urinary Calculi</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000017",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 17,
+      "outcome": "Nephrolithiasis and urolithiasis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 17: Types of calculi and effects of obstruction",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Uric acid calculi form in acidic urine.",
+              "correct": true
+            },
+            {
+              "text": "Kidney damage is always reversible, even after months of obstruction.",
+              "correct": false
+            },
+            {
+              "text": "Hydronephrosis is dilation of the renal pelvis and calyces.",
+              "correct": true
+            },
+            {
+              "text": "Obstruction of one ureter usually causes anuria.",
+              "correct": false
+            },
+            {
+              "text": "Most calculi contain calcium.",
+              "correct": true
+            },
+            {
+              "text": "Struvite calculi are associated with bacteria that split urea.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the types of urinary calculi and the effects of obstruction.",
+          "explanation": "<p>The type of calculus shows the cause. Obstruction raises the pressure in the tubules. This pressure opposes filtration, so the <b>GFR falls</b>, and stasis invites infection.</p><p><b>Correct</b></p><ul><li>(Option 1) Gout and a high intake of purines increase the risk.</li><li>(Option 3) Urine collects above the obstruction.</li><li>(Option 5) Calcium oxalate is the most common type.</li><li>(Option 6) Proteus makes the urine alkaline. The calculus can fill the renal pelvis (staghorn calculus).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Long-standing pressure causes tubular <b>atrophy and fibrosis</b>.</li><li>(Option 4) The other kidney <b>continues to produce urine</b>. Anuria needs bilateral obstruction or a single kidney.</li></ul><p class=\"rationale-table-title\"><b>Types of calculi</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Urine</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Risk factors</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Calcium (about 85%)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Any pH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High urinary calcium or oxalate, low citrate, hyperparathyroidism</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Struvite</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alkaline</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection with Proteus or Klebsiella</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Uric acid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gout, high purine intake, type 2 diabetes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cystine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inherited cystinuria</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-stones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-stones.svg\" alt=\"Urinary tract with calculi in the renal pelvis, the ureter and the bladder\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: hydroureter and hydronephrosis above the calculus.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: struvite = “infection stone”. Uric acid = acid urine.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/obstructive-uropathy/obstructive-uropathy\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Obstructive Uropathy</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000018",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 18,
+      "outcome": "Glomerular diseases and glomerulonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 18: Glomerular injury",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Diabetes mellitus and systemic lupus erythematosus can cause secondary glomerular disease.",
+              "correct": true
+            },
+            {
+              "text": "Proteinuria is the hallmark of glomerular disease.",
+              "correct": true
+            },
+            {
+              "text": "Red blood cells of glomerular origin are often deformed.",
+              "correct": true
+            },
+            {
+              "text": "Chronic glomerulonephritis causes enlarged, smooth kidneys.",
+              "correct": false
+            },
+            {
+              "text": "Immune complexes in the glomerulus can activate complement.",
+              "correct": true
+            },
+            {
+              "text": "Bacteria must be present in the glomerulus to cause glomerulonephritis.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is explaining glomerular disease to a nursing student.",
+          "explanation": "<p>The filter has three layers: <b>endothelium, basement membrane and podocytes</b>. Injury makes it <b>leak</b> (protein, red blood cells), <b>slow</b> (low GFR) or both.</p><p><b>Correct</b></p><ul><li>(Option 1) The kidney is injured by a disease of the whole body.</li><li>(Option 2) The barrier that retains albumin is damaged.</li><li>(Option 3) They are squeezed through the damaged wall (dysmorphic red blood cells).</li><li>(Option 5) Complement attracts neutrophils, which injure the capillary wall.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The kidneys become <b>small and scarred</b>.</li><li>(Option 6) The injury is usually <b>immune-mediated</b>. In poststreptococcal disease, the infection is often over.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Blue = albumin. Gold = immune complexes.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of glomerular disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Poststreptococcal glomerulonephritis, IgA nephropathy, lupus nephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetic kidney disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertensive nephrosclerosis, vasculitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Infections</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis B, hepatitis C, HIV</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hereditary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alport syndrome</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two words help with every glomerular question: leak and slow. Protein or blood in the urine = leak. High creatinine = slow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-glomerular-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Glomerular Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000019",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 19,
+      "outcome": "Glomerular diseases and glomerulonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 19: Manifestations of poststreptococcal glomerulonephritis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Blood pressure above the expected range for age",
+              "correct": true
+            },
+            {
+              "text": "Bright red urine with clots",
+              "correct": false
+            },
+            {
+              "text": "Decreased urine output",
+              "correct": true
+            },
+            {
+              "text": "Dysuria with urgency",
+              "correct": false
+            },
+            {
+              "text": "Cola-coloured urine",
+              "correct": true
+            },
+            {
+              "text": "Periorbital edema",
+              "correct": true
+            },
+            {
+              "text": "A sore throat 2 weeks earlier",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing an 8-year-old client with acute poststreptococcal glomerulonephritis.",
+          "explanation": "<p>The most common cause of acute glomerulonephritis in children is an immune response after a <b>group A streptococcal</b> infection of the throat or the skin. Most children recover completely.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood volume is increased.</li><li>(Option 3) The glomeruli are inflamed, and the GFR falls.</li><li>(Option 5) Acid in the urine changes hemoglobin to a brown pigment.</li><li>(Option 6) The kidneys retain sodium and water.</li><li>(Option 7) The latency after pharyngitis is about 1 to 3 weeks.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Clots come from the <b>lower tract</b>. Glomerular blood does not clot, because it passes through the tubules with urokinase.</li><li>(Option 4) These suggest a <b>lower urinary tract infection</b>. Glomerular disease is usually painless.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pign.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pign.svg\" alt=\"Flow chart from streptococcal infection through immune complexes to hematuria and low GFR\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The latency gives the immune system time to form antibodies.</figcaption></figure><p class=\"rationale-table-title\"><b>Poststreptococcal glomerulonephritis: COLA</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Cola-coloured urine</b><br>Hematuria, red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oliguria</b><br>Low GFR</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Load of fluid</b><br>Periorbital edema, hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>After a streptococcal infection</b><br>1 to 3 weeks after pharyngitis, often later after impetigo</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The time gives the diagnosis. Hematuria 1 to 2 days after a cold = IgA nephropathy. Hematuria 1 to 3 weeks later = poststreptococcal.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/postinfectious-glomerulonephritis-pign\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Postinfectious Glomerulonephritis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000020",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 20,
+      "outcome": "Glomerular diseases and glomerulonephritis"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 20: Etiology, tests and course of poststreptococcal glomerulonephritis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The complement C3 level is usually low.",
+              "correct": true
+            },
+            {
+              "text": "A raised antistreptolysin O titre supports a recent streptococcal infection.",
+              "correct": true
+            },
+            {
+              "text": "Crowded living conditions increase the risk.",
+              "correct": true
+            },
+            {
+              "text": "It is a type I hypersensitivity reaction.",
+              "correct": false
+            },
+            {
+              "text": "Most children progress to end-stage kidney disease.",
+              "correct": false
+            },
+            {
+              "text": "Impetigo can precede the disorder.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying acute poststreptococcal glomerulonephritis.",
+          "explanation": "<p>Streptococcal antigens bind in the glomerulus, and antibodies and complement follow. The deposits are seen as “humps” under the podocytes.</p><p><b>Correct</b></p><ul><li>(Option 1) Complement is consumed in the glomeruli. It returns to normal within about 6 to 8 weeks.</li><li>(Option 2) It is an antibody to a streptococcal toxin.</li><li>(Option 3) Streptococci spread easily from person to person.</li><li>(Option 6) Some streptococcal strains infect the skin. The latency is then often longer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It is an immune complex reaction (<b>type III</b>).</li><li>(Option 5) Most children <b>recover</b>. The prognosis is less favourable in older adults.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pign.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pign.svg\" alt=\"Flow chart from streptococcal infection through immune complexes to hematuria and low GFR\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Complement is used in the third step, so the C3 level falls.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of poststreptococcal glomerulonephritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hand hygiene, respiratory etiquette, less crowding, care of skin lesions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinalysis and blood pressure measurement after a streptococcal infection with edema or dark urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of blood pressure, protein and creatinine until they are normal</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Immune complexes use complement. So a low C3 level points to an immune complex disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/postinfectious-glomerulonephritis-pign\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Postinfectious Glomerulonephritis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000021",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 21,
+      "outcome": "Nephrotic syndrome"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 21: Manifestations of nephrotic syndrome",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The client may describe the urine as frothy.",
+              "correct": true
+            },
+            {
+              "text": "Cola-coloured urine is the hallmark.",
+              "correct": false
+            },
+            {
+              "text": "The low albumin level explains the generalized edema.",
+              "correct": true
+            },
+            {
+              "text": "The results show heavy proteinuria.",
+              "correct": true
+            },
+            {
+              "text": "The cholesterol level is high because the liver makes more lipoproteins.",
+              "correct": true
+            },
+            {
+              "text": "The results exclude kidney disease because the creatinine level is normal.",
+              "correct": false
+            },
+            {
+              "text": "The client is dehydrated because the skin is dry and tight.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a client with nephrotic syndrome.",
+          "explanation": "<p>Nephrotic syndrome has four parts: <b>heavy proteinuria, hypoalbuminemia, edema and hyperlipidemia</b>. All of them follow from the loss of protein through injured podocytes.</p><p><b>Correct</b></p><ul><li>(Option 1) Protein lowers the surface tension of the urine.</li><li>(Option 3) The oncotic pressure falls, and the kidneys also retain sodium.</li><li>(Option 4) The loss is more than 3 to 3.5 g in 24 hours, which is the nephrotic range.</li><li>(Option 5) The liver responds to the low oncotic pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of <b>nephritic</b> syndrome.</li><li>(Option 6) The filter leaks, but it can still clear creatinine.</li><li>(Option 7) Tight skin over swollen tissue indicates <b>edema</b>.</li></ul><p class=\"rationale-table-title\"><b>Nephrotic syndrome: PALE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proteinuria</b><br>More than 3 to 3.5 g in 24 hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Albumin is low</b><br>In the blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lipids are high</b><br>In the blood and in the urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Periorbital, ankles, ascites</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Middle panel: the feet of the podocytes are flattened, and albumin passes.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> NephrOtic = prOtein. Look for the letter O: prOtein loss, lOw albumin, high chOlesterol.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephrotic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephrotic Syndrome</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine protein, 24-h specimen</b><br>&lt; 0.2 g/24 h</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.8 g/24 h</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b><br>34–50 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">19 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 µmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrotic syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000022",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 22,
+      "outcome": "Nephrotic syndrome"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 22: Causes and complications of nephrotic syndrome",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Loss of antithrombin increases the risk of renal vein thrombosis.",
+              "correct": true
+            },
+            {
+              "text": "Bleeding is the most frequent complication.",
+              "correct": false
+            },
+            {
+              "text": "Minimal change disease is the most common cause in children.",
+              "correct": true
+            },
+            {
+              "text": "Loss of immunoglobulins increases the risk of infection.",
+              "correct": true
+            },
+            {
+              "text": "The edema is caused by a high level of albumin in the blood.",
+              "correct": false
+            },
+            {
+              "text": "Diabetes mellitus is a common secondary cause in adults.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes and complications of nephrotic syndrome.",
+          "explanation": "<p>Nephrotic syndrome is a pattern, and it has many causes. It can be <b>primary</b> (kidney only) or <b>secondary</b> to a systemic disease, infection or medication.</p><p><b>Correct</b></p><ul><li>(Option 1) Natural anticoagulants are lost in the urine, and the liver makes more clotting factors.</li><li>(Option 3) Light microscopy is normal. The podocyte changes are seen only with an electron microscope.</li><li>(Option 4) Cellulitis and spontaneous bacterial peritonitis are typical examples.</li><li>(Option 6) High glucose damages the basement membrane and the podocytes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The client is in a <b>hypercoagulable</b> state, so thrombosis is the risk.</li><li>(Option 5) The albumin level is <b>low</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-nephrotic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-nephrotic.svg\" alt=\"Flow chart from podocyte injury to loss of albumin, antithrombin and IgG, and to edema, thrombosis and infection\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Name the lost protein, and you can predict the complication.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of nephrotic syndrome</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minimal change disease, membranous nephropathy, focal segmental glomerulosclerosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetic kidney disease, systemic lupus erythematosus, amyloidosis, hepatitis B, HIV, NSAIDs</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Good control of blood glucose and blood pressure; hepatitis B vaccine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly urine albumin to creatinine ratio (ACR) in adults with type 2 diabetes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of thrombosis (unilateral leg edema, dyspnea) and of infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask which protein is lost: albumin = edema, antithrombin = thrombosis, IgG = infection.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephrotic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephrotic Syndrome</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrotic syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000023",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 23,
+      "outcome": "Nephritic syndrome"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 23: Manifestations of nephritic syndrome",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Massive proteinuria with very low albumin",
+              "correct": false
+            },
+            {
+              "text": "Hypertension",
+              "correct": true
+            },
+            {
+              "text": "Hematuria with red blood cell casts",
+              "correct": true
+            },
+            {
+              "text": "Increasing creatinine and urea levels",
+              "correct": true
+            },
+            {
+              "text": "Hypotension due to fluid loss",
+              "correct": false
+            },
+            {
+              "text": "Polyuria with glucosuria",
+              "correct": false
+            },
+            {
+              "text": "Oliguria",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with nephritic syndrome.",
+          "explanation": "<p>Nephritic syndrome means <b>inflammation</b> of the glomeruli. The capillary wall breaks, so red blood cells pass. The swollen glomerulus filters less, so fluid and waste are retained.</p><p><b>Correct</b></p><ul><li>(Option 2) Sodium and water are retained because the GFR is low.</li><li>(Option 3) This is the hallmark of an inflamed glomerulus.</li><li>(Option 4) Fewer waste products are filtered (azotemia).</li><li>(Option 7) Inflammatory cells and swelling narrow the capillaries.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is typical of <b>nephrotic</b> syndrome. Proteinuria in nephritic syndrome is usually moderate.</li><li>(Option 5) Fluid is <b>retained</b>.</li><li>(Option 6) This suggests diabetes mellitus.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right panel: neutrophils and immune complexes open a gap in the wall.</figcaption></figure><p class=\"rationale-table-title\"><b>Nephritic syndrome: HARP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hematuria and hypertension</b><br>Cola-coloured urine, fluid retention</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Azotemia</b><br>High urea and creatinine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Red blood cell casts</b><br>Proof of a glomerular source</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proteinuria, moderate</b><br>Usually below the nephrotic range</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The ending -itic stands for inflammation. Inflammation brings blood, high pressure and a low GFR.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephritic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephritic Syndrome</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephritic syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000024",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 24,
+      "outcome": "Nephritic syndrome"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 24: Nephrotic and nephritic syndrome compared",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following features suggest <b>nephritic</b> rather than nephrotic syndrome? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Recent onset of hypertension with oliguria",
+              "correct": true
+            },
+            {
+              "text": "Dysmorphic red blood cells in the urine",
+              "correct": true
+            },
+            {
+              "text": "An increased risk of renal vein thrombosis",
+              "correct": false
+            },
+            {
+              "text": "Lipids in the urine",
+              "correct": false
+            },
+            {
+              "text": "Generalized edema with a very low albumin level",
+              "correct": false
+            },
+            {
+              "text": "Some protein in the urine",
+              "correct": false
+            },
+            {
+              "text": "A history of impetigo 3 weeks earlier",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is comparing clients with nephrotic syndrome and clients with nephritic syndrome.",
+          "explanation": "<p>The two syndromes are the ends of a <b>spectrum</b>. Some disorders, such as lupus nephritis, can show features of both. Causes of nephritic syndrome include poststreptococcal glomerulonephritis, IgA nephropathy, lupus nephritis and vasculitis.</p><p><b>Correct</b></p><ul><li>(Option 1) The GFR falls quickly.</li><li>(Option 2) They were deformed on the way through the broken capillary wall.</li><li>(Option 7) This suggests poststreptococcal glomerulonephritis, a typical cause.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The loss of antithrombin is typical of <b>nephrotic</b> syndrome.</li><li>(Option 4) Lipiduria is typical of <b>nephrotic</b> syndrome.</li><li>(Option 5) This is typical of <b>nephrotic</b> syndrome.</li><li>(Option 6) Protein is present in <b>both</b> syndromes, so it does not separate them.</li></ul><p class=\"rationale-table-title\"><b>Nephrotic or nephritic?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nephrotic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nephritic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The filter leaks protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The filter is inflamed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Frothy; fatty casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cola-coloured; red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Proteinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Massive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Very low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or slightly low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Edema</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mild to moderate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">GFR</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often normal at first</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minimal change disease, diabetes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Poststreptococcal, IgA nephropathy</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: early care of streptococcal skin and throat infections, hepatitis B vaccine, and control of autoimmune disease.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem says “rather than”. Delete the features that both syndromes share, such as some protein and edema.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephritic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephritic Syndrome</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephritic syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000025",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 25,
+      "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 25: Causes of prerenal acute kidney injury",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions can cause <b>prerenal</b> acute kidney injury? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Prostatic hyperplasia with urinary retention",
+              "correct": false
+            },
+            {
+              "text": "Acute glomerulonephritis",
+              "correct": false
+            },
+            {
+              "text": "Postpartum hemorrhage",
+              "correct": true
+            },
+            {
+              "text": "Septic shock",
+              "correct": true
+            },
+            {
+              "text": "Rhabdomyolysis with myoglobin in the tubules",
+              "correct": false
+            },
+            {
+              "text": "Severe vomiting and diarrhea",
+              "correct": true
+            },
+            {
+              "text": "Heart failure with a low cardiac output",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for clients with an increased risk of acute kidney injury.",
+          "explanation": "<p>In prerenal injury, the kidney is healthy but receives <b>too little blood</b>. It is the most common type in the community. If perfusion is restored quickly, function returns. If not, acute tubular necrosis follows.</p><p><b>Correct</b></p><ul><li>(Option 3) The blood volume falls, and the kidneys receive less blood.</li><li>(Option 4) Vasodilation and capillary leakage lower the effective blood volume.</li><li>(Option 6) Fluid loss causes hypovolemia.</li><li>(Option 7) The total fluid volume may be high, but the kidneys are underperfused.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The outflow is blocked: <b>postrenal</b>.</li><li>(Option 2) The glomeruli are injured: <b>intrarenal</b>.</li><li>(Option 5) Myoglobin injures the tubules: <b>intrarenal</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-aki.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-aki.svg\" alt=\"Urinary tract with three marked sites: the arteries, the kidney and the outflow tract\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 1: everything before the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of acute kidney injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid replacement in vomiting, burns or hemorrhage; avoidance of nephrotoxins; hydration before contrast media in clients at risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of urine output and creatinine in clients with shock, sepsis or major surgery</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up of kidney function after an episode, because the risk of chronic kidney disease is increased</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask where the problem is: the pipe IN (prerenal), the filter (intrarenal) or the pipe OUT (postrenal).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000026",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 26,
+      "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 26: Causes and effects of postrenal acute kidney injury",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Prostatic hyperplasia is a common cause in older males.",
+              "correct": true
+            },
+            {
+              "text": "A distended, palpable bladder suggests obstruction at the outlet.",
+              "correct": true
+            },
+            {
+              "text": "It is the most common type of acute kidney injury.",
+              "correct": false
+            },
+            {
+              "text": "A calculus can cause it in a client with a single kidney.",
+              "correct": true
+            },
+            {
+              "text": "Cancer of the cervix can cause it.",
+              "correct": true
+            },
+            {
+              "text": "The cause is a low blood flow to the kidneys.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying <b>postrenal</b> acute kidney injury.",
+          "explanation": "<p>Urine cannot leave, so the pressure rises backward into Bowman’s space and opposes filtration. The obstruction must affect <b>both</b> kidneys, the bladder outlet or a single kidney. Early relief of the obstruction usually restores function.</p><p><b>Correct</b></p><ul><li>(Option 1) The enlarged gland compresses the urethra.</li><li>(Option 2) Urine collects above the pubic symphysis.</li><li>(Option 4) No other kidney can compensate.</li><li>(Option 5) The tumour can compress both ureters.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It is the <b>least</b> common type, about 5% to 10% of cases.</li><li>(Option 6) This describes <b>prerenal</b> injury.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-aki.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-aki.svg\" alt=\"Urinary tract with three marked sites: the arteries, the kidney and the outflow tract\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: everything after the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Three types of acute kidney injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Prerenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Intrarenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Postrenal</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low perfusion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Injury of kidney tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemorrhage, burns, heart failure, sepsis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute tubular necrosis, glomerulonephritis, interstitial nephritis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prostatic hyperplasia, calculi, pelvic tumour</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Helpful finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypotension, tachycardia, concentrated urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Casts in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Palpable bladder, hydronephrosis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two kidneys give a reserve. One blocked ureter alone rarely causes kidney failure, unless the client has only one kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000027",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 27,
+      "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 27: Acute tubular necrosis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about ATN are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Dead cells form casts that obstruct the tubules.",
+              "correct": true
+            },
+            {
+              "text": "Tubular cells can regenerate.",
+              "correct": true
+            },
+            {
+              "text": "Red blood cell casts are its typical finding.",
+              "correct": false
+            },
+            {
+              "text": "Iodinated contrast media and aminoglycosides can cause it.",
+              "correct": true
+            },
+            {
+              "text": "Filtrate leaks back through the damaged tubular wall.",
+              "correct": true
+            },
+            {
+              "text": "Prolonged hypotension is a common cause.",
+              "correct": true
+            },
+            {
+              "text": "It is classified as prerenal injury.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with acute tubular necrosis (ATN).",
+          "explanation": "<p>ATN has two causes: <b>ischemia</b> (shock, sepsis, major surgery) and <b>toxins</b> (medications, contrast media, myoglobin). Three mechanisms lower the GFR: vasoconstriction, obstruction by casts and backleak.</p><p><b>Correct</b></p><ul><li>(Option 1) The pressure in the tubule rises, and filtration falls.</li><li>(Option 2) If the basement membrane is intact, function can return within weeks.</li><li>(Option 4) They are toxic to tubular cells.</li><li>(Option 5) This is called backleak. It contributes to oliguria and azotemia.</li><li>(Option 6) Ischemia injures the tubular cells, above all in the outer medulla, where the oxygen supply is low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) <b>Muddy brown granular</b> casts are typical. Red blood cell casts suggest glomerulonephritis.</li><li>(Option 7) ATN is the most common form of <b>intrarenal</b> injury. Prolonged prerenal injury can lead to it.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-tubule.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-tubule.svg\" alt=\"Normal renal tubules beside injured tubules with debris in the lumen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Dead cells fall into the lumen and block it.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-casts.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-casts.svg\" alt=\"Six urinary casts: hyaline, red blood cell, white blood cell, muddy brown granular, fatty and waxy\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The fourth cast is typical of ATN.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> ATN = tubule. Choose answers about tubular cells, casts of debris and lost concentrating ability.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/tubulointerstitial-diseases/acute-tubular-necrosis-atn\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Tubular Necrosis (ATN)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000028",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 28,
+      "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 28: Phases of acute tubular necrosis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this phase? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Large volumes of dilute urine",
+              "correct": false
+            },
+            {
+              "text": "Crackles in the lung bases",
+              "correct": true
+            },
+            {
+              "text": "Peaked T waves on the electrocardiogram",
+              "correct": true
+            },
+            {
+              "text": "Deep, rapid respirations",
+              "correct": true
+            },
+            {
+              "text": "Urine output of less than 400 mL in 24 hours",
+              "correct": true
+            },
+            {
+              "text": "Falling creatinine level",
+              "correct": false
+            },
+            {
+              "text": "Orthostatic hypotension due to polyuria",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with acute tubular necrosis who is in the <b>oliguric</b> phase.",
+          "explanation": "<p>In the oliguric phase, everything that the kidney should excrete is <b>retained</b>: water, potassium, hydrogen ions and urea. Some clients have normal urine volumes, and then creatinine is the better marker.</p><p><b>Correct</b></p><ul><li>(Option 2) Fluid overload causes pulmonary edema.</li><li>(Option 3) The kidneys do not excrete potassium. Hyperkalemia can cause fatal arrhythmias.</li><li>(Option 4) The lungs compensate for metabolic acidosis.</li><li>(Option 5) This is the definition of oliguria.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This describes the <b>diuretic</b> phase.</li><li>(Option 6) The creatinine <b>rises</b> in this phase. It falls during recovery.</li><li>(Option 7) Hypovolemia is a risk of the <b>diuretic</b> phase.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-phases.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-phases.svg\" alt=\"Flow chart of the four phases of acute tubular necrosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the urine volume to recognize the phase.</figcaption></figure><p class=\"rationale-table-title\"><b>Oliguric or diuretic phase?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Oliguric</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Diuretic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low volume</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High volume, dilute</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Overload: edema, crackles, hypertension</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Deficit: hypotension, dry mucous membranes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">May become low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Creatinine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Still high, then falls</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Oliguric = retains. Diuretic = loses. Decide which of the two the option describes.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000029",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 29,
+      "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 29: Prerenal injury or acute tubular necrosis",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are consistent with this type of injury? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The urine sodium concentration is expected to be low.",
+              "correct": true
+            },
+            {
+              "text": "The urine is concentrated because the tubules are still able to reabsorb water.",
+              "correct": true
+            },
+            {
+              "text": "The urine is as dilute as plasma because the tubules are damaged.",
+              "correct": false
+            },
+            {
+              "text": "Urea has risen more than creatinine in proportion.",
+              "correct": true
+            },
+            {
+              "text": "The injury can be reversed if perfusion is restored early.",
+              "correct": true
+            },
+            {
+              "text": "Muddy brown granular casts are expected in the urine.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the results of a male client with vomiting and hypotension. The client has <b>prerenal</b> acute kidney injury.",
+          "explanation": "<p>A healthy tubule that receives too little blood <b>saves salt and water</b>. A damaged tubule cannot. The urine therefore shows whether the tubule still works.</p><p><b>Correct</b></p><ul><li>(Option 1) Aldosterone makes the tubules retain sodium to restore the blood volume.</li><li>(Option 2) Antidiuretic hormone acts on intact tubules, so the specific gravity is above the reference range.</li><li>(Option 4) Slow flow lets the tubules reabsorb more urea. The urea is more than 3 times the upper limit, and the creatinine is less than 2 times.</li><li>(Option 5) The nephrons are still intact.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is typical of <b>acute tubular necrosis</b>.</li><li>(Option 6) They indicate <b>acute tubular necrosis</b>.</li></ul><p class=\"rationale-table-title\"><b>Prerenal injury or acute tubular necrosis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Prerenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute tubular necrosis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tubules</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intact</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Damaged</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Similar to plasma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low (saved)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High (lost)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urea compared with creatinine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urea rises more</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Both rise together</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sediment</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or hyaline casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Muddy brown granular casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">If perfusion is restored</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapid recovery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recovery within weeks</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: prerenal = the kidney is thirsty and saves. ATN = the kidney is broken and wastes.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: can the tubule still work? If yes, the urine is concentrated and contains little sodium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urea</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">27.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">158 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.9 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Specific gravity, urine</b><br>1.005–1.030</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.032</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000030",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 30,
+      "outcome": "Chronic kidney disease (including the stages and complications)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 30: Causes, risk factors and prevention of chronic kidney disease",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Lost nephrons grow back when blood glucose is controlled.",
+              "correct": false
+            },
+            {
+              "text": "Diabetes mellitus is the leading cause.",
+              "correct": true
+            },
+            {
+              "text": "People with type 2 diabetes need a yearly urine albumin test.",
+              "correct": true
+            },
+            {
+              "text": "Hypertension can be a cause and a result of kidney disease.",
+              "correct": true
+            },
+            {
+              "text": "Regular use of NSAIDs can harm the kidneys.",
+              "correct": true
+            },
+            {
+              "text": "Early kidney disease always causes flank pain.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is teaching a community group about the causes and prevention of chronic kidney disease.",
+          "explanation": "<p>Chronic kidney disease means abnormal kidney structure or function for <b>more than 3 months</b>. Other risk factors are age, family history, glomerulonephritis, polycystic kidney disease, obesity, smoking and previous acute kidney injury. In Canada, First Nations, Inuit and Métis people have higher rates, which reflect unequal access to care and to healthy living conditions.</p><p><b>Correct</b></p><ul><li>(Option 2) High glucose damages the glomeruli and the small vessels.</li><li>(Option 3) A raised albumin to creatinine ratio (ACR) is an early sign. This is secondary prevention.</li><li>(Option 4) High pressure scars the glomeruli, and damaged kidneys raise the pressure further.</li><li>(Option 5) They reduce the renal blood flow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Nephrons <b>do not regenerate</b>. Good control slows further loss.</li><li>(Option 6) Early disease is usually <b>silent</b>. This is why testing is important.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-hyperf.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-hyperf.svg\" alt=\"Flow chart from diabetes and hypertension to nephron loss, hyperfiltration and glomerulosclerosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The remaining nephrons work harder and are then lost as well.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of chronic kidney disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of type 2 diabetes and hypertension: healthy weight, physical activity, less sodium, no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly ACR and eGFR in people with diabetes; testing in hypertension or a family history</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood glucose and blood pressure control, avoidance of nephrotoxins, to delay end-stage kidney disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> In a prevention question, look for what can be changed early: glucose, blood pressure, smoking and nephrotoxins.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000031",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 31,
+      "outcome": "Chronic kidney disease (including the stages and complications)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 31: Stages of chronic kidney disease",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Most clients with stage 2 have pruritus, nausea and confusion.",
+              "correct": false
+            },
+            {
+              "text": "An eGFR of 95 mL/min/1.73 m² with persistent albuminuria corresponds to stage 1.",
+              "correct": true
+            },
+            {
+              "text": "An eGFR of 38 mL/min/1.73 m² for 6 months corresponds to stage 3b.",
+              "correct": true
+            },
+            {
+              "text": "An eGFR of 22 mL/min/1.73 m² corresponds to stage 2.",
+              "correct": false
+            },
+            {
+              "text": "An eGFR of 50 mL/min/1.73 m² for 3 days confirms chronic kidney disease.",
+              "correct": false
+            },
+            {
+              "text": "An eGFR below 15 mL/min/1.73 m² corresponds to stage 5.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the stages of chronic kidney disease with a nursing student. The reference range for the estimated glomerular filtration rate (eGFR) is 60 mL/min/1.73 m² or higher.",
+          "explanation": "<p>The stage shows <b>how much filtration is left</b>. The amount of albumin in the urine (ACR) is assessed as well, because it predicts how quickly the disease progresses.</p><p><b>Correct</b></p><ul><li>(Option 2) The filtration is normal, but there is a marker of kidney damage.</li><li>(Option 3) Stage 3b is an eGFR of 30 to 44.</li><li>(Option 6) This is end-stage kidney disease.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Uremic symptoms appear <b>late</b>, usually in stage 5.</li><li>(Option 4) Stage 4 is an eGFR of 15 to 29. Stage 2 is 60 to 89 with a marker of damage.</li><li>(Option 5) The change must persist for <b>more than 3 months</b>. A sudden fall suggests acute kidney injury.</li></ul><p class=\"rationale-table-title\"><b>Stages of chronic kidney disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">eGFR (mL/min/1.73 m²)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What to expect</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">90 or higher, with a marker of damage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; albuminuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">60 to 89, with a marker of damage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; hypertension is possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3a</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">45 to 59</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often silent; nocturia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3b</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">30 to 44</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, bone and mineral changes begin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">15 to 29</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, edema, metabolic acidosis, hyperkalemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">5</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Below 15</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Uremic syndrome; end-stage kidney disease</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: start at 90 and go down 30, 30, 15: 90, 60, 30, 15. Stage 3 is split at 45.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check two things in every option: the number and the time. Chronic means more than 3 months.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000032",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 32,
+      "outcome": "Chronic kidney disease (including the stages and complications)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 32: Laboratory findings in advanced chronic kidney disease",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements correctly explain the results? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The potassium level increases the risk of arrhythmias.",
+              "correct": true
+            },
+            {
+              "text": "The low hemoglobin level results from a lack of erythropoietin.",
+              "correct": true
+            },
+            {
+              "text": "The low bicarbonate level indicates metabolic acidosis.",
+              "correct": true
+            },
+            {
+              "text": "The urea level shows that the liver is failing.",
+              "correct": false
+            },
+            {
+              "text": "The calcium level is low because the kidneys activate too much vitamin D.",
+              "correct": false
+            },
+            {
+              "text": "The phosphate level is high because filtration is low.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a male client with stage 5 chronic kidney disease.",
+          "explanation": "<p>In the last stage, the kidney fails at each of its tasks. What is <b>excreted</b> rises (potassium, phosphate, acid, urea). What is <b>produced</b> falls (erythropoietin, active vitamin D).</p><p><b>Correct</b></p><ul><li>(Option 1) The distal nephron excretes too little potassium.</li><li>(Option 2) The anemia is usually normochromic and normocytic.</li><li>(Option 3) The kidneys excrete too little acid and regenerate too little bicarbonate.</li><li>(Option 6) Phosphate also stimulates the parathyroid glands.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Urea accumulates because the <b>kidneys</b> do not excrete it. In liver failure, the urea level is often low.</li><li>(Option 5) They activate <b>too little</b>, so the bowel absorbs less calcium.</li></ul><p class=\"rationale-table-title\"><b>Up or down?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Rises</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Falls</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Consequence</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urea, creatinine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">GFR</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Uremic syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\"></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Peaked T waves, arrhythmias</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Phosphate, PTH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calcium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, fractures, pruritus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hydrogen ions</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bicarbonate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Metabolic acidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\"></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Erythropoietin, hemoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, pallor, dyspnea on exertion</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: what goes OUT goes UP. What the kidney MAKES goes DOWN.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-ckd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-ckd.svg\" alt=\"Healthy kidney beside a small, pale, granular kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Few nephrons remain, and the kidney is small and scarred.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the mechanism as well as the value. “Low calcium” is true here, but the reason in the option is false.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃)</b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">16 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Phosphate (PO₄)</b><br>0.81–1.58 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.95 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">91 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urea</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">34 mmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000033",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 33,
+      "outcome": "Chronic kidney disease (including the stages and complications)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 33: Mineral and bone disorder in chronic kidney disease",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The parathyroid glands atrophy.",
+              "correct": false
+            },
+            {
+              "text": "The kidneys produce less calcitriol.",
+              "correct": true
+            },
+            {
+              "text": "Phosphate is retained.",
+              "correct": true
+            },
+            {
+              "text": "The risk of fractures is increased.",
+              "correct": true
+            },
+            {
+              "text": "Secondary hyperparathyroidism develops.",
+              "correct": true
+            },
+            {
+              "text": "Calcium deposits occur only in bone.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying renal osteodystrophy in clients with chronic kidney disease.",
+          "explanation": "<p>The body defends its blood calcium at the <b>cost of the bone</b>. Typical manifestations are bone pain, fractures and pruritus. Many clients have no symptoms for years.</p><p><b>Correct</b></p><ul><li>(Option 2) This is the active form of vitamin D. Less calcium is absorbed.</li><li>(Option 3) The nephrons filter too little of it.</li><li>(Option 4) PTH releases calcium from the bone, which becomes weak.</li><li>(Option 5) Low calcium, high phosphate and low calcitriol stimulate the parathyroid glands.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) They are stimulated constantly and <b>enlarge</b>.</li><li>(Option 6) Calcium and phosphate also deposit in <b>blood vessels and soft tissue</b>, which increases the cardiovascular risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-mbd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-mbd.svg\" alt=\"Flow chart from kidney failure to low calcitriol and high phosphate, hypocalcemia, hyperparathyroidism and bone disease\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the chain from the kidney to the parathyroid glands and then to the bone.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Learn the pattern as three arrows: phosphate ↑, calcium ↓, PTH ↑.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785070000034",
+    "set": {
+      "id": "set_1021_u7_sata",
+      "order": 34,
+      "outcome": "Chronic kidney disease (including the stages and complications)"
+    },
+    "unit": "Unit 7 (Urinary Disorders)",
+    "draft": true,
+    "title": "Unit 7 SATA 34: Uremic syndrome",
+    "topic": "Unit 7 (Urinary Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with <b>uremic syndrome</b>? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Confusion and asterixis",
+              "correct": true
+            },
+            {
+              "text": "Anorexia with a metallic taste",
+              "correct": true
+            },
+            {
+              "text": "Generalized pruritus with dry skin",
+              "correct": true
+            },
+            {
+              "text": "Polycythemia",
+              "correct": false
+            },
+            {
+              "text": "Jaundice",
+              "correct": false
+            },
+            {
+              "text": "Epistaxis and easy bruising",
+              "correct": true
+            },
+            {
+              "text": "A pericardial friction rub",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with end-stage kidney disease who has missed several dialysis sessions.",
+          "explanation": "<p><b>Azotemia</b> is a laboratory finding: high urea and creatinine. <b>Uremia</b> is the clinical syndrome that follows, when toxins affect almost every organ.</p><p><b>Correct</b></p><ul><li>(Option 1) Uremic toxins affect the brain (uremic encephalopathy).</li><li>(Option 2) Urea is changed to ammonia in the saliva.</li><li>(Option 3) Toxins, phosphate and dry skin contribute.</li><li>(Option 6) The platelets do not function normally, although their number may be normal.</li><li>(Option 7) Uremic toxins inflame the pericardium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Erythropoietin is low, so <b>anemia</b> is expected.</li><li>(Option 5) This suggests liver disease or hemolysis. The skin in uremia may be sallow (yellow-brown), but the sclerae stay white.</li></ul><p class=\"rationale-table-title\"><b>Uremic syndrome by body system</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">System</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lethargy, confusion, asterixis, seizures, peripheral neuropathy, restless legs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cardiovascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertension, pericarditis, heart failure, accelerated atherosclerosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pulmonary edema, deep respirations (acidosis)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gastrointestinal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anorexia, nausea, metallic taste, stomatitis, bleeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, platelet dysfunction, infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pruritus, pallor or yellow-brown colour, uremic frost (rare)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Musculoskeletal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, fractures, muscle cramps</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Endocrine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Secondary hyperparathyroidism, amenorrhea, erectile dysfunction</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Work from head to toe. Uremia affects every system, so accept findings of many organs, but not those with the wrong direction, such as polycythemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 7 (Urinary Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T20:00:00.000Z"
+    },
+    "isStandalone": true
   }
 ];

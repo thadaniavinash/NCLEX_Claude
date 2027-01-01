@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000013",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 13,
+    "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 13: Manifestations of acute pyelonephritis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Leukocytosis",
+            "correct": true
+          },
+          {
+            "text": "White blood cell casts in the urine",
+            "correct": true
+          },
+          {
+            "text": "Tenderness over the costovertebral angle",
+            "correct": true
+          },
+          {
+            "text": "Nausea and vomiting",
+            "correct": true
+          },
+          {
+            "text": "Cola-coloured urine 2 weeks after pharyngitis",
+            "correct": false
+          },
+          {
+            "text": "Anuria",
+            "correct": false
+          },
+          {
+            "text": "Fever with rigors",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 31-year-old client with acute pyelonephritis.",
+        "explanation": "<p>Bacteria reach the renal pelvis and the interstitium. Neutrophils fill the tubules, and the tissue becomes edematous. The infection can spread to the blood (<b>urosepsis</b>). Repeated infections can leave scars.</p><p><b>Correct</b></p><ul><li>(Option 1) The bone marrow releases more neutrophils.</li><li>(Option 2) They show that the infection is in the kidney.</li><li>(Option 3) The swollen kidney stretches its capsule.</li><li>(Option 4) The kidney and the gastrointestinal tract share autonomic nerve pathways.</li><li>(Option 7) Bacteria and cytokines cause a systemic inflammatory response.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This suggests poststreptococcal <b>glomerulonephritis</b>.</li><li>(Option 6) One kidney is usually affected, and the other still works. Anuria suggests obstruction or severe kidney injury.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 4: the infection has reached the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Pyelonephritis: FLANK</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fever</b><br>With rigors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Leukocyte casts</b><br>The kidney is the source</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Angle tenderness</b><br>Costovertebral angle</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nausea</b><br>And vomiting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Kidney infection</b><br>Usually ascending, usually E. coli</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for the word that moves the infection upward: flank, costovertebral angle, rigors or casts.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000008",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 8,
+    "outcome": "Polycystic kidney disease"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 8: Autosomal dominant and recessive forms compared",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements describe the autosomal <b>recessive</b> form (ARPKD)? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Both parents are usually healthy carriers.",
+            "correct": true
+          },
+          {
+            "text": "It usually causes the first symptoms after the age of 40 years.",
+            "correct": false
+          },
+          {
+            "text": "Liver fibrosis can cause portal hypertension.",
+            "correct": true
+          },
+          {
+            "text": "The collecting ducts are dilated.",
+            "correct": true
+          },
+          {
+            "text": "It is more common than the dominant form.",
+            "correct": false
+          },
+          {
+            "text": "It usually becomes apparent in infancy or childhood.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is comparing the two forms of polycystic kidney disease.",
+        "explanation": "<p>In ARPKD, the gene for <b>fibrocystin</b> is mutated. This protein is important for the collecting ducts and the bile ducts, so the kidney <b>and</b> the liver are affected.</p><p><b>Correct</b></p><ul><li>(Option 1) Each child has a 25% risk.</li><li>(Option 3) The bile ducts develop abnormally. This is called congenital hepatic fibrosis.</li><li>(Option 4) The cysts are small and uniform, and the kidney keeps its smooth shape.</li><li>(Option 6) Enlarged kidneys may be seen on prenatal ultrasound.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes the <b>dominant</b> form.</li><li>(Option 5) It is <b>rare</b>: about 1 in 10 000, compared with about 1 in 1000 for the dominant form.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pkd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pkd.svg\" alt=\"Cross-sections of a normal kidney, a kidney with large cysts and a kidney with dilated collecting ducts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the last two panels: round cysts of all sizes, or fine, radial ducts.</figcaption></figure><p class=\"rationale-table-title\"><b>ADPKD or ARPKD?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ADPKD</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ARPKD</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infant, child</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gene</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PKD1, PKD2</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PKHD1</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Risk for a child</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">50%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">25% if both parents are carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large, irregular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, dilated collecting ducts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Other organs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cerebral aneurysm, liver cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Liver fibrosis, portal hypertension</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: aDult = Dominant. Recessive = Really young.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/overview-of-cystic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Cystic Kidney Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

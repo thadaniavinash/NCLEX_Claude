@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000016",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 16,
+    "outcome": "Nephrolithiasis and urolithiasis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 16: Risk factors and prevention of calculi",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A normal intake of calcium from food",
+            "correct": false
+          },
+          {
+            "text": "Primary hyperparathyroidism",
+            "correct": true
+          },
+          {
+            "text": "A diet high in sodium",
+            "correct": true
+          },
+          {
+            "text": "An intake of 2.5 to 3 L of fluid per day",
+            "correct": false
+          },
+          {
+            "text": "Work in a hot environment with little fluid intake",
+            "correct": true
+          },
+          {
+            "text": "A high urinary citrate level",
+            "correct": false
+          },
+          {
+            "text": "A previous calculus",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing several clients for the risk of calcium calculi.",
+        "explanation": "<p>Calculi need <b>supersaturation</b> (too much solute or too little water), <b>crystals</b>, and too few <b>inhibitors</b> such as citrate. Other risk factors are male sex, family history, obesity, gout and bowel disease with malabsorption.</p><p><b>Correct</b></p><ul><li>(Option 2) The blood calcium rises, and more calcium is excreted in the urine.</li><li>(Option 3) The kidneys excrete calcium together with sodium.</li><li>(Option 5) The urine becomes concentrated, and crystals form.</li><li>(Option 7) Recurrence is common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Dietary calcium binds oxalate in the bowel and is <b>protective</b>. A very low intake increases the risk.</li><li>(Option 4) Dilute urine <b>lowers</b> the risk.</li><li>(Option 6) Citrate binds calcium and <b>prevents</b> crystals. A low level is a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of calculi</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enough fluid to produce at least 2 to 2.5 L of urine per day, less sodium, moderate animal protein, normal dietary calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Analysis of a passed calculus and a search for its metabolic cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Long-term fluid and diet plan to prevent recurrence and chronic kidney disease</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Why crystals form: DRY</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dehydration</b><br>Heat, exercise, low fluid intake</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Retained urine</b><br>Stasis: obstruction, immobility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">Y</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Yield of solute is high</b><br>Calcium, oxalate, uric acid, sodium</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The calcium option is a common trap. Less dietary calcium means more free oxalate and more calculi.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urinary Calculi</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

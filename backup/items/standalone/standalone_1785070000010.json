@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000010",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 10,
+    "outcome": "Renal cell carcinoma"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 10: Risk factors for renal cell carcinoma",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk of renal cell carcinoma? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Female sex",
+            "correct": false
+          },
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          },
+          {
+            "text": "Obesity",
+            "correct": true
+          },
+          {
+            "text": "Von Hippel-Lindau disease",
+            "correct": true
+          },
+          {
+            "text": "Long-term dialysis with acquired cystic kidney disease",
+            "correct": true
+          },
+          {
+            "text": "A single episode of cystitis",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing health histories at a community clinic.",
+        "explanation": "<p>Renal cell carcinoma is an <b>adenocarcinoma</b> of tubular cells and accounts for about 90% of malignant kidney tumours in adults. Most are diagnosed between 65 and 74 years of age. Hypertension and a first-degree relative with the disease also raise the risk.</p><p><b>Correct</b></p><ul><li>(Option 2) It approximately doubles the risk.</li><li>(Option 3) Hormonal changes and chronic inflammation contribute.</li><li>(Option 4) A tumour suppressor gene is lost, and the tumour forms many blood vessels.</li><li>(Option 5) Cells that line the acquired cysts can become malignant.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The disease is about twice as common in <b>males</b>.</li><li>(Option 6) Infection of the bladder is not a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of renal cell carcinoma</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, healthy body weight, blood pressure control</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of every painless hematuria; regular imaging in von Hippel-Lindau disease. There is no screening of the general population.</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Imaging after treatment to detect recurrence or metastases</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Two kidney cancers</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Renal cell carcinoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Wilms tumour (nephroblastoma)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child, usually under 5 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tubular cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Embryonic kidney tissue</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematuria or incidental finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abdominal mass found by a parent</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Smoking and obesity are risk factors that can be changed. They appear in many cancer questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/renal-cell-carcinoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Renal Cell Carcinoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Renal cell carcinoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

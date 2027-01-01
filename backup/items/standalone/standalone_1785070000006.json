@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000006",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 6,
+    "outcome": "Polycystic kidney disease"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 6: Manifestations of ADPKD",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Palpable masses on both sides of the abdomen",
+            "correct": true
+          },
+          {
+            "text": "Hallmark symptoms at birth",
+            "correct": false
+          },
+          {
+            "text": "Hypertension",
+            "correct": true
+          },
+          {
+            "text": "Chronic flank pain",
+            "correct": true
+          },
+          {
+            "text": "Episodes of gross hematuria",
+            "correct": true
+          },
+          {
+            "text": "Small, shrunken kidneys on ultrasound",
+            "correct": false
+          },
+          {
+            "text": "Recurrent urinary tract infections",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 42-year-old client with autosomal dominant polycystic kidney disease (ADPKD).",
+        "explanation": "<p>Tubular cells grow abnormally and secrete fluid. The cysts separate from the nephrons, enlarge and compress normal tissue. About half of clients never develop symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) The kidneys can become several times larger than normal.</li><li>(Option 3) The cysts compress vessels, and the kidney releases renin. Hypertension often appears before the GFR falls.</li><li>(Option 4) The enlarged kidneys stretch the capsule.</li><li>(Option 5) A cyst bleeds or a calculus moves.</li><li>(Option 7) Urine drains poorly around the cysts.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) ADPKD usually causes symptoms in <b>adults</b>. The recessive form appears in infants.</li><li>(Option 6) This is typical of most other forms of chronic kidney disease. In ADPKD, the kidneys are <b>enlarged</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pkd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pkd.svg\" alt=\"Cross-sections of a normal kidney, a kidney with large cysts and a kidney with dilated collecting ducts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Middle panel: large cysts replace the normal tissue.</figcaption></figure><p class=\"rationale-table-title\"><b>ADPKD outside the kidney</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cerebral (berry) aneurysm: sudden, severe headache if it ruptures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Liver</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cysts; liver function is usually normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Heart</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mitral valve prolapse, aortic regurgitation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urinary tract</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calculi, infection of cysts</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Remember “large kidneys”. Most diseases that end in kidney failure shrink the kidney, but polycystic disease enlarges it.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/autosomal-dominant-polycystic-kidney-disease-adpkd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autosomal Dominant Polycystic Kidney Disease (ADPKD)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

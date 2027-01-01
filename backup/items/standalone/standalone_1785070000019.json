@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000019",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 19,
+    "outcome": "Glomerular diseases and glomerulonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 19: Manifestations of poststreptococcal glomerulonephritis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Blood pressure above the expected range for age",
+            "correct": true
+          },
+          {
+            "text": "Bright red urine with clots",
+            "correct": false
+          },
+          {
+            "text": "Decreased urine output",
+            "correct": true
+          },
+          {
+            "text": "Dysuria with urgency",
+            "correct": false
+          },
+          {
+            "text": "Cola-coloured urine",
+            "correct": true
+          },
+          {
+            "text": "Periorbital edema",
+            "correct": true
+          },
+          {
+            "text": "A sore throat 2 weeks earlier",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing an 8-year-old client with acute poststreptococcal glomerulonephritis.",
+        "explanation": "<p>The most common cause of acute glomerulonephritis in children is an immune response after a <b>group A streptococcal</b> infection of the throat or the skin. Most children recover completely.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood volume is increased.</li><li>(Option 3) The glomeruli are inflamed, and the GFR falls.</li><li>(Option 5) Acid in the urine changes hemoglobin to a brown pigment.</li><li>(Option 6) The kidneys retain sodium and water.</li><li>(Option 7) The latency after pharyngitis is about 1 to 3 weeks.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Clots come from the <b>lower tract</b>. Glomerular blood does not clot, because it passes through the tubules with urokinase.</li><li>(Option 4) These suggest a <b>lower urinary tract infection</b>. Glomerular disease is usually painless.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pign.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pign.svg\" alt=\"Flow chart from streptococcal infection through immune complexes to hematuria and low GFR\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The latency gives the immune system time to form antibodies.</figcaption></figure><p class=\"rationale-table-title\"><b>Poststreptococcal glomerulonephritis: COLA</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Cola-coloured urine</b><br>Hematuria, red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oliguria</b><br>Low GFR</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Load of fluid</b><br>Periorbital edema, hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>After a streptococcal infection</b><br>1 to 3 weeks after pharyngitis, often later after impetigo</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The time gives the diagnosis. Hematuria 1 to 2 days after a cold = IgA nephropathy. Hematuria 1 to 3 weeks later = poststreptococcal.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/postinfectious-glomerulonephritis-pign\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Postinfectious Glomerulonephritis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

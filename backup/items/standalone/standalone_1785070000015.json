@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000015",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 15,
+    "outcome": "Nephrolithiasis and urolithiasis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 15: Manifestations of a ureteral calculus",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pain that radiates to the groin",
+            "correct": true
+          },
+          {
+            "text": "Diaphoresis, nausea and vomiting",
+            "correct": true
+          },
+          {
+            "text": "Restlessness and frequent changes of position",
+            "correct": true
+          },
+          {
+            "text": "Dull pain behind the sternum during exertion",
+            "correct": false
+          },
+          {
+            "text": "Severe flank pain that comes in waves",
+            "correct": true
+          },
+          {
+            "text": "Blood in the urine",
+            "correct": true
+          },
+          {
+            "text": "Lying still with a rigid abdomen",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a calculus that is obstructing the left ureter.",
+        "explanation": "<p>A calculus in the kidney is often silent. Pain starts when it <b>enters the ureter</b>, which stretches and contracts. Calculi of 5 mm or less usually pass spontaneously.</p><p><b>Correct</b></p><ul><li>(Option 1) The lower ureter and the genital region share sensory nerves.</li><li>(Option 2) Severe visceral pain stimulates the autonomic nervous system.</li><li>(Option 3) No position relieves the pain of colic.</li><li>(Option 5) The ureter contracts against the calculus (renal colic).</li><li>(Option 6) The calculus injures the mucosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This suggests myocardial ischemia.</li><li>(Option 7) This suggests <b>peritonitis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-stones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-stones.svg\" alt=\"Urinary tract with calculi in the renal pelvis, the ureter and the bladder\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: the calculus is stuck in the ureter. Number 3: the system above it is dilated.</figcaption></figure><p class=\"rationale-table-title\"><b>Movement and pain</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Renal colic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Peritonitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Behaviour</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cannot lie still</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lies still</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Waves of 20 to 60 minutes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Constant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Abdomen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Soft</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rigid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Source</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A hollow tube contracts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The peritoneum is inflamed</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Colic moves, peritonitis freezes. The behaviour of the client helps to choose between two severe pains.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/urinary-calculi/urinary-calculi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urinary Calculi</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

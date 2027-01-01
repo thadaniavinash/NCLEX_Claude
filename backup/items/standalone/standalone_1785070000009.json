@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000009",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 9,
+    "outcome": "Renal cell carcinoma"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 9: Manifestations of renal cell carcinoma",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Red blood cell casts in the urine",
+            "correct": false
+          },
+          {
+            "text": "Urgency and frequency with cloudy urine",
+            "correct": false
+          },
+          {
+            "text": "A palpable mass in the flank",
+            "correct": true
+          },
+          {
+            "text": "Early symptoms in most clients",
+            "correct": false
+          },
+          {
+            "text": "Painless hematuria",
+            "correct": true
+          },
+          {
+            "text": "Persistent flank pain",
+            "correct": true
+          },
+          {
+            "text": "Bone pain and a persistent cough",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 68-year-old client with advanced renal cell carcinoma.",
+        "explanation": "<p>The classic triad is <b>hematuria, flank pain and a palpable mass</b>, but few clients have all three. The tumour can grow into the renal vein and spread through the blood.</p><p><b>Correct</b></p><ul><li>(Option 3) This is a late finding of a large tumour.</li><li>(Option 5) This is the most common manifestation. The tumour erodes into the collecting system.</li><li>(Option 6) The tumour stretches the capsule or invades nearby tissue.</li><li>(Option 7) These suggest metastases to bone and lungs.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Casts show <b>glomerular</b> bleeding. Blood from a tumour does not form casts.</li><li>(Option 2) This suggests cystitis.</li><li>(Option 4) Most tumours are <b>silent</b> and are found by chance on imaging.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-rcc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-rcc.svg\" alt=\"Kidney with a yellow tumour in the upper pole that grows into the renal vein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The normal tissue keeps working, so the creatinine can be normal.</figcaption></figure><p class=\"rationale-table-title\"><b>Paraneoplastic findings</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Substance from the tumour</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythropoietin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Erythrocytosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">PTH-related peptide</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypercalcemia: constipation, confusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Renin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cytokines</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, weight loss, anemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Painless hematuria in an older adult means cancer until proven otherwise. Colicky pain with hematuria points to a calculus.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/renal-cell-carcinoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Renal Cell Carcinoma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Renal cell carcinoma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

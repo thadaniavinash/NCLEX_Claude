@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000005",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 5,
+    "outcome": "Common clinical manifestations of kidney disease"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 5: Mechanisms of kidney manifestations",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A lack of erythropoietin causes fatigue and pallor.",
+            "correct": true
+          },
+          {
+            "text": "A decreased glomerular filtration rate leads to azotemia.",
+            "correct": true
+          },
+          {
+            "text": "Retention of hydrogen ions causes metabolic alkalosis.",
+            "correct": false
+          },
+          {
+            "text": "Low renal blood flow stimulates the release of renin.",
+            "correct": true
+          },
+          {
+            "text": "Loss of albumin in the urine promotes edema.",
+            "correct": true
+          },
+          {
+            "text": "A normal creatinine level excludes kidney disease.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying why kidney disease affects the whole body.",
+        "explanation": "<p>Most manifestations come from <b>retention</b> (water, sodium, potassium, acid, urea), <b>leakage</b> (protein, red blood cells) or <b>lack of hormones</b> (erythropoietin, calcitriol).</p><p><b>Correct</b></p><ul><li>(Option 1) The bone marrow receives less stimulation, and anemia develops.</li><li>(Option 2) Urea and creatinine are not removed and accumulate in the blood.</li><li>(Option 4) Angiotensin II and aldosterone then raise the blood pressure.</li><li>(Option 5) The plasma oncotic pressure falls, and fluid moves into the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It causes metabolic <b>acidosis</b>.</li><li>(Option 6) The remaining nephrons compensate. The creatinine may stay within the reference range until about <b>half</b> of the filtration is lost.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-htn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-htn.svg\" alt=\"Flow chart from fewer nephrons to sodium retention and renin release, then hypertension and further nephron loss\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hypertension is both a cause and a result of kidney disease.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of every option: retained, leaked or not produced? Then check whether the direction is right (acidosis, not alkalosis).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Common clinical manifestations of kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

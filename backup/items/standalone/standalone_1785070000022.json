@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000022",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 22,
+    "outcome": "Nephrotic syndrome"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 22: Causes and complications of nephrotic syndrome",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Loss of antithrombin increases the risk of renal vein thrombosis.",
+            "correct": true
+          },
+          {
+            "text": "Bleeding is the most frequent complication.",
+            "correct": false
+          },
+          {
+            "text": "Minimal change disease is the most common cause in children.",
+            "correct": true
+          },
+          {
+            "text": "Loss of immunoglobulins increases the risk of infection.",
+            "correct": true
+          },
+          {
+            "text": "The edema is caused by a high level of albumin in the blood.",
+            "correct": false
+          },
+          {
+            "text": "Diabetes mellitus is a common secondary cause in adults.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes and complications of nephrotic syndrome.",
+        "explanation": "<p>Nephrotic syndrome is a pattern, and it has many causes. It can be <b>primary</b> (kidney only) or <b>secondary</b> to a systemic disease, infection or medication.</p><p><b>Correct</b></p><ul><li>(Option 1) Natural anticoagulants are lost in the urine, and the liver makes more clotting factors.</li><li>(Option 3) Light microscopy is normal. The podocyte changes are seen only with an electron microscope.</li><li>(Option 4) Cellulitis and spontaneous bacterial peritonitis are typical examples.</li><li>(Option 6) High glucose damages the basement membrane and the podocytes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The client is in a <b>hypercoagulable</b> state, so thrombosis is the risk.</li><li>(Option 5) The albumin level is <b>low</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-nephrotic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-nephrotic.svg\" alt=\"Flow chart from podocyte injury to loss of albumin, antithrombin and IgG, and to edema, thrombosis and infection\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Name the lost protein, and you can predict the complication.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of nephrotic syndrome</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minimal change disease, membranous nephropathy, focal segmental glomerulosclerosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetic kidney disease, systemic lupus erythematosus, amyloidosis, hepatitis B, HIV, NSAIDs</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Good control of blood glucose and blood pressure; hepatitis B vaccine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly urine albumin to creatinine ratio (ACR) in adults with type 2 diabetes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of thrombosis (unilateral leg edema, dyspnea) and of infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask which protein is lost: albumin = edema, antithrombin = thrombosis, IgG = infection.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephrotic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephrotic Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrotic syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

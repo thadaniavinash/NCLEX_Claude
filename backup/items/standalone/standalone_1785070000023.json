@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000023",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 23,
+    "outcome": "Nephritic syndrome"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 23: Manifestations of nephritic syndrome",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Massive proteinuria with very low albumin",
+            "correct": false
+          },
+          {
+            "text": "Hypertension",
+            "correct": true
+          },
+          {
+            "text": "Hematuria with red blood cell casts",
+            "correct": true
+          },
+          {
+            "text": "Increasing creatinine and urea levels",
+            "correct": true
+          },
+          {
+            "text": "Hypotension due to fluid loss",
+            "correct": false
+          },
+          {
+            "text": "Polyuria with glucosuria",
+            "correct": false
+          },
+          {
+            "text": "Oliguria",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with nephritic syndrome.",
+        "explanation": "<p>Nephritic syndrome means <b>inflammation</b> of the glomeruli. The capillary wall breaks, so red blood cells pass. The swollen glomerulus filters less, so fluid and waste are retained.</p><p><b>Correct</b></p><ul><li>(Option 2) Sodium and water are retained because the GFR is low.</li><li>(Option 3) This is the hallmark of an inflamed glomerulus.</li><li>(Option 4) Fewer waste products are filtered (azotemia).</li><li>(Option 7) Inflammatory cells and swelling narrow the capillaries.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is typical of <b>nephrotic</b> syndrome. Proteinuria in nephritic syndrome is usually moderate.</li><li>(Option 5) Fluid is <b>retained</b>.</li><li>(Option 6) This suggests diabetes mellitus.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right panel: neutrophils and immune complexes open a gap in the wall.</figcaption></figure><p class=\"rationale-table-title\"><b>Nephritic syndrome: HARP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hematuria and hypertension</b><br>Cola-coloured urine, fluid retention</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Azotemia</b><br>High urea and creatinine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Red blood cell casts</b><br>Proof of a glomerular source</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proteinuria, moderate</b><br>Usually below the nephrotic range</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The ending -itic stands for inflammation. Inflammation brings blood, high pressure and a low GFR.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephritic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephritic Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephritic syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

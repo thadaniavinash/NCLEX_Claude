@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000030",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 30,
+    "outcome": "Chronic kidney disease (including the stages and complications)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 30: Causes, risk factors and prevention of chronic kidney disease",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Lost nephrons grow back when blood glucose is controlled.",
+            "correct": false
+          },
+          {
+            "text": "Diabetes mellitus is the leading cause.",
+            "correct": true
+          },
+          {
+            "text": "People with type 2 diabetes need a yearly urine albumin test.",
+            "correct": true
+          },
+          {
+            "text": "Hypertension can be a cause and a result of kidney disease.",
+            "correct": true
+          },
+          {
+            "text": "Regular use of NSAIDs can harm the kidneys.",
+            "correct": true
+          },
+          {
+            "text": "Early kidney disease always causes flank pain.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is teaching a community group about the causes and prevention of chronic kidney disease.",
+        "explanation": "<p>Chronic kidney disease means abnormal kidney structure or function for <b>more than 3 months</b>. Other risk factors are age, family history, glomerulonephritis, polycystic kidney disease, obesity, smoking and previous acute kidney injury. In Canada, First Nations, Inuit and Métis people have higher rates, which reflect unequal access to care and to healthy living conditions.</p><p><b>Correct</b></p><ul><li>(Option 2) High glucose damages the glomeruli and the small vessels.</li><li>(Option 3) A raised albumin to creatinine ratio (ACR) is an early sign. This is secondary prevention.</li><li>(Option 4) High pressure scars the glomeruli, and damaged kidneys raise the pressure further.</li><li>(Option 5) They reduce the renal blood flow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Nephrons <b>do not regenerate</b>. Good control slows further loss.</li><li>(Option 6) Early disease is usually <b>silent</b>. This is why testing is important.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-hyperf.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-hyperf.svg\" alt=\"Flow chart from diabetes and hypertension to nephron loss, hyperfiltration and glomerulosclerosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The remaining nephrons work harder and are then lost as well.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of chronic kidney disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of type 2 diabetes and hypertension: healthy weight, physical activity, less sodium, no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly ACR and eGFR in people with diabetes; testing in hypertension or a family history</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood glucose and blood pressure control, avoidance of nephrotoxins, to delay end-stage kidney disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> In a prevention question, look for what can be changed early: glucose, blood pressure, smoking and nephrotoxins.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

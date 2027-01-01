@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000027",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 27,
+    "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 27: Acute tubular necrosis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about ATN are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Dead cells form casts that obstruct the tubules.",
+            "correct": true
+          },
+          {
+            "text": "Tubular cells can regenerate.",
+            "correct": true
+          },
+          {
+            "text": "Red blood cell casts are its typical finding.",
+            "correct": false
+          },
+          {
+            "text": "Iodinated contrast media and aminoglycosides can cause it.",
+            "correct": true
+          },
+          {
+            "text": "Filtrate leaks back through the damaged tubular wall.",
+            "correct": true
+          },
+          {
+            "text": "Prolonged hypotension is a common cause.",
+            "correct": true
+          },
+          {
+            "text": "It is classified as prerenal injury.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client with acute tubular necrosis (ATN).",
+        "explanation": "<p>ATN has two causes: <b>ischemia</b> (shock, sepsis, major surgery) and <b>toxins</b> (medications, contrast media, myoglobin). Three mechanisms lower the GFR: vasoconstriction, obstruction by casts and backleak.</p><p><b>Correct</b></p><ul><li>(Option 1) The pressure in the tubule rises, and filtration falls.</li><li>(Option 2) If the basement membrane is intact, function can return within weeks.</li><li>(Option 4) They are toxic to tubular cells.</li><li>(Option 5) This is called backleak. It contributes to oliguria and azotemia.</li><li>(Option 6) Ischemia injures the tubular cells, above all in the outer medulla, where the oxygen supply is low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) <b>Muddy brown granular</b> casts are typical. Red blood cell casts suggest glomerulonephritis.</li><li>(Option 7) ATN is the most common form of <b>intrarenal</b> injury. Prolonged prerenal injury can lead to it.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-tubule.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-tubule.svg\" alt=\"Normal renal tubules beside injured tubules with debris in the lumen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Dead cells fall into the lumen and block it.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-casts.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-casts.svg\" alt=\"Six urinary casts: hyaline, red blood cell, white blood cell, muddy brown granular, fatty and waxy\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The fourth cast is typical of ATN.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> ATN = tubule. Choose answers about tubular cells, casts of debris and lost concentrating ability.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/tubulointerstitial-diseases/acute-tubular-necrosis-atn\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Tubular Necrosis (ATN)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

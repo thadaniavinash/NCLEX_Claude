@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000002",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 2,
+    "outcome": "Abnormal constituents of urine"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 2: Casts in the urine sediment",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following matches are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Muddy brown granular casts: acute tubular necrosis",
+            "correct": true
+          },
+          {
+            "text": "Red blood cell casts: glomerulonephritis",
+            "correct": true
+          },
+          {
+            "text": "White blood cell casts: cystitis",
+            "correct": false
+          },
+          {
+            "text": "White blood cell casts: pyelonephritis",
+            "correct": true
+          },
+          {
+            "text": "Hyaline casts: always a sign of kidney failure",
+            "correct": false
+          },
+          {
+            "text": "Fatty casts: nephrotic syndrome",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is comparing the microscopic findings of urine with the disorders that cause them.",
+        "explanation": "<p>A cast is a cylinder of protein (uromodulin) that forms in the distal tubule and collecting duct. Cells that are present at that moment are trapped in it.</p><p><b>Correct</b></p><ul><li>(Option 1) They consist of necrotic tubular cells.</li><li>(Option 2) Red blood cells pass through the damaged glomerulus and are moulded in the tubule.</li><li>(Option 4) The leukocytes come from the infected kidney and not from the bladder.</li><li>(Option 6) Lipids are filtered together with protein.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Casts form only in the <b>renal tubules</b>. Cystitis causes leukocytes without casts.</li><li>(Option 5) A few hyaline casts can be <b>normal</b>, for example after exercise or in concentrated urine.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-casts.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-casts.svg\" alt=\"Six urinary casts: hyaline, red blood cell, white blood cell, muddy brown granular, fatty and waxy\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The content of the cast names the injured part of the kidney.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Cast = kidney. If an option links a cast with the bladder or the urethra, it is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Abnormal constituents of urine). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000020",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 20,
+    "outcome": "Glomerular diseases and glomerulonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 20: Etiology, tests and course of poststreptococcal glomerulonephritis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The complement C3 level is usually low.",
+            "correct": true
+          },
+          {
+            "text": "A raised antistreptolysin O titre supports a recent streptococcal infection.",
+            "correct": true
+          },
+          {
+            "text": "Crowded living conditions increase the risk.",
+            "correct": true
+          },
+          {
+            "text": "It is a type I hypersensitivity reaction.",
+            "correct": false
+          },
+          {
+            "text": "Most children progress to end-stage kidney disease.",
+            "correct": false
+          },
+          {
+            "text": "Impetigo can precede the disorder.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying acute poststreptococcal glomerulonephritis.",
+        "explanation": "<p>Streptococcal antigens bind in the glomerulus, and antibodies and complement follow. The deposits are seen as “humps” under the podocytes.</p><p><b>Correct</b></p><ul><li>(Option 1) Complement is consumed in the glomeruli. It returns to normal within about 6 to 8 weeks.</li><li>(Option 2) It is an antibody to a streptococcal toxin.</li><li>(Option 3) Streptococci spread easily from person to person.</li><li>(Option 6) Some streptococcal strains infect the skin. The latency is then often longer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It is an immune complex reaction (<b>type III</b>).</li><li>(Option 5) Most children <b>recover</b>. The prognosis is less favourable in older adults.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-pign.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-pign.svg\" alt=\"Flow chart from streptococcal infection through immune complexes to hematuria and low GFR\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Complement is used in the third step, so the C3 level falls.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of poststreptococcal glomerulonephritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hand hygiene, respiratory etiquette, less crowding, care of skin lesions</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinalysis and blood pressure measurement after a streptococcal infection with edema or dark urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of blood pressure, protein and creatinine until they are normal</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Immune complexes use complement. So a low C3 level points to an immune complex disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/postinfectious-glomerulonephritis-pign\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Postinfectious Glomerulonephritis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

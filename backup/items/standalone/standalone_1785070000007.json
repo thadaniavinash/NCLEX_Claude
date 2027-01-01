@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000007",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 7,
+    "outcome": "Polycystic kidney disease"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 7: Inheritance and extrarenal findings of ADPKD",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about ADPKD are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Only male children can inherit the disorder.",
+            "correct": false
+          },
+          {
+            "text": "Each child of an affected parent has a 50% risk.",
+            "correct": true
+          },
+          {
+            "text": "Two mutated alleles are needed for the disorder to appear.",
+            "correct": false
+          },
+          {
+            "text": "Most cases are caused by a mutation in the PKD1 gene.",
+            "correct": true
+          },
+          {
+            "text": "A family history of cerebral aneurysm increases the concern about an aneurysm.",
+            "correct": true
+          },
+          {
+            "text": "A diet low in fibre is the main cause.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is talking with a client with autosomal dominant polycystic kidney disease (ADPKD) who plans to have children.",
+        "explanation": "<p>Because the disorder is inherited, there is no primary prevention of the mutation. Prevention aims to <b>delay the loss of kidney function</b> and to detect complications early.</p><p><b>Correct</b></p><ul><li>(Option 2) One mutated allele is enough to cause an autosomal dominant disorder.</li><li>(Option 4) The gene codes for polycystin 1. Mutations in PKD2 cause most other cases.</li><li>(Option 5) Cerebral aneurysms are more common in ADPKD and cluster in families.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The genes lie on autosomes (chromosomes 16 and 4). All sexes are affected <b>equally</b>.</li><li>(Option 3) This describes an autosomal <b>recessive</b> disorder.</li><li>(Option 6) The cause is <b>genetic</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention in ADPKD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Genetic counselling before pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ultrasound of adult relatives who choose testing; regular blood pressure measurement</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood pressure control, no smoking, avoidance of NSAIDs; imaging for an aneurysm when the family history is positive</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Dominant = one copy Does it. Recessive = Requires two.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Change the mode of inheritance into numbers: dominant 50%, recessive 25% when both parents are carriers.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/cystic-kidney-disease/autosomal-dominant-polycystic-kidney-disease-adpkd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autosomal Dominant Polycystic Kidney Disease (ADPKD)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Polycystic kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

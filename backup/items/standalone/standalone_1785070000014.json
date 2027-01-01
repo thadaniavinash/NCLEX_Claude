@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000014",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 14,
+    "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 14: Pathogenesis of ascending infection",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A single uncomplicated episode usually leads to chronic kidney disease.",
+            "correct": false
+          },
+          {
+            "text": "Fimbriae allow Escherichia coli to attach to the urothelium.",
+            "correct": true
+          },
+          {
+            "text": "A calculus that obstructs the ureter increases the risk.",
+            "correct": true
+          },
+          {
+            "text": "Pregnancy increases the risk of pyelonephritis.",
+            "correct": true
+          },
+          {
+            "text": "Most infections ascend from the lower urinary tract.",
+            "correct": true
+          },
+          {
+            "text": "Most infections reach the kidney through the blood.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying how bacteria cause pyelonephritis.",
+        "explanation": "<p>The steps are <b>colonize, ascend, attach, inflame</b>. Anything that causes stasis or backward flow helps the bacteria.</p><p><b>Correct</b></p><ul><li>(Option 2) Attached bacteria are not flushed away by the urine.</li><li>(Option 3) Stasis lets bacteria multiply, and the calculus can protect them.</li><li>(Option 4) Progesterone relaxes the ureters, and the uterus compresses them.</li><li>(Option 5) Bacteria from the bowel colonize the perineum and move upward.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Most adults recover <b>completely</b>. Scars are linked with reflux, obstruction or repeated infections.</li><li>(Option 6) The hematogenous route is <b>less common</b>. An example is Staphylococcus aureus in endocarditis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the numbers from 1 to 4.</figcaption></figure><p class=\"rationale-table-title\"><b>Acute or chronic pyelonephritis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ascending bacterial infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Repeated infection with reflux or obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidney</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enlarged, edematous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, scarred</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Manifestations</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden fever, flank pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Few symptoms, hypertension, falling GFR</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Words such as “most” and “usually” must match the frequent route: ascending, not hematogenous.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

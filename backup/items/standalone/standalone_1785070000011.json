@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000011",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 11,
+    "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 11: Manifestations of acute cystitis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Frequent voiding of small volumes",
+            "correct": true
+          },
+          {
+            "text": "Suprapubic discomfort",
+            "correct": true
+          },
+          {
+            "text": "Generalized edema",
+            "correct": false
+          },
+          {
+            "text": "Fever of 39.2° C with rigors",
+            "correct": false
+          },
+          {
+            "text": "Cloudy or pink urine",
+            "correct": true
+          },
+          {
+            "text": "Costovertebral angle tenderness",
+            "correct": false
+          },
+          {
+            "text": "Burning during urination",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 26-year-old client with acute uncomplicated cystitis.",
+        "explanation": "<p>In cystitis, the infection is limited to the <b>bladder mucosa</b>. Symptoms are local and begin suddenly. Older adults may have few urinary symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed bladder is stimulated by a small amount of urine.</li><li>(Option 2) The bladder lies behind the pubic symphysis.</li><li>(Option 5) Leukocytes make the urine cloudy, and red blood cells make it pink.</li><li>(Option 7) Urine irritates the inflamed mucosa (dysuria).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This suggests nephrotic syndrome or another glomerular disorder.</li><li>(Option 4) Systemic findings suggest <b>pyelonephritis</b>.</li><li>(Option 6) The <b>kidney</b> is inflamed in this case.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-uti.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-uti.svg\" alt=\"Urinary tract with bacteria that ascend from the urethra to the kidney\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: the infection is still in the bladder.</figcaption></figure><p class=\"rationale-table-title\"><b>Lower or upper urinary tract?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cystitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pyelonephritis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Site</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Kidney and renal pelvis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysuria, frequency, urgency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Typical</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Suprapubic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flank, costovertebral angle</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever, rigors, vomiting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Absent or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Typical</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">White blood cell casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Local or systemic? The word “uncomplicated” removes fever and flank pain.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

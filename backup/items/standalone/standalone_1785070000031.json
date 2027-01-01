@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000031",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 31,
+    "outcome": "Chronic kidney disease (including the stages and complications)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 31: Stages of chronic kidney disease",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Most clients with stage 2 have pruritus, nausea and confusion.",
+            "correct": false
+          },
+          {
+            "text": "An eGFR of 95 mL/min/1.73 m² with persistent albuminuria corresponds to stage 1.",
+            "correct": true
+          },
+          {
+            "text": "An eGFR of 38 mL/min/1.73 m² for 6 months corresponds to stage 3b.",
+            "correct": true
+          },
+          {
+            "text": "An eGFR of 22 mL/min/1.73 m² corresponds to stage 2.",
+            "correct": false
+          },
+          {
+            "text": "An eGFR of 50 mL/min/1.73 m² for 3 days confirms chronic kidney disease.",
+            "correct": false
+          },
+          {
+            "text": "An eGFR below 15 mL/min/1.73 m² corresponds to stage 5.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the stages of chronic kidney disease with a nursing student. The reference range for the estimated glomerular filtration rate (eGFR) is 60 mL/min/1.73 m² or higher.",
+        "explanation": "<p>The stage shows <b>how much filtration is left</b>. The amount of albumin in the urine (ACR) is assessed as well, because it predicts how quickly the disease progresses.</p><p><b>Correct</b></p><ul><li>(Option 2) The filtration is normal, but there is a marker of kidney damage.</li><li>(Option 3) Stage 3b is an eGFR of 30 to 44.</li><li>(Option 6) This is end-stage kidney disease.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Uremic symptoms appear <b>late</b>, usually in stage 5.</li><li>(Option 4) Stage 4 is an eGFR of 15 to 29. Stage 2 is 60 to 89 with a marker of damage.</li><li>(Option 5) The change must persist for <b>more than 3 months</b>. A sudden fall suggests acute kidney injury.</li></ul><p class=\"rationale-table-title\"><b>Stages of chronic kidney disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">eGFR (mL/min/1.73 m²)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What to expect</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">90 or higher, with a marker of damage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; albuminuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">60 to 89, with a marker of damage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; hypertension is possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3a</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">45 to 59</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often silent; nocturia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3b</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">30 to 44</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, bone and mineral changes begin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">15 to 29</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, edema, metabolic acidosis, hyperkalemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">5</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Below 15</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Uremic syndrome; end-stage kidney disease</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: start at 90 and go down 30, 30, 15: 90, 60, 30, 15. Stage 3 is split at 45.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check two things in every option: the number and the time. Chronic means more than 3 months.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

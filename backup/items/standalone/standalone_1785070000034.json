@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000034",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 34,
+    "outcome": "Chronic kidney disease (including the stages and complications)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 34: Uremic syndrome",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with <b>uremic syndrome</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Confusion and asterixis",
+            "correct": true
+          },
+          {
+            "text": "Anorexia with a metallic taste",
+            "correct": true
+          },
+          {
+            "text": "Generalized pruritus with dry skin",
+            "correct": true
+          },
+          {
+            "text": "Polycythemia",
+            "correct": false
+          },
+          {
+            "text": "Jaundice",
+            "correct": false
+          },
+          {
+            "text": "Epistaxis and easy bruising",
+            "correct": true
+          },
+          {
+            "text": "A pericardial friction rub",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with end-stage kidney disease who has missed several dialysis sessions.",
+        "explanation": "<p><b>Azotemia</b> is a laboratory finding: high urea and creatinine. <b>Uremia</b> is the clinical syndrome that follows, when toxins affect almost every organ.</p><p><b>Correct</b></p><ul><li>(Option 1) Uremic toxins affect the brain (uremic encephalopathy).</li><li>(Option 2) Urea is changed to ammonia in the saliva.</li><li>(Option 3) Toxins, phosphate and dry skin contribute.</li><li>(Option 6) The platelets do not function normally, although their number may be normal.</li><li>(Option 7) Uremic toxins inflame the pericardium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Erythropoietin is low, so <b>anemia</b> is expected.</li><li>(Option 5) This suggests liver disease or hemolysis. The skin in uremia may be sallow (yellow-brown), but the sclerae stay white.</li></ul><p class=\"rationale-table-title\"><b>Uremic syndrome by body system</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">System</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lethargy, confusion, asterixis, seizures, peripheral neuropathy, restless legs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cardiovascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertension, pericarditis, heart failure, accelerated atherosclerosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pulmonary edema, deep respirations (acidosis)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gastrointestinal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anorexia, nausea, metallic taste, stomatitis, bleeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, platelet dysfunction, infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pruritus, pallor or yellow-brown colour, uremic frost (rare)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Musculoskeletal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, fractures, muscle cramps</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Endocrine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Secondary hyperparathyroidism, amenorrhea, erectile dysfunction</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Work from head to toe. Uremia affects every system, so accept findings of many organs, but not those with the wrong direction, such as polycythemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/chronic-kidney-disease/chronic-kidney-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Kidney Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Chronic kidney disease (including the stages and complications)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

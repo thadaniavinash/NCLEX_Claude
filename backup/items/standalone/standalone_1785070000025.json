@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000025",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 25,
+    "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 25: Causes of prerenal acute kidney injury",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions can cause <b>prerenal</b> acute kidney injury? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Prostatic hyperplasia with urinary retention",
+            "correct": false
+          },
+          {
+            "text": "Acute glomerulonephritis",
+            "correct": false
+          },
+          {
+            "text": "Postpartum hemorrhage",
+            "correct": true
+          },
+          {
+            "text": "Septic shock",
+            "correct": true
+          },
+          {
+            "text": "Rhabdomyolysis with myoglobin in the tubules",
+            "correct": false
+          },
+          {
+            "text": "Severe vomiting and diarrhea",
+            "correct": true
+          },
+          {
+            "text": "Heart failure with a low cardiac output",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for clients with an increased risk of acute kidney injury.",
+        "explanation": "<p>In prerenal injury, the kidney is healthy but receives <b>too little blood</b>. It is the most common type in the community. If perfusion is restored quickly, function returns. If not, acute tubular necrosis follows.</p><p><b>Correct</b></p><ul><li>(Option 3) The blood volume falls, and the kidneys receive less blood.</li><li>(Option 4) Vasodilation and capillary leakage lower the effective blood volume.</li><li>(Option 6) Fluid loss causes hypovolemia.</li><li>(Option 7) The total fluid volume may be high, but the kidneys are underperfused.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The outflow is blocked: <b>postrenal</b>.</li><li>(Option 2) The glomeruli are injured: <b>intrarenal</b>.</li><li>(Option 5) Myoglobin injures the tubules: <b>intrarenal</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-aki.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-aki.svg\" alt=\"Urinary tract with three marked sites: the arteries, the kidney and the outflow tract\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 1: everything before the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of acute kidney injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluid replacement in vomiting, burns or hemorrhage; avoidance of nephrotoxins; hydration before contrast media in clients at risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of urine output and creatinine in clients with shock, sepsis or major surgery</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up of kidney function after an episode, because the risk of chronic kidney disease is increased</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask where the problem is: the pipe IN (prerenal), the filter (intrarenal) or the pipe OUT (postrenal).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

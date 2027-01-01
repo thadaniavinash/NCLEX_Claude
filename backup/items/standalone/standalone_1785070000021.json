@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785070000021",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 21,
+    "outcome": "Nephrotic syndrome"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 21: Manifestations of nephrotic syndrome",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The client may describe the urine as frothy.",
+            "correct": true
+          },
+          {
+            "text": "Cola-coloured urine is the hallmark.",
+            "correct": false
+          },
+          {
+            "text": "The low albumin level explains the generalized edema.",
+            "correct": true
+          },
+          {
+            "text": "The results show heavy proteinuria.",
+            "correct": true
+          },
+          {
+            "text": "The cholesterol level is high because the liver makes more lipoproteins.",
+            "correct": true
+          },
+          {
+            "text": "The results exclude kidney disease because the creatinine level is normal.",
+            "correct": false
+          },
+          {
+            "text": "The client is dehydrated because the skin is dry and tight.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a client with nephrotic syndrome.",
+        "explanation": "<p>Nephrotic syndrome has four parts: <b>heavy proteinuria, hypoalbuminemia, edema and hyperlipidemia</b>. All of them follow from the loss of protein through injured podocytes.</p><p><b>Correct</b></p><ul><li>(Option 1) Protein lowers the surface tension of the urine.</li><li>(Option 3) The oncotic pressure falls, and the kidneys also retain sodium.</li><li>(Option 4) The loss is more than 3 to 3.5 g in 24 hours, which is the nephrotic range.</li><li>(Option 5) The liver responds to the low oncotic pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of <b>nephritic</b> syndrome.</li><li>(Option 6) The filter leaks, but it can still clear creatinine.</li><li>(Option 7) Tight skin over swollen tissue indicates <b>edema</b>.</li></ul><p class=\"rationale-table-title\"><b>Nephrotic syndrome: PALE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proteinuria</b><br>More than 3 to 3.5 g in 24 hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Albumin is low</b><br>In the blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lipids are high</b><br>In the blood and in the urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Periorbital, ankles, ascites</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Middle panel: the feet of the podocytes are flattened, and albumin passes.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> NephrOtic = prOtein. Look for the letter O: prOtein loss, lOw albumin, high chOlesterol.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephrotic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephrotic Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine protein, 24-h specimen</b><br>&lt; 0.2 g/24 h</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.8 g/24 h</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b><br>34–50 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">19 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Cholesterol, total</b><br>3.5–5.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9.1 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Female: 22–75 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 µmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrotic syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

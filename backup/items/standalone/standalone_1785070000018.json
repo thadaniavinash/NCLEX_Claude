@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000018",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 18,
+    "outcome": "Glomerular diseases and glomerulonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 18: Glomerular injury",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Diabetes mellitus and systemic lupus erythematosus can cause secondary glomerular disease.",
+            "correct": true
+          },
+          {
+            "text": "Proteinuria is the hallmark of glomerular disease.",
+            "correct": true
+          },
+          {
+            "text": "Red blood cells of glomerular origin are often deformed.",
+            "correct": true
+          },
+          {
+            "text": "Chronic glomerulonephritis causes enlarged, smooth kidneys.",
+            "correct": false
+          },
+          {
+            "text": "Immune complexes in the glomerulus can activate complement.",
+            "correct": true
+          },
+          {
+            "text": "Bacteria must be present in the glomerulus to cause glomerulonephritis.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is explaining glomerular disease to a nursing student.",
+        "explanation": "<p>The filter has three layers: <b>endothelium, basement membrane and podocytes</b>. Injury makes it <b>leak</b> (protein, red blood cells), <b>slow</b> (low GFR) or both.</p><p><b>Correct</b></p><ul><li>(Option 1) The kidney is injured by a disease of the whole body.</li><li>(Option 2) The barrier that retains albumin is damaged.</li><li>(Option 3) They are squeezed through the damaged wall (dysmorphic red blood cells).</li><li>(Option 5) Complement attracts neutrophils, which injure the capillary wall.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The kidneys become <b>small and scarred</b>.</li><li>(Option 6) The injury is usually <b>immune-mediated</b>. In poststreptococcal disease, the infection is often over.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-filter.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-filter.svg\" alt=\"Glomerular filter in three panels: normal, nephrotic with albumin in the urine, nephritic with red blood cells in the urine\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Blue = albumin. Gold = immune complexes.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of glomerular disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Poststreptococcal glomerulonephritis, IgA nephropathy, lupus nephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetic kidney disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertensive nephrosclerosis, vasculitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Infections</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis B, hepatitis C, HIV</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hereditary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alport syndrome</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two words help with every glomerular question: leak and slow. Protein or blood in the urine = leak. High creatinine = slow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-glomerular-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Glomerular Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Glomerular diseases and glomerulonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

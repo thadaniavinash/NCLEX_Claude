@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000026",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 26,
+    "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 26: Causes and effects of postrenal acute kidney injury",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Prostatic hyperplasia is a common cause in older males.",
+            "correct": true
+          },
+          {
+            "text": "A distended, palpable bladder suggests obstruction at the outlet.",
+            "correct": true
+          },
+          {
+            "text": "It is the most common type of acute kidney injury.",
+            "correct": false
+          },
+          {
+            "text": "A calculus can cause it in a client with a single kidney.",
+            "correct": true
+          },
+          {
+            "text": "Cancer of the cervix can cause it.",
+            "correct": true
+          },
+          {
+            "text": "The cause is a low blood flow to the kidneys.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying <b>postrenal</b> acute kidney injury.",
+        "explanation": "<p>Urine cannot leave, so the pressure rises backward into Bowman’s space and opposes filtration. The obstruction must affect <b>both</b> kidneys, the bladder outlet or a single kidney. Early relief of the obstruction usually restores function.</p><p><b>Correct</b></p><ul><li>(Option 1) The enlarged gland compresses the urethra.</li><li>(Option 2) Urine collects above the pubic symphysis.</li><li>(Option 4) No other kidney can compensate.</li><li>(Option 5) The tumour can compress both ureters.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It is the <b>least</b> common type, about 5% to 10% of cases.</li><li>(Option 6) This describes <b>prerenal</b> injury.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-aki.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-aki.svg\" alt=\"Urinary tract with three marked sites: the arteries, the kidney and the outflow tract\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: everything after the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Three types of acute kidney injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Prerenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Intrarenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Postrenal</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low perfusion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Injury of kidney tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemorrhage, burns, heart failure, sepsis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute tubular necrosis, glomerulonephritis, interstitial nephritis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prostatic hyperplasia, calculi, pelvic tumour</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Helpful finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypotension, tachycardia, concentrated urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Casts in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Palpable bladder, hydronephrosis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two kidneys give a reserve. One blocked ureter alone rarely causes kidney failure, unless the client has only one kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

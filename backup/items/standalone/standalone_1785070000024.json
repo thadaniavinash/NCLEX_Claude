@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000024",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 24,
+    "outcome": "Nephritic syndrome"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 24: Nephrotic and nephritic syndrome compared",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following features suggest <b>nephritic</b> rather than nephrotic syndrome? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Recent onset of hypertension with oliguria",
+            "correct": true
+          },
+          {
+            "text": "Dysmorphic red blood cells in the urine",
+            "correct": true
+          },
+          {
+            "text": "An increased risk of renal vein thrombosis",
+            "correct": false
+          },
+          {
+            "text": "Lipids in the urine",
+            "correct": false
+          },
+          {
+            "text": "Generalized edema with a very low albumin level",
+            "correct": false
+          },
+          {
+            "text": "Some protein in the urine",
+            "correct": false
+          },
+          {
+            "text": "A history of impetigo 3 weeks earlier",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is comparing clients with nephrotic syndrome and clients with nephritic syndrome.",
+        "explanation": "<p>The two syndromes are the ends of a <b>spectrum</b>. Some disorders, such as lupus nephritis, can show features of both. Causes of nephritic syndrome include poststreptococcal glomerulonephritis, IgA nephropathy, lupus nephritis and vasculitis.</p><p><b>Correct</b></p><ul><li>(Option 1) The GFR falls quickly.</li><li>(Option 2) They were deformed on the way through the broken capillary wall.</li><li>(Option 7) This suggests poststreptococcal glomerulonephritis, a typical cause.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The loss of antithrombin is typical of <b>nephrotic</b> syndrome.</li><li>(Option 4) Lipiduria is typical of <b>nephrotic</b> syndrome.</li><li>(Option 5) This is typical of <b>nephrotic</b> syndrome.</li><li>(Option 6) Protein is present in <b>both</b> syndromes, so it does not separate them.</li></ul><p class=\"rationale-table-title\"><b>Nephrotic or nephritic?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nephrotic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nephritic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The filter leaks protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The filter is inflamed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Frothy; fatty casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cola-coloured; red blood cell casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Proteinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Massive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Very low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or slightly low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Edema</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mild to moderate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">GFR</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often normal at first</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Minimal change disease, diabetes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Poststreptococcal, IgA nephropathy</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: early care of streptococcal skin and throat infections, hepatitis B vaccine, and control of autoimmune disease.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem says “rather than”. Delete the features that both syndromes share, such as some protein and edema.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/glomerular-disorders/overview-of-nephritic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Nephritic Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephritic syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000012",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 12,
+    "outcome": "Urinary tract infections: acute cystitis and acute pyelonephritis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 12: Risk factors for urinary tract infection",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Use of a spermicide",
+            "correct": true
+          },
+          {
+            "text": "Prostatic hyperplasia",
+            "correct": true
+          },
+          {
+            "text": "Low estrogen level after menopause",
+            "correct": true
+          },
+          {
+            "text": "Vesicoureteral reflux in a child",
+            "correct": true
+          },
+          {
+            "text": "Voiding soon after sexual intercourse",
+            "correct": false
+          },
+          {
+            "text": "A long urethra",
+            "correct": false
+          },
+          {
+            "text": "An indwelling urinary catheter",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying clients with an increased risk of urinary tract infection.",
+        "explanation": "<p><i>Escherichia coli</i> causes about 80% of infections in clients with a normal urinary tract. Most infections <b>ascend</b>. The natural defences are urine flow, complete emptying, an intact mucosa and a normal vaginal flora.</p><p><b>Correct</b></p><ul><li>(Option 1) It reduces the lactobacilli of the vagina, so <i>E. coli</i> can multiply.</li><li>(Option 2) The bladder does not empty completely, and the residual urine supports bacterial growth.</li><li>(Option 3) The mucosa becomes thin, and the vaginal pH rises.</li><li>(Option 4) Infected urine flows back to the kidney during voiding.</li><li>(Option 7) It bypasses the defences of the urethra, and bacteria form a biofilm.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) Voiding flushes bacteria from the urethra. It is a common preventive measure.</li><li>(Option 6) A long urethra <b>protects</b>. The short female urethra is a risk factor.</li></ul><p class=\"rationale-table-title\"><b>Prevention of urinary tract infection</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adequate fluids, regular and complete emptying of the bladder, perineal hygiene from front to back, no unnecessary catheters</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One urine culture early in pregnancy, because untreated bacteriuria can lead to pyelonephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of reflux or obstruction in recurrent infections, to prevent renal scars</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Defences of the urinary tract: FLOW</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Flush</b><br>Regular voiding removes bacteria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lactobacilli</b><br>Keep the vaginal pH low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Open tract</b><br>No calculus, no prostatic obstruction, no reflux</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Wall</b><br>Intact mucosa, no catheter</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> A factor is a risk when it slows the flow, lets bacteria in or changes the normal flora.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/urinary-tract-infections/bacterial-urinary-tract-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Bacterial Urinary Tract Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Urinary tract infections: acute cystitis and acute pyelonephritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

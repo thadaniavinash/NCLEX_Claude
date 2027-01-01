@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785070000029",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 29,
+    "outcome": "Acute kidney injury (prerenal, intrarenal, and postrenal)"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 29: Prerenal injury or acute tubular necrosis",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are consistent with this type of injury? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The urine sodium concentration is expected to be low.",
+            "correct": true
+          },
+          {
+            "text": "The urine is concentrated because the tubules are still able to reabsorb water.",
+            "correct": true
+          },
+          {
+            "text": "The urine is as dilute as plasma because the tubules are damaged.",
+            "correct": false
+          },
+          {
+            "text": "Urea has risen more than creatinine in proportion.",
+            "correct": true
+          },
+          {
+            "text": "The injury can be reversed if perfusion is restored early.",
+            "correct": true
+          },
+          {
+            "text": "Muddy brown granular casts are expected in the urine.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the results of a male client with vomiting and hypotension. The client has <b>prerenal</b> acute kidney injury.",
+        "explanation": "<p>A healthy tubule that receives too little blood <b>saves salt and water</b>. A damaged tubule cannot. The urine therefore shows whether the tubule still works.</p><p><b>Correct</b></p><ul><li>(Option 1) Aldosterone makes the tubules retain sodium to restore the blood volume.</li><li>(Option 2) Antidiuretic hormone acts on intact tubules, so the specific gravity is above the reference range.</li><li>(Option 4) Slow flow lets the tubules reabsorb more urea. The urea is more than 3 times the upper limit, and the creatinine is less than 2 times.</li><li>(Option 5) The nephrons are still intact.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is typical of <b>acute tubular necrosis</b>.</li><li>(Option 6) They indicate <b>acute tubular necrosis</b>.</li></ul><p class=\"rationale-table-title\"><b>Prerenal injury or acute tubular necrosis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Prerenal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute tubular necrosis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tubules</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intact</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Damaged</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Similar to plasma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low (saved)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High (lost)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urea compared with creatinine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urea rises more</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Both rise together</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sediment</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or hyaline casts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Muddy brown granular casts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">If perfusion is restored</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapid recovery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recovery within weeks</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: prerenal = the kidney is thirsty and saves. ATN = the kidney is broken and wastes.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: can the tubule still work? If yes, the urine is concentrated and contains little sodium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acute-kidney-injury/acute-kidney-injury-aki\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Kidney Injury (AKI)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urea</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">27.4 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">158 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.9 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Specific gravity, urine</b><br>1.005–1.030</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.032</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Acute kidney injury (prerenal, intrarenal, and postrenal)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785070000017",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 17,
+    "outcome": "Nephrolithiasis and urolithiasis"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 17: Types of calculi and effects of obstruction",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Uric acid calculi form in acidic urine.",
+            "correct": true
+          },
+          {
+            "text": "Kidney damage is always reversible, even after months of obstruction.",
+            "correct": false
+          },
+          {
+            "text": "Hydronephrosis is dilation of the renal pelvis and calyces.",
+            "correct": true
+          },
+          {
+            "text": "Obstruction of one ureter usually causes anuria.",
+            "correct": false
+          },
+          {
+            "text": "Most calculi contain calcium.",
+            "correct": true
+          },
+          {
+            "text": "Struvite calculi are associated with bacteria that split urea.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the types of urinary calculi and the effects of obstruction.",
+        "explanation": "<p>The type of calculus shows the cause. Obstruction raises the pressure in the tubules. This pressure opposes filtration, so the <b>GFR falls</b>, and stasis invites infection.</p><p><b>Correct</b></p><ul><li>(Option 1) Gout and a high intake of purines increase the risk.</li><li>(Option 3) Urine collects above the obstruction.</li><li>(Option 5) Calcium oxalate is the most common type.</li><li>(Option 6) Proteus makes the urine alkaline. The calculus can fill the renal pelvis (staghorn calculus).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Long-standing pressure causes tubular <b>atrophy and fibrosis</b>.</li><li>(Option 4) The other kidney <b>continues to produce urine</b>. Anuria needs bilateral obstruction or a single kidney.</li></ul><p class=\"rationale-table-title\"><b>Types of calculi</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Urine</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Risk factors</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Calcium (about 85%)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Any pH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High urinary calcium or oxalate, low citrate, hyperparathyroidism</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Struvite</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alkaline</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection with Proteus or Klebsiella</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Uric acid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gout, high purine intake, type 2 diabetes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cystine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inherited cystinuria</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata7-stones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata7-stones.svg\" alt=\"Urinary tract with calculi in the renal pelvis, the ureter and the bladder\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: hydroureter and hydronephrosis above the calculus.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: struvite = “infection stone”. Uric acid = acid urine.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/obstructive-uropathy/obstructive-uropathy\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Obstructive Uropathy</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Nephrolithiasis and urolithiasis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785070000001",
+  "set": {
+    "id": "set_1021_u7_sata",
+    "order": 1,
+    "outcome": "Abnormal constituents of urine"
+  },
+  "unit": "Unit 7 (Urinary Disorders)",
+  "draft": true,
+  "title": "Unit 7 SATA 1: Abnormal constituents of urine",
+  "topic": "Unit 7 (Urinary Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following constituents are <b>abnormal</b> in the urine of an adult? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Ketones",
+            "correct": true
+          },
+          {
+            "text": "Urea",
+            "correct": false
+          },
+          {
+            "text": "Creatinine",
+            "correct": false
+          },
+          {
+            "text": "Sodium",
+            "correct": false
+          },
+          {
+            "text": "Protein in a large amount",
+            "correct": true
+          },
+          {
+            "text": "Glucose",
+            "correct": true
+          },
+          {
+            "text": "Nitrites",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the results of several urinalyses.",
+        "explanation": "<p>Normal urine contains water, urea, creatinine, uric acid and electrolytes. An abnormal constituent means that <b>too much was filtered</b>, <b>the filter leaks</b>, or <b>something was added</b> along the urinary tract.</p><p><b>Correct</b></p><ul><li>(Option 1) They appear when fat is the main source of energy, for example in diabetic ketoacidosis or starvation.</li><li>(Option 5) The glomerular filter normally retains albumin. Persistent proteinuria is a marker of glomerular injury.</li><li>(Option 6) The proximal tubule normally reabsorbs all filtered glucose. It appears when the blood glucose is above about 10 mmol/L.</li><li>(Option 7) Many gram-negative bacteria change urinary nitrate to nitrite.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Urea is the <b>normal</b> end product of protein metabolism. The kidneys excrete it.</li><li>(Option 3) Creatinine is a <b>normal</b> waste product of muscle. It is abnormal only when it accumulates in the blood.</li><li>(Option 4) Sodium is a <b>normal</b> constituent. Its amount varies with intake and aldosterone.</li></ul><p class=\"rationale-table-title\"><b>Abnormal constituents and their meaning</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Constituent</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Possible causes</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Glucose</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Glucosuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diabetes mellitus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Protein</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Proteinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Glomerular disease, diabetic kidney disease, preeclampsia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calculi, glomerulonephritis, cancer, infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Leukocytes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pyuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinary tract infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bacteria, nitrites</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteriuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urinary tract infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ketones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ketonuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ketoacidosis, starvation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bilirubinuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis, biliary obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoglobin, myoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pigmenturia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolysis, rhabdomyolysis</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: waste belongs in the urine (urea, creatinine). Nutrients and cells do not.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each option: waste product, nutrient or cell. Only waste products and electrolytes are expected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Evaluation of the Patient With Renal Issues</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 7 (Urinary Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 7 SATA set (learning outcome: Abnormal constituents of urine). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T20:00:00.000Z"
+  },
+  "isStandalone": true
+}
