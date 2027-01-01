@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is assessing a client with suspected mononucleosis.",
-        "explanation": "Cervical lymphadenopathy (Option 3) is a classic finding in infectious mononucleosis, along with fever, pharyngitis, and fatigue. Polyarthralgia (Option 1) is not a typical mononucleosis finding. Costovertebral angle tenderness (Option 2) suggests renal pathology, not mononucleosis. Mononucleosis characteristically causes splenomegaly with left upper quadrant tenderness, not left lower quadrant tenderness (Option 4)."
+        "explanation": "Cervical lymphadenopathy (Option 3) is a classic finding in infectious mononucleosis, along with fever, pharyngitis, and fatigue. Polyarthralgia (Option 1) is not a typical mononucleosis finding. Costovertebral angle tenderness (Option 2) suggests renal pathology, not mononucleosis. Mononucleosis characteristically causes splenomegaly with left upper quadrant tenderness, not left lower quadrant tenderness (Option 4).<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-mono.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-mono.svg\" alt=\"Neck with enlarged cervical lymph nodes and abdomen with the enlarged spleen in the left upper quadrant.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: mono = Many enlarged nodes, One big spleen on the Left, UPPER side.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the QUADRANT. The option says left LOWER; the spleen sits in the left UPPER quadrant. One word makes it incorrect.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 4 (Inflammation and Immune Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

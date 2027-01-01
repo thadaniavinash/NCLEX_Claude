@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has attended a staff education program about spinal shock following acute spinal cord injury.",
-        "explanation": "Spinal shock causes flaccid, not spastic, paralysis below the level of injury, along with areflexia; spasticity typically develops later, after spinal shock resolves. This statement is incorrect and requires follow-up. Bowel dysfunction, bladder dysfunction, and loss of sensation below the level of injury are all accurate, expected manifestations of spinal shock."
+        "explanation": "Spinal shock causes flaccid, not spastic, paralysis below the level of injury, along with areflexia; spasticity typically develops later, after spinal shock resolves. This statement is incorrect and requires follow-up. Bowel dysfunction, bladder dysfunction, and loss of sensation below the level of injury are all accurate, expected manifestations of spinal shock.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-t-spinal.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-t-spinal.svg\" alt=\"Timeline: flaccid paralysis in the first hours, reflexes return in days to weeks, spasticity in weeks to months.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Shock silences the cord; spasticity needs reflexes, so it cannot be present yet.</figcaption></figure><p class=\"rationale-table-title\"><b>Spinal shock is not neurogenic shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>SPINAL SHOCK</b><br>loss of REFLEXES</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>NEUROGENIC SHOCK</b><br>loss of SYMPATHETIC tone</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Any level of injury</li><li>Flaccid paralysis, areflexia</li><li>Urinary retention, paralytic ileus</li><li>Lasts days to weeks</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Usually injury above T6</li><li>Hypotension WITH bradycardia</li><li>Warm, dry skin below the injury</li><li>Needs fluids and vasopressors</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Follow-up is required” means find the FALSE statement. One word is wrong: spastic.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 7 (Neurological Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:00:47.744Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse that cared for a client with chronic obstructive pulmonary disease (COPD) who lost more than 10% of ideal body weight has been named in a lawsuit charging negligence.",
-        "explanation": "Encouraging a high-calorie, high-protein diet (Option 2) is the correct, evidence-based nutritional teaching for a client with COPD at risk for malnutrition, and documentation of this teaching would help refute a claim of negligent care. Instructing the client to eat 3 large meals daily (Option 1) is incorrect teaching, since large meals can cause abdominal distention that presses on the diaphragm and worsens dyspnea; smaller, more frequent meals are recommended instead. Encouraging fluids with meals (Option 3) is also incorrect, since fluids taken with meals can cause early satiety and reduce food intake; fluids should be taken between meals. Instructing the client to exercise immediately before eating (Option 4) is incorrect, since exertion before a meal increases fatigue and dyspnea and can further reduce appetite and intake; rest before meals is recommended instead. Documentation of these 3 incorrect teaching points would not help refute, and could support, a negligence claim."
+        "explanation": "Encouraging a high-calorie, high-protein diet (Option 2) is the correct, evidence-based nutritional teaching for a client with COPD at risk for malnutrition, and documentation of this teaching would help refute a claim of negligent care. Instructing the client to eat 3 large meals daily (Option 1) is incorrect teaching, since large meals can cause abdominal distention that presses on the diaphragm and worsens dyspnea; smaller, more frequent meals are recommended instead. Encouraging fluids with meals (Option 3) is also incorrect, since fluids taken with meals can cause early satiety and reduce food intake; fluids should be taken between meals. Instructing the client to exercise immediately before eating (Option 4) is incorrect, since exertion before a meal increases fatigue and dyspnea and can further reduce appetite and intake; rest before meals is recommended instead. Documentation of these 3 incorrect teaching points would not help refute, and could support, a negligence claim.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-cachexia-copd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-cachexia-copd.svg\" alt=\"Flow chart: work of breathing, dyspnea with meals and inflammation lead to weight and muscle loss in COPD.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: in COPD the client must eat to breathe and breathe to eat.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The legal wording is a disguise. Ask “Which entry shows CORRECT teaching?” Large meals, fluids with meals and exercise before eating all make eating harder.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -39,5 +39,10 @@
     }
   ],
   "disorder": "Unit 3 (Respiratory Disorders)",
-  "isStandalone": true
+  "isStandalone": true,
+  "updatedAt": "2027-01-01T00:01:13.171Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }
