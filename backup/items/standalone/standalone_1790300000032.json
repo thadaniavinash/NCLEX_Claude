@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has administered haloperidol to a client with schizophrenia who is agitated.",
-        "explanation": "Muscle stiffness after a high-potency typical antipsychotic like haloperidol raises concern for an acute extrapyramidal reaction (dystonia) or early neuroleptic malignant syndrome, both of which require immediate follow-up. Lack of motivation (Option 1) and inappropriate emotional expressions (Option 3) are negative/baseline symptoms of schizophrenia, not acute medication emergencies. Blurred vision (Option 4) is a common, less dangerous anticholinergic side effect."
+        "explanation": "Muscle stiffness after a high-potency typical antipsychotic like haloperidol raises concern for an acute extrapyramidal reaction (dystonia) or early neuroleptic malignant syndrome, both of which require immediate follow-up. Lack of motivation (Option 1) and inappropriate emotional expressions (Option 3) are negative/baseline symptoms of schizophrenia, not acute medication emergencies. Blurred vision (Option 4) is a common, less dangerous anticholinergic side effect.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-t-eps.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-t-eps.svg\" alt=\"Timeline of dystonia, akathisia, parkinsonism, tardive dyskinesia and neuroleptic malignant syndrome.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: ADAPT: Acute Dystonia, Akathisia, Parkinsonism, Tardive dyskinesia.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-dopamine.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-dopamine.svg\" alt=\"Synapse with free dopamine receptors beside a synapse with receptors blocked by an antipsychotic.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Fewer hallucinations and unwanted movement effects come from the same action in different pathways.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low motivation and odd emotions belong to the illness; blurred vision is anticholinergic. Muscle stiffness is new and caused by the medication: check temperature, airway and swallowing.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Pharmacological and Parenteral Therapies",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

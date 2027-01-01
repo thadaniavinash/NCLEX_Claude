@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse has taught a client with bipolar I disorder who is experiencing a manic episode and is receiving lithium.",
-        "explanation": "Maintaining generous fluid intake (2 to 3 L daily) is essential lithium teaching, since dehydration increases lithium reabsorption and raises toxicity risk. Lithium's antimanic effect is generally expected within 1 to 3 weeks, not 5 (Option 2). Decreasing sodium intake (Option 3) is dangerous and backward: low sodium causes the kidneys to retain more lithium, increasing toxicity risk; sodium intake should stay consistent. Prolonged heat exposure and sweating, such as from a sauna (Option 4), promote dehydration and should generally be avoided or closely managed, not simply “limited to 1 hour weekly” as though that were safe."
+        "explanation": "Maintaining generous fluid intake (2 to 3 L daily) is essential lithium teaching, since dehydration increases lithium reabsorption and raises toxicity risk. Lithium's antimanic effect is generally expected within 1 to 3 weeks, not 5 (Option 2). Decreasing sodium intake (Option 3) is dangerous and backward: low sodium causes the kidneys to retain more lithium, increasing toxicity risk; sodium intake should stay consistent. Prolonged heat exposure and sweating, such as from a sauna (Option 4), promote dehydration and should generally be avoided or closely managed, not simply “limited to 1 hour weekly” as though that were safe.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-lithium.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-lithium.svg\" alt=\"Flow chart: low sodium or water makes the kidney reabsorb lithium, and the level rises to toxicity.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: lithium is a salt. Keep salt and water STEADY.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Decrease sodium”, “sauna” and dehydration all go the same way: lithium UP. The correct option is the one that keeps fluid steady. The effect appears in 1 to 3 weeks, not 5.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Pharmacological and Parenteral Therapies",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

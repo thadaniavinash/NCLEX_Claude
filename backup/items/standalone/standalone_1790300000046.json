@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is caring for a client who has a prescription for an intravenous infusion of 0.45% sodium chloride (half-strength saline). The nurse notes the client is receiving 5% dextrose in water.",
-        "explanation": "When a nurse discovers the wrong intravenous fluid is infusing, the first action is to assess the client (Option 4) for any signs of an adverse reaction or complication before taking further steps. Changing the fluid to the prescribed solution (Option 1), notifying the primary health care provider (Option 2), and completing an incident report (Option 3) are all appropriate subsequent actions, but the client's clinical status must be assessed first."
+        "explanation": "When a nurse discovers the wrong intravenous fluid is infusing, the first action is to assess the client (Option 4) for any signs of an adverse reaction or complication before taking further steps. Changing the fluid to the prescribed solution (Option 1), notifying the primary health care provider (Option 2), and completing an incident report (Option 3) are all appropriate subsequent actions, but the client's clinical status must be assessed first.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-error.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-error.svg\" alt=\"Flow chart: assess, correct, notify, document, incident report.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: client before paper.</figcaption></figure><p class=\"rationale-table-title\"><b>Wrong IV fluid: what 5% dextrose in water does</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>0.45% SODIUM CHLORIDE</b><br>ordered</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>5% DEXTROSE IN WATER</b><br>infusing</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Hypotonic: 77 mmol/L of sodium</li><li>Some water enters the cells</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Isotonic in the bag, free water in the body</li><li>No sodium: HYPONATREMIA, cerebral edema</li><li>Raises glucose</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Assess: level of consciousness, vital signs, glucose, edema, lung sounds, IV site.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> All four options are right; “first” asks for the ORDER. When something has already happened, assess before you act, unless the harm is still flowing in and stopping takes one second.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Pharmacological and Parenteral Therapies",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }

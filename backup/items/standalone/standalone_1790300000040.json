@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The nurse is planning a staff education program about infection control guidelines.",
-        "explanation": "Alcohol-based hand rub should be used before touching medical equipment that will have direct client contact (Option 1), one of the standard hand-hygiene moments for a clean/aseptic task. Moving from a contaminated body site to a clean body site during care (Option 2) is exactly when hand hygiene, including alcohol-based rub, should be performed, not avoided. Clients with severe neutropenia (Option 3) are at higher infection risk and hand hygiene, including alcohol-based rub, should be used more consistently around their care, not avoided. Hands that are visibly soiled (Option 4) are washed with soap and water, because alcohol-based hand rub does not work well through soil or organic matter."
+        "explanation": "Alcohol-based hand rub should be used before touching medical equipment that will have direct client contact (Option 1), one of the standard hand-hygiene moments for a clean/aseptic task. Moving from a contaminated body site to a clean body site during care (Option 2) is exactly when hand hygiene, including alcohol-based rub, should be performed, not avoided. Clients with severe neutropenia (Option 3) are at higher infection risk and hand hygiene, including alcohol-based rub, should be used more consistently around their care, not avoided. Hands that are visibly soiled (Option 4) are washed with soap and water, because alcohol-based hand rub does not work well through soil or organic matter.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-hands.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-hands.svg\" alt=\"Flow chart: visibly soiled hands need soap and water; otherwise use alcohol-based hand rub.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: seen dirt, use soap; unseen germs, use rub.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two options say “avoid” at a moment when hand hygiene is required. One says “instead of soap” when hands are soiled. The remaining one is a clean moment.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,9 +40,9 @@
   ],
   "disorder": "Safety and Infection Prevention and Control",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z",
+  "updatedAt": "2027-01-01T00:02:30.470Z",
   "authorReview": {
-    "note": "Accuracy review by Claude, 25 Dec 2026; please check:\nChanged: ““Use after contact with body excretions that do not cause your hands to be visibly soiled.”” → ““Use instead of soap and water when your hands are visibly soiled.””.\nChanged: “Option 4 describes an appropriate use of alcohol-based hand rub as well, but is not the single best answer here; this item …” → “Hands that are visibly soiled (Option 4) are washed with soap and water, because alcohol-based hand rub does not work well …”.",
-    "flaggedAt": "2026-12-25"
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.\n\nAccuracy review by Claude, 25 Dec 2026; please check:\nChanged: ““Use after contact with body excretions that do not cause your hands to be visibly soiled.”” → ““Use instead of soap and water when your hands are visibly soiled.””.\nChanged: “Option 4 describes an appropriate use of alcohol-based hand rub as well, but is not the single best answer here; this item …” → “Hands that are visibly soiled (Option 4) are washed with soap and water, because alcohol-based hand rub does not work well …”.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
   }
 }

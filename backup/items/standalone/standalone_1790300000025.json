@@ -30,7 +30,7 @@
         ],
         "footnote": "&copy; NCSBN. Taken from https://www.nclex.com/prepare.page; click on &#39;Download Exam Preview&#39;.",
         "preamble": "The hospice nurse has taught an in-home caregiver about comfort care for a client at the end of life.",
-        "explanation": "Frequently offering food to “keep up strength” (Option 2) requires follow-up, because appetite naturally declines at the end of life and end-of-life care focuses on comfort, not on forcing intake to build strength; frequent food offers can cause discomfort or distress. Petroleum jelly for dry lips (Option 1) is an appropriate comfort measure. A fan blowing air on the face (Option 3) is a well-supported way to relieve the sensation of dyspnea, often with less associated anxiety than an oxygen mask. Sitting upright to reduce noisy breathing (“death rattle”) (Option 4) is an accurate, appropriate observation, since upright positioning can improve secretion drainage."
+        "explanation": "Frequently offering food to “keep up strength” (Option 2) requires follow-up, because appetite naturally declines at the end of life and end-of-life care focuses on comfort, not on forcing intake to build strength; frequent food offers can cause discomfort or distress. Petroleum jelly for dry lips (Option 1) is an appropriate comfort measure. A fan blowing air on the face (Option 3) is a well-supported way to relieve the sensation of dyspnea, often with less associated anxiety than an oxygen mask. Sitting upright to reduce noisy breathing (“death rattle”) (Option 4) is an accurate, appropriate observation, since upright positioning can improve secretion drainage.<figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-eol.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-eol.svg\" alt=\"Flow chart: body systems slow, hunger fades, and forced food causes distress.\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Memory hook: comfort leads, calories follow.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Find the caregiver whose GOAL is wrong. “Keep up the strength” is a goal of cure. Lips, fan and upright position are comfort. The fan works through facial nerve endings that lessen the feeling of dyspnea.</p>"
       },
       "leftContent": {
         "tabs": [],
@@ -40,5 +40,9 @@
   ],
   "disorder": "Psychosocial Integrity",
   "isStandalone": true,
-  "updatedAt": "2026-12-27T03:06:03.984Z"
+  "updatedAt": "2027-01-01T00:02:30.470Z",
+  "authorReview": {
+    "note": "Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.",
+    "flaggedAt": "2026-12-31T20:00:00.000Z"
+  }
 }
