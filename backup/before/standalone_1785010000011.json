@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785010000011",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 11,
+    "outcome": "Aplastic anemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 11: Manifestations of pancytopenia",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pallor and dyspnea on exertion",
+            "correct": true
+          },
+          {
+            "text": "Petechiae and bleeding gums",
+            "correct": true
+          },
+          {
+            "text": "Marked splenomegaly",
+            "correct": false
+          },
+          {
+            "text": "Loss of vibration sense in the feet",
+            "correct": false
+          },
+          {
+            "text": "Fever with mouth ulcers",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae and dark urine",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with severe aplastic anemia.",
+        "explanation": "<p>Aplastic anemia causes <b>pancytopenia</b>: low red blood cells, white blood cells and platelets. Each missing cell line produces its own group of manifestations. The onset is usually insidious.</p><p><b>Correct</b></p><ul><li>(Option 1) Too few red blood cells: less oxygen is delivered to the tissues.</li><li>(Option 2) Too few platelets: thrombocytopenia causes mucosal and skin bleeding.</li><li>(Option 5) Too few neutrophils: infection is common and can be life-threatening.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The spleen is not enlarged in aplastic anemia. Splenomegaly suggests thalassemia major, leukemia or another disorder.</li><li>(Option 4) This is a neurological sign of vitamin B12 deficiency.</li><li>(Option 6) These are signs of hemolysis. In aplastic anemia the cells are not destroyed: they are not produced.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/marrow-empty.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/marrow-empty.svg\" alt=\"Bone marrow biopsy: normal marrow full of precursor cells beside a hypocellular marrow replaced by fat\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Aplastic anemia: fat replaces the hematopoietic cells, so all three cell lines fall.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the options against the three cell lines: anemia, infection, bleeding. An enlarged spleen or jaundice does not fit an empty marrow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aplastic Anemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "isStandalone": true
+}

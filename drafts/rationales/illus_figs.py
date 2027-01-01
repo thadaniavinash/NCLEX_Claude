@@ -52,7 +52,7 @@ def nines(nm, title, burnt, box, foot):
     import cv2, numpy as np
     a = cv2.imread(os.path.join(SRC, 'nines.png')); hv = cv2.cvtColor(a, cv2.COLOR_BGR2HSV); H, Sa = hv[..., 0], hv[..., 1]; yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; on = a.min(2) < 245
     hd = on & (yy < 205); tr = (H > 75) & (H < 97) & (Sa > 50); lg = (H > 125) & (H < 155) & (Sa > 25) & (yy > 620); arm = (H >= 97) & (H < 122) & (Sa > 60) | (on & (yy > 560) & (yy < 800) & ((xx < 130) | ((xx > 440) & (xx < 680)) | (xx > 1010)) & ~lg & ~tr)
-    fr = xx < 560; R = {'head-f': hd & fr, 'head-b': hd & ~fr, 'trunk-f': tr & fr, 'trunk-b': tr & ~fr, 'rarm': arm & ((xx < 280) | (xx > 838)), 'larm': arm & (xx >= 280) & (xx <= 838), 'legs': lg}
+    fr = xx < 560; R = {'head-f': hd & fr, 'head-b': hd & ~fr, 'trunk-f': tr & fr, 'trunk-b': tr & ~fr, 'rarm': arm & ((xx < 280) | (xx > 838)), 'larm': arm & (xx >= 280) & (xx <= 838), 'legs': lg, 'rleg-f': lg & (xx < 280)}
     L = a.mean(2, keepdims=True); o = a.astype(np.float32); body = (tr | lg | arm); o = np.where(body[..., None], np.clip(L * .55 + 122, 0, 255) * np.array([1.0, .985, .97]), o)
     for r, col in burnt.items(): m = cv2.GaussianBlur(R[r].astype(np.float32), (3, 3), 0)[..., None]; tint = np.clip(L / max(1, np.median(L[R[r]])), .45, 1.35) * np.array(col, np.float32); o = o * (1 - m * (.62 if 'head' in r else .95)) + tint * m * (.62 if 'head' in r else .95)
     cv2.imwrite(os.path.join(SRC, nm + '.png'), np.clip(o, 0, 255).astype(np.uint8)); g = Svg(title); y = g.y; g.t(108, y + 14, 'Front', 15, True, C['navy'][0], 'middle'); g.t(284, y + 14, 'Back', 15, True, C['navy'][0], 'middle'); h, f = picture(g, nm, 12, y + 20, 372)

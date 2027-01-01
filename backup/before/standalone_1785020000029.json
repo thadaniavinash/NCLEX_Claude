@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785020000029",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 29,
+    "outcome": "Thrombus and embolus formation (deep vein thrombosis)"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 29: Deep vein thrombosis and embolism",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest deep vein thrombosis (DVT) or its most serious complication? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Warmth and erythema of one calf",
+            "correct": true
+          },
+          {
+            "text": "Right calf 4 cm larger than the left",
+            "correct": true
+          },
+          {
+            "text": "Equal pitting edema of both ankles",
+            "correct": false
+          },
+          {
+            "text": "Sudden facial droop and arm weakness",
+            "correct": false
+          },
+          {
+            "text": "Cold, pale, pulseless foot",
+            "correct": false
+          },
+          {
+            "text": "Tenderness along the deep veins of one leg",
+            "correct": true
+          },
+          {
+            "text": "Sudden dyspnea with pleuritic chest pain",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client 5 days after hip arthroplasty.",
+        "explanation": "<p>Three factors promote a venous thrombus (<b>Virchow triad</b>): stasis, endothelial injury and hypercoagulability. This client has all three: immobility, surgery on the limb, and the response to tissue injury.</p><p><b>Correct</b></p><ul><li>(Option 1) The thrombus causes local inflammation of the vein wall.</li><li>(Option 2) A difference of more than 3 cm supports the diagnosis. The thrombus blocks venous return in one leg.</li><li>(Option 6) This is one of the typical signs. Many clients with DVT, however, have no symptoms.</li><li>(Option 7) The thrombus may have travelled through the right side of the heart to the lungs: pulmonary embolism.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Bilateral edema suggests a systemic cause such as heart failure.</li><li>(Option 4) An embolus from a leg vein lodges in the lungs, not in the brain (unless there is an opening between the atria). Emboli to the brain usually come from the left side of the heart or the carotid arteries.</li><li>(Option 5) This indicates acute <b>arterial</b> occlusion.</li></ul><p class=\"rationale-table-title\"><b>Virchow triad</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Factor</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stasis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bed rest, long flights, paralysis, heart failure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Endothelial injury</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Surgery, trauma, intravenous catheter, previous DVT</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypercoagulability</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cancer, pregnancy, estrogen, dehydration, inherited thrombophilia such as factor V Leiden</td></tr></tbody></table><p class=\"rationale-table-note\">SHE: Stasis, Hypercoagulability, Endothelial injury.</p><p class=\"rationale-table-title\"><b>Where does the embolus go?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>From a leg vein</b></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>From the left side of the heart</b></th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Inferior vena cava, right side of the heart, pulmonary artery</li><li>Result: pulmonary embolism</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Aorta, then any artery</li><li>Result: stroke, acute limb ischemia, bowel ischemia</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Right goes to the lungs. Left goes to the rest.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> One leg = think thrombus. Two legs = think heart, liver or kidney. Then follow the vein to the lungs.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Deep Venous Thrombosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "isStandalone": true
+}

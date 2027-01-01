@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000026",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 26,
+    "outcome": "Pneumonia"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 26: Manifestations of lobar pneumonia",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect over the affected area or in the history? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bulky, oily stools",
+            "correct": false
+          },
+          {
+            "text": "Increased tactile fremitus",
+            "correct": true
+          },
+          {
+            "text": "Dullness to percussion",
+            "correct": true
+          },
+          {
+            "text": "Crackles on inspiration",
+            "correct": true
+          },
+          {
+            "text": "Hyperresonance to percussion",
+            "correct": false
+          },
+          {
+            "text": "Cough that produces rust-coloured sputum",
+            "correct": true
+          },
+          {
+            "text": "Absent breath sounds with a tracheal shift",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with bacterial pneumonia of the right lower lobe.",
+        "explanation": "<p>Bacteria reach the alveoli, usually by micro-aspiration. Neutrophils, fluid and fibrin fill the alveoli: <b>consolidation</b>. The blood that passes these alveoli is not oxygenated (shunt).</p><p><b>Correct</b></p><ul><li>(Option 2) Consolidated (solid) lung conducts vibration better than air does.</li><li>(Option 3) Exudate has replaced the air in the alveoli.</li><li>(Option 4) Alveoli that contain fluid open suddenly during inspiration.</li><li>(Option 6) Red blood cells leak into the alveoli. Rust-coloured sputum is typical of <i>Streptococcus pneumoniae</i>.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Steatorrhea indicates fat malabsorption, as in cystic fibrosis.</li><li>(Option 5) Hyperresonance indicates too much air: pneumothorax or emphysema.</li><li>(Option 7) This indicates a tension pneumothorax. Bronchial breath sounds are typical of consolidation.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alveoli.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alveoli.svg\" alt=\"Normal alveoli, pulmonary edema, consolidation and emphysema\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Consolidation (lower left): exudate and neutrophils replace the air.</figcaption></figure><p class=\"rationale-table-title\"><b>Pneumonia may look different</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical presentation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, chills, productive cough, pleuritic pain, dyspnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Older adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New confusion, falls, tachypnea, loss of appetite; fever and cough may be absent</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Infant</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Irritability, poor feeding, nasal flaring, grunting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">“Atypical” pathogen, for example Mycoplasma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual onset, dry cough, headache</td></tr></tbody></table><p class=\"rationale-table-note\">In an older adult, acute confusion may be the first sign.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Solid lung = dull, loud, vibrating (bronchial sounds, increased fremitus). Air = hollow and quiet.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Community-Acquired Pneumonia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true
+}
