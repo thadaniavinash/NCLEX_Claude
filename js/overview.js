@@ -58,6 +58,8 @@ function renderOverview() {
 
   const toReview = itemsToReview().length;
   box.innerHTML = `
+    <section id="overview-apps" aria-labelledby="overview-apps-title"></section>
+    <h2 class="overview-heading">Question bank</h2>
     ${toReview ? `<div class="ehrs-notice info" role="note">${toReview === 1 ? '1 item was' : `${toReview} items were`} changed or added for you and not checked yet. <button type="button" class="app-btn small" data-nav-to="review">Review ${toReview === 1 ? 'it' : 'them'}</button></div>` : ''}
     <div class="stat-grid">${tiles.map(t => `
       <div class="stat-tile${t.tone ? ' tone-' + t.tone : ''}"><span class="stat-label">${t.label}</span><span class="stat-value">${t.value}</span><span class="stat-sub">${t.sub}</span></div>`).join('')}
@@ -100,10 +102,58 @@ function renderOverview() {
         </table>
       </section>
     </div>`;
+  renderAppsPanel();
   scheduleBankChecks(() => {
     const slot = document.getElementById('overview-checks');
     if (slot) slot.innerHTML = overviewChecksHTML();
   });
+}
+
+/* ---------- Apps panel: open, switch on or off and share each app (settings: js/student-access.js) ---------- */
+
+// The studio pages where each app's content is managed.
+const APP_STUDIO_PAGES = { nclex: 'dashboard', labs: 'labs', ehr: 'ehr', values: 'values' };
+
+function drawAppsPanel() {
+  const box = document.getElementById('overview-apps');
+  if (!box) return;
+  const can = canSaveAccess();
+  const unknown = accessState.status === 'unreachable';
+  box.innerHTML = `
+    <div class="overview-apps-head"><h2 class="overview-heading" id="overview-apps-title">Apps</h2>${accessSavedLine()}</div>
+    ${accessNotice()}
+    <div class="overview-apps">${accessState.settings.apps.map(a => {
+      const name = Platform.APPS.find(x => x.id === a.id).name;
+      return `<article class="app-card overview-app" aria-label="${name}">
+        <div class="overview-app-head"><h3>${name}</h3>${unknown ? '' : accessSwitch('app', a.id, a.on, `Show ${name} to students`, can)}</div>
+        ${unknown ? '' : `<p class="overview-app-state${a.on ? ' is-on' : ''}">${a.on ? 'On for students' : 'Off for students'}</p>`}
+        <p class="app-card-sub" data-app-note="${a.id}">${escapeHTML(appPanelNote(a.id))}</p>
+        <div class="overview-app-actions">
+          <a class="app-btn small primary" href="${escapeHTML(SiteBar.appUrl(a.id))}" aria-label="Open ${name}">Open</a>
+          <button type="button" class="app-btn small" data-access="app-share" data-id="${a.id}" aria-label="Share ${name}">Share</button>
+          <button type="button" class="app-btn small" data-nav-to="${APP_STUDIO_PAGES[a.id]}" aria-label="Manage ${name}">Manage</button>
+        </div>
+      </article>`;
+    }).join('')}</div>`;
+}
+
+function appPanelNote(id) {
+  if ((id === 'labs' && !accessState.labsAsked) || (id === 'ehr' && !ehrStudio.loaded)) return 'Counting…';
+  if (id === 'nclex') return `${studentCaseStudies().length} case studies, ${studentStandaloneQuestions().length} questions shown`;
+  return accessAppNote(id);
+}
+
+async function renderAppsPanel() {
+  const notes = () => document.querySelectorAll('#overview-apps [data-app-note]').forEach(p => { p.textContent = appPanelNote(p.dataset.appNote); });
+  if (accessState.loaded) drawAppsPanel();
+  else {
+    document.getElementById('overview-apps').innerHTML = '<h2 class="overview-heading" id="overview-apps-title">Apps</h2><p class="app-card-sub">Loading…</p>';
+    await loadAccessSettings();
+    drawAppsPanel();
+  }
+  // The lists of labs and scenarios take longer: their counts are filled in when they arrive.
+  loadAccessLabs().then(notes);
+  loadEhrScenarios().then(notes);
 }
 
 function initOverviewEvents() {

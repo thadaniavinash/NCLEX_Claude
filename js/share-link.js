@@ -105,7 +105,7 @@ function openShareDialog(item, opts = {}) {
     links: SHARE_MODES.map(m => ({ ...m, url: studentLink(opts.set, m.mode) })),
     foot: 'Each student\'s answers are saved on their own device. Nothing is sent to you.'
   } : opts.address ? {
-    title: opts.name, kind: opts.address.replace(/^https:\/\/|\/$/g, ''), notes: '',
+    title: opts.name, kind: opts.address.replace(/^https:\/\/|\/$/g, ''), notes: opts.note ? `<p class="share-note info">${escapeHTML(opts.note)}</p>` : '',
     links: [{ mode: 'link', name: 'Address', badge: '', text: 'Students open this page and choose or type what to do.', url: opts.address }]
   } : {
     title: opts.title, kind: opts.kind, code: opts.code,
