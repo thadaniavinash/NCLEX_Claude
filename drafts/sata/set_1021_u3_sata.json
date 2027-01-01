@@ -1,0 +1,1968 @@
+[
+ {
+  "id": "standalone_1785030000001",
+  "title": "Unit 3 SATA 1: Manifestations of hyperventilation",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 1,
+   "outcome": "Hyperventilation and hypoventilation"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hyperventilation and hypoventilation). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.52</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">26 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">106 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">21 mmol/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who has been hyperventilating for 30 minutes during an episode of acute anxiety.",
+     "stem": "Based on the laboratory results, which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Light-headedness",
+       "correct": true
+      },
+      {
+       "text": "Central cyanosis",
+       "correct": false
+      },
+      {
+       "text": "Carpopedal spasm",
+       "correct": true
+      },
+      {
+       "text": "Tingling around the mouth and in the fingers",
+       "correct": true
+      },
+      {
+       "text": "Increasing drowsiness with asterixis",
+       "correct": false
+      },
+      {
+       "text": "Warm, flushed skin with a bounding pulse",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Rapid, deep breathing removes CO₂ faster than the body produces it. The PaCO₂ falls and the pH rises: <b>acute respiratory alkalosis</b>. The nervous system reacts first.</p><p><b>Correct</b></p><ul><li>(Option 1) A low PaCO₂ constricts the cerebral arteries and reduces blood flow to the brain.</li><li>(Option 3) Low ionized calcium also makes the motor nerves hyperexcitable. This is a form of tetany.</li><li>(Option 4) Alkalosis lowers the ionized calcium level, which makes the sensory nerves hyperexcitable (paresthesia).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The PaO₂ is within the reference range. Hyperventilation does not cause hypoxemia.</li><li>(Option 5) These findings indicate CO₂ retention (hypercapnia) from hypoventilation.</li><li>(Option 6) Vasodilation is an effect of a <b>high</b> PaCO₂.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-hypervent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-hypervent.svg\" alt=\"Flow chart from hyperventilation to a low PaCO₂, a high pH, cerebral vasoconstriction and low ionized calcium\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The same loss of CO₂ explains both the light-headedness and the tingling.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Decide first whether the PaCO₂ is low or high. Low CO₂: tingling, twitching, tetany. High CO₂: sleepy, flushed, flapping.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/hyperventilation-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperventilation Syndrome</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000002",
+  "title": "Unit 3 SATA 2: Causes of hypoventilation",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 2,
+   "outcome": "Hyperventilation and hypoventilation"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hyperventilation and hypoventilation). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing clients on a medical unit for the risk of hypoventilation and respiratory acidosis.",
+     "stem": "Which of the following conditions increase this risk? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Opioid toxicity",
+       "correct": true
+      },
+      {
+       "text": "High fever",
+       "correct": false
+      },
+      {
+       "text": "Brainstem stroke",
+       "correct": true
+      },
+      {
+       "text": "Myasthenic crisis",
+       "correct": true
+      },
+      {
+       "text": "Diabetic ketoacidosis",
+       "correct": false
+      },
+      {
+       "text": "Recent arrival at a high altitude",
+       "correct": false
+      },
+      {
+       "text": "Severe obesity with daytime somnolence",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Hypoventilation means that alveolar ventilation is too low to remove the CO₂ that the body produces. The PaCO₂ rises and the pH falls: <b>respiratory acidosis</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Opioids depress the respiratory centre in the medulla. Breathing becomes slow and shallow.</li><li>(Option 3) Damage to the medulla and pons impairs the drive to breathe.</li><li>(Option 4) The drive is normal, but the diaphragm and intercostal muscles are too weak to respond.</li><li>(Option 7) The weight of the chest wall and abdomen limits lung expansion, and the response to CO₂ is blunted (obesity hypoventilation syndrome).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Fever raises the metabolic rate and the respiratory rate.</li><li>(Option 5) Metabolic acidosis <b>stimulates</b> breathing. Deep, rapid Kussmaul respirations remove CO₂.</li><li>(Option 6) Low inspired oxygen stimulates the chemoreceptors and causes <b>hyperventilation</b>.</li></ul><p class=\"rationale-table-title\"><b>Where can breathing fail? Follow the signal from the brain to the alveolus</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Problem</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The drive is depressed</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioid or sedative toxicity, brainstem stroke, head injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nerve and muscle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The signal or the muscle is weak</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myasthenia gravis, Guillain-Barré syndrome, high spinal cord injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest wall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The chest cannot expand</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe obesity, kyphoscoliosis, flail chest</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Airway and lung</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Air cannot move out</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe COPD, severe asthma, obstructive sleep apnea</td></tr></tbody></table><p class=\"rationale-table-note\">A problem at any level raises the PaCO₂.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option: “Will this client breathe less, or more?” Acidosis, fever and altitude make a person breathe more.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Acidosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000003",
+  "title": "Unit 3 SATA 3: Early manifestations of hypoxia",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 3,
+   "outcome": "Hypoxia, hypoxemia and acute respiratory failure"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hypoxia, hypoxemia and acute respiratory failure). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who was admitted 2 hours ago with pneumonia.",
+     "stem": "Which of the following findings are <b>early</b> manifestations of hypoxia? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Heart rate of 112 beats/min",
+       "correct": true
+      },
+      {
+       "text": "Heart rate of 44 beats/min",
+       "correct": false
+      },
+      {
+       "text": "Cyanosis of the lips and tongue",
+       "correct": false
+      },
+      {
+       "text": "Respiratory rate of 26 breaths/min",
+       "correct": true
+      },
+      {
+       "text": "Restlessness",
+       "correct": true
+      },
+      {
+       "text": "No response to voice",
+       "correct": false
+      }
+     ],
+     "explanation": "<p><b>Hypoxemia</b> is a low level of oxygen in the arterial blood. <b>Hypoxia</b> is a lack of oxygen in the tissues. The early findings are those of sympathetic compensation. The late findings show that compensation has failed.</p><p><b>Correct</b></p><ul><li>(Option 1) Sympathetic stimulation raises the heart rate to deliver more oxygen to the tissues.</li><li>(Option 4) The peripheral chemoreceptors respond to a falling PaO₂ by stimulating ventilation.</li><li>(Option 5) The brain is very sensitive to a lack of oxygen. A change in behaviour is often the first sign.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Bradycardia is late. It indicates that the myocardium itself lacks oxygen and that cardiac arrest may follow.</li><li>(Option 3) Central cyanosis is a <b>late</b> sign. It appears only when a large amount of hemoglobin has lost its oxygen.</li><li>(Option 6) Stupor and coma are late signs of severe cerebral hypoxia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-hypoxia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-hypoxia.svg\" alt=\"Flow chart of the early, later and late findings of hypoxia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From compensation to decompensation.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem says “early”. Early = fast and restless. Late = blue and slow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf-including-acute-respiratory-distress-syndrome-ards\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Hypoxemic Respiratory Failure and Acute Respiratory Distress Syndrome</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000004",
+  "title": "Unit 3 SATA 4: Manifestations of hypercapnic respiratory failure",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 4,
+   "outcome": "Hypoxia, hypoxemia and acute respiratory failure"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hypoxia, hypoxemia and acute respiratory failure). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.24</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">78 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">52 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">33 mmol/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with severe chronic obstructive pulmonary disease (COPD) who has had increasing dyspnea for 2 days.",
+     "stem": "Based on the laboratory results, which of the following findings would the nurse expect from the change in the PaCO₂? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Warm, flushed skin",
+       "correct": true
+      },
+      {
+       "text": "Tingling around the mouth",
+       "correct": false
+      },
+      {
+       "text": "Carpopedal spasm",
+       "correct": false
+      },
+      {
+       "text": "Drowsiness",
+       "correct": true
+      },
+      {
+       "text": "Deep, rapid Kussmaul respirations",
+       "correct": false
+      },
+      {
+       "text": "Flapping tremor of the outstretched hands",
+       "correct": true
+      },
+      {
+       "text": "Headache",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The pH is low and the PaCO₂ is very high: respiratory acidosis and <b>hypercapnic (type 2) respiratory failure</b>. The high bicarbonate level shows that the kidneys have been compensating for a long time.</p><p><b>Correct</b></p><ul><li>(Option 1) CO₂ dilates the peripheral blood vessels.</li><li>(Option 4) CO₂ crosses the blood-brain barrier rapidly and depresses the brain (CO₂ narcosis).</li><li>(Option 6) Asterixis is a sign of metabolic encephalopathy. It is seen in hypercapnia as well as in liver failure.</li><li>(Option 7) CO₂ dilates the cerebral arteries, which raises intracranial pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Circumoral paresthesia accompanies a <b>low</b> PaCO₂ and alkalosis.</li><li>(Option 3) Tetany is a manifestation of acute alkalosis.</li><li>(Option 5) Kussmaul respirations compensate for <b>metabolic</b> acidosis, such as diabetic ketoacidosis.</li></ul><p class=\"rationale-table-title\"><b>Two types of acute respiratory failure</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type 1: hypoxemic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type 2: hypercapnic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Arterial blood gas</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PaO₂ below 60 mm Hg; PaCO₂ normal or low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PaCO₂ above 45 to 50 mm Hg with a pH below 7.35</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What fails</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gas exchange: “the lung”</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventilation: “the pump”</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Causes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumonia, ARDS, pulmonary edema, pulmonary embolism</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, severe asthma, opioid toxicity, myasthenia gravis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Restlessness, tachypnea, tachycardia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Headache, drowsiness, flushed skin, asterixis</td></tr></tbody></table><p class=\"rationale-table-note\">Both can be present at the same time, as in this client.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-respfail.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-respfail.svg\" alt=\"Flow chart from increased respiratory effort to CO₂ narcosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">How an exhausted client develops hypercapnia.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two columns on your note board: LOW CO₂ excites, HIGH CO₂ sedates. Then sort each option.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/ventilatory-failure\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ventilatory Failure</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000005",
+  "title": "Unit 3 SATA 5: Risk factors for primary spontaneous pneumothorax",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 5,
+   "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with a <b>primary</b> spontaneous pneumothorax.",
+     "stem": "Which of the following risk factors would the nurse expect to find in the health history? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Tall, thin body build",
+       "correct": true
+      },
+      {
+       "text": "Insertion of a central venous catheter",
+       "correct": false
+      },
+      {
+       "text": "A sibling who had a spontaneous pneumothorax",
+       "correct": true
+      },
+      {
+       "text": "Smoking of tobacco or cannabis",
+       "correct": true
+      },
+      {
+       "text": "Advanced emphysema",
+       "correct": false
+      },
+      {
+       "text": "A rib fracture on the same side",
+       "correct": false
+      },
+      {
+       "text": "Cystic fibrosis",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>A primary spontaneous pneumothorax occurs <b>without known lung disease and without trauma</b>. A small apical bleb ruptures, often at rest, classically in tall, thin men in their teens or 20s.</p><p><b>Correct</b></p><ul><li>(Option 1) In a tall chest, the pleural pressure is more negative at the apex. This favours the formation of subpleural blebs.</li><li>(Option 3) Apical blebs can be inherited.</li><li>(Option 4) Smoke inflames the small airways and greatly increases the risk of a ruptured bleb.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is an <b>iatrogenic</b> pneumothorax, a form of traumatic pneumothorax.</li><li>(Option 5) A ruptured bulla in a diseased lung is a <b>secondary</b> spontaneous pneumothorax.</li><li>(Option 6) This is a <b>traumatic</b> pneumothorax.</li><li>(Option 7) An underlying lung disease makes the pneumothorax secondary.</li></ul><p class=\"rationale-table-title\"><b>Types of pneumothorax</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary spontaneous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rupture of an apical bleb, no known lung disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tall, thin man aged 15 to 30 who smokes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary spontaneous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rupture in a diseased lung</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, cystic fibrosis, Pneumocystis pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Traumatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blunt or penetrating injury, or a procedure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rib fracture, stab wound, central line insertion, thoracentesis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tension</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Any type in which air enters but cannot leave</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most common with positive-pressure ventilation</td></tr></tbody></table><p class=\"rationale-table-note\">Primary prevention: not smoking.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The word “primary” decides this question. If a disease or an injury explains the air, it is not primary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pneumothorax</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000006",
+  "title": "Unit 3 SATA 6: Manifestations of pneumothorax",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 6,
+   "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with sudden dyspnea. A chest radiograph shows a large left-sided pneumothorax.",
+     "stem": "Which of the following findings would the nurse expect on the <b>left</b> side? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Bronchial breath sounds",
+       "correct": false
+      },
+      {
+       "text": "Decreased breath sounds",
+       "correct": true
+      },
+      {
+       "text": "Dullness to percussion",
+       "correct": false
+      },
+      {
+       "text": "Coarse crackles",
+       "correct": false
+      },
+      {
+       "text": "Hyperresonance to percussion",
+       "correct": true
+      },
+      {
+       "text": "Sharp pain that increases with a deep breath",
+       "correct": true
+      },
+      {
+       "text": "Decreased tactile fremitus",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The pressure in the pleural space is normally negative and holds the lung open. When air enters, the pressure is lost and the lung <b>recoils and collapses</b>.</p><p><b>Correct</b></p><ul><li>(Option 2) The collapsed lung moves little air, and the air in the pleural space blocks the sound.</li><li>(Option 5) Air under the chest wall vibrates like a drum.</li><li>(Option 6) The parietal pleura is rich in pain fibres. Pain that worsens on inspiration is called pleuritic.</li><li>(Option 7) Vibrations of the voice travel poorly through air.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These are heard over consolidated lung, which conducts sound well.</li><li>(Option 3) Dullness indicates fluid or consolidation: pleural effusion or pneumonia.</li><li>(Option 4) Crackles come from fluid or secretions in the airways and alveoli, not from air in the pleural space.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-pleura.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-pleura.svg\" alt=\"Chest with air in the left pleural space and a collapsed lung, beside a chest with fluid at the left base\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Pneumothorax compared with pleural effusion.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Percuss in your mind. Air = drum (hyperresonant). Fluid or consolidation = solid (dull).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pneumothorax</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000007",
+  "title": "Unit 3 SATA 7: Progression to tension pneumothorax",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 7,
+   "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with a right-sided pneumothorax.",
+     "stem": "Which of the following findings indicate that a <b>tension</b> pneumothorax has developed? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Trachea deviated to the left",
+       "correct": true
+      },
+      {
+       "text": "Decreased breath sounds on the right side",
+       "correct": false
+      },
+      {
+       "text": "Pleuritic chest pain on the right side",
+       "correct": false
+      },
+      {
+       "text": "Distended jugular veins",
+       "correct": true
+      },
+      {
+       "text": "Trachea deviated to the right",
+       "correct": false
+      },
+      {
+       "text": "Blood pressure of 78/50 mm Hg",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>In a tension pneumothorax, the tissue acts as a <b>one-way valve</b>: air enters with each breath and cannot leave. The problem is no longer only in the lung. The circulation fails.</p><p><b>Correct</b></p><ul><li>(Option 1) The pressure pushes the mediastinum <b>away</b> from the affected side. This is a late sign.</li><li>(Option 4) Blood cannot enter the compressed right side of the heart. This sign may be absent in a client with hypovolemia.</li><li>(Option 6) The venae cavae are compressed, so venous return and cardiac output fall (obstructive shock).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is present in any right-sided pneumothorax and does not show progression.</li><li>(Option 3) Pain occurs in a simple pneumothorax as well.</li><li>(Option 5) The trachea is pulled <b>toward</b> the affected side when volume is lost, as in atelectasis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-tension.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-tension.svg\" alt=\"Chest with trapped air that pushes the trachea, heart and great veins to the opposite side\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The pressure pushes everything to the opposite side.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> All six options can occur in a chest disorder. Choose only those that show a failing <b>circulation</b> or a <b>shift</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/thoracic-trauma/tension-pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tension Pneumothorax</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000008",
+  "title": "Unit 3 SATA 8: Manifestations of pleural effusion",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 8,
+   "outcome": "Pleural effusion"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pleural effusion). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with a large right-sided pleural effusion.",
+     "stem": "Which of the following findings would the nurse expect over the <b>right</b> lower chest? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Inspiratory stridor",
+       "correct": false
+      },
+      {
+       "text": "Hyperresonance to percussion",
+       "correct": false
+      },
+      {
+       "text": "Loud expiratory wheezes",
+       "correct": false
+      },
+      {
+       "text": "Diminished breath sounds",
+       "correct": true
+      },
+      {
+       "text": "Dullness to percussion",
+       "correct": true
+      },
+      {
+       "text": "Increased tactile fremitus",
+       "correct": false
+      },
+      {
+       "text": "Decreased tactile fremitus",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>A pleural effusion is an accumulation of fluid <b>between the two pleural layers, outside the lung</b>. It compresses the lung from below and causes dyspnea. Pleuritic pain occurs when the pleura is inflamed.</p><p><b>Correct</b></p><ul><li>(Option 4) The compressed lung moves less air, and the fluid blocks the sound.</li><li>(Option 5) Fluid does not vibrate, so the percussion note is dull.</li><li>(Option 7) Fluid separates the lung from the chest wall and blocks the vibration of the voice.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Stridor indicates obstruction of the upper airway.</li><li>(Option 2) Hyperresonance indicates air: pneumothorax or emphysema.</li><li>(Option 3) Wheezes indicate narrowed bronchi, as in asthma.</li><li>(Option 6) Fremitus is increased over <b>consolidation</b>, where the alveoli are filled but the bronchi are open.</li></ul><p class=\"rationale-table-title\"><b>Dull on percussion: is it in the lung or outside it?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Percussion</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Breath sounds</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Tactile fremitus</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pleural effusion (outside)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dull</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lobar pneumonia (inside)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dull</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bronchial, crackles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increased</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pneumothorax</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperresonant</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Emphysema</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperresonant</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Decreased on both sides</td></tr></tbody></table><p class=\"rationale-table-note\">Effusion and pneumonia are both dull. Fremitus separates them.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-pleura.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-pleura.svg\" alt=\"Chest with air in the left pleural space beside a chest with fluid at the left base\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Fluid settles at the base. Air rises.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for opposite pairs: dull or hyperresonant, increased or decreased fremitus. Only one of each pair can be correct.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pleural Effusion</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000009",
+  "title": "Unit 3 SATA 9: Causes of an exudative pleural effusion",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 9,
+   "outcome": "Pleural effusion"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pleural effusion). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the results of a thoracentesis. The pleural fluid is an <b>exudate</b>.",
+     "stem": "Which of the following conditions could have caused this effusion? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Bacterial pneumonia",
+       "correct": true
+      },
+      {
+       "text": "Nephrotic syndrome",
+       "correct": false
+      },
+      {
+       "text": "Heart failure",
+       "correct": false
+      },
+      {
+       "text": "Tuberculosis",
+       "correct": true
+      },
+      {
+       "text": "Lung cancer",
+       "correct": true
+      },
+      {
+       "text": "Cirrhosis with ascites",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>A <b>transudate</b> is caused by pressure: the capillary is healthy. An <b>exudate</b> is caused by inflammation or cancer: the capillary leaks protein and cells.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammation of the adjacent pleura makes its capillaries permeable (parapneumonic effusion).</li><li>(Option 4) The immune reaction to the bacilli in the pleura causes a fluid that is rich in protein and lymphocytes.</li><li>(Option 5) Tumour cells inflame the pleura and block the lymphatic vessels that drain it.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Loss of albumin in the urine lowers the oncotic pressure: a transudate.</li><li>(Option 3) High hydrostatic pressure pushes out a fluid that is low in protein: a <b>transudate</b>. It is the most common cause of transudates.</li><li>(Option 6) Low albumin and ascites that passes through the diaphragm cause a transudate.</li></ul><p class=\"rationale-table-title\"><b>Transudate or exudate?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Transudate</b><br>Pressure problem</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Exudate</b><br>Pleural problem</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Clear, low in protein</li><li>Often in both pleural spaces</li><li>Heart failure, cirrhosis, nephrotic syndrome</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>High in protein and LDH, may be cloudy</li><li>Often on one side</li><li>Pneumonia, cancer, tuberculosis, pulmonary embolism</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Special fluids: pus = empyema, blood = hemothorax, lymph (milky) = chylothorax.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the first letters: <b>EX</b>udate = <b>EX</b>tra protein from infection or cancer. Transudate = transferred by pressure: heart, liver, kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pleural Effusion</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000010",
+  "title": "Unit 3 SATA 10: Manifestations of pulmonary hypertension",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 10,
+   "outcome": "Pulmonary hypertension"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary hypertension). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with advanced pulmonary arterial hypertension.",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Pink, frothy sputum",
+       "correct": false
+      },
+      {
+       "text": "Purulent sputum",
+       "correct": false
+      },
+      {
+       "text": "A loud pulmonic component of the second heart sound",
+       "correct": true
+      },
+      {
+       "text": "Edema of both ankles",
+       "correct": true
+      },
+      {
+       "text": "Dyspnea on exertion",
+       "correct": true
+      },
+      {
+       "text": "Inspiratory stridor",
+       "correct": false
+      },
+      {
+       "text": "Syncope while climbing stairs",
+       "correct": true
+      },
+      {
+       "text": "Fatigue",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Pulmonary hypertension is a <b>mean pulmonary artery pressure above 20 mm Hg at rest</b>. The right ventricle is a thin-walled pump for a low-pressure system. It hypertrophies, dilates and finally fails.</p><p><b>Correct</b></p><ul><li>(Option 3) High pressure closes the pulmonic valve forcefully.</li><li>(Option 4) Right ventricular failure raises the venous pressure.</li><li>(Option 5) The narrowed vessels cannot carry the extra blood flow that activity requires. This is usually the first symptom.</li><li>(Option 7) The right ventricle cannot fill the left side of the heart, so blood flow to the brain falls. This indicates severe disease.</li><li>(Option 8) Cardiac output does not increase enough to supply the muscles.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Pulmonary edema comes from a failing <b>left</b> ventricle.</li><li>(Option 2) Purulent sputum indicates an airway or lung infection.</li><li>(Option 6) Stridor indicates obstruction of the upper airway.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-ph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-ph.svg\" alt=\"Flow chart from narrowed pulmonary arterioles to right ventricular failure\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why the findings are those of a failing right heart.</figcaption></figure><p class=\"rationale-table-title\"><b>Five groups of causes</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Disease of the small pulmonary arteries</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Idiopathic or hereditary, systemic sclerosis, HIV, methamphetamine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Left-sided heart disease (most common)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heart failure, mitral stenosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lung disease or chronic hypoxemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, interstitial lung disease, sleep apnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstructed pulmonary arteries</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chronic thromboembolic disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">5</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Several or unclear mechanisms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sickle cell disease, sarcoidosis</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention is the prevention and early detection of the cause.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the diagnosis: pulmonary hypertension = right-sided failure. Then reject everything that belongs to the left heart or to infection.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-hypertension/pulmonary-hypertension\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pulmonary Hypertension</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000011",
+  "title": "Unit 3 SATA 11: Manifestations of pulmonary embolism",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 11,
+   "outcome": "Pulmonary embolism"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary embolism). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who had a hip fracture 6 days ago and now has a suspected pulmonary embolism.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Swelling and tenderness of one calf",
+       "correct": true
+      },
+      {
+       "text": "Heart rate of 118 beats/min",
+       "correct": true
+      },
+      {
+       "text": "Anteroposterior chest diameter equal to the transverse diameter",
+       "correct": false
+      },
+      {
+       "text": "Dyspnea that began suddenly",
+       "correct": true
+      },
+      {
+       "text": "Loud inspiratory stridor",
+       "correct": false
+      },
+      {
+       "text": "Sharp chest pain on inspiration",
+       "correct": true
+      },
+      {
+       "text": "Thick, green sputum",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>The embolus stops perfusion, but ventilation continues: <b>dead space</b>. The lung sounds may be normal although the client has severe dyspnea. A massive embolus causes syncope, hypotension and cardiac arrest.</p><p><b>Correct</b></p><ul><li>(Option 1) The source is usually a deep vein thrombosis (DVT) in the leg or pelvis.</li><li>(Option 2) Hypoxemia, pain and strain on the right ventricle stimulate the sympathetic nervous system.</li><li>(Option 4) An embolus obstructs the pulmonary artery within seconds. Sudden dyspnea is the most common symptom.</li><li>(Option 6) Pleuritic pain indicates that a small area of the lung near the pleura has infarcted.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) A barrel chest develops over years in emphysema.</li><li>(Option 5) The obstruction is in the blood vessels, not in the upper airway.</li><li>(Option 7) Purulent sputum suggests a bacterial infection. Hemoptysis may occur in pulmonary embolism.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-pe.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-pe.svg\" alt=\"Lungs with an embolus in the pulmonary artery and an area of infarction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A thrombus from the leg obstructs the pulmonary artery.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-vq.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-vq.svg\" alt=\"Three alveoli: matched, shunt and dead space\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Dead space (pulmonary embolism) compared with shunt (pneumonia, ARDS).</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden dyspnea + a reason to clot + clear lungs = think of pulmonary embolism.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pulmonary Embolism</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000012",
+  "title": "Unit 3 SATA 12: Risk factors for pulmonary embolism",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 12,
+   "outcome": "Pulmonary embolism"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary embolism). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is identifying clients who need measures for the primary prevention of venous thromboembolism.",
+     "stem": "Which of the following clients have an increased risk of pulmonary embolism? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "A client with immune thrombocytopenia and petechiae",
+       "correct": false
+      },
+      {
+       "text": "A client who walks 5 km every day",
+       "correct": false
+      },
+      {
+       "text": "A client who had a total hip arthroplasty 2 days ago",
+       "correct": true
+      },
+      {
+       "text": "A client with severe hemophilia A",
+       "correct": false
+      },
+      {
+       "text": "A client who gave birth 10 days ago",
+       "correct": true
+      },
+      {
+       "text": "A client with metastatic pancreatic cancer",
+       "correct": true
+      },
+      {
+       "text": "A client with well-controlled asthma",
+       "correct": false
+      },
+      {
+       "text": "A client with a factor V Leiden mutation",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Most emboli start as a deep vein thrombosis. Prevention of pulmonary embolism is therefore <b>prevention of DVT</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) Surgery injures the vessels, activates coagulation and is followed by immobility: all three parts of the Virchow triad.</li><li>(Option 5) Coagulation factors remain elevated for about 6 weeks after birth.</li><li>(Option 6) Many tumours release procoagulant substances.</li><li>(Option 8) Factor V resists inactivation by protein C. This is the most common inherited thrombophilia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The main risk is bleeding.</li><li>(Option 2) Activity of the calf muscles promotes venous return.</li><li>(Option 4) A deficiency of factor VIII causes bleeding, not thrombosis.</li><li>(Option 7) Controlled asthma is not a recognized risk factor.</li></ul><p class=\"rationale-table-title\"><b>Virchow triad: why does a thrombus form in a vein?</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Stasis</b><br>Bed rest, long travel, paralysis, heart failure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hypercoagulability</b><br>Cancer, pregnancy and postpartum period, estrogen, factor V Leiden</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Endothelial injury</b><br>Surgery, trauma, central venous catheter</td></tr></tbody></table><p class=\"rationale-table-note\">SHE: one part is enough for a risk. Two or three parts multiply it.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each client against the three parts of the Virchow triad. No part = not a risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pulmonary Embolism</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000013",
+  "title": "Unit 3 SATA 13: Manifestations of emphysema",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 13,
+   "outcome": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Chronic obstructive pulmonary disease (COPD)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with COPD in which emphysema is the main component.",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Inspiratory stridor",
+       "correct": false
+      },
+      {
+       "text": "Shortened expiratory phase",
+       "correct": false
+      },
+      {
+       "text": "Recent weight loss and a thin build",
+       "correct": true
+      },
+      {
+       "text": "Increased tactile fremitus",
+       "correct": false
+      },
+      {
+       "text": "Breathing through pursed lips",
+       "correct": true
+      },
+      {
+       "text": "Diminished breath sounds",
+       "correct": true
+      },
+      {
+       "text": "Hyperresonance to percussion",
+       "correct": true
+      },
+      {
+       "text": "Increased anteroposterior diameter of the chest",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>In emphysema, elastase destroys the alveolar walls. The lung loses <b>surface area</b> for gas exchange and <b>elastic recoil</b> for expiration, so air is trapped.</p><p><b>Correct</b></p><ul><li>(Option 3) The work of breathing and systemic inflammation consume energy, and dyspnea limits eating.</li><li>(Option 5) Clients do this spontaneously. The back pressure keeps the small airways open during expiration.</li><li>(Option 6) Destroyed alveoli move little air, and hyperinflated lungs conduct sound poorly.</li><li>(Option 7) The lungs contain too much air.</li><li>(Option 8) Trapped air hyperinflates the lungs and produces a barrel chest.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) COPD affects the small airways and the alveoli, not the larynx.</li><li>(Option 2) Expiration is <b>prolonged</b>, because the small airways collapse during expiration.</li><li>(Option 4) Fremitus is <b>decreased</b> over hyperinflated lungs. It is increased over consolidation.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alveoli.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alveoli.svg\" alt=\"Normal alveoli, pulmonary edema, consolidation and emphysema\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Emphysema (lower right): a few large air spaces replace many small alveoli.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Every correct finding comes from one picture: a lung that is too full of air.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Obstructive Pulmonary Disease</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000014",
+  "title": "Unit 3 SATA 14: Manifestations of chronic bronchitis with advanced COPD",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 14,
+   "outcome": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Chronic obstructive pulmonary disease (COPD)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with COPD in which chronic bronchitis is the main component. The client has had severe hypoxemia for several years.",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Sweat with a high chloride concentration",
+       "correct": false
+      },
+      {
+       "text": "Edema of both ankles",
+       "correct": true
+      },
+      {
+       "text": "Productive cough on most days for 3 months in each of the past 2 years",
+       "correct": true
+      },
+      {
+       "text": "Bluish discolouration of the lips",
+       "correct": true
+      },
+      {
+       "text": "Complete relief of the airflow obstruction between episodes",
+       "correct": false
+      },
+      {
+       "text": "Cough that began 5 days ago with a sore throat",
+       "correct": false
+      },
+      {
+       "text": "Hematocrit above the reference range",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Smoke enlarges the mucous glands, increases the goblet cells and destroys the cilia. Mucus remains in the airway and obstructs it. Years of hypoxemia then affect the <b>blood</b> (polycythemia) and the <b>right ventricle</b> (cor pulmonale).</p><p><b>Correct</b></p><ul><li>(Option 2) Hypoxemia constricts the pulmonary arterioles. The right ventricle fails: cor pulmonale.</li><li>(Option 3) This is the definition of chronic bronchitis.</li><li>(Option 4) Mucus and edema reduce ventilation of perfused alveoli, which causes hypoxemia and cyanosis.</li><li>(Option 7) Chronic hypoxemia stimulates the kidneys to release erythropoietin (secondary polycythemia).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This finding is diagnostic of cystic fibrosis.</li><li>(Option 5) Obstruction that reverses fully is characteristic of <b>asthma</b>.</li><li>(Option 6) This is acute bronchitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-copd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-copd.svg\" alt=\"Flow chart of the two ways in which inhaled smoke obstructs the airways\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Chronic bronchitis and emphysema usually occur together.</figcaption></figure><p class=\"rationale-table-title\"><b>Two components of COPD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Chronic bronchitis</b><br>Airway disease</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Emphysema</b><br>Alveolar disease</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Defined by the history: productive cough</li><li>Mucus, inflamed walls, loss of cilia</li><li>Early hypoxemia, cyanosis, cor pulmonale</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Defined by the structure: destroyed walls</li><li>Loss of recoil, air trapping</li><li>Barrel chest, pursed lips, weight loss</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">The old terms “blue bloater” and “pink puffer” describe the extremes. Most clients have features of both.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Follow the hypoxemia: low oxygen → more red blood cells, narrowed pulmonary vessels, right heart failure.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Obstructive Pulmonary Disease</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000015",
+  "title": "Unit 3 SATA 15: Risk factors and primary prevention of COPD",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 15,
+   "outcome": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Chronic obstructive pulmonary disease (COPD)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is preparing a presentation on the primary prevention of COPD.",
+     "stem": "Which of the following risk factors should the nurse include? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Previous deep vein thrombosis",
+       "correct": false
+      },
+      {
+       "text": "Smoke from indoor cooking with wood or coal",
+       "correct": true
+      },
+      {
+       "text": "Occupational exposure to mineral dust",
+       "correct": true
+      },
+      {
+       "text": "High intake of dietary sodium",
+       "correct": false
+      },
+      {
+       "text": "Cigarette smoking",
+       "correct": true
+      },
+      {
+       "text": "Carrying one copy of the sickle cell gene",
+       "correct": false
+      },
+      {
+       "text": "Alpha-1 antitrypsin deficiency",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>COPD develops when inhaled irritants reach susceptible lungs. An <b>imbalance between proteases and antiproteases</b> destroys lung tissue.</p><p><b>Correct</b></p><ul><li>(Option 2) Biomass smoke is a major cause of COPD worldwide.</li><li>(Option 3) Dusts and chemical fumes cause chronic inflammation of the airways, also in people who do not smoke.</li><li>(Option 5) Smoking is the most important risk factor. Stopping at any age slows the loss of lung function.</li><li>(Option 7) Without this protein, elastase digests the alveolar walls. Emphysema appears early, typically in the lower lobes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a risk factor for pulmonary embolism.</li><li>(Option 4) Sodium is related to hypertension, not to COPD.</li><li>(Option 6) Sickle cell trait is not a risk factor for COPD.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention in COPD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Goal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent the disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Never smoking or vaping, respirators at work, clean cooking fuel</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Detect it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spirometry in people who smoke and have a cough or dyspnea; testing for alpha-1 antitrypsin deficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Limit its complications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vaccination against influenza and pneumococcus, pulmonary rehabilitation</td></tr></tbody></table><p class=\"rationale-table-note\">Anti-trypsin = anti-elastase = protection of the alveolar wall.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Does this reach the alveoli as smoke or dust, or does it remove their protection?” If neither, reject it.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Obstructive Pulmonary Disease</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000016",
+  "title": "Unit 3 SATA 16: Manifestations of an asthma exacerbation",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 16,
+   "outcome": "Asthma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Asthma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with a moderate exacerbation of asthma.",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Dullness over one lower lobe",
+       "correct": false
+      },
+      {
+       "text": "Chest tightness",
+       "correct": true
+      },
+      {
+       "text": "Drooling with difficulty swallowing",
+       "correct": false
+      },
+      {
+       "text": "High-pitched expiratory wheezes",
+       "correct": true
+      },
+      {
+       "text": "Prolonged expiration",
+       "correct": true
+      },
+      {
+       "text": "Clubbing of the fingers",
+       "correct": false
+      },
+      {
+       "text": "Cough that is worse at night",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Three changes narrow the airway: <b>bronchospasm, mucosal edema and mucus</b>. The obstruction is variable and usually reversible, which separates asthma from COPD.</p><p><b>Correct</b></p><ul><li>(Option 2) Bronchospasm and air trapping cause this sensation.</li><li>(Option 4) Air vibrates in the narrowed bronchi. They narrow further during expiration.</li><li>(Option 5) Air leaves slowly through the narrowed airways.</li><li>(Option 7) Airway tone and inflammation vary over the day and are worst in the early morning.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Dullness suggests consolidation or effusion. In asthma, trapped air makes the chest hyperresonant.</li><li>(Option 3) These findings indicate epiglottitis.</li><li>(Option 6) Clubbing indicates a chronic disease such as cystic fibrosis, bronchiectasis or lung cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-airway.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-airway.svg\" alt=\"Cross-sections of a normal airway and of an airway in a mild and in a severe exacerbation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The lumen becomes smaller as the exacerbation worsens.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-asthma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-asthma.svg\" alt=\"Flow chart of the early and late phases of an asthma attack\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Early phase: mast cells. Late phase: eosinophils.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Asthma is an <b>expiratory</b> problem: wheeze and long expiration. Inspiratory noise (stridor) points to the upper airway.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000017",
+  "title": "Unit 3 SATA 17: Triggers of asthma",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 17,
+   "outcome": "Asthma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Asthma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is identifying the triggers of a client with asthma.",
+     "stem": "Which of the following exposures are recognized triggers of an exacerbation? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "The common cold",
+       "correct": true
+      },
+      {
+       "text": "Ibuprofen",
+       "correct": true
+      },
+      {
+       "text": "A low intake of dietary iron",
+       "correct": false
+      },
+      {
+       "text": "Sitting still during a long flight",
+       "correct": false
+      },
+      {
+       "text": "Cat dander",
+       "correct": true
+      },
+      {
+       "text": "Second-hand tobacco smoke",
+       "correct": true
+      },
+      {
+       "text": "A diet high in saturated fat",
+       "correct": false
+      },
+      {
+       "text": "Running outdoors in winter",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Airways in asthma are <b>hyperresponsive</b>: they react to stimuli that do not affect other people. Avoiding personal triggers prevents exacerbations. <b>Atopy</b>, a genetic tendency to form IgE, is the strongest risk factor for the disease.</p><p><b>Correct</b></p><ul><li>(Option 1) Viral infections, especially with rhinovirus, are the most common trigger of severe exacerbations.</li><li>(Option 2) Aspirin and other nonsteroidal anti-inflammatory drugs (NSAIDs) shift arachidonic acid toward leukotrienes, which are potent bronchoconstrictors. The risk is highest in clients with nasal polyps.</li><li>(Option 5) Inhaled allergens bind to immunoglobulin E (IgE) on mast cells.</li><li>(Option 6) Irritants cause bronchospasm without an allergic reaction.</li><li>(Option 8) Cold, dry air cools and dries the airway and stimulates mast cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This leads to iron deficiency anemia.</li><li>(Option 4) Immobility is a risk factor for venous thromboembolism.</li><li>(Option 7) This is a risk factor for atherosclerosis.</li></ul><p class=\"rationale-table-title\"><b>ASTHMA: common triggers</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Allergens</b><br>Dust mites, animal dander, pollen, mould</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sports</b><br>Exercise, above all in cold, dry air</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Temperature</b><br>Cold air, sudden changes in the weather</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hazards at work</b><br>Flour, paint, cleaning products</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Microbes</b><br>Viral respiratory infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Aspirin and NSAIDs, air pollution</b><br>Also tobacco smoke</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> If the option does not reach the airway and is not an NSAID, it is probably a distractor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000018",
+  "title": "Unit 3 SATA 18: Life-threatening asthma",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 18,
+   "outcome": "Asthma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Asthma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1000</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.48</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.31</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">30 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">48 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">74 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">56 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 mmol/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reassessing a client with a severe exacerbation of asthma at 1000.",
+     "stem": "Based on the assessment and the laboratory results, which of the following findings indicate impending respiratory failure? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Cough that wakes the client at night",
+       "correct": false
+      },
+      {
+       "text": "Wheezes that are no longer audible, with very faint breath sounds",
+       "correct": true
+      },
+      {
+       "text": "New drowsiness",
+       "correct": true
+      },
+      {
+       "text": "Rise in the PaCO₂ from 0800 to 1000",
+       "correct": true
+      },
+      {
+       "text": "Ability to speak in full sentences",
+       "correct": false
+      },
+      {
+       "text": "Loud wheezes in all lung fields",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>In severe asthma the lungs are hyperinflated and every breath is hard work. When the respiratory muscles <b>tire</b>, ventilation falls, CO₂ accumulates and the wheeze disappears.</p><p><b>Correct</b></p><ul><li>(Option 2) A silent chest means that almost no air is moving.</li><li>(Option 3) Hypoxemia and CO₂ retention depress the brain.</li><li>(Option 4) The PaCO₂ is low early in an attack because of hyperventilation. A normal or rising value means that the client is tiring.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Nocturnal cough shows poor control, not respiratory failure.</li><li>(Option 5) This shows that the client has sufficient respiratory reserve.</li><li>(Option 6) Loud wheezes show that air is still moving.</li></ul><p class=\"rationale-table-title\"><b>PaCO₂ tells the story of a severe attack</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">PaCO₂</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What is happening</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The client hyperventilates and blows off CO₂</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Worsening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The client is tiring. “Normal” is a warning sign</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory failure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The muscles are exhausted</td></tr></tbody></table><p class=\"rationale-table-note\">A quiet, sleepy client with asthma is worse, not better.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> On the NCLEX, a change toward “normal” can be bad news. Compare the trend, not one value.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000019",
+  "title": "Unit 3 SATA 19: Manifestations of acute bronchitis",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 19,
+   "outcome": "Acute bronchitis"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Acute bronchitis). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with uncomplicated acute bronchitis.",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "SpO₂ of 86% on room air",
+       "correct": false
+      },
+      {
+       "text": "Productive cough for 3 months in each of the past 2 years",
+       "correct": false
+      },
+      {
+       "text": "Temperature of 39.8° C with shaking chills",
+       "correct": false
+      },
+      {
+       "text": "Cough that has continued for 2 weeks after a cold",
+       "correct": true
+      },
+      {
+       "text": "Scattered wheezes",
+       "correct": true
+      },
+      {
+       "text": "Increased tactile fremitus over the right lower lobe",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Acute bronchitis is an inflammation of the <b>tracheobronchial tree without pneumonia</b>. More than 95% of cases are viral and follow an upper respiratory infection. Yellow or green sputum does not prove a bacterial infection.</p><p><b>Correct</b></p><ul><li>(Option 4) Inflamed bronchi remain sensitive. The cough usually lasts 2 to 3 weeks.</li><li>(Option 5) Inflammation and mucus narrow the bronchi. Wheezes and rhonchi may be heard.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The alveoli are not affected, so hypoxemia is not expected.</li><li>(Option 2) This is chronic bronchitis.</li><li>(Option 3) High fever and rigors suggest pneumonia or influenza. Fever in acute bronchitis is absent or mild.</li><li>(Option 6) This finding indicates consolidation: pneumonia.</li></ul><p class=\"rationale-table-title\"><b>Three causes of a cough</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute bronchitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pneumonia</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic bronchitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Duration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 3 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">3 months a year, 2 years in a row</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Location</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large airways</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alveoli</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Airways</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High, chills</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, unless there is an exacerbation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear or scattered wheezes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crackles and dullness over one area</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wheezes, prolonged expiration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria or virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smoke</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: hand hygiene, not smoking, vaccination against influenza.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “airway or alveolus?” High fever, hypoxemia and focal findings belong to the alveolus.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/acute-bronchitis/acute-bronchitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Bronchitis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000020",
+  "title": "Unit 3 SATA 20: Manifestations of cystic fibrosis",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 20,
+   "outcome": "Cystic fibrosis"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Cystic fibrosis). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 2-year-old child for manifestations of cystic fibrosis.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Parents who report that the child’s skin tastes salty",
+       "correct": true
+      },
+      {
+       "text": "History of meconium ileus at birth",
+       "correct": true
+      },
+      {
+       "text": "Three episodes of pneumonia in 1 year",
+       "correct": true
+      },
+      {
+       "text": "Sweat with a low chloride concentration",
+       "correct": false
+      },
+      {
+       "text": "Drooling with a muffled voice",
+       "correct": false
+      },
+      {
+       "text": "Jaundice within 24 hours of birth",
+       "correct": false
+      },
+      {
+       "text": "Poor weight gain with a large appetite",
+       "correct": true
+      },
+      {
+       "text": "Bulky, oily, foul-smelling stools",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The CFTR gene codes for a <b>chloride channel</b>. When the channel is defective, secretions lose water and become viscous in the lungs, pancreas and intestine. In the sweat glands the effect is the opposite: salt stays in the sweat.</p><p><b>Correct</b></p><ul><li>(Option 1) The sweat glands cannot reabsorb chloride, so sodium chloride remains in the sweat.</li><li>(Option 2) Thick meconium obstructs the ileum. This is the earliest manifestation, in about 20% of affected newborns.</li><li>(Option 3) Thick mucus traps bacteria such as <i>Staphylococcus aureus</i> and, later, <i>Pseudomonas aeruginosa</i>.</li><li>(Option 7) The child eats well but does not absorb fat and protein.</li><li>(Option 8) Mucus blocks the pancreatic ducts. Without lipase, fat is not digested (steatorrhea).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Sweat chloride is <b>high</b>: 60 mmol/L or more on two tests confirms the diagnosis.</li><li>(Option 5) These findings indicate epiglottitis.</li><li>(Option 6) Early jaundice suggests hemolytic disease of the newborn.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-cftr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-cftr.svg\" alt=\"Flow chart from the CFTR mutation to the lungs, pancreas and sweat glands\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One defective channel, several organs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two rules explain nearly everything: mucus is too <b>thick</b>, sweat is too <b>salty</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/cystic-fibrosis-cf/cystic-fibrosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cystic Fibrosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000021",
+  "title": "Unit 3 SATA 21: Inheritance of cystic fibrosis",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 21,
+   "outcome": "Cystic fibrosis"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Cystic fibrosis). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is caring for a child with newly diagnosed cystic fibrosis. Both parents are healthy.",
+     "stem": "Which of the following statements about the inheritance of this disease are accurate? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "The parents will develop mild disease in later life.",
+       "correct": false
+      },
+      {
+       "text": "Each future pregnancy has a 50% chance of an affected child.",
+       "correct": false
+      },
+      {
+       "text": "Each future pregnancy has a 25% chance of an affected child.",
+       "correct": true
+      },
+      {
+       "text": "Only sons can have the disease.",
+       "correct": false
+      },
+      {
+       "text": "The next three children will not be affected.",
+       "correct": false
+      },
+      {
+       "text": "Each parent carries one altered copy of the gene.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Cystic fibrosis is <b>autosomal recessive</b>. Newborn screening in every Canadian province and territory detects most affected children before they have symptoms (secondary prevention).</p><p><b>Correct</b></p><ul><li>(Option 3) The risk is the same for every pregnancy and does not depend on the children already born.</li><li>(Option 6) The disease is autosomal recessive. An affected child has received an altered copy from each parent.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) One normal copy of the gene is usually sufficient. Carriers are generally healthy.</li><li>(Option 2) The chance of having a child who is a <b>carrier</b> is 50%. A 50% chance of disease is typical of autosomal dominant inheritance.</li><li>(Option 4) This describes X-linked recessive inheritance, as in hemophilia A. The CFTR gene is on chromosome 7.</li><li>(Option 5) The chance of 1 in 4 is not a turn-taking rule.</li></ul><p class=\"rationale-table-title\"><b>Two carrier parents (F = normal gene, f = altered gene)</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">F (parent 1)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">f (parent 1)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">F (parent 2)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">FF: unaffected, not a carrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ff: healthy carrier</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">f (parent 2)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ff: healthy carrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ff: cystic fibrosis</td></tr></tbody></table><p class=\"rationale-table-note\">In each pregnancy: 25% unaffected, 50% carrier, 25% affected.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the four boxes before you read the options. Be careful with “next child” statements: genes have no memory.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/cystic-fibrosis-cf/cystic-fibrosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cystic Fibrosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000022",
+  "title": "Unit 3 SATA 22: Manifestations of ARDS",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 22,
+   "outcome": "Acute respiratory distress syndrome (ARDS)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Acute respiratory distress syndrome (ARDS)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1200</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.49</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.46</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">29 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">31 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">54 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who was admitted yesterday with sepsis. The client received 30% oxygen at 0800 and 80% oxygen at 1200.",
+     "stem": "Based on the laboratory results, the nurse suspects acute respiratory distress syndrome (ARDS). Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Respiratory rate of 36 breaths/min",
+       "correct": true
+      },
+      {
+       "text": "Opacity limited to the right lower lobe",
+       "correct": false
+      },
+      {
+       "text": "Hyperresonance with a tracheal shift",
+       "correct": false
+      },
+      {
+       "text": "Diffuse crackles in both lungs",
+       "correct": true
+      },
+      {
+       "text": "Bilateral opacities on the chest radiograph",
+       "correct": true
+      },
+      {
+       "text": "PaO₂ that falls despite the higher oxygen concentration",
+       "correct": true
+      },
+      {
+       "text": "Severe left ventricular failure as the explanation for the edema",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Severe inflammation makes the <b>alveolar-capillary membrane</b> permeable. Fluid fills the alveoli, surfactant is lost and the alveoli collapse. The lungs become stiff. Onset is within 1 week of the cause.</p><p><b>Correct</b></p><ul><li>(Option 1) Hypoxemia and stiff lungs cause tachypnea. It explains the low PaCO₂ in the early stage.</li><li>(Option 4) Protein-rich fluid fills the alveoli throughout both lungs.</li><li>(Option 5) Widespread opacities in both lungs are a diagnostic criterion.</li><li>(Option 6) Refractory hypoxemia is the hallmark. Blood passes flooded alveoli and never meets oxygen (shunt).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) One affected lobe suggests lobar pneumonia, which can itself lead to ARDS.</li><li>(Option 3) These findings indicate a tension pneumothorax.</li><li>(Option 7) This is <b>cardiogenic</b> pulmonary edema. In ARDS the edema is not explained by heart failure.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-ards.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-ards.svg\" alt=\"Normal alveolus beside an alveolus in ARDS with a hyaline membrane and fluid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Leaking capillary, hyaline membrane, loss of surfactant.</figcaption></figure><p class=\"rationale-table-title\"><b>ARDS: four features</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Acute onset</b><br>Within 1 week of the cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Refractory hypoxemia</b><br>The PaO₂ stays low although more oxygen is given</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diffuse bilateral opacities</b><br>Both lungs are affected</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Source is not the heart</b><br>Noncardiogenic pulmonary edema</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at the two times in the table: more oxygen in, less oxygen in the blood. That pattern is ARDS until proven otherwise.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf-including-acute-respiratory-distress-syndrome-ards\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Hypoxemic Respiratory Failure and Acute Respiratory Distress Syndrome</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000023",
+  "title": "Unit 3 SATA 23: Causes of ARDS",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 23,
+   "outcome": "Acute respiratory distress syndrome (ARDS)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Acute respiratory distress syndrome (ARDS)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing clients in a critical care unit for the risk of ARDS.",
+     "stem": "Which of the following conditions are recognized causes? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Acute heart failure after a myocardial infarction",
+       "correct": false
+      },
+      {
+       "text": "Aspiration of gastric contents",
+       "correct": true
+      },
+      {
+       "text": "Long-standing seasonal allergic rhinitis",
+       "correct": false
+      },
+      {
+       "text": "Severe acute pancreatitis",
+       "correct": true
+      },
+      {
+       "text": "Septic shock",
+       "correct": true
+      },
+      {
+       "text": "Chronic stable angina",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>ARDS is never the first disease. It follows a <b>direct</b> injury to the lung or an <b>indirect</b> injury through the blood. Sepsis and pneumonia cause most cases.</p><p><b>Correct</b></p><ul><li>(Option 2) Acid injures the alveolar epithelium directly.</li><li>(Option 4) Enzymes and cytokines enter the circulation and injure the pulmonary capillaries.</li><li>(Option 5) Sepsis is the most common indirect cause. Inflammatory mediators reach the lungs through the blood.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The edema is caused by high pressure in the pulmonary veins. This is cardiogenic pulmonary edema.</li><li>(Option 3) The inflammation is limited to the nasal mucosa.</li><li>(Option 6) Angina does not injure the alveolar-capillary membrane.</li></ul><p class=\"rationale-table-title\"><b>Two routes to the same injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Direct: through the airway</b></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Indirect: through the blood</b></th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Pneumonia, including COVID-19</li><li>Aspiration of gastric contents</li><li>Near-drowning, smoke inhalation</li><li>Lung contusion</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Sepsis</li><li>Acute pancreatitis</li><li>Multiple trauma with shock</li><li>Multiple blood transfusions</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Prevention is the early recognition of sepsis and the prevention of aspiration.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for severe, acute inflammation anywhere in the body. Chronic or mild conditions are distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf-including-acute-respiratory-distress-syndrome-ards\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Hypoxemic Respiratory Failure and Acute Respiratory Distress Syndrome</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000024",
+  "title": "Unit 3 SATA 24: Manifestations of croup",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 24,
+   "outcome": "Upper respiratory tract infections"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Upper respiratory tract infections). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing an 18-month-old child with viral croup (laryngotracheobronchitis).",
+     "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Runny nose for 2 days before the cough began",
+       "correct": true
+      },
+      {
+       "text": "Drooling with refusal to swallow",
+       "correct": false
+      },
+      {
+       "text": "Cough that is worst at midday",
+       "correct": false
+      },
+      {
+       "text": "Barking, seal-like cough",
+       "correct": true
+      },
+      {
+       "text": "Hoarse voice",
+       "correct": true
+      },
+      {
+       "text": "Expiratory wheezes as the main finding",
+       "correct": false
+      },
+      {
+       "text": "Harsh sound on inspiration",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Croup affects mainly children aged 6 months to 3 years. The <b>subglottic</b> airway is the narrowest part of a young child’s airway and is surrounded by a rigid ring of cartilage. A small amount of edema therefore causes severe obstruction.</p><p><b>Correct</b></p><ul><li>(Option 1) Croup usually follows an upper respiratory infection, most often with a parainfluenza virus.</li><li>(Option 4) Edema of the larynx and trachea changes the sound of the cough.</li><li>(Option 5) The vocal cords are inflamed.</li><li>(Option 7) Inspiratory stridor comes from the narrowed area below the vocal cords.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Drooling without a barking cough is the hallmark of <b>epiglottitis</b>.</li><li>(Option 3) Croup is typically worse at <b>night</b>.</li><li>(Option 6) Wheezing indicates narrowing of the lower airways, as in bronchiolitis or asthma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-neck.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-neck.svg\" alt=\"Normal larynx, croup with edema below the vocal cords, and epiglottitis with a swollen epiglottis above them\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Croup: below the vocal cords. Epiglottitis: above them.</figcaption></figure><p class=\"rationale-table-title\"><b>The three S signs of croup</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Seal-like cough</b><br>Barking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Stridor</b><br>On inspiration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Subglottic edema</b><br>The “steeple sign” on a radiograph</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Listen to the options: a child who <b>barks</b> has croup, a child who <b>drools</b> has epiglottitis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/respiratory-disorders-in-young-children/croup\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Croup</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000025",
+  "title": "Unit 3 SATA 25: Manifestations of epiglottitis",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 25,
+   "outcome": "Upper respiratory tract infections"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Upper respiratory tract infections). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 4-year-old child in the emergency department.",
+     "stem": "Which of the following findings would be consistent with acute epiglottitis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Drooling",
+       "correct": true
+      },
+      {
+       "text": "Comfortable breathing in the supine position",
+       "correct": false
+      },
+      {
+       "text": "High fever that began 6 hours ago",
+       "correct": true
+      },
+      {
+       "text": "No vaccination against Haemophilus influenzae type b (Hib)",
+       "correct": true
+      },
+      {
+       "text": "Muffled voice",
+       "correct": true
+      },
+      {
+       "text": "Barking cough",
+       "correct": false
+      },
+      {
+       "text": "Gradual onset over 3 days with a runny nose",
+       "correct": false
+      },
+      {
+       "text": "Sitting upright, leaning forward with the chin extended",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Epiglottitis is a rapidly progressive infection of the <b>epiglottis and the surrounding tissue</b>. The airway can close completely within hours.</p><p><b>Correct</b></p><ul><li>(Option 1) Swallowing is so painful that the child lets the saliva run out.</li><li>(Option 3) The onset is abrupt and the child looks severely ill.</li><li>(Option 4) Hib was the main cause in children. The vaccine has made epiglottitis rare (primary prevention).</li><li>(Option 5) The swollen epiglottis lies above the vocal cords, so the voice is muffled, not hoarse.</li><li>(Option 8) The tripod position keeps the epiglottis away from the airway.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The supine position lets the epiglottis fall over the airway and worsens the obstruction.</li><li>(Option 6) A barking cough indicates croup. In epiglottitis, cough is usually absent.</li><li>(Option 7) This is typical of viral croup.</li></ul><p class=\"rationale-table-title\"><b>Croup or epiglottitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Croup</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Epiglottitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Parainfluenza virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria, for example Hib</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">6 months to 3 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually 2 to 8 years, also adults</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual, 1 to 3 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abrupt, hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cough and voice</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Barking, hoarse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No cough, muffled</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Swallowing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dysphagia, drooling</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Steeple sign</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thumb sign</td></tr></tbody></table><p class=\"rationale-table-note\">The location explains the difference: below or above the vocal cords.</p><p class=\"rationale-table-title\"><b>The four Ds of epiglottitis</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysphagia</b><br>Pain on swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Drooling</b><br>Saliva is not swallowed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysphonia</b><br>Muffled voice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Distress</b><br>Tripod position, stridor</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count the Ds. An option that describes a slow, mild or comfortable child does not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/epiglottitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Epiglottitis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000026",
+  "title": "Unit 3 SATA 26: Manifestations of lobar pneumonia",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 26,
+   "outcome": "Pneumonia"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumonia). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with bacterial pneumonia of the right lower lobe.",
+     "stem": "Which of the following findings would the nurse expect over the affected area or in the history? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Bulky, oily stools",
+       "correct": false
+      },
+      {
+       "text": "Increased tactile fremitus",
+       "correct": true
+      },
+      {
+       "text": "Dullness to percussion",
+       "correct": true
+      },
+      {
+       "text": "Crackles on inspiration",
+       "correct": true
+      },
+      {
+       "text": "Hyperresonance to percussion",
+       "correct": false
+      },
+      {
+       "text": "Cough that produces rust-coloured sputum",
+       "correct": true
+      },
+      {
+       "text": "Absent breath sounds with a tracheal shift",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Bacteria reach the alveoli, usually by micro-aspiration. Neutrophils, fluid and fibrin fill the alveoli: <b>consolidation</b>. The blood that passes these alveoli is not oxygenated (shunt).</p><p><b>Correct</b></p><ul><li>(Option 2) Consolidated (solid) lung conducts vibration better than air does.</li><li>(Option 3) Exudate has replaced the air in the alveoli.</li><li>(Option 4) Alveoli that contain fluid open suddenly during inspiration.</li><li>(Option 6) Red blood cells leak into the alveoli. Rust-coloured sputum is typical of <i>Streptococcus pneumoniae</i>.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Steatorrhea indicates fat malabsorption, as in cystic fibrosis.</li><li>(Option 5) Hyperresonance indicates too much air: pneumothorax or emphysema.</li><li>(Option 7) This indicates a tension pneumothorax. Bronchial breath sounds are typical of consolidation.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-alveoli.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-alveoli.svg\" alt=\"Normal alveoli, pulmonary edema, consolidation and emphysema\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Consolidation (lower left): exudate and neutrophils replace the air.</figcaption></figure><p class=\"rationale-table-title\"><b>Pneumonia may look different</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical presentation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, chills, productive cough, pleuritic pain, dyspnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Older adult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New confusion, falls, tachypnea, loss of appetite; fever and cough may be absent</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Infant</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Irritability, poor feeding, nasal flaring, grunting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">“Atypical” pathogen, for example Mycoplasma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual onset, dry cough, headache</td></tr></tbody></table><p class=\"rationale-table-note\">In an older adult, acute confusion may be the first sign.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Solid lung = dull, loud, vibrating (bronchial sounds, increased fremitus). Air = hollow and quiet.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Community-Acquired Pneumonia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000027",
+  "title": "Unit 3 SATA 27: Primary prevention of pneumonia",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 27,
+   "outcome": "Pneumonia"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumonia). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is teaching a group of adults aged 65 years and older about the primary prevention of pneumonia.",
+     "stem": "Which of the following measures should the nurse include? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Chest radiograph every year",
+       "correct": false
+      },
+      {
+       "text": "Bed rest during the winter months",
+       "correct": false
+      },
+      {
+       "text": "Vaccination against influenza every year",
+       "correct": true
+      },
+      {
+       "text": "Vaccination against pneumococcus",
+       "correct": true
+      },
+      {
+       "text": "Antibiotics at the first sign of a cold",
+       "correct": false
+      },
+      {
+       "text": "Stopping smoking",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Pneumonia develops when the <b>defences of the airway fail</b>, when a large amount of material is aspirated, or when the organism is very virulent. Primary prevention strengthens the defences.</p><p><b>Correct</b></p><ul><li>(Option 3) Influenza damages the respiratory epithelium and is often followed by bacterial pneumonia.</li><li>(Option 4) It protects against invasive disease caused by Streptococcus pneumoniae, the most common bacterial cause.</li><li>(Option 6) Smoke destroys the cilia and weakens the alveolar macrophages.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A radiograph detects disease. It does not prevent pneumonia and is not recommended as screening.</li><li>(Option 2) Immobility reduces lung expansion and clearance of secretions, which <b>increases</b> the risk.</li><li>(Option 5) Most colds are viral. Unnecessary antibiotics promote resistant bacteria.</li></ul><p class=\"rationale-table-title\"><b>Which defence has failed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Defence</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lost in</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cough and gag reflex</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stroke, decreased level of consciousness, alcohol intoxication</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aspiration pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cilia and mucus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smoking, COPD, cystic fibrosis, viral infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria remain in the airway</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune system</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV, chemotherapy, corticosteroids, older age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection with unusual organisms, such as Pneumocystis jirovecii</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Natural barrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endotracheal tube</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventilator-associated pneumonia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary prevention stops the disease before it starts. Cross out anything that only detects disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Community-Acquired Pneumonia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000028",
+  "title": "Unit 3 SATA 28: Manifestations of COVID-19",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 28,
+   "outcome": "COVID-19"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: COVID-19). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who had close contact with a person with COVID-19 three days ago.",
+     "stem": "Which of the following findings would be consistent with COVID-19? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Nausea and diarrhea",
+       "correct": true
+      },
+      {
+       "text": "New loss of smell or taste",
+       "correct": true
+      },
+      {
+       "text": "Night sweats and weight loss over the past 3 months",
+       "correct": false
+      },
+      {
+       "text": "Clubbing of the fingers",
+       "correct": false
+      },
+      {
+       "text": "Drooling with a muffled voice",
+       "correct": false
+      },
+      {
+       "text": "Sore throat and dry cough",
+       "correct": true
+      },
+      {
+       "text": "Muscle aches and fatigue",
+       "correct": true
+      },
+      {
+       "text": "Fever and chills",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>SARS-CoV-2 enters cells through the <b>ACE2 receptor</b>, which is present in the respiratory tract, intestine, heart and blood vessels. This explains the wide range of manifestations. Infected people can transmit the virus <b>before they have symptoms</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Intestinal cells also carry ACE2 receptors.</li><li>(Option 2) The virus injures the supporting cells of the olfactory epithelium. This is a characteristic symptom, although it is less common with the recent variants.</li><li>(Option 6) The virus multiplies first in the upper airway.</li><li>(Option 7) These are systemic effects of the immune response.</li><li>(Option 8) Cytokines raise the set point of the hypothalamus. Fever may be absent.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This chronic course suggests tuberculosis or a malignant disease.</li><li>(Option 4) Clubbing develops over months to years in chronic lung disease.</li><li>(Option 5) These findings indicate epiglottitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-covid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-covid.svg\" alt=\"Flow chart from the ACE2 receptor to the viral phase, the inflammatory phase and the complications\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Most people have a mild illness. Some develop severe inflammation and thrombosis.</figcaption></figure><p class=\"rationale-table-title\"><b>COVID-19: risk and prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Key points</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Transmission</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory particles of all sizes at close range, and smaller aerosols that remain in indoor air</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually 2 to 10 days; 2 to 4 days with the Omicron variant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Higher risk of severe disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older age, immunocompromise, chronic heart, lung or kidney disease, diabetes, obesity, pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary prevention</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vaccination (reduces severe disease), ventilation, masks, hand hygiene, staying home when ill</td></tr></tbody></table><p class=\"rationale-table-note\">Complications: ARDS, pulmonary embolism, myocarditis, post-COVID-19 condition.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the time course. An exposure 3 days ago cannot explain a finding that needs months to develop.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/covid-19/covid-19\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, COVID-19</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000029",
+  "title": "Unit 3 SATA 29: Manifestations of active pulmonary tuberculosis",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 29,
+   "outcome": "Pulmonary tuberculosis"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary tuberculosis). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client with suspected <b>active</b> pulmonary tuberculosis (TB).",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Low-grade fever in the afternoon",
+       "correct": true
+      },
+      {
+       "text": "Night sweats that soak the bedding",
+       "correct": true
+      },
+      {
+       "text": "Cough for 5 weeks with blood-streaked sputum",
+       "correct": true
+      },
+      {
+       "text": "Wheezing that resolves within an hour",
+       "correct": false
+      },
+      {
+       "text": "Barrel chest with pursed-lip breathing",
+       "correct": false
+      },
+      {
+       "text": "Unintentional weight loss of 6 kg",
+       "correct": true
+      },
+      {
+       "text": "Sudden high fever with chills and rust-coloured sputum",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>In reactivated TB, the bacilli multiply in the <b>apex</b> of the lung, where the oxygen level is high. Granulomas break down and form cavities that open into the airways. The client can then transmit the infection through the air.</p><p><b>Correct</b></p><ul><li>(Option 1) The fever is mild and recurrent, because the bacilli multiply slowly.</li><li>(Option 2) Cytokines such as tumour necrosis factor disturb the regulation of temperature.</li><li>(Option 3) Caseous necrosis erodes the bronchi and blood vessels. A cough of more than 2 to 3 weeks is typical.</li><li>(Option 6) Chronic inflammation increases the metabolic rate and reduces the appetite (“consumption”).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Reversible wheezing is typical of asthma.</li><li>(Option 5) These findings indicate emphysema.</li><li>(Option 7) This acute onset suggests pneumococcal pneumonia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-tb.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-tb.svg\" alt=\"Flow chart from inhaled droplet nuclei to a granuloma, latent infection or active disease\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From inhalation to latent infection or active disease.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> TB is slow: weeks of cough, sweats and weight loss. Anything that starts within hours is a distractor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/mycobacteria/tuberculosis-tb\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tuberculosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785030000030",
+  "title": "Unit 3 SATA 30: Latent tuberculosis infection",
+  "course": "NURS 1021",
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u3_sata",
+   "order": 30,
+   "outcome": "Pulmonary tuberculosis"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary tuberculosis). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is caring for a client with latent tuberculosis infection.",
+     "stem": "Which of the following statements about this stage are accurate? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "The chest radiograph shows a cavity in an upper lobe.",
+       "correct": false
+      },
+      {
+       "text": "The client cannot transmit the infection to others.",
+       "correct": true
+      },
+      {
+       "text": "The tuberculin skin test or interferon-gamma release assay is usually positive.",
+       "correct": true
+      },
+      {
+       "text": "The infection can become active disease years later.",
+       "correct": true
+      },
+      {
+       "text": "The client has no symptoms.",
+       "correct": true
+      },
+      {
+       "text": "The sputum culture grows Mycobacterium tuberculosis.",
+       "correct": false
+      },
+      {
+       "text": "The bacilli have been eliminated from the body.",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Most people who are infected with TB never develop the disease: the lifetime risk is about <b>5% to 15%</b>. The Canadian Tuberculosis Standards call this stage “TB infection”, as distinct from “TB disease”.</p><p><b>Correct</b></p><ul><li>(Option 2) The bacilli are enclosed and are not present in the sputum.</li><li>(Option 3) Sensitized T lymphocytes react to TB antigens. These tests show infection, but not whether it is active.</li><li>(Option 4) Living bacilli remain in the body. Reactivation is most likely within 2 years or when cellular immunity declines.</li><li>(Option 5) The immune system contains the bacilli within granulomas.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A cavity indicates <b>active</b> disease. In latent infection the radiograph is normal or shows an old scar.</li><li>(Option 6) A positive culture proves active disease.</li><li>(Option 7) They are dormant but alive.</li></ul><p class=\"rationale-table-title\"><b>Latent infection or active disease?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Latent TB infection</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Active TB disease</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cough, night sweats, weight loss, fever</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin test or IGRA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually positive, but can be negative</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or old scar</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infiltrate or cavity, often in the apex</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sputum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often positive</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Contagious</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes, airborne</td></tr></tbody></table><p class=\"rationale-table-note\">Secondary prevention: testing of close contacts and of other people at high risk.</p><p class=\"rationale-table-title\"><b>Who reactivates? HIDES</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>HIV infection</b><br>The strongest risk factor</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immunosuppression</b><br>Transplantation, TNF inhibitors, corticosteroids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diabetes and dialysis</b><br>T lymphocyte function is impaired</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Extremes of age, malnutrition</b><br>Cellular immunity is weak</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Silicosis and smoking</b><br>Alveolar macrophages are damaged</td></tr></tbody></table><p class=\"rationale-table-note\">The bacilli HIDE until immunity falls.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Latent = asleep, locked in, not contagious. Any option that describes damage or spread belongs to active disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/mycobacteria/tuberculosis-tb\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tuberculosis</a></p>"
+    }
+   }
+  ]
+ }
+]
