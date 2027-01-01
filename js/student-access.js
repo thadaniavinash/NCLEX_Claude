@@ -49,8 +49,8 @@ async function loadAccessSettings(force) {
 
 // The list of labs comes from the labs site, so only the pages that show it wait for it.
 async function loadAccessLabs() {
-  if (accessState.labs) return;
-  try { accessState.labs = await Platform.loadLabs(); } catch (e) { accessState.labs = null; }
+  if (!accessState.labs) { try { accessState.labs = await Platform.loadLabs(); } catch (e) { accessState.labs = null; } }
+  accessState.labsAsked = true;
 }
 
 function canSaveAccess() {
@@ -174,7 +174,7 @@ async function renderAccessPage() {
       <section aria-labelledby="access-preview-title">
         <h2 class="app-card-title" id="access-preview-title">What students see now</h2>
         <div class="access-preview">
-          <strong>Virtual Experiential Learning for Nurses</strong>
+          <strong>${escapeHTML(APP_NAME)}</strong>
           <span class="access-preview-code">Code or link from your instructor<i></i></span>
           ${accessState.status === 'unreachable' ? '<p>Only the code box.</p>' : on.length ? `<div>${on.map((a, i) => `<span class="${i ? '' : 'first'}">${nameOf(a.id)}</span>`).join('')}</div>` : '<p>No app is on, so students see only the code box.</p>'}
         </div>
@@ -193,8 +193,10 @@ async function onAccessClick(e) {
   if (action === 'qr') { openShareDialog(null, { address: id, name: btn.dataset.name }); return; }
   if (action === 'app') {
     await saveAccessChange(s => { s.appsChosen = true; const a = s.apps.find(x => x.id === id); a.on = !(btn.getAttribute('aria-checked') === 'true'); });
-    await renderAccessPage(); again(); return;
+    if (currentShellView() === 'overview') drawAppsPanel(); else await renderAccessPage();
+    again(); return;
   }
+  if (action === 'app-share') { shareApp(id); return; }
   if (action === 'up' || action === 'down') {
     await saveAccessChange(s => {
       s.appsChosen = true;
@@ -223,6 +225,14 @@ async function onAccessClick(e) {
     const ref = LAB_REFERENCE_RANGES.find(r => r.labref === id);
     openShareDialog(null, { title: all ? 'Lab values, the whole list' : ref.name, kind: 'Lab values', code: Platform.code('V', id) });
   }
+}
+
+// The address of one app, whether or not it is switched on.
+function shareApp(id) {
+  const name = Platform.APPS.find(a => a.id === id).name;
+  const a = accessState.settings.apps.find(x => x.id === id);
+  openShareDialog(null, { name, address: SiteBar.appUrl(id).replace(Platform.HOME, Platform.PUBLIC_HOME),
+    note: a.on ? '' : `${name} is off for students. Until you switch it on, this address asks them for a code from you.` });
 }
 
 /* ---------- Virtual labs ---------- */
@@ -322,7 +332,7 @@ function renderValuesPage() {
 }
 
 function initStudentAccessEvents() {
-  ['access-view', 'labs-view', 'values-view'].forEach(id => document.getElementById(id).addEventListener('click', onAccessClick));
+  ['overview-view', 'access-view', 'labs-view', 'values-view'].forEach(id => document.getElementById(id).addEventListener('click', onAccessClick));
   document.getElementById('labs-view').addEventListener('submit', onLabEditSubmit);
   document.getElementById('values-view').addEventListener('input', e => {
     if (e.target.id === 'value-search') { accessState.valueSearch = e.target.value; renderValueResults(); }

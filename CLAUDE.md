@@ -367,7 +367,10 @@ lab, and one authoring site for everything. Plan and mock-ups approved by the us
 - **One sign-in for all tabs** (`Platform.author`, js/platform.js; js/auth.js uses it): tokens stay in each tab's sessionStorage and pass between open tabs over a BroadcastChannel,
   **never localStorage** (classroom computers): closing all tabs signs out. localStorage holds only the marker `cjl_author_here`. Renewal is one tab at a time (`navigator.locks`); signing out reaches every tab.
   So a student link opened in the author's browser is a preview; to see exactly what a student gets, use a private window.
-- Plan agreed with the user: step 1 (this) done; 2 = Apps panel on the Overview and a grouped studio menu; 3 = short addresses `/nclex/`, `/ehr/`, `/labs/`, `/lab-values/`; 4 = the user decides about the old `/NCLEX/` and `/3D_Muscle_Labelling/` sites.
+- **Studio Overview and menu (step 2, 1 Jan 2027).** The Overview starts with an Apps panel (`renderAppsPanel` in js/overview.js): a card per app with its On/Off switch (the same setting as Student access),
+  Open, Share (`shareApp`: the app's public address and QR, with a note when it is off) and Manage (its studio page). The menu is grouped: Overview; Content (Question bank, To review, EHR scenarios, Virtual labs,
+  Lab values); Classroom (Question sets, EHR submissions = `ehr/?review=1`); Students (Student access). A new studio page goes in one of these groups (`.app-nav-group` in index.html); phones show one row without headings.
+- Plan agreed with the user: steps 1 and 2 done; 3 = short addresses `/nclex/`, `/ehr/`, `/labs/`, `/lab-values/`; 4 = the user decides about the old `/NCLEX/` and `/3D_Muscle_Labelling/` sites.
 - Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
   and no description on the landing page; each app described as a whole.
 - Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's

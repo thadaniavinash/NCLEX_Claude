@@ -224,7 +224,10 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
     check('landing: labs by chapter', (await student.$$('.lab')).length >= 7 && await student.isHidden('#panel-nclex'));
     const broken = await student.$$eval('#panel-labs a', l => l.map(a => a.href));
     for (const u of broken) { const r = await student.request.get(u); if (!r.ok()) check(`landing link ${u}`, false); }
-    const pics = await student.$$eval('#panel-labs img', l => l.every(i => i.complete && i.naturalWidth > 0));
+    const pics = await student.$$eval('#panel-labs img', l => Promise.all(l.map(i => {
+      i.loading = 'eager';
+      return i.complete || new Promise(done => { i.onload = i.onerror = done; setTimeout(done, 8000); });
+    })).then(() => l.every(i => i.complete && i.naturalWidth > 0)));
     check('landing: every lab link and picture works', pics);
     await student.reload();
     check('landing: the open tab survives Back and reload', (await tabs()).includes('labs*'));
@@ -310,12 +313,30 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   await studio.waitForSelector('#overview-view.active');
   check('signing in once also signs in the other open tab', await waitingTab.waitForSelector('#overview-view.active').then(() => true, () => false));
   check('studio: the menu lists every app, and marks those switched off', (await studio.$$('.sb-menu a')).length === 6 && (await studio.$$('.sb-off')).length === 3);
+  /* The studio's Overview: one card per app; and the grouped menu */
+  const card = name => studio.locator(`.overview-app[aria-label="${name}"]`);
+  await studio.waitForFunction(() => document.querySelectorAll('.overview-app').length === 4 && !/Counting/.test(document.getElementById('overview-apps').textContent));
+  check('Overview: a card per app, with its state and counts', /On for students/.test(await card('NCLEX prep').textContent()) && /Off for students/.test(await card('Virtual labs').textContent()) && /2 of 2 labs/.test(await card('Virtual labs').textContent()) && /scenarios shown/.test(await card('Simulated EHR').textContent()));
+  await card('Virtual labs').getByRole('switch').click();
+  await studio.waitForFunction(() => /Saved/.test(document.querySelector('#overview-apps .access-saved').textContent));
+  check('Overview: the switch saves, and only that app changes', db.row.value.apps.filter(a => a.on).map(a => a.id).join() === 'nclex,labs' && /On for students/.test(await card('Virtual labs').textContent()));
+  await card('Simulated EHR').getByRole('button', { name: 'Share Simulated EHR' }).click();
+  const shared = await studio.textContent('#share-dialog');
+  check('Overview: Share gives the public address, and says when the app is off', shared.includes('thadaniavinash.github.io/NCLEX_Claude/ehr') && /off for students/.test(shared), shared.slice(0, 200));
+  await studio.keyboard.press('Escape');
+  check('Overview: Open leads to the app', (await card('Simulated EHR').getByRole('link').getAttribute('href')).endsWith('/ehr/'));
+  await card('Simulated EHR').getByRole('button', { name: 'Manage Simulated EHR' }).click();
+  check('Overview: the last button opens the app\'s studio page', await studio.isVisible('#ehr-view.active'));
+  check('menu: three named groups', (await studio.$$eval('.app-nav-heading', l => l.map(x => x.textContent).join())) === 'Content,Classroom,Students');
+  check('menu: EHR submissions opens the review page', await studio.getAttribute('.app-nav-group a', 'href') === 'ehr/?review=1');
+  await studio.click('[data-nav=overview]');
   const ehrTab = await tab(`${BASE}/ehr/`);
   check('a new tab of another app is signed in', await ehrTab.evaluate(() => isAdminLoggedIn) && /Back to studio/.test(await ehrTab.textContent('#site-top-actions')));
   check('no tokens outside the tabs', await ehrTab.evaluate(() => !Object.values({ ...localStorage }).some(v => v.includes('admin-token'))));
   const renewed = await studio.evaluate(async () => { authSession.expires_at = Date.now() - 1; return !!(await getAdminAccessToken()); });
   await studio.waitForTimeout(200);
   check('a renewed sign-in reaches the other tabs', renewed && await ehrTab.evaluate(() => authSession.expires_at) === await studio.evaluate(() => authSession.expires_at));
+  settings(off('labs', 'values', 'ehr'));
   if (ROOT) {
     const rootStudio = await tab(`${ROOT}/NCLEX_Claude/index.html?studio`);
     await rootStudio.fill('#signin-email', 'admin@example.com');

@@ -52,12 +52,13 @@ async function loadEhrScenarios(force) {
     try {
       const res = await fetch(`${EHR_SITE_DIR}scenarios/index.json`, { cache: 'no-cache' });
       const index = res.ok ? await res.json() : [];
-      for (const entry of index) {
+      const read = await Promise.all(index.map(async entry => {
         try {
           const r = await fetch(`${EHR_SITE_DIR}scenarios/${entry.file}`, { cache: 'no-cache' });
-          if (r.ok) files.push({ id: entry.id, file: entry.file, data: await r.json() });
-        } catch (e) { /* a missing file is left out */ }
-      }
+          return r.ok ? { id: entry.id, file: entry.file, data: await r.json() } : null;
+        } catch (e) { return null; } // a missing file is left out
+      }));
+      files.push(...read.filter(Boolean));
     } catch (e) { /* no index */ }
     ehrStudio.files = files;
     ehrStudio.tableMissing = false;

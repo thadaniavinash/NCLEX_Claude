@@ -110,5 +110,7 @@ window.SiteBar = (function () {
     if (P) { go(); P.author.onChange(what => { if (what !== 'renewed') go(); }); }
   }
 
-  return { LOGO, mount, studioUrl };
+  const appUrl = app => PLACES[app].url;
+
+  return { LOGO, mount, studioUrl, appUrl };
 })();
