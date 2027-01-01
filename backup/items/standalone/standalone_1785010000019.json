@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000019",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 19,
+    "outcome": "Iron deficiency anemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 19: Primary prevention of iron deficiency",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are examples of primary prevention? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Measuring ferritin in an asymptomatic client with heavy menstrual bleeding",
+            "correct": false
+          },
+          {
+            "text": "Limiting a toddler to 750 mL of cow’s milk a day",
+            "correct": true
+          },
+          {
+            "text": "Receiving a red blood cell transfusion for severe anemia",
+            "correct": false
+          },
+          {
+            "text": "Offering iron-rich foods to an infant from about 6 months of age",
+            "correct": true
+          },
+          {
+            "text": "Taking a prenatal vitamin that contains iron during pregnancy",
+            "correct": true
+          },
+          {
+            "text": "Taking iron tablets for confirmed iron deficiency anemia",
+            "correct": false
+          },
+          {
+            "text": "Eating lentils together with red peppers or oranges",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the levels of prevention for iron deficiency anemia.",
+        "explanation": "<p><b>Primary</b> prevention stops a disease from developing. <b>Secondary</b> prevention finds it early through screening. <b>Tertiary</b> prevention treats established disease and limits complications.</p><p><b>Correct</b></p><ul><li>(Option 2) More than this displaces iron-rich foods and reduces iron absorption.</li><li>(Option 4) Iron stores from birth are nearly used up by 6 months. Meat and iron-fortified cereal prevent a deficiency.</li><li>(Option 5) It meets the increased need before a deficiency develops.</li><li>(Option 7) Vitamin C increases the absorption of non-heme (plant) iron.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>secondary</b> prevention: it detects a deficiency early, before manifestations appear.</li><li>(Option 3) This treats established disease and limits its complications (<b>tertiary</b> level).</li><li>(Option 6) The disease is already present: this is treatment.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention: iron deficiency</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Purpose</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent it</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron-rich diet with vitamin C, prenatal vitamin with iron, iron-rich first foods</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Find it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemoglobin and ferritin screening in pregnancy or with menorrhagia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Treat it, limit harm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron replacement, transfusion, treatment of the source of bleeding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is the client well, being tested, or already ill?” Well = primary, being tested = secondary, already ill = tertiary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Iron deficiency anemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

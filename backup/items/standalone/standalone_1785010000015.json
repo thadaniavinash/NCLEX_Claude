@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785010000015",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 15,
+    "outcome": "Anemia related to vitamin B12 or folate deficiency"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 15: Vitamin B12 deficiency: hallmark findings",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pale skin with a slight yellow tinge",
+            "correct": true
+          },
+          {
+            "text": "Spoon-shaped nails",
+            "correct": false
+          },
+          {
+            "text": "Craving for ice",
+            "correct": false
+          },
+          {
+            "text": "Paresthesia in the feet and hands",
+            "correct": true
+          },
+          {
+            "text": "Memory impairment and irritability",
+            "correct": true
+          },
+          {
+            "text": "Unsteady gait that is worse in the dark",
+            "correct": true
+          },
+          {
+            "text": "Smooth, beefy red tongue",
+            "correct": true
+          },
+          {
+            "text": "Decreased vibration sense in the feet",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with anemia due to long-standing vitamin B12 deficiency.",
+        "explanation": "<p>Vitamin B12 is needed for <b>DNA synthesis</b> and to maintain <b>myelin</b>. Deficiency therefore causes megaloblastic anemia and glossitis, and also neurological damage that can become permanent.</p><p><b>Correct</b></p><ul><li>(Option 1) Anemia causes the pallor. Early destruction of large, defective cells raises the bilirubin.</li><li>(Option 4) Damaged myelin of the peripheral nerves causes symmetrical numbness and tingling. It may appear before the anemia.</li><li>(Option 5) Vitamin B12 deficiency also affects the brain.</li><li>(Option 6) Loss of proprioception causes sensory ataxia. In the dark, vision can no longer compensate.</li><li>(Option 7) Glossitis occurs because the rapidly dividing cells of the tongue need vitamin B12 to make DNA.</li><li>(Option 8) The posterior columns of the spinal cord lose their myelin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Koilonychia is characteristic of iron deficiency.</li><li>(Option 3) Pica, including the craving for ice, is characteristic of iron deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/b12-body.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/b12-body.svg\" alt=\"Body map of the clinical manifestations of vitamin B12 deficiency: glossitis, pallor with a yellow tinge, paresthesia, memory impairment, loss of proprioception, ataxia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Blood, tongue and nerves: the three places to look.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Vitamin B12 = blood, tongue and <b>nerves</b>. Any myelin-related finding in the options belongs in the answer. Do not be put off by many correct options.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Anemia related to vitamin B12 or folate deficiency). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

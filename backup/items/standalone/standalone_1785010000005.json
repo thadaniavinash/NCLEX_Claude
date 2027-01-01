@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000005",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 5,
+    "outcome": "Hemophilia A and B"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 5: Inheritance of hemophilia A",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about the inheritance of hemophilia A are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hemophilia A can occur without a family history.",
+            "correct": true
+          },
+          {
+            "text": "Each son has a 50% chance of having hemophilia A.",
+            "correct": true
+          },
+          {
+            "text": "All daughters will have severe hemophilia A.",
+            "correct": false
+          },
+          {
+            "text": "Each daughter has a 50% chance of being a carrier.",
+            "correct": true
+          },
+          {
+            "text": "The affected gene is located on the X chromosome.",
+            "correct": true
+          },
+          {
+            "text": "If the first son is affected, the next son will not be.",
+            "correct": false
+          },
+          {
+            "text": "The unaffected father can pass hemophilia A to a son.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a pregnant client who is a carrier of hemophilia A. The other parent does not have hemophilia.",
+        "explanation": "<p>Hemophilia A and B are <b>X-linked recessive</b> disorders. Females are usually carriers and males are usually affected.</p><p><b>Correct</b></p><ul><li>(Option 1) A new (spontaneous) variant accounts for many cases, so a negative family history does not exclude hemophilia.</li><li>(Option 2) A son receives one of the carrier’s two X chromosomes. If it carries the variant, no second X can compensate.</li><li>(Option 4) A daughter always receives a normal X from the unaffected father and may receive the variant X from the mother.</li><li>(Option 5) The genes for factor VIII and factor IX are both on the X chromosome, so hemophilia A and B are both X-linked recessive.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) A daughter would need the variant on both X chromosomes, which requires an affected father. Some carriers do have low factor levels and mild bleeding.</li><li>(Option 6) The risk is the same, 50%, for every son.</li><li>(Option 7) A son receives the father’s Y chromosome, so father-to-son transmission does not occur.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/u3-xlinked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/u3-xlinked.svg\" alt=\"Punnett square of a carrier mother and an unaffected father: each daughter has a 50% chance of being a carrier, each son a 50% chance of being affected\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">X-linked recessive inheritance: carrier mother, unaffected father.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the Punnett square before reading the options. Reject any option with “all” and any option in which one pregnancy changes the risk of the next.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemophilia A and B). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785010000024",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 24,
+    "outcome": "Hemolytic disease of the newborn"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 24: Risk factors for Rh hemolytic disease",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following pregnancies are at risk for Rh hemolytic disease of the newborn? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Rh-negative client carrying an Rh-negative fetus",
+            "correct": false
+          },
+          {
+            "text": "Rh-negative client, second pregnancy, no Rh immune globulin after the first Rh-positive birth",
+            "correct": true
+          },
+          {
+            "text": "Rh-positive client, second pregnancy",
+            "correct": false
+          },
+          {
+            "text": "Rh-negative client, first pregnancy, negative antibody screen, Rh immune globulin given at 28 weeks",
+            "correct": false
+          },
+          {
+            "text": "Rh-negative client with a miscarriage at 14 weeks last year and no Rh immune globulin",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the prenatal records of clients. Each client is carrying an Rh-positive fetus unless stated otherwise.",
+        "explanation": "<p>Rh hemolytic disease requires an <b>Rh-negative mother who is already sensitized</b> and an <b>Rh-positive fetus</b>. The first exposure forms the antibodies; the next Rh-positive fetus is harmed. ABO and other blood group antibodies can also cause hemolytic disease, usually milder with ABO.</p><p><b>Correct</b></p><ul><li>(Option 2) The first birth exposed the client to Rh-positive cells. The antibodies now cross the placenta and destroy the red blood cells of the second fetus.</li><li>(Option 5) Fetal blood can enter the maternal circulation during a miscarriage, abortion, abdominal trauma or amniocentesis, and cause sensitization.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The fetal red blood cells have no Rh antigen for the antibodies to attack.</li><li>(Option 3) An Rh-positive client already has the Rh antigen and does not form antibodies against it.</li><li>(Option 4) There is no sign of sensitization, and prophylaxis was given on time.</li></ul><p class=\"rationale-table-title\"><b>Preventing Rh hemolytic disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rh immune globulin for an Rh-negative client at about 28 weeks, within 72 hours after the birth of an Rh-positive newborn, and after a miscarriage, bleeding or amniocentesis: it prevents antibodies from forming</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood group, Rh type and antibody screen at the first prenatal visit: finds clients at risk or already sensitized</td></tr></tbody></table><p class=\"rationale-table-note\">Mother MINUS, baby PLUS, and a PREVIOUS exposure: all three are needed.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check three things in each option: mother Rh-negative, fetus Rh-positive, earlier exposure without protection. If one is missing, the option is wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemolytic disease of the newborn). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

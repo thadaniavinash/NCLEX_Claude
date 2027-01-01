@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000004",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 4,
+    "outcome": "Hemophilia A and B"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 4: Severe hemophilia A in a toddler",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Swollen, painful knee without a known injury",
+            "correct": true
+          },
+          {
+            "text": "History of prolonged bleeding after circumcision",
+            "correct": true
+          },
+          {
+            "text": "Petechiae over the chest and abdomen",
+            "correct": false
+          },
+          {
+            "text": "Thigh swelling with refusal to bear weight",
+            "correct": true
+          },
+          {
+            "text": "Prolonged bleeding from a cut inside the lip",
+            "correct": true
+          },
+          {
+            "text": "Large hematoma on the forehead after a minor fall",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae and an enlarged spleen",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing an 18-month-old client with severe hemophilia A who has started to walk.",
+        "explanation": "<p>In hemophilia A, factor VIII is deficient and too little fibrin forms. The platelet plug is normal but weak, so bleeding is <b>deep, prolonged or delayed</b>. With less than 1% of normal factor activity, bleeding is spontaneous.</p><p><b>Correct</b></p><ul><li>(Option 1) Spontaneous hemarthrosis is the <b>hallmark</b> of severe hemophilia. It often begins when the child starts to walk.</li><li>(Option 2) In severe hemophilia, bleeding usually begins soon after birth, for example at circumcision.</li><li>(Option 4) Bleeding into a large muscle causes pain, swelling and loss of function.</li><li>(Option 5) A small cut keeps bleeding, or starts again hours later, because no stable fibrin clot forms.</li><li>(Option 6) Minor trauma causes large, deep hematomas because the platelet plug is not stabilized by fibrin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Petechiae indicate a platelet problem. Platelet number and function are normal in hemophilia.</li><li>(Option 7) Jaundice and splenomegaly suggest a hemolytic disorder such as thalassemia major.</li></ul><p class=\"rationale-table-title\"><b>Less factor, less trauma needed</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Severity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Factor VIII or IX activity</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical bleeding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 1%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spontaneous: joints and muscles, from infancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">1% to 5%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After minimal trauma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More than 5%, up to 49%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">After surgery or tooth extraction</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia A = factor VIII (eight). Hemophilia B = factor IX: B comes after A, nine comes after eight. The manifestations are identical.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Hemophilia bleeds into the “big spaces”: joints and muscles. If petechiae are among the options, they belong to platelets.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemophilia A and B). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

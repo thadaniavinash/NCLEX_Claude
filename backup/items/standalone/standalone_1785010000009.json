@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000009",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 9,
+    "outcome": "Disseminated intravascular coagulation (DIC)"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 9: Thrombosis or hemorrhage in DIC",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings most likely result from thrombosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Black, gangrenous areas on the toes",
+            "correct": true
+          },
+          {
+            "text": "Ecchymoses around injection sites",
+            "correct": false
+          },
+          {
+            "text": "Bleeding from the gums",
+            "correct": false
+          },
+          {
+            "text": "Oliguria with a rising serum creatinine",
+            "correct": true
+          },
+          {
+            "text": "Blood-tinged urine",
+            "correct": false
+          },
+          {
+            "text": "Black, tarry stools",
+            "correct": false
+          },
+          {
+            "text": "Cold, cyanotic fingertips",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with sepsis and disseminated intravascular coagulation (DIC). The nurse reviews which findings are due to thrombosis and which are due to hemorrhage.",
+        "explanation": "<p>The manifestations of DIC fall into two groups. <b>Thrombosis starves organs of blood</b> (ischemia and organ failure). <b>Hemorrhage follows</b> when platelets, fibrinogen and other factors have been consumed.</p><p><b>Correct</b></p><ul><li>(Option 1) Prolonged occlusion of the skin vessels causes necrosis.</li><li>(Option 4) Microthrombi in the glomerular capillaries reduce filtration. Hypotension in sepsis can add to the injury.</li><li>(Option 7) Microthrombi occlude the digital vessels (acrocyanosis).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Blood leaks into the skin because platelets and coagulation factors are depleted.</li><li>(Option 3) Mucosal bleeding results from the consumption of platelets.</li><li>(Option 5) Hematuria is a sign of hemorrhage.</li><li>(Option 6) Melena indicates hemorrhage in the gastrointestinal tract.</li></ul><p class=\"rationale-table-title\"><b>DIC: two groups of manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Thrombosis</b><br>tissue without blood</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemorrhage</b><br>blood outside the vessels</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: cyanotic digits, gangrene</li><li>Kidneys: oliguria</li><li>Brain: confusion, ischemic stroke</li><li>Lungs: dyspnea, hypoxemia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Skin: petechiae, ecchymoses, oozing sites</li><li>Urinary tract: hematuria</li><li>Brain: intracranial hemorrhage</li><li>GI tract: melena, hematemesis</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “is blood escaping, or is tissue starving?” Escaping blood is hemorrhage; cold, cyanotic or failing tissue is thrombosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Disseminated intravascular coagulation (DIC)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000018",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 18,
+    "outcome": "Iron deficiency anemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 18: Severe iron deficiency: hallmark findings",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Cracks at the corners of the mouth",
+            "correct": true
+          },
+          {
+            "text": "Jaundice and an enlarged spleen",
+            "correct": false
+          },
+          {
+            "text": "Petechiae on the ankles",
+            "correct": false
+          },
+          {
+            "text": "Urge to move the legs at rest",
+            "correct": true
+          },
+          {
+            "text": "Loss of position sense in the toes",
+            "correct": false
+          },
+          {
+            "text": "Frequent chewing of ice",
+            "correct": true
+          },
+          {
+            "text": "Thin, concave nails",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with severe, long-standing iron deficiency anemia.",
+        "explanation": "<p>Without iron, hemoglobin cannot be made, so the red blood cells are small and pale (<b>microcytic, hypochromic</b>). When deficiency is severe, iron-containing enzymes also fail, which affects the nails, the mouth and the tongue. Fatigue, pallor and dyspnea on exertion occur as in every anemia.</p><p><b>Correct</b></p><ul><li>(Option 1) Angular cheilitis occurs because epithelial cells need iron-containing enzymes to renew themselves.</li><li>(Option 4) Restless legs syndrome is associated with low iron stores.</li><li>(Option 6) Pica is a craving for ice or nonfood substances such as dirt or starch. The craving for ice (pagophagia) is very characteristic of iron deficiency.</li><li>(Option 7) Koilonychia (spoon-shaped nails) is a hallmark of severe iron deficiency.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These indicate hemolysis, as in thalassemia major or sickle cell disease in a child.</li><li>(Option 3) These indicate thrombocytopenia, as in aplastic anemia.</li><li>(Option 5) This indicates vitamin B12 deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/iron-deficiency.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/iron-deficiency.svg\" alt=\"Body map of the clinical manifestations of iron deficiency anemia: pagophagia, glossitis, angular cheilitis, koilonychia, conjunctival pallor, tachycardia, restless legs\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The hallmark findings: ice, mouth, nails and legs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Pallor and fatigue only say “anemia”. The unusual findings (ice, spoon nails, cracked lips) say “iron”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Iron Deficiency Anemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Iron deficiency anemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

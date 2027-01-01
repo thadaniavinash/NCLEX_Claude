@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785010000021",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 21,
+    "outcome": "Thalassemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 21: Inheritance and screening of beta-thalassemia",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about beta-thalassemia are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Each pregnancy has a 25% chance of resulting in a child with thalassemia major.",
+            "correct": true
+          },
+          {
+            "text": "It is more common in people of Mediterranean, Middle Eastern or Asian ancestry.",
+            "correct": true
+          },
+          {
+            "text": "People with the trait usually have no symptoms.",
+            "correct": true
+          },
+          {
+            "text": "Sons are affected more often than daughters.",
+            "correct": false
+          },
+          {
+            "text": "Carrier screening can identify parents at risk before pregnancy.",
+            "correct": true
+          },
+          {
+            "text": "It is caused by a diet low in iron.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for two parents who both have beta-thalassemia trait and are planning a pregnancy.",
+        "explanation": "<p>Beta-thalassemia is an <b>autosomal recessive</b> disorder of hemoglobin production. Two affected genes cause severe disease (major); one affected gene causes the trait (minor).</p><p><b>Correct</b></p><ul><li>(Option 1) In autosomal recessive inheritance, each child of two carriers has a 25% chance of being affected, 50% of being a carrier and 25% of being unaffected.</li><li>(Option 2) Ancestry is the main risk factor and guides who is offered screening.</li><li>(Option 3) One working beta-globin gene is enough. The usual finding is a mild microcytic anemia.</li><li>(Option 5) A complete blood count and hemoglobin analysis detect most carriers of beta-thalassemia, so parents can receive genetic counselling.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The gene is on chromosome 11, not on a sex chromosome, so both sexes are affected equally.</li><li>(Option 6) Thalassemia is inherited. Both conditions cause microcytic anemia, which is why they are confused.</li></ul><p class=\"rationale-table-title\"><b>Inheritance of the Unit 1 disorders</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Risk for each child</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemophilia A and B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">X-linked recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Carrier mother: 50% of sons affected, 50% of daughters carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Beta-thalassemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sickle cell disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autosomal recessive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two carriers: 25% affected, 50% carriers</td></tr></tbody></table><p class=\"rationale-table-note\">Hemophilia is on the X. Hemoglobin disorders are not.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> First decide the pattern of inheritance. “More often in sons” fits only an X-linked disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Thalassemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

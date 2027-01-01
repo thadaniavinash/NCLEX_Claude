@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000002",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 2,
+    "outcome": "Hemostasis, coagulation and patterns of bleeding"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 2: Naming bleeding manifestations",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clinical manifestations are described correctly? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Menorrhagia: excessive menstrual bleeding",
+            "correct": true
+          },
+          {
+            "text": "Melena: black, tarry stools",
+            "correct": true
+          },
+          {
+            "text": "Hematuria: blood in the stool",
+            "correct": false
+          },
+          {
+            "text": "Ecchymosis: a raised lesion that blanches with pressure",
+            "correct": false
+          },
+          {
+            "text": "Hemoptysis: vomiting of blood",
+            "correct": false
+          },
+          {
+            "text": "Petechiae: flat, pinpoint red or purple spots that do not blanch",
+            "correct": true
+          },
+          {
+            "text": "Hemarthrosis: bleeding into a joint",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing terms used to document bleeding.",
+        "explanation": "<p>The size, the depth and the site of the bleeding give each manifestation its name, and the name points to the cause.</p><p><b>Correct</b></p><ul><li>(Option 1) It is a frequent cause of iron deficiency anemia and may be the first sign of a bleeding disorder.</li><li>(Option 2) Hemoglobin is digested on its way through the intestine. Melena usually indicates <b>upper</b> gastrointestinal bleeding.</li><li>(Option 6) Blood has left the capillary, so pressing on the spot does not make it fade.</li><li>(Option 7) This is the hallmark of severe hemophilia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hematuria is blood in the urine. Bright red blood passed from the rectum is hematochezia.</li><li>(Option 4) An ecchymosis (bruise) is a flat, larger area of bleeding into the skin and does not blanch. A raised collection of blood is a hematoma.</li><li>(Option 5) Hemoptysis is coughing up blood from the respiratory tract. Vomiting blood is hematemesis.</li></ul><p class=\"rationale-table-title\"><b>Look-alike bleeding terms</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What it means</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Do not confuse with</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoptysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood coughed up (respiratory tract)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematemesis: blood vomited (upper GI tract)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Melena</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Black, tarry stool (usually upper GI)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematochezia: bright red blood (usually lower GI)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Petechiae</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pinpoint, 1 to 2 mm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ecchymosis: a larger bruise</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematoma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Raised collection of blood in the tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemarthrosis: blood in a joint</td></tr></tbody></table><p class=\"rationale-table-note\">hemo-PTYSIS: think “spit”. hemat-EMESIS: vomit.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read each option as two halves, the term and the definition. Both halves have to be right.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemostasis, coagulation and patterns of bleeding). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

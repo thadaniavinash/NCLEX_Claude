@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785010000007",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 7,
+    "outcome": "Disseminated intravascular coagulation (DIC)"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 7: Risk factors for DIC",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk for disseminated intravascular coagulation (DIC)? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with beta-thalassemia trait",
+            "correct": false
+          },
+          {
+            "text": "A client with acute promyelocytic leukemia",
+            "correct": true
+          },
+          {
+            "text": "A client with multiple injuries and burns",
+            "correct": true
+          },
+          {
+            "text": "A client with gram-negative sepsis",
+            "correct": true
+          },
+          {
+            "text": "A pregnant client with placental abruption",
+            "correct": true
+          },
+          {
+            "text": "A client with an acute hemolytic transfusion reaction",
+            "correct": true
+          },
+          {
+            "text": "A client with controlled hypertension",
+            "correct": false
+          },
+          {
+            "text": "A client with iron deficiency anemia due to menorrhagia",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the health records of clients in an acute care hospital.",
+        "explanation": "<p>DIC is never a primary disease: it is always triggered by another serious condition. The common step is <b>exposure of the blood to tissue factor</b>, which activates coagulation throughout the circulation.</p><p><b>Correct</b></p><ul><li>(Option 2) Malignant cells release tissue factor. Adenocarcinomas (for example, of the pancreas) can do the same.</li><li>(Option 3) Severe tissue damage releases tissue factor into the blood.</li><li>(Option 4) Endotoxin makes monocytes and endothelial cells express tissue factor. Infection is a leading cause of DIC.</li><li>(Option 5) Placental tissue rich in tissue factor enters the maternal circulation.</li><li>(Option 6) Massive intravascular hemolysis from ABO incompatibility activates coagulation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The trait causes a mild microcytic anemia and no activation of coagulation.</li><li>(Option 7) Controlled hypertension does not expose the blood to tissue factor.</li><li>(Option 8) Chronic blood loss depletes iron, not coagulation factors.</li></ul><p class=\"rationale-table-title\"><b>Causes of DIC: STOP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sepsis and shock</b><br>For example, gram-negative bacteremia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Trauma and transfusion reaction</b><br>Major injuries, burns, ABO incompatibility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Obstetric complications</b><br>Placental abruption, amniotic fluid embolism, retained dead fetus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Proliferation (cancer)</b><br>Acute promyelocytic leukemia, adenocarcinoma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Choose the clients who are critically ill with tissue damage. Stable, chronic conditions are the distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Disseminated Intravascular Coagulation</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Disseminated intravascular coagulation (DIC)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

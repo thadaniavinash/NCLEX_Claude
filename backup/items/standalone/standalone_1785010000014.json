@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785010000014",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 14,
+    "outcome": "Anemia related to vitamin B12 or folate deficiency"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 14: Risk factors for vitamin B12 deficiency",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk for vitamin B12 deficiency? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with heavy menstrual bleeding",
+            "correct": false
+          },
+          {
+            "text": "A client who has eaten a vegan diet for 6 years without supplements",
+            "correct": true
+          },
+          {
+            "text": "A client who eats no citrus fruit but eats meat daily",
+            "correct": false
+          },
+          {
+            "text": "A client with autoantibodies against intrinsic factor",
+            "correct": true
+          },
+          {
+            "text": "A client exposed to benzene at work",
+            "correct": false
+          },
+          {
+            "text": "A client with sickle cell trait",
+            "correct": false
+          },
+          {
+            "text": "A client whose terminal ileum was removed for Crohn disease",
+            "correct": true
+          },
+          {
+            "text": "A client who had gastric bypass surgery",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health histories of clients in a primary care clinic.",
+        "explanation": "<p>Vitamin B12 has a long route: it is freed from food in the stomach, bound to <b>intrinsic factor</b> from the parietal cells, and absorbed in the terminal ileum. A problem at any step causes deficiency. Older adults with atrophic gastritis are also at risk.</p><p><b>Correct</b></p><ul><li>(Option 2) Vitamin B12 occurs naturally almost only in animal products. Body stores last for years, so the deficiency appears late.</li><li>(Option 4) This is pernicious anemia, the most common cause. Without intrinsic factor, vitamin B12 cannot be absorbed.</li><li>(Option 7) The complex of vitamin B12 and intrinsic factor is absorbed only in the terminal ileum.</li><li>(Option 8) Less intrinsic factor and gastric acid are available to free and bind vitamin B12.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Chronic blood loss causes iron deficiency.</li><li>(Option 3) Meat supplies vitamin B12. Citrus fruit is a source of vitamin C and folate.</li><li>(Option 5) Benzene is a cause of aplastic anemia.</li><li>(Option 6) The trait does not affect the intake or absorption of vitamin B12.</li></ul><p class=\"rationale-table-title\"><b>Follow vitamin B12 along its route</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What can go wrong</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1. Diet</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vegan diet without supplements</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2. Stomach</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pernicious anemia, atrophic gastritis, gastrectomy, gastric bypass</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3. Terminal ileum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crohn disease, ileal resection</td></tr></tbody></table><p class=\"rationale-table-note\">Without vitamin B12, DNA synthesis is impaired: the marrow releases few, large cells (megaloblastic anemia, MCV above 100 fL).</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trace the route diet, stomach, ileum. An option that does not interrupt the route is not a cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Megaloblastic Macrocytic Anemias</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Anemia related to vitamin B12 or folate deficiency). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

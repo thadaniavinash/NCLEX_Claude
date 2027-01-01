@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000020",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 20,
+    "outcome": "Thalassemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 20: Beta-thalassemia major in a toddler",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Petechiae on the legs",
+            "correct": false
+          },
+          {
+            "text": "Enlarged abdomen with a palpable spleen",
+            "correct": true
+          },
+          {
+            "text": "Bleeding into the knee joint",
+            "correct": false
+          },
+          {
+            "text": "Pallor and slow growth",
+            "correct": true
+          },
+          {
+            "text": "Prominent forehead and cheekbones",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae",
+            "correct": true
+          },
+          {
+            "text": "Painful swelling of the hands and feet",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 14-month-old client with untreated beta-thalassemia major.",
+        "explanation": "<p>In beta-thalassemia, too few beta-globin chains are produced. The excess <b>alpha chains</b> precipitate and destroy the red blood cells in the marrow and spleen. Manifestations of thalassemia major usually appear between 6 and 24 months of age, as fetal hemoglobin (which has no beta chains) declines.</p><p><b>Correct</b></p><ul><li>(Option 2) The spleen removes abnormal red blood cells and also produces blood cells, so it enlarges, often massively.</li><li>(Option 4) Severe chronic anemia limits the oxygen and energy available for growth.</li><li>(Option 5) The marrow expands in an attempt to make more red blood cells. The skull and facial bones widen, which is a <b>hallmark</b> of thalassemia major.</li><li>(Option 6) Hemolysis releases bilirubin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Petechiae result from thrombocytopenia, for example in aplastic anemia.</li><li>(Option 3) Hemarthrosis is the hallmark of hemophilia.</li><li>(Option 7) Dactylitis is an early manifestation of sickle cell disease.</li></ul><p class=\"rationale-table-title\"><b>From missing chains to manifestations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the nurse sees</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Little normal hemoglobin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe microcytic anemia: pallor, fatigue, slow growth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemolysis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice, gallstones, splenomegaly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The marrow expands</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Frontal bossing, prominent cheekbones, fragile bones</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Iron accumulates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Later: heart failure, cirrhosis, endocrine disorders</td></tr></tbody></table><p class=\"rationale-table-note\">FACE, SPLEEN, YELLOW: the marrow works overtime, the spleen is overloaded, the cells break down.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Bone changes plus a large spleen in a young child point to thalassemia. Pain points to sickle cell disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Thalassemias</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Thalassemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

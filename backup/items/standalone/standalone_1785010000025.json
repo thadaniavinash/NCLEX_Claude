@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000025",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 25,
+    "outcome": "Hemolytic disease of the newborn"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 25: Newborn with Rh hemolytic disease",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this condition? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pale mucous membranes",
+            "correct": true
+          },
+          {
+            "text": "Tiny white papules on the nose",
+            "correct": false
+          },
+          {
+            "text": "Enlarged liver and spleen",
+            "correct": true
+          },
+          {
+            "text": "Jaundice of the face and chest",
+            "correct": true
+          },
+          {
+            "text": "Lethargy and poor feeding",
+            "correct": true
+          },
+          {
+            "text": "Bluish hands and feet with a pink trunk",
+            "correct": false
+          },
+          {
+            "text": "Generalized edema",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 10-hour-old newborn with hemolytic disease due to Rh incompatibility.",
+        "explanation": "<p>Maternal anti-Rh antibodies (IgG) cross the placenta and destroy the fetal red blood cells. After birth the placenta no longer clears the bilirubin, so it rises quickly. Very high unconjugated bilirubin enters the brain and causes <b>kernicterus</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Maternal antibodies destroy the newborn’s red blood cells and cause anemia.</li><li>(Option 3) These organs destroy the antibody-coated cells and produce new red blood cells (extramedullary hematopoiesis).</li><li>(Option 4) Jaundice in the <b>first 24 hours</b> is the hallmark and is always pathological. The immature liver cannot conjugate the large bilirubin load.</li><li>(Option 5) These can result from anemia or be early signs of acute bilirubin encephalopathy.</li><li>(Option 7) In severe disease (hydrops fetalis), anemia causes heart failure and low albumin, and fluid leaks into the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Milia are harmless and disappear on their own.</li><li>(Option 6) Acrocyanosis is common and normal in the first day or two after birth.</li></ul><p class=\"rationale-table-title\"><b>Newborn jaundice: ask “how old?”</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolytic disease</b><br>pathological</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Physiological jaundice</b><br>expected</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears within the first 24 hours</li><li>Bilirubin rises quickly</li><li>Pallor, enlarged liver and spleen, edema</li><li>Risk of kernicterus</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Appears after 24 hours, usually on day 2 or 3</li><li>Bilirubin rises slowly and falls again</li><li>The newborn feeds well and looks well</li><li>No anemia</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Day ONE is never fun: jaundice in the first 24 hours is always pathological.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the age first. Jaundice at 10 hours is abnormal; physiological jaundice appears after 24 hours. Then remove the normal newborn findings.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemolytic Disease of the Fetus and Neonate</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemolytic disease of the newborn). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

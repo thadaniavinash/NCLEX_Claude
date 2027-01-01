@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785010000022",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 22,
+    "outcome": "Sickle cell anemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 22: Manifestations of sickle cell disease",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are manifestations of the disease? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Severe pain in the back and long bones",
+            "correct": true
+          },
+          {
+            "text": "Prolonged bleeding after a minor cut",
+            "correct": false
+          },
+          {
+            "text": "Sudden weakness on one side of the body",
+            "correct": true
+          },
+          {
+            "text": "Priapism",
+            "correct": true
+          },
+          {
+            "text": "Painful swelling of the hands and feet in an infant",
+            "correct": true
+          },
+          {
+            "text": "Ulcers around the ankles",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae",
+            "correct": true
+          },
+          {
+            "text": "Spoon-shaped nails",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the health records of clients with sickle cell disease.",
+        "explanation": "<p>Hemoglobin S polymerizes when it gives up its oxygen, and the red blood cell becomes rigid and crescent-shaped. Two processes explain every manifestation: <b>vaso-occlusion</b> (ischemia and pain) and <b>hemolysis</b> (anemia and jaundice).</p><p><b>Correct</b></p><ul><li>(Option 1) Pain from vaso-occlusion is the <b>hallmark</b>. Sickled cells block small vessels and the bone becomes ischemic.</li><li>(Option 3) Occlusion of a cerebral artery causes an ischemic stroke, which can occur even in children.</li><li>(Option 4) Sickled cells obstruct the outflow of blood from the corpora cavernosa.</li><li>(Option 5) Dactylitis (hand-foot syndrome) is often the first manifestation, from about 6 months of age as fetal hemoglobin falls.</li><li>(Option 6) Poor microcirculation leads to chronic skin ulcers.</li><li>(Option 7) Sickled cells are fragile. Chronic hemolysis raises the bilirubin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Prolonged bleeding suggests a disorder of hemostasis. Coagulation is not deficient in sickle cell disease.</li><li>(Option 8) Koilonychia is a sign of iron deficiency.</li></ul><p class=\"rationale-table-title\"><b>Two processes explain sickle cell disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Vaso-occlusion</b><br>cells block vessels</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Hemolysis</b><br>cells break</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Bone and back pain</li><li>Dactylitis</li><li>Acute chest syndrome</li><li>Stroke, priapism</li><li>Damaged, shrunken spleen: risk of infection</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Anemia: pallor, fatigue</li><li>Jaundice</li><li>Gallstones</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Sickled cells BLOCK and BREAK.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option: could a blocked vessel or a broken cell explain it? If yes, select it, even if that makes six correct answers.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Sickle cell anemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785010000003",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 3,
+    "outcome": "Hemostasis, coagulation and patterns of bleeding"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 3: Interpreting coagulation tests",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following interpretations of the results are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The results are consistent with severe hemophilia A.",
+            "correct": true
+          },
+          {
+            "text": "The results are consistent with hemophilia B.",
+            "correct": false
+          },
+          {
+            "text": "The normal platelet count makes petechiae an unlikely finding.",
+            "correct": true
+          },
+          {
+            "text": "The normal PT shows that the extrinsic pathway is intact.",
+            "correct": true
+          },
+          {
+            "text": "The results indicate disseminated intravascular coagulation (DIC).",
+            "correct": false
+          },
+          {
+            "text": "The prolonged aPTT points to a problem in the intrinsic pathway.",
+            "correct": true
+          },
+          {
+            "text": "The results show that the bleeding is caused by too few platelets.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a 24-year-old male client who has had repeated bleeding into the knees since early childhood. The nurse reviews the Laboratory Results.",
+        "explanation": "<p>Factor VIII and factor IX belong to the <b>intrinsic</b> pathway. When either is missing, only the test of that pathway, the aPTT, is prolonged. The factor levels then show which type of hemophilia it is.</p><p><b>Correct</b></p><ul><li>(Option 1) Factor VIII activity is below 1%, which defines severe hemophilia A. Repeated hemarthrosis is its hallmark.</li><li>(Option 3) Petechiae result from too few or poorly functioning platelets. This client’s primary hemostasis is normal.</li><li>(Option 4) The PT tests the extrinsic pathway (tissue factor and factor VII), which hemophilia does not affect.</li><li>(Option 6) The aPTT tests the intrinsic pathway, which contains factors VIII and IX.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) In hemophilia B, factor IX is deficient. This client’s factor IX activity is normal. The bleeding pattern alone cannot tell the two apart.</li><li>(Option 5) In acute DIC, platelets and fibrinogen are low, the PT is usually prolonged and the D-dimer is markedly elevated.</li><li>(Option 7) The platelet count is within the reference range. Joint bleeding points to a coagulation factor deficiency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/coagulation.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/coagulation.svg\" alt=\"Coagulation cascade with the tests of each pathway: aPTT for the intrinsic, PT and INR for the extrinsic, both for the common pathway\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Where each test looks. Hemophilia prolongs the aPTT only.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Place the missing factor in its pathway first. One pathway affected means one test affected; if every test is abnormal, think of DIC.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hemophilia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">240 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prothrombin time (PT)</b><br>10–14 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">12 s</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Activated partial thromboplastin time (aPTT)</b><br>22–30 s</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">82 s</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Fibrinogen</b><br>1.5–4.0 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.8 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>D-dimer</b><br>&lt; 600 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">210 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Factor VIII activity</b><br>50%–150%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Less than 1%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Factor IX activity</b><br>50%–150%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96%</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemostasis, coagulation and patterns of bleeding). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785010000013",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 13,
+    "outcome": "Anemia of chronic disease and chronic kidney disease"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 13: Anemia of chronic disease in rheumatoid arthritis",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are most likely manifestations of the anemia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Palpitations with mild activity",
+            "correct": true
+          },
+          {
+            "text": "Pale conjunctivae",
+            "correct": true
+          },
+          {
+            "text": "Symmetrical swelling of the hand joints",
+            "correct": false
+          },
+          {
+            "text": "Dizziness on exertion",
+            "correct": true
+          },
+          {
+            "text": "Morning stiffness lasting 2 hours",
+            "correct": false
+          },
+          {
+            "text": "Dyspnea when climbing stairs",
+            "correct": true
+          },
+          {
+            "text": "Firm, nontender nodules near the elbows",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a female client with rheumatoid arthritis and anemia of chronic disease. The hemoglobin is 86 g/L (reference range: 115–155 g/L).",
+        "explanation": "<p>Chronic inflammation (rheumatoid arthritis, chronic infection, cancer, heart failure) raises <b>hepcidin</b>, which locks iron in storage, and blunts erythropoietin. The manifestations are those of any anemia, added to those of the underlying disease.</p><p><b>Correct</b></p><ul><li>(Option 1) The heart rate and stroke volume increase to compensate for the lower oxygen content of the blood.</li><li>(Option 2) Less hemoglobin in the capillaries causes pallor, which is easiest to see in the conjunctivae, nail beds and palms.</li><li>(Option 4) Oxygen delivery to the brain is reduced.</li><li>(Option 6) Oxygen-carrying capacity is too low to meet the increased demand.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is the synovitis of rheumatoid arthritis.</li><li>(Option 5) Prolonged morning stiffness is caused by synovial inflammation.</li><li>(Option 7) Rheumatoid nodules are an extra-articular sign of the arthritis.</li></ul><p class=\"rationale-table-title\"><b>General manifestations of anemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Reason</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Manifestations</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Less oxygen delivered</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fatigue, weakness, dizziness, headache, difficulty concentrating, dyspnea on exertion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">The heart compensates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, palpitations, systolic flow murmur</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood diverted from the skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pallor, cold intolerance</td></tr></tbody></table><p class=\"rationale-table-note\">These occur in EVERY type of anemia. The hallmark findings (tongue, nails, nerves, spleen, pain) tell the types apart.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “would any anemic client have this?” Joint findings belong to the underlying disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Anemia of Chronic Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Anemia of chronic disease and chronic kidney disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

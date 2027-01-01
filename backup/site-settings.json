@@ -5,19 +5,19 @@
       "apps": [
         {
           "id": "nclex",
-          "on": true
+          "on": false
         },
         {
           "id": "labs",
-          "on": true
-        },
-        {
-          "id": "ehr",
-          "on": true
+          "on": false
         },
         {
           "id": "values",
-          "on": true
+          "on": false
+        },
+        {
+          "id": "ehr",
+          "on": false
         }
       ],
       "labs": {},

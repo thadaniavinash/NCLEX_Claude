@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785010000023",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 23,
+    "outcome": "Sickle cell anemia"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 23: Triggers of vaso-occlusive crisis",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk of a crisis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Dehydration",
+            "correct": true
+          },
+          {
+            "text": "Exposure to cold",
+            "correct": true
+          },
+          {
+            "text": "Annual influenza immunization",
+            "correct": false
+          },
+          {
+            "text": "Travel to a high altitude",
+            "correct": true
+          },
+          {
+            "text": "Eating foods rich in folate",
+            "correct": false
+          },
+          {
+            "text": "Respiratory infection",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing factors that can precipitate a vaso-occlusive crisis in a client with sickle cell disease.",
+        "explanation": "<p>Any factor that <b>removes oxygen</b>, <b>concentrates hemoglobin S</b> or <b>slows the blood flow</b> promotes sickling. Often no trigger is found. Avoiding triggers and preventing infection are primary prevention of a crisis.</p><p><b>Correct</b></p><ul><li>(Option 1) Water leaves the red blood cell, so hemoglobin S becomes more concentrated and polymerizes more easily.</li><li>(Option 2) Vasoconstriction slows the blood flow, so the cells lose more oxygen in the capillaries.</li><li>(Option 4) The lower oxygen pressure deoxygenates hemoglobin S.</li><li>(Option 6) Fever, inflammation and hypoxemia all promote sickling and adhesion of the cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Immunization is primary prevention: it lowers the risk of an infection that could trigger a crisis.</li><li>(Option 5) Folate supports the production of new red blood cells and does not cause sickling.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-sickle.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-sickle.svg\" alt=\"Sequence of a sickle cell crisis: trigger, chains of hemoglobin S, sickle shape, adhesion to the endothelium, ischemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From trigger to pain.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask “does this lower oxygen, dry the cell or slow the flow?” An option that prevents infection or supports red blood cell production does the opposite.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sickle Cell Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Sickle cell anemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}

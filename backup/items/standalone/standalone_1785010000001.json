@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785010000001",
+  "set": {
+    "id": "set_1021_u1_sata",
+    "order": 1,
+    "outcome": "Hemostasis, coagulation and patterns of bleeding"
+  },
+  "unit": "Unit 1 (Blood Disorders)",
+  "draft": true,
+  "title": "Unit 1 SATA 1: Bleeding pattern in thrombocytopenia",
+  "topic": "Unit 1 (Blood Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bleeding into the knee joint",
+            "correct": false
+          },
+          {
+            "text": "Black, gangrenous toes",
+            "correct": false
+          },
+          {
+            "text": "Epistaxis",
+            "correct": true
+          },
+          {
+            "text": "Heavy menstrual bleeding",
+            "correct": true
+          },
+          {
+            "text": "Bleeding from the gums",
+            "correct": true
+          },
+          {
+            "text": "Ecchymoses without known injury",
+            "correct": true
+          },
+          {
+            "text": "Deep hematoma in the thigh muscle",
+            "correct": false
+          },
+          {
+            "text": "Petechiae on the lower legs",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with bone marrow suppression. The platelet count is 14 × 10⁹/L (reference range: 130–380 × 10⁹/L).",
+        "explanation": "<p>Platelets form the first plug (primary hemostasis). When platelets are few or do not function, bleeding is <b>superficial</b>: skin and mucous membranes. The reference range of the platelet count is 130 to 380 × 10⁹/L. Spontaneous bleeding becomes likely when the count is very low.</p><p><b>Correct</b></p><ul><li>(Option 3) The nasal mucosa bleeds easily when the platelet plug cannot form.</li><li>(Option 4) Menorrhagia is another form of mucosal bleeding.</li><li>(Option 5) Mucous membranes have a dense, fragile capillary network, so gingival bleeding is typical.</li><li>(Option 6) Spontaneous bruising is common when the platelet count is very low.</li><li>(Option 8) Petechiae are the hallmark of thrombocytopenia: without enough platelets, tiny capillary leaks are not plugged.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Hemarthrosis is the hallmark of a coagulation factor deficiency such as hemophilia.</li><li>(Option 2) Gangrene results from thrombosis (for example in DIC), not from a lack of platelets.</li><li>(Option 7) Deep muscle bleeding points to a coagulation factor deficiency, not to a low platelet count.</li></ul><p class=\"rationale-table-title\"><b>Two patterns of bleeding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Platelet problem</b><br>primary hemostasis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Coagulation factor problem</b><br>secondary hemostasis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Superficial: skin and mucous membranes</li><li>Petechiae, gingival bleeding, epistaxis, menorrhagia</li><li>Example: thrombocytopenia</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Deep: joints, muscles, soft tissue</li><li>Hemarthrosis, large hematomas</li><li>Example: hemophilia A and B</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Platelets: Petechiae. Factors: joints and muscles.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option “superficial or deep?” Keep the superficial bleeding for a platelet problem and drop the joint and muscle bleeding.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Hemostasis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 1 (Blood Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 1 SATA set (learning outcome: Hemostasis, coagulation and patterns of bleeding). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2026-12-31T23:30:00.000Z"
+  },
+  "isStandalone": true
+}
