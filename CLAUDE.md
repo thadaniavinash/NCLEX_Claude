@@ -264,6 +264,8 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   **Then teaching figures as well (user request, 31 Dec 2026):** flow charts, diagrams and illustrations wherever they help remediation, "realistic and professional and not cartoon like".
   Realistic drawings use `drafts/rationales/realkit.py` (`Real`: tissue light and texture from SVG filters, `organ`, `tube`, `rbc`, `label`, `key`); files `files/rationale/real-*.svg`, flow charts
   `sa-f-*.svg`. No drawn people. `sakit.extra(id, figures)` / `finish_extra()` puts figures before the Exam strategy line of a question that already has its aid (`sa1017_1to5_figures.py`).
+  **All 182 stand-alones are done**: `sa1017_6to11.py`, `sa1021.py`, `sa_topics.py` (`aid(..., more=[table names or (svg, alt, caption)])` adds teaching figures with the memory aid) → `drafts/standalone_aids_{1017_6to11,1021,topics}_patch.json`;
+  drawings in `real_a.py` to `real_e.py` (`python3 real_b.py <function>` redraws one). Isolation precautions and their duration follow PHAC, Routine Practices and Additional Precautions, Part C, Table 5. CD4⁺ counts are written × 10⁹/L.
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
 - `figkit.py`: `flow`, `table`, `compare`, `mnemonic`, `timeline`, `chart`, the `Svg` class, and `add(case, screen, *parts)` (refuses an addition that is already there) / `done(name)`;
   `bodykit.py`: labelled body map (`bodymap`); `posekit.py`: people, faces, Punnett squares; `brainkit.py`: brain and head sections. Reuse a figure by its name before drawing a new one.

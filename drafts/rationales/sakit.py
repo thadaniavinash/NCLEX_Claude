@@ -10,10 +10,11 @@ from bodykit import P, ORG, body, bodymap, two, O, SKIN  # noqa: F401
 from posekit import punnett  # noqa: F401
 AIDS = {}
 def strategy(t): return f'<p class="rationale-strategy"><b>Exam strategy:</b> {t}</p>'
-def aid(i, name, alt, caption, tip):
+def aid(i, name, alt, caption, tip, more=()):
+    '''more = teaching figures after the memory aid: names of HTML tables, or (name, alt, caption) of drawings'''
     assert i not in AIDS, i
-    AIDS[i] = fig(name, alt, caption) + strategy(tip)
-NOTE = 'Memory aid added at the end of the rationale (one pathophysiology hook and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.'
+    AIDS[i] = fig(name, alt, caption) + ''.join(fig(*m) if isinstance(m, tuple) else fig(m, '', '') for m in more) + strategy(tip)
+NOTE = 'Learning aids added at the end of the rationale (memory aid, teaching figures and an “Exam strategy” line; every word that was there is kept): please check it. The question, the options and the answer key were not changed.'
 def finish(name, fixes=(), when='2026-12-31T20:00:00.000Z'):
     cases, single = bank.load(); by = {i['id']: i for i in single}; patch = []
     for i, new in AIDS.items():
