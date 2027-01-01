@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000006",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 6,
+    "outcome": "Gastroesophageal reflux disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 6: Manifestations of GERD",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hoarseness in the morning",
+            "correct": true
+          },
+          {
+            "text": "Retrosternal burning after meals",
+            "correct": true
+          },
+          {
+            "text": "Chronic nocturnal cough",
+            "correct": true
+          },
+          {
+            "text": "Pain in the right upper quadrant on deep inspiration",
+            "correct": false
+          },
+          {
+            "text": "Symptoms that are worse in the supine position",
+            "correct": true
+          },
+          {
+            "text": "Diarrhea that contains mucus and blood",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with gastroesophageal reflux disease (GERD).",
+        "explanation": "<p>In GERD, the lower esophageal sphincter is <b>incompetent</b> or relaxes at the wrong time. The esophagus has no thick mucous layer, so acid, pepsin and bile injure it.</p><p><b>Correct</b></p><ul><li>(Option 1) Acid irritates the vocal cords during sleep.</li><li>(Option 2) Pyrosis (heartburn) is the hallmark. Acid irritates the esophageal mucosa.</li><li>(Option 3) Acid reaches the larynx or triggers a vagal reflex in the airways.</li><li>(Option 5) Gravity no longer keeps the gastric contents in the stomach.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This describes the Murphy sign of acute cholecystitis.</li><li>(Option 6) This suggests inflammation of the colon, such as ulcerative colitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-gerd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-gerd.svg\" alt=\"Gastroesophageal junction with acid that flows from the stomach into the esophagus\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Typical symptoms arise in the esophagus. Cough, hoarseness and wheezing arise in the airway.</figcaption></figure><p class=\"rationale-table-title\"><b>Esophageal or cardiac pain?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">GERD</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Myocardial ischemia</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Quality</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burning</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pressure, tightness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Trigger</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large meal, bending, supine position</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Exertion, emotional stress</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Associated findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regurgitation, sour taste</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diaphoresis, dyspnea, pain in the arm or jaw</td></tr></tbody></table><p class=\"rationale-table-note\">The two can feel the same. Chest pain is considered cardiac until proven otherwise.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Choose findings of the esophagus <b>and</b> of the airway. Students often miss the cough and the hoarseness.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gastroesophageal Reflux Disease (GERD)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroesophageal reflux disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

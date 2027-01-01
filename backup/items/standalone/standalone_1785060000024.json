@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785060000024",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 24,
+    "outcome": "Colorectal cancer"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 24: Right-sided colon cancer",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with a tumour at this site? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A palpable mass in the right lower quadrant",
+            "correct": true
+          },
+          {
+            "text": "Early bowel obstruction",
+            "correct": false
+          },
+          {
+            "text": "Tenesmus with bright red blood on the stool",
+            "correct": false
+          },
+          {
+            "text": "The laboratory results show microcytic anemia with low iron stores",
+            "correct": true
+          },
+          {
+            "text": "Occult blood in the stool",
+            "correct": true
+          },
+          {
+            "text": "Narrow, pencil-shaped stools",
+            "correct": false
+          },
+          {
+            "text": "Fatigue and dyspnea on exertion",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the results of a 67-year-old female client with a tumour in the <b>ascending</b> colon.",
+        "explanation": "<p>The site decides the presentation. <b>Right = bleeds quietly</b>. <b>Left = obstructs</b>. <b>Rectum = bright red blood and tenesmus</b>. New iron deficiency anemia in an older adult needs an investigation of the bowel.</p><p><b>Correct</b></p><ul><li>(Option 1) The right colon is wide, so the tumour can grow large before it obstructs.</li><li>(Option 4) Hemoglobin, MCV and ferritin are all below the reference range. This is iron deficiency.</li><li>(Option 5) The tumour bleeds slowly, and the blood is mixed with liquid stool.</li><li>(Option 7) Chronic blood loss causes anemia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of the <b>left</b> colon, where the lumen is narrow and the stool is solid.</li><li>(Option 3) This is typical of <b>rectal</b> cancer.</li><li>(Option 6) This suggests a tumour of the <b>left</b> colon or rectum.</li></ul><p class=\"rationale-table-title\"><b>Site and presentation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Right colon</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Left colon</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Rectum</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lumen and stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wide, liquid stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Narrow, solid stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Storage of stool</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Occult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Streaks on or in the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bright red</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron deficiency anemia, fatigue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Change in bowel habits, colicky pain, obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tenesmus, incomplete evacuation</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-crcliver.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-crcliver.svg\" alt=\"Flow chart from the colon through the portal vein to the liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hepatomegaly may be the first sign of metastasis.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the stool. Liquid stool passes a tumour on the right. Solid stool gets stuck on the left.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/tumors-of-the-gastrointestinal-tract/colorectal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colorectal Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Mean corpuscular volume (MCV)</b><br>80–100 fL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">71 fL</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ferritin</b><br>Female: 11–307 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.2 × 10⁹/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Colorectal cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000037",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 37,
+    "outcome": "Acute viral hepatitis A, B and C"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 37: Chronic infection and markers of hepatitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A positive HBsAg test shows a current hepatitis B infection.",
+            "correct": true
+          },
+          {
+            "text": "Most adults with acute hepatitis B develop a chronic infection.",
+            "correct": false
+          },
+          {
+            "text": "A positive IgM anti-HAV test shows an acute hepatitis A infection.",
+            "correct": true
+          },
+          {
+            "text": "Most adults with acute hepatitis C develop a chronic infection.",
+            "correct": true
+          },
+          {
+            "text": "Chronic hepatitis A is the leading cause of cirrhosis.",
+            "correct": false
+          },
+          {
+            "text": "A positive anti-HBs test shows immunity to hepatitis B.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is comparing the outcomes and the serological markers of hepatitis A, B and C.",
+        "explanation": "<p><b>Antigen</b> = the virus is present. <b>Antibody</b> = the body has responded. The age at infection decides the outcome of hepatitis B: the younger the client, the higher the risk of chronic infection.</p><p><b>Correct</b></p><ul><li>(Option 1) The surface antigen is part of the virus. If it persists for more than 6 months, the infection is chronic.</li><li>(Option 3) IgM is the early antibody. IgG shows past infection or vaccination.</li><li>(Option 4) The immune system clears the virus in only a minority of clients.</li><li>(Option 6) This antibody appears after recovery or vaccination.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) About 95% of healthy adults <b>recover</b>. The risk is highest in newborns.</li><li>(Option 5) Hepatitis A never becomes chronic.</li></ul><p class=\"rationale-table-title\"><b>Hepatitis B serology</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Situation</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">HBsAg</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Anti-HBs</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Anti-HBc</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Acute infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgM)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgG)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recovered, immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgG)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vaccinated, immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td></tr></tbody></table><p class=\"rationale-table-note\">The vaccine contains only the surface antigen, so a vaccinated person has no antibody to the core.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the letters: Ag = antigen = infected now. Anti = antibody = protected (for anti-HBs).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

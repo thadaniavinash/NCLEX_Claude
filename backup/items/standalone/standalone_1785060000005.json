@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000005",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 5,
+    "outcome": "Causes of dysphagia"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 5: Esophageal dysphagia",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Chronic reflux can lead to a peptic stricture.",
+            "correct": true
+          },
+          {
+            "text": "Progressive dysphagia with weight loss suggests esophageal cancer.",
+            "correct": true
+          },
+          {
+            "text": "Dysphagia is an expected change of healthy aging.",
+            "correct": false
+          },
+          {
+            "text": "Dysphagia means that swallowing is painful.",
+            "correct": false
+          },
+          {
+            "text": "Dysphagia for solids only suggests a mechanical obstruction.",
+            "correct": true
+          },
+          {
+            "text": "In achalasia, the lower esophageal sphincter does not relax.",
+            "correct": true
+          },
+          {
+            "text": "Achalasia typically affects solids only.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is comparing the causes of esophageal dysphagia.",
+        "explanation": "<p>In the esophagus, there are two kinds of failure: the <b>tube is narrow</b> (stricture, ring, tumour), or the <b>muscle does not move the food</b> (achalasia, esophageal spasm, systemic sclerosis).</p><p><b>Correct</b></p><ul><li>(Option 1) Repeated injury heals with fibrosis, which narrows the lumen.</li><li>(Option 2) The tumour narrows the lumen within weeks to months, first for solids and then for liquids.</li><li>(Option 5) Liquids still pass through the narrow lumen.</li><li>(Option 6) Neurons of the myenteric plexus are lost. Peristalsis is also absent, and the esophagus dilates.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Dysphagia always needs an explanation, at any age.</li><li>(Option 4) Painful swallowing is <b>odynophagia</b>. Dysphagia is difficulty with swallowing.</li><li>(Option 7) It is a motility disorder, so it affects <b>solids and liquids</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-dysph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-dysph.svg\" alt=\"Flow chart that separates oropharyngeal from esophageal dysphagia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the blue side of the chart.</figcaption></figure><p class=\"rationale-table-title\"><b>Words that are easily confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Meaning</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysphagia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Difficulty with swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Odynophagia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pain with swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pyrosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Retrosternal burning (heartburn)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dyspepsia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Discomfort or burning in the epigastrium, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysphasia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Impaired language, for example after a stroke</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: dysphaGia = Gullet. DysphaSia = Speech.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read “solids” and “liquids” with care. Solids only = a narrow tube. Both = a weak pump.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/dysphagia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysphagia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of dysphagia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

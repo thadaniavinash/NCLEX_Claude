@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000010",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 10,
+    "outcome": "Peptic ulcer disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 10: Manifestations of a duodenal ulcer",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pain that awakens the client at night",
+            "correct": true
+          },
+          {
+            "text": "Gnawing or burning epigastric pain",
+            "correct": true
+          },
+          {
+            "text": "Temporary relief of pain after eating",
+            "correct": true
+          },
+          {
+            "text": "Black, tarry stools",
+            "correct": true
+          },
+          {
+            "text": "Pain in the left lower quadrant that is relieved by defecation",
+            "correct": false
+          },
+          {
+            "text": "Pain that appears 2 to 3 hours after a meal",
+            "correct": true
+          },
+          {
+            "text": "Greasy, foul-smelling stools that float",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a duodenal ulcer.",
+        "explanation": "<p>The classic pattern of a duodenal ulcer is <b>pain, food, relief</b>. The pattern of a gastric ulcer is less consistent, and food may make the pain worse. Many clients, above all older adults, have no pain until the ulcer bleeds.</p><p><b>Correct</b></p><ul><li>(Option 1) Acid secretion continues while the stomach is empty.</li><li>(Option 2) Acid stimulates exposed nerve endings in the ulcer.</li><li>(Option 3) Food buffers the acid, and the pylorus closes.</li><li>(Option 4) Melena indicates bleeding. It is the most common type of complication.</li><li>(Option 6) Acid enters the duodenum when the food no longer buffers it.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This pattern suggests irritable bowel syndrome.</li><li>(Option 7) Steatorrhea suggests fat malabsorption, for example in chronic pancreatitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-ulcer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-ulcer.svg\" alt=\"Endoscopic view of a round ulcer with a pale base and a red margin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">An eroded vessel in the base explains melena and hematemesis.</figcaption></figure><p class=\"rationale-table-title\"><b>Gastric or duodenal ulcer?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Gastric ulcer</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Duodenal ulcer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak mucosal defence</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Excess acid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain and food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Variable; food may aggravate it</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Food relieves it; returns after 2 to 3 hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Night pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less common</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Weight</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">May decrease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stable or increased</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cancer risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Biopsy excludes gastric cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rarely malignant</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Duodenal = Decreases with food. Gastric = Greater with food.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the time of the pain to the stomach: empty stomach = duodenal ulcer; full stomach = often a gastric ulcer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Peptic Ulcer Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Peptic ulcer disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

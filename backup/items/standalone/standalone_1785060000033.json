@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000033",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 33,
+    "outcome": "Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 33: Manifestations of portal hypertension",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are caused by <b>increased pressure in the portal vein</b>? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Palmar erythema",
+            "correct": false
+          },
+          {
+            "text": "Dilated veins around the umbilicus",
+            "correct": true
+          },
+          {
+            "text": "Esophageal varices",
+            "correct": true
+          },
+          {
+            "text": "Distended jugular veins",
+            "correct": false
+          },
+          {
+            "text": "Ascites",
+            "correct": true
+          },
+          {
+            "text": "Splenomegaly",
+            "correct": true
+          },
+          {
+            "text": "Prolonged INR",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with cirrhosis and portal hypertension.",
+        "explanation": "<p>The portal vein carries blood from the bowel, spleen and pancreas to the liver. When the liver is scarred, the blood <b>backs up</b> and <b>finds other ways</b> to the heart (collaterals).</p><p><b>Correct</b></p><ul><li>(Option 2) Collaterals open in the abdominal wall (caput medusae).</li><li>(Option 3) Portal blood bypasses the liver through thin-walled esophageal veins.</li><li>(Option 5) High hydrostatic pressure pushes fluid into the peritoneal cavity.</li><li>(Option 6) The splenic vein drains into the portal vein, so blood backs up into the spleen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is caused by excess <b>estrogen</b>, a result of hepatocellular failure.</li><li>(Option 4) This indicates high pressure in the <b>right atrium</b>, as in right-sided heart failure.</li><li>(Option 7) The liver makes fewer clotting factors. This is <b>hepatocellular failure</b>, not high pressure.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-cirrhosis.svg\" alt=\"Nodular liver, distended portal vein, esophageal varices and an enlarged spleen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the blue vessels backward from the liver.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of portal hypertension</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Prehepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Portal vein thrombosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Intrahepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cirrhosis (most common), schistosomiasis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Posthepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatic vein thrombosis (Budd-Chiari syndrome), right-sided heart failure, constrictive pericarditis</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Portal hypertension: SAVE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Splenomegaly</b><br>Low platelets</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ascites</b><br>Distension, shifting dullness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">V</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Varices</b><br>Esophagus, stomach, rectum, abdominal wall</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Encephalopathy</b><br>Ammonia bypasses the liver</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the two problems of cirrhosis: blocked flow (portal hypertension) and failed cells (hepatocellular failure). The stem asks for only one.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portal-hypertension\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Portal Hypertension</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

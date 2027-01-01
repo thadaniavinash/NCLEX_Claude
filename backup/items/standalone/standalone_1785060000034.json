@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000034",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 34,
+    "outcome": "Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 34: Ascites, varices and encephalopathy",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Fever and abdominal pain in a client with ascites suggest spontaneous bacterial peritonitis.",
+            "correct": true
+          },
+          {
+            "text": "Ascites results from a high level of albumin in the blood.",
+            "correct": false
+          },
+          {
+            "text": "Gastrointestinal bleeding can precipitate hepatic encephalopathy.",
+            "correct": true
+          },
+          {
+            "text": "Ruptured esophageal varices cause sudden, painless hematemesis.",
+            "correct": true
+          },
+          {
+            "text": "Retention of sodium and water by the kidneys makes ascites worse.",
+            "correct": true
+          },
+          {
+            "text": "Ammonia is removed by the lungs when the liver fails.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the complications of portal hypertension.",
+        "explanation": "<p>Three complications decide the outcome: <b>fluid</b> (ascites), <b>bleeding</b> (varices) and <b>confusion</b> (encephalopathy). Each one can start or worsen another.</p><p><b>Correct</b></p><ul><li>(Option 1) Bowel bacteria, such as E. coli, infect the fluid.</li><li>(Option 3) Bacteria in the bowel change the protein in blood to ammonia.</li><li>(Option 4) The thin-walled veins bleed under high pressure. The bleeding can be massive.</li><li>(Option 5) The effective circulating volume falls, and the renin-angiotensin-aldosterone system is activated.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Albumin is <b>low</b>, so the oncotic pressure cannot hold fluid in the vessels.</li><li>(Option 6) The liver changes ammonia to urea. When it fails, ammonia <b>accumulates</b> and reaches the brain.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ascites.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ascites.svg\" alt=\"Flow chart from portal hypertension and low albumin to ascites and renal sodium retention\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Ascites: pushed out, not held in, and then retained.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ammonia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ammonia.svg\" alt=\"Flow chart from protein in the bowel to ammonia in the brain\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Encephalopathy: the toxin comes from the bowel.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of complications</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of cirrhosis: hepatitis B vaccine, limited alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endoscopy to detect varices before they bleed; daily weight and abdominal girth to detect ascites</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of triggers of encephalopathy, such as constipation, infection and sedatives</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of every option: push, hold or clear? High pressure pushes fluid out, albumin holds it in, and the liver clears ammonia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/ascites\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ascites</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

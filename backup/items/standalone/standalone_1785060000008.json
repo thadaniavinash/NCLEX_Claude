@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000008",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 8,
+    "outcome": "Gastritis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 8: Acute erosive gastritis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients have an increased risk of <b>acute erosive</b> gastritis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with extensive burns",
+            "correct": true
+          },
+          {
+            "text": "A client with diverticulosis",
+            "correct": false
+          },
+          {
+            "text": "A client who drinks large amounts of alcohol",
+            "correct": true
+          },
+          {
+            "text": "A client with lactose intolerance",
+            "correct": false
+          },
+          {
+            "text": "A client with antibodies to parietal cells",
+            "correct": false
+          },
+          {
+            "text": "A client who takes ibuprofen every day for back pain",
+            "correct": true
+          },
+          {
+            "text": "A client in septic shock who is receiving mechanical ventilation",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for several clients in the intensive care unit and on a medical unit.",
+        "explanation": "<p>The gastric mucosa is protected by <b>mucus, bicarbonate, prostaglandins and blood flow</b>. Erosive gastritis begins when one of these defences fails. Erosions can appear within 12 hours.</p><p><b>Correct</b></p><ul><li>(Option 1) Low blood flow to the mucosa causes stress gastritis.</li><li>(Option 3) Alcohol directly injures the mucosa.</li><li>(Option 6) Nonsteroidal anti-inflammatory drugs (NSAIDs) reduce prostaglandins, which maintain mucus, bicarbonate and blood flow.</li><li>(Option 7) Hypoperfusion weakens the mucosal defence.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Diverticula affect the colon and do not increase the risk of gastritis.</li><li>(Option 4) This is a deficiency of an enzyme in the small bowel. The stomach is not inflamed.</li><li>(Option 5) This causes <b>chronic</b> atrophic gastritis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gastr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gastr.svg\" alt=\"Flow chart that compares acute erosive gastritis with chronic gastritis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: injury to the barrier within hours or days.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of acute gastritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of unnecessary NSAIDs, limited alcohol intake</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Assessment of emesis, gastric aspirate and stool for blood in critically ill clients</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of the causative agent after an episode</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for a sudden insult: NSAIDs, alcohol, shock, burns or trauma. Words such as “antibodies” point to a chronic disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/erosive-gastritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Erosive Gastritis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

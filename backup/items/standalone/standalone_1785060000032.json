@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785060000032",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 32,
+    "outcome": "Liver cirrhosis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 32: Hepatocellular failure in cirrhosis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements correctly link a finding with its mechanism? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Gynecomastia: the balance of estrogen and androgens is disturbed",
+            "correct": true
+          },
+          {
+            "text": "Peripheral edema: the plasma oncotic pressure is low",
+            "correct": true
+          },
+          {
+            "text": "Low platelet count: the liver destroys platelets",
+            "correct": false
+          },
+          {
+            "text": "Spider angiomas and palmar erythema: estrogen is not broken down",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae: the liver makes too much bile",
+            "correct": false
+          },
+          {
+            "text": "Confusion and asterixis: ammonia reaches the brain",
+            "correct": true
+          },
+          {
+            "text": "Ecchymoses: the liver makes fewer clotting factors",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with decompensated cirrhosis and is reviewing the laboratory results.",
+        "explanation": "<p>The healthy liver <b>makes</b> (albumin, clotting factors), <b>clears</b> (bilirubin, ammonia, estrogen) and <b>stores</b> (glycogen, vitamins). Each manifestation is one of these functions that has failed.</p><p><b>Correct</b></p><ul><li>(Option 1) Male clients may also have testicular atrophy and loss of body hair.</li><li>(Option 2) The liver makes too little albumin. In this client, albumin is below the reference range.</li><li>(Option 4) The excess estrogen dilates small vessels.</li><li>(Option 6) The liver does not change enough ammonia to urea.</li><li>(Option 7) The INR is prolonged. The low platelet count also contributes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Platelets are trapped in the enlarged <b>spleen</b>, and the liver makes less thrombopoietin.</li><li>(Option 5) The liver excretes <b>too little</b> bilirubin, so it accumulates in the blood.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-cirrhosis.svg\" alt=\"Nodular liver beside a client with yellow sclerae and spider angiomas\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Look at the sclerae and the chest.</figcaption></figure><p class=\"rationale-table-title\"><b>Function lost and finding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Function</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If it fails</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Makes albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low oncotic pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Edema, ascites</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Makes clotting factors</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prolonged INR</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ecchymoses, epistaxis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Excretes bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperbilirubinemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice, dark urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Breaks down estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Excess estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spider angiomas, palmar erythema, gynecomastia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Changes ammonia to urea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ammonia accumulates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Confusion, asterixis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stores glycogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unstable glucose</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoglycemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check both halves of every option. A true finding with a false mechanism is an incorrect answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/cirrhosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cirrhosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b><br>34–50 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.9</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bilirubin, total</b><br>3–17 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">74 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ammonia</b><br>≤ 35 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 µmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Liver cirrhosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000021",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 21,
+    "outcome": "Diverticular disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 21: Diverticulosis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "It can cause sudden, painless rectal bleeding.",
+            "correct": true
+          },
+          {
+            "text": "Fever and leukocytosis are expected.",
+            "correct": false
+          },
+          {
+            "text": "The sigmoid colon is the most common site in Western countries.",
+            "correct": true
+          },
+          {
+            "text": "Diverticula are pouches of mucosa and submucosa that protrude through the muscular layer.",
+            "correct": true
+          },
+          {
+            "text": "Nuts and seeds must be avoided because they block the pouches.",
+            "correct": false
+          },
+          {
+            "text": "The prevalence increases with age.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying colonic diverticulosis.",
+        "explanation": "<p>High pressure inside the colon pushes the mucosa through the muscle. Associated factors are <b>low fibre intake, red meat, obesity, physical inactivity, smoking and NSAIDs</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) A vessel in the wall of the pouch ruptures. The bleeding can be heavy.</li><li>(Option 3) Its lumen is narrow, so the pressure is highest there.</li><li>(Option 4) They form at weak points, where blood vessels enter the wall.</li><li>(Option 6) About half of people aged 60 years and older have diverticula.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These findings suggest <b>diverticulitis</b>, in which a pouch is inflamed.</li><li>(Option 5) Studies show <b>no association</b> between nuts or seeds and diverticular disease.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-divert.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-divert.svg\" alt=\"Sigmoid colon with several pouches, one of them inflamed\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Diverticulosis is an anatomical change. Diverticulitis is inflammation.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of diverticular disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dietary fibre, regular physical activity, healthy weight, no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Assessment of painless rectal bleeding, which also needs the exclusion of colorectal cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of a new episode after diverticulitis, for example by avoiding NSAIDs</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the ending of the word: -osis = the pouches are present; -itis = a pouch is inflamed.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colonic Diverticulosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Diverticular disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

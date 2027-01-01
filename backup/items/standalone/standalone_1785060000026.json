@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000026",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 26,
+    "outcome": "Cholelithiasis and acute cholecystitis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 26: Manifestations of acute cholecystitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pain referred to the right scapula",
+            "correct": true
+          },
+          {
+            "text": "Ecchymosis around the umbilicus",
+            "correct": false
+          },
+          {
+            "text": "Inspiration stops suddenly during palpation below the right costal margin",
+            "correct": true
+          },
+          {
+            "text": "Low-grade fever",
+            "correct": true
+          },
+          {
+            "text": "Nausea and vomiting",
+            "correct": true
+          },
+          {
+            "text": "Steady pain in the right upper quadrant for more than 6 hours",
+            "correct": true
+          },
+          {
+            "text": "Deep jaundice with clay-coloured stools",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with acute cholecystitis.",
+        "explanation": "<p>In at least 90% of cases, a gallstone is impacted in the <b>cystic duct</b>. The gallbladder distends, and its wall becomes inflamed and ischemic. Critically ill clients can develop cholecystitis without stones (acalculous).</p><p><b>Correct</b></p><ul><li>(Option 1) The diaphragm is irritated. This is also called the Boas sign.</li><li>(Option 3) This is the Murphy sign. The inflamed gallbladder moves down and touches the hand.</li><li>(Option 4) The wall of the gallbladder is inflamed.</li><li>(Option 5) Distension of the gallbladder stimulates the vagus nerve.</li><li>(Option 6) The stone stays in the cystic duct. In biliary colic, the pain resolves sooner.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The Cullen sign suggests hemorrhagic pancreatitis.</li><li>(Option 7) This suggests a stone in the <b>common bile duct</b>. In cholecystitis, bile can still leave the liver.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-chole.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-chole.svg\" alt=\"Flow chart from an impacted stone to distension, ischemia, pain and fever\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Inflammation begins without bacteria. Infection may follow.</figcaption></figure><p class=\"rationale-table-title\"><b>Biliary colic, cholecystitis or cholangitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Biliary colic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute cholecystitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cholangitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Site of the stone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cystic duct, for a short time</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cystic duct, persistent</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common bile duct, with infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 6 hours</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More than 6 hours</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Right upper quadrant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes, with rigors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Jaundice</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually no</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr></tbody></table><p class=\"rationale-table-note\">Charcot triad of cholangitis: fever, jaundice and right upper quadrant pain.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Jaundice means that the main duct is blocked. Do not choose it for uncomplicated cholecystitis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Cholecystitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Cholelithiasis and acute cholecystitis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

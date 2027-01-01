@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785060000020",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 20,
+    "outcome": "Irritable bowel syndrome"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 20: Irritable bowel syndrome",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Abdominal bloating",
+            "correct": true
+          },
+          {
+            "text": "Blood in the stool",
+            "correct": false
+          },
+          {
+            "text": "Periods of diarrhea that alternate with constipation",
+            "correct": true
+          },
+          {
+            "text": "Diarrhea that awakens the client from sleep",
+            "correct": false
+          },
+          {
+            "text": "Recurrent abdominal pain that is related to defecation",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is interviewing a 28-year-old client with irritable bowel syndrome (IBS).",
+        "explanation": "<p>IBS is a disorder of <b>gut-brain interaction</b>. The bowel works abnormally, but laboratory tests, imaging and biopsies are normal. It often begins in young adults and may follow an enteric infection.</p><p><b>Correct</b></p><ul><li>(Option 1) The client feels normal amounts of gas as discomfort (visceral hypersensitivity).</li><li>(Option 3) The motility of the colon changes.</li><li>(Option 5) This is the central criterion. The pain often improves after a bowel movement.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a <b>red flag</b>. It suggests inflammation, cancer or another organic disorder.</li><li>(Option 4) This is also a red flag. Symptoms of IBS rarely disturb sleep.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibs.svg\" alt=\"Flow chart from triggers to visceral hypersensitivity and altered motility\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The mucosa is normal, so findings of inflammation are absent.</figcaption></figure><p class=\"rationale-table-title\"><b>IBS or IBD?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">IBS</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">IBD</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mucosa</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflamed, ulcerated</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood in the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common in ulcerative colitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever, weight loss</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nocturnal diarrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common in a flare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cancer risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not increased</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increased when the colon is affected</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: the D in IBD stands for Disease that you can see. The S in IBS stands for Syndrome.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Blood, fever, weight loss, anemia and nocturnal symptoms never belong to IBS. Delete them first.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Irritable Bowel Syndrome (IBS)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Irritable bowel syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

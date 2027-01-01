@@ -66906,5 +66906,2378 @@ window.NCLEX_STANDALONE = [
       "flaggedAt": "2027-01-02T01:00:00.000Z"
     },
     "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000001",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 1,
+      "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 1: Location of abdominal pain",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following disorders match the usual location of the pain? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Diverticulitis: left lower quadrant",
+              "correct": true
+            },
+            {
+              "text": "Duodenal ulcer: suprapubic region",
+              "correct": false
+            },
+            {
+              "text": "Appendicitis: around the umbilicus, then the right lower quadrant",
+              "correct": true
+            },
+            {
+              "text": "Acute cholecystitis: right upper quadrant, may radiate to the right scapula",
+              "correct": true
+            },
+            {
+              "text": "Acute pancreatitis: epigastric region, radiates to the back",
+              "correct": true
+            },
+            {
+              "text": "Splenic injury: right lower quadrant",
+              "correct": false
+            },
+            {
+              "text": "Acute hepatitis: left lower quadrant",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing several clients who report acute abdominal pain.",
+          "explanation": "<p><b>Visceral</b> pain comes from a stretched or ischemic organ. It is dull and hard to localize. <b>Parietal</b> pain comes from an irritated peritoneum. It is sharp, localized and worse with movement.</p><p><b>Correct</b></p><ul><li>(Option 1) Most diverticula form in the sigmoid colon.</li><li>(Option 3) Visceral pain is vague at first. It becomes localized when the parietal peritoneum is irritated.</li><li>(Option 4) The gallbladder lies under the liver. Irritation of the diaphragm is felt near the scapula or shoulder.</li><li>(Option 5) The pancreas lies behind the peritoneum, in front of the spine.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The pain of a peptic ulcer is <b>epigastric</b>.</li><li>(Option 6) The spleen lies in the <b>left upper</b> quadrant. The pain may be referred to the left shoulder (Kehr sign).</li><li>(Option 7) The liver lies in the <b>right upper</b> quadrant.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-quad.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-quad.svg\" alt=\"Abdominal organs divided into four quadrants with the disorders that cause pain in each\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Name the organ under the quadrant, and then name its disorder.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the organ first. An option that puts the pain far from the organ is usually wrong, unless it describes a known pattern of radiation.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Abdominal Pain</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000002",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 2,
+      "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 2: Causes and effects of vomiting",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about the causes and effects of vomiting are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Feculent vomitus suggests a bowel obstruction.",
+              "correct": true
+            },
+            {
+              "text": "Vomiting and regurgitation are the same process.",
+              "correct": false
+            },
+            {
+              "text": "Prolonged vomiting can cause hypokalemia.",
+              "correct": true
+            },
+            {
+              "text": "Bilious vomitus shows that the obstruction is above the duodenum.",
+              "correct": false
+            },
+            {
+              "text": "Vomitus that looks like coffee grounds suggests gastrointestinal bleeding.",
+              "correct": true
+            },
+            {
+              "text": "Prolonged vomiting can cause metabolic alkalosis.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client who has vomited repeatedly for 2 days.",
+          "explanation": "<p>The <b>vomiting centre</b> in the medulla receives signals from the bowel, the vestibular system, the cortex and the chemoreceptor trigger zone. This is why disorders outside the bowel, such as raised intracranial pressure, migraine or ketoacidosis, also cause vomiting.</p><p><b>Correct</b></p><ul><li>(Option 1) Intestinal contents collect above the blockage and flow backward.</li><li>(Option 3) Volume loss raises aldosterone, and the kidneys excrete potassium. Some potassium is also lost in the emesis.</li><li>(Option 5) Gastric acid changes hemoglobin to a dark brown pigment.</li><li>(Option 6) Hydrochloric acid is lost with the gastric contents.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Regurgitation is effortless. Vomiting is the <b>forceful</b> contraction of the abdominal muscles and diaphragm.</li><li>(Option 4) Bile enters in the duodenum. Green vomitus shows that the obstruction is <b>below</b> the entry of the bile duct.</li></ul><p class=\"rationale-table-title\"><b>What the vomitus suggests</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Appearance</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Meaning</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Undigested food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Did not reach or leave the stomach</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Achalasia, gastric outlet obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Green or yellow (bile)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction beyond the bile duct</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small bowel obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bright red</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Active upper gastrointestinal bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Esophageal varices, arterial bleeding from an ulcer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Coffee grounds</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood altered by acid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gastritis, slowly bleeding ulcer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brown, feculent odour</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction low in the bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distal small bowel obstruction</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: vomiting loses acid = alkalosis. Diarrhea loses bicarbonate = acidosis.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask what is lost. Acid from the stomach leads to alkalosis; bicarbonate from the bowel leads to acidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/nausea-and-vomiting\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Nausea and Vomiting</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000003",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 3,
+      "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 3: Causes of constipation",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors can cause or contribute to constipation? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Parkinson disease",
+              "correct": true
+            },
+            {
+              "text": "A tumour in the descending colon",
+              "correct": true
+            },
+            {
+              "text": "Hyperthyroidism",
+              "correct": false
+            },
+            {
+              "text": "Lactose intolerance",
+              "correct": false
+            },
+            {
+              "text": "Hypothyroidism",
+              "correct": true
+            },
+            {
+              "text": "Low intake of fibre and fluids",
+              "correct": true
+            },
+            {
+              "text": "Hypercalcemia",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the health history of an 80-year-old client with constipation.",
+          "explanation": "<p>Constipation results from <b>slow transit</b>, <b>obstruction</b> or <b>difficult evacuation</b>. Immobility and a weaker urge to defecate add to the risk in older adults. Liquid stool can leak around a fecal impaction and look like diarrhea.</p><p><b>Correct</b></p><ul><li>(Option 1) The nerves that control the bowel are affected, and mobility is reduced.</li><li>(Option 2) The lumen becomes narrower. Constipation of recent onset in an older adult is a warning sign.</li><li>(Option 5) A low metabolic rate slows the motility of the colon.</li><li>(Option 6) The stool is small and dry, so it stimulates peristalsis poorly.</li><li>(Option 7) A high calcium level reduces the excitability of smooth muscle and nerves.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This <b>increases</b> motility and causes frequent stools.</li><li>(Option 4) Undigested lactose holds water in the bowel and causes osmotic <b>diarrhea</b>.</li></ul><p class=\"rationale-table-title\"><b>Causes of constipation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lifestyle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low fibre, low fluid intake, immobility, ignoring the urge to defecate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Colorectal cancer, stricture</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Parkinson disease, multiple sclerosis, spinal cord injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic and endocrine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypothyroidism, hypercalcemia, hypokalemia, diabetes mellitus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Medications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioids, anticholinergics, iron</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibre-rich foods, adequate fluids, regular physical activity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of bowel movements in hospital and long-term care; investigation of a new change in bowel habits</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of fecal impaction in clients with a spinal cord injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort the options by speed: does the factor slow the bowel, block it or speed it up?</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Constipation</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000004",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 4,
+      "outcome": "Causes of dysphagia"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 4: Oropharyngeal dysphagia",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with <b>oropharyngeal</b> dysphagia? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Regurgitation of fluid through the nose",
+              "correct": true
+            },
+            {
+              "text": "Food that sticks behind the lower sternum",
+              "correct": false
+            },
+            {
+              "text": "Coughing or choking during meals",
+              "correct": true
+            },
+            {
+              "text": "Retrosternal burning after a large meal",
+              "correct": false
+            },
+            {
+              "text": "Difficulty starting to swallow",
+              "correct": true
+            },
+            {
+              "text": "Repeated episodes of pneumonia",
+              "correct": true
+            },
+            {
+              "text": "A wet, gurgling voice after drinking",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who has difficulty swallowing after a stroke.",
+          "explanation": "<p>Oropharyngeal dysphagia is a problem of <b>moving food from the mouth into the esophagus</b>. The usual causes are neurological or muscular. The main danger is aspiration.</p><p><b>Correct</b></p><ul><li>(Option 1) The soft palate does not close the nasopharynx.</li><li>(Option 3) Food or fluid enters the larynx before the airway closes.</li><li>(Option 5) The voluntary phase depends on the brain and the cranial nerves.</li><li>(Option 6) Material from the mouth is aspirated into the lungs.</li><li>(Option 7) Fluid remains on the vocal cords, which suggests aspiration.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes <b>esophageal</b> dysphagia.</li><li>(Option 4) This describes pyrosis, the main symptom of gastroesophageal reflux.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-dysph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-dysph.svg\" alt=\"Flow chart that separates oropharyngeal from esophageal dysphagia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The timing and the site of the difficulty show which step has failed.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of oropharyngeal dysphagia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stroke, Parkinson disease, multiple sclerosis, amyotrophic lateral sclerosis (ALS)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Muscular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myasthenia gravis, muscular dystrophy, polymyositis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Structural</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Head and neck cancer, Zenker diverticulum</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trouble at the first second of the swallow = oropharyngeal. Trouble several seconds later, behind the sternum = esophageal.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/dysphagia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysphagia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of dysphagia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000005",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 5,
+      "outcome": "Causes of dysphagia"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 5: Esophageal dysphagia",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Chronic reflux can lead to a peptic stricture.",
+              "correct": true
+            },
+            {
+              "text": "Progressive dysphagia with weight loss suggests esophageal cancer.",
+              "correct": true
+            },
+            {
+              "text": "Dysphagia is an expected change of healthy aging.",
+              "correct": false
+            },
+            {
+              "text": "Dysphagia means that swallowing is painful.",
+              "correct": false
+            },
+            {
+              "text": "Dysphagia for solids only suggests a mechanical obstruction.",
+              "correct": true
+            },
+            {
+              "text": "In achalasia, the lower esophageal sphincter does not relax.",
+              "correct": true
+            },
+            {
+              "text": "Achalasia typically affects solids only.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is comparing the causes of esophageal dysphagia.",
+          "explanation": "<p>In the esophagus, there are two kinds of failure: the <b>tube is narrow</b> (stricture, ring, tumour), or the <b>muscle does not move the food</b> (achalasia, esophageal spasm, systemic sclerosis).</p><p><b>Correct</b></p><ul><li>(Option 1) Repeated injury heals with fibrosis, which narrows the lumen.</li><li>(Option 2) The tumour narrows the lumen within weeks to months, first for solids and then for liquids.</li><li>(Option 5) Liquids still pass through the narrow lumen.</li><li>(Option 6) Neurons of the myenteric plexus are lost. Peristalsis is also absent, and the esophagus dilates.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Dysphagia always needs an explanation, at any age.</li><li>(Option 4) Painful swallowing is <b>odynophagia</b>. Dysphagia is difficulty with swallowing.</li><li>(Option 7) It is a motility disorder, so it affects <b>solids and liquids</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-dysph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-dysph.svg\" alt=\"Flow chart that separates oropharyngeal from esophageal dysphagia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the blue side of the chart.</figcaption></figure><p class=\"rationale-table-title\"><b>Words that are easily confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Meaning</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysphagia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Difficulty with swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Odynophagia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pain with swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pyrosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Retrosternal burning (heartburn)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dyspepsia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Discomfort or burning in the epigastrium, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dysphasia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Impaired language, for example after a stroke</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: dysphaGia = Gullet. DysphaSia = Speech.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read “solids” and “liquids” with care. Solids only = a narrow tube. Both = a weak pump.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/dysphagia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysphagia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of dysphagia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000006",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 6,
+      "outcome": "Gastroesophageal reflux disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 6: Manifestations of GERD",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hoarseness in the morning",
+              "correct": true
+            },
+            {
+              "text": "Retrosternal burning after meals",
+              "correct": true
+            },
+            {
+              "text": "Chronic nocturnal cough",
+              "correct": true
+            },
+            {
+              "text": "Pain in the right upper quadrant on deep inspiration",
+              "correct": false
+            },
+            {
+              "text": "Symptoms that are worse in the supine position",
+              "correct": true
+            },
+            {
+              "text": "Diarrhea that contains mucus and blood",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with gastroesophageal reflux disease (GERD).",
+          "explanation": "<p>In GERD, the lower esophageal sphincter is <b>incompetent</b> or relaxes at the wrong time. The esophagus has no thick mucous layer, so acid, pepsin and bile injure it.</p><p><b>Correct</b></p><ul><li>(Option 1) Acid irritates the vocal cords during sleep.</li><li>(Option 2) Pyrosis (heartburn) is the hallmark. Acid irritates the esophageal mucosa.</li><li>(Option 3) Acid reaches the larynx or triggers a vagal reflex in the airways.</li><li>(Option 5) Gravity no longer keeps the gastric contents in the stomach.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This describes the Murphy sign of acute cholecystitis.</li><li>(Option 6) This suggests inflammation of the colon, such as ulcerative colitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-gerd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-gerd.svg\" alt=\"Gastroesophageal junction with acid that flows from the stomach into the esophagus\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Typical symptoms arise in the esophagus. Cough, hoarseness and wheezing arise in the airway.</figcaption></figure><p class=\"rationale-table-title\"><b>Esophageal or cardiac pain?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">GERD</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Myocardial ischemia</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Quality</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burning</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pressure, tightness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Trigger</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large meal, bending, supine position</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Exertion, emotional stress</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Associated findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regurgitation, sour taste</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diaphoresis, dyspnea, pain in the arm or jaw</td></tr></tbody></table><p class=\"rationale-table-note\">The two can feel the same. Chest pain is considered cardiac until proven otherwise.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Choose findings of the esophagus <b>and</b> of the airway. Students often miss the cough and the hoarseness.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gastroesophageal Reflux Disease (GERD)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroesophageal reflux disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000007",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 7,
+      "outcome": "Gastroesophageal reflux disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 7: Risk factors and complications of GERD",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Helicobacter pylori infection is the main cause of GERD.",
+              "correct": false
+            },
+            {
+              "text": "Smoking and alcohol decrease the tone of the lower esophageal sphincter.",
+              "correct": true
+            },
+            {
+              "text": "GERD occurs because the lower esophageal sphincter does not relax.",
+              "correct": false
+            },
+            {
+              "text": "Obesity increases intra-abdominal pressure and promotes reflux.",
+              "correct": true
+            },
+            {
+              "text": "In Barrett esophagus, columnar epithelium replaces squamous epithelium.",
+              "correct": true
+            },
+            {
+              "text": "Long-standing reflux increases the risk of esophageal adenocarcinoma.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the risk factors and complications of gastroesophageal reflux disease (GERD).",
+          "explanation": "<p>Reflux occurs when the pressure below is higher than the barrier above. Anything that <b>raises gastric or abdominal pressure</b> or <b>lowers sphincter tone</b> increases the risk, including pregnancy, large meals and fatty foods.</p><p><b>Correct</b></p><ul><li>(Option 2) Smoking also reduces saliva, which normally neutralizes acid.</li><li>(Option 4) The stomach is compressed, and its contents are pushed upward.</li><li>(Option 5) This is metaplasia, an adaptation to chronic acid injury.</li><li>(Option 6) The sequence is metaplasia, dysplasia and then cancer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This organism is a main cause of <b>gastritis and peptic ulcers</b>.</li><li>(Option 3) This describes <b>achalasia</b>. In GERD, the sphincter relaxes too much or too often.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-barrett.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-barrett.svg\" alt=\"Stomach and lower esophagus with red columnar mucosa above the junction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Barrett esophagus is a complication of long-standing reflux.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of GERD and its complications</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy body weight, no smoking, small meals, no food shortly before bedtime</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of dysphagia, bleeding or weight loss in a client with long-standing reflux</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endoscopic surveillance of Barrett esophagus to detect dysplasia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Opposites are common distractors: GERD = sphincter too loose; achalasia = sphincter too tight.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gastroesophageal Reflux Disease (GERD)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroesophageal reflux disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000008",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 8,
+      "outcome": "Gastritis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 8: Acute erosive gastritis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients have an increased risk of <b>acute erosive</b> gastritis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A client with extensive burns",
+              "correct": true
+            },
+            {
+              "text": "A client with diverticulosis",
+              "correct": false
+            },
+            {
+              "text": "A client who drinks large amounts of alcohol",
+              "correct": true
+            },
+            {
+              "text": "A client with lactose intolerance",
+              "correct": false
+            },
+            {
+              "text": "A client with antibodies to parietal cells",
+              "correct": false
+            },
+            {
+              "text": "A client who takes ibuprofen every day for back pain",
+              "correct": true
+            },
+            {
+              "text": "A client in septic shock who is receiving mechanical ventilation",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for several clients in the intensive care unit and on a medical unit.",
+          "explanation": "<p>The gastric mucosa is protected by <b>mucus, bicarbonate, prostaglandins and blood flow</b>. Erosive gastritis begins when one of these defences fails. Erosions can appear within 12 hours.</p><p><b>Correct</b></p><ul><li>(Option 1) Low blood flow to the mucosa causes stress gastritis.</li><li>(Option 3) Alcohol directly injures the mucosa.</li><li>(Option 6) Nonsteroidal anti-inflammatory drugs (NSAIDs) reduce prostaglandins, which maintain mucus, bicarbonate and blood flow.</li><li>(Option 7) Hypoperfusion weakens the mucosal defence.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Diverticula affect the colon and do not increase the risk of gastritis.</li><li>(Option 4) This is a deficiency of an enzyme in the small bowel. The stomach is not inflamed.</li><li>(Option 5) This causes <b>chronic</b> atrophic gastritis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gastr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gastr.svg\" alt=\"Flow chart that compares acute erosive gastritis with chronic gastritis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: injury to the barrier within hours or days.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of acute gastritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of unnecessary NSAIDs, limited alcohol intake</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Assessment of emesis, gastric aspirate and stool for blood in critically ill clients</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of the causative agent after an episode</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for a sudden insult: NSAIDs, alcohol, shock, burns or trauma. Words such as “antibodies” point to a chronic disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/erosive-gastritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Erosive Gastritis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000009",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 9,
+      "outcome": "Gastritis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 9: Chronic gastritis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Helicobacter pylori is the most common cause.",
+              "correct": true
+            },
+            {
+              "text": "Neutrophils and erosions are the typical microscopic findings.",
+              "correct": false
+            },
+            {
+              "text": "Loss of parietal cells decreases the secretion of acid.",
+              "correct": true
+            },
+            {
+              "text": "Autoimmune gastritis causes iron overload.",
+              "correct": false
+            },
+            {
+              "text": "Autoimmune gastritis can lead to vitamin B₁₂ deficiency.",
+              "correct": true
+            },
+            {
+              "text": "Chronic gastritis increases the risk of gastric cancer.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying chronic gastritis.",
+          "explanation": "<p>Chronic gastritis is a slow <b>loss of glands</b>. H. pylori and autoimmune destruction of parietal cells are the two main mechanisms. Manifestations come from what is lost: acid and intrinsic factor.</p><p><b>Correct</b></p><ul><li>(Option 1) The infection is often acquired in childhood and persists for decades.</li><li>(Option 3) The gastrin level rises as the body tries to compensate.</li><li>(Option 5) Parietal cells are destroyed, so intrinsic factor is not produced.</li><li>(Option 6) Atrophy and intestinal metaplasia can progress to dysplasia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These are typical of <b>acute</b> gastritis. Lymphocytes and plasma cells dominate in chronic gastritis.</li><li>(Option 4) Low acid <b>reduces</b> the absorption of iron, so iron deficiency may occur.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gastr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gastr.svg\" alt=\"Flow chart that compares acute erosive gastritis with chronic gastritis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right side: loss of function over years.</figcaption></figure><p class=\"rationale-table-title\"><b>Chronic gastritis: A and B</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Autoimmune</b><br>Antibodies to parietal cells, body of the stomach, pernicious anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bacterial</b><br>H. pylori, usually begins in the antrum, peptic ulcers</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> If parietal cells are lost, two products disappear: hydrochloric acid and intrinsic factor. Work out the effects from there.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/autoimmune-metaplastic-atrophic-gastritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Metaplastic Atrophic Gastritis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000010",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 10,
+      "outcome": "Peptic ulcer disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 10: Manifestations of a duodenal ulcer",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pain that awakens the client at night",
+              "correct": true
+            },
+            {
+              "text": "Gnawing or burning epigastric pain",
+              "correct": true
+            },
+            {
+              "text": "Temporary relief of pain after eating",
+              "correct": true
+            },
+            {
+              "text": "Black, tarry stools",
+              "correct": true
+            },
+            {
+              "text": "Pain in the left lower quadrant that is relieved by defecation",
+              "correct": false
+            },
+            {
+              "text": "Pain that appears 2 to 3 hours after a meal",
+              "correct": true
+            },
+            {
+              "text": "Greasy, foul-smelling stools that float",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with a duodenal ulcer.",
+          "explanation": "<p>The classic pattern of a duodenal ulcer is <b>pain, food, relief</b>. The pattern of a gastric ulcer is less consistent, and food may make the pain worse. Many clients, above all older adults, have no pain until the ulcer bleeds.</p><p><b>Correct</b></p><ul><li>(Option 1) Acid secretion continues while the stomach is empty.</li><li>(Option 2) Acid stimulates exposed nerve endings in the ulcer.</li><li>(Option 3) Food buffers the acid, and the pylorus closes.</li><li>(Option 4) Melena indicates bleeding. It is the most common type of complication.</li><li>(Option 6) Acid enters the duodenum when the food no longer buffers it.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) This pattern suggests irritable bowel syndrome.</li><li>(Option 7) Steatorrhea suggests fat malabsorption, for example in chronic pancreatitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-ulcer.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-ulcer.svg\" alt=\"Endoscopic view of a round ulcer with a pale base and a red margin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">An eroded vessel in the base explains melena and hematemesis.</figcaption></figure><p class=\"rationale-table-title\"><b>Gastric or duodenal ulcer?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Gastric ulcer</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Duodenal ulcer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak mucosal defence</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Excess acid</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain and food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Variable; food may aggravate it</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Food relieves it; returns after 2 to 3 hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Night pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less common</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Weight</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">May decrease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stable or increased</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cancer risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Biopsy excludes gastric cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rarely malignant</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Duodenal = Decreases with food. Gastric = Greater with food.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the time of the pain to the stomach: empty stomach = duodenal ulcer; full stomach = often a gastric ulcer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Peptic Ulcer Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Peptic ulcer disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000011",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 11,
+      "outcome": "Peptic ulcer disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 11: Etiology and pathogenesis of peptic ulcers",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Infection of the antrum increases the secretion of gastrin and acid.",
+              "correct": true
+            },
+            {
+              "text": "Spicy food is the main cause of peptic ulcers.",
+              "correct": false
+            },
+            {
+              "text": "Most peptic ulcers are caused by Helicobacter pylori or NSAIDs.",
+              "correct": true
+            },
+            {
+              "text": "An ulcer extends through the muscularis mucosae.",
+              "correct": true
+            },
+            {
+              "text": "NSAIDs inhibit the synthesis of protective prostaglandins.",
+              "correct": true
+            },
+            {
+              "text": "Duodenal ulcers often become malignant.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is explaining the etiology and pathogenesis of peptic ulcer disease to a nursing student.",
+          "explanation": "<p>A peptic ulcer forms when <b>attack</b> (acid, pepsin, H. pylori) is stronger than <b>defence</b> (mucus, bicarbonate, prostaglandins, blood flow, cell renewal).</p><p><b>Correct</b></p><ul><li>(Option 1) The excess acid enters the duodenum and causes a duodenal ulcer.</li><li>(Option 3) Both weaken the mucosal defence, and acid then injures the wall.</li><li>(Option 4) A more superficial defect is an erosion.</li><li>(Option 5) Mucus, bicarbonate and blood flow decrease.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Spicy food may cause discomfort, but it does not cause ulcers.</li><li>(Option 6) They are almost always benign. <b>Gastric</b> ulcers need a biopsy to exclude cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-hp.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-hp.svg\" alt=\"Flow chart: antral infection leads to duodenal ulcer, and infection of the body of the stomach leads to gastric ulcer and cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The site of the infection decides which ulcer develops.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of peptic ulcer disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, avoidance of unnecessary NSAIDs, safe water and hand hygiene to limit the spread of H. pylori</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urea breath test or stool antigen test in a client with dyspepsia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Test that confirms the eradication of H. pylori, to prevent a new ulcer</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Beliefs about spicy food and stress are classic distractors. Two causes lead the list: H. pylori and NSAIDs.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/helicobacter-pylori-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Helicobacter pylori Infection</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Peptic ulcer disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000012",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 12,
+      "outcome": "Peptic ulcer disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 12: Perforation of a peptic ulcer",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this complication? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Sudden, severe epigastric pain that spreads over the whole abdomen",
+              "correct": true
+            },
+            {
+              "text": "Gradual relief of pain after a meal",
+              "correct": false
+            },
+            {
+              "text": "Pain in the shoulder",
+              "correct": true
+            },
+            {
+              "text": "Large-volume vomiting of food eaten several hours earlier",
+              "correct": false
+            },
+            {
+              "text": "The client lies still with the knees flexed",
+              "correct": true
+            },
+            {
+              "text": "A rigid, boardlike abdomen",
+              "correct": true
+            },
+            {
+              "text": "Loud, high-pitched bowel sounds",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with a peptic ulcer. The nurse suspects a <b>perforation</b>.",
+          "explanation": "<p>Perforation first causes a <b>chemical</b> peritonitis and then a <b>bacterial</b> peritonitis. Tachycardia and hypotension follow as fluid shifts into the peritoneal cavity.</p><p><b>Correct</b></p><ul><li>(Option 1) Gastric contents spill into the peritoneal cavity.</li><li>(Option 3) The irritated diaphragm shares nerve roots with the shoulder (referred pain).</li><li>(Option 5) Any movement stretches the peritoneum and increases the pain.</li><li>(Option 6) The muscles contract over the inflamed peritoneum.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is the usual pattern of an uncomplicated duodenal ulcer.</li><li>(Option 4) This suggests <b>gastric outlet obstruction</b>.</li><li>(Option 7) Peritonitis causes a paralytic ileus, so bowel sounds are <b>decreased or absent</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-wall.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-wall.svg\" alt=\"Three sections of the gastric wall: erosion, ulcer and perforation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The manifestations depend on the depth of the defect.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ileus.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ileus.svg\" alt=\"Three loops of bowel: normal peristalsis, paralytic ileus and mechanical obstruction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Peritonitis causes the middle picture: the bowel does not contract, so bowel sounds are absent.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of peptic ulcer disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemorrhage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hematemesis, coffee-ground emesis, melena, tachycardia, orthostatic hypotension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Perforation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden severe pain, rigid abdomen, free air under the diaphragm</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Penetration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Constant pain that radiates to the back (ulcer erodes into the pancreas)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gastric outlet obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early satiety, bloating, large-volume vomiting hours after meals</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden + severe + rigid = perforation. The client with peritonitis lies still; the client with colic cannot find a comfortable position.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Peptic Ulcer Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Peptic ulcer disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000013",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 13,
+      "outcome": "Dumping syndrome"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 13: Dumping syndrome",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with <b>early</b> dumping syndrome? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypoglycemia caused by excess insulin",
+              "correct": false
+            },
+            {
+              "text": "Abdominal cramps and distension",
+              "correct": true
+            },
+            {
+              "text": "Tachycardia and palpitations",
+              "correct": true
+            },
+            {
+              "text": "Constipation with hard stools",
+              "correct": false
+            },
+            {
+              "text": "Diarrhea",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client 20 minutes after a meal. The client had a partial gastrectomy 4 weeks ago.",
+          "explanation": "<p>Without a working pylorus or a large gastric reservoir, food enters the small bowel <b>too quickly</b>. Early dumping is a fluid shift. Late dumping is a fall in blood glucose.</p><p><b>Correct</b></p><ul><li>(Option 2) Hyperosmolar chyme draws water into the small bowel, which stretches.</li><li>(Option 3) The plasma volume falls, and the sympathetic nervous system responds.</li><li>(Option 5) The extra fluid and intestinal hormones increase motility.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of <b>late</b> dumping, 1 to 3 hours after a meal.</li><li>(Option 4) Gastric emptying is too rapid, so diarrhea is expected.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-dump.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-dump.svg\" alt=\"Flow chart of early dumping, with a fluid shift, and late dumping, with hypoglycemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the time after the meal to choose the branch.</figcaption></figure><p class=\"rationale-table-title\"><b>Who is at risk, and what prevents it?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Question</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Answer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Who?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clients after gastrectomy, gastric bypass or surgery on the pylorus or vagus nerve</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What triggers it?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large meals, simple sugars, fluids taken with meals</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What helps to prevent it?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, frequent meals with protein and few simple sugars; fluids between meals</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The clock gives the answer. Minutes after the meal = water. Hours after the meal = glucose.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Peptic Ulcer Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Dumping syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000014",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 14,
+      "outcome": "Gastroenteritis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 14: Viral and bacterial gastroenteritis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about gastroenteritis are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Severe watery diarrhea usually causes metabolic alkalosis.",
+              "correct": false
+            },
+            {
+              "text": "Norovirus spreads by the fecal-oral route and causes outbreaks in closed settings.",
+              "correct": true
+            },
+            {
+              "text": "Most cases in adults are caused by bacteria.",
+              "correct": false
+            },
+            {
+              "text": "Escherichia coli O157:H7 can lead to hemolytic-uremic syndrome.",
+              "correct": true
+            },
+            {
+              "text": "Viral gastroenteritis usually causes watery diarrhea without blood.",
+              "correct": true
+            },
+            {
+              "text": "Fever with bloody diarrhea suggests an invasive bacterial infection.",
+              "correct": true
+            },
+            {
+              "text": "Vomiting that starts 2 hours after a meal is typical of norovirus.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with acute gastroenteritis.",
+          "explanation": "<p>Organisms cause gastroenteritis in three ways: they <b>damage villi</b> (viruses), <b>release toxins</b> (S. aureus, Vibrio cholerae) or <b>invade the mucosa</b> (Shigella, Campylobacter).</p><p><b>Correct</b></p><ul><li>(Option 2) Cruise ships, schools and long-term care homes are typical settings.</li><li>(Option 4) Shiga toxin damages the endothelium: hemolytic anemia, thrombocytopenia and acute kidney injury.</li><li>(Option 5) The virus affects enterocytes of the small bowel and rarely causes ulcers.</li><li>(Option 6) Shigella, Salmonella and Campylobacter can invade and ulcerate the mucosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Stool contains bicarbonate, so its loss causes metabolic <b>acidosis</b>.</li><li>(Option 3) <b>Viruses</b> are the most common cause.</li><li>(Option 7) This suggests a <b>toxin</b> already present in the food, such as that of Staphylococcus aureus. Norovirus needs 24 to 48 hours.</li></ul><p class=\"rationale-table-title\"><b>Organisms and typical sources</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Source or setting</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Norovirus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Person to person, contaminated food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden vomiting and watery diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rotavirus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unvaccinated young children</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Watery diarrhea, dehydration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Staphylococcus aureus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Food kept at room temperature</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vomiting within hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Campylobacter, Salmonella</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Undercooked poultry, eggs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, possibly bloody diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">E. coli O157:H7</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Undercooked ground beef, unpasteurized milk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloody diarrhea, hemolytic-uremic syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Clostridioides difficile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recent antibiotics, hospital stay</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Watery diarrhea, leukocytosis, colitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Giardia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Untreated lake or stream water</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloating, greasy stools, may become chronic</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of gastroenteritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rotavirus vaccine in infancy, hand hygiene with soap and water, safe food temperatures, pasteurized milk, safe water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of dehydration, reporting of an outbreak</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Replacement of fluid and electrolytes to prevent shock and kidney injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the incubation time. Hours = a toxin in the food. One or two days = a virus or bacterium that first has to multiply.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastroenteritis/overview-of-gastroenteritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Gastroenteritis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroenteritis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000015",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 15,
+      "outcome": "Types of diarrhea"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 15: Osmotic and secretory diarrhea",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements describe <b>osmotic</b> diarrhea? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "It usually stops when the client fasts.",
+              "correct": true
+            },
+            {
+              "text": "Large amounts of sorbitol in sugar-free gum can cause it.",
+              "correct": true
+            },
+            {
+              "text": "Unabsorbed solutes hold water in the lumen of the bowel.",
+              "correct": true
+            },
+            {
+              "text": "The toxin of Vibrio cholerae is the classic cause.",
+              "correct": false
+            },
+            {
+              "text": "Lactose intolerance is an example.",
+              "correct": true
+            },
+            {
+              "text": "Fever and pus in the stool are typical findings.",
+              "correct": false
+            },
+            {
+              "text": "It continues at night and during fasting.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is comparing the mechanisms of diarrhea.",
+          "explanation": "<p>In osmotic diarrhea, something in the <b>lumen pulls</b> water. In secretory diarrhea, the <b>cells push</b> electrolytes and water into the lumen.</p><p><b>Correct</b></p><ul><li>(Option 1) No new solute enters the bowel.</li><li>(Option 2) The small bowel absorbs sorbitol poorly.</li><li>(Option 3) Water follows the solutes by osmosis.</li><li>(Option 5) Lactase is deficient, so lactose stays in the lumen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This toxin makes the cells secrete chloride and water: <b>secretory</b> diarrhea.</li><li>(Option 6) These suggest <b>exudative</b> diarrhea. The mucosa is intact in osmotic diarrhea.</li><li>(Option 7) This is typical of <b>secretory</b> diarrhea, because the cells secrete fluid without food.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-diarrhea.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-diarrhea.svg\" alt=\"Four panels of the intestinal epithelium: osmotic, secretory, exudative and motility diarrhea\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the first two panels: solute pulls, toxin pushes.</figcaption></figure><p class=\"rationale-table-title\"><b>Osmotic or secretory?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Osmotic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secretory</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unabsorbed solute</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Toxin, hormone, bile acids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Effect of fasting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stops</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Continues</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stool volume</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often very large</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lactose intolerance, sorbitol, magnesium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cholera, enterotoxigenic E. coli, hormone-secreting tumour</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: what happens if the client stops eating? Diarrhea that stops is osmotic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/diarrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Diarrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types of diarrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000016",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 16,
+      "outcome": "Types of diarrhea"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 16: Exudative and motility-related diarrhea",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings suggest an <b>exudative</b> (inflammatory) diarrhea? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Tenesmus",
+              "correct": true
+            },
+            {
+              "text": "Fever",
+              "correct": true
+            },
+            {
+              "text": "Mucus and pus in the stool",
+              "correct": true
+            },
+            {
+              "text": "Diarrhea that follows milk products only",
+              "correct": false
+            },
+            {
+              "text": "Blood in the stool",
+              "correct": true
+            },
+            {
+              "text": "Very large volumes of clear, watery stool",
+              "correct": false
+            },
+            {
+              "text": "Frequent loose stools with heat intolerance, tremor and weight loss",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with diarrhea.",
+          "explanation": "<p>Exudative diarrhea means that the <b>mucosal barrier is broken</b>. Typical causes are ulcerative colitis, Crohn disease and invasive bacteria. In diarrhea caused by altered motility, the mucosa is intact, but there is no time to absorb water.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed rectum causes a constant urge to defecate, although it is empty.</li><li>(Option 2) Inflammatory cytokines raise the set point of the hypothalamus.</li><li>(Option 3) Leukocytes and protein leak through the injured epithelium.</li><li>(Option 5) The damaged mucosa bleeds.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This suggests osmotic diarrhea caused by lactose intolerance.</li><li>(Option 6) This suggests <b>secretory</b> diarrhea, as in cholera.</li><li>(Option 7) This suggests hyperthyroidism, which causes diarrhea by <b>rapid transit</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-diarrhea.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-diarrhea.svg\" alt=\"Four panels of the intestinal epithelium: osmotic, secretory, exudative and motility diarrhea\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the third and fourth panels: broken barrier, rapid transit.</figcaption></figure><p class=\"rationale-table-title\"><b>Four types of diarrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Osmotic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Solute retains water</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lactose intolerance, sorbitol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secretory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cells secrete fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cholera, rotavirus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Exudative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflamed mucosa leaks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ulcerative colitis, Shigella</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Altered motility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapid transit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperthyroidism, irritable bowel syndrome, after gastrectomy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Blood, pus or fever = the mucosa is damaged = exudative. Clear water without fever points to another type.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/diarrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Diarrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types of diarrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000017",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 17,
+      "outcome": "Inflammatory bowel disease (Crohn disease, ulcerative colitis)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 17: Manifestations of ulcerative colitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Painful, swollen joints",
+              "correct": true
+            },
+            {
+              "text": "Cramping in the lower abdomen before defecation",
+              "correct": true
+            },
+            {
+              "text": "Tenesmus and urgency",
+              "correct": true
+            },
+            {
+              "text": "Vitamin B₁₂ deficiency due to ileal disease",
+              "correct": false
+            },
+            {
+              "text": "Bloody diarrhea with mucus",
+              "correct": true
+            },
+            {
+              "text": "Perianal fistulas",
+              "correct": false
+            },
+            {
+              "text": "Greasy, foul-smelling stools",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client during a flare of ulcerative colitis.",
+          "explanation": "<p>Ulcerative colitis begins in the <b>rectum</b> and spreads proximally without gaps. It affects the mucosa and submucosa, so bleeding is prominent, but fistulas are not expected.</p><p><b>Correct</b></p><ul><li>(Option 1) Arthritis is an extraintestinal manifestation of inflammatory bowel disease.</li><li>(Option 2) The inflamed colon contracts strongly.</li><li>(Option 3) The rectum is almost always inflamed.</li><li>(Option 5) The ulcerated mucosa of the colon bleeds. This is the hallmark.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Ulcerative colitis affects the colon. The terminal ileum is a typical site of <b>Crohn disease</b>.</li><li>(Option 6) Fistulas need transmural inflammation, which is typical of <b>Crohn disease</b>.</li><li>(Option 7) Fat is digested and absorbed in the small bowel, which is not affected in ulcerative colitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibd.svg\" alt=\"Colon and cross-section of the bowel wall in Crohn disease, with patches of deep inflammation, and in ulcerative colitis, with continuous superficial inflammation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right side: inflammation continues from the rectum.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of ulcerative colitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Toxic colitis (toxic megacolon)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, tachycardia, distended and tender abdomen, fewer bowel sounds</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Perforation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rigid abdomen, signs of sepsis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Colorectal cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Risk rises with the duration and extent of the disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemorrhage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypotension, tachycardia, falling hemoglobin</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Think “rectum and red”: rectal urgency and red blood. Fistula, stricture or ileum belongs to Crohn disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/ulcerative-colitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ulcerative Colitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Inflammatory bowel disease (Crohn disease, ulcerative colitis)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000018",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 18,
+      "outcome": "Inflammatory bowel disease (Crohn disease, ulcerative colitis)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 18: Manifestations of Crohn disease",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Weight loss",
+              "correct": true
+            },
+            {
+              "text": "Chronic diarrhea without visible blood",
+              "correct": true
+            },
+            {
+              "text": "Cramping pain in the right lower quadrant",
+              "correct": true
+            },
+            {
+              "text": "Continuous inflammation of the whole colon",
+              "correct": false
+            },
+            {
+              "text": "Numbness and tingling of the feet",
+              "correct": true
+            },
+            {
+              "text": "Inflammation limited to the rectum",
+              "correct": false
+            },
+            {
+              "text": "Drainage from an opening near the anus",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with Crohn disease of the terminal ileum.",
+          "explanation": "<p>Crohn disease can affect any part of the tract from <b>mouth to anus</b>, most often the terminal ileum and the colon. The inflammation is <b>transmural</b>, which leads to fistulas, abscesses and strictures.</p><p><b>Correct</b></p><ul><li>(Option 1) Malabsorption, anorexia and inflammation reduce body mass.</li><li>(Option 2) The inflamed ileum absorbs less. Gross bleeding is unusual unless the colon is involved.</li><li>(Option 3) The terminal ileum lies in this quadrant. The pain can mimic appendicitis.</li><li>(Option 5) Vitamin B₁₂ is absorbed in the terminal ileum. Its deficiency damages peripheral nerves.</li><li>(Option 7) This suggests a perianal fistula, a result of transmural inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This describes ulcerative colitis. Crohn disease has <b>skip areas</b>.</li><li>(Option 6) This describes ulcerative proctitis. Crohn disease often <b>spares</b> the rectum.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibd.svg\" alt=\"Colon and cross-section of the bowel wall in Crohn disease, with patches of deep inflammation, and in ulcerative colitis, with continuous superficial inflammation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: patches of disease with normal bowel between them.</figcaption></figure><p class=\"rationale-table-title\"><b>Crohn disease: SKIP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Skip areas</b><br>Diseased segments between normal bowel</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Knobbly mucosa</b><br>Cobblestone appearance</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ileum</b><br>Most common site: vitamin B₁₂ deficiency, pain in the right lower quadrant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Penetrating</b><br>Transmural: fistula, abscess, stricture</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem names the terminal ileum. Ask what the ileum absorbs (vitamin B₁₂, bile salts) and where it lies (right lower quadrant).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/crohn-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Crohn Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Inflammatory bowel disease (Crohn disease, ulcerative colitis)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000019",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 19,
+      "outcome": "Inflammatory bowel disease (Crohn disease, ulcerative colitis)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 19: Crohn disease and ulcerative colitis compared",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following features are typical of <b>Crohn disease</b> and not of ulcerative colitis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Periods of exacerbation and remission",
+              "correct": false
+            },
+            {
+              "text": "Transmural inflammation",
+              "correct": true
+            },
+            {
+              "text": "Skip areas",
+              "correct": true
+            },
+            {
+              "text": "Increased risk of colorectal cancer",
+              "correct": false
+            },
+            {
+              "text": "Involvement that begins in the rectum",
+              "correct": false
+            },
+            {
+              "text": "Strictures of the small bowel",
+              "correct": true
+            },
+            {
+              "text": "Noncaseating granulomas",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is comparing the pathology of Crohn disease with that of ulcerative colitis.",
+          "explanation": "<p>In both disorders, a genetically susceptible person has an abnormal immune response to intestinal bacteria. The cause is not fully known, so there is <b>no proven primary prevention</b>. Smoking increases the risk and severity of Crohn disease.</p><p><b>Correct</b></p><ul><li>(Option 2) All layers of the wall are affected.</li><li>(Option 3) Diseased segments alternate with normal bowel.</li><li>(Option 6) Deep inflammation heals with fibrosis and narrows the lumen.</li><li>(Option 7) They are not found in every client, but they strongly support the diagnosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) <b>Both</b> disorders follow this course.</li><li>(Option 4) The risk is increased in <b>both</b> disorders when the colon is affected.</li><li>(Option 5) This is typical of <b>ulcerative colitis</b>.</li></ul><p class=\"rationale-table-title\"><b>Crohn disease or ulcerative colitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Crohn disease</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ulcerative colitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Site</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mouth to anus; ileum and colon</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Colon; begins in the rectum</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Skip areas</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Continuous</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Depth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Transmural</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mucosa and submucosa</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually not grossly bloody</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloody, with mucus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical complications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fistula, abscess, stricture, malabsorption</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Toxic colitis, hemorrhage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Colorectal cancer risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increased if the colon is affected</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increased</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibd.svg\" alt=\"Colon and cross-section of the bowel wall in Crohn disease, with patches of deep inflammation, and in ulcerative colitis, with continuous superficial inflammation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the thickness of the wall in the two cross-sections.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem says “and not of”. Delete the features that both disorders share, such as remissions and cancer risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/crohn-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Crohn Disease</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Inflammatory bowel disease (Crohn disease, ulcerative colitis)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000020",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 20,
+      "outcome": "Irritable bowel syndrome"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 20: Irritable bowel syndrome",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Abdominal bloating",
+              "correct": true
+            },
+            {
+              "text": "Blood in the stool",
+              "correct": false
+            },
+            {
+              "text": "Periods of diarrhea that alternate with constipation",
+              "correct": true
+            },
+            {
+              "text": "Diarrhea that awakens the client from sleep",
+              "correct": false
+            },
+            {
+              "text": "Recurrent abdominal pain that is related to defecation",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is interviewing a 28-year-old client with irritable bowel syndrome (IBS).",
+          "explanation": "<p>IBS is a disorder of <b>gut-brain interaction</b>. The bowel works abnormally, but laboratory tests, imaging and biopsies are normal. It often begins in young adults and may follow an enteric infection.</p><p><b>Correct</b></p><ul><li>(Option 1) The client feels normal amounts of gas as discomfort (visceral hypersensitivity).</li><li>(Option 3) The motility of the colon changes.</li><li>(Option 5) This is the central criterion. The pain often improves after a bowel movement.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a <b>red flag</b>. It suggests inflammation, cancer or another organic disorder.</li><li>(Option 4) This is also a red flag. Symptoms of IBS rarely disturb sleep.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibs.svg\" alt=\"Flow chart from triggers to visceral hypersensitivity and altered motility\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The mucosa is normal, so findings of inflammation are absent.</figcaption></figure><p class=\"rationale-table-title\"><b>IBS or IBD?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">IBS</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">IBD</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mucosa</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflamed, ulcerated</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood in the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common in ulcerative colitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever, weight loss</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Possible</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nocturnal diarrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common in a flare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cancer risk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not increased</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increased when the colon is affected</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: the D in IBD stands for Disease that you can see. The S in IBS stands for Syndrome.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Blood, fever, weight loss, anemia and nocturnal symptoms never belong to IBS. Delete them first.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/irritable-bowel-syndrome-ibs/irritable-bowel-syndrome-ibs\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Irritable Bowel Syndrome (IBS)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Irritable bowel syndrome). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000021",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 21,
+      "outcome": "Diverticular disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 21: Diverticulosis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "It can cause sudden, painless rectal bleeding.",
+              "correct": true
+            },
+            {
+              "text": "Fever and leukocytosis are expected.",
+              "correct": false
+            },
+            {
+              "text": "The sigmoid colon is the most common site in Western countries.",
+              "correct": true
+            },
+            {
+              "text": "Diverticula are pouches of mucosa and submucosa that protrude through the muscular layer.",
+              "correct": true
+            },
+            {
+              "text": "Nuts and seeds must be avoided because they block the pouches.",
+              "correct": false
+            },
+            {
+              "text": "The prevalence increases with age.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying colonic diverticulosis.",
+          "explanation": "<p>High pressure inside the colon pushes the mucosa through the muscle. Associated factors are <b>low fibre intake, red meat, obesity, physical inactivity, smoking and NSAIDs</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) A vessel in the wall of the pouch ruptures. The bleeding can be heavy.</li><li>(Option 3) Its lumen is narrow, so the pressure is highest there.</li><li>(Option 4) They form at weak points, where blood vessels enter the wall.</li><li>(Option 6) About half of people aged 60 years and older have diverticula.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These findings suggest <b>diverticulitis</b>, in which a pouch is inflamed.</li><li>(Option 5) Studies show <b>no association</b> between nuts or seeds and diverticular disease.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-divert.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-divert.svg\" alt=\"Sigmoid colon with several pouches, one of them inflamed\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Diverticulosis is an anatomical change. Diverticulitis is inflammation.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of diverticular disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dietary fibre, regular physical activity, healthy weight, no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Assessment of painless rectal bleeding, which also needs the exclusion of colorectal cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of a new episode after diverticulitis, for example by avoiding NSAIDs</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the ending of the word: -osis = the pouches are present; -itis = a pouch is inflamed.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colonic Diverticulosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Diverticular disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000022",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 22,
+      "outcome": "Diverticular disease"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 22: Acute diverticulitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis or its complications? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A change in bowel habits",
+              "correct": true
+            },
+            {
+              "text": "Pain that is relieved by eating",
+              "correct": false
+            },
+            {
+              "text": "Constant pain in the left lower quadrant",
+              "correct": true
+            },
+            {
+              "text": "Fever of 38.4° C",
+              "correct": true
+            },
+            {
+              "text": "Jaundice with pale stools",
+              "correct": false
+            },
+            {
+              "text": "Painless, heavy rectal bleeding",
+              "correct": false
+            },
+            {
+              "text": "Air bubbles in the urine",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 64-year-old client with acute diverticulitis of the sigmoid colon.",
+          "explanation": "<p>Diverticulitis develops in about <b>1% to 5%</b> of people with diverticulosis. A small perforation or local inflammation spreads around the colon. Complications are abscess, fistula, obstruction and free perforation.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed segment causes constipation or diarrhea.</li><li>(Option 3) The inflamed sigmoid colon irritates the local peritoneum.</li><li>(Option 4) Inflammation and bacteria release pyrogens.</li><li>(Option 7) Pneumaturia suggests a fistula between the colon and the bladder.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This pattern suggests a duodenal ulcer.</li><li>(Option 5) This suggests an obstruction of the common bile duct.</li><li>(Option 6) This is typical of a ruptured vessel in <b>diverticulosis</b>. It is uncommon when a pouch is inflamed.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-divert.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-divert.svg\" alt=\"Sigmoid colon with several pouches, one of them inflamed\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2 shows the inflamed pouch.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of diverticulitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Abscess</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Persistent fever, tender mass</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fistula to the bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumaturia, fecaluria, recurrent urinary tract infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distension, vomiting, no stool or flatus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Free perforation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diffuse pain, rigid abdomen, sepsis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Some clinicians call it “left-sided appendicitis”. Move the fever and the pain of appendicitis to the left side, and you have the picture.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colonic Diverticulitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Diverticular disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000023",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 23,
+      "outcome": "Colorectal cancer"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 23: Risk factors for colorectal cancer",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk of colorectal cancer? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Adenomatous polyps",
+              "correct": true
+            },
+            {
+              "text": "Familial adenomatous polyposis",
+              "correct": true
+            },
+            {
+              "text": "A diet high in red and processed meat and low in fibre",
+              "correct": true
+            },
+            {
+              "text": "Hemorrhoids",
+              "correct": false
+            },
+            {
+              "text": "Regular physical activity",
+              "correct": false
+            },
+            {
+              "text": "Irritable bowel syndrome",
+              "correct": false
+            },
+            {
+              "text": "Ulcerative colitis for 15 years",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the health histories of clients at a primary care clinic.",
+          "explanation": "<p>The change from normal mucosa to cancer takes <b>years</b>, which is why screening works. Other risk factors are age over 50 years, obesity, smoking and heavy alcohol intake.</p><p><b>Correct</b></p><ul><li>(Option 1) Most colorectal cancers arise from adenomas.</li><li>(Option 2) An inherited APC mutation causes hundreds of adenomas. Cancer develops in almost all untreated clients.</li><li>(Option 3) Carcinogens form in the bowel and stay in contact with the mucosa for longer.</li><li>(Option 7) Chronic inflammation leads to dysplasia. The risk rises with the duration.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) They do not become malignant. Their bleeding can hide the bleeding of a tumour, which delays the diagnosis.</li><li>(Option 5) Physical activity <b>lowers</b> the risk.</li><li>(Option 6) IBS causes no structural change and does <b>not</b> increase the risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-polyp.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-polyp.svg\" alt=\"Mucosa of the colon with a small adenoma, a stalked large adenoma and an invasive tumour\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each step adds a genetic change.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of colorectal cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibre-rich diet, less red and processed meat, physical activity, no smoking, little alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fecal immunochemical test (FIT), usually every 2 years from age 50 for average risk in Canada; colonoscopy for high risk; removal of adenomas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up after treatment to detect recurrence or metastasis</td></tr></tbody></table><p class=\"rationale-table-note\">Programs differ by province and territory. Check the local age range.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> IBS and IBD look alike on paper. Only IBD increases the risk of cancer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/tumors-of-the-gastrointestinal-tract/colorectal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colorectal Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Colorectal cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000024",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 24,
+      "outcome": "Colorectal cancer"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 24: Right-sided colon cancer",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with a tumour at this site? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A palpable mass in the right lower quadrant",
+              "correct": true
+            },
+            {
+              "text": "Early bowel obstruction",
+              "correct": false
+            },
+            {
+              "text": "Tenesmus with bright red blood on the stool",
+              "correct": false
+            },
+            {
+              "text": "The laboratory results show microcytic anemia with low iron stores",
+              "correct": true
+            },
+            {
+              "text": "Occult blood in the stool",
+              "correct": true
+            },
+            {
+              "text": "Narrow, pencil-shaped stools",
+              "correct": false
+            },
+            {
+              "text": "Fatigue and dyspnea on exertion",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the results of a 67-year-old female client with a tumour in the <b>ascending</b> colon.",
+          "explanation": "<p>The site decides the presentation. <b>Right = bleeds quietly</b>. <b>Left = obstructs</b>. <b>Rectum = bright red blood and tenesmus</b>. New iron deficiency anemia in an older adult needs an investigation of the bowel.</p><p><b>Correct</b></p><ul><li>(Option 1) The right colon is wide, so the tumour can grow large before it obstructs.</li><li>(Option 4) Hemoglobin, MCV and ferritin are all below the reference range. This is iron deficiency.</li><li>(Option 5) The tumour bleeds slowly, and the blood is mixed with liquid stool.</li><li>(Option 7) Chronic blood loss causes anemia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of the <b>left</b> colon, where the lumen is narrow and the stool is solid.</li><li>(Option 3) This is typical of <b>rectal</b> cancer.</li><li>(Option 6) This suggests a tumour of the <b>left</b> colon or rectum.</li></ul><p class=\"rationale-table-title\"><b>Site and presentation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Right colon</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Left colon</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Rectum</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lumen and stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wide, liquid stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Narrow, solid stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Storage of stool</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Occult</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Streaks on or in the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bright red</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Iron deficiency anemia, fatigue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Change in bowel habits, colicky pain, obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tenesmus, incomplete evacuation</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-crcliver.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-crcliver.svg\" alt=\"Flow chart from the colon through the portal vein to the liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hepatomegaly may be the first sign of metastasis.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the stool. Liquid stool passes a tumour on the right. Solid stool gets stuck on the left.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/tumors-of-the-gastrointestinal-tract/colorectal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colorectal Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>Female: 115–155 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Mean corpuscular volume (MCV)</b><br>80–100 fL</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">71 fL</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ferritin</b><br>Female: 11–307 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.2 × 10⁹/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Colorectal cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000025",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 25,
+      "outcome": "Cholelithiasis and acute cholecystitis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 25: Risk factors for gallstones",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pregnancy",
+              "correct": true
+            },
+            {
+              "text": "Parenteral nutrition for several weeks",
+              "correct": true
+            },
+            {
+              "text": "Obesity",
+              "correct": true
+            },
+            {
+              "text": "Chronic hemolysis, as in sickle cell disease",
+              "correct": false
+            },
+            {
+              "text": "Rapid weight loss after bariatric surgery",
+              "correct": true
+            },
+            {
+              "text": "A diet high in fibre",
+              "correct": false
+            },
+            {
+              "text": "Lactose intolerance",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing several clients for the risk of cholesterol gallstones.",
+          "explanation": "<p>Cholesterol stones need three steps: bile that is <b>supersaturated</b> with cholesterol, <b>crystals</b> that form, and <b>stasis</b> that lets them grow. About 80% of people with gallstones have no symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) Estrogen increases cholesterol in bile, and progesterone slows the emptying of the gallbladder.</li><li>(Option 2) Without food in the duodenum, the gallbladder is not stimulated to empty.</li><li>(Option 3) The liver secretes more cholesterol into the bile.</li><li>(Option 5) Cholesterol is mobilized from fat tissue, and the gallbladder empties less often.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This causes black <b>pigment</b> stones, made of bilirubin. They are not cholesterol stones.</li><li>(Option 6) Fibre is associated with a <b>lower</b> risk.</li><li>(Option 7) The lack of an intestinal enzyme does not change the composition of bile.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gall.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gall.svg\" alt=\"Liver, gallbladder, bile ducts, pancreas and duodenum with gallstones at four sites\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A stone in the gallbladder is usually silent. Problems begin when it moves.</figcaption></figure><p class=\"rationale-table-title\"><b>Risk factors: the 5 Fs</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Female</b><br>Effect of estrogen</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Forty</b><br>The prevalence increases with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fertile</b><br>Pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fat stores</b><br>Obesity, or rapid weight loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Family</b><br>Family history</td></tr></tbody></table><p class=\"rationale-table-note\">The 5 Fs are a traditional memory aid. Gallstones also occur in males and in people with a healthy weight.</p><p class=\"rationale-table-title\"><b>Prevention of gallstones</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy weight, gradual weight loss, physical activity, fibre-rich diet</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ultrasound in a client with biliary colic</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of fever or jaundice, which suggest a complication</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read “cholesterol” in the stem. Hemolysis gives pigment stones, so it is a trap here.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cholelithiasis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Cholelithiasis and acute cholecystitis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000026",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 26,
+      "outcome": "Cholelithiasis and acute cholecystitis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 26: Manifestations of acute cholecystitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pain referred to the right scapula",
+              "correct": true
+            },
+            {
+              "text": "Ecchymosis around the umbilicus",
+              "correct": false
+            },
+            {
+              "text": "Inspiration stops suddenly during palpation below the right costal margin",
+              "correct": true
+            },
+            {
+              "text": "Low-grade fever",
+              "correct": true
+            },
+            {
+              "text": "Nausea and vomiting",
+              "correct": true
+            },
+            {
+              "text": "Steady pain in the right upper quadrant for more than 6 hours",
+              "correct": true
+            },
+            {
+              "text": "Deep jaundice with clay-coloured stools",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with acute cholecystitis.",
+          "explanation": "<p>In at least 90% of cases, a gallstone is impacted in the <b>cystic duct</b>. The gallbladder distends, and its wall becomes inflamed and ischemic. Critically ill clients can develop cholecystitis without stones (acalculous).</p><p><b>Correct</b></p><ul><li>(Option 1) The diaphragm is irritated. This is also called the Boas sign.</li><li>(Option 3) This is the Murphy sign. The inflamed gallbladder moves down and touches the hand.</li><li>(Option 4) The wall of the gallbladder is inflamed.</li><li>(Option 5) Distension of the gallbladder stimulates the vagus nerve.</li><li>(Option 6) The stone stays in the cystic duct. In biliary colic, the pain resolves sooner.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The Cullen sign suggests hemorrhagic pancreatitis.</li><li>(Option 7) This suggests a stone in the <b>common bile duct</b>. In cholecystitis, bile can still leave the liver.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-chole.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-chole.svg\" alt=\"Flow chart from an impacted stone to distension, ischemia, pain and fever\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Inflammation begins without bacteria. Infection may follow.</figcaption></figure><p class=\"rationale-table-title\"><b>Biliary colic, cholecystitis or cholangitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Biliary colic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute cholecystitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cholangitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Site of the stone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cystic duct, for a short time</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cystic duct, persistent</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common bile duct, with infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 6 hours</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More than 6 hours</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Right upper quadrant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes, with rigors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Jaundice</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually no</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td></tr></tbody></table><p class=\"rationale-table-note\">Charcot triad of cholangitis: fever, jaundice and right upper quadrant pain.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Jaundice means that the main duct is blocked. Do not choose it for uncomplicated cholecystitis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Cholecystitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Cholelithiasis and acute cholecystitis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000027",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 27,
+      "outcome": "Acute and chronic pancreatitis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 27: Acute pancreatitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about the findings of acute pancreatitis are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Steatorrhea is usually the first manifestation.",
+              "correct": false
+            },
+            {
+              "text": "The lipase level supports the diagnosis.",
+              "correct": true
+            },
+            {
+              "text": "The glucose level shows that the injured pancreas releases too much insulin.",
+              "correct": false
+            },
+            {
+              "text": "The calcium level puts the client at risk of tetany.",
+              "correct": true
+            },
+            {
+              "text": "The pain is epigastric, radiates to the back and may decrease when the client leans forward.",
+              "correct": true
+            },
+            {
+              "text": "Ecchymosis of the flanks suggests hemorrhagic pancreatitis.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a client with acute pancreatitis who is now in the intensive care unit.",
+          "explanation": "<p>Digestive enzymes, above all <b>trypsin</b>, become active inside the pancreas and digest it. The two main causes are <b>gallstones and alcohol</b>. Severe cases can lead to shock, acute respiratory distress syndrome and acute kidney injury.</p><p><b>Correct</b></p><ul><li>(Option 2) A level of more than 3 times the upper limit is a diagnostic criterion. Here it is more than 6 times the upper limit.</li><li>(Option 4) Released fatty acids bind calcium (fat necrosis). The total calcium is below the reference range.</li><li>(Option 5) The pancreas lies behind the peritoneum. Leaning forward takes pressure off it.</li><li>(Option 6) This is the Grey Turner sign. Blood tracks through the retroperitoneal tissue.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Steatorrhea is a late finding of <b>chronic</b> pancreatitis.</li><li>(Option 3) The glucose is <b>high</b>, because injured islets release too little insulin and stress hormones rise.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-pancr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-pancr.svg\" alt=\"Swollen, hemorrhagic pancreas beside a shrunken pancreas with calcifications\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: the enzymes are active inside the gland.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of acute pancreatitis: GET</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Gallstones</b><br>Most common cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ethanol (alcohol)</b><br>Second most common cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Triglycerides and trauma</b><br>Very high triglycerides, injury, ERCP</td></tr></tbody></table><p class=\"rationale-table-note\">Less common causes: hypercalcemia, infections such as mumps, some medications, genetic mutations.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Predict each value before you read it: enzymes up, glucose up, calcium down.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Pancreatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lipase</b><br>73–393 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2640 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.84 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">17.6 × 10⁹/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute and chronic pancreatitis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000028",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 28,
+      "outcome": "Acute and chronic pancreatitis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 28: Chronic pancreatitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Complete recovery of the gland after each attack",
+              "correct": false
+            },
+            {
+              "text": "Weight loss despite adequate food intake",
+              "correct": true
+            },
+            {
+              "text": "Ecchymosis of the flanks",
+              "correct": false
+            },
+            {
+              "text": "Greasy, foul-smelling stools that are difficult to flush",
+              "correct": true
+            },
+            {
+              "text": "Hyperglycemia",
+              "correct": true
+            },
+            {
+              "text": "A lipase level that is always more than 3 times the upper limit",
+              "correct": false
+            },
+            {
+              "text": "Recurrent epigastric pain after meals",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with a 20-year history of heavy alcohol use and chronic pancreatitis.",
+          "explanation": "<p>Repeated or continuous inflammation replaces the gland with <b>scar</b>. First the exocrine function is lost (enzymes), and later the endocrine function (insulin and glucagon). Smoking is an independent risk factor.</p><p><b>Correct</b></p><ul><li>(Option 2) Fat and protein are not absorbed.</li><li>(Option 4) Lipase is lacking, so fat is not digested (steatorrhea).</li><li>(Option 5) The islets are destroyed late in the disease (pancreatogenic diabetes).</li><li>(Option 7) Ducts are narrow, and the nerves of the pancreas are inflamed.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The fibrosis is <b>permanent</b>.</li><li>(Option 3) The Grey Turner sign suggests severe <b>acute</b> hemorrhagic pancreatitis.</li><li>(Option 6) The scarred gland makes few enzymes, so the level is often <b>normal</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-pancr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-pancr.svg\" alt=\"Swollen, hemorrhagic pancreas beside a shrunken pancreas with calcifications\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right side: a small, fibrotic gland with calcifications.</figcaption></figure><p class=\"rationale-table-title\"><b>Acute or chronic pancreatitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Process</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Autodigestion, edema, necrosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibrosis, calcification</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lipase and amylase</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe pain, vomiting, shock</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pain, steatorrhea, weight loss, diabetes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recovery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often complete</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Permanent damage</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of pancreatitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Limited alcohol, no smoking, healthy triglyceride level</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lipase and imaging in a client with severe epigastric pain; search for gallstones after the first attack</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No alcohol or smoking after an attack; monitoring of glucose, weight and bone density</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Acute = enzymes escape (levels high). Chronic = enzymes are missing (stool is greasy).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/pancreatitis/chronic-pancreatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Pancreatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute and chronic pancreatitis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000029",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 29,
+      "outcome": "Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 29: Posthepatic jaundice",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are consistent with <b>posthepatic</b> (obstructive) jaundice? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The client may report dark urine.",
+              "correct": true
+            },
+            {
+              "text": "Most of the bilirubin is conjugated.",
+              "correct": true
+            },
+            {
+              "text": "The client may report generalized pruritus.",
+              "correct": true
+            },
+            {
+              "text": "Hemolysis is the most likely cause.",
+              "correct": false
+            },
+            {
+              "text": "The alkaline phosphatase level is much higher than expected.",
+              "correct": true
+            },
+            {
+              "text": "The urine is expected to be free of bilirubin.",
+              "correct": false
+            },
+            {
+              "text": "The client may report pale, clay-coloured stools.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a client with jaundice.",
+          "explanation": "<p>In posthepatic jaundice, the <b>outflow</b> is blocked. Typical causes are a stone in the common bile duct, cancer of the head of the pancreas and a biliary stricture.</p><p><b>Correct</b></p><ul><li>(Option 1) Conjugated bilirubin is water-soluble, so the kidneys excrete it.</li><li>(Option 2) The liver conjugates bilirubin normally, but bile cannot flow out. In this client, 142 of the 168 µmol/L (reference range for total bilirubin: 3–17 µmol/L) are conjugated.</li><li>(Option 3) Bile salts accumulate in the skin.</li><li>(Option 5) Obstructed bile ducts release this enzyme.</li><li>(Option 7) Bilirubin does not reach the bowel, so stercobilin is not formed.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Hemolysis is <b>prehepatic</b>. The bilirubin would be mostly unconjugated.</li><li>(Option 6) This is typical of unconjugated bilirubin, which is bound to albumin and is not filtered.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-jaund.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-jaund.svg\" alt=\"Hemolysis in a vessel, a damaged liver, and a stone in the common bile duct\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Third panel: a stone blocks the common bile duct.</figcaption></figure><p class=\"rationale-table-title\"><b>Three types of jaundice</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Prehepatic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Intrahepatic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Posthepatic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolysis, transfusion reaction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Viral hepatitis, cirrhosis, Gilbert syndrome</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gallstone, pancreatic cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unconjugated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often both</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Conjugated</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often dark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dark</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or darker</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or paler</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pale</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pruritus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Possible</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Most abnormal test</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemoglobin, reticulocytes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ALT, AST</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alkaline phosphatase, GGT</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Follow the bile. If it cannot reach the bowel, the stool is pale and the pigment leaves in the urine.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Jaundice</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bilirubin, total</b><br>3–17 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">168 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bilirubin, direct (conjugated)</b><br>2–9 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">142 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Alkaline phosphatase</b><br>50–136 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">520 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Alanine aminotransferase (ALT)</b><br>17–63 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 IU/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000030",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 30,
+      "outcome": "Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 30: Causes of unconjugated hyperbilirubinemia",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions cause mainly <b>unconjugated</b> hyperbilirubinemia? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Physiological jaundice of the newborn",
+              "correct": true
+            },
+            {
+              "text": "Cancer of the head of the pancreas",
+              "correct": false
+            },
+            {
+              "text": "Acute cholecystitis without other complications",
+              "correct": false
+            },
+            {
+              "text": "Sickle cell disease",
+              "correct": true
+            },
+            {
+              "text": "Hemolytic transfusion reaction",
+              "correct": true
+            },
+            {
+              "text": "A stone in the common bile duct",
+              "correct": false
+            },
+            {
+              "text": "Gilbert syndrome",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes of jaundice.",
+          "explanation": "<p>Bilirubin is unconjugated <b>until the liver cell changes it</b>. So it is unconjugated when too much is made or when the enzyme is weak. Jaundice becomes visible at a total bilirubin of about 2 to 3 times the upper limit, first in the sclerae.</p><p><b>Correct</b></p><ul><li>(Option 1) The enzyme is immature, and fetal red blood cells break down.</li><li>(Option 4) Hemolysis produces more bilirubin than the liver can conjugate.</li><li>(Option 5) Donor red blood cells are destroyed rapidly.</li><li>(Option 7) The conjugating enzyme (UGT) is less active. This inherited condition is benign.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The tumour compresses the common bile duct, so <b>conjugated</b> bilirubin rises.</li><li>(Option 3) The cystic duct is blocked, but bile still flows from the liver to the bowel. Jaundice is not expected.</li><li>(Option 6) The bilirubin is already <b>conjugated</b> when it is blocked.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-jaund.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-jaund.svg\" alt=\"Hemolysis in a vessel, a damaged liver, and a stone in the common bile duct\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">First panel: bilirubin is produced too quickly.</figcaption></figure><p class=\"rationale-table-title\"><b>The path of bilirubin</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If it fails</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1 Red blood cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heme becomes unconjugated bilirubin, bound to albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolysis: unconjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2 Hepatocyte</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">UGT makes it water-soluble (conjugated)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gilbert syndrome, newborn: unconjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3 Bile ducts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Conjugated bilirubin flows to the bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stone, tumour: conjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4 Bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria change it; stercobilin colours the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No bile: pale stool</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Unconjugated = Upstream of the enzyme. Conjugated = Cannot leave.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Place each option before or after the enzyme in the liver cell. Before = unconjugated. After = conjugated.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Jaundice</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000031",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 31,
+      "outcome": "Liver cirrhosis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 31: Etiology and pathogenesis of cirrhosis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Chronic hepatitis B and hepatitis C are major causes.",
+              "correct": true
+            },
+            {
+              "text": "Fatty liver disease related to obesity and type 2 diabetes can progress to cirrhosis.",
+              "correct": true
+            },
+            {
+              "text": "Hepatitis A is a common cause.",
+              "correct": false
+            },
+            {
+              "text": "Bands of fibrous tissue surround regenerating nodules.",
+              "correct": true
+            },
+            {
+              "text": "Early cirrhosis always causes jaundice.",
+              "correct": false
+            },
+            {
+              "text": "Chronic alcohol use is a major cause.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is explaining the etiology and pathogenesis of cirrhosis to a nursing student.",
+          "explanation": "<p>Repeated injury activates <b>stellate cells</b>, which deposit collagen. Surviving hepatocytes regenerate as nodules. The result is a hard liver that works poorly and blocks blood flow.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammation over decades leads to fibrosis.</li><li>(Option 2) This is metabolic dysfunction-associated steatotic liver disease (MASLD), which is increasing.</li><li>(Option 4) This pattern replaces the normal lobules and defines cirrhosis.</li><li>(Option 6) Alcohol causes fatty change, hepatitis and then fibrosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hepatitis A does <b>not</b> become chronic, so it does not cause cirrhosis.</li><li>(Option 5) The liver has a large reserve. Cirrhosis can be <b>silent</b> for years (compensated).</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-liver.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-liver.svg\" alt=\"Fatty liver, inflamed liver and nodular cirrhotic liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Alcohol is used as the example. The sequence is similar in other chronic liver diseases.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of cirrhosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis B vaccine, limited alcohol, healthy weight, no shared needles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Screening for hepatitis B and C, treatment of chronic hepatitis C before fibrosis is advanced</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No alcohol; surveillance for esophageal varices and hepatocellular carcinoma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each virus, ask: can it become chronic? No chronic infection means no cirrhosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/cirrhosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cirrhosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Liver cirrhosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000032",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 32,
+      "outcome": "Liver cirrhosis"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 32: Hepatocellular failure in cirrhosis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements correctly link a finding with its mechanism? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Gynecomastia: the balance of estrogen and androgens is disturbed",
+              "correct": true
+            },
+            {
+              "text": "Peripheral edema: the plasma oncotic pressure is low",
+              "correct": true
+            },
+            {
+              "text": "Low platelet count: the liver destroys platelets",
+              "correct": false
+            },
+            {
+              "text": "Spider angiomas and palmar erythema: estrogen is not broken down",
+              "correct": true
+            },
+            {
+              "text": "Yellow sclerae: the liver makes too much bile",
+              "correct": false
+            },
+            {
+              "text": "Confusion and asterixis: ammonia reaches the brain",
+              "correct": true
+            },
+            {
+              "text": "Ecchymoses: the liver makes fewer clotting factors",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with decompensated cirrhosis and is reviewing the laboratory results.",
+          "explanation": "<p>The healthy liver <b>makes</b> (albumin, clotting factors), <b>clears</b> (bilirubin, ammonia, estrogen) and <b>stores</b> (glycogen, vitamins). Each manifestation is one of these functions that has failed.</p><p><b>Correct</b></p><ul><li>(Option 1) Male clients may also have testicular atrophy and loss of body hair.</li><li>(Option 2) The liver makes too little albumin. In this client, albumin is below the reference range.</li><li>(Option 4) The excess estrogen dilates small vessels.</li><li>(Option 6) The liver does not change enough ammonia to urea.</li><li>(Option 7) The INR is prolonged. The low platelet count also contributes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Platelets are trapped in the enlarged <b>spleen</b>, and the liver makes less thrombopoietin.</li><li>(Option 5) The liver excretes <b>too little</b> bilirubin, so it accumulates in the blood.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/il-cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/il-cirrhosis.svg\" alt=\"Nodular liver beside a client with yellow sclerae and spider angiomas\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Look at the sclerae and the chest.</figcaption></figure><p class=\"rationale-table-title\"><b>Function lost and finding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Function</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If it fails</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Makes albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low oncotic pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Edema, ascites</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Makes clotting factors</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prolonged INR</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ecchymoses, epistaxis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Excretes bilirubin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperbilirubinemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice, dark urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Breaks down estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Excess estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spider angiomas, palmar erythema, gynecomastia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Changes ammonia to urea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ammonia accumulates</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Confusion, asterixis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stores glycogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unstable glucose</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoglycemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check both halves of every option. A true finding with a false mechanism is an incorrect answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/cirrhosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cirrhosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Albumin</b><br>34–50 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>International normalized ratio (INR)</b><br>0.9–1.2</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.9</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bilirubin, total</b><br>3–17 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">74 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">68 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Ammonia</b><br>≤ 35 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 µmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Liver cirrhosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000033",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 33,
+      "outcome": "Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 33: Manifestations of portal hypertension",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are caused by <b>increased pressure in the portal vein</b>? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Palmar erythema",
+              "correct": false
+            },
+            {
+              "text": "Dilated veins around the umbilicus",
+              "correct": true
+            },
+            {
+              "text": "Esophageal varices",
+              "correct": true
+            },
+            {
+              "text": "Distended jugular veins",
+              "correct": false
+            },
+            {
+              "text": "Ascites",
+              "correct": true
+            },
+            {
+              "text": "Splenomegaly",
+              "correct": true
+            },
+            {
+              "text": "Prolonged INR",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with cirrhosis and portal hypertension.",
+          "explanation": "<p>The portal vein carries blood from the bowel, spleen and pancreas to the liver. When the liver is scarred, the blood <b>backs up</b> and <b>finds other ways</b> to the heart (collaterals).</p><p><b>Correct</b></p><ul><li>(Option 2) Collaterals open in the abdominal wall (caput medusae).</li><li>(Option 3) Portal blood bypasses the liver through thin-walled esophageal veins.</li><li>(Option 5) High hydrostatic pressure pushes fluid into the peritoneal cavity.</li><li>(Option 6) The splenic vein drains into the portal vein, so blood backs up into the spleen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is caused by excess <b>estrogen</b>, a result of hepatocellular failure.</li><li>(Option 4) This indicates high pressure in the <b>right atrium</b>, as in right-sided heart failure.</li><li>(Option 7) The liver makes fewer clotting factors. This is <b>hepatocellular failure</b>, not high pressure.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-cirrhosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-cirrhosis.svg\" alt=\"Nodular liver, distended portal vein, esophageal varices and an enlarged spleen\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the blue vessels backward from the liver.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of portal hypertension</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Prehepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Portal vein thrombosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Intrahepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cirrhosis (most common), schistosomiasis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Posthepatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatic vein thrombosis (Budd-Chiari syndrome), right-sided heart failure, constrictive pericarditis</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Portal hypertension: SAVE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Splenomegaly</b><br>Low platelets</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ascites</b><br>Distension, shifting dullness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">V</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Varices</b><br>Esophagus, stomach, rectum, abdominal wall</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Encephalopathy</b><br>Ammonia bypasses the liver</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the two problems of cirrhosis: blocked flow (portal hypertension) and failed cells (hepatocellular failure). The stem asks for only one.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portal-hypertension\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Portal Hypertension</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000034",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 34,
+      "outcome": "Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 34: Ascites, varices and encephalopathy",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Fever and abdominal pain in a client with ascites suggest spontaneous bacterial peritonitis.",
+              "correct": true
+            },
+            {
+              "text": "Ascites results from a high level of albumin in the blood.",
+              "correct": false
+            },
+            {
+              "text": "Gastrointestinal bleeding can precipitate hepatic encephalopathy.",
+              "correct": true
+            },
+            {
+              "text": "Ruptured esophageal varices cause sudden, painless hematemesis.",
+              "correct": true
+            },
+            {
+              "text": "Retention of sodium and water by the kidneys makes ascites worse.",
+              "correct": true
+            },
+            {
+              "text": "Ammonia is removed by the lungs when the liver fails.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the complications of portal hypertension.",
+          "explanation": "<p>Three complications decide the outcome: <b>fluid</b> (ascites), <b>bleeding</b> (varices) and <b>confusion</b> (encephalopathy). Each one can start or worsen another.</p><p><b>Correct</b></p><ul><li>(Option 1) Bowel bacteria, such as E. coli, infect the fluid.</li><li>(Option 3) Bacteria in the bowel change the protein in blood to ammonia.</li><li>(Option 4) The thin-walled veins bleed under high pressure. The bleeding can be massive.</li><li>(Option 5) The effective circulating volume falls, and the renin-angiotensin-aldosterone system is activated.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Albumin is <b>low</b>, so the oncotic pressure cannot hold fluid in the vessels.</li><li>(Option 6) The liver changes ammonia to urea. When it fails, ammonia <b>accumulates</b> and reaches the brain.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ascites.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ascites.svg\" alt=\"Flow chart from portal hypertension and low albumin to ascites and renal sodium retention\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Ascites: pushed out, not held in, and then retained.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ammonia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ammonia.svg\" alt=\"Flow chart from protein in the bowel to ammonia in the brain\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Encephalopathy: the toxin comes from the bowel.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of complications</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of cirrhosis: hepatitis B vaccine, limited alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endoscopy to detect varices before they bleed; daily weight and abdominal girth to detect ascites</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of triggers of encephalopathy, such as constipation, infection and sedatives</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of every option: push, hold or clear? High pressure pushes fluid out, albumin holds it in, and the liver clears ammonia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/ascites\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ascites</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Portal hypertension and its complications (e.g., ascites, gastroesophageal varices)). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000035",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 35,
+      "outcome": "Acute viral hepatitis A, B and C"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 35: Transmission and prevention of viral hepatitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hepatitis B can be transmitted through sexual contact.",
+              "correct": true
+            },
+            {
+              "text": "A vaccine protects against hepatitis C.",
+              "correct": false
+            },
+            {
+              "text": "Hepatitis C spreads mainly through contact with infected blood.",
+              "correct": true
+            },
+            {
+              "text": "Vaccines are available against hepatitis A and hepatitis B.",
+              "correct": true
+            },
+            {
+              "text": "Hepatitis C spreads through shared dishes and casual contact.",
+              "correct": false
+            },
+            {
+              "text": "Hepatitis A spreads through contaminated food or water.",
+              "correct": true
+            },
+            {
+              "text": "Hepatitis B can pass from mother to newborn at birth.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is teaching a community group about the transmission and prevention of hepatitis A, B and C.",
+          "explanation": "<p>Hepatitis A is <b>enteric</b>: it enters by the mouth. Hepatitis B and C are <b>parenteral</b>: they enter by blood, and hepatitis B also by other body fluids.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus is present in blood, semen and vaginal fluids.</li><li>(Option 3) Shared equipment for drug injection is the most common route.</li><li>(Option 4) This is primary prevention.</li><li>(Option 6) The virus is excreted in the stool (fecal-oral route).</li><li>(Option 7) Without prevention, the risk is high, and most infected newborns develop chronic infection.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) There is <b>no vaccine</b>, because the virus changes its surface proteins constantly.</li><li>(Option 5) Casual contact does <b>not</b> transmit hepatitis B or C.</li></ul><p class=\"rationale-table-title\"><b>Hepatitis A, B and C</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis A</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis B</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis C</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">RNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">DNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">RNA</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Route</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fecal-oral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood, sexual contact, birth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 6 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">1 to 6 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 weeks to 6 months</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Never</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About 5% of adults, 90% of newborns</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most clients (about 65% to 85%)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vaccine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: A = Alimentary (by mouth). B = Blood and Body fluids. C = Chronic.</p><p class=\"rationale-table-title\"><b>Prevention of viral hepatitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis A and B vaccines, hand hygiene, safe water, condoms, sterile needles and tattoo equipment, routine practices</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Screening in pregnancy (HBsAg), testing of people at risk of hepatitis C</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No alcohol, surveillance for cirrhosis and hepatocellular carcinoma in chronic infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The vowel goes with the bowel: hepAtitis A (and E) spreads by the fecal-oral route.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000036",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 36,
+      "outcome": "Acute viral hepatitis A, B and C"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 36: Clinical course of acute viral hepatitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this phase? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Generalized pruritus with pale stools",
+              "correct": false
+            },
+            {
+              "text": "Discomfort in the right upper quadrant",
+              "correct": true
+            },
+            {
+              "text": "Anorexia",
+              "correct": true
+            },
+            {
+              "text": "A new dislike of cigarettes in a client who smokes",
+              "correct": true
+            },
+            {
+              "text": "Shifting dullness and dilated veins around the umbilicus",
+              "correct": false
+            },
+            {
+              "text": "Fatigue and malaise",
+              "correct": true
+            },
+            {
+              "text": "Yellow sclerae",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client in the <b>prodromal</b> (preicteric) phase of acute viral hepatitis.",
+          "explanation": "<p>Acute hepatitis follows four phases: <b>incubation, prodromal, icteric and recovery</b>. Cytotoxic T cells destroy infected hepatocytes, so ALT and AST rise before jaundice appears. Many infections, above all hepatitis C, never cause jaundice.</p><p><b>Correct</b></p><ul><li>(Option 2) The inflamed liver swells and stretches its capsule.</li><li>(Option 3) Loss of appetite is often profound in this phase.</li><li>(Option 4) This is a typical early symptom.</li><li>(Option 6) Cytokines cause flu-like symptoms.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This indicates cholestasis, which may develop in the <b>icteric</b> phase.</li><li>(Option 5) Ascites and collaterals are signs of <b>cirrhosis</b>, which takes years to develop.</li><li>(Option 7) Jaundice defines the <b>icteric</b> phase.</li></ul><p class=\"rationale-table-title\"><b>Phases of acute viral hepatitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Duration</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weeks to months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; the virus multiplies</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Prodromal (preicteric)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About 3 to 10 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anorexia, malaise, nausea, fever, right upper quadrant discomfort; aversion to cigarettes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Icteric</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Peaks within 1 to 2 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dark urine, then jaundice; enlarged, tender liver; the client often feels better</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recovery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 4 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice fades, appetite is normal again</td></tr></tbody></table><p class=\"rationale-table-note\">Dark urine usually appears before the jaundice.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The prefix gives the answer: pre-icteric = before jaundice. Delete every option that describes jaundice or chronic disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785060000037",
+    "set": {
+      "id": "set_1021_u6_sata",
+      "order": 37,
+      "outcome": "Acute viral hepatitis A, B and C"
+    },
+    "unit": "Unit 6 (Gastrointestinal Disorders)",
+    "draft": true,
+    "title": "Unit 6 SATA 37: Chronic infection and markers of hepatitis",
+    "topic": "Unit 6 (Gastrointestinal Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A positive HBsAg test shows a current hepatitis B infection.",
+              "correct": true
+            },
+            {
+              "text": "Most adults with acute hepatitis B develop a chronic infection.",
+              "correct": false
+            },
+            {
+              "text": "A positive IgM anti-HAV test shows an acute hepatitis A infection.",
+              "correct": true
+            },
+            {
+              "text": "Most adults with acute hepatitis C develop a chronic infection.",
+              "correct": true
+            },
+            {
+              "text": "Chronic hepatitis A is the leading cause of cirrhosis.",
+              "correct": false
+            },
+            {
+              "text": "A positive anti-HBs test shows immunity to hepatitis B.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is comparing the outcomes and the serological markers of hepatitis A, B and C.",
+          "explanation": "<p><b>Antigen</b> = the virus is present. <b>Antibody</b> = the body has responded. The age at infection decides the outcome of hepatitis B: the younger the client, the higher the risk of chronic infection.</p><p><b>Correct</b></p><ul><li>(Option 1) The surface antigen is part of the virus. If it persists for more than 6 months, the infection is chronic.</li><li>(Option 3) IgM is the early antibody. IgG shows past infection or vaccination.</li><li>(Option 4) The immune system clears the virus in only a minority of clients.</li><li>(Option 6) This antibody appears after recovery or vaccination.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) About 95% of healthy adults <b>recover</b>. The risk is highest in newborns.</li><li>(Option 5) Hepatitis A never becomes chronic.</li></ul><p class=\"rationale-table-title\"><b>Hepatitis B serology</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Situation</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">HBsAg</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Anti-HBs</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Anti-HBc</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Acute infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgM)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgG)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recovered, immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive (IgG)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vaccinated, immune</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td></tr></tbody></table><p class=\"rationale-table-note\">The vaccine contains only the surface antigen, so a vaccinated person has no antibody to the core.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the letters: Ag = antigen = infected now. Anti = antibody = protected (for anti-HBs).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 6 (Gastrointestinal Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T14:00:00.000Z"
+    },
+    "isStandalone": true
   }
 ];

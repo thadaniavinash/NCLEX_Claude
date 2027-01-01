@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000007",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 7,
+    "outcome": "Gastroesophageal reflux disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 7: Risk factors and complications of GERD",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Helicobacter pylori infection is the main cause of GERD.",
+            "correct": false
+          },
+          {
+            "text": "Smoking and alcohol decrease the tone of the lower esophageal sphincter.",
+            "correct": true
+          },
+          {
+            "text": "GERD occurs because the lower esophageal sphincter does not relax.",
+            "correct": false
+          },
+          {
+            "text": "Obesity increases intra-abdominal pressure and promotes reflux.",
+            "correct": true
+          },
+          {
+            "text": "In Barrett esophagus, columnar epithelium replaces squamous epithelium.",
+            "correct": true
+          },
+          {
+            "text": "Long-standing reflux increases the risk of esophageal adenocarcinoma.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the risk factors and complications of gastroesophageal reflux disease (GERD).",
+        "explanation": "<p>Reflux occurs when the pressure below is higher than the barrier above. Anything that <b>raises gastric or abdominal pressure</b> or <b>lowers sphincter tone</b> increases the risk, including pregnancy, large meals and fatty foods.</p><p><b>Correct</b></p><ul><li>(Option 2) Smoking also reduces saliva, which normally neutralizes acid.</li><li>(Option 4) The stomach is compressed, and its contents are pushed upward.</li><li>(Option 5) This is metaplasia, an adaptation to chronic acid injury.</li><li>(Option 6) The sequence is metaplasia, dysplasia and then cancer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This organism is a main cause of <b>gastritis and peptic ulcers</b>.</li><li>(Option 3) This describes <b>achalasia</b>. In GERD, the sphincter relaxes too much or too often.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-barrett.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-barrett.svg\" alt=\"Stomach and lower esophagus with red columnar mucosa above the junction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Barrett esophagus is a complication of long-standing reflux.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of GERD and its complications</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy body weight, no smoking, small meals, no food shortly before bedtime</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Investigation of dysphagia, bleeding or weight loss in a client with long-standing reflux</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endoscopic surveillance of Barrett esophagus to detect dysplasia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Opposites are common distractors: GERD = sphincter too loose; achalasia = sphincter too tight.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/gastroesophageal-reflux-disease-gerd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gastroesophageal Reflux Disease (GERD)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroesophageal reflux disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

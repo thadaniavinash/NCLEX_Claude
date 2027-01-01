@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000018",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 18,
+    "outcome": "Inflammatory bowel disease (Crohn disease, ulcerative colitis)"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 18: Manifestations of Crohn disease",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Weight loss",
+            "correct": true
+          },
+          {
+            "text": "Chronic diarrhea without visible blood",
+            "correct": true
+          },
+          {
+            "text": "Cramping pain in the right lower quadrant",
+            "correct": true
+          },
+          {
+            "text": "Continuous inflammation of the whole colon",
+            "correct": false
+          },
+          {
+            "text": "Numbness and tingling of the feet",
+            "correct": true
+          },
+          {
+            "text": "Inflammation limited to the rectum",
+            "correct": false
+          },
+          {
+            "text": "Drainage from an opening near the anus",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with Crohn disease of the terminal ileum.",
+        "explanation": "<p>Crohn disease can affect any part of the tract from <b>mouth to anus</b>, most often the terminal ileum and the colon. The inflammation is <b>transmural</b>, which leads to fistulas, abscesses and strictures.</p><p><b>Correct</b></p><ul><li>(Option 1) Malabsorption, anorexia and inflammation reduce body mass.</li><li>(Option 2) The inflamed ileum absorbs less. Gross bleeding is unusual unless the colon is involved.</li><li>(Option 3) The terminal ileum lies in this quadrant. The pain can mimic appendicitis.</li><li>(Option 5) Vitamin B₁₂ is absorbed in the terminal ileum. Its deficiency damages peripheral nerves.</li><li>(Option 7) This suggests a perianal fistula, a result of transmural inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This describes ulcerative colitis. Crohn disease has <b>skip areas</b>.</li><li>(Option 6) This describes ulcerative proctitis. Crohn disease often <b>spares</b> the rectum.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibd.svg\" alt=\"Colon and cross-section of the bowel wall in Crohn disease, with patches of deep inflammation, and in ulcerative colitis, with continuous superficial inflammation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: patches of disease with normal bowel between them.</figcaption></figure><p class=\"rationale-table-title\"><b>Crohn disease: SKIP</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Skip areas</b><br>Diseased segments between normal bowel</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Knobbly mucosa</b><br>Cobblestone appearance</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ileum</b><br>Most common site: vitamin B₁₂ deficiency, pain in the right lower quadrant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Penetrating</b><br>Transmural: fistula, abscess, stricture</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem names the terminal ileum. Ask what the ileum absorbs (vitamin B₁₂, bile salts) and where it lies (right lower quadrant).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/crohn-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Crohn Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Inflammatory bowel disease (Crohn disease, ulcerative colitis)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000014",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 14,
+    "outcome": "Gastroenteritis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 14: Viral and bacterial gastroenteritis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about gastroenteritis are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Severe watery diarrhea usually causes metabolic alkalosis.",
+            "correct": false
+          },
+          {
+            "text": "Norovirus spreads by the fecal-oral route and causes outbreaks in closed settings.",
+            "correct": true
+          },
+          {
+            "text": "Most cases in adults are caused by bacteria.",
+            "correct": false
+          },
+          {
+            "text": "Escherichia coli O157:H7 can lead to hemolytic-uremic syndrome.",
+            "correct": true
+          },
+          {
+            "text": "Viral gastroenteritis usually causes watery diarrhea without blood.",
+            "correct": true
+          },
+          {
+            "text": "Fever with bloody diarrhea suggests an invasive bacterial infection.",
+            "correct": true
+          },
+          {
+            "text": "Vomiting that starts 2 hours after a meal is typical of norovirus.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client with acute gastroenteritis.",
+        "explanation": "<p>Organisms cause gastroenteritis in three ways: they <b>damage villi</b> (viruses), <b>release toxins</b> (S. aureus, Vibrio cholerae) or <b>invade the mucosa</b> (Shigella, Campylobacter).</p><p><b>Correct</b></p><ul><li>(Option 2) Cruise ships, schools and long-term care homes are typical settings.</li><li>(Option 4) Shiga toxin damages the endothelium: hemolytic anemia, thrombocytopenia and acute kidney injury.</li><li>(Option 5) The virus affects enterocytes of the small bowel and rarely causes ulcers.</li><li>(Option 6) Shigella, Salmonella and Campylobacter can invade and ulcerate the mucosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Stool contains bicarbonate, so its loss causes metabolic <b>acidosis</b>.</li><li>(Option 3) <b>Viruses</b> are the most common cause.</li><li>(Option 7) This suggests a <b>toxin</b> already present in the food, such as that of Staphylococcus aureus. Norovirus needs 24 to 48 hours.</li></ul><p class=\"rationale-table-title\"><b>Organisms and typical sources</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Source or setting</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Norovirus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Person to person, contaminated food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden vomiting and watery diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rotavirus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unvaccinated young children</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Watery diarrhea, dehydration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Staphylococcus aureus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Food kept at room temperature</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vomiting within hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Campylobacter, Salmonella</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Undercooked poultry, eggs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, possibly bloody diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">E. coli O157:H7</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Undercooked ground beef, unpasteurized milk</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloody diarrhea, hemolytic-uremic syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Clostridioides difficile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recent antibiotics, hospital stay</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Watery diarrhea, leukocytosis, colitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Giardia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Untreated lake or stream water</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloating, greasy stools, may become chronic</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of gastroenteritis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rotavirus vaccine in infancy, hand hygiene with soap and water, safe food temperatures, pasteurized milk, safe water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of dehydration, reporting of an outbreak</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Replacement of fluid and electrolytes to prevent shock and kidney injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the incubation time. Hours = a toxin in the food. One or two days = a virus or bacterium that first has to multiply.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastroenteritis/overview-of-gastroenteritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Gastroenteritis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastroenteritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

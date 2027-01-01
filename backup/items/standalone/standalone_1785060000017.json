@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000017",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 17,
+    "outcome": "Inflammatory bowel disease (Crohn disease, ulcerative colitis)"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 17: Manifestations of ulcerative colitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Painful, swollen joints",
+            "correct": true
+          },
+          {
+            "text": "Cramping in the lower abdomen before defecation",
+            "correct": true
+          },
+          {
+            "text": "Tenesmus and urgency",
+            "correct": true
+          },
+          {
+            "text": "Vitamin B₁₂ deficiency due to ileal disease",
+            "correct": false
+          },
+          {
+            "text": "Bloody diarrhea with mucus",
+            "correct": true
+          },
+          {
+            "text": "Perianal fistulas",
+            "correct": false
+          },
+          {
+            "text": "Greasy, foul-smelling stools",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client during a flare of ulcerative colitis.",
+        "explanation": "<p>Ulcerative colitis begins in the <b>rectum</b> and spreads proximally without gaps. It affects the mucosa and submucosa, so bleeding is prominent, but fistulas are not expected.</p><p><b>Correct</b></p><ul><li>(Option 1) Arthritis is an extraintestinal manifestation of inflammatory bowel disease.</li><li>(Option 2) The inflamed colon contracts strongly.</li><li>(Option 3) The rectum is almost always inflamed.</li><li>(Option 5) The ulcerated mucosa of the colon bleeds. This is the hallmark.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Ulcerative colitis affects the colon. The terminal ileum is a typical site of <b>Crohn disease</b>.</li><li>(Option 6) Fistulas need transmural inflammation, which is typical of <b>Crohn disease</b>.</li><li>(Option 7) Fat is digested and absorbed in the small bowel, which is not affected in ulcerative colitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-ibd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-ibd.svg\" alt=\"Colon and cross-section of the bowel wall in Crohn disease, with patches of deep inflammation, and in ulcerative colitis, with continuous superficial inflammation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right side: inflammation continues from the rectum.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of ulcerative colitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Toxic colitis (toxic megacolon)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, tachycardia, distended and tender abdomen, fewer bowel sounds</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Perforation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rigid abdomen, signs of sepsis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Colorectal cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Risk rises with the duration and extent of the disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemorrhage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypotension, tachycardia, falling hemoglobin</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Think “rectum and red”: rectal urgency and red blood. Fistula, stricture or ileum belongs to Crohn disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/inflammatory-bowel-disease-ibd/ulcerative-colitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ulcerative Colitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Inflammatory bowel disease (Crohn disease, ulcerative colitis)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

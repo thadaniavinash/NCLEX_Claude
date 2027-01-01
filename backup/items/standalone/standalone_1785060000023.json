@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000023",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 23,
+    "outcome": "Colorectal cancer"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 23: Risk factors for colorectal cancer",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk of colorectal cancer? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Adenomatous polyps",
+            "correct": true
+          },
+          {
+            "text": "Familial adenomatous polyposis",
+            "correct": true
+          },
+          {
+            "text": "A diet high in red and processed meat and low in fibre",
+            "correct": true
+          },
+          {
+            "text": "Hemorrhoids",
+            "correct": false
+          },
+          {
+            "text": "Regular physical activity",
+            "correct": false
+          },
+          {
+            "text": "Irritable bowel syndrome",
+            "correct": false
+          },
+          {
+            "text": "Ulcerative colitis for 15 years",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health histories of clients at a primary care clinic.",
+        "explanation": "<p>The change from normal mucosa to cancer takes <b>years</b>, which is why screening works. Other risk factors are age over 50 years, obesity, smoking and heavy alcohol intake.</p><p><b>Correct</b></p><ul><li>(Option 1) Most colorectal cancers arise from adenomas.</li><li>(Option 2) An inherited APC mutation causes hundreds of adenomas. Cancer develops in almost all untreated clients.</li><li>(Option 3) Carcinogens form in the bowel and stay in contact with the mucosa for longer.</li><li>(Option 7) Chronic inflammation leads to dysplasia. The risk rises with the duration.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) They do not become malignant. Their bleeding can hide the bleeding of a tumour, which delays the diagnosis.</li><li>(Option 5) Physical activity <b>lowers</b> the risk.</li><li>(Option 6) IBS causes no structural change and does <b>not</b> increase the risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-polyp.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-polyp.svg\" alt=\"Mucosa of the colon with a small adenoma, a stalked large adenoma and an invasive tumour\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each step adds a genetic change.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of colorectal cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibre-rich diet, less red and processed meat, physical activity, no smoking, little alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fecal immunochemical test (FIT), usually every 2 years from age 50 for average risk in Canada; colonoscopy for high risk; removal of adenomas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up after treatment to detect recurrence or metastasis</td></tr></tbody></table><p class=\"rationale-table-note\">Programs differ by province and territory. Check the local age range.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> IBS and IBD look alike on paper. Only IBD increases the risk of cancer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/tumors-of-the-gastrointestinal-tract/colorectal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colorectal Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Colorectal cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

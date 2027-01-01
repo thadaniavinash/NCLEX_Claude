@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000011",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 11,
+    "outcome": "Peptic ulcer disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 11: Etiology and pathogenesis of peptic ulcers",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Infection of the antrum increases the secretion of gastrin and acid.",
+            "correct": true
+          },
+          {
+            "text": "Spicy food is the main cause of peptic ulcers.",
+            "correct": false
+          },
+          {
+            "text": "Most peptic ulcers are caused by Helicobacter pylori or NSAIDs.",
+            "correct": true
+          },
+          {
+            "text": "An ulcer extends through the muscularis mucosae.",
+            "correct": true
+          },
+          {
+            "text": "NSAIDs inhibit the synthesis of protective prostaglandins.",
+            "correct": true
+          },
+          {
+            "text": "Duodenal ulcers often become malignant.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is explaining the etiology and pathogenesis of peptic ulcer disease to a nursing student.",
+        "explanation": "<p>A peptic ulcer forms when <b>attack</b> (acid, pepsin, H. pylori) is stronger than <b>defence</b> (mucus, bicarbonate, prostaglandins, blood flow, cell renewal).</p><p><b>Correct</b></p><ul><li>(Option 1) The excess acid enters the duodenum and causes a duodenal ulcer.</li><li>(Option 3) Both weaken the mucosal defence, and acid then injures the wall.</li><li>(Option 4) A more superficial defect is an erosion.</li><li>(Option 5) Mucus, bicarbonate and blood flow decrease.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Spicy food may cause discomfort, but it does not cause ulcers.</li><li>(Option 6) They are almost always benign. <b>Gastric</b> ulcers need a biopsy to exclude cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-hp.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-hp.svg\" alt=\"Flow chart: antral infection leads to duodenal ulcer, and infection of the body of the stomach leads to gastric ulcer and cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The site of the infection decides which ulcer develops.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of peptic ulcer disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, avoidance of unnecessary NSAIDs, safe water and hand hygiene to limit the spread of H. pylori</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urea breath test or stool antigen test in a client with dyspepsia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Test that confirms the eradication of H. pylori, to prevent a new ulcer</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Beliefs about spicy food and stress are classic distractors. Two causes lead the list: H. pylori and NSAIDs.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/helicobacter-pylori-infection\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Helicobacter pylori Infection</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Peptic ulcer disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

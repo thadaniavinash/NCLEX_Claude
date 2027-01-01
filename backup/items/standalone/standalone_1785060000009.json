@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000009",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 9,
+    "outcome": "Gastritis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 9: Chronic gastritis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Helicobacter pylori is the most common cause.",
+            "correct": true
+          },
+          {
+            "text": "Neutrophils and erosions are the typical microscopic findings.",
+            "correct": false
+          },
+          {
+            "text": "Loss of parietal cells decreases the secretion of acid.",
+            "correct": true
+          },
+          {
+            "text": "Autoimmune gastritis causes iron overload.",
+            "correct": false
+          },
+          {
+            "text": "Autoimmune gastritis can lead to vitamin B₁₂ deficiency.",
+            "correct": true
+          },
+          {
+            "text": "Chronic gastritis increases the risk of gastric cancer.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying chronic gastritis.",
+        "explanation": "<p>Chronic gastritis is a slow <b>loss of glands</b>. H. pylori and autoimmune destruction of parietal cells are the two main mechanisms. Manifestations come from what is lost: acid and intrinsic factor.</p><p><b>Correct</b></p><ul><li>(Option 1) The infection is often acquired in childhood and persists for decades.</li><li>(Option 3) The gastrin level rises as the body tries to compensate.</li><li>(Option 5) Parietal cells are destroyed, so intrinsic factor is not produced.</li><li>(Option 6) Atrophy and intestinal metaplasia can progress to dysplasia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These are typical of <b>acute</b> gastritis. Lymphocytes and plasma cells dominate in chronic gastritis.</li><li>(Option 4) Low acid <b>reduces</b> the absorption of iron, so iron deficiency may occur.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gastr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gastr.svg\" alt=\"Flow chart that compares acute erosive gastritis with chronic gastritis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right side: loss of function over years.</figcaption></figure><p class=\"rationale-table-title\"><b>Chronic gastritis: A and B</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Autoimmune</b><br>Antibodies to parietal cells, body of the stomach, pernicious anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bacterial</b><br>H. pylori, usually begins in the antrum, peptic ulcers</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> If parietal cells are lost, two products disappear: hydrochloric acid and intrinsic factor. Work out the effects from there.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/autoimmune-metaplastic-atrophic-gastritis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Autoimmune Metaplastic Atrophic Gastritis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Gastritis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

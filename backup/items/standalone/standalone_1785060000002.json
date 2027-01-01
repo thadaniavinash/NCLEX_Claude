@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000002",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 2,
+    "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 2: Causes and effects of vomiting",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about the causes and effects of vomiting are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Feculent vomitus suggests a bowel obstruction.",
+            "correct": true
+          },
+          {
+            "text": "Vomiting and regurgitation are the same process.",
+            "correct": false
+          },
+          {
+            "text": "Prolonged vomiting can cause hypokalemia.",
+            "correct": true
+          },
+          {
+            "text": "Bilious vomitus shows that the obstruction is above the duodenum.",
+            "correct": false
+          },
+          {
+            "text": "Vomitus that looks like coffee grounds suggests gastrointestinal bleeding.",
+            "correct": true
+          },
+          {
+            "text": "Prolonged vomiting can cause metabolic alkalosis.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client who has vomited repeatedly for 2 days.",
+        "explanation": "<p>The <b>vomiting centre</b> in the medulla receives signals from the bowel, the vestibular system, the cortex and the chemoreceptor trigger zone. This is why disorders outside the bowel, such as raised intracranial pressure, migraine or ketoacidosis, also cause vomiting.</p><p><b>Correct</b></p><ul><li>(Option 1) Intestinal contents collect above the blockage and flow backward.</li><li>(Option 3) Volume loss raises aldosterone, and the kidneys excrete potassium. Some potassium is also lost in the emesis.</li><li>(Option 5) Gastric acid changes hemoglobin to a dark brown pigment.</li><li>(Option 6) Hydrochloric acid is lost with the gastric contents.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Regurgitation is effortless. Vomiting is the <b>forceful</b> contraction of the abdominal muscles and diaphragm.</li><li>(Option 4) Bile enters in the duodenum. Green vomitus shows that the obstruction is <b>below</b> the entry of the bile duct.</li></ul><p class=\"rationale-table-title\"><b>What the vomitus suggests</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Appearance</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Meaning</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Undigested food</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Did not reach or leave the stomach</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Achalasia, gastric outlet obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Green or yellow (bile)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction beyond the bile duct</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small bowel obstruction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bright red</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Active upper gastrointestinal bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Esophageal varices, arterial bleeding from an ulcer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Coffee grounds</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood altered by acid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gastritis, slowly bleeding ulcer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brown, feculent odour</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obstruction low in the bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distal small bowel obstruction</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: vomiting loses acid = alkalosis. Diarrhea loses bicarbonate = acidosis.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask what is lost. Acid from the stomach leads to alkalosis; bicarbonate from the bowel leads to acidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/nausea-and-vomiting\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Nausea and Vomiting</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

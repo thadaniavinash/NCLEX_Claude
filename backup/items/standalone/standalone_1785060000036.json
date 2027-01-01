@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000036",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 36,
+    "outcome": "Acute viral hepatitis A, B and C"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 36: Clinical course of acute viral hepatitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this phase? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Generalized pruritus with pale stools",
+            "correct": false
+          },
+          {
+            "text": "Discomfort in the right upper quadrant",
+            "correct": true
+          },
+          {
+            "text": "Anorexia",
+            "correct": true
+          },
+          {
+            "text": "A new dislike of cigarettes in a client who smokes",
+            "correct": true
+          },
+          {
+            "text": "Shifting dullness and dilated veins around the umbilicus",
+            "correct": false
+          },
+          {
+            "text": "Fatigue and malaise",
+            "correct": true
+          },
+          {
+            "text": "Yellow sclerae",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client in the <b>prodromal</b> (preicteric) phase of acute viral hepatitis.",
+        "explanation": "<p>Acute hepatitis follows four phases: <b>incubation, prodromal, icteric and recovery</b>. Cytotoxic T cells destroy infected hepatocytes, so ALT and AST rise before jaundice appears. Many infections, above all hepatitis C, never cause jaundice.</p><p><b>Correct</b></p><ul><li>(Option 2) The inflamed liver swells and stretches its capsule.</li><li>(Option 3) Loss of appetite is often profound in this phase.</li><li>(Option 4) This is a typical early symptom.</li><li>(Option 6) Cytokines cause flu-like symptoms.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This indicates cholestasis, which may develop in the <b>icteric</b> phase.</li><li>(Option 5) Ascites and collaterals are signs of <b>cirrhosis</b>, which takes years to develop.</li><li>(Option 7) Jaundice defines the <b>icteric</b> phase.</li></ul><p class=\"rationale-table-title\"><b>Phases of acute viral hepatitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Duration</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weeks to months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No symptoms; the virus multiplies</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Prodromal (preicteric)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About 3 to 10 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anorexia, malaise, nausea, fever, right upper quadrant discomfort; aversion to cigarettes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Icteric</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Peaks within 1 to 2 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dark urine, then jaundice; enlarged, tender liver; the client often feels better</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recovery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 4 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice fades, appetite is normal again</td></tr></tbody></table><p class=\"rationale-table-note\">Dark urine usually appears before the jaundice.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The prefix gives the answer: pre-icteric = before jaundice. Delete every option that describes jaundice or chronic disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

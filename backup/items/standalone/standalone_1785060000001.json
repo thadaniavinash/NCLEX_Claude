@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000001",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 1,
+    "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 1: Location of abdominal pain",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following disorders match the usual location of the pain? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Diverticulitis: left lower quadrant",
+            "correct": true
+          },
+          {
+            "text": "Duodenal ulcer: suprapubic region",
+            "correct": false
+          },
+          {
+            "text": "Appendicitis: around the umbilicus, then the right lower quadrant",
+            "correct": true
+          },
+          {
+            "text": "Acute cholecystitis: right upper quadrant, may radiate to the right scapula",
+            "correct": true
+          },
+          {
+            "text": "Acute pancreatitis: epigastric region, radiates to the back",
+            "correct": true
+          },
+          {
+            "text": "Splenic injury: right lower quadrant",
+            "correct": false
+          },
+          {
+            "text": "Acute hepatitis: left lower quadrant",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing several clients who report acute abdominal pain.",
+        "explanation": "<p><b>Visceral</b> pain comes from a stretched or ischemic organ. It is dull and hard to localize. <b>Parietal</b> pain comes from an irritated peritoneum. It is sharp, localized and worse with movement.</p><p><b>Correct</b></p><ul><li>(Option 1) Most diverticula form in the sigmoid colon.</li><li>(Option 3) Visceral pain is vague at first. It becomes localized when the parietal peritoneum is irritated.</li><li>(Option 4) The gallbladder lies under the liver. Irritation of the diaphragm is felt near the scapula or shoulder.</li><li>(Option 5) The pancreas lies behind the peritoneum, in front of the spine.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The pain of a peptic ulcer is <b>epigastric</b>.</li><li>(Option 6) The spleen lies in the <b>left upper</b> quadrant. The pain may be referred to the left shoulder (Kehr sign).</li><li>(Option 7) The liver lies in the <b>right upper</b> quadrant.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-quad.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-quad.svg\" alt=\"Abdominal organs divided into four quadrants with the disorders that cause pain in each\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Name the organ under the quadrant, and then name its disorder.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Picture the organ first. An option that puts the pain far from the organ is usually wrong, unless it describes a known pattern of radiation.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/acute-abdominal-pain\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Abdominal Pain</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000015",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 15,
+    "outcome": "Types of diarrhea"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 15: Osmotic and secretory diarrhea",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements describe <b>osmotic</b> diarrhea? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "It usually stops when the client fasts.",
+            "correct": true
+          },
+          {
+            "text": "Large amounts of sorbitol in sugar-free gum can cause it.",
+            "correct": true
+          },
+          {
+            "text": "Unabsorbed solutes hold water in the lumen of the bowel.",
+            "correct": true
+          },
+          {
+            "text": "The toxin of Vibrio cholerae is the classic cause.",
+            "correct": false
+          },
+          {
+            "text": "Lactose intolerance is an example.",
+            "correct": true
+          },
+          {
+            "text": "Fever and pus in the stool are typical findings.",
+            "correct": false
+          },
+          {
+            "text": "It continues at night and during fasting.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is comparing the mechanisms of diarrhea.",
+        "explanation": "<p>In osmotic diarrhea, something in the <b>lumen pulls</b> water. In secretory diarrhea, the <b>cells push</b> electrolytes and water into the lumen.</p><p><b>Correct</b></p><ul><li>(Option 1) No new solute enters the bowel.</li><li>(Option 2) The small bowel absorbs sorbitol poorly.</li><li>(Option 3) Water follows the solutes by osmosis.</li><li>(Option 5) Lactase is deficient, so lactose stays in the lumen.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This toxin makes the cells secrete chloride and water: <b>secretory</b> diarrhea.</li><li>(Option 6) These suggest <b>exudative</b> diarrhea. The mucosa is intact in osmotic diarrhea.</li><li>(Option 7) This is typical of <b>secretory</b> diarrhea, because the cells secrete fluid without food.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-diarrhea.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-diarrhea.svg\" alt=\"Four panels of the intestinal epithelium: osmotic, secretory, exudative and motility diarrhea\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the first two panels: solute pulls, toxin pushes.</figcaption></figure><p class=\"rationale-table-title\"><b>Osmotic or secretory?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Osmotic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secretory</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unabsorbed solute</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Toxin, hormone, bile acids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Effect of fasting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stops</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Continues</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stool volume</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often very large</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Examples</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lactose intolerance, sorbitol, magnesium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cholera, enterotoxigenic E. coli, hormone-secreting tumour</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: what happens if the client stops eating? Diarrhea that stops is osmotic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/diarrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Diarrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types of diarrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

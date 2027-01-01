@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785060000027",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 27,
+    "outcome": "Acute and chronic pancreatitis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 27: Acute pancreatitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about the findings of acute pancreatitis are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Steatorrhea is usually the first manifestation.",
+            "correct": false
+          },
+          {
+            "text": "The lipase level supports the diagnosis.",
+            "correct": true
+          },
+          {
+            "text": "The glucose level shows that the injured pancreas releases too much insulin.",
+            "correct": false
+          },
+          {
+            "text": "The calcium level puts the client at risk of tetany.",
+            "correct": true
+          },
+          {
+            "text": "The pain is epigastric, radiates to the back and may decrease when the client leans forward.",
+            "correct": true
+          },
+          {
+            "text": "Ecchymosis of the flanks suggests hemorrhagic pancreatitis.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a client with acute pancreatitis who is now in the intensive care unit.",
+        "explanation": "<p>Digestive enzymes, above all <b>trypsin</b>, become active inside the pancreas and digest it. The two main causes are <b>gallstones and alcohol</b>. Severe cases can lead to shock, acute respiratory distress syndrome and acute kidney injury.</p><p><b>Correct</b></p><ul><li>(Option 2) A level of more than 3 times the upper limit is a diagnostic criterion. Here it is more than 6 times the upper limit.</li><li>(Option 4) Released fatty acids bind calcium (fat necrosis). The total calcium is below the reference range.</li><li>(Option 5) The pancreas lies behind the peritoneum. Leaning forward takes pressure off it.</li><li>(Option 6) This is the Grey Turner sign. Blood tracks through the retroperitoneal tissue.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Steatorrhea is a late finding of <b>chronic</b> pancreatitis.</li><li>(Option 3) The glucose is <b>high</b>, because injured islets release too little insulin and stress hormones rise.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-pancr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-pancr.svg\" alt=\"Swollen, hemorrhagic pancreas beside a shrunken pancreas with calcifications\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: the enzymes are active inside the gland.</figcaption></figure><p class=\"rationale-table-title\"><b>Causes of acute pancreatitis: GET</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Gallstones</b><br>Most common cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ethanol (alcohol)</b><br>Second most common cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Triglycerides and trauma</b><br>Very high triglycerides, injury, ERCP</td></tr></tbody></table><p class=\"rationale-table-note\">Less common causes: hypercalcemia, infections such as mumps, some medications, genetic mutations.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Predict each value before you read it: enzymes up, glucose up, calcium down.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/pancreatitis/acute-pancreatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Pancreatitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lipase</b><br>73–393 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2640 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.84 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.2 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">17.6 × 10⁹/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute and chronic pancreatitis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

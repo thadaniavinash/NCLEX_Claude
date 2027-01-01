@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000035",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 35,
+    "outcome": "Acute viral hepatitis A, B and C"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 35: Transmission and prevention of viral hepatitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hepatitis B can be transmitted through sexual contact.",
+            "correct": true
+          },
+          {
+            "text": "A vaccine protects against hepatitis C.",
+            "correct": false
+          },
+          {
+            "text": "Hepatitis C spreads mainly through contact with infected blood.",
+            "correct": true
+          },
+          {
+            "text": "Vaccines are available against hepatitis A and hepatitis B.",
+            "correct": true
+          },
+          {
+            "text": "Hepatitis C spreads through shared dishes and casual contact.",
+            "correct": false
+          },
+          {
+            "text": "Hepatitis A spreads through contaminated food or water.",
+            "correct": true
+          },
+          {
+            "text": "Hepatitis B can pass from mother to newborn at birth.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is teaching a community group about the transmission and prevention of hepatitis A, B and C.",
+        "explanation": "<p>Hepatitis A is <b>enteric</b>: it enters by the mouth. Hepatitis B and C are <b>parenteral</b>: they enter by blood, and hepatitis B also by other body fluids.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus is present in blood, semen and vaginal fluids.</li><li>(Option 3) Shared equipment for drug injection is the most common route.</li><li>(Option 4) This is primary prevention.</li><li>(Option 6) The virus is excreted in the stool (fecal-oral route).</li><li>(Option 7) Without prevention, the risk is high, and most infected newborns develop chronic infection.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) There is <b>no vaccine</b>, because the virus changes its surface proteins constantly.</li><li>(Option 5) Casual contact does <b>not</b> transmit hepatitis B or C.</li></ul><p class=\"rationale-table-title\"><b>Hepatitis A, B and C</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis A</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis B</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis C</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">RNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">DNA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">RNA</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Route</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fecal-oral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood, sexual contact, birth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 6 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">1 to 6 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 weeks to 6 months</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Never</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">About 5% of adults, 90% of newborns</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most clients (about 65% to 85%)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Vaccine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: A = Alimentary (by mouth). B = Blood and Body fluids. C = Chronic.</p><p class=\"rationale-table-title\"><b>Prevention of viral hepatitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis A and B vaccines, hand hygiene, safe water, condoms, sterile needles and tattoo equipment, routine practices</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Screening in pregnancy (HBsAg), testing of people at risk of hepatitis C</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No alcohol, surveillance for cirrhosis and hepatocellular carcinoma in chronic infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The vowel goes with the bowel: hepAtitis A (and E) spreads by the fecal-oral route.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Viral Hepatitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Acute viral hepatitis A, B and C). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

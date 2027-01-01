@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000030",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 30,
+    "outcome": "Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 30: Causes of unconjugated hyperbilirubinemia",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions cause mainly <b>unconjugated</b> hyperbilirubinemia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Physiological jaundice of the newborn",
+            "correct": true
+          },
+          {
+            "text": "Cancer of the head of the pancreas",
+            "correct": false
+          },
+          {
+            "text": "Acute cholecystitis without other complications",
+            "correct": false
+          },
+          {
+            "text": "Sickle cell disease",
+            "correct": true
+          },
+          {
+            "text": "Hemolytic transfusion reaction",
+            "correct": true
+          },
+          {
+            "text": "A stone in the common bile duct",
+            "correct": false
+          },
+          {
+            "text": "Gilbert syndrome",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes of jaundice.",
+        "explanation": "<p>Bilirubin is unconjugated <b>until the liver cell changes it</b>. So it is unconjugated when too much is made or when the enzyme is weak. Jaundice becomes visible at a total bilirubin of about 2 to 3 times the upper limit, first in the sclerae.</p><p><b>Correct</b></p><ul><li>(Option 1) The enzyme is immature, and fetal red blood cells break down.</li><li>(Option 4) Hemolysis produces more bilirubin than the liver can conjugate.</li><li>(Option 5) Donor red blood cells are destroyed rapidly.</li><li>(Option 7) The conjugating enzyme (UGT) is less active. This inherited condition is benign.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The tumour compresses the common bile duct, so <b>conjugated</b> bilirubin rises.</li><li>(Option 3) The cystic duct is blocked, but bile still flows from the liver to the bowel. Jaundice is not expected.</li><li>(Option 6) The bilirubin is already <b>conjugated</b> when it is blocked.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-jaund.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-jaund.svg\" alt=\"Hemolysis in a vessel, a damaged liver, and a stone in the common bile duct\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">First panel: bilirubin is produced too quickly.</figcaption></figure><p class=\"rationale-table-title\"><b>The path of bilirubin</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">If it fails</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1 Red blood cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heme becomes unconjugated bilirubin, bound to albumin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolysis: unconjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2 Hepatocyte</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">UGT makes it water-soluble (conjugated)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gilbert syndrome, newborn: unconjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3 Bile ducts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Conjugated bilirubin flows to the bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stone, tumour: conjugated rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4 Bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria change it; stercobilin colours the stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No bile: pale stool</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: Unconjugated = Upstream of the enzyme. Conjugated = Cannot leave.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Place each option before or after the enzyme in the liver cell. Before = unconjugated. After = conjugated.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Jaundice</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types and causes of jaundice (prehepatic, intrahepatic, posthepatic)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

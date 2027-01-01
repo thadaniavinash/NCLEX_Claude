@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000022",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 22,
+    "outcome": "Diverticular disease"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 22: Acute diverticulitis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis or its complications? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A change in bowel habits",
+            "correct": true
+          },
+          {
+            "text": "Pain that is relieved by eating",
+            "correct": false
+          },
+          {
+            "text": "Constant pain in the left lower quadrant",
+            "correct": true
+          },
+          {
+            "text": "Fever of 38.4° C",
+            "correct": true
+          },
+          {
+            "text": "Jaundice with pale stools",
+            "correct": false
+          },
+          {
+            "text": "Painless, heavy rectal bleeding",
+            "correct": false
+          },
+          {
+            "text": "Air bubbles in the urine",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 64-year-old client with acute diverticulitis of the sigmoid colon.",
+        "explanation": "<p>Diverticulitis develops in about <b>1% to 5%</b> of people with diverticulosis. A small perforation or local inflammation spreads around the colon. Complications are abscess, fistula, obstruction and free perforation.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed segment causes constipation or diarrhea.</li><li>(Option 3) The inflamed sigmoid colon irritates the local peritoneum.</li><li>(Option 4) Inflammation and bacteria release pyrogens.</li><li>(Option 7) Pneumaturia suggests a fistula between the colon and the bladder.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This pattern suggests a duodenal ulcer.</li><li>(Option 5) This suggests an obstruction of the common bile duct.</li><li>(Option 6) This is typical of a ruptured vessel in <b>diverticulosis</b>. It is uncommon when a pouch is inflamed.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-divert.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-divert.svg\" alt=\"Sigmoid colon with several pouches, one of them inflamed\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2 shows the inflamed pouch.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of diverticulitis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Abscess</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Persistent fever, tender mass</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fistula to the bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumaturia, fecaluria, recurrent urinary tract infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distension, vomiting, no stool or flatus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Free perforation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diffuse pain, rigid abdomen, sepsis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Some clinicians call it “left-sided appendicitis”. Move the fever and the pain of appendicitis to the left side, and you have the picture.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Colonic Diverticulitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Diverticular disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

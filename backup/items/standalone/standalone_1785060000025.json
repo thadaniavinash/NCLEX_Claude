@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000025",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 25,
+    "outcome": "Cholelithiasis and acute cholecystitis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 25: Risk factors for gallstones",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pregnancy",
+            "correct": true
+          },
+          {
+            "text": "Parenteral nutrition for several weeks",
+            "correct": true
+          },
+          {
+            "text": "Obesity",
+            "correct": true
+          },
+          {
+            "text": "Chronic hemolysis, as in sickle cell disease",
+            "correct": false
+          },
+          {
+            "text": "Rapid weight loss after bariatric surgery",
+            "correct": true
+          },
+          {
+            "text": "A diet high in fibre",
+            "correct": false
+          },
+          {
+            "text": "Lactose intolerance",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing several clients for the risk of cholesterol gallstones.",
+        "explanation": "<p>Cholesterol stones need three steps: bile that is <b>supersaturated</b> with cholesterol, <b>crystals</b> that form, and <b>stasis</b> that lets them grow. About 80% of people with gallstones have no symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) Estrogen increases cholesterol in bile, and progesterone slows the emptying of the gallbladder.</li><li>(Option 2) Without food in the duodenum, the gallbladder is not stimulated to empty.</li><li>(Option 3) The liver secretes more cholesterol into the bile.</li><li>(Option 5) Cholesterol is mobilized from fat tissue, and the gallbladder empties less often.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This causes black <b>pigment</b> stones, made of bilirubin. They are not cholesterol stones.</li><li>(Option 6) Fibre is associated with a <b>lower</b> risk.</li><li>(Option 7) The lack of an intestinal enzyme does not change the composition of bile.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-gall.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-gall.svg\" alt=\"Liver, gallbladder, bile ducts, pancreas and duodenum with gallstones at four sites\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A stone in the gallbladder is usually silent. Problems begin when it moves.</figcaption></figure><p class=\"rationale-table-title\"><b>Risk factors: the 5 Fs</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Female</b><br>Effect of estrogen</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Forty</b><br>The prevalence increases with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fertile</b><br>Pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fat stores</b><br>Obesity, or rapid weight loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #2b6b36; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e9f6eb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Family</b><br>Family history</td></tr></tbody></table><p class=\"rationale-table-note\">The 5 Fs are a traditional memory aid. Gallstones also occur in males and in people with a healthy weight.</p><p class=\"rationale-table-title\"><b>Prevention of gallstones</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy weight, gradual weight loss, physical activity, fibre-rich diet</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ultrasound in a client with biliary colic</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of fever or jaundice, which suggest a complication</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read “cholesterol” in the stem. Hemolysis gives pigment stones, so it is a trap here.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cholelithiasis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Cholelithiasis and acute cholecystitis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

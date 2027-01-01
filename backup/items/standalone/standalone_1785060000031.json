@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785060000031",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 31,
+    "outcome": "Liver cirrhosis"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 31: Etiology and pathogenesis of cirrhosis",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Chronic hepatitis B and hepatitis C are major causes.",
+            "correct": true
+          },
+          {
+            "text": "Fatty liver disease related to obesity and type 2 diabetes can progress to cirrhosis.",
+            "correct": true
+          },
+          {
+            "text": "Hepatitis A is a common cause.",
+            "correct": false
+          },
+          {
+            "text": "Bands of fibrous tissue surround regenerating nodules.",
+            "correct": true
+          },
+          {
+            "text": "Early cirrhosis always causes jaundice.",
+            "correct": false
+          },
+          {
+            "text": "Chronic alcohol use is a major cause.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is explaining the etiology and pathogenesis of cirrhosis to a nursing student.",
+        "explanation": "<p>Repeated injury activates <b>stellate cells</b>, which deposit collagen. Surviving hepatocytes regenerate as nodules. The result is a hard liver that works poorly and blocks blood flow.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammation over decades leads to fibrosis.</li><li>(Option 2) This is metabolic dysfunction-associated steatotic liver disease (MASLD), which is increasing.</li><li>(Option 4) This pattern replaces the normal lobules and defines cirrhosis.</li><li>(Option 6) Alcohol causes fatty change, hepatitis and then fibrosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hepatitis A does <b>not</b> become chronic, so it does not cause cirrhosis.</li><li>(Option 5) The liver has a large reserve. Cirrhosis can be <b>silent</b> for years (compensated).</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-liver.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-liver.svg\" alt=\"Fatty liver, inflamed liver and nodular cirrhotic liver\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Alcohol is used as the example. The sequence is similar in other chronic liver diseases.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of cirrhosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hepatitis B vaccine, limited alcohol, healthy weight, no shared needles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Screening for hepatitis B and C, treatment of chronic hepatitis C before fibrosis is advanced</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No alcohol; surveillance for esophageal varices and hepatocellular carcinoma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each virus, ask: can it become chronic? No chronic infection means no cirrhosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/cirrhosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cirrhosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Liver cirrhosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

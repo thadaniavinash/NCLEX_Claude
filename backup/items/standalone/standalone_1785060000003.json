@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000003",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 3,
+    "outcome": "Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 3: Causes of constipation",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors can cause or contribute to constipation? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Parkinson disease",
+            "correct": true
+          },
+          {
+            "text": "A tumour in the descending colon",
+            "correct": true
+          },
+          {
+            "text": "Hyperthyroidism",
+            "correct": false
+          },
+          {
+            "text": "Lactose intolerance",
+            "correct": false
+          },
+          {
+            "text": "Hypothyroidism",
+            "correct": true
+          },
+          {
+            "text": "Low intake of fibre and fluids",
+            "correct": true
+          },
+          {
+            "text": "Hypercalcemia",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health history of an 80-year-old client with constipation.",
+        "explanation": "<p>Constipation results from <b>slow transit</b>, <b>obstruction</b> or <b>difficult evacuation</b>. Immobility and a weaker urge to defecate add to the risk in older adults. Liquid stool can leak around a fecal impaction and look like diarrhea.</p><p><b>Correct</b></p><ul><li>(Option 1) The nerves that control the bowel are affected, and mobility is reduced.</li><li>(Option 2) The lumen becomes narrower. Constipation of recent onset in an older adult is a warning sign.</li><li>(Option 5) A low metabolic rate slows the motility of the colon.</li><li>(Option 6) The stool is small and dry, so it stimulates peristalsis poorly.</li><li>(Option 7) A high calcium level reduces the excitability of smooth muscle and nerves.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This <b>increases</b> motility and causes frequent stools.</li><li>(Option 4) Undigested lactose holds water in the bowel and causes osmotic <b>diarrhea</b>.</li></ul><p class=\"rationale-table-title\"><b>Causes of constipation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lifestyle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low fibre, low fluid intake, immobility, ignoring the urge to defecate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Colorectal cancer, stricture</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurological</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Parkinson disease, multiple sclerosis, spinal cord injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic and endocrine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypothyroidism, hypercalcemia, hypokalemia, diabetes mellitus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Medications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioids, anticholinergics, iron</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fibre-rich foods, adequate fluids, regular physical activity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of bowel movements in hospital and long-term care; investigation of a new change in bowel habits</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of fecal impaction in clients with a spinal cord injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort the options by speed: does the factor slow the bowel, block it or speed it up?</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/constipation\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Constipation</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Causes of abdominal pain, nausea and vomiting, constipation, and diarrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

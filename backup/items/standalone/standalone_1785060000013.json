@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785060000013",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 13,
+    "outcome": "Dumping syndrome"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 13: Dumping syndrome",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with <b>early</b> dumping syndrome? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypoglycemia caused by excess insulin",
+            "correct": false
+          },
+          {
+            "text": "Abdominal cramps and distension",
+            "correct": true
+          },
+          {
+            "text": "Tachycardia and palpitations",
+            "correct": true
+          },
+          {
+            "text": "Constipation with hard stools",
+            "correct": false
+          },
+          {
+            "text": "Diarrhea",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client 20 minutes after a meal. The client had a partial gastrectomy 4 weeks ago.",
+        "explanation": "<p>Without a working pylorus or a large gastric reservoir, food enters the small bowel <b>too quickly</b>. Early dumping is a fluid shift. Late dumping is a fall in blood glucose.</p><p><b>Correct</b></p><ul><li>(Option 2) Hyperosmolar chyme draws water into the small bowel, which stretches.</li><li>(Option 3) The plasma volume falls, and the sympathetic nervous system responds.</li><li>(Option 5) The extra fluid and intestinal hormones increase motility.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is the mechanism of <b>late</b> dumping, 1 to 3 hours after a meal.</li><li>(Option 4) Gastric emptying is too rapid, so diarrhea is expected.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-dump.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-dump.svg\" alt=\"Flow chart of early dumping, with a fluid shift, and late dumping, with hypoglycemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the time after the meal to choose the branch.</figcaption></figure><p class=\"rationale-table-title\"><b>Who is at risk, and what prevents it?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Question</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Answer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Who?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clients after gastrectomy, gastric bypass or surgery on the pylorus or vagus nerve</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What triggers it?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large meals, simple sugars, fluids taken with meals</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What helps to prevent it?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small, frequent meals with protein and few simple sugars; fluids between meals</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The clock gives the answer. Minutes after the meal = water. Hours after the meal = glucose.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/peptic-ulcer-disease\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Peptic Ulcer Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Dumping syndrome). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}

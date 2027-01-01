@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785060000016",
+  "set": {
+    "id": "set_1021_u6_sata",
+    "order": 16,
+    "outcome": "Types of diarrhea"
+  },
+  "unit": "Unit 6 (Gastrointestinal Disorders)",
+  "draft": true,
+  "title": "Unit 6 SATA 16: Exudative and motility-related diarrhea",
+  "topic": "Unit 6 (Gastrointestinal Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest an <b>exudative</b> (inflammatory) diarrhea? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Tenesmus",
+            "correct": true
+          },
+          {
+            "text": "Fever",
+            "correct": true
+          },
+          {
+            "text": "Mucus and pus in the stool",
+            "correct": true
+          },
+          {
+            "text": "Diarrhea that follows milk products only",
+            "correct": false
+          },
+          {
+            "text": "Blood in the stool",
+            "correct": true
+          },
+          {
+            "text": "Very large volumes of clear, watery stool",
+            "correct": false
+          },
+          {
+            "text": "Frequent loose stools with heat intolerance, tremor and weight loss",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with diarrhea.",
+        "explanation": "<p>Exudative diarrhea means that the <b>mucosal barrier is broken</b>. Typical causes are ulcerative colitis, Crohn disease and invasive bacteria. In diarrhea caused by altered motility, the mucosa is intact, but there is no time to absorb water.</p><p><b>Correct</b></p><ul><li>(Option 1) The inflamed rectum causes a constant urge to defecate, although it is empty.</li><li>(Option 2) Inflammatory cytokines raise the set point of the hypothalamus.</li><li>(Option 3) Leukocytes and protein leak through the injured epithelium.</li><li>(Option 5) The damaged mucosa bleeds.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This suggests osmotic diarrhea caused by lactose intolerance.</li><li>(Option 6) This suggests <b>secretory</b> diarrhea, as in cholera.</li><li>(Option 7) This suggests hyperthyroidism, which causes diarrhea by <b>rapid transit</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata6-diarrhea.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata6-diarrhea.svg\" alt=\"Four panels of the intestinal epithelium: osmotic, secretory, exudative and motility diarrhea\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the third and fourth panels: broken barrier, rapid transit.</figcaption></figure><p class=\"rationale-table-title\"><b>Four types of diarrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Osmotic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Solute retains water</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lactose intolerance, sorbitol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secretory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cells secrete fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cholera, rotavirus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Exudative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflamed mucosa leaks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ulcerative colitis, Shigella</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Altered motility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapid transit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hyperthyroidism, irritable bowel syndrome, after gastrectomy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Blood, pus or fever = the mucosa is damaged = exudative. Clear water without fever points to another type.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gastrointestinal-disorders/diarrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Diarrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 6 (Gastrointestinal Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 6 SATA set (learning outcome: Types of diarrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T14:00:00.000Z"
+  },
+  "isStandalone": true
+}
