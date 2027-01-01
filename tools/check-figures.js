@@ -49,6 +49,15 @@ const check = (name, ok, more = '') => { if (!ok) failed++; console.log(`${ok ? 
   check(`${labels.n} other drawings: ${labels.k} labels can be edited`, !labels.none.length, labels.none.join(', '));
   check('writing the same text again leaves a drawing as it was', !labels.moved.length, labels.moved.join(', '));
 
+  // Painted illustrations are embedded in the drawing: they stay when a label is edited; a picture that would be fetched does not.
+  const painted = await page.evaluate(() => {
+    const jpg = 'data:image/jpeg;base64,/9j/4AAQSkZJRg==';
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200"><rect width="600" height="200" fill="#fff"/><image x="0" y="0" width="200" height="150" href="${jpg}"/><image x="0" y="0" width="9" height="9" href="https://example.com/a.png"/><text x="300" y="60" font-size="15">Pannus</text></svg>`;
+    const d = FigureEditor.labelDrawing(svg); d.set(0, 'Synovium'); const out = d.toString(); d.close();
+    return { kept: out.includes(jpg), fetched: out.includes('example.com'), text: out.includes('>Synovium<'), again: FigureEditor.labelDrawing(out).svg.querySelectorAll('image').length };
+  });
+  check('an illustration inside a drawing stays when its labels are edited, and nothing is fetched', painted.kept && !painted.fetched && painted.text && painted.again === 1, JSON.stringify(painted));
+
   // A longer label stays inside its box in every drawing: nothing runs out of the picture.
   const out = await page.evaluate(list => {
     const bad = [];

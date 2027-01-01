@@ -191,6 +191,7 @@ const check = (name, ok, detail = '') => { console.log(`${ok ? 'ok  ' : 'FAIL'} 
       await shot(p, 'h4-phone-end');
     } else {
       await p.evaluate(() => { submittedAnswers[4] = true; evaluateStepScore(4); renderPlayerStep(4); });
+      check('the attribution line is under the feedback', /assisted by Claude.*ChatGPT.*guidance of the instructor\./.test(await p.textContent('#feedback-attribution')), await p.textContent('#feedback-attribution'));
       check('other questions keep feedback below the question', await p.evaluate(() => !document.getElementById('player-findings-pane').children.length && document.getElementById('feedback-findings').classList.contains('hidden') && document.getElementById('player-feedback-card').getClientRects().length > 0));
       await p.evaluate(() => renderPlayerStep(5));
 

@@ -613,6 +613,8 @@ function displayPlayerFeedback(stepIdx) {
   if (scoringNote) scoringNote.innerHTML = scoringExplanation(step.question, stepIdx);
   renderHighlightFindings(step.question, stepIdx);
   explText.innerHTML = step.question.explanation || 'No explanation rationale provided.';
+  const attribution = document.getElementById('feedback-attribution');
+  if (attribution) attribution.textContent = FEEDBACK_ATTRIBUTION + (/commons\.wikimedia\.org/.test(step.question.explanation || '') ? ` ${PHOTO_CREDIT_NOTE}` : '');
   
   badge.className = 'feedback-badge';
   if (res.score === res.max) {
