@@ -271,6 +271,7 @@ Every case study (except "Lower Extremity Fracture") has drawings, flow charts, 
   illustrations and clinical points; our tables, pathways and memory aids stayed. `drafts/rationales/blend.py` `run(name, A, PICS, POINT, TIP, fixes=)` swaps or adds figures, adds `<b>Clinical point:</b>` paragraphs
   and one **Exam strategy** line on **every** screen (new case studies too); scripts `blend_<course>_<unit>.py`, patches `drafts/blend_<name>_patch.json`. It refuses to remove a word except through `fixes`.
   Illustrations `files/rationale/il-*.svg` = a painted JPEG inside our SVG with editable labels and leader lines (`illus_figs.py`, `illus1017_6.py`; the source pictures are not in the repo).
+  Stand-alones (1 Jan 2027): 31 questions have one where it fits (`blend_standalone.py`); versions ending in `-2` (`illus_sa.py`) have no interventions or medications, for the question sets: use those in new SATA sets.
 - **Attribution under every feedback panel (user's wording):** `FEEDBACK_ATTRIBUTION` in js/state.js; `PHOTO_CREDIT_NOTE` is added when the rationale has a credited photograph. Checked by check-student.js.
 - A database write can end in a 500 "statement timeout" (the whole row is saved at once): nothing is written; run the same `patch` again.
 - `python3 u<course>_<unit>.py --revise` rewrites a unit's figures and captions in place; `figcheck.py` reports labels that leave their box, overlap or run off the drawing.
