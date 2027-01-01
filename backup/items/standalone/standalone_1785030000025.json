@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785030000025",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 25,
+    "outcome": "Upper respiratory tract infections"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 25: Manifestations of epiglottitis",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with acute epiglottitis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Drooling",
+            "correct": true
+          },
+          {
+            "text": "Comfortable breathing in the supine position",
+            "correct": false
+          },
+          {
+            "text": "High fever that began 6 hours ago",
+            "correct": true
+          },
+          {
+            "text": "No vaccination against Haemophilus influenzae type b (Hib)",
+            "correct": true
+          },
+          {
+            "text": "Muffled voice",
+            "correct": true
+          },
+          {
+            "text": "Barking cough",
+            "correct": false
+          },
+          {
+            "text": "Gradual onset over 3 days with a runny nose",
+            "correct": false
+          },
+          {
+            "text": "Sitting upright, leaning forward with the chin extended",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 4-year-old child in the emergency department.",
+        "explanation": "<p>Epiglottitis is a rapidly progressive infection of the <b>epiglottis and the surrounding tissue</b>. The airway can close completely within hours.</p><p><b>Correct</b></p><ul><li>(Option 1) Swallowing is so painful that the child lets the saliva run out.</li><li>(Option 3) The onset is abrupt and the child looks severely ill.</li><li>(Option 4) Hib was the main cause in children. The vaccine has made epiglottitis rare (primary prevention).</li><li>(Option 5) The swollen epiglottis lies above the vocal cords, so the voice is muffled, not hoarse.</li><li>(Option 8) The tripod position keeps the epiglottis away from the airway.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The supine position lets the epiglottis fall over the airway and worsens the obstruction.</li><li>(Option 6) A barking cough indicates croup. In epiglottitis, cough is usually absent.</li><li>(Option 7) This is typical of viral croup.</li></ul><p class=\"rationale-table-title\"><b>Croup or epiglottitis?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Croup</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Epiglottitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Parainfluenza virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria, for example Hib</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">6 months to 3 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually 2 to 8 years, also adults</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual, 1 to 3 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abrupt, hours</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cough and voice</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Barking, hoarse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No cough, muffled</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Swallowing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dysphagia, drooling</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Steeple sign</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thumb sign</td></tr></tbody></table><p class=\"rationale-table-note\">The location explains the difference: below or above the vocal cords.</p><p class=\"rationale-table-title\"><b>The four Ds of epiglottitis</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysphagia</b><br>Pain on swallowing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Drooling</b><br>Saliva is not swallowed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysphonia</b><br>Muffled voice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Distress</b><br>Tripod position, stridor</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count the Ds. An option that describes a slow, mild or comfortable child does not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/epiglottitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Epiglottitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Upper respiratory tract infections). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

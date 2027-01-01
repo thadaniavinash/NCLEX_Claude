@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000014",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 14,
+    "outcome": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 14: Manifestations of chronic bronchitis with advanced COPD",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Sweat with a high chloride concentration",
+            "correct": false
+          },
+          {
+            "text": "Edema of both ankles",
+            "correct": true
+          },
+          {
+            "text": "Productive cough on most days for 3 months in each of the past 2 years",
+            "correct": true
+          },
+          {
+            "text": "Bluish discolouration of the lips",
+            "correct": true
+          },
+          {
+            "text": "Complete relief of the airflow obstruction between episodes",
+            "correct": false
+          },
+          {
+            "text": "Cough that began 5 days ago with a sore throat",
+            "correct": false
+          },
+          {
+            "text": "Hematocrit above the reference range",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with COPD in which chronic bronchitis is the main component. The client has had severe hypoxemia for several years.",
+        "explanation": "<p>Smoke enlarges the mucous glands, increases the goblet cells and destroys the cilia. Mucus remains in the airway and obstructs it. Years of hypoxemia then affect the <b>blood</b> (polycythemia) and the <b>right ventricle</b> (cor pulmonale).</p><p><b>Correct</b></p><ul><li>(Option 2) Hypoxemia constricts the pulmonary arterioles. The right ventricle fails: cor pulmonale.</li><li>(Option 3) This is the definition of chronic bronchitis.</li><li>(Option 4) Mucus and edema reduce ventilation of perfused alveoli, which causes hypoxemia and cyanosis.</li><li>(Option 7) Chronic hypoxemia stimulates the kidneys to release erythropoietin (secondary polycythemia).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This finding is diagnostic of cystic fibrosis.</li><li>(Option 5) Obstruction that reverses fully is characteristic of <b>asthma</b>.</li><li>(Option 6) This is acute bronchitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-copd.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-copd.svg\" alt=\"Flow chart of the two ways in which inhaled smoke obstructs the airways\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Chronic bronchitis and emphysema usually occur together.</figcaption></figure><p class=\"rationale-table-title\"><b>Two components of COPD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Chronic bronchitis</b><br>Airway disease</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Emphysema</b><br>Alveolar disease</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Defined by the history: productive cough</li><li>Mucus, inflamed walls, loss of cilia</li><li>Early hypoxemia, cyanosis, cor pulmonale</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Defined by the structure: destroyed walls</li><li>Loss of recoil, air trapping</li><li>Barrel chest, pursed lips, weight loss</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">The old terms “blue bloater” and “pink puffer” describe the extremes. Most clients have features of both.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Follow the hypoxemia: low oxygen → more red blood cells, narrowed pulmonary vessels, right heart failure.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Obstructive Pulmonary Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Chronic obstructive pulmonary disease (COPD)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

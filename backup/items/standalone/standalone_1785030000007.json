@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000007",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 7,
+    "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 7: Progression to tension pneumothorax",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate that a <b>tension</b> pneumothorax has developed? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Trachea deviated to the left",
+            "correct": true
+          },
+          {
+            "text": "Decreased breath sounds on the right side",
+            "correct": false
+          },
+          {
+            "text": "Pleuritic chest pain on the right side",
+            "correct": false
+          },
+          {
+            "text": "Distended jugular veins",
+            "correct": true
+          },
+          {
+            "text": "Trachea deviated to the right",
+            "correct": false
+          },
+          {
+            "text": "Blood pressure of 78/50 mm Hg",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a right-sided pneumothorax.",
+        "explanation": "<p>In a tension pneumothorax, the tissue acts as a <b>one-way valve</b>: air enters with each breath and cannot leave. The problem is no longer only in the lung. The circulation fails.</p><p><b>Correct</b></p><ul><li>(Option 1) The pressure pushes the mediastinum <b>away</b> from the affected side. This is a late sign.</li><li>(Option 4) Blood cannot enter the compressed right side of the heart. This sign may be absent in a client with hypovolemia.</li><li>(Option 6) The venae cavae are compressed, so venous return and cardiac output fall (obstructive shock).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is present in any right-sided pneumothorax and does not show progression.</li><li>(Option 3) Pain occurs in a simple pneumothorax as well.</li><li>(Option 5) The trachea is pulled <b>toward</b> the affected side when volume is lost, as in atelectasis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-tension.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-tension.svg\" alt=\"Chest with trapped air that pushes the trachea, heart and great veins to the opposite side\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The pressure pushes everything to the opposite side.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> All six options can occur in a chest disorder. Choose only those that show a failing <b>circulation</b> or a <b>shift</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/thoracic-trauma/tension-pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tension Pneumothorax</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

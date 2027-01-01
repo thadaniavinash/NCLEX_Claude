@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000030",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 30,
+    "outcome": "Pulmonary tuberculosis"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 30: Latent tuberculosis infection",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this stage are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The chest radiograph shows a cavity in an upper lobe.",
+            "correct": false
+          },
+          {
+            "text": "The client cannot transmit the infection to others.",
+            "correct": true
+          },
+          {
+            "text": "The tuberculin skin test or interferon-gamma release assay is usually positive.",
+            "correct": true
+          },
+          {
+            "text": "The infection can become active disease years later.",
+            "correct": true
+          },
+          {
+            "text": "The client has no symptoms.",
+            "correct": true
+          },
+          {
+            "text": "The sputum culture grows Mycobacterium tuberculosis.",
+            "correct": false
+          },
+          {
+            "text": "The bacilli have been eliminated from the body.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client with latent tuberculosis infection.",
+        "explanation": "<p>Most people who are infected with TB never develop the disease: the lifetime risk is about <b>5% to 15%</b>. The Canadian Tuberculosis Standards call this stage “TB infection”, as distinct from “TB disease”.</p><p><b>Correct</b></p><ul><li>(Option 2) The bacilli are enclosed and are not present in the sputum.</li><li>(Option 3) Sensitized T lymphocytes react to TB antigens. These tests show infection, but not whether it is active.</li><li>(Option 4) Living bacilli remain in the body. Reactivation is most likely within 2 years or when cellular immunity declines.</li><li>(Option 5) The immune system contains the bacilli within granulomas.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A cavity indicates <b>active</b> disease. In latent infection the radiograph is normal or shows an old scar.</li><li>(Option 6) A positive culture proves active disease.</li><li>(Option 7) They are dormant but alive.</li></ul><p class=\"rationale-table-title\"><b>Latent infection or active disease?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Latent TB infection</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Active TB disease</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cough, night sweats, weight loss, fever</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin test or IGRA</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually positive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually positive, but can be negative</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or old scar</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infiltrate or cavity, often in the apex</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Sputum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Negative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often positive</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Contagious</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes, airborne</td></tr></tbody></table><p class=\"rationale-table-note\">Secondary prevention: testing of close contacts and of other people at high risk.</p><p class=\"rationale-table-title\"><b>Who reactivates? HIDES</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>HIV infection</b><br>The strongest risk factor</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Immunosuppression</b><br>Transplantation, TNF inhibitors, corticosteroids</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diabetes and dialysis</b><br>T lymphocyte function is impaired</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Extremes of age, malnutrition</b><br>Cellular immunity is weak</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Silicosis and smoking</b><br>Alveolar macrophages are damaged</td></tr></tbody></table><p class=\"rationale-table-note\">The bacilli HIDE until immunity falls.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Latent = asleep, locked in, not contagious. Any option that describes damage or spread belongs to active disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/mycobacteria/tuberculosis-tb\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tuberculosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary tuberculosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000029",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 29,
+    "outcome": "Pulmonary tuberculosis"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 29: Manifestations of active pulmonary tuberculosis",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Low-grade fever in the afternoon",
+            "correct": true
+          },
+          {
+            "text": "Night sweats that soak the bedding",
+            "correct": true
+          },
+          {
+            "text": "Cough for 5 weeks with blood-streaked sputum",
+            "correct": true
+          },
+          {
+            "text": "Wheezing that resolves within an hour",
+            "correct": false
+          },
+          {
+            "text": "Barrel chest with pursed-lip breathing",
+            "correct": false
+          },
+          {
+            "text": "Unintentional weight loss of 6 kg",
+            "correct": true
+          },
+          {
+            "text": "Sudden high fever with chills and rust-coloured sputum",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with suspected <b>active</b> pulmonary tuberculosis (TB).",
+        "explanation": "<p>In reactivated TB, the bacilli multiply in the <b>apex</b> of the lung, where the oxygen level is high. Granulomas break down and form cavities that open into the airways. The client can then transmit the infection through the air.</p><p><b>Correct</b></p><ul><li>(Option 1) The fever is mild and recurrent, because the bacilli multiply slowly.</li><li>(Option 2) Cytokines such as tumour necrosis factor disturb the regulation of temperature.</li><li>(Option 3) Caseous necrosis erodes the bronchi and blood vessels. A cough of more than 2 to 3 weeks is typical.</li><li>(Option 6) Chronic inflammation increases the metabolic rate and reduces the appetite (“consumption”).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Reversible wheezing is typical of asthma.</li><li>(Option 5) These findings indicate emphysema.</li><li>(Option 7) This acute onset suggests pneumococcal pneumonia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-tb.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-tb.svg\" alt=\"Flow chart from inhaled droplet nuclei to a granuloma, latent infection or active disease\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From inhalation to latent infection or active disease.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> TB is slow: weeks of cough, sweats and weight loss. Anything that starts within hours is a distractor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/mycobacteria/tuberculosis-tb\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tuberculosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary tuberculosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

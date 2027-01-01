@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000005",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 5,
+    "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 5: Risk factors for primary spontaneous pneumothorax",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following risk factors would the nurse expect to find in the health history? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Tall, thin body build",
+            "correct": true
+          },
+          {
+            "text": "Insertion of a central venous catheter",
+            "correct": false
+          },
+          {
+            "text": "A sibling who had a spontaneous pneumothorax",
+            "correct": true
+          },
+          {
+            "text": "Smoking of tobacco or cannabis",
+            "correct": true
+          },
+          {
+            "text": "Advanced emphysema",
+            "correct": false
+          },
+          {
+            "text": "A rib fracture on the same side",
+            "correct": false
+          },
+          {
+            "text": "Cystic fibrosis",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a <b>primary</b> spontaneous pneumothorax.",
+        "explanation": "<p>A primary spontaneous pneumothorax occurs <b>without known lung disease and without trauma</b>. A small apical bleb ruptures, often at rest, classically in tall, thin men in their teens or 20s.</p><p><b>Correct</b></p><ul><li>(Option 1) In a tall chest, the pleural pressure is more negative at the apex. This favours the formation of subpleural blebs.</li><li>(Option 3) Apical blebs can be inherited.</li><li>(Option 4) Smoke inflames the small airways and greatly increases the risk of a ruptured bleb.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is an <b>iatrogenic</b> pneumothorax, a form of traumatic pneumothorax.</li><li>(Option 5) A ruptured bulla in a diseased lung is a <b>secondary</b> spontaneous pneumothorax.</li><li>(Option 6) This is a <b>traumatic</b> pneumothorax.</li><li>(Option 7) An underlying lung disease makes the pneumothorax secondary.</li></ul><p class=\"rationale-table-title\"><b>Types of pneumothorax</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary spontaneous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rupture of an apical bleb, no known lung disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tall, thin man aged 15 to 30 who smokes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary spontaneous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rupture in a diseased lung</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, cystic fibrosis, Pneumocystis pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Traumatic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Blunt or penetrating injury, or a procedure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rib fracture, stab wound, central line insertion, thoracentesis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tension</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Any type in which air enters but cannot leave</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most common with positive-pressure ventilation</td></tr></tbody></table><p class=\"rationale-table-note\">Primary prevention: not smoking.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The word “primary” decides this question. If a disease or an injury explains the air, it is not primary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pneumothorax</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

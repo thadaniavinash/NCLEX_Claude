@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000019",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 19,
+    "outcome": "Acute bronchitis"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 19: Manifestations of acute bronchitis",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "SpO₂ of 86% on room air",
+            "correct": false
+          },
+          {
+            "text": "Productive cough for 3 months in each of the past 2 years",
+            "correct": false
+          },
+          {
+            "text": "Temperature of 39.8° C with shaking chills",
+            "correct": false
+          },
+          {
+            "text": "Cough that has continued for 2 weeks after a cold",
+            "correct": true
+          },
+          {
+            "text": "Scattered wheezes",
+            "correct": true
+          },
+          {
+            "text": "Increased tactile fremitus over the right lower lobe",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with uncomplicated acute bronchitis.",
+        "explanation": "<p>Acute bronchitis is an inflammation of the <b>tracheobronchial tree without pneumonia</b>. More than 95% of cases are viral and follow an upper respiratory infection. Yellow or green sputum does not prove a bacterial infection.</p><p><b>Correct</b></p><ul><li>(Option 4) Inflamed bronchi remain sensitive. The cough usually lasts 2 to 3 weeks.</li><li>(Option 5) Inflammation and mucus narrow the bronchi. Wheezes and rhonchi may be heard.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The alveoli are not affected, so hypoxemia is not expected.</li><li>(Option 2) This is chronic bronchitis.</li><li>(Option 3) High fever and rigors suggest pneumonia or influenza. Fever in acute bronchitis is absent or mild.</li><li>(Option 6) This finding indicates consolidation: pneumonia.</li></ul><p class=\"rationale-table-title\"><b>Three causes of a cough</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute bronchitis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pneumonia</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic bronchitis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Duration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">2 to 3 weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">3 months a year, 2 years in a row</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Location</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large airways</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alveoli</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Airways</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High, chills</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, unless there is an exacerbation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear or scattered wheezes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crackles and dullness over one area</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wheezes, prolonged expiration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria or virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smoke</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: hand hygiene, not smoking, vaccination against influenza.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “airway or alveolus?” High fever, hypoxemia and focal findings belong to the alveolus.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/acute-bronchitis/acute-bronchitis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Bronchitis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Acute bronchitis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

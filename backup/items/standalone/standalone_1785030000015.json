@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000015",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 15,
+    "outcome": "Chronic obstructive pulmonary disease (COPD)"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 15: Risk factors and primary prevention of COPD",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following risk factors should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Previous deep vein thrombosis",
+            "correct": false
+          },
+          {
+            "text": "Smoke from indoor cooking with wood or coal",
+            "correct": true
+          },
+          {
+            "text": "Occupational exposure to mineral dust",
+            "correct": true
+          },
+          {
+            "text": "High intake of dietary sodium",
+            "correct": false
+          },
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          },
+          {
+            "text": "Carrying one copy of the sickle cell gene",
+            "correct": false
+          },
+          {
+            "text": "Alpha-1 antitrypsin deficiency",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is preparing a presentation on the primary prevention of COPD.",
+        "explanation": "<p>COPD develops when inhaled irritants reach susceptible lungs. An <b>imbalance between proteases and antiproteases</b> destroys lung tissue.</p><p><b>Correct</b></p><ul><li>(Option 2) Biomass smoke is a major cause of COPD worldwide.</li><li>(Option 3) Dusts and chemical fumes cause chronic inflammation of the airways, also in people who do not smoke.</li><li>(Option 5) Smoking is the most important risk factor. Stopping at any age slows the loss of lung function.</li><li>(Option 7) Without this protein, elastase digests the alveolar walls. Emphysema appears early, typically in the lower lobes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a risk factor for pulmonary embolism.</li><li>(Option 4) Sodium is related to hypertension, not to COPD.</li><li>(Option 6) Sickle cell trait is not a risk factor for COPD.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention in COPD</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Goal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent the disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Never smoking or vaping, respirators at work, clean cooking fuel</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Detect it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spirometry in people who smoke and have a cough or dyspnea; testing for alpha-1 antitrypsin deficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Limit its complications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vaccination against influenza and pneumococcus, pulmonary rehabilitation</td></tr></tbody></table><p class=\"rationale-table-note\">Anti-trypsin = anti-elastase = protection of the alveolar wall.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: “Does this reach the alveoli as smoke or dust, or does it remove their protection?” If neither, reject it.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/chronic-obstructive-pulmonary-disease-and-related-disorders/chronic-obstructive-pulmonary-disease-copd\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Obstructive Pulmonary Disease</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Chronic obstructive pulmonary disease (COPD)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

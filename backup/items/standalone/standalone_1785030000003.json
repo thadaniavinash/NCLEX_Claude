@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000003",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 3,
+    "outcome": "Hypoxia, hypoxemia and acute respiratory failure"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 3: Early manifestations of hypoxia",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are <b>early</b> manifestations of hypoxia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Heart rate of 112 beats/min",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 44 beats/min",
+            "correct": false
+          },
+          {
+            "text": "Cyanosis of the lips and tongue",
+            "correct": false
+          },
+          {
+            "text": "Respiratory rate of 26 breaths/min",
+            "correct": true
+          },
+          {
+            "text": "Restlessness",
+            "correct": true
+          },
+          {
+            "text": "No response to voice",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client who was admitted 2 hours ago with pneumonia.",
+        "explanation": "<p><b>Hypoxemia</b> is a low level of oxygen in the arterial blood. <b>Hypoxia</b> is a lack of oxygen in the tissues. The early findings are those of sympathetic compensation. The late findings show that compensation has failed.</p><p><b>Correct</b></p><ul><li>(Option 1) Sympathetic stimulation raises the heart rate to deliver more oxygen to the tissues.</li><li>(Option 4) The peripheral chemoreceptors respond to a falling PaO₂ by stimulating ventilation.</li><li>(Option 5) The brain is very sensitive to a lack of oxygen. A change in behaviour is often the first sign.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Bradycardia is late. It indicates that the myocardium itself lacks oxygen and that cardiac arrest may follow.</li><li>(Option 3) Central cyanosis is a <b>late</b> sign. It appears only when a large amount of hemoglobin has lost its oxygen.</li><li>(Option 6) Stupor and coma are late signs of severe cerebral hypoxia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-hypoxia.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-hypoxia.svg\" alt=\"Flow chart of the early, later and late findings of hypoxia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From compensation to decompensation.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem says “early”. Early = fast and restless. Late = blue and slow.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf-including-acute-respiratory-distress-syndrome-ards\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Hypoxemic Respiratory Failure and Acute Respiratory Distress Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hypoxia, hypoxemia and acute respiratory failure). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

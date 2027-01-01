@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785030000028",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 28,
+    "outcome": "COVID-19"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 28: Manifestations of COVID-19",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with COVID-19? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Nausea and diarrhea",
+            "correct": true
+          },
+          {
+            "text": "New loss of smell or taste",
+            "correct": true
+          },
+          {
+            "text": "Night sweats and weight loss over the past 3 months",
+            "correct": false
+          },
+          {
+            "text": "Clubbing of the fingers",
+            "correct": false
+          },
+          {
+            "text": "Drooling with a muffled voice",
+            "correct": false
+          },
+          {
+            "text": "Sore throat and dry cough",
+            "correct": true
+          },
+          {
+            "text": "Muscle aches and fatigue",
+            "correct": true
+          },
+          {
+            "text": "Fever and chills",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who had close contact with a person with COVID-19 three days ago.",
+        "explanation": "<p>SARS-CoV-2 enters cells through the <b>ACE2 receptor</b>, which is present in the respiratory tract, intestine, heart and blood vessels. This explains the wide range of manifestations. Infected people can transmit the virus <b>before they have symptoms</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Intestinal cells also carry ACE2 receptors.</li><li>(Option 2) The virus injures the supporting cells of the olfactory epithelium. This is a characteristic symptom, although it is less common with the recent variants.</li><li>(Option 6) The virus multiplies first in the upper airway.</li><li>(Option 7) These are systemic effects of the immune response.</li><li>(Option 8) Cytokines raise the set point of the hypothalamus. Fever may be absent.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This chronic course suggests tuberculosis or a malignant disease.</li><li>(Option 4) Clubbing develops over months to years in chronic lung disease.</li><li>(Option 5) These findings indicate epiglottitis.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-covid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-covid.svg\" alt=\"Flow chart from the ACE2 receptor to the viral phase, the inflammatory phase and the complications\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Most people have a mild illness. Some develop severe inflammation and thrombosis.</figcaption></figure><p class=\"rationale-table-title\"><b>COVID-19: risk and prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Key points</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Transmission</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory particles of all sizes at close range, and smaller aerosols that remain in indoor air</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Incubation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually 2 to 10 days; 2 to 4 days with the Omicron variant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Higher risk of severe disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older age, immunocompromise, chronic heart, lung or kidney disease, diabetes, obesity, pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary prevention</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vaccination (reduces severe disease), ventilation, masks, hand hygiene, staying home when ill</td></tr></tbody></table><p class=\"rationale-table-note\">Complications: ARDS, pulmonary embolism, myocarditis, post-COVID-19 condition.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Check the time course. An exposure 3 days ago cannot explain a finding that needs months to develop.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/covid-19/covid-19\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, COVID-19</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: COVID-19). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

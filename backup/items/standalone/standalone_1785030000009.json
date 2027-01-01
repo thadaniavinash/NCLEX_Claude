@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000009",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 9,
+    "outcome": "Pleural effusion"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 9: Causes of an exudative pleural effusion",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions could have caused this effusion? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bacterial pneumonia",
+            "correct": true
+          },
+          {
+            "text": "Nephrotic syndrome",
+            "correct": false
+          },
+          {
+            "text": "Heart failure",
+            "correct": false
+          },
+          {
+            "text": "Tuberculosis",
+            "correct": true
+          },
+          {
+            "text": "Lung cancer",
+            "correct": true
+          },
+          {
+            "text": "Cirrhosis with ascites",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the results of a thoracentesis. The pleural fluid is an <b>exudate</b>.",
+        "explanation": "<p>A <b>transudate</b> is caused by pressure: the capillary is healthy. An <b>exudate</b> is caused by inflammation or cancer: the capillary leaks protein and cells.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammation of the adjacent pleura makes its capillaries permeable (parapneumonic effusion).</li><li>(Option 4) The immune reaction to the bacilli in the pleura causes a fluid that is rich in protein and lymphocytes.</li><li>(Option 5) Tumour cells inflame the pleura and block the lymphatic vessels that drain it.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Loss of albumin in the urine lowers the oncotic pressure: a transudate.</li><li>(Option 3) High hydrostatic pressure pushes out a fluid that is low in protein: a <b>transudate</b>. It is the most common cause of transudates.</li><li>(Option 6) Low albumin and ascites that passes through the diaphragm cause a transudate.</li></ul><p class=\"rationale-table-title\"><b>Transudate or exudate?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Transudate</b><br>Pressure problem</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Exudate</b><br>Pleural problem</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Clear, low in protein</li><li>Often in both pleural spaces</li><li>Heart failure, cirrhosis, nephrotic syndrome</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>High in protein and LDH, may be cloudy</li><li>Often on one side</li><li>Pneumonia, cancer, tuberculosis, pulmonary embolism</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Special fluids: pus = empyema, blood = hemothorax, lymph (milky) = chylothorax.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the first letters: <b>EX</b>udate = <b>EX</b>tra protein from infection or cancer. Transudate = transferred by pressure: heart, liver, kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pleural Effusion</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pleural effusion). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

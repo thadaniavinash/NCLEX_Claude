@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000006",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 6,
+    "outcome": "Pneumothorax and tension pneumothorax"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 6: Manifestations of pneumothorax",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect on the <b>left</b> side? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bronchial breath sounds",
+            "correct": false
+          },
+          {
+            "text": "Decreased breath sounds",
+            "correct": true
+          },
+          {
+            "text": "Dullness to percussion",
+            "correct": false
+          },
+          {
+            "text": "Coarse crackles",
+            "correct": false
+          },
+          {
+            "text": "Hyperresonance to percussion",
+            "correct": true
+          },
+          {
+            "text": "Sharp pain that increases with a deep breath",
+            "correct": true
+          },
+          {
+            "text": "Decreased tactile fremitus",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with sudden dyspnea. A chest radiograph shows a large left-sided pneumothorax.",
+        "explanation": "<p>The pressure in the pleural space is normally negative and holds the lung open. When air enters, the pressure is lost and the lung <b>recoils and collapses</b>.</p><p><b>Correct</b></p><ul><li>(Option 2) The collapsed lung moves little air, and the air in the pleural space blocks the sound.</li><li>(Option 5) Air under the chest wall vibrates like a drum.</li><li>(Option 6) The parietal pleura is rich in pain fibres. Pain that worsens on inspiration is called pleuritic.</li><li>(Option 7) Vibrations of the voice travel poorly through air.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These are heard over consolidated lung, which conducts sound well.</li><li>(Option 3) Dullness indicates fluid or consolidation: pleural effusion or pneumonia.</li><li>(Option 4) Crackles come from fluid or secretions in the airways and alveoli, not from air in the pleural space.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-pleura.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-pleura.svg\" alt=\"Chest with air in the left pleural space and a collapsed lung, beside a chest with fluid at the left base\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Pneumothorax compared with pleural effusion.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Percuss in your mind. Air = drum (hyperresonant). Fluid or consolidation = solid (dull).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pneumothorax\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pneumothorax</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumothorax and tension pneumothorax). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

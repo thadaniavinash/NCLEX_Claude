@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785030000020",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 20,
+    "outcome": "Cystic fibrosis"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 20: Manifestations of cystic fibrosis",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Parents who report that the child’s skin tastes salty",
+            "correct": true
+          },
+          {
+            "text": "History of meconium ileus at birth",
+            "correct": true
+          },
+          {
+            "text": "Three episodes of pneumonia in 1 year",
+            "correct": true
+          },
+          {
+            "text": "Sweat with a low chloride concentration",
+            "correct": false
+          },
+          {
+            "text": "Drooling with a muffled voice",
+            "correct": false
+          },
+          {
+            "text": "Jaundice within 24 hours of birth",
+            "correct": false
+          },
+          {
+            "text": "Poor weight gain with a large appetite",
+            "correct": true
+          },
+          {
+            "text": "Bulky, oily, foul-smelling stools",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 2-year-old child for manifestations of cystic fibrosis.",
+        "explanation": "<p>The CFTR gene codes for a <b>chloride channel</b>. When the channel is defective, secretions lose water and become viscous in the lungs, pancreas and intestine. In the sweat glands the effect is the opposite: salt stays in the sweat.</p><p><b>Correct</b></p><ul><li>(Option 1) The sweat glands cannot reabsorb chloride, so sodium chloride remains in the sweat.</li><li>(Option 2) Thick meconium obstructs the ileum. This is the earliest manifestation, in about 20% of affected newborns.</li><li>(Option 3) Thick mucus traps bacteria such as <i>Staphylococcus aureus</i> and, later, <i>Pseudomonas aeruginosa</i>.</li><li>(Option 7) The child eats well but does not absorb fat and protein.</li><li>(Option 8) Mucus blocks the pancreatic ducts. Without lipase, fat is not digested (steatorrhea).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Sweat chloride is <b>high</b>: 60 mmol/L or more on two tests confirms the diagnosis.</li><li>(Option 5) These findings indicate epiglottitis.</li><li>(Option 6) Early jaundice suggests hemolytic disease of the newborn.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-f-cftr.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-f-cftr.svg\" alt=\"Flow chart from the CFTR mutation to the lungs, pancreas and sweat glands\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One defective channel, several organs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two rules explain nearly everything: mucus is too <b>thick</b>, sweat is too <b>salty</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/cystic-fibrosis-cf/cystic-fibrosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cystic Fibrosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Cystic fibrosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

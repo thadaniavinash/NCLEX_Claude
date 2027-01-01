@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785030000012",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 12,
+    "outcome": "Pulmonary embolism"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 12: Risk factors for pulmonary embolism",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients have an increased risk of pulmonary embolism? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with immune thrombocytopenia and petechiae",
+            "correct": false
+          },
+          {
+            "text": "A client who walks 5 km every day",
+            "correct": false
+          },
+          {
+            "text": "A client who had a total hip arthroplasty 2 days ago",
+            "correct": true
+          },
+          {
+            "text": "A client with severe hemophilia A",
+            "correct": false
+          },
+          {
+            "text": "A client who gave birth 10 days ago",
+            "correct": true
+          },
+          {
+            "text": "A client with metastatic pancreatic cancer",
+            "correct": true
+          },
+          {
+            "text": "A client with well-controlled asthma",
+            "correct": false
+          },
+          {
+            "text": "A client with a factor V Leiden mutation",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying clients who need measures for the primary prevention of venous thromboembolism.",
+        "explanation": "<p>Most emboli start as a deep vein thrombosis. Prevention of pulmonary embolism is therefore <b>prevention of DVT</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) Surgery injures the vessels, activates coagulation and is followed by immobility: all three parts of the Virchow triad.</li><li>(Option 5) Coagulation factors remain elevated for about 6 weeks after birth.</li><li>(Option 6) Many tumours release procoagulant substances.</li><li>(Option 8) Factor V resists inactivation by protein C. This is the most common inherited thrombophilia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The main risk is bleeding.</li><li>(Option 2) Activity of the calf muscles promotes venous return.</li><li>(Option 4) A deficiency of factor VIII causes bleeding, not thrombosis.</li><li>(Option 7) Controlled asthma is not a recognized risk factor.</li></ul><p class=\"rationale-table-title\"><b>Virchow triad: why does a thrombus form in a vein?</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Stasis</b><br>Bed rest, long travel, paralysis, heart failure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hypercoagulability</b><br>Cancer, pregnancy and postpartum period, estrogen, factor V Leiden</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Endothelial injury</b><br>Surgery, trauma, central venous catheter</td></tr></tbody></table><p class=\"rationale-table-note\">SHE: one part is enough for a risk. Two or three parts multiply it.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each client against the three parts of the Virchow triad. No part = not a risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pulmonary Embolism</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary embolism). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000024",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 24,
+    "outcome": "Upper respiratory tract infections"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 24: Manifestations of croup",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Runny nose for 2 days before the cough began",
+            "correct": true
+          },
+          {
+            "text": "Drooling with refusal to swallow",
+            "correct": false
+          },
+          {
+            "text": "Cough that is worst at midday",
+            "correct": false
+          },
+          {
+            "text": "Barking, seal-like cough",
+            "correct": true
+          },
+          {
+            "text": "Hoarse voice",
+            "correct": true
+          },
+          {
+            "text": "Expiratory wheezes as the main finding",
+            "correct": false
+          },
+          {
+            "text": "Harsh sound on inspiration",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing an 18-month-old child with viral croup (laryngotracheobronchitis).",
+        "explanation": "<p>Croup affects mainly children aged 6 months to 3 years. The <b>subglottic</b> airway is the narrowest part of a young child’s airway and is surrounded by a rigid ring of cartilage. A small amount of edema therefore causes severe obstruction.</p><p><b>Correct</b></p><ul><li>(Option 1) Croup usually follows an upper respiratory infection, most often with a parainfluenza virus.</li><li>(Option 4) Edema of the larynx and trachea changes the sound of the cough.</li><li>(Option 5) The vocal cords are inflamed.</li><li>(Option 7) Inspiratory stridor comes from the narrowed area below the vocal cords.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Drooling without a barking cough is the hallmark of <b>epiglottitis</b>.</li><li>(Option 3) Croup is typically worse at <b>night</b>.</li><li>(Option 6) Wheezing indicates narrowing of the lower airways, as in bronchiolitis or asthma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-neck.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-neck.svg\" alt=\"Normal larynx, croup with edema below the vocal cords, and epiglottitis with a swollen epiglottis above them\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Croup: below the vocal cords. Epiglottitis: above them.</figcaption></figure><p class=\"rationale-table-title\"><b>The three S signs of croup</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Seal-like cough</b><br>Barking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Stridor</b><br>On inspiration</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Subglottic edema</b><br>The “steeple sign” on a radiograph</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Listen to the options: a child who <b>barks</b> has croup, a child who <b>drools</b> has epiglottitis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/respiratory-disorders-in-young-children/croup\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Croup</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Upper respiratory tract infections). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000027",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 27,
+    "outcome": "Pneumonia"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 27: Primary prevention of pneumonia",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following measures should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Chest radiograph every year",
+            "correct": false
+          },
+          {
+            "text": "Bed rest during the winter months",
+            "correct": false
+          },
+          {
+            "text": "Vaccination against influenza every year",
+            "correct": true
+          },
+          {
+            "text": "Vaccination against pneumococcus",
+            "correct": true
+          },
+          {
+            "text": "Antibiotics at the first sign of a cold",
+            "correct": false
+          },
+          {
+            "text": "Stopping smoking",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is teaching a group of adults aged 65 years and older about the primary prevention of pneumonia.",
+        "explanation": "<p>Pneumonia develops when the <b>defences of the airway fail</b>, when a large amount of material is aspirated, or when the organism is very virulent. Primary prevention strengthens the defences.</p><p><b>Correct</b></p><ul><li>(Option 3) Influenza damages the respiratory epithelium and is often followed by bacterial pneumonia.</li><li>(Option 4) It protects against invasive disease caused by Streptococcus pneumoniae, the most common bacterial cause.</li><li>(Option 6) Smoke destroys the cilia and weakens the alveolar macrophages.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A radiograph detects disease. It does not prevent pneumonia and is not recommended as screening.</li><li>(Option 2) Immobility reduces lung expansion and clearance of secretions, which <b>increases</b> the risk.</li><li>(Option 5) Most colds are viral. Unnecessary antibiotics promote resistant bacteria.</li></ul><p class=\"rationale-table-title\"><b>Which defence has failed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Defence</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lost in</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cough and gag reflex</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stroke, decreased level of consciousness, alcohol intoxication</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aspiration pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cilia and mucus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smoking, COPD, cystic fibrosis, viral infection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bacteria remain in the airway</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Immune system</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIV, chemotherapy, corticosteroids, older age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection with unusual organisms, such as Pneumocystis jirovecii</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Natural barrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endotracheal tube</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventilator-associated pneumonia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary prevention stops the disease before it starts. Cross out anything that only detects disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pneumonia/community-acquired-pneumonia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Community-Acquired Pneumonia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pneumonia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

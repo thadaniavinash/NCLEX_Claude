@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785030000004",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 4,
+    "outcome": "Hypoxia, hypoxemia and acute respiratory failure"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 4: Manifestations of hypercapnic respiratory failure",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Based on the laboratory results, which of the following findings would the nurse expect from the change in the PaCO₂? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Warm, flushed skin",
+            "correct": true
+          },
+          {
+            "text": "Tingling around the mouth",
+            "correct": false
+          },
+          {
+            "text": "Carpopedal spasm",
+            "correct": false
+          },
+          {
+            "text": "Drowsiness",
+            "correct": true
+          },
+          {
+            "text": "Deep, rapid Kussmaul respirations",
+            "correct": false
+          },
+          {
+            "text": "Flapping tremor of the outstretched hands",
+            "correct": true
+          },
+          {
+            "text": "Headache",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with severe chronic obstructive pulmonary disease (COPD) who has had increasing dyspnea for 2 days.",
+        "explanation": "<p>The pH is low and the PaCO₂ is very high: respiratory acidosis and <b>hypercapnic (type 2) respiratory failure</b>. The high bicarbonate level shows that the kidneys have been compensating for a long time.</p><p><b>Correct</b></p><ul><li>(Option 1) CO₂ dilates the peripheral blood vessels.</li><li>(Option 4) CO₂ crosses the blood-brain barrier rapidly and depresses the brain (CO₂ narcosis).</li><li>(Option 6) Asterixis is a sign of metabolic encephalopathy. It is seen in hypercapnia as well as in liver failure.</li><li>(Option 7) CO₂ dilates the cerebral arteries, which raises intracranial pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Circumoral paresthesia accompanies a <b>low</b> PaCO₂ and alkalosis.</li><li>(Option 3) Tetany is a manifestation of acute alkalosis.</li><li>(Option 5) Kussmaul respirations compensate for <b>metabolic</b> acidosis, such as diabetic ketoacidosis.</li></ul><p class=\"rationale-table-title\"><b>Two types of acute respiratory failure</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type 1: hypoxemic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type 2: hypercapnic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Arterial blood gas</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PaO₂ below 60 mm Hg; PaCO₂ normal or low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PaCO₂ above 45 to 50 mm Hg with a pH below 7.35</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What fails</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gas exchange: “the lung”</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventilation: “the pump”</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Causes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumonia, ARDS, pulmonary edema, pulmonary embolism</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, severe asthma, opioid toxicity, myasthenia gravis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Restlessness, tachypnea, tachycardia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Headache, drowsiness, flushed skin, asterixis</td></tr></tbody></table><p class=\"rationale-table-note\">Both can be present at the same time, as in this client.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-respfail.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-respfail.svg\" alt=\"Flow chart from increased respiratory effort to CO₂ narcosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">How an exhausted client develops hypercapnia.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two columns on your note board: LOW CO₂ excites, HIGH CO₂ sedates. Then sort each option.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/ventilatory-failure\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ventilatory Failure</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.24</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">78 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">52 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">33 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Hypoxia, hypoxemia and acute respiratory failure). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

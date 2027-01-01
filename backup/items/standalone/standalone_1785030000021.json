@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000021",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 21,
+    "outcome": "Cystic fibrosis"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 21: Inheritance of cystic fibrosis",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about the inheritance of this disease are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The parents will develop mild disease in later life.",
+            "correct": false
+          },
+          {
+            "text": "Each future pregnancy has a 50% chance of an affected child.",
+            "correct": false
+          },
+          {
+            "text": "Each future pregnancy has a 25% chance of an affected child.",
+            "correct": true
+          },
+          {
+            "text": "Only sons can have the disease.",
+            "correct": false
+          },
+          {
+            "text": "The next three children will not be affected.",
+            "correct": false
+          },
+          {
+            "text": "Each parent carries one altered copy of the gene.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a child with newly diagnosed cystic fibrosis. Both parents are healthy.",
+        "explanation": "<p>Cystic fibrosis is <b>autosomal recessive</b>. Newborn screening in every Canadian province and territory detects most affected children before they have symptoms (secondary prevention).</p><p><b>Correct</b></p><ul><li>(Option 3) The risk is the same for every pregnancy and does not depend on the children already born.</li><li>(Option 6) The disease is autosomal recessive. An affected child has received an altered copy from each parent.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) One normal copy of the gene is usually sufficient. Carriers are generally healthy.</li><li>(Option 2) The chance of having a child who is a <b>carrier</b> is 50%. A 50% chance of disease is typical of autosomal dominant inheritance.</li><li>(Option 4) This describes X-linked recessive inheritance, as in hemophilia A. The CFTR gene is on chromosome 7.</li><li>(Option 5) The chance of 1 in 4 is not a turn-taking rule.</li></ul><p class=\"rationale-table-title\"><b>Two carrier parents (F = normal gene, f = altered gene)</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">F (parent 1)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">f (parent 1)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">F (parent 2)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">FF: unaffected, not a carrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ff: healthy carrier</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">f (parent 2)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ff: healthy carrier</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ff: cystic fibrosis</td></tr></tbody></table><p class=\"rationale-table-note\">In each pregnancy: 25% unaffected, 50% carrier, 25% affected.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the four boxes before you read the options. Be careful with “next child” statements: genes have no memory.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/cystic-fibrosis-cf/cystic-fibrosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cystic Fibrosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Cystic fibrosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

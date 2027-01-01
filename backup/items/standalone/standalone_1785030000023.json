@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785030000023",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 23,
+    "outcome": "Acute respiratory distress syndrome (ARDS)"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 23: Causes of ARDS",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions are recognized causes? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Acute heart failure after a myocardial infarction",
+            "correct": false
+          },
+          {
+            "text": "Aspiration of gastric contents",
+            "correct": true
+          },
+          {
+            "text": "Long-standing seasonal allergic rhinitis",
+            "correct": false
+          },
+          {
+            "text": "Severe acute pancreatitis",
+            "correct": true
+          },
+          {
+            "text": "Septic shock",
+            "correct": true
+          },
+          {
+            "text": "Chronic stable angina",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing clients in a critical care unit for the risk of ARDS.",
+        "explanation": "<p>ARDS is never the first disease. It follows a <b>direct</b> injury to the lung or an <b>indirect</b> injury through the blood. Sepsis and pneumonia cause most cases.</p><p><b>Correct</b></p><ul><li>(Option 2) Acid injures the alveolar epithelium directly.</li><li>(Option 4) Enzymes and cytokines enter the circulation and injure the pulmonary capillaries.</li><li>(Option 5) Sepsis is the most common indirect cause. Inflammatory mediators reach the lungs through the blood.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The edema is caused by high pressure in the pulmonary veins. This is cardiogenic pulmonary edema.</li><li>(Option 3) The inflammation is limited to the nasal mucosa.</li><li>(Option 6) Angina does not injure the alveolar-capillary membrane.</li></ul><p class=\"rationale-table-title\"><b>Two routes to the same injury</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Direct: through the airway</b></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Indirect: through the blood</b></th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Pneumonia, including COVID-19</li><li>Aspiration of gastric contents</li><li>Near-drowning, smoke inhalation</li><li>Lung contusion</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Sepsis</li><li>Acute pancreatitis</li><li>Multiple trauma with shock</li><li>Multiple blood transfusions</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Prevention is the early recognition of sepsis and the prevention of aspiration.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for severe, acute inflammation anywhere in the body. Chronic or mild conditions are distractors.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/acute-hypoxemic-respiratory-failure-ahrf-including-acute-respiratory-distress-syndrome-ards\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Hypoxemic Respiratory Failure and Acute Respiratory Distress Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Acute respiratory distress syndrome (ARDS)). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

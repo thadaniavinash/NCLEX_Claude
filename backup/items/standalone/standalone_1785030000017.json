@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785030000017",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 17,
+    "outcome": "Asthma"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 17: Triggers of asthma",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following exposures are recognized triggers of an exacerbation? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The common cold",
+            "correct": true
+          },
+          {
+            "text": "Ibuprofen",
+            "correct": true
+          },
+          {
+            "text": "A low intake of dietary iron",
+            "correct": false
+          },
+          {
+            "text": "Sitting still during a long flight",
+            "correct": false
+          },
+          {
+            "text": "Cat dander",
+            "correct": true
+          },
+          {
+            "text": "Second-hand tobacco smoke",
+            "correct": true
+          },
+          {
+            "text": "A diet high in saturated fat",
+            "correct": false
+          },
+          {
+            "text": "Running outdoors in winter",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying the triggers of a client with asthma.",
+        "explanation": "<p>Airways in asthma are <b>hyperresponsive</b>: they react to stimuli that do not affect other people. Avoiding personal triggers prevents exacerbations. <b>Atopy</b>, a genetic tendency to form IgE, is the strongest risk factor for the disease.</p><p><b>Correct</b></p><ul><li>(Option 1) Viral infections, especially with rhinovirus, are the most common trigger of severe exacerbations.</li><li>(Option 2) Aspirin and other nonsteroidal anti-inflammatory drugs (NSAIDs) shift arachidonic acid toward leukotrienes, which are potent bronchoconstrictors. The risk is highest in clients with nasal polyps.</li><li>(Option 5) Inhaled allergens bind to immunoglobulin E (IgE) on mast cells.</li><li>(Option 6) Irritants cause bronchospasm without an allergic reaction.</li><li>(Option 8) Cold, dry air cools and dries the airway and stimulates mast cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This leads to iron deficiency anemia.</li><li>(Option 4) Immobility is a risk factor for venous thromboembolism.</li><li>(Option 7) This is a risk factor for atherosclerosis.</li></ul><p class=\"rationale-table-title\"><b>ASTHMA: common triggers</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Allergens</b><br>Dust mites, animal dander, pollen, mould</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sports</b><br>Exercise, above all in cold, dry air</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Temperature</b><br>Cold air, sudden changes in the weather</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hazards at work</b><br>Flour, paint, cleaning products</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Microbes</b><br>Viral respiratory infections</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0f6b66; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e6f5f3; color: #1e293b; text-align: left; vertical-align: top;\"><b>Aspirin and NSAIDs, air pollution</b><br>Also tobacco smoke</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> If the option does not reach the airway and is not an NSAID, it is probably a distractor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Asthma). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785030000011",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 11,
+    "outcome": "Pulmonary embolism"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 11: Manifestations of pulmonary embolism",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Swelling and tenderness of one calf",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 118 beats/min",
+            "correct": true
+          },
+          {
+            "text": "Anteroposterior chest diameter equal to the transverse diameter",
+            "correct": false
+          },
+          {
+            "text": "Dyspnea that began suddenly",
+            "correct": true
+          },
+          {
+            "text": "Loud inspiratory stridor",
+            "correct": false
+          },
+          {
+            "text": "Sharp chest pain on inspiration",
+            "correct": true
+          },
+          {
+            "text": "Thick, green sputum",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client who had a hip fracture 6 days ago and now has a suspected pulmonary embolism.",
+        "explanation": "<p>The embolus stops perfusion, but ventilation continues: <b>dead space</b>. The lung sounds may be normal although the client has severe dyspnea. A massive embolus causes syncope, hypotension and cardiac arrest.</p><p><b>Correct</b></p><ul><li>(Option 1) The source is usually a deep vein thrombosis (DVT) in the leg or pelvis.</li><li>(Option 2) Hypoxemia, pain and strain on the right ventricle stimulate the sympathetic nervous system.</li><li>(Option 4) An embolus obstructs the pulmonary artery within seconds. Sudden dyspnea is the most common symptom.</li><li>(Option 6) Pleuritic pain indicates that a small area of the lung near the pleura has infarcted.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) A barrel chest develops over years in emphysema.</li><li>(Option 5) The obstruction is in the blood vessels, not in the upper airway.</li><li>(Option 7) Purulent sputum suggests a bacterial infection. Hemoptysis may occur in pulmonary embolism.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-pe.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-pe.svg\" alt=\"Lungs with an embolus in the pulmonary artery and an area of infarction\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">A thrombus from the leg obstructs the pulmonary artery.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata3-vq.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata3-vq.svg\" alt=\"Three alveoli: matched, shunt and dead space\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Dead space (pulmonary embolism) compared with shunt (pneumonia, ARDS).</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden dyspnea + a reason to clot + clear lungs = think of pulmonary embolism.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-embolism/pulmonary-embolism-pe\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pulmonary Embolism</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 3 SATA set (learning outcome: Pulmonary embolism). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T20:00:00.000Z"
+  },
+  "isStandalone": true
+}
