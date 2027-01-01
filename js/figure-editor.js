@@ -17,8 +17,11 @@ const FigureEditor = (() => {
     const doc = new DOMParser().parseFromString(svg, 'image/svg+xml');
     const root = doc.documentElement;
     if (doc.querySelector('parsererror') || root.localName !== 'svg') throw new Error('not a drawing');
-    root.querySelectorAll('script, foreignObject, iframe, a, use, image, style').forEach(e => e.remove());
-    [root, ...root.querySelectorAll('*')].forEach(e => Array.from(e.attributes).forEach(a => { if (/^on/i.test(a.name) || /href$/i.test(a.name)) e.removeAttribute(a.name); }));
+    root.querySelectorAll('script, foreignObject, iframe, a, use, style').forEach(e => e.remove());
+    // A painted illustration is part of the drawing itself (embedded picture); anything that would be fetched is not kept.
+    const painted = e => e.localName === 'image' && /^data:image\/(jpeg|png|webp);base64,[\w+/=\s]+$/.test(e.getAttribute('href') || '');
+    root.querySelectorAll('image').forEach(e => { if (!painted(e)) e.remove(); });
+    [root, ...root.querySelectorAll('*')].forEach(e => Array.from(e.attributes).forEach(a => { if (/^on/i.test(a.name) || (/href$/i.test(a.name) && !(a.name === 'href' && painted(e)))) e.removeAttribute(a.name); }));
     return document.importNode(root, true);
   }
   function specOf(svg) {
