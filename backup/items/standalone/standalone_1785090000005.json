@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000005",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 5,
+    "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 5: Ischemic priapism",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this condition are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The cause is an arterial fistula after perineal trauma.",
+            "correct": false
+          },
+          {
+            "text": "The erection is not related to sexual stimulation.",
+            "correct": true
+          },
+          {
+            "text": "The erection is painful.",
+            "correct": true
+          },
+          {
+            "text": "The venous outflow from the corpora cavernosa is blocked.",
+            "correct": true
+          },
+          {
+            "text": "Permanent erectile dysfunction may result.",
+            "correct": true
+          },
+          {
+            "text": "The blood in the corpora cavernosa is bright red and well oxygenated.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with sickle cell disease who has had ischemic priapism for 5 hours.",
+        "explanation": "<p>In <b>ischemic priapism</b>, blood enters the corpora cavernosa but cannot leave. Oxygen falls, and the tissue becomes ischemic, as in a compartment syndrome. Other causes include leukemia, cocaine and spinal cord compression. Many cases are idiopathic.</p><p><b>Correct</b></p><ul><li>(Option 2) This is part of the definition of priapism.</li><li>(Option 3) The pain is caused by ischemia of the smooth muscle.</li><li>(Option 4) Sickled red blood cells obstruct the venous drainage (low-flow priapism).</li><li>(Option 5) Ischemia for more than 4 hours can lead to fibrosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This causes <b>nonischemic</b> (high-flow) priapism, which is usually painless.</li><li>(Option 6) The trapped blood is <b>dark, hypoxic and acidotic</b>. Bright red blood is typical of nonischemic priapism.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-priap.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-priap.svg\" alt=\"Cross-sections of the penis: flaccid state with open veins, and priapism with the corpora full of dark blood\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The corpora cavernosa are rigid. The glans stays soft.</figcaption></figure><p class=\"rationale-table-title\"><b>Two types of priapism</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ischemic (low flow)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nonischemic (high flow)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most cases</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Venous outflow is blocked</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Too much arterial inflow</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sickle cell disease, leukemia, cocaine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Perineal trauma with an arterial fistula</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urgency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Emergency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not an emergency</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem gives sickle cell disease. Think: sickled cells obstruct small vessels, blood is trapped, and oxygen falls. Every correct option follows from this.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/symptoms-of-genitourinary-disorders/priapism\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Priapism</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

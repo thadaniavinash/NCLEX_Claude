@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000009",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 9,
+    "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 9: Pathogenesis and complications of BPH",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Residual urine increases the risk of urinary tract infection.",
+            "correct": true
+          },
+          {
+            "text": "BPH is most common in males younger than 40 years.",
+            "correct": false
+          },
+          {
+            "text": "Dihydrotestosterone stimulates the growth of prostate cells.",
+            "correct": true
+          },
+          {
+            "text": "The nodules develop in the area around the urethra.",
+            "correct": true
+          },
+          {
+            "text": "The severity of the symptoms depends only on the size of the prostate.",
+            "correct": false
+          },
+          {
+            "text": "Long-standing obstruction can cause hydronephrosis.",
+            "correct": true
+          },
+          {
+            "text": "BPH is a precursor of prostate cancer.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the pathogenesis of benign prostatic hyperplasia (BPH).",
+        "explanation": "<p><b>Hyperplasia</b> is an increase in the number of cells. Age and androgens are the main factors. The consequences follow the urine upward: urethra, bladder, ureters, kidneys.</p><p><b>Correct</b></p><ul><li>(Option 1) Urine that does not move is a good medium for bacteria. Calculi can form as well.</li><li>(Option 3) 5-alpha-reductase converts testosterone to this more potent hormone inside the prostate.</li><li>(Option 4) They grow in the periurethral (transition) zone.</li><li>(Option 6) The back pressure reaches the ureters and the kidneys.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The frequency rises with <b>age</b>. Most males older than 80 years have histologic BPH.</li><li>(Option 5) A small nodule close to the urethra may obstruct more than a large one farther away.</li><li>(Option 7) BPH is <b>not</b> premalignant. Both are common with age, so a client may have both.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-bph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-bph.svg\" alt=\"Normal prostate beside an enlarged prostate that compresses the urethra, with a thick bladder wall and wide ureters\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Read the numbers from 1 to 4. The effect moves from the prostate to the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of BPH</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urethra</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute urinary retention: sudden inability to void, suprapubic distension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertrophy and diverticula of the wall, infection, calculi, hematuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidneys</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydronephrosis, chronic kidney disease</td></tr></tbody></table><p class=\"rationale-table-note\">BPH = Benign, Presses on the pipe, Hyperplasia.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Only” makes a statement very strict. Location matters as well as size, so this option is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Benign Prostatic Hyperplasia (BPH)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

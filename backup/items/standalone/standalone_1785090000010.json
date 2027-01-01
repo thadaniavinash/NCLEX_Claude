@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000010",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 10,
+    "outcome": "Prostate cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 10: Risk factors for prostate cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are risk factors? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Benign prostatic hyperplasia",
+            "correct": false
+          },
+          {
+            "text": "Age over 65 years",
+            "correct": true
+          },
+          {
+            "text": "African or Caribbean ancestry",
+            "correct": true
+          },
+          {
+            "text": "Cryptorchidism",
+            "correct": false
+          },
+          {
+            "text": "A father or brother with prostate cancer",
+            "correct": true
+          },
+          {
+            "text": "A BRCA2 gene mutation",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is preparing a presentation on prostate cancer.",
+        "explanation": "<p>Prostate cancer is the most common cancer in Canadian males, apart from nonmelanoma skin cancer. About 95% are <b>adenocarcinomas</b>, which grow under the influence of androgens. Most arise in the <b>peripheral zone</b>, far from the urethra.</p><p><b>Correct</b></p><ul><li>(Option 2) Age is the strongest risk factor. The disease is rare before 50 years.</li><li>(Option 3) The incidence and the mortality are higher in Black males.</li><li>(Option 5) One affected first-degree relative about doubles the risk.</li><li>(Option 6) BRCA genes repair DNA. A mutation also raises the risk of breast, ovarian and pancreatic cancer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is common at the same age, but it is not a precursor of cancer.</li><li>(Option 4) It is a risk factor for <b>testicular</b> cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-prostate.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-prostate.svg\" alt=\"Cross-sections of a normal prostate, benign prostatic hyperplasia around the urethra, and cancer at the edge\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The position explains the symptoms: cancer is usually far from the urethra, so it is silent early.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention and prostate cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No proven primary prevention. Regular physical activity, no smoking and a healthy weight are advised for general health</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Discussion of the benefits and harms of prostate-specific antigen (PSA) testing; earlier for clients with a family history, a BRCA2 mutation or African or Caribbean ancestry</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of bone health; rehabilitation for urinary incontinence and erectile dysfunction</td></tr></tbody></table><p class=\"rationale-table-note\">PSA screening for everyone is not recommended in Canada, because it also finds cancers that would never cause harm.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Three risk factors cannot be changed: age, ancestry and family. Ask which organ an option affects: cryptorchidism concerns the testis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/prostate-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Prostate Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Prostate cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000007",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 7,
+    "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 7: Pathogenesis of testicular torsion",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Abnormal fixation of the testis to the tunica vaginalis is a major risk factor.",
+            "correct": true
+          },
+          {
+            "text": "Venous obstruction occurs before arterial obstruction.",
+            "correct": true
+          },
+          {
+            "text": "Bacteria ascend from the urethra to the testis.",
+            "correct": false
+          },
+          {
+            "text": "The testis can survive without blood flow for at least 24 hours.",
+            "correct": false
+          },
+          {
+            "text": "The torsion always follows trauma.",
+            "correct": false
+          },
+          {
+            "text": "It is most common between the ages of 12 and 18 years.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the etiology and pathogenesis of testicular torsion.",
+        "explanation": "<p>Torsion is a <b>mechanical</b> and <b>vascular</b> disorder. The twisted cord strangulates the vessels: venous congestion, edema, arterial obstruction, ischemia, and infarction.</p><p><b>Correct</b></p><ul><li>(Option 1) The testis hangs freely like the clapper in a bell (bell-clapper deformity).</li><li>(Option 2) Veins have thinner walls and a lower pressure.</li><li>(Option 6) There is a second, smaller peak in infancy.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is the pathogenesis of <b>epididymitis</b>.</li><li>(Option 4) The chance of saving the testis falls quickly after about <b>6 hours</b>.</li><li>(Option 5) Most cases are <b>spontaneous</b>, often during sleep.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-torsion.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-torsion.svg\" alt=\"Normal testis beside a dark, horizontal testis on a twisted spermatic cord\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the spermatic cord from the top of each panel to the testis.</figcaption></figure><p class=\"rationale-table-title\"><b>Testicular torsion: TWIST</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Teenager</b><br>12 to 18 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Within 6 hours</b><br>The best chance to save the testis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ischemia</b><br>Veins first, then the artery</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sudden, severe</b><br>Pain on one side</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tipped testis</b><br>High and horizontal, no cremasteric reflex</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Be careful with “always” and with long time limits in an ischemic disorder. Both are usually wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Testicular Torsion</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

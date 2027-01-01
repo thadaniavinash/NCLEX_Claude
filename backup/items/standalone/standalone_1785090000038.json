@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000038",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 38,
+    "outcome": "Fibrocystic breast disease and breast cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 38: Pathogenesis and spread of breast cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Many tumours have receptors for estrogen.",
+            "correct": true
+          },
+          {
+            "text": "Bone, lung, liver and brain are common sites of distant metastasis.",
+            "correct": true
+          },
+          {
+            "text": "Ductal carcinoma in situ has not broken through the basement membrane.",
+            "correct": true
+          },
+          {
+            "text": "Peau d’orange results from an infection of the skin.",
+            "correct": false
+          },
+          {
+            "text": "The axillary lymph nodes are usually the first site of spread.",
+            "correct": true
+          },
+          {
+            "text": "Most clients have an inherited BRCA mutation.",
+            "correct": false
+          },
+          {
+            "text": "Most breast cancers begin in the ducts.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the pathogenesis of breast cancer.",
+        "explanation": "<p>Mutations accumulate in the cells of the duct or the lobule. The cells first fill the duct (<b>in situ</b>) and then invade. The number of affected lymph nodes is one of the most important prognostic factors. Tumours without estrogen, progesterone and HER2 receptors are called <b>triple negative</b> and are more aggressive.</p><p><b>Correct</b></p><ul><li>(Option 1) Estrogen stimulates the growth of these tumours.</li><li>(Option 2) Bone pain, dyspnea, jaundice or headache may be the first sign.</li><li>(Option 3) It therefore cannot metastasize, but it can become invasive.</li><li>(Option 5) They receive most of the lymph from the breast.</li><li>(Option 7) About three quarters of invasive cancers are of ductal origin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It results from <b>blocked lymph vessels</b> in the skin.</li><li>(Option 6) Only <b>5% to 10%</b> have one. Most cancers are sporadic.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-duct.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-duct.svg\" alt=\"Normal breast duct, ductal carcinoma in situ and invasive carcinoma that reaches a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the dark ring. In invasive cancer, it is broken.</figcaption></figure><p class=\"rationale-table-title\"><b>Distant metastases: “BLLB”</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bone</b><br>Pain, fracture, hypercalcemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lung</b><br>Dyspnea, pleural effusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Liver</b><br>Jaundice, right upper quadrant pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Brain</b><br>Headache, seizures</td></tr></tbody></table><p class=\"rationale-table-note\">Two B’s outside, two L’s inside.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> “In situ” means “in its place”: no invasion, so no metastasis. The same rule applies to the cervix (CIN 3).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

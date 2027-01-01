@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000018",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 18,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 18: Secondary syphilis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Patchy loss of hair",
+            "correct": true
+          },
+          {
+            "text": "An aneurysm of the ascending aorta",
+            "correct": false
+          },
+          {
+            "text": "Fever and malaise",
+            "correct": true
+          },
+          {
+            "text": "Generalized lymphadenopathy",
+            "correct": true
+          },
+          {
+            "text": "A rash on the palms and soles that does not itch",
+            "correct": true
+          },
+          {
+            "text": "Purulent urethral discharge",
+            "correct": false
+          },
+          {
+            "text": "Moist, flat papules in the perianal area",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who had a painless genital ulcer 2 months ago and now has secondary syphilis.",
+        "explanation": "<p>In the <b>secondary stage</b>, the spirochetes spread in the blood and cause manifestations in many organs. The lesions disappear without treatment, and the client may believe that the disease is cured.</p><p><b>Correct</b></p><ul><li>(Option 1) The hair follicles are affected (“moth-eaten” alopecia).</li><li>(Option 3) They reflect the spread of the bacteria in the blood.</li><li>(Option 4) The infection is now systemic.</li><li>(Option 5) The rash is symmetrical and is caused by spirochetes in the skin.</li><li>(Option 7) These are condylomata lata. They contain many spirochetes and are very contagious.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This develops <b>years</b> later, in tertiary syphilis.</li><li>(Option 6) This is typical of <b>gonorrhea</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The second stage is the most contagious.</figcaption></figure><p class=\"rationale-table-title\"><b>Two lesions that are easily confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Condylomata lata</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Condylomata acuminata</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Syphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV types 6 and 11</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Look</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat, moist papules</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Raised, cauliflower-like warts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Memory aid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">LATA = FLAT, like a plate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ACUMINATA = pointed</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Few rashes involve the palms and soles. Secondary syphilis is the classic one.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

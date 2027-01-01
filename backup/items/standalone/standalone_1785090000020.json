@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000020",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 20,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 20: Congenital syphilis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hearing loss at the age of 10 years",
+            "correct": false
+          },
+          {
+            "text": "An enlarged liver and spleen",
+            "correct": true
+          },
+          {
+            "text": "A rash on the palms and soles",
+            "correct": true
+          },
+          {
+            "text": "Notched permanent incisors",
+            "correct": false
+          },
+          {
+            "text": "Jaundice",
+            "correct": true
+          },
+          {
+            "text": "Persistent nasal discharge",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 3-week-old infant with early congenital syphilis.",
+        "explanation": "<p><b>Treponema pallidum</b> crosses the placenta at <b>any time</b> in pregnancy. The risk is highest (50% to 70%) when the mother has primary, secondary or early latent syphilis. It can cause stillbirth, preterm birth and neonatal death. More than half of infected newborns look healthy at birth.</p><p><b>Correct</b></p><ul><li>(Option 2) The infection spreads through the blood to all organs.</li><li>(Option 3) The rash may form bullae and then peel.</li><li>(Option 5) It results from hepatitis and hemolysis.</li><li>(Option 6) The rhinitis (“snuffles”) contains many spirochetes and may be bloody.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>late</b> manifestation, after the age of 2 years.</li><li>(Option 4) Hutchinson teeth are a <b>late</b> sign, visible when the permanent teeth erupt.</li></ul><p class=\"rationale-table-title\"><b>Congenital syphilis by age</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Before 2 years: early</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">After 2 years: late</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Snuffles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hutchinson teeth (notched incisors)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rash, bullae on palms and soles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Interstitial keratitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hepatosplenomegaly, jaundice, anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hearing loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Painful bones; the infant does not move the limb</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Saddle nose, sabre shins</td></tr></tbody></table><p class=\"rationale-table-note\">Hutchinson triad: teeth, eyes, ears.</p><p class=\"rationale-table-title\"><b>Prevention of congenital syphilis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms; testing and care of partners before pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Syphilis serology in the first trimester of every pregnancy, repeated at 28 to 32 weeks and at birth where the risk is high</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hearing, vision and developmental follow-up of the child</td></tr></tbody></table><p class=\"rationale-table-note\">Congenital syphilis has risen sharply in Canada since 2018. It is preventable.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the age in the stem: 3 weeks. An infant has no permanent teeth, so this option cannot be correct.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

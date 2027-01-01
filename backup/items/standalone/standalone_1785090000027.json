@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000027",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 27,
+    "outcome": "Endometriosis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 27: Manifestations of endometriosis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Difficulty becoming pregnant",
+            "correct": true
+          },
+          {
+            "text": "Hot flashes",
+            "correct": false
+          },
+          {
+            "text": "Purulent cervical discharge",
+            "correct": false
+          },
+          {
+            "text": "Painful bowel movements during menses",
+            "correct": true
+          },
+          {
+            "text": "Absence of menses",
+            "correct": false
+          },
+          {
+            "text": "Deep pain during intercourse",
+            "correct": true
+          },
+          {
+            "text": "Dysmenorrhea that has become worse over several years",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 29-year-old client with endometriosis.",
+        "explanation": "<p>In <b>endometriosis</b>, endometrial glands and stroma grow outside the uterus. They respond to the hormones of the cycle and bleed, but the blood cannot leave. The severity of the pain does not match the extent of the disease.</p><p><b>Correct</b></p><ul><li>(Option 1) Adhesions, inflammation and ovarian cysts reduce fertility.</li><li>(Option 4) Dyschezia suggests implants on or near the rectum.</li><li>(Option 6) Implants on the uterosacral ligaments and in the cul-de-sac are stretched.</li><li>(Option 7) The implants cause more inflammation and adhesions over time.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) They are a sign of <b>low</b> estrogen, as in menopause.</li><li>(Option 3) This suggests infection, such as <b>cervicitis</b> or PID.</li><li>(Option 5) The tissue depends on estrogen. Clients with endometriosis usually <b>menstruate</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-endometriosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-endometriosis.svg\" alt=\"Uterus, tubes and ovaries with endometrial implants in the pelvis and a cyst in one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The blood in the implants irritates the peritoneum every month.</figcaption></figure><p class=\"rationale-table-title\"><b>Endometriosis: the D’s</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysmenorrhea</b><br>Painful menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dyspareunia</b><br>Painful intercourse</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dyschezia</b><br>Painful bowel movements</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysuria</b><br>Painful voiding, if the bladder is affected</td></tr></tbody></table><p class=\"rationale-table-note\">Many textbooks give the classic triad as dysmenorrhea, dyspareunia and INFERTILITY.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Endometriosis needs estrogen and cycles. Options that describe low estrogen (amenorrhea, hot flashes) do not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometriosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Endometriosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000015",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 15,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 15: Pathogenesis of chlamydia",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "It is the most common reportable bacterial STI in Canada.",
+            "correct": true
+          },
+          {
+            "text": "Most infected females have no manifestations.",
+            "correct": true
+          },
+          {
+            "text": "The organism is a virus.",
+            "correct": false
+          },
+          {
+            "text": "A person who has recovered is immune for life.",
+            "correct": false
+          },
+          {
+            "text": "The organism can multiply only inside human cells.",
+            "correct": true
+          },
+          {
+            "text": "Coinfection with gonorrhea is common.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying infection with Chlamydia trachomatis.",
+        "explanation": "<p>The infectious form (elementary body) enters columnar epithelial cells, multiplies in an <b>inclusion</b>, and leaves to infect other cells. The inflammation is mild but long-lasting. It can scar the tubes before the client notices anything.</p><p><b>Correct</b></p><ul><li>(Option 1) The highest rates are in persons under 25 years.</li><li>(Option 2) The infection persists and may be found only by screening.</li><li>(Option 5) It is an obligate intracellular bacterium.</li><li>(Option 6) The two organisms share the same route and the same risk factors.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It is a <b>bacterium</b>, although it lives inside cells as viruses do.</li><li>(Option 4) Reinfection is common.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Chlamydiae multiply inside the blue inclusion, hidden from the immune response.</figcaption></figure><p class=\"rationale-table-title\"><b>Chlamydia: SILENT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Screening finds it</b><br>No manifestations in most females</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Intracellular</b><br>Multiplies only in human cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Long-lasting</b><br>Mild, chronic inflammation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ectopic pregnancy</b><br>Scarred tubes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Newborn</b><br>Conjunctivitis and pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Together with gonorrhea</b><br>Coinfection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Know the class of each organism. Chlamydia, gonorrhea and syphilis are bacterial. HPV, herpes and HIV are viral.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/urogenital-chlamydial-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urogenital Chlamydial Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

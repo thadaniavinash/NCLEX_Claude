@@ -1,0 +1,71 @@
+{
+  "id": "standalone_1785090000011",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 11,
+    "outcome": "Prostate cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 11: Advanced prostate cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are consistent with advanced disease? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A soft, smooth prostate on rectal examination",
+            "correct": false
+          },
+          {
+            "text": "Back pain that is worse at night",
+            "correct": true
+          },
+          {
+            "text": "New weakness of both legs",
+            "correct": true
+          },
+          {
+            "text": "Painless swelling of one testis",
+            "correct": false
+          },
+          {
+            "text": "The hemoglobin level",
+            "correct": true
+          },
+          {
+            "text": "The alkaline phosphatase level",
+            "correct": true
+          },
+          {
+            "text": "The creatinine level",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 74-year-old male client with newly diagnosed prostate cancer and reviews the laboratory results.",
+        "explanation": "<p>Prostate cancer spreads to the pelvic lymph nodes and, through the vertebral veins, to the <b>bones</b>. The metastases are mainly <b>osteoblastic</b>: new, but weak, bone is formed. The very high PSA level also suggests metastatic disease.</p><p><b>Correct</b></p><ul><li>(Option 2) The cancer often metastasizes to the lumbar spine and the pelvis.</li><li>(Option 3) This suggests compression of the spinal cord by a vertebral metastasis.</li><li>(Option 5) Anemia is common when metastases replace bone marrow and with chronic disease.</li><li>(Option 6) Osteoblasts release this enzyme. It rises with osteoblastic metastases.</li><li>(Option 7) The cancer can obstruct the ureters, and the glomerular filtration rate falls.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The prostate is typically <b>hard, irregular or fixed</b>.</li><li>(Option 4) This suggests <b>testicular cancer</b> or a hydrocele.</li></ul><p class=\"rationale-table-title\"><b>Where the cancer goes, what the nurse finds</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urethra and bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak stream, hematuria, urinary retention (late)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ureters</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flank pain, high creatinine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spine, pelvis, ribs, femur</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, pathologic fracture, high alkaline phosphatase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Leg weakness, sensory loss, urinary retention or incontinence</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone marrow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia: fatigue, pallor</td></tr></tbody></table><p class=\"rationale-table-note\">Older male + new back pain = think of bone metastases.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-prostate.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-prostate.svg\" alt=\"Cross-sections of a normal prostate, benign prostatic hyperplasia around the urethra, and cancer at the edge\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the smooth enlargement of BPH with the hard mass of cancer.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> For every abnormal result, ask “from which organ?”. Alkaline phosphatase = bone. Creatinine = kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/prostate-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Prostate Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prostate-specific antigen (PSA)</b><br>< 3.1 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Alkaline phosphatase</b><br>50–136 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">412 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">186 µmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Prostate cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

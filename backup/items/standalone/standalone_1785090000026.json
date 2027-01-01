@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000026",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 26,
+    "outcome": "Pelvic inflammatory disease"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 26: Etiology and complications of pelvic inflammatory disease",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The microorganisms ascend from the cervix and vagina.",
+            "correct": true
+          },
+          {
+            "text": "Infertility can follow an infection that caused no symptoms.",
+            "correct": true
+          },
+          {
+            "text": "Scarring of the tubes increases the risk of ectopic pregnancy.",
+            "correct": true
+          },
+          {
+            "text": "The infection usually reaches the tubes through the blood.",
+            "correct": false
+          },
+          {
+            "text": "Several microorganisms are often involved.",
+            "correct": true
+          },
+          {
+            "text": "PID is most common after menopause.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the etiology and complications of pelvic inflammatory disease (PID).",
+        "explanation": "<p>The inflammation damages the ciliated cells and heals with <b>scars and adhesions</b>. The risk of infertility rises with every episode. Other complications are tubo-ovarian abscess, peritonitis, perihepatitis (Fitz-Hugh-Curtis syndrome) and chronic pelvic pain.</p><p><b>Correct</b></p><ul><li>(Option 1) The route is upward: cervix, endometrium, tubes, peritoneum.</li><li>(Option 2) Subclinical PID damages the tubes as well.</li><li>(Option 3) The damaged cilia do not move the fertilized ovum to the uterus.</li><li>(Option 5) Gonococci, chlamydiae, Mycoplasma genitalium and vaginal bacteria may be found together.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The infection <b>ascends</b> along the mucosa.</li><li>(Option 6) It is most common in sexually active clients <b>under 25 years</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-pid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-pid.svg\" alt=\"Uterus, tubes and ovaries with infection that ascends from the cervix and an abscess at one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3 explains infertility and ectopic pregnancy. Number 5 explains chronic pain.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of PID</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms; fewer sexual partners; no vaginal douching</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly testing for chlamydia and gonorrhea in sexually active clients under 30 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Testing of partners; early assessment of pain in a later pregnancy because of the risk of ectopic pregnancy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two options give the opposite of a known fact: the age group and the direction of spread. Ascending = upward from the cervix.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pelvic Inflammatory Disease (PID)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Pelvic inflammatory disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

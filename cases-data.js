@@ -73858,5 +73858,2431 @@ window.NCLEX_STANDALONE = [
       "flaggedAt": "2027-01-02T23:00:00.000Z"
     },
     "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000001",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 1,
+      "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 1: Hypospadias",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The bladder is exposed through the lower abdominal wall.",
+              "correct": false
+            },
+            {
+              "text": "The urethral meatus is on the ventral side of the penis.",
+              "correct": true
+            },
+            {
+              "text": "The urethral meatus is on the dorsal side of the penis.",
+              "correct": false
+            },
+            {
+              "text": "The foreskin forms a hood on the dorsal side only.",
+              "correct": true
+            },
+            {
+              "text": "The penis curves downward (chordee).",
+              "correct": true
+            },
+            {
+              "text": "The foreskin is trapped behind the glans and is edematous.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a male newborn who has hypospadias.",
+          "explanation": "<p>In <b>hypospadias</b>, the urethral folds do not fuse completely during early fetal development. The urethra opens on the underside (ventral side), and the foreskin is incomplete there. Severe forms deflect the urinary stream.</p><p><b>Correct</b></p><ul><li>(Option 2) The opening can lie anywhere from the glans to the perineum.</li><li>(Option 4) The foreskin does not fuse on the ventral side, so it is incomplete.</li><li>(Option 5) Fibrous or short ventral tissue causes a ventral curvature.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>bladder exstrophy</b>, which is associated with epispadias.</li><li>(Option 3) This is <b>epispadias</b>.</li><li>(Option 6) This is <b>paraphimosis</b>, an acquired emergency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-dorsal.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-dorsal.svg\" alt=\"Cross-section of the penis with the dorsal side, the ventral side and the urethra labelled\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The ventral side is the side of the urethra.</figcaption></figure><p class=\"rationale-table-title\"><b>Word link</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">HYPO</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Below</b><br>Opening on the VENTRAL (under) side</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">EPI</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Above</b><br>Opening on the DORSAL (upper) side</td></tr></tbody></table><p class=\"rationale-table-note\">Compare: HYPOdermic = under the skin. EPIdermis = on top.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two options contradict each other (ventral and dorsal), so only one can be correct. Translate the prefix first: hypo = below.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/urethral-anomalies\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urethral Anomalies</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000002",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 2,
+      "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 2: Epispadias compared with hypospadias",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Epispadias is often associated with bladder exstrophy.",
+              "correct": true
+            },
+            {
+              "text": "Epispadias can also occur in females.",
+              "correct": true
+            },
+            {
+              "text": "Epispadias may cause urinary incontinence.",
+              "correct": true
+            },
+            {
+              "text": "Epispadias results from incomplete fusion of the urethral folds on the ventral side.",
+              "correct": false
+            },
+            {
+              "text": "Hypospadias is much more common than epispadias.",
+              "correct": true
+            },
+            {
+              "text": "Both disorders are acquired after a urinary tract infection.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying epispadias and hypospadias.",
+          "explanation": "<p>The two disorders have different origins. <b>Hypospadias</b> is a failure of ventral fusion. <b>Epispadias</b> belongs to the exstrophy-epispadias complex, a defect of the midline closure.</p><p><b>Correct</b></p><ul><li>(Option 1) Both result from a defect in the closure of the lower abdominal wall.</li><li>(Option 2) The urethra then opens near the clitoris or higher.</li><li>(Option 3) In severe forms, the bladder neck and the urinary sphincter are also affected.</li><li>(Option 5) Hypospadias affects about 1 in 250 male newborns. Epispadias is rare.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This is the pathogenesis of <b>hypospadias</b>.</li><li>(Option 6) Both are <b>congenital</b>.</li></ul><p class=\"rationale-table-title\"><b>Two congenital defects of the urethra</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hypospadias</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Epispadias</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Opening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dorsal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urethral folds do not fuse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abdominal wall and bladder do not close normally</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Associated with</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chordee, cryptorchidism, inguinal hernia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bladder exstrophy, urinary incontinence</td></tr></tbody></table><p class=\"rationale-table-note\">Hypospadias with testes that cannot be palpated: a disorder of sex development, such as congenital adrenal hyperplasia, is possible.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link EPIspadias with EXstrophy and incontinence. Both defects lie at the front and top, near the bladder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/urethral-anomalies\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urethral Anomalies</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000003",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 3,
+      "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 3: Risk factors for cryptorchidism",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are risk factors for cryptorchidism? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypospadias",
+              "correct": true
+            },
+            {
+              "text": "A brother with cryptorchidism",
+              "correct": true
+            },
+            {
+              "text": "Neonatal circumcision",
+              "correct": false
+            },
+            {
+              "text": "Breastfeeding",
+              "correct": false
+            },
+            {
+              "text": "Birth after 41 weeks of gestation",
+              "correct": false
+            },
+            {
+              "text": "Low birth weight",
+              "correct": true
+            },
+            {
+              "text": "Preterm birth",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the birth history of a male infant with an undescended testis.",
+          "explanation": "<p>The testes develop in the abdomen and pass through the inguinal canal from about <b>week 28</b>, guided by the gubernaculum and androgens. An infant who is born early has not finished this process. In most cases, no single cause is found.</p><p><b>Correct</b></p><ul><li>(Option 1) The same disturbance of androgens can cause both disorders.</li><li>(Option 2) A family history increases the risk.</li><li>(Option 6) It is a risk factor at any gestational age.</li><li>(Option 7) About 30% of preterm male infants are affected, compared with about 3% at term.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Circumcision has no effect on the descent of the testes.</li><li>(Option 4) Breastfeeding is not associated with cryptorchidism.</li><li>(Option 5) The testes descend in the last trimester, so late birth gives <b>more</b> time for descent.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-descent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-descent.svg\" alt=\"Path of testicular descent with the abdominal, inguinal, high scrotal and normal positions\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The descent is usually complete by the end of the third trimester.</figcaption></figure><p class=\"rationale-table-title\"><b>Undescended, ectopic or retractile?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Where is the testis?</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Undescended</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">On the normal path: abdomen, inguinal canal or high scrotum</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ectopic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Away from the normal path: thigh, perineum</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Retractile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal. The cremaster muscle pulls it up, and it returns to the scrotum</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Remember when descent happens (third trimester). Anything that shortens the third trimester is a risk factor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/cryptorchidism\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cryptorchidism</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000004",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 4,
+      "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 4: Consequences of cryptorchidism",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following disorders are associated with cryptorchidism? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Priapism",
+              "correct": false
+            },
+            {
+              "text": "Testicular cancer",
+              "correct": true
+            },
+            {
+              "text": "Inguinal hernia",
+              "correct": true
+            },
+            {
+              "text": "Benign prostatic hyperplasia",
+              "correct": false
+            },
+            {
+              "text": "Prostate cancer",
+              "correct": false
+            },
+            {
+              "text": "Testicular torsion",
+              "correct": true
+            },
+            {
+              "text": "Reduced fertility",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying why an undescended testis needs attention.",
+          "explanation": "<p>The scrotum is 2 to 4 °C cooler than the body. Sperm production needs this temperature. An empty scrotum on one side is the typical finding. The risks are lower after early correction, but they do not disappear.</p><p><b>Correct</b></p><ul><li>(Option 2) The risk is higher, particularly when the testis is in the abdomen.</li><li>(Option 3) The processus vaginalis often stays open.</li><li>(Option 6) The testis is not well fixed and can rotate.</li><li>(Option 7) The higher temperature in the abdomen or groin damages the germ cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Priapism is a disorder of penile blood flow.</li><li>(Option 4) This disorder is related to <b>age</b> and androgens.</li><li>(Option 5) The cancer associated with cryptorchidism is <b>testicular</b>.</li></ul><p class=\"rationale-table-title\"><b>Consequences of cryptorchidism: HITT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">H</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Hernia</b><br>Inguinal: open processus vaginalis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Infertility</b><br>Germ cells are too warm</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Torsion</b><br>Poor fixation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tumour</b><br>Testicular cancer, usually after puberty</td></tr></tbody></table><p class=\"rationale-table-note\">The undescended testis takes a HITT.</p><p class=\"rationale-table-title\"><b>Prevention and cryptorchidism</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking and no alcohol during pregnancy; prenatal care that lowers the risk of preterm birth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Palpation of the testes at birth and at every well-baby visit</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Correction in the first 18 months of life; teaching about testicular cancer in adolescence</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> All correct options concern the testis or the groin. Two distractors concern the prostate, which is a different organ.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/cryptorchidism\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cryptorchidism</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000005",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 5,
+      "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 5: Ischemic priapism",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about this condition are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The cause is an arterial fistula after perineal trauma.",
+              "correct": false
+            },
+            {
+              "text": "The erection is not related to sexual stimulation.",
+              "correct": true
+            },
+            {
+              "text": "The erection is painful.",
+              "correct": true
+            },
+            {
+              "text": "The venous outflow from the corpora cavernosa is blocked.",
+              "correct": true
+            },
+            {
+              "text": "Permanent erectile dysfunction may result.",
+              "correct": true
+            },
+            {
+              "text": "The blood in the corpora cavernosa is bright red and well oxygenated.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with sickle cell disease who has had ischemic priapism for 5 hours.",
+          "explanation": "<p>In <b>ischemic priapism</b>, blood enters the corpora cavernosa but cannot leave. Oxygen falls, and the tissue becomes ischemic, as in a compartment syndrome. Other causes include leukemia, cocaine and spinal cord compression. Many cases are idiopathic.</p><p><b>Correct</b></p><ul><li>(Option 2) This is part of the definition of priapism.</li><li>(Option 3) The pain is caused by ischemia of the smooth muscle.</li><li>(Option 4) Sickled red blood cells obstruct the venous drainage (low-flow priapism).</li><li>(Option 5) Ischemia for more than 4 hours can lead to fibrosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This causes <b>nonischemic</b> (high-flow) priapism, which is usually painless.</li><li>(Option 6) The trapped blood is <b>dark, hypoxic and acidotic</b>. Bright red blood is typical of nonischemic priapism.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-priap.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-priap.svg\" alt=\"Cross-sections of the penis: flaccid state with open veins, and priapism with the corpora full of dark blood\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The corpora cavernosa are rigid. The glans stays soft.</figcaption></figure><p class=\"rationale-table-title\"><b>Two types of priapism</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ischemic (low flow)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Nonischemic (high flow)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Most cases</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Problem</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Venous outflow is blocked</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Too much arterial inflow</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None or mild</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sickle cell disease, leukemia, cocaine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Perineal trauma with an arterial fistula</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urgency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Emergency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not an emergency</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem gives sickle cell disease. Think: sickled cells obstruct small vessels, blood is trapped, and oxygen falls. Every correct option follows from this.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/symptoms-of-genitourinary-disorders/priapism\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Priapism</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000006",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 6,
+      "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 6: Manifestations of testicular torsion",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Purulent urethral discharge",
+              "correct": false
+            },
+            {
+              "text": "Nausea and vomiting",
+              "correct": true
+            },
+            {
+              "text": "A painless scrotal swelling that transmits light",
+              "correct": false
+            },
+            {
+              "text": "A testis that is high in the scrotum and horizontal",
+              "correct": true
+            },
+            {
+              "text": "Sudden, severe pain in one testis",
+              "correct": true
+            },
+            {
+              "text": "Pain that has increased gradually over several days",
+              "correct": false
+            },
+            {
+              "text": "Absent cremasteric reflex on the affected side",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 14-year-old client with suspected testicular torsion.",
+          "explanation": "<p><b>Testicular torsion</b> is rotation of the testis on the spermatic cord. The veins close first, then the artery. The testis becomes edematous, then infarcted. It is an emergency.</p><p><b>Correct</b></p><ul><li>(Option 2) Visceral nerve fibres from the testis cause these reflex manifestations.</li><li>(Option 4) The twisted cord becomes shorter and pulls the testis up.</li><li>(Option 5) The blood supply stops abruptly.</li><li>(Option 7) Stroking the inner thigh does not elevate the testis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This suggests <b>urethritis</b>, for example gonorrhea.</li><li>(Option 3) This is a <b>hydrocele</b>, a collection of fluid.</li><li>(Option 6) A gradual onset is typical of <b>epididymitis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-torsion.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-torsion.svg\" alt=\"Normal testis beside a dark, horizontal testis on a twisted spermatic cord\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Edema and a dark colour are the result of venous congestion and infarction.</figcaption></figure><p class=\"rationale-table-title\"><b>Scrotal swelling: four patterns</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Onset</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pain</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testicular torsion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High, horizontal testis; absent cremasteric reflex</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Epididymitis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, dysuria, discharge; the reflex is present</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hydrocele</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Transmits light</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testicular cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually none</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Firm mass that does not transmit light</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden + severe + adolescent = torsion until proven otherwise. “Gradual” and “painless” describe the opposite.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Testicular Torsion</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000007",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 7,
+      "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 7: Pathogenesis of testicular torsion",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Abnormal fixation of the testis to the tunica vaginalis is a major risk factor.",
+              "correct": true
+            },
+            {
+              "text": "Venous obstruction occurs before arterial obstruction.",
+              "correct": true
+            },
+            {
+              "text": "Bacteria ascend from the urethra to the testis.",
+              "correct": false
+            },
+            {
+              "text": "The testis can survive without blood flow for at least 24 hours.",
+              "correct": false
+            },
+            {
+              "text": "The torsion always follows trauma.",
+              "correct": false
+            },
+            {
+              "text": "It is most common between the ages of 12 and 18 years.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the etiology and pathogenesis of testicular torsion.",
+          "explanation": "<p>Torsion is a <b>mechanical</b> and <b>vascular</b> disorder. The twisted cord strangulates the vessels: venous congestion, edema, arterial obstruction, ischemia, and infarction.</p><p><b>Correct</b></p><ul><li>(Option 1) The testis hangs freely like the clapper in a bell (bell-clapper deformity).</li><li>(Option 2) Veins have thinner walls and a lower pressure.</li><li>(Option 6) There is a second, smaller peak in infancy.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is the pathogenesis of <b>epididymitis</b>.</li><li>(Option 4) The chance of saving the testis falls quickly after about <b>6 hours</b>.</li><li>(Option 5) Most cases are <b>spontaneous</b>, often during sleep.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-torsion.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-torsion.svg\" alt=\"Normal testis beside a dark, horizontal testis on a twisted spermatic cord\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the spermatic cord from the top of each panel to the testis.</figcaption></figure><p class=\"rationale-table-title\"><b>Testicular torsion: TWIST</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Teenager</b><br>12 to 18 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Within 6 hours</b><br>The best chance to save the testis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ischemia</b><br>Veins first, then the artery</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sudden, severe</b><br>Pain on one side</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tipped testis</b><br>High and horizontal, no cremasteric reflex</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Be careful with “always” and with long time limits in an ischemic disorder. Both are usually wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Testicular Torsion</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000008",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 8,
+      "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 8: Manifestations of benign prostatic hyperplasia",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Dribbling after voiding",
+              "correct": true
+            },
+            {
+              "text": "Hesitancy",
+              "correct": true
+            },
+            {
+              "text": "Pain in the lumbar spine and pelvis",
+              "correct": false
+            },
+            {
+              "text": "A hard, irregular nodule on rectal examination",
+              "correct": false
+            },
+            {
+              "text": "A weak urinary stream",
+              "correct": true
+            },
+            {
+              "text": "Nocturia",
+              "correct": true
+            },
+            {
+              "text": "A sensation of incomplete emptying",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is taking the history of a 68-year-old client with benign prostatic hyperplasia (BPH).",
+          "explanation": "<p>The enlarged prostate compresses the urethra. This causes <b>voiding</b> symptoms (hesitancy, weak stream). The bladder wall responds to the extra work and causes <b>storage</b> symptoms (frequency, urgency, nocturia). Together they are called lower urinary tract symptoms (LUTS).</p><p><b>Correct</b></p><ul><li>(Option 1) Urine stays behind the obstruction.</li><li>(Option 2) The bladder needs more time to overcome the resistance of the urethra.</li><li>(Option 5) The urethra is narrow.</li><li>(Option 6) The bladder does not empty completely, so it is full again sooner.</li><li>(Option 7) The post-void residual volume is high.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Bone pain in an older male suggests metastatic <b>prostate cancer</b>.</li><li>(Option 4) This suggests <b>cancer</b>. In BPH, the prostate is enlarged, smooth and rubbery.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-bph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-bph.svg\" alt=\"Normal prostate beside an enlarged prostate that compresses the urethra, with a thick bladder wall and wide ureters\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Voiding symptoms come from number 1. Storage symptoms come from numbers 2 and 3.</figcaption></figure><p class=\"rationale-table-title\"><b>Lower urinary tract symptoms: FUN WISE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Frequency</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Urgency</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nocturia</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weak stream</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Intermittency</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Straining</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Emptying incomplete</b><br>Voiding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option: does it describe the FLOW of urine? Bone pain and a hard nodule do not. They describe cancer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Benign Prostatic Hyperplasia (BPH)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000009",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 9,
+      "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 9: Pathogenesis and complications of BPH",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Residual urine increases the risk of urinary tract infection.",
+              "correct": true
+            },
+            {
+              "text": "BPH is most common in males younger than 40 years.",
+              "correct": false
+            },
+            {
+              "text": "Dihydrotestosterone stimulates the growth of prostate cells.",
+              "correct": true
+            },
+            {
+              "text": "The nodules develop in the area around the urethra.",
+              "correct": true
+            },
+            {
+              "text": "The severity of the symptoms depends only on the size of the prostate.",
+              "correct": false
+            },
+            {
+              "text": "Long-standing obstruction can cause hydronephrosis.",
+              "correct": true
+            },
+            {
+              "text": "BPH is a precursor of prostate cancer.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the pathogenesis of benign prostatic hyperplasia (BPH).",
+          "explanation": "<p><b>Hyperplasia</b> is an increase in the number of cells. Age and androgens are the main factors. The consequences follow the urine upward: urethra, bladder, ureters, kidneys.</p><p><b>Correct</b></p><ul><li>(Option 1) Urine that does not move is a good medium for bacteria. Calculi can form as well.</li><li>(Option 3) 5-alpha-reductase converts testosterone to this more potent hormone inside the prostate.</li><li>(Option 4) They grow in the periurethral (transition) zone.</li><li>(Option 6) The back pressure reaches the ureters and the kidneys.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The frequency rises with <b>age</b>. Most males older than 80 years have histologic BPH.</li><li>(Option 5) A small nodule close to the urethra may obstruct more than a large one farther away.</li><li>(Option 7) BPH is <b>not</b> premalignant. Both are common with age, so a client may have both.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-bph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-bph.svg\" alt=\"Normal prostate beside an enlarged prostate that compresses the urethra, with a thick bladder wall and wide ureters\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Read the numbers from 1 to 4. The effect moves from the prostate to the kidney.</figcaption></figure><p class=\"rationale-table-title\"><b>Complications of BPH</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urethra</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute urinary retention: sudden inability to void, suprapubic distension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertrophy and diverticula of the wall, infection, calculi, hematuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidneys</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydronephrosis, chronic kidney disease</td></tr></tbody></table><p class=\"rationale-table-note\">BPH = Benign, Presses on the pipe, Hyperplasia.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Only” makes a statement very strict. Location matters as well as size, so this option is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Benign Prostatic Hyperplasia (BPH)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000010",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 10,
+      "outcome": "Prostate cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 10: Risk factors for prostate cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following are risk factors? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Benign prostatic hyperplasia",
+              "correct": false
+            },
+            {
+              "text": "Age over 65 years",
+              "correct": true
+            },
+            {
+              "text": "African or Caribbean ancestry",
+              "correct": true
+            },
+            {
+              "text": "Cryptorchidism",
+              "correct": false
+            },
+            {
+              "text": "A father or brother with prostate cancer",
+              "correct": true
+            },
+            {
+              "text": "A BRCA2 gene mutation",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is preparing a presentation on prostate cancer.",
+          "explanation": "<p>Prostate cancer is the most common cancer in Canadian males, apart from nonmelanoma skin cancer. About 95% are <b>adenocarcinomas</b>, which grow under the influence of androgens. Most arise in the <b>peripheral zone</b>, far from the urethra.</p><p><b>Correct</b></p><ul><li>(Option 2) Age is the strongest risk factor. The disease is rare before 50 years.</li><li>(Option 3) The incidence and the mortality are higher in Black males.</li><li>(Option 5) One affected first-degree relative about doubles the risk.</li><li>(Option 6) BRCA genes repair DNA. A mutation also raises the risk of breast, ovarian and pancreatic cancer.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is common at the same age, but it is not a precursor of cancer.</li><li>(Option 4) It is a risk factor for <b>testicular</b> cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-prostate.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-prostate.svg\" alt=\"Cross-sections of a normal prostate, benign prostatic hyperplasia around the urethra, and cancer at the edge\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The position explains the symptoms: cancer is usually far from the urethra, so it is silent early.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention and prostate cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No proven primary prevention. Regular physical activity, no smoking and a healthy weight are advised for general health</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Discussion of the benefits and harms of prostate-specific antigen (PSA) testing; earlier for clients with a family history, a BRCA2 mutation or African or Caribbean ancestry</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of bone health; rehabilitation for urinary incontinence and erectile dysfunction</td></tr></tbody></table><p class=\"rationale-table-note\">PSA screening for everyone is not recommended in Canada, because it also finds cancers that would never cause harm.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Three risk factors cannot be changed: age, ancestry and family. Ask which organ an option affects: cryptorchidism concerns the testis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/prostate-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Prostate Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Prostate cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000011",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 11,
+      "outcome": "Prostate cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 11: Advanced prostate cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are consistent with advanced disease? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A soft, smooth prostate on rectal examination",
+              "correct": false
+            },
+            {
+              "text": "Back pain that is worse at night",
+              "correct": true
+            },
+            {
+              "text": "New weakness of both legs",
+              "correct": true
+            },
+            {
+              "text": "Painless swelling of one testis",
+              "correct": false
+            },
+            {
+              "text": "The hemoglobin level",
+              "correct": true
+            },
+            {
+              "text": "The alkaline phosphatase level",
+              "correct": true
+            },
+            {
+              "text": "The creatinine level",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 74-year-old male client with newly diagnosed prostate cancer and reviews the laboratory results.",
+          "explanation": "<p>Prostate cancer spreads to the pelvic lymph nodes and, through the vertebral veins, to the <b>bones</b>. The metastases are mainly <b>osteoblastic</b>: new, but weak, bone is formed. The very high PSA level also suggests metastatic disease.</p><p><b>Correct</b></p><ul><li>(Option 2) The cancer often metastasizes to the lumbar spine and the pelvis.</li><li>(Option 3) This suggests compression of the spinal cord by a vertebral metastasis.</li><li>(Option 5) Anemia is common when metastases replace bone marrow and with chronic disease.</li><li>(Option 6) Osteoblasts release this enzyme. It rises with osteoblastic metastases.</li><li>(Option 7) The cancer can obstruct the ureters, and the glomerular filtration rate falls.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The prostate is typically <b>hard, irregular or fixed</b>.</li><li>(Option 4) This suggests <b>testicular cancer</b> or a hydrocele.</li></ul><p class=\"rationale-table-title\"><b>Where the cancer goes, what the nurse finds</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urethra and bladder</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak stream, hematuria, urinary retention (late)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ureters</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flank pain, high creatinine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spine, pelvis, ribs, femur</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, pathologic fracture, high alkaline phosphatase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Leg weakness, sensory loss, urinary retention or incontinence</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone marrow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia: fatigue, pallor</td></tr></tbody></table><p class=\"rationale-table-note\">Older male + new back pain = think of bone metastases.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sa-prostate.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sa-prostate.svg\" alt=\"Cross-sections of a normal prostate, benign prostatic hyperplasia around the urethra, and cancer at the edge\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the smooth enlargement of BPH with the hard mass of cancer.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> For every abnormal result, ask “from which organ?”. Alkaline phosphatase = bone. Creatinine = kidney.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/genitourinary-cancers/prostate-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Prostate Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prostate-specific antigen (PSA)</b><br>< 3.1 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">148 µg/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Alkaline phosphatase</b><br>50–136 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">412 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin (Hgb)</b><br>125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">96 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">186 µmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Prostate cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000012",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 12,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 12: Risk factors for sexually transmitted infections",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk of chlamydia, gonorrhea and syphilis? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A new sexual partner in the past 3 months",
+              "correct": true
+            },
+            {
+              "text": "Immunization against human papillomavirus (HPV)",
+              "correct": false
+            },
+            {
+              "text": "Use of an oral contraceptive together with condoms",
+              "correct": false
+            },
+            {
+              "text": "Inconsistent use of condoms",
+              "correct": true
+            },
+            {
+              "text": "Age under 25 years",
+              "correct": true
+            },
+            {
+              "text": "Sharing a toilet seat with an infected person",
+              "correct": false
+            },
+            {
+              "text": "A previous STI",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is teaching a class of college students about sexually transmitted infections (STIs).",
+          "explanation": "<p>Chlamydia, gonorrhea and syphilis are <b>bacterial</b> and reportable in Canada. Many infected persons have no manifestations and transmit the infection without knowing it.</p><p><b>Correct</b></p><ul><li>(Option 1) Each new partner adds the risks of earlier contacts.</li><li>(Option 4) Condoms reduce contact with infected fluids and mucous membranes.</li><li>(Option 5) Chlamydia is most common in this age group. Immature cervical epithelium is more easily infected.</li><li>(Option 7) Infection does not give lasting immunity, so reinfection is common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The vaccine <b>protects</b> against HPV. It does not change the risk of bacterial STIs.</li><li>(Option 3) The condom protects against STIs. The contraceptive does not replace it.</li><li>(Option 6) These bacteria survive only a short time outside the body.</li></ul><p class=\"rationale-table-title\"><b>Prevention of bacterial STIs</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms and dental dams; fewer partners; testing of both partners before unprotected contact</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly testing of sexually active persons under 30 years for chlamydia and gonorrhea; testing for syphilis in every pregnancy; notification and testing of partners</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up of clients with pelvic inflammatory disease, infertility or neurosyphilis</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Three bacterial STIs</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Bacterium</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chlamydia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chlamydia trachomatis, obligate intracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually SILENT</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gonorrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neisseria gonorrhoeae, gram-negative diplococcus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PURULENT discharge</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Syphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Treponema pallidum, spirochete</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PAINLESS chancre, then a RASH</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read each option to the end. “Together with condoms” changes the risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/overview-of-sexually-transmitted-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Sexually Transmitted Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000013",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 13,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 13: Gonococcal urethritis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A rash on the palms and soles",
+              "correct": false
+            },
+            {
+              "text": "Erythema of the urethral meatus",
+              "correct": true
+            },
+            {
+              "text": "Onset 2 to 14 days after exposure",
+              "correct": true
+            },
+            {
+              "text": "Dysuria",
+              "correct": true
+            },
+            {
+              "text": "A painless ulcer with a firm base",
+              "correct": false
+            },
+            {
+              "text": "Purulent, yellow-green urethral discharge",
+              "correct": true
+            },
+            {
+              "text": "A cluster of painful vesicles",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a male client with gonococcal urethritis.",
+          "explanation": "<p><b>Neisseria gonorrhoeae</b> is a gram-negative diplococcus. It attaches to columnar epithelium with pili and causes an intense neutrophil response. In some clients, the infection is asymptomatic.</p><p><b>Correct</b></p><ul><li>(Option 2) It is a sign of acute inflammation.</li><li>(Option 3) The incubation period is short.</li><li>(Option 4) Urine passes over the inflamed mucosa.</li><li>(Option 6) Many neutrophils migrate to the infected mucosa.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is typical of secondary <b>syphilis</b>.</li><li>(Option 5) This is the chancre of primary <b>syphilis</b>.</li><li>(Option 7) This is typical of <b>genital herpes</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">On a Gram stain, gonococci appear as pairs of pink “coffee beans” inside neutrophils.</figcaption></figure><p class=\"rationale-table-title\"><b>What does the nurse see?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Infection</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pain</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gonorrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thick, purulent discharge</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dysuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chlamydia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Thin, clear to mucopurulent discharge, or nothing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mild or none</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary syphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One firm ulcer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Genital herpes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cluster of vesicles, then shallow ulcers</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painful</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort by lesion type. Gonorrhea gives DISCHARGE. Ulcers, vesicles and a rash belong to other infections.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/gonorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gonorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000014",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 14,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 14: Complications of untreated gonorrhea",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following complications can occur? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Conjunctivitis in the newborn",
+              "correct": true
+            },
+            {
+              "text": "Septic arthritis",
+              "correct": true
+            },
+            {
+              "text": "Aneurysm of the ascending aorta",
+              "correct": false
+            },
+            {
+              "text": "Pelvic inflammatory disease",
+              "correct": true
+            },
+            {
+              "text": "Epididymitis",
+              "correct": true
+            },
+            {
+              "text": "Cervical cancer",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the complications of untreated gonorrhea.",
+          "explanation": "<p>Gonococci spread in two ways. They <b>ascend</b> along the mucosa to the tubes or the epididymis. Rarely (less than 1%), they enter the <b>blood</b>: disseminated gonococcal infection with migratory joint pain, tenosynovitis and a few pustules on the limbs.</p><p><b>Correct</b></p><ul><li>(Option 1) The eyes are infected in the birth canal. This is called ophthalmia neonatorum and can cause blindness.</li><li>(Option 2) The bacteria can spread through the blood to the joints, often one knee.</li><li>(Option 4) The bacteria ascend from the cervix to the uterus and the tubes in 10% to 20% of females.</li><li>(Option 5) The bacteria ascend from the urethra to the epididymis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is a complication of tertiary <b>syphilis</b>.</li><li>(Option 6) The cause is persistent infection with high-risk <b>HPV</b>.</li></ul><p class=\"rationale-table-title\"><b>How far can gonorrhea spread?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Route</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Upward in females</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endometritis, salpingitis, tubo-ovarian abscess, infertility, ectopic pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Upward in males</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epididymitis, sometimes infertility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">To the newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Purulent conjunctivitis 2 to 5 days after birth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Through the blood</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arthritis, tenosynovitis, skin pustules; rarely endocarditis or meningitis</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The neutrophil response also causes the scars.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Name the organism behind each option. The aorta belongs to syphilis, and cervical cancer belongs to HPV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/gonorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gonorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000015",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 15,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 15: Pathogenesis of chlamydia",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "It is the most common reportable bacterial STI in Canada.",
+              "correct": true
+            },
+            {
+              "text": "Most infected females have no manifestations.",
+              "correct": true
+            },
+            {
+              "text": "The organism is a virus.",
+              "correct": false
+            },
+            {
+              "text": "A person who has recovered is immune for life.",
+              "correct": false
+            },
+            {
+              "text": "The organism can multiply only inside human cells.",
+              "correct": true
+            },
+            {
+              "text": "Coinfection with gonorrhea is common.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying infection with Chlamydia trachomatis.",
+          "explanation": "<p>The infectious form (elementary body) enters columnar epithelial cells, multiplies in an <b>inclusion</b>, and leaves to infect other cells. The inflammation is mild but long-lasting. It can scar the tubes before the client notices anything.</p><p><b>Correct</b></p><ul><li>(Option 1) The highest rates are in persons under 25 years.</li><li>(Option 2) The infection persists and may be found only by screening.</li><li>(Option 5) It is an obligate intracellular bacterium.</li><li>(Option 6) The two organisms share the same route and the same risk factors.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It is a <b>bacterium</b>, although it lives inside cells as viruses do.</li><li>(Option 4) Reinfection is common.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Chlamydiae multiply inside the blue inclusion, hidden from the immune response.</figcaption></figure><p class=\"rationale-table-title\"><b>Chlamydia: SILENT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Screening finds it</b><br>No manifestations in most females</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Intracellular</b><br>Multiplies only in human cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Long-lasting</b><br>Mild, chronic inflammation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ectopic pregnancy</b><br>Scarred tubes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Newborn</b><br>Conjunctivitis and pneumonia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Together with gonorrhea</b><br>Coinfection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Know the class of each organism. Chlamydia, gonorrhea and syphilis are bacterial. HPV, herpes and HIV are viral.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/urogenital-chlamydial-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urogenital Chlamydial Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000016",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 16,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 16: Manifestations of chlamydial infection",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings may be present? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Frothy, yellow-green vaginal discharge with erythema of the vagina",
+              "correct": false
+            },
+            {
+              "text": "Cauliflower-like growths on the vulva",
+              "correct": false
+            },
+            {
+              "text": "Dysuria with urinary frequency",
+              "correct": true
+            },
+            {
+              "text": "Mucopurulent cervical discharge",
+              "correct": true
+            },
+            {
+              "text": "A firm, painless ulcer on the labia",
+              "correct": false
+            },
+            {
+              "text": "No symptoms",
+              "correct": true
+            },
+            {
+              "text": "Bleeding after intercourse",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 20-year-old female client with a positive test for chlamydia.",
+          "explanation": "<p>When manifestations occur, they come from <b>cervicitis</b> and <b>urethritis</b>. Lower abdominal pain or dyspareunia suggests that the infection has reached the upper genital tract.</p><p><b>Correct</b></p><ul><li>(Option 3) The urethra may be infected as well.</li><li>(Option 4) The infected endocervix is inflamed.</li><li>(Option 6) This is the most common presentation.</li><li>(Option 7) The inflamed cervix is friable (bleeds easily when touched).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is typical of <b>trichomoniasis</b>.</li><li>(Option 2) These are anogenital warts, caused by <b>HPV</b> types 6 and 11.</li><li>(Option 5) This suggests primary <b>syphilis</b>.</li></ul><p class=\"rationale-table-title\"><b>Chlamydia in different clients</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Possible findings</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Long-term risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Female</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, cervicitis, postcoital bleeding, dysuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PID, infertility, ectopic pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Male</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, clear to mucopurulent discharge, dysuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epididymitis, reactive arthritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Conjunctivitis at 5 to 14 days, pneumonia at 1 to 3 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory illness</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The infected columnar cells of the endocervix are the source of the discharge.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “No symptoms” may look like a trick, but in chlamydia it is the most typical answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/urogenital-chlamydial-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urogenital Chlamydial Infections</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000017",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 17,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 17: Primary syphilis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "An ulcer with a firm base",
+              "correct": true
+            },
+            {
+              "text": "A maculopapular rash on the palms",
+              "correct": false
+            },
+            {
+              "text": "Firm, nontender inguinal lymph nodes",
+              "correct": true
+            },
+            {
+              "text": "A painless ulcer at the site of exposure",
+              "correct": true
+            },
+            {
+              "text": "Loss of coordination of gait",
+              "correct": false
+            },
+            {
+              "text": "Several painful, shallow ulcers",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with primary syphilis.",
+          "explanation": "<p><b>Treponema pallidum</b> enters through mucous membranes or broken skin. The chancre appears about 3 weeks later (range about 10 to 90 days) and heals by itself in 3 to 12 weeks. The bacteria have already spread. Many clients never notice the lesion.</p><p><b>Correct</b></p><ul><li>(Option 1) The firm base is caused by infiltration with plasma cells and lymphocytes.</li><li>(Option 3) The spirochetes reach the regional lymph nodes within hours.</li><li>(Option 4) This is the chancre. It can be genital, anal or oral.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This occurs in <b>secondary</b> syphilis.</li><li>(Option 5) This may occur years later in <b>late neurosyphilis</b> (tabes dorsalis).</li><li>(Option 6) This is typical of <b>genital herpes</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The chancre heals, but the infection continues.</figcaption></figure><p class=\"rationale-table-title\"><b>The chancre: four times “one or no”</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>One lesion</b><br>Usually single</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No pain</b><br>Nerves are damaged by ischemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No pus</b><br>Clean base</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No scar</b><br>Usually heals by itself</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Syphilis = painLESS. Herpes = painFUL. This one contrast answers many questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000018",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 18,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 18: Secondary syphilis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Patchy loss of hair",
+              "correct": true
+            },
+            {
+              "text": "An aneurysm of the ascending aorta",
+              "correct": false
+            },
+            {
+              "text": "Fever and malaise",
+              "correct": true
+            },
+            {
+              "text": "Generalized lymphadenopathy",
+              "correct": true
+            },
+            {
+              "text": "A rash on the palms and soles that does not itch",
+              "correct": true
+            },
+            {
+              "text": "Purulent urethral discharge",
+              "correct": false
+            },
+            {
+              "text": "Moist, flat papules in the perianal area",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who had a painless genital ulcer 2 months ago and now has secondary syphilis.",
+          "explanation": "<p>In the <b>secondary stage</b>, the spirochetes spread in the blood and cause manifestations in many organs. The lesions disappear without treatment, and the client may believe that the disease is cured.</p><p><b>Correct</b></p><ul><li>(Option 1) The hair follicles are affected (“moth-eaten” alopecia).</li><li>(Option 3) They reflect the spread of the bacteria in the blood.</li><li>(Option 4) The infection is now systemic.</li><li>(Option 5) The rash is symmetrical and is caused by spirochetes in the skin.</li><li>(Option 7) These are condylomata lata. They contain many spirochetes and are very contagious.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This develops <b>years</b> later, in tertiary syphilis.</li><li>(Option 6) This is typical of <b>gonorrhea</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The second stage is the most contagious.</figcaption></figure><p class=\"rationale-table-title\"><b>Two lesions that are easily confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Condylomata lata</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Condylomata acuminata</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Syphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV types 6 and 11</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Look</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat, moist papules</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Raised, cauliflower-like warts</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Memory aid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">LATA = FLAT, like a plate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ACUMINATA = pointed</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Few rashes involve the palms and soles. Secondary syphilis is the classic one.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000019",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 19,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 19: Latent and tertiary syphilis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The disappearance of the chancre means that the infection is cured.",
+              "correct": false
+            },
+            {
+              "text": "Gummas can destroy skin, bone and internal organs.",
+              "correct": true
+            },
+            {
+              "text": "Tertiary syphilis is the most contagious stage.",
+              "correct": false
+            },
+            {
+              "text": "About one third of untreated clients develop late complications.",
+              "correct": true
+            },
+            {
+              "text": "The nervous system is affected only in the tertiary stage.",
+              "correct": false
+            },
+            {
+              "text": "Tertiary syphilis can cause an aneurysm of the ascending aorta.",
+              "correct": true
+            },
+            {
+              "text": "Clients with latent syphilis have no manifestations but have positive serologic tests.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the course of untreated syphilis.",
+          "explanation": "<p>The basic lesion of syphilis is <b>obliterative endarteritis</b>: small arteries are inflamed and closed. This explains the damage to the aorta, the brain and the bones years later.</p><p><b>Correct</b></p><ul><li>(Option 2) Gummas are granulomatous lesions of tertiary syphilis.</li><li>(Option 4) The others remain in the latent stage or have no further disease.</li><li>(Option 6) Inflammation of the vasa vasorum weakens the aortic wall and can cause aortic regurgitation.</li><li>(Option 7) The bacteria remain in the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The chancre heals by itself, and the infection <b>continues</b>.</li><li>(Option 3) The primary and secondary stages are contagious. The tertiary stage is not.</li><li>(Option 5) <b>Neurosyphilis</b> can occur at any stage, for example as meningitis, uveitis or hearing loss.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Look at the time scale on the left: weeks, months, years.</figcaption></figure><p class=\"rationale-table-title\"><b>Tertiary syphilis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Form</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cardiovascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aneurysm of the ascending aorta, aortic regurgitation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gummatous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Destructive nodules of skin, bone, liver</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Late neurosyphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dementia, tabes dorsalis (ataxia, lightning pain), pupils that accommodate but do not react to light</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Only” and “cured” are strong words. In syphilis, no manifestations does not mean no disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000020",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 20,
+      "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 20: Congenital syphilis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hearing loss at the age of 10 years",
+              "correct": false
+            },
+            {
+              "text": "An enlarged liver and spleen",
+              "correct": true
+            },
+            {
+              "text": "A rash on the palms and soles",
+              "correct": true
+            },
+            {
+              "text": "Notched permanent incisors",
+              "correct": false
+            },
+            {
+              "text": "Jaundice",
+              "correct": true
+            },
+            {
+              "text": "Persistent nasal discharge",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 3-week-old infant with early congenital syphilis.",
+          "explanation": "<p><b>Treponema pallidum</b> crosses the placenta at <b>any time</b> in pregnancy. The risk is highest (50% to 70%) when the mother has primary, secondary or early latent syphilis. It can cause stillbirth, preterm birth and neonatal death. More than half of infected newborns look healthy at birth.</p><p><b>Correct</b></p><ul><li>(Option 2) The infection spreads through the blood to all organs.</li><li>(Option 3) The rash may form bullae and then peel.</li><li>(Option 5) It results from hepatitis and hemolysis.</li><li>(Option 6) The rhinitis (“snuffles”) contains many spirochetes and may be bloody.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a <b>late</b> manifestation, after the age of 2 years.</li><li>(Option 4) Hutchinson teeth are a <b>late</b> sign, visible when the permanent teeth erupt.</li></ul><p class=\"rationale-table-title\"><b>Congenital syphilis by age</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Before 2 years: early</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">After 2 years: late</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Snuffles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hutchinson teeth (notched incisors)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rash, bullae on palms and soles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Interstitial keratitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hepatosplenomegaly, jaundice, anemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hearing loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Painful bones; the infant does not move the limb</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Saddle nose, sabre shins</td></tr></tbody></table><p class=\"rationale-table-note\">Hutchinson triad: teeth, eyes, ears.</p><p class=\"rationale-table-title\"><b>Prevention of congenital syphilis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms; testing and care of partners before pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Syphilis serology in the first trimester of every pregnancy, repeated at 28 to 32 weeks and at birth where the risk is high</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hearing, vision and developmental follow-up of the child</td></tr></tbody></table><p class=\"rationale-table-note\">Congenital syphilis has risen sharply in Canada since 2018. It is preventable.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the age in the stem: 3 weeks. An infant has no permanent teeth, so this option cannot be correct.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000021",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 21,
+      "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 21: Primary amenorrhea",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following can cause primary amenorrhea? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Intrauterine adhesions after curettage",
+              "correct": false
+            },
+            {
+              "text": "Absence of the uterus and upper vagina from birth",
+              "correct": true
+            },
+            {
+              "text": "Endometriosis",
+              "correct": false
+            },
+            {
+              "text": "Anorexia nervosa",
+              "correct": true
+            },
+            {
+              "text": "Imperforate hymen",
+              "correct": true
+            },
+            {
+              "text": "Menopause",
+              "correct": false
+            },
+            {
+              "text": "Turner syndrome",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a 16-year-old client who has never had a menstrual period.",
+          "explanation": "<p><b>Primary amenorrhea</b> is the absence of menses by age <b>15</b> in a client with normal growth and secondary sex characteristics. Assessment starts at age <b>13</b> if there is no breast development. Genetic and anatomic causes are frequent.</p><p><b>Correct</b></p><ul><li>(Option 2) This is Müllerian agenesis. The ovaries work normally.</li><li>(Option 4) Low energy intake suppresses gonadotropin-releasing hormone (GnRH) before the first period.</li><li>(Option 5) Menstrual blood cannot leave. The client may have pain every month.</li><li>(Option 7) The ovaries are replaced by streaks of fibrous tissue, so estrogen is low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is Asherman syndrome, a cause of <b>secondary</b> amenorrhea.</li><li>(Option 3) It requires menstruation and causes painful, often heavy, periods.</li><li>(Option 6) It is the physiologic end of menstruation, so menses have occurred before.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-axis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-axis.svg\" alt=\"Flow chart from hypothalamus to pituitary, ovary and uterus with causes of amenorrhea at each level\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each level can fail. Turner syndrome: ovary. Imperforate hymen: outflow tract. Anorexia: hypothalamus.</figcaption></figure><p class=\"rationale-table-title\"><b>Primary or secondary?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Definition</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menses have never started</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menses have stopped for 3 months (regular cycles) or 6 months (irregular cycles)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequent causes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Turner syndrome, Müllerian agenesis, imperforate hymen, delayed puberty</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PREGNANCY, PCOS, stress, weight loss, high prolactin, thyroid disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary = never started. Any option that needs earlier menses (menopause, curettage) is excluded.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/amenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Amenorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000022",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 22,
+      "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 22: Functional hypothalamic amenorrhea",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A prolactin-secreting adenoma is the most likely cause.",
+              "correct": false
+            },
+            {
+              "text": "The client has secondary amenorrhea.",
+              "correct": true
+            },
+            {
+              "text": "The client is at risk of low bone density.",
+              "correct": true
+            },
+            {
+              "text": "Pregnancy is not the cause.",
+              "correct": true
+            },
+            {
+              "text": "The hypothalamus and pituitary do not stimulate the ovaries enough.",
+              "correct": true
+            },
+            {
+              "text": "The ovaries have failed.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a 21-year-old client who runs long distances and has had no menses for 7 months. The body mass index is 17 kg/m². The nurse reviews the laboratory results.",
+          "explanation": "<p>The body needs energy to ovulate. With low intake or high expenditure, the hypothalamus releases less GnRH. FSH, LH and estrogen fall, and ovulation stops. This is <b>functional hypothalamic amenorrhea</b>.</p><p><b>Correct</b></p><ul><li>(Option 2) Menses were present before and have been absent for more than 3 months.</li><li>(Option 3) Low estrogen increases bone resorption.</li><li>(Option 4) The β-hCG level is in the nonpregnant range.</li><li>(Option 5) FSH and estradiol are both low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The prolactin level is normal.</li><li>(Option 6) In primary ovarian insufficiency, FSH would be <b>high</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-axis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-axis.svg\" alt=\"Flow chart from hypothalamus to pituitary, ovary and uterus with causes of amenorrhea at each level\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Start at the top: too little energy, less GnRH, less FSH, less estrogen.</figcaption></figure><p class=\"rationale-table-title\"><b>FSH shows the level of the problem</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">FSH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Estradiol</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypothalamus or pituitary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low or normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weight loss, strenuous exercise, stress</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ovary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Turner syndrome, primary ovarian insufficiency, menopause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Uterus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intrauterine adhesions</td></tr></tbody></table><p class=\"rationale-table-note\">Low energy availability, menstrual dysfunction and low bone density together: the female athlete triad.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at FSH first. HIGH = the ovary does not answer. LOW = the brain does not call.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/amenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Amenorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Human chorionic gonadotropin (β-hCG)</b><br>Nonpregnant: < 5 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">< 1 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Follicle-stimulating hormone (FSH)</b><br>Midfollicular phase: 3.9–8.8 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.6 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Estradiol (E2)</b><br>Follicular phase: 50–100 pmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 pmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prolactin</b><br>Premenopausal: 3–27 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">12 µg/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000023",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 23,
+      "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 23: Primary dysmenorrhea",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pain that radiates to the lower back and thighs",
+              "correct": true
+            },
+            {
+              "text": "A fixed, tender mass beside the uterus",
+              "correct": false
+            },
+            {
+              "text": "Nausea and diarrhea on the first day of menses",
+              "correct": true
+            },
+            {
+              "text": "Pain that continues throughout the cycle",
+              "correct": false
+            },
+            {
+              "text": "Crampy suprapubic pain that begins with menses or just before",
+              "correct": true
+            },
+            {
+              "text": "Fever",
+              "correct": false
+            },
+            {
+              "text": "Onset within 1 to 2 years after menarche",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 17-year-old client with primary dysmenorrhea.",
+          "explanation": "<p><b>Primary dysmenorrhea</b> is painful menstruation without pelvic disease. <b>Prostaglandin F2-alpha</b> causes strong contractions and vasoconstriction. The myometrium becomes ischemic, and ischemia causes pain.</p><p><b>Correct</b></p><ul><li>(Option 1) The uterus shares spinal nerve segments with these areas.</li><li>(Option 3) Prostaglandins also stimulate the smooth muscle of the bowel.</li><li>(Option 5) Prostaglandins are highest when the endometrium breaks down.</li><li>(Option 7) The pain begins when the cycles become ovulatory.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The pelvic examination is <b>normal</b> in primary dysmenorrhea.</li><li>(Option 4) The pain lasts <b>1 to 3 days</b>.</li><li>(Option 6) Fever suggests infection, such as <b>pelvic inflammatory disease</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-prosta.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-prosta.svg\" alt=\"Flow chart: prostaglandins cause uterine contractions, ischemia and systemic manifestations\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The left column explains the cramps. The right column explains the nausea and diarrhea.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention and primary dysmenorrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regular exercise; no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Questions about pain and missed school days at each health visit of an adolescent</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recognition of a change in the pattern, which can point to endometriosis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Primary” means no pelvic disease. So an abnormal examination (a mass) or fever does not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysmenorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000024",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 24,
+      "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 24: Secondary dysmenorrhea",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings suggest secondary rather than primary dysmenorrhea? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The client has pain during intercourse.",
+              "correct": true
+            },
+            {
+              "text": "The pain began after many years of painless menses.",
+              "correct": true
+            },
+            {
+              "text": "The pain began at the age of 13 years, 6 months after menarche.",
+              "correct": false
+            },
+            {
+              "text": "The pain begins several days before the menses.",
+              "correct": true
+            },
+            {
+              "text": "The pain is greatest on the first day and disappears by the third day.",
+              "correct": false
+            },
+            {
+              "text": "The pain has become worse every year.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is taking the history of a 34-year-old client with painful menses.",
+          "explanation": "<p><b>Secondary dysmenorrhea</b> is caused by a pelvic disorder. <b>Endometriosis</b> is the most common cause. Others are adenomyosis, uterine leiomyomas (fibroids), pelvic inflammatory disease, cervical stenosis and a copper intrauterine device.</p><p><b>Correct</b></p><ul><li>(Option 1) Dyspareunia suggests endometriosis or pelvic inflammatory disease.</li><li>(Option 2) A late onset suggests acquired pelvic disease.</li><li>(Option 4) In primary dysmenorrhea, the pain begins with the menses or just before.</li><li>(Option 6) Primary dysmenorrhea tends to <b>improve</b> with age and after childbirth.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is typical of <b>primary</b> dysmenorrhea.</li><li>(Option 5) This is the pattern of <b>primary</b> dysmenorrhea.</li></ul><p class=\"rationale-table-title\"><b>Two types of dysmenorrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prostaglandins</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pelvic disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adolescence, soon after menarche</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often after 25 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Timing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">First 1 to 3 days of menses</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days before menses, may continue after</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Course</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Improves with age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Progresses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pelvic examination</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">May be abnormal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Other findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nausea, diarrhea, headache</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dyspareunia, infertility, heavy or irregular bleeding</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Secondary dysmenorrhea: LATE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Later onset</b><br>After years of painless menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Abnormal examination</b><br>Mass, tenderness, fixed uterus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Timing is longer</b><br>Before and after the menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Escalates</b><br>Worse every year</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks for what is different from primary. Exclude every option that describes the typical adolescent pattern.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysmenorrhea</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000025",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 25,
+      "outcome": "Pelvic inflammatory disease"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 25: Manifestations of pelvic inflammatory disease",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pain when the cervix is moved",
+              "correct": true
+            },
+            {
+              "text": "A painless, firm ulcer on the cervix",
+              "correct": false
+            },
+            {
+              "text": "Pain in both lower abdominal quadrants",
+              "correct": true
+            },
+            {
+              "text": "Temperature of 38.6° C",
+              "correct": true
+            },
+            {
+              "text": "Bleeding between menses",
+              "correct": true
+            },
+            {
+              "text": "Painless vaginal bleeding after menopause",
+              "correct": false
+            },
+            {
+              "text": "Mucopurulent cervical discharge",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 22-year-old client with acute pelvic inflammatory disease (PID).",
+          "explanation": "<p>PID is an infection of the <b>upper</b> genital tract: endometrium, tubes, ovaries and pelvic peritoneum. Gonorrhea usually causes acute, severe disease. Chlamydia often causes mild disease that is easily missed.</p><p><b>Correct</b></p><ul><li>(Option 1) Cervical motion tenderness is a hallmark. The movement stretches inflamed tissue.</li><li>(Option 3) Both tubes are usually inflamed.</li><li>(Option 4) Fever is part of the systemic inflammatory response.</li><li>(Option 5) The inflamed endometrium bleeds irregularly.</li><li>(Option 7) The infection usually begins in the cervix.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests primary <b>syphilis</b>.</li><li>(Option 6) This suggests <b>endometrial cancer</b>. PID is rare after menopause.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-pid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-pid.svg\" alt=\"Uterus, tubes and ovaries with infection that ascends from the cervix and an abscess at one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The numbers follow the infection from the cervix upward.</figcaption></figure><p class=\"rationale-table-title\"><b>PID: PAINFUL</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Pelvic pain</b><br>Both sides</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Adnexal tenderness</b><br>Tubes and ovaries</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Irregular bleeding</b><br>Endometritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Neisseria and chlamydia</b><br>Frequent causes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fever</b><br>Above 38.3° C in many clients</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Uterine and cervical motion tenderness</b><br>Hallmark</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Leukorrhea</b><br>Mucopurulent discharge</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> PID is an acute inflammation, so expect pain, tenderness, fever and discharge. Painless options do not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pelvic Inflammatory Disease (PID)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Pelvic inflammatory disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000026",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 26,
+      "outcome": "Pelvic inflammatory disease"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 26: Etiology and complications of pelvic inflammatory disease",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The microorganisms ascend from the cervix and vagina.",
+              "correct": true
+            },
+            {
+              "text": "Infertility can follow an infection that caused no symptoms.",
+              "correct": true
+            },
+            {
+              "text": "Scarring of the tubes increases the risk of ectopic pregnancy.",
+              "correct": true
+            },
+            {
+              "text": "The infection usually reaches the tubes through the blood.",
+              "correct": false
+            },
+            {
+              "text": "Several microorganisms are often involved.",
+              "correct": true
+            },
+            {
+              "text": "PID is most common after menopause.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the etiology and complications of pelvic inflammatory disease (PID).",
+          "explanation": "<p>The inflammation damages the ciliated cells and heals with <b>scars and adhesions</b>. The risk of infertility rises with every episode. Other complications are tubo-ovarian abscess, peritonitis, perihepatitis (Fitz-Hugh-Curtis syndrome) and chronic pelvic pain.</p><p><b>Correct</b></p><ul><li>(Option 1) The route is upward: cervix, endometrium, tubes, peritoneum.</li><li>(Option 2) Subclinical PID damages the tubes as well.</li><li>(Option 3) The damaged cilia do not move the fertilized ovum to the uterus.</li><li>(Option 5) Gonococci, chlamydiae, Mycoplasma genitalium and vaginal bacteria may be found together.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) The infection <b>ascends</b> along the mucosa.</li><li>(Option 6) It is most common in sexually active clients <b>under 25 years</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-pid.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-pid.svg\" alt=\"Uterus, tubes and ovaries with infection that ascends from the cervix and an abscess at one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3 explains infertility and ectopic pregnancy. Number 5 explains chronic pain.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of PID</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms; fewer sexual partners; no vaginal douching</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly testing for chlamydia and gonorrhea in sexually active clients under 30 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Testing of partners; early assessment of pain in a later pregnancy because of the risk of ectopic pregnancy</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two options give the opposite of a known fact: the age group and the direction of spread. Ascending = upward from the cervix.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Pelvic Inflammatory Disease (PID)</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Pelvic inflammatory disease). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000027",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 27,
+      "outcome": "Endometriosis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 27: Manifestations of endometriosis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Difficulty becoming pregnant",
+              "correct": true
+            },
+            {
+              "text": "Hot flashes",
+              "correct": false
+            },
+            {
+              "text": "Purulent cervical discharge",
+              "correct": false
+            },
+            {
+              "text": "Painful bowel movements during menses",
+              "correct": true
+            },
+            {
+              "text": "Absence of menses",
+              "correct": false
+            },
+            {
+              "text": "Deep pain during intercourse",
+              "correct": true
+            },
+            {
+              "text": "Dysmenorrhea that has become worse over several years",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a 29-year-old client with endometriosis.",
+          "explanation": "<p>In <b>endometriosis</b>, endometrial glands and stroma grow outside the uterus. They respond to the hormones of the cycle and bleed, but the blood cannot leave. The severity of the pain does not match the extent of the disease.</p><p><b>Correct</b></p><ul><li>(Option 1) Adhesions, inflammation and ovarian cysts reduce fertility.</li><li>(Option 4) Dyschezia suggests implants on or near the rectum.</li><li>(Option 6) Implants on the uterosacral ligaments and in the cul-de-sac are stretched.</li><li>(Option 7) The implants cause more inflammation and adhesions over time.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) They are a sign of <b>low</b> estrogen, as in menopause.</li><li>(Option 3) This suggests infection, such as <b>cervicitis</b> or PID.</li><li>(Option 5) The tissue depends on estrogen. Clients with endometriosis usually <b>menstruate</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-endometriosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-endometriosis.svg\" alt=\"Uterus, tubes and ovaries with endometrial implants in the pelvis and a cyst in one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The blood in the implants irritates the peritoneum every month.</figcaption></figure><p class=\"rationale-table-title\"><b>Endometriosis: the D’s</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysmenorrhea</b><br>Painful menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dyspareunia</b><br>Painful intercourse</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dyschezia</b><br>Painful bowel movements</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dysuria</b><br>Painful voiding, if the bladder is affected</td></tr></tbody></table><p class=\"rationale-table-note\">Many textbooks give the classic triad as dysmenorrhea, dyspareunia and INFERTILITY.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Endometriosis needs estrogen and cycles. Options that describe low estrogen (amenorrhea, hot flashes) do not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometriosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Endometriosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000028",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 28,
+      "outcome": "Endometriosis"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 28: Etiology and pathogenesis of endometriosis",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The implants are malignant.",
+              "correct": false
+            },
+            {
+              "text": "It usually becomes more active after menopause.",
+              "correct": false
+            },
+            {
+              "text": "Retrograde menstruation is the most widely accepted theory.",
+              "correct": true
+            },
+            {
+              "text": "The ovaries are a frequent site.",
+              "correct": true
+            },
+            {
+              "text": "The ectopic tissue responds to ovarian hormones.",
+              "correct": true
+            },
+            {
+              "text": "A mother or sister with endometriosis increases the risk.",
+              "correct": true
+            },
+            {
+              "text": "Several pregnancies increase the risk.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the etiology and pathogenesis of endometriosis.",
+          "explanation": "<p>Many females have retrograde menstruation, but only some develop endometriosis. Genetic, immune and hormonal factors probably allow the cells to implant. Repeated bleeding leads to <b>inflammation, fibrosis and adhesions</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) Endometrial cells flow back through the tubes and implant in the pelvis.</li><li>(Option 4) A cyst that is filled with old blood is called an endometrioma (chocolate cyst).</li><li>(Option 5) It has receptors for estrogen and progesterone.</li><li>(Option 6) Heredity is a factor.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Endometriosis is a <b>benign</b>, chronic, inflammatory disorder.</li><li>(Option 2) It usually <b>regresses</b>, because estrogen falls.</li><li>(Option 7) Multiple births are <b>protective</b>. Nulliparity increases the risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-endometriosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-endometriosis.svg\" alt=\"Uterus, tubes and ovaries with endometrial implants in the pelvis and a cyst in one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the three places where the tissue is found.</figcaption></figure><p class=\"rationale-table-title\"><b>More cycles, more risk</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Increases the risk</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Decreases the risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche, late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Late menarche</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nulliparity, delayed childbearing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Several births</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cycles shorter than 27 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regular exercise</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First-degree relative with endometriosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prolonged lactation</td></tr></tbody></table><p class=\"rationale-table-note\">There is no screening test. Early recognition of severe dysmenorrhea in adolescents shortens the delay in diagnosis.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use one rule for risk: more menstrual cycles and more estrogen = more endometriosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometriosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Endometriosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000029",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 29,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 29: Risk factors and pathogenesis of cervical cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Immunodeficiency increases the risk.",
+              "correct": true
+            },
+            {
+              "text": "HPV types 6 and 11 are the most frequent causes.",
+              "correct": false
+            },
+            {
+              "text": "Persistent infection with high-risk HPV is the main cause.",
+              "correct": true
+            },
+            {
+              "text": "Most cancers begin in the transformation zone.",
+              "correct": true
+            },
+            {
+              "text": "Most clients with an HPV infection develop cervical cancer.",
+              "correct": false
+            },
+            {
+              "text": "Smoking increases the risk.",
+              "correct": true
+            },
+            {
+              "text": "Precancerous changes usually take years to become invasive.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the etiology and pathogenesis of cervical cancer.",
+          "explanation": "<p>The viral proteins <b>E6 and E7</b> inactivate the tumour suppressors p53 and RB. The cells divide without control: cervical intraepithelial neoplasia (CIN), then invasive carcinoma. About 80% are squamous cell carcinomas.</p><p><b>Correct</b></p><ul><li>(Option 1) Clients with HIV infection or an organ transplant clear HPV less easily.</li><li>(Option 3) Types 16 and 18 cause about 70% of cases.</li><li>(Option 4) Columnar epithelium changes to squamous epithelium there.</li><li>(Option 6) Smoking weakens the local immune response and makes persistence more likely.</li><li>(Option 7) This gives time for screening.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These low-risk types cause anogenital <b>warts</b>.</li><li>(Option 5) The immune system clears <b>most</b> infections within 1 to 2 years.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-cin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-cin.svg\" alt=\"Cervical epithelium: normal, CIN 1, CIN 3 and invasive carcinoma through the basement membrane\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Invasion begins when the cells break through the basement membrane.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-hpv.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-hpv.svg\" alt=\"Flow chart: most HPV infections clear; persistent infection inactivates p53 and RB\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Persistence is the key step.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of cervical cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV immunization, best before the first sexual contact; condoms; no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV test (every 5 years, age 25 to 69 in Ontario) or Pap test, according to the provincial program</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up after CIN or cancer</td></tr></tbody></table><p class=\"rationale-table-note\">In Ontario, the HPV test replaced the Pap test in March 2025. Most other provinces have changed or are changing.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Beware of “most clients with HPV”. The infection is very common, but the cancer is uncommon.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cervical Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000030",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 30,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 30: Manifestations of cervical cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are consistent with this cancer? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A painless genital ulcer that heals in 6 weeks",
+              "correct": false
+            },
+            {
+              "text": "Vaginal bleeding after intercourse",
+              "correct": true
+            },
+            {
+              "text": "Frequent hot flashes with an elevated FSH level",
+              "correct": false
+            },
+            {
+              "text": "Foul-smelling vaginal discharge",
+              "correct": true
+            },
+            {
+              "text": "Edema of one leg",
+              "correct": true
+            },
+            {
+              "text": "Flank pain with an elevated creatinine level",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a 44-year-old client with invasive cervical cancer.",
+          "explanation": "<p>Precancer and early cancer are usually <b>asymptomatic</b>. Bleeding appears when the tumour ulcerates. Late signs come from local spread to the ureters, bladder, rectum, pelvic nerves and lymph nodes.</p><p><b>Correct</b></p><ul><li>(Option 2) Postcoital bleeding is typically the first sign. The tumour is fragile.</li><li>(Option 4) The tissue of a larger tumour becomes necrotic and infected.</li><li>(Option 5) The tumour can obstruct pelvic veins or lymph vessels.</li><li>(Option 6) The tumour can obstruct the ureters, which pass close to the cervix.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a chancre of primary <b>syphilis</b>.</li><li>(Option 3) This is typical of <b>menopause</b>.</li></ul><p class=\"rationale-table-title\"><b>From silent to late</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Why?</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CIN and early cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The epithelium is intact</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Invasive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postcoital or irregular bleeding, watery or bloody discharge</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The surface ulcerates</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Advanced</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Back and pelvic pain, hydronephrosis, leg edema, blood in the urine or stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The tumour grows into the neighbouring organs</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: contact with the tumour causes bleeding.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the pelvis in your mind. The ureters, vessels, bladder and rectum lie next to the cervix, so each can be affected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cervical Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000031",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 31,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 31: Risk factors for endometrial cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings increase the risk of endometrial cancer? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Body mass index of 38 kg/m²",
+              "correct": true
+            },
+            {
+              "text": "Menarche at the age of 16 years",
+              "correct": false
+            },
+            {
+              "text": "No pregnancies",
+              "correct": true
+            },
+            {
+              "text": "Lynch syndrome",
+              "correct": true
+            },
+            {
+              "text": "Infection with HPV type 16",
+              "correct": false
+            },
+            {
+              "text": "Menopause at the age of 57 years",
+              "correct": true
+            },
+            {
+              "text": "Polycystic ovary syndrome (PCOS)",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the histories of clients in a gynecology clinic.",
+          "explanation": "<p>Endometrial cancer is the most common gynecologic cancer in Canada. Most cases are estrogen-dependent <b>adenocarcinomas</b>. Estrogen stimulates growth, and without <b>progesterone</b> nothing opposes it.</p><p><b>Correct</b></p><ul><li>(Option 1) Adipose tissue converts androgens to estrogen.</li><li>(Option 3) Each pregnancy interrupts the exposure to unopposed estrogen.</li><li>(Option 4) This inherited defect of DNA repair causes colorectal and endometrial cancer.</li><li>(Option 6) Late menopause means more years of exposure to estrogen.</li><li>(Option 7) Without ovulation, no progesterone is produced. The condition is now also called polyendocrine metabolic ovarian syndrome.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Late menarche <b>reduces</b> the exposure to estrogen.</li><li>(Option 5) This causes <b>cervical</b> cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-estro.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-estro.svg\" alt=\"Flow chart: obesity and anovulation lead to unopposed estrogen, hyperplasia and endometrial adenocarcinoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two different causes lead to the same hormone imbalance.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of endometrial cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy weight and regular physical activity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening for clients at average risk; prompt assessment of any bleeding after menopause; genetic counselling for families with Lynch syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up for recurrence; weight management and control of diabetes</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option: does it mean MORE estrogen or LESS progesterone? If yes, it is a risk factor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/endometrial-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometrial Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000032",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 32,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 32: Recognizing endometrial cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Before menopause, it may cause bleeding between menses.",
+              "correct": true
+            },
+            {
+              "text": "It is most common before the age of 40 years.",
+              "correct": false
+            },
+            {
+              "text": "The Pap test is a reliable screening test for it.",
+              "correct": false
+            },
+            {
+              "text": "A small amount of bleeding 5 years after menopause is a normal finding.",
+              "correct": false
+            },
+            {
+              "text": "Most cases are found at an early stage.",
+              "correct": true
+            },
+            {
+              "text": "Bleeding after menopause is the most common first sign.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the clinical features of endometrial cancer.",
+          "explanation": "<p>Postmenopausal bleeding is often caused by benign atrophy of the endometrium. However, it is regarded as <b>endometrial cancer until proven otherwise</b>. Pelvic pain and weight loss are late signs.</p><p><b>Correct</b></p><ul><li>(Option 1) Heavy or prolonged menses are also possible.</li><li>(Option 5) The early bleeding brings the client to the health care provider.</li><li>(Option 6) The tumour lies on the inner surface of the uterus and bleeds early.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The median age at diagnosis is about <b>60 years</b>.</li><li>(Option 3) The Pap test samples the <b>cervix</b>. There is no routine screening test for endometrial cancer.</li><li>(Option 4) <b>Any</b> bleeding after menopause is abnormal and needs assessment.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the first sign of each cancer. Number 1 bleeds early.</figcaption></figure><p class=\"rationale-table-title\"><b>Three gynecologic cancers</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cervical</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Endometrial</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ovarian</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Persistent high-risk HPV</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unopposed estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many ovulations, BRCA mutations</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">35 to 55 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">55 to 65 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">55 to 65 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First sign</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postcoital bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postmenopausal bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloating, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Found</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">By screening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Late</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Screening test</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes: HPV or Pap test</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Endometrial = postmenopausal bleeding. Cervical = postcoital bleeding. Both bleed, but the setting is different.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/endometrial-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometrial Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000033",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 33,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 33: Manifestations of ovarian cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Urinary frequency",
+              "correct": true
+            },
+            {
+              "text": "A feeling of fullness after a small meal",
+              "correct": true
+            },
+            {
+              "text": "Severe pain as the first sign in most clients",
+              "correct": false
+            },
+            {
+              "text": "Persistent abdominal bloating",
+              "correct": true
+            },
+            {
+              "text": "Vaginal bleeding after intercourse",
+              "correct": false
+            },
+            {
+              "text": "Increased abdominal girth with weight loss",
+              "correct": true
+            },
+            {
+              "text": "Dimpling of the skin of the breast",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a 62-year-old client with ovarian cancer. The CA 125 level is 640 kIU/L (reference range: < 35 kIU/L).",
+          "explanation": "<p>The ovary lies free in the pelvis, so a tumour can grow without symptoms. The cells spread over the <b>peritoneum</b> and block lymph drainage, which causes <b>ascites</b>. CA 125 supports the diagnosis, but it also rises with endometriosis, PID and menstruation.</p><p><b>Correct</b></p><ul><li>(Option 1) The pelvic mass presses on the bladder.</li><li>(Option 2) Ascites or tumour compresses the stomach and bowel.</li><li>(Option 4) Ascites and tumour deposits fill the peritoneal cavity.</li><li>(Option 6) The fluid accumulates while the client loses muscle and fat.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The early disease is silent or causes only <b>vague</b> abdominal symptoms.</li><li>(Option 5) This is typical of <b>cervical</b> cancer.</li><li>(Option 7) This is a sign of <b>breast</b> cancer.</li></ul><p class=\"rationale-table-title\"><b>Ovarian cancer: BEAT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bloating</b><br>That does not go away</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Eating less</b><br>Early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Abdominal or pelvic pain</b><br>On most days</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Toilet changes</b><br>Urinary frequency, constipation</td></tr></tbody></table><p class=\"rationale-table-note\">New, persistent and after the age of 50: the client needs assessment.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: small tumour deposits are found throughout the pelvis.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The symptoms sound like a digestive disorder. That is why the diagnosis is late. New and PERSISTENT bloating in an older client is the warning sign.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ovarian, Fallopian Tube, and Peritoneal Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000034",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 34,
+      "outcome": "Cervical, endometrial and ovarian cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 34: Risk factors for ovarian cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A previous ligation of the uterine tubes",
+              "correct": false
+            },
+            {
+              "text": "Early menarche and late menopause",
+              "correct": true
+            },
+            {
+              "text": "A mother or sister with ovarian cancer",
+              "correct": true
+            },
+            {
+              "text": "Breastfeeding for more than 12 months",
+              "correct": false
+            },
+            {
+              "text": "Several pregnancies",
+              "correct": false
+            },
+            {
+              "text": "No pregnancies",
+              "correct": true
+            },
+            {
+              "text": "A BRCA1 gene mutation",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the risk factors for epithelial ovarian cancer.",
+          "explanation": "<p>Each ovulation injures the surface of the ovary, which must be repaired. Many high-grade serous cancers begin in the <b>fimbriae of the uterine tube</b>. It is the gynecologic cancer with the highest mortality in Canada, because about two thirds of cases are found at an advanced stage.</p><p><b>Correct</b></p><ul><li>(Option 2) There are more ovulations during life.</li><li>(Option 3) A first-degree relative increases the risk.</li><li>(Option 6) Ovulation has not been interrupted by pregnancy.</li><li>(Option 7) The lifetime risk is about 40%, compared with just over 1% in the general population.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Tubal ligation is associated with a <b>lower</b> risk.</li><li>(Option 4) Breastfeeding suppresses ovulation and <b>lowers</b> the risk.</li><li>(Option 5) Each pregnancy <b>lowers</b> the risk.</li></ul><p class=\"rationale-table-title\"><b>Count the ovulations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">More ovulations: higher risk</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fewer ovulations: lower risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Breastfeeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nulliparity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Combined oral contraceptives</td></tr></tbody></table><p class=\"rationale-table-note\">BRCA mutations, Lynch syndrome and endometriosis also increase the risk.</p><p class=\"rationale-table-title\"><b>Prevention of ovarian cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Genetic counselling and risk-reducing surgery for carriers of a BRCA mutation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening test reduces mortality in clients at average risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of bowel obstruction and ascites; palliative care</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Pregnancy, breastfeeding and late menarche protect against ovarian cancer and breast cancer. Learn them once for both.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ovarian, Fallopian Tube, and Peritoneal Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000035",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 35,
+      "outcome": "Fibrocystic breast disease and breast cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 35: Fibrocystic breast changes",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Smooth, mobile lumps",
+              "correct": true
+            },
+            {
+              "text": "Skin that looks like the peel of an orange",
+              "correct": false
+            },
+            {
+              "text": "Nodular tissue in the upper outer quadrants",
+              "correct": true
+            },
+            {
+              "text": "Bloody discharge from one nipple",
+              "correct": false
+            },
+            {
+              "text": "Findings in both breasts",
+              "correct": true
+            },
+            {
+              "text": "Tenderness that increases before the menses",
+              "correct": true
+            },
+            {
+              "text": "A single, hard, fixed mass",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a 38-year-old client with fibrocystic breast changes.",
+          "explanation": "<p><b>Fibrocystic changes</b> are a benign response of the breast to repeated hormonal stimulation: cysts, fibrosis and adenosis. They are most common between 30 and 50 years and usually subside after menopause. Nonproliferative changes do not increase the risk of cancer. Proliferative changes with <b>atypia</b> do.</p><p><b>Correct</b></p><ul><li>(Option 1) Cysts are round and move when they are palpated.</li><li>(Option 3) Most of the glandular tissue is in this area.</li><li>(Option 5) The hormonal stimulation affects both breasts.</li><li>(Option 6) Estrogen and progesterone cause fluid retention in the breast tissue.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Peau d’orange suggests <b>inflammatory breast cancer</b>.</li><li>(Option 4) This needs assessment for a papilloma or <b>cancer</b>.</li><li>(Option 7) This suggests <b>breast cancer</b>.</li></ul><p class=\"rationale-table-title\"><b>Comparing breast masses</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fibrocystic changes</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fibroadenoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Breast cancer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Number</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Several, often in both breasts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually one</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Feel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nodular, tender cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Firm, rubbery, smooth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hard, irregular</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mobility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Very mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often fixed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Before the menses</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually none</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cycle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Changes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Little change</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No change</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">30 to 50 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">15 to 35 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Over 50 years</td></tr></tbody></table><p class=\"rationale-table-note\">Palpation cannot exclude cancer. Every new, persistent mass needs assessment.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The word “fibrocystic” describes cysts that change with the cycle. A mass that does NOT change is a warning sign.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/breast-masses\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Masses</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000036",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 36,
+      "outcome": "Fibrocystic breast disease and breast cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 36: Risk factors for breast cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "High breast density on a mammogram",
+              "correct": true
+            },
+            {
+              "text": "Increasing age",
+              "correct": true
+            },
+            {
+              "text": "Regular alcohol intake",
+              "correct": true
+            },
+            {
+              "text": "Menopause at the age of 42 years",
+              "correct": false
+            },
+            {
+              "text": "Breastfeeding",
+              "correct": false
+            },
+            {
+              "text": "Menarche before the age of 12 years",
+              "correct": true
+            },
+            {
+              "text": "First full-term pregnancy after the age of 30 years",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is teaching a community group about the risk factors for breast cancer.",
+          "explanation": "<p>Breast cancer is the most common cancer in Canadian females: about 1 in 8 will develop it. The main themes are <b>estrogen exposure</b>, <b>genes</b> (BRCA1, BRCA2) and <b>lifestyle</b>. Most clients have no family history. About 1% of cases occur in males.</p><p><b>Correct</b></p><ul><li>(Option 1) Dense tissue contains more glandular cells, and it can hide a tumour.</li><li>(Option 2) More than 80% of cases in Canada occur after the age of 50 years.</li><li>(Option 3) The risk rises with every daily drink, partly through higher estrogen levels.</li><li>(Option 6) The breast tissue is exposed to estrogen for more years.</li><li>(Option 7) An early pregnancy matures the breast cells and protects them.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Early menopause <b>lowers</b> the exposure to estrogen.</li><li>(Option 5) It <b>lowers</b> the risk.</li></ul><p class=\"rationale-table-title\"><b>Can the risk factor be changed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cannot be changed</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Can be changed</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Female sex, increasing age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">BRCA1 or BRCA2 mutation, first-degree relative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obesity after menopause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche, late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Physical inactivity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dense breast tissue, previous chest radiation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Long-term combined hormone therapy after menopause</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of breast cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less alcohol, regular exercise, healthy weight after menopause, breastfeeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mammography every 2 to 3 years from 50 to 74 years. Several provinces, including Ontario, now offer it from the age of 40</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Surveillance after cancer; assessment for lymphedema and depression</td></tr></tbody></table><p class=\"rationale-table-note\">Carriers of a BRCA mutation begin earlier, with magnetic resonance imaging (MRI) as well.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Early menarche, late menopause, late or no pregnancy: all mean more estrogen cycles. The opposite of each protects.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000037",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 37,
+      "outcome": "Fibrocystic breast disease and breast cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 37: Manifestations of breast cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings suggest breast cancer? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Dimpling of the skin",
+              "correct": true
+            },
+            {
+              "text": "Tenderness of both breasts before the menses",
+              "correct": false
+            },
+            {
+              "text": "A scaly, crusted rash of one nipple",
+              "correct": true
+            },
+            {
+              "text": "A nipple that has recently turned inward",
+              "correct": true
+            },
+            {
+              "text": "A smooth, rubbery, very mobile lump in an 18-year-old client",
+              "correct": false
+            },
+            {
+              "text": "A firm, fixed lymph node in the axilla",
+              "correct": true
+            },
+            {
+              "text": "A hard, irregular mass that does not move",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is performing a breast assessment.",
+          "explanation": "<p>The classic finding is a <b>painless, hard, irregular</b> mass, most often in the upper outer quadrant. Many cancers are found on a mammogram before they can be palpated. A new change in <b>one</b> breast is always important.</p><p><b>Correct</b></p><ul><li>(Option 1) The tumour shortens a suspensory (Cooper) ligament.</li><li>(Option 3) This suggests Paget disease of the nipple, with an underlying carcinoma.</li><li>(Option 4) The tumour pulls on the ducts. A lifelong inverted nipple is usually normal.</li><li>(Option 6) The axillary nodes are usually the first site of spread.</li><li>(Option 7) The tumour grows into the surrounding tissue and becomes fixed.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of <b>fibrocystic changes</b>.</li><li>(Option 5) This is typical of a <b>fibroadenoma</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-skin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-skin.svg\" alt=\"Skin dimpling from a shortened ligament beside peau d’orange from blocked lymph vessels\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The mass itself may be too deep to palpate, but the skin shows that it is there.</figcaption></figure><p class=\"rationale-table-title\"><b>Warning signs: BREAST</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Breast mass</b><br>Hard, irregular, painless</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Retraction</b><br>Skin or nipple</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Peau d’orange</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Axillary mass</b><br>Lymph nodes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Scaly nipple</b><br>Paget disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tumour discharge</b><br>Bloody, spontaneous, one duct</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort by side and by feel. ONE side, hard and fixed suggests cancer. BOTH sides, tender and mobile suggests a benign disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785090000038",
+    "set": {
+      "id": "set_1021_u9_sata",
+      "order": 38,
+      "outcome": "Fibrocystic breast disease and breast cancer"
+    },
+    "unit": "Unit 9 (Reproductive Disorders)",
+    "draft": true,
+    "title": "Unit 9 SATA 38: Pathogenesis and spread of breast cancer",
+    "topic": "Unit 9 (Reproductive Disorders)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Many tumours have receptors for estrogen.",
+              "correct": true
+            },
+            {
+              "text": "Bone, lung, liver and brain are common sites of distant metastasis.",
+              "correct": true
+            },
+            {
+              "text": "Ductal carcinoma in situ has not broken through the basement membrane.",
+              "correct": true
+            },
+            {
+              "text": "Peau d’orange results from an infection of the skin.",
+              "correct": false
+            },
+            {
+              "text": "The axillary lymph nodes are usually the first site of spread.",
+              "correct": true
+            },
+            {
+              "text": "Most clients have an inherited BRCA mutation.",
+              "correct": false
+            },
+            {
+              "text": "Most breast cancers begin in the ducts.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the pathogenesis of breast cancer.",
+          "explanation": "<p>Mutations accumulate in the cells of the duct or the lobule. The cells first fill the duct (<b>in situ</b>) and then invade. The number of affected lymph nodes is one of the most important prognostic factors. Tumours without estrogen, progesterone and HER2 receptors are called <b>triple negative</b> and are more aggressive.</p><p><b>Correct</b></p><ul><li>(Option 1) Estrogen stimulates the growth of these tumours.</li><li>(Option 2) Bone pain, dyspnea, jaundice or headache may be the first sign.</li><li>(Option 3) It therefore cannot metastasize, but it can become invasive.</li><li>(Option 5) They receive most of the lymph from the breast.</li><li>(Option 7) About three quarters of invasive cancers are of ductal origin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It results from <b>blocked lymph vessels</b> in the skin.</li><li>(Option 6) Only <b>5% to 10%</b> have one. Most cancers are sporadic.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-duct.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-duct.svg\" alt=\"Normal breast duct, ductal carcinoma in situ and invasive carcinoma that reaches a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the dark ring. In invasive cancer, it is broken.</figcaption></figure><p class=\"rationale-table-title\"><b>Distant metastases: “BLLB”</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bone</b><br>Pain, fracture, hypercalcemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lung</b><br>Dyspnea, pleural effusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Liver</b><br>Jaundice, right upper quadrant pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Brain</b><br>Headache, seizures</td></tr></tbody></table><p class=\"rationale-table-note\">Two B’s outside, two L’s inside.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> “In situ” means “in its place”: no invasion, so no metastasis. The same rule applies to the cervix (CIN 3).</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 9 (Reproductive Disorders)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-03T00:00:00.000Z"
+    },
+    "isStandalone": true
   }
 ];

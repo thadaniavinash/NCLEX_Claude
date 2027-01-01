@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000035",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 35,
+    "outcome": "Fibrocystic breast disease and breast cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 35: Fibrocystic breast changes",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Smooth, mobile lumps",
+            "correct": true
+          },
+          {
+            "text": "Skin that looks like the peel of an orange",
+            "correct": false
+          },
+          {
+            "text": "Nodular tissue in the upper outer quadrants",
+            "correct": true
+          },
+          {
+            "text": "Bloody discharge from one nipple",
+            "correct": false
+          },
+          {
+            "text": "Findings in both breasts",
+            "correct": true
+          },
+          {
+            "text": "Tenderness that increases before the menses",
+            "correct": true
+          },
+          {
+            "text": "A single, hard, fixed mass",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 38-year-old client with fibrocystic breast changes.",
+        "explanation": "<p><b>Fibrocystic changes</b> are a benign response of the breast to repeated hormonal stimulation: cysts, fibrosis and adenosis. They are most common between 30 and 50 years and usually subside after menopause. Nonproliferative changes do not increase the risk of cancer. Proliferative changes with <b>atypia</b> do.</p><p><b>Correct</b></p><ul><li>(Option 1) Cysts are round and move when they are palpated.</li><li>(Option 3) Most of the glandular tissue is in this area.</li><li>(Option 5) The hormonal stimulation affects both breasts.</li><li>(Option 6) Estrogen and progesterone cause fluid retention in the breast tissue.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Peau d’orange suggests <b>inflammatory breast cancer</b>.</li><li>(Option 4) This needs assessment for a papilloma or <b>cancer</b>.</li><li>(Option 7) This suggests <b>breast cancer</b>.</li></ul><p class=\"rationale-table-title\"><b>Comparing breast masses</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fibrocystic changes</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fibroadenoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Breast cancer</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Number</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Several, often in both breasts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually one</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Feel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nodular, tender cysts</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Firm, rubbery, smooth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hard, irregular</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mobility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Very mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often fixed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Before the menses</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually none</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cycle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Changes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Little change</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No change</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">30 to 50 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">15 to 35 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Over 50 years</td></tr></tbody></table><p class=\"rationale-table-note\">Palpation cannot exclude cancer. Every new, persistent mass needs assessment.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The word “fibrocystic” describes cysts that change with the cycle. A mass that does NOT change is a warning sign.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/breast-masses\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Masses</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

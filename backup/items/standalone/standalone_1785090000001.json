@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000001",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 1,
+    "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 1: Hypospadias",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The bladder is exposed through the lower abdominal wall.",
+            "correct": false
+          },
+          {
+            "text": "The urethral meatus is on the ventral side of the penis.",
+            "correct": true
+          },
+          {
+            "text": "The urethral meatus is on the dorsal side of the penis.",
+            "correct": false
+          },
+          {
+            "text": "The foreskin forms a hood on the dorsal side only.",
+            "correct": true
+          },
+          {
+            "text": "The penis curves downward (chordee).",
+            "correct": true
+          },
+          {
+            "text": "The foreskin is trapped behind the glans and is edematous.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a male newborn who has hypospadias.",
+        "explanation": "<p>In <b>hypospadias</b>, the urethral folds do not fuse completely during early fetal development. The urethra opens on the underside (ventral side), and the foreskin is incomplete there. Severe forms deflect the urinary stream.</p><p><b>Correct</b></p><ul><li>(Option 2) The opening can lie anywhere from the glans to the perineum.</li><li>(Option 4) The foreskin does not fuse on the ventral side, so it is incomplete.</li><li>(Option 5) Fibrous or short ventral tissue causes a ventral curvature.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is <b>bladder exstrophy</b>, which is associated with epispadias.</li><li>(Option 3) This is <b>epispadias</b>.</li><li>(Option 6) This is <b>paraphimosis</b>, an acquired emergency.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-dorsal.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-dorsal.svg\" alt=\"Cross-section of the penis with the dorsal side, the ventral side and the urethra labelled\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The ventral side is the side of the urethra.</figcaption></figure><p class=\"rationale-table-title\"><b>Word link</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">HYPO</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Below</b><br>Opening on the VENTRAL (under) side</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">EPI</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Above</b><br>Opening on the DORSAL (upper) side</td></tr></tbody></table><p class=\"rationale-table-note\">Compare: HYPOdermic = under the skin. EPIdermis = on top.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Two options contradict each other (ventral and dorsal), so only one can be correct. Translate the prefix first: hypo = below.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/urethral-anomalies\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urethral Anomalies</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

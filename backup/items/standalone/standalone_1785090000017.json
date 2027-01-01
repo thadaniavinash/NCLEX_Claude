@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000017",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 17,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 17: Primary syphilis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "An ulcer with a firm base",
+            "correct": true
+          },
+          {
+            "text": "A maculopapular rash on the palms",
+            "correct": false
+          },
+          {
+            "text": "Firm, nontender inguinal lymph nodes",
+            "correct": true
+          },
+          {
+            "text": "A painless ulcer at the site of exposure",
+            "correct": true
+          },
+          {
+            "text": "Loss of coordination of gait",
+            "correct": false
+          },
+          {
+            "text": "Several painful, shallow ulcers",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with primary syphilis.",
+        "explanation": "<p><b>Treponema pallidum</b> enters through mucous membranes or broken skin. The chancre appears about 3 weeks later (range about 10 to 90 days) and heals by itself in 3 to 12 weeks. The bacteria have already spread. Many clients never notice the lesion.</p><p><b>Correct</b></p><ul><li>(Option 1) The firm base is caused by infiltration with plasma cells and lymphocytes.</li><li>(Option 3) The spirochetes reach the regional lymph nodes within hours.</li><li>(Option 4) This is the chancre. It can be genital, anal or oral.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This occurs in <b>secondary</b> syphilis.</li><li>(Option 5) This may occur years later in <b>late neurosyphilis</b> (tabes dorsalis).</li><li>(Option 6) This is typical of <b>genital herpes</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The chancre heals, but the infection continues.</figcaption></figure><p class=\"rationale-table-title\"><b>The chancre: four times “one or no”</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>One lesion</b><br>Usually single</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No pain</b><br>Nerves are damaged by ischemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No pus</b><br>Clean base</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">0</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>No scar</b><br>Usually heals by itself</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Syphilis = painLESS. Herpes = painFUL. This one contrast answers many questions.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000030",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 30,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 30: Manifestations of cervical cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are consistent with this cancer? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A painless genital ulcer that heals in 6 weeks",
+            "correct": false
+          },
+          {
+            "text": "Vaginal bleeding after intercourse",
+            "correct": true
+          },
+          {
+            "text": "Frequent hot flashes with an elevated FSH level",
+            "correct": false
+          },
+          {
+            "text": "Foul-smelling vaginal discharge",
+            "correct": true
+          },
+          {
+            "text": "Edema of one leg",
+            "correct": true
+          },
+          {
+            "text": "Flank pain with an elevated creatinine level",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a 44-year-old client with invasive cervical cancer.",
+        "explanation": "<p>Precancer and early cancer are usually <b>asymptomatic</b>. Bleeding appears when the tumour ulcerates. Late signs come from local spread to the ureters, bladder, rectum, pelvic nerves and lymph nodes.</p><p><b>Correct</b></p><ul><li>(Option 2) Postcoital bleeding is typically the first sign. The tumour is fragile.</li><li>(Option 4) The tissue of a larger tumour becomes necrotic and infected.</li><li>(Option 5) The tumour can obstruct pelvic veins or lymph vessels.</li><li>(Option 6) The tumour can obstruct the ureters, which pass close to the cervix.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a chancre of primary <b>syphilis</b>.</li><li>(Option 3) This is typical of <b>menopause</b>.</li></ul><p class=\"rationale-table-title\"><b>From silent to late</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Why?</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CIN and early cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The epithelium is intact</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Invasive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postcoital or irregular bleeding, watery or bloody discharge</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The surface ulcerates</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Advanced</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Back and pelvic pain, hydronephrosis, leg edema, blood in the urine or stool</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The tumour grows into the neighbouring organs</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 2: contact with the tumour causes bleeding.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the pelvis in your mind. The ureters, vessels, bladder and rectum lie next to the cervix, so each can be affected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cervical Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

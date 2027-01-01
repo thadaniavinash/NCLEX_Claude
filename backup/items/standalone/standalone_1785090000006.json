@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000006",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 6,
+    "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 6: Manifestations of testicular torsion",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Purulent urethral discharge",
+            "correct": false
+          },
+          {
+            "text": "Nausea and vomiting",
+            "correct": true
+          },
+          {
+            "text": "A painless scrotal swelling that transmits light",
+            "correct": false
+          },
+          {
+            "text": "A testis that is high in the scrotum and horizontal",
+            "correct": true
+          },
+          {
+            "text": "Sudden, severe pain in one testis",
+            "correct": true
+          },
+          {
+            "text": "Pain that has increased gradually over several days",
+            "correct": false
+          },
+          {
+            "text": "Absent cremasteric reflex on the affected side",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 14-year-old client with suspected testicular torsion.",
+        "explanation": "<p><b>Testicular torsion</b> is rotation of the testis on the spermatic cord. The veins close first, then the artery. The testis becomes edematous, then infarcted. It is an emergency.</p><p><b>Correct</b></p><ul><li>(Option 2) Visceral nerve fibres from the testis cause these reflex manifestations.</li><li>(Option 4) The twisted cord becomes shorter and pulls the testis up.</li><li>(Option 5) The blood supply stops abruptly.</li><li>(Option 7) Stroking the inner thigh does not elevate the testis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This suggests <b>urethritis</b>, for example gonorrhea.</li><li>(Option 3) This is a <b>hydrocele</b>, a collection of fluid.</li><li>(Option 6) A gradual onset is typical of <b>epididymitis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-torsion.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-torsion.svg\" alt=\"Normal testis beside a dark, horizontal testis on a twisted spermatic cord\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Edema and a dark colour are the result of venous congestion and infarction.</figcaption></figure><p class=\"rationale-table-title\"><b>Scrotal swelling: four patterns</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Onset</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pain</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testicular torsion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sudden</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High, horizontal testis; absent cremasteric reflex</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Epididymitis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gradual</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, dysuria, discharge; the reflex is present</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hydrocele</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Transmits light</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testicular cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually none</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Firm mass that does not transmit light</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden + severe + adolescent = torsion until proven otherwise. “Gradual” and “painless” describe the opposite.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/penile-and-scrotal-disorders/testicular-torsion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Testicular Torsion</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

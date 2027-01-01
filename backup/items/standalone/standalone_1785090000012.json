@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000012",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 12,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 12: Risk factors for sexually transmitted infections",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk of chlamydia, gonorrhea and syphilis? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A new sexual partner in the past 3 months",
+            "correct": true
+          },
+          {
+            "text": "Immunization against human papillomavirus (HPV)",
+            "correct": false
+          },
+          {
+            "text": "Use of an oral contraceptive together with condoms",
+            "correct": false
+          },
+          {
+            "text": "Inconsistent use of condoms",
+            "correct": true
+          },
+          {
+            "text": "Age under 25 years",
+            "correct": true
+          },
+          {
+            "text": "Sharing a toilet seat with an infected person",
+            "correct": false
+          },
+          {
+            "text": "A previous STI",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is teaching a class of college students about sexually transmitted infections (STIs).",
+        "explanation": "<p>Chlamydia, gonorrhea and syphilis are <b>bacterial</b> and reportable in Canada. Many infected persons have no manifestations and transmit the infection without knowing it.</p><p><b>Correct</b></p><ul><li>(Option 1) Each new partner adds the risks of earlier contacts.</li><li>(Option 4) Condoms reduce contact with infected fluids and mucous membranes.</li><li>(Option 5) Chlamydia is most common in this age group. Immature cervical epithelium is more easily infected.</li><li>(Option 7) Infection does not give lasting immunity, so reinfection is common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The vaccine <b>protects</b> against HPV. It does not change the risk of bacterial STIs.</li><li>(Option 3) The condom protects against STIs. The contraceptive does not replace it.</li><li>(Option 6) These bacteria survive only a short time outside the body.</li></ul><p class=\"rationale-table-title\"><b>Prevention of bacterial STIs</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Condoms and dental dams; fewer partners; testing of both partners before unprotected contact</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yearly testing of sexually active persons under 30 years for chlamydia and gonorrhea; testing for syphilis in every pregnancy; notification and testing of partners</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up of clients with pelvic inflammatory disease, infertility or neurosyphilis</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Three bacterial STIs</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Bacterium</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chlamydia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chlamydia trachomatis, obligate intracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually SILENT</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gonorrhea</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Neisseria gonorrhoeae, gram-negative diplococcus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PURULENT discharge</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Syphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Treponema pallidum, spirochete</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PAINLESS chancre, then a RASH</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read each option to the end. “Together with condoms” changes the risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/overview-of-sexually-transmitted-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Sexually Transmitted Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

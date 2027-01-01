@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000002",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 2,
+    "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 2: Epispadias compared with hypospadias",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Epispadias is often associated with bladder exstrophy.",
+            "correct": true
+          },
+          {
+            "text": "Epispadias can also occur in females.",
+            "correct": true
+          },
+          {
+            "text": "Epispadias may cause urinary incontinence.",
+            "correct": true
+          },
+          {
+            "text": "Epispadias results from incomplete fusion of the urethral folds on the ventral side.",
+            "correct": false
+          },
+          {
+            "text": "Hypospadias is much more common than epispadias.",
+            "correct": true
+          },
+          {
+            "text": "Both disorders are acquired after a urinary tract infection.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying epispadias and hypospadias.",
+        "explanation": "<p>The two disorders have different origins. <b>Hypospadias</b> is a failure of ventral fusion. <b>Epispadias</b> belongs to the exstrophy-epispadias complex, a defect of the midline closure.</p><p><b>Correct</b></p><ul><li>(Option 1) Both result from a defect in the closure of the lower abdominal wall.</li><li>(Option 2) The urethra then opens near the clitoris or higher.</li><li>(Option 3) In severe forms, the bladder neck and the urinary sphincter are also affected.</li><li>(Option 5) Hypospadias affects about 1 in 250 male newborns. Epispadias is rare.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This is the pathogenesis of <b>hypospadias</b>.</li><li>(Option 6) Both are <b>congenital</b>.</li></ul><p class=\"rationale-table-title\"><b>Two congenital defects of the urethra</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hypospadias</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Epispadias</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Opening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventral</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dorsal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rare</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urethral folds do not fuse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abdominal wall and bladder do not close normally</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Associated with</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chordee, cryptorchidism, inguinal hernia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bladder exstrophy, urinary incontinence</td></tr></tbody></table><p class=\"rationale-table-note\">Hypospadias with testes that cannot be palpated: a disorder of sex development, such as congenital adrenal hyperplasia, is possible.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link EPIspadias with EXstrophy and incontinence. Both defects lie at the front and top, near the bladder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/urethral-anomalies\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urethral Anomalies</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

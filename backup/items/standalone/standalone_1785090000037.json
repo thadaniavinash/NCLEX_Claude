@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000037",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 37,
+    "outcome": "Fibrocystic breast disease and breast cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 37: Manifestations of breast cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest breast cancer? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Dimpling of the skin",
+            "correct": true
+          },
+          {
+            "text": "Tenderness of both breasts before the menses",
+            "correct": false
+          },
+          {
+            "text": "A scaly, crusted rash of one nipple",
+            "correct": true
+          },
+          {
+            "text": "A nipple that has recently turned inward",
+            "correct": true
+          },
+          {
+            "text": "A smooth, rubbery, very mobile lump in an 18-year-old client",
+            "correct": false
+          },
+          {
+            "text": "A firm, fixed lymph node in the axilla",
+            "correct": true
+          },
+          {
+            "text": "A hard, irregular mass that does not move",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is performing a breast assessment.",
+        "explanation": "<p>The classic finding is a <b>painless, hard, irregular</b> mass, most often in the upper outer quadrant. Many cancers are found on a mammogram before they can be palpated. A new change in <b>one</b> breast is always important.</p><p><b>Correct</b></p><ul><li>(Option 1) The tumour shortens a suspensory (Cooper) ligament.</li><li>(Option 3) This suggests Paget disease of the nipple, with an underlying carcinoma.</li><li>(Option 4) The tumour pulls on the ducts. A lifelong inverted nipple is usually normal.</li><li>(Option 6) The axillary nodes are usually the first site of spread.</li><li>(Option 7) The tumour grows into the surrounding tissue and becomes fixed.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of <b>fibrocystic changes</b>.</li><li>(Option 5) This is typical of a <b>fibroadenoma</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-skin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-skin.svg\" alt=\"Skin dimpling from a shortened ligament beside peau d’orange from blocked lymph vessels\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The mass itself may be too deep to palpate, but the skin shows that it is there.</figcaption></figure><p class=\"rationale-table-title\"><b>Warning signs: BREAST</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Breast mass</b><br>Hard, irregular, painless</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Retraction</b><br>Skin or nipple</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Peau d’orange</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Axillary mass</b><br>Lymph nodes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Scaly nipple</b><br>Paget disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tumour discharge</b><br>Bloody, spontaneous, one duct</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort by side and by feel. ONE side, hard and fixed suggests cancer. BOTH sides, tender and mobile suggests a benign disorder.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000016",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 16,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 16: Manifestations of chlamydial infection",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings may be present? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Frothy, yellow-green vaginal discharge with erythema of the vagina",
+            "correct": false
+          },
+          {
+            "text": "Cauliflower-like growths on the vulva",
+            "correct": false
+          },
+          {
+            "text": "Dysuria with urinary frequency",
+            "correct": true
+          },
+          {
+            "text": "Mucopurulent cervical discharge",
+            "correct": true
+          },
+          {
+            "text": "A firm, painless ulcer on the labia",
+            "correct": false
+          },
+          {
+            "text": "No symptoms",
+            "correct": true
+          },
+          {
+            "text": "Bleeding after intercourse",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 20-year-old female client with a positive test for chlamydia.",
+        "explanation": "<p>When manifestations occur, they come from <b>cervicitis</b> and <b>urethritis</b>. Lower abdominal pain or dyspareunia suggests that the infection has reached the upper genital tract.</p><p><b>Correct</b></p><ul><li>(Option 3) The urethra may be infected as well.</li><li>(Option 4) The infected endocervix is inflamed.</li><li>(Option 6) This is the most common presentation.</li><li>(Option 7) The inflamed cervix is friable (bleeds easily when touched).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is typical of <b>trichomoniasis</b>.</li><li>(Option 2) These are anogenital warts, caused by <b>HPV</b> types 6 and 11.</li><li>(Option 5) This suggests primary <b>syphilis</b>.</li></ul><p class=\"rationale-table-title\"><b>Chlamydia in different clients</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Possible findings</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Long-term risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Female</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, cervicitis, postcoital bleeding, dysuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PID, infertility, ectopic pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Male</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None, clear to mucopurulent discharge, dysuria</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epididymitis, reactive arthritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Conjunctivitis at 5 to 14 days, pneumonia at 1 to 3 months</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory illness</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The infected columnar cells of the endocervix are the source of the discharge.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> “No symptoms” may look like a trick, but in chlamydia it is the most typical answer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/urogenital-chlamydial-infections\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Urogenital Chlamydial Infections</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

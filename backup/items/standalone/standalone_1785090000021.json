@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000021",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 21,
+    "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 21: Primary amenorrhea",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following can cause primary amenorrhea? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Intrauterine adhesions after curettage",
+            "correct": false
+          },
+          {
+            "text": "Absence of the uterus and upper vagina from birth",
+            "correct": true
+          },
+          {
+            "text": "Endometriosis",
+            "correct": false
+          },
+          {
+            "text": "Anorexia nervosa",
+            "correct": true
+          },
+          {
+            "text": "Imperforate hymen",
+            "correct": true
+          },
+          {
+            "text": "Menopause",
+            "correct": false
+          },
+          {
+            "text": "Turner syndrome",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a 16-year-old client who has never had a menstrual period.",
+        "explanation": "<p><b>Primary amenorrhea</b> is the absence of menses by age <b>15</b> in a client with normal growth and secondary sex characteristics. Assessment starts at age <b>13</b> if there is no breast development. Genetic and anatomic causes are frequent.</p><p><b>Correct</b></p><ul><li>(Option 2) This is Müllerian agenesis. The ovaries work normally.</li><li>(Option 4) Low energy intake suppresses gonadotropin-releasing hormone (GnRH) before the first period.</li><li>(Option 5) Menstrual blood cannot leave. The client may have pain every month.</li><li>(Option 7) The ovaries are replaced by streaks of fibrous tissue, so estrogen is low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is Asherman syndrome, a cause of <b>secondary</b> amenorrhea.</li><li>(Option 3) It requires menstruation and causes painful, often heavy, periods.</li><li>(Option 6) It is the physiologic end of menstruation, so menses have occurred before.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-axis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-axis.svg\" alt=\"Flow chart from hypothalamus to pituitary, ovary and uterus with causes of amenorrhea at each level\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each level can fail. Turner syndrome: ovary. Imperforate hymen: outflow tract. Anorexia: hypothalamus.</figcaption></figure><p class=\"rationale-table-title\"><b>Primary or secondary?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Definition</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menses have never started</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Menses have stopped for 3 months (regular cycles) or 6 months (irregular cycles)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Frequent causes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Turner syndrome, Müllerian agenesis, imperforate hymen, delayed puberty</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PREGNANCY, PCOS, stress, weight loss, high prolactin, thyroid disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Primary = never started. Any option that needs earlier menses (menopause, curettage) is excluded.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/amenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Amenorrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

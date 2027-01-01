@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000029",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 29,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 29: Risk factors and pathogenesis of cervical cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Immunodeficiency increases the risk.",
+            "correct": true
+          },
+          {
+            "text": "HPV types 6 and 11 are the most frequent causes.",
+            "correct": false
+          },
+          {
+            "text": "Persistent infection with high-risk HPV is the main cause.",
+            "correct": true
+          },
+          {
+            "text": "Most cancers begin in the transformation zone.",
+            "correct": true
+          },
+          {
+            "text": "Most clients with an HPV infection develop cervical cancer.",
+            "correct": false
+          },
+          {
+            "text": "Smoking increases the risk.",
+            "correct": true
+          },
+          {
+            "text": "Precancerous changes usually take years to become invasive.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the etiology and pathogenesis of cervical cancer.",
+        "explanation": "<p>The viral proteins <b>E6 and E7</b> inactivate the tumour suppressors p53 and RB. The cells divide without control: cervical intraepithelial neoplasia (CIN), then invasive carcinoma. About 80% are squamous cell carcinomas.</p><p><b>Correct</b></p><ul><li>(Option 1) Clients with HIV infection or an organ transplant clear HPV less easily.</li><li>(Option 3) Types 16 and 18 cause about 70% of cases.</li><li>(Option 4) Columnar epithelium changes to squamous epithelium there.</li><li>(Option 6) Smoking weakens the local immune response and makes persistence more likely.</li><li>(Option 7) This gives time for screening.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These low-risk types cause anogenital <b>warts</b>.</li><li>(Option 5) The immune system clears <b>most</b> infections within 1 to 2 years.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-cin.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-cin.svg\" alt=\"Cervical epithelium: normal, CIN 1, CIN 3 and invasive carcinoma through the basement membrane\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Invasion begins when the cells break through the basement membrane.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-hpv.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-hpv.svg\" alt=\"Flow chart: most HPV infections clear; persistent infection inactivates p53 and RB\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Persistence is the key step.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of cervical cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV immunization, best before the first sexual contact; condoms; no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HPV test (every 5 years, age 25 to 69 in Ontario) or Pap test, according to the provincial program</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up after CIN or cancer</td></tr></tbody></table><p class=\"rationale-table-note\">In Ontario, the HPV test replaced the Pap test in March 2025. Most other provinces have changed or are changing.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Beware of “most clients with HPV”. The infection is very common, but the cancer is uncommon.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cervical Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

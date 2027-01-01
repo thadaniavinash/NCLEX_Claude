@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000031",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 31,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 31: Risk factors for endometrial cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings increase the risk of endometrial cancer? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Body mass index of 38 kg/m²",
+            "correct": true
+          },
+          {
+            "text": "Menarche at the age of 16 years",
+            "correct": false
+          },
+          {
+            "text": "No pregnancies",
+            "correct": true
+          },
+          {
+            "text": "Lynch syndrome",
+            "correct": true
+          },
+          {
+            "text": "Infection with HPV type 16",
+            "correct": false
+          },
+          {
+            "text": "Menopause at the age of 57 years",
+            "correct": true
+          },
+          {
+            "text": "Polycystic ovary syndrome (PCOS)",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the histories of clients in a gynecology clinic.",
+        "explanation": "<p>Endometrial cancer is the most common gynecologic cancer in Canada. Most cases are estrogen-dependent <b>adenocarcinomas</b>. Estrogen stimulates growth, and without <b>progesterone</b> nothing opposes it.</p><p><b>Correct</b></p><ul><li>(Option 1) Adipose tissue converts androgens to estrogen.</li><li>(Option 3) Each pregnancy interrupts the exposure to unopposed estrogen.</li><li>(Option 4) This inherited defect of DNA repair causes colorectal and endometrial cancer.</li><li>(Option 6) Late menopause means more years of exposure to estrogen.</li><li>(Option 7) Without ovulation, no progesterone is produced. The condition is now also called polyendocrine metabolic ovarian syndrome.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Late menarche <b>reduces</b> the exposure to estrogen.</li><li>(Option 5) This causes <b>cervical</b> cancer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-estro.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-estro.svg\" alt=\"Flow chart: obesity and anovulation lead to unopposed estrogen, hyperplasia and endometrial adenocarcinoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two different causes lead to the same hormone imbalance.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of endometrial cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Healthy weight and regular physical activity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening for clients at average risk; prompt assessment of any bleeding after menopause; genetic counselling for families with Lynch syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follow-up for recurrence; weight management and control of diabetes</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option: does it mean MORE estrogen or LESS progesterone? If yes, it is a risk factor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/endometrial-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometrial Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

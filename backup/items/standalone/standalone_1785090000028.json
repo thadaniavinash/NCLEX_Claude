@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000028",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 28,
+    "outcome": "Endometriosis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 28: Etiology and pathogenesis of endometriosis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The implants are malignant.",
+            "correct": false
+          },
+          {
+            "text": "It usually becomes more active after menopause.",
+            "correct": false
+          },
+          {
+            "text": "Retrograde menstruation is the most widely accepted theory.",
+            "correct": true
+          },
+          {
+            "text": "The ovaries are a frequent site.",
+            "correct": true
+          },
+          {
+            "text": "The ectopic tissue responds to ovarian hormones.",
+            "correct": true
+          },
+          {
+            "text": "A mother or sister with endometriosis increases the risk.",
+            "correct": true
+          },
+          {
+            "text": "Several pregnancies increase the risk.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the etiology and pathogenesis of endometriosis.",
+        "explanation": "<p>Many females have retrograde menstruation, but only some develop endometriosis. Genetic, immune and hormonal factors probably allow the cells to implant. Repeated bleeding leads to <b>inflammation, fibrosis and adhesions</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) Endometrial cells flow back through the tubes and implant in the pelvis.</li><li>(Option 4) A cyst that is filled with old blood is called an endometrioma (chocolate cyst).</li><li>(Option 5) It has receptors for estrogen and progesterone.</li><li>(Option 6) Heredity is a factor.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Endometriosis is a <b>benign</b>, chronic, inflammatory disorder.</li><li>(Option 2) It usually <b>regresses</b>, because estrogen falls.</li><li>(Option 7) Multiple births are <b>protective</b>. Nulliparity increases the risk.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/real-endometriosis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/real-endometriosis.svg\" alt=\"Uterus, tubes and ovaries with endometrial implants in the pelvis and a cyst in one ovary\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the three places where the tissue is found.</figcaption></figure><p class=\"rationale-table-title\"><b>More cycles, more risk</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Increases the risk</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Decreases the risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche, late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Late menarche</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nulliparity, delayed childbearing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Several births</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cycles shorter than 27 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regular exercise</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First-degree relative with endometriosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prolonged lactation</td></tr></tbody></table><p class=\"rationale-table-note\">There is no screening test. Early recognition of severe dysmenorrhea in adolescents shortens the delay in diagnosis.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use one rule for risk: more menstrual cycles and more estrogen = more endometriosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometriosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Endometriosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

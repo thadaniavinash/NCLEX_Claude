@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000034",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 34,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 34: Risk factors for ovarian cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A previous ligation of the uterine tubes",
+            "correct": false
+          },
+          {
+            "text": "Early menarche and late menopause",
+            "correct": true
+          },
+          {
+            "text": "A mother or sister with ovarian cancer",
+            "correct": true
+          },
+          {
+            "text": "Breastfeeding for more than 12 months",
+            "correct": false
+          },
+          {
+            "text": "Several pregnancies",
+            "correct": false
+          },
+          {
+            "text": "No pregnancies",
+            "correct": true
+          },
+          {
+            "text": "A BRCA1 gene mutation",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the risk factors for epithelial ovarian cancer.",
+        "explanation": "<p>Each ovulation injures the surface of the ovary, which must be repaired. Many high-grade serous cancers begin in the <b>fimbriae of the uterine tube</b>. It is the gynecologic cancer with the highest mortality in Canada, because about two thirds of cases are found at an advanced stage.</p><p><b>Correct</b></p><ul><li>(Option 2) There are more ovulations during life.</li><li>(Option 3) A first-degree relative increases the risk.</li><li>(Option 6) Ovulation has not been interrupted by pregnancy.</li><li>(Option 7) The lifetime risk is about 40%, compared with just over 1% in the general population.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Tubal ligation is associated with a <b>lower</b> risk.</li><li>(Option 4) Breastfeeding suppresses ovulation and <b>lowers</b> the risk.</li><li>(Option 5) Each pregnancy <b>lowers</b> the risk.</li></ul><p class=\"rationale-table-title\"><b>Count the ovulations</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">More ovulations: higher risk</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Fewer ovulations: lower risk</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Breastfeeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nulliparity</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Combined oral contraceptives</td></tr></tbody></table><p class=\"rationale-table-note\">BRCA mutations, Lynch syndrome and endometriosis also increase the risk.</p><p class=\"rationale-table-title\"><b>Prevention of ovarian cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Genetic counselling and risk-reducing surgery for carriers of a BRCA mutation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening test reduces mortality in clients at average risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of bowel obstruction and ascites; palliative care</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Pregnancy, breastfeeding and late menarche protect against ovarian cancer and breast cancer. Learn them once for both.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ovarian, Fallopian Tube, and Peritoneal Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

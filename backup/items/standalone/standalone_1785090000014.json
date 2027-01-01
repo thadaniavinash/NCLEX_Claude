@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000014",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 14,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 14: Complications of untreated gonorrhea",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following complications can occur? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Conjunctivitis in the newborn",
+            "correct": true
+          },
+          {
+            "text": "Septic arthritis",
+            "correct": true
+          },
+          {
+            "text": "Aneurysm of the ascending aorta",
+            "correct": false
+          },
+          {
+            "text": "Pelvic inflammatory disease",
+            "correct": true
+          },
+          {
+            "text": "Epididymitis",
+            "correct": true
+          },
+          {
+            "text": "Cervical cancer",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the complications of untreated gonorrhea.",
+        "explanation": "<p>Gonococci spread in two ways. They <b>ascend</b> along the mucosa to the tubes or the epididymis. Rarely (less than 1%), they enter the <b>blood</b>: disseminated gonococcal infection with migratory joint pain, tenosynovitis and a few pustules on the limbs.</p><p><b>Correct</b></p><ul><li>(Option 1) The eyes are infected in the birth canal. This is called ophthalmia neonatorum and can cause blindness.</li><li>(Option 2) The bacteria can spread through the blood to the joints, often one knee.</li><li>(Option 4) The bacteria ascend from the cervix to the uterus and the tubes in 10% to 20% of females.</li><li>(Option 5) The bacteria ascend from the urethra to the epididymis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is a complication of tertiary <b>syphilis</b>.</li><li>(Option 6) The cause is persistent infection with high-risk <b>HPV</b>.</li></ul><p class=\"rationale-table-title\"><b>How far can gonorrhea spread?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Route</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Upward in females</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Endometritis, salpingitis, tubo-ovarian abscess, infertility, ectopic pregnancy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Upward in males</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Epididymitis, sometimes infertility</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">To the newborn</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Purulent conjunctivitis 2 to 5 days after birth</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Through the blood</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arthritis, tenosynovitis, skin pustules; rarely endocarditis or meningitis</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-germs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-germs.svg\" alt=\"Gonococci in pairs inside a neutrophil beside a chlamydial inclusion inside an epithelial cell\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The neutrophil response also causes the scars.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Name the organism behind each option. The aorta belongs to syphilis, and cervical cancer belongs to HPV.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/gonorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Gonorrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

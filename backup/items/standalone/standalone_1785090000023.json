@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000023",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 23,
+    "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 23: Primary dysmenorrhea",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pain that radiates to the lower back and thighs",
+            "correct": true
+          },
+          {
+            "text": "A fixed, tender mass beside the uterus",
+            "correct": false
+          },
+          {
+            "text": "Nausea and diarrhea on the first day of menses",
+            "correct": true
+          },
+          {
+            "text": "Pain that continues throughout the cycle",
+            "correct": false
+          },
+          {
+            "text": "Crampy suprapubic pain that begins with menses or just before",
+            "correct": true
+          },
+          {
+            "text": "Fever",
+            "correct": false
+          },
+          {
+            "text": "Onset within 1 to 2 years after menarche",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 17-year-old client with primary dysmenorrhea.",
+        "explanation": "<p><b>Primary dysmenorrhea</b> is painful menstruation without pelvic disease. <b>Prostaglandin F2-alpha</b> causes strong contractions and vasoconstriction. The myometrium becomes ischemic, and ischemia causes pain.</p><p><b>Correct</b></p><ul><li>(Option 1) The uterus shares spinal nerve segments with these areas.</li><li>(Option 3) Prostaglandins also stimulate the smooth muscle of the bowel.</li><li>(Option 5) Prostaglandins are highest when the endometrium breaks down.</li><li>(Option 7) The pain begins when the cycles become ovulatory.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The pelvic examination is <b>normal</b> in primary dysmenorrhea.</li><li>(Option 4) The pain lasts <b>1 to 3 days</b>.</li><li>(Option 6) Fever suggests infection, such as <b>pelvic inflammatory disease</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-prosta.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-prosta.svg\" alt=\"Flow chart: prostaglandins cause uterine contractions, ischemia and systemic manifestations\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The left column explains the cramps. The right column explains the nausea and diarrhea.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention and primary dysmenorrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regular exercise; no smoking</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Questions about pain and missed school days at each health visit of an adolescent</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recognition of a change in the pattern, which can point to endometriosis</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Primary” means no pelvic disease. So an abnormal examination (a mass) or fever does not fit.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysmenorrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

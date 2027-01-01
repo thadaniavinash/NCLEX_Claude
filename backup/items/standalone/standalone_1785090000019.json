@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000019",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 19,
+    "outcome": "Sexually transmitted infections: gonorrhea, chlamydia and syphilis"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 19: Latent and tertiary syphilis",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The disappearance of the chancre means that the infection is cured.",
+            "correct": false
+          },
+          {
+            "text": "Gummas can destroy skin, bone and internal organs.",
+            "correct": true
+          },
+          {
+            "text": "Tertiary syphilis is the most contagious stage.",
+            "correct": false
+          },
+          {
+            "text": "About one third of untreated clients develop late complications.",
+            "correct": true
+          },
+          {
+            "text": "The nervous system is affected only in the tertiary stage.",
+            "correct": false
+          },
+          {
+            "text": "Tertiary syphilis can cause an aneurysm of the ascending aorta.",
+            "correct": true
+          },
+          {
+            "text": "Clients with latent syphilis have no manifestations but have positive serologic tests.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the course of untreated syphilis.",
+        "explanation": "<p>The basic lesion of syphilis is <b>obliterative endarteritis</b>: small arteries are inflamed and closed. This explains the damage to the aorta, the brain and the bones years later.</p><p><b>Correct</b></p><ul><li>(Option 2) Gummas are granulomatous lesions of tertiary syphilis.</li><li>(Option 4) The others remain in the latent stage or have no further disease.</li><li>(Option 6) Inflammation of the vasa vasorum weakens the aortic wall and can cause aortic regurgitation.</li><li>(Option 7) The bacteria remain in the tissues.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The chancre heals by itself, and the infection <b>continues</b>.</li><li>(Option 3) The primary and secondary stages are contagious. The tertiary stage is not.</li><li>(Option 5) <b>Neurosyphilis</b> can occur at any stage, for example as meningitis, uveitis or hearing loss.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-syph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-syph.svg\" alt=\"Timeline of primary, secondary, latent and tertiary syphilis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Look at the time scale on the left: weeks, months, years.</figcaption></figure><p class=\"rationale-table-title\"><b>Tertiary syphilis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Form</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cardiovascular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aneurysm of the ascending aorta, aortic regurgitation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Gummatous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Destructive nodules of skin, bone, liver</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Late neurosyphilis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dementia, tabes dorsalis (ataxia, lightning pain), pupils that accommodate but do not react to light</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> “Only” and “cured” are strong words. In syphilis, no manifestations does not mean no disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/infectious-diseases/sexually-transmitted-infections-stis/syphilis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Syphilis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Sexually transmitted infections: gonorrhea, chlamydia and syphilis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

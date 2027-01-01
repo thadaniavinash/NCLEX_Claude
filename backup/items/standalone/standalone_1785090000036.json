@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000036",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 36,
+    "outcome": "Fibrocystic breast disease and breast cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 36: Risk factors for breast cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "High breast density on a mammogram",
+            "correct": true
+          },
+          {
+            "text": "Increasing age",
+            "correct": true
+          },
+          {
+            "text": "Regular alcohol intake",
+            "correct": true
+          },
+          {
+            "text": "Menopause at the age of 42 years",
+            "correct": false
+          },
+          {
+            "text": "Breastfeeding",
+            "correct": false
+          },
+          {
+            "text": "Menarche before the age of 12 years",
+            "correct": true
+          },
+          {
+            "text": "First full-term pregnancy after the age of 30 years",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is teaching a community group about the risk factors for breast cancer.",
+        "explanation": "<p>Breast cancer is the most common cancer in Canadian females: about 1 in 8 will develop it. The main themes are <b>estrogen exposure</b>, <b>genes</b> (BRCA1, BRCA2) and <b>lifestyle</b>. Most clients have no family history. About 1% of cases occur in males.</p><p><b>Correct</b></p><ul><li>(Option 1) Dense tissue contains more glandular cells, and it can hide a tumour.</li><li>(Option 2) More than 80% of cases in Canada occur after the age of 50 years.</li><li>(Option 3) The risk rises with every daily drink, partly through higher estrogen levels.</li><li>(Option 6) The breast tissue is exposed to estrogen for more years.</li><li>(Option 7) An early pregnancy matures the breast cells and protects them.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Early menopause <b>lowers</b> the exposure to estrogen.</li><li>(Option 5) It <b>lowers</b> the risk.</li></ul><p class=\"rationale-table-title\"><b>Can the risk factor be changed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cannot be changed</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Can be changed</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Female sex, increasing age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Alcohol</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">BRCA1 or BRCA2 mutation, first-degree relative</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Obesity after menopause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early menarche, late menopause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Physical inactivity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dense breast tissue, previous chest radiation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Long-term combined hormone therapy after menopause</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of breast cancer</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less alcohol, regular exercise, healthy weight after menopause, breastfeeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mammography every 2 to 3 years from 50 to 74 years. Several provinces, including Ontario, now offer it from the age of 40</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Surveillance after cancer; assessment for lymphedema and depression</td></tr></tbody></table><p class=\"rationale-table-note\">Carriers of a BRCA mutation begin earlier, with magnetic resonance imaging (MRI) as well.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Early menarche, late menopause, late or no pregnancy: all mean more estrogen cycles. The opposite of each protects.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/breast-cancer/breast-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Breast Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Fibrocystic breast disease and breast cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

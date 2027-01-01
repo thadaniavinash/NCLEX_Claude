@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000033",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 33,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 33: Manifestations of ovarian cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Urinary frequency",
+            "correct": true
+          },
+          {
+            "text": "A feeling of fullness after a small meal",
+            "correct": true
+          },
+          {
+            "text": "Severe pain as the first sign in most clients",
+            "correct": false
+          },
+          {
+            "text": "Persistent abdominal bloating",
+            "correct": true
+          },
+          {
+            "text": "Vaginal bleeding after intercourse",
+            "correct": false
+          },
+          {
+            "text": "Increased abdominal girth with weight loss",
+            "correct": true
+          },
+          {
+            "text": "Dimpling of the skin of the breast",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 62-year-old client with ovarian cancer. The CA 125 level is 640 kIU/L (reference range: < 35 kIU/L).",
+        "explanation": "<p>The ovary lies free in the pelvis, so a tumour can grow without symptoms. The cells spread over the <b>peritoneum</b> and block lymph drainage, which causes <b>ascites</b>. CA 125 supports the diagnosis, but it also rises with endometriosis, PID and menstruation.</p><p><b>Correct</b></p><ul><li>(Option 1) The pelvic mass presses on the bladder.</li><li>(Option 2) Ascites or tumour compresses the stomach and bowel.</li><li>(Option 4) Ascites and tumour deposits fill the peritoneal cavity.</li><li>(Option 6) The fluid accumulates while the client loses muscle and fat.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The early disease is silent or causes only <b>vague</b> abdominal symptoms.</li><li>(Option 5) This is typical of <b>cervical</b> cancer.</li><li>(Option 7) This is a sign of <b>breast</b> cancer.</li></ul><p class=\"rationale-table-title\"><b>Ovarian cancer: BEAT</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bloating</b><br>That does not go away</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Eating less</b><br>Early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Abdominal or pelvic pain</b><br>On most days</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Toilet changes</b><br>Urinary frequency, constipation</td></tr></tbody></table><p class=\"rationale-table-note\">New, persistent and after the age of 50: the client needs assessment.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Number 3: small tumour deposits are found throughout the pelvis.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> The symptoms sound like a digestive disorder. That is why the diagnosis is late. New and PERSISTENT bloating in an older client is the warning sign.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ovarian, Fallopian Tube, and Peritoneal Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

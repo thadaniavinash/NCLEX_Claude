@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000008",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 8,
+    "outcome": "Priapism, testicular torsion and benign prostatic hyperplasia"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 8: Manifestations of benign prostatic hyperplasia",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Dribbling after voiding",
+            "correct": true
+          },
+          {
+            "text": "Hesitancy",
+            "correct": true
+          },
+          {
+            "text": "Pain in the lumbar spine and pelvis",
+            "correct": false
+          },
+          {
+            "text": "A hard, irregular nodule on rectal examination",
+            "correct": false
+          },
+          {
+            "text": "A weak urinary stream",
+            "correct": true
+          },
+          {
+            "text": "Nocturia",
+            "correct": true
+          },
+          {
+            "text": "A sensation of incomplete emptying",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is taking the history of a 68-year-old client with benign prostatic hyperplasia (BPH).",
+        "explanation": "<p>The enlarged prostate compresses the urethra. This causes <b>voiding</b> symptoms (hesitancy, weak stream). The bladder wall responds to the extra work and causes <b>storage</b> symptoms (frequency, urgency, nocturia). Together they are called lower urinary tract symptoms (LUTS).</p><p><b>Correct</b></p><ul><li>(Option 1) Urine stays behind the obstruction.</li><li>(Option 2) The bladder needs more time to overcome the resistance of the urethra.</li><li>(Option 5) The urethra is narrow.</li><li>(Option 6) The bladder does not empty completely, so it is full again sooner.</li><li>(Option 7) The post-void residual volume is high.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Bone pain in an older male suggests metastatic <b>prostate cancer</b>.</li><li>(Option 4) This suggests <b>cancer</b>. In BPH, the prostate is enlarged, smooth and rubbery.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-bph.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-bph.svg\" alt=\"Normal prostate beside an enlarged prostate that compresses the urethra, with a thick bladder wall and wide ureters\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Voiding symptoms come from number 1. Storage symptoms come from numbers 2 and 3.</figcaption></figure><p class=\"rationale-table-title\"><b>Lower urinary tract symptoms: FUN WISE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Frequency</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Urgency</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nocturia</b><br>Storage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weak stream</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Intermittency</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Straining</b><br>Voiding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Emptying incomplete</b><br>Voiding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each option: does it describe the FLOW of urine? Bone pain and a hard nodule do not. They describe cancer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Benign Prostatic Hyperplasia (BPH)</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Priapism, testicular torsion and benign prostatic hyperplasia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

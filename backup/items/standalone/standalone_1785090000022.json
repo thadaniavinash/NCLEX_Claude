@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785090000022",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 22,
+    "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 22: Functional hypothalamic amenorrhea",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conclusions are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A prolactin-secreting adenoma is the most likely cause.",
+            "correct": false
+          },
+          {
+            "text": "The client has secondary amenorrhea.",
+            "correct": true
+          },
+          {
+            "text": "The client is at risk of low bone density.",
+            "correct": true
+          },
+          {
+            "text": "Pregnancy is not the cause.",
+            "correct": true
+          },
+          {
+            "text": "The hypothalamus and pituitary do not stimulate the ovaries enough.",
+            "correct": true
+          },
+          {
+            "text": "The ovaries have failed.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a 21-year-old client who runs long distances and has had no menses for 7 months. The body mass index is 17 kg/m². The nurse reviews the laboratory results.",
+        "explanation": "<p>The body needs energy to ovulate. With low intake or high expenditure, the hypothalamus releases less GnRH. FSH, LH and estrogen fall, and ovulation stops. This is <b>functional hypothalamic amenorrhea</b>.</p><p><b>Correct</b></p><ul><li>(Option 2) Menses were present before and have been absent for more than 3 months.</li><li>(Option 3) Low estrogen increases bone resorption.</li><li>(Option 4) The β-hCG level is in the nonpregnant range.</li><li>(Option 5) FSH and estradiol are both low.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The prolactin level is normal.</li><li>(Option 6) In primary ovarian insufficiency, FSH would be <b>high</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-axis.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-axis.svg\" alt=\"Flow chart from hypothalamus to pituitary, ovary and uterus with causes of amenorrhea at each level\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Start at the top: too little energy, less GnRH, less FSH, less estrogen.</figcaption></figure><p class=\"rationale-table-title\"><b>FSH shows the level of the problem</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">FSH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Estradiol</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypothalamus or pituitary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low or normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weight loss, strenuous exercise, stress</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ovary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Turner syndrome, primary ovarian insufficiency, menopause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Uterus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Intrauterine adhesions</td></tr></tbody></table><p class=\"rationale-table-note\">Low energy availability, menstrual dysfunction and low bone density together: the female athlete triad.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at FSH first. HIGH = the ovary does not answer. LOW = the brain does not call.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/amenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Amenorrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Human chorionic gonadotropin (β-hCG)</b><br>Nonpregnant: < 5 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">< 1 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Follicle-stimulating hormone (FSH)</b><br>Midfollicular phase: 3.9–8.8 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.6 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Estradiol (E2)</b><br>Follicular phase: 50–100 pmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 pmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Prolactin</b><br>Premenopausal: 3–27 µg/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">12 µg/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000024",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 24,
+    "outcome": "Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 24: Secondary dysmenorrhea",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest secondary rather than primary dysmenorrhea? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The client has pain during intercourse.",
+            "correct": true
+          },
+          {
+            "text": "The pain began after many years of painless menses.",
+            "correct": true
+          },
+          {
+            "text": "The pain began at the age of 13 years, 6 months after menarche.",
+            "correct": false
+          },
+          {
+            "text": "The pain begins several days before the menses.",
+            "correct": true
+          },
+          {
+            "text": "The pain is greatest on the first day and disappears by the third day.",
+            "correct": false
+          },
+          {
+            "text": "The pain has become worse every year.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is taking the history of a 34-year-old client with painful menses.",
+        "explanation": "<p><b>Secondary dysmenorrhea</b> is caused by a pelvic disorder. <b>Endometriosis</b> is the most common cause. Others are adenomyosis, uterine leiomyomas (fibroids), pelvic inflammatory disease, cervical stenosis and a copper intrauterine device.</p><p><b>Correct</b></p><ul><li>(Option 1) Dyspareunia suggests endometriosis or pelvic inflammatory disease.</li><li>(Option 2) A late onset suggests acquired pelvic disease.</li><li>(Option 4) In primary dysmenorrhea, the pain begins with the menses or just before.</li><li>(Option 6) Primary dysmenorrhea tends to <b>improve</b> with age and after childbirth.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is typical of <b>primary</b> dysmenorrhea.</li><li>(Option 5) This is the pattern of <b>primary</b> dysmenorrhea.</li></ul><p class=\"rationale-table-title\"><b>Two types of dysmenorrhea</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prostaglandins</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pelvic disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Onset</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adolescence, soon after menarche</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often after 25 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Timing</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">First 1 to 3 days of menses</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days before menses, may continue after</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Course</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Improves with age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Progresses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pelvic examination</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">May be abnormal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Other findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nausea, diarrhea, headache</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dyspareunia, infertility, heavy or irregular bleeding</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Secondary dysmenorrhea: LATE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Later onset</b><br>After years of painless menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Abnormal examination</b><br>Mass, tenderness, fixed uterus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Timing is longer</b><br>Before and after the menses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Escalates</b><br>Worse every year</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks for what is different from primary. Exclude every option that describes the typical adolescent pattern.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Dysmenorrhea</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Menstrual disorders: primary and secondary amenorrhea, dysmenorrhea). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

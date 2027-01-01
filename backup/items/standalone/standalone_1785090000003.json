@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785090000003",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 3,
+    "outcome": "Congenital disorders: hypospadias, epispadias and cryptorchidism"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 3: Risk factors for cryptorchidism",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following are risk factors for cryptorchidism? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypospadias",
+            "correct": true
+          },
+          {
+            "text": "A brother with cryptorchidism",
+            "correct": true
+          },
+          {
+            "text": "Neonatal circumcision",
+            "correct": false
+          },
+          {
+            "text": "Breastfeeding",
+            "correct": false
+          },
+          {
+            "text": "Birth after 41 weeks of gestation",
+            "correct": false
+          },
+          {
+            "text": "Low birth weight",
+            "correct": true
+          },
+          {
+            "text": "Preterm birth",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the birth history of a male infant with an undescended testis.",
+        "explanation": "<p>The testes develop in the abdomen and pass through the inguinal canal from about <b>week 28</b>, guided by the gubernaculum and androgens. An infant who is born early has not finished this process. In most cases, no single cause is found.</p><p><b>Correct</b></p><ul><li>(Option 1) The same disturbance of androgens can cause both disorders.</li><li>(Option 2) A family history increases the risk.</li><li>(Option 6) It is a risk factor at any gestational age.</li><li>(Option 7) About 30% of preterm male infants are affected, compared with about 3% at term.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Circumcision has no effect on the descent of the testes.</li><li>(Option 4) Breastfeeding is not associated with cryptorchidism.</li><li>(Option 5) The testes descend in the last trimester, so late birth gives <b>more</b> time for descent.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-descent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-descent.svg\" alt=\"Path of testicular descent with the abdominal, inguinal, high scrotal and normal positions\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The descent is usually complete by the end of the third trimester.</figcaption></figure><p class=\"rationale-table-title\"><b>Undescended, ectopic or retractile?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Where is the testis?</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Undescended</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">On the normal path: abdomen, inguinal canal or high scrotum</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ectopic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Away from the normal path: thigh, perineum</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Retractile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal. The cremaster muscle pulls it up, and it returns to the scrotum</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Remember when descent happens (third trimester). Anything that shortens the third trimester is a risk factor.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/congenital-anomalies-of-the-kidney-and-urinary-tract/cryptorchidism\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cryptorchidism</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Congenital disorders: hypospadias, epispadias and cryptorchidism). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}

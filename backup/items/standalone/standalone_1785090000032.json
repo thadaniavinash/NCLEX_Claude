@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785090000032",
+  "set": {
+    "id": "set_1021_u9_sata",
+    "order": 32,
+    "outcome": "Cervical, endometrial and ovarian cancer"
+  },
+  "unit": "Unit 9 (Reproductive Disorders)",
+  "draft": true,
+  "title": "Unit 9 SATA 32: Recognizing endometrial cancer",
+  "topic": "Unit 9 (Reproductive Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Before menopause, it may cause bleeding between menses.",
+            "correct": true
+          },
+          {
+            "text": "It is most common before the age of 40 years.",
+            "correct": false
+          },
+          {
+            "text": "The Pap test is a reliable screening test for it.",
+            "correct": false
+          },
+          {
+            "text": "A small amount of bleeding 5 years after menopause is a normal finding.",
+            "correct": false
+          },
+          {
+            "text": "Most cases are found at an early stage.",
+            "correct": true
+          },
+          {
+            "text": "Bleeding after menopause is the most common first sign.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the clinical features of endometrial cancer.",
+        "explanation": "<p>Postmenopausal bleeding is often caused by benign atrophy of the endometrium. However, it is regarded as <b>endometrial cancer until proven otherwise</b>. Pelvic pain and weight loss are late signs.</p><p><b>Correct</b></p><ul><li>(Option 1) Heavy or prolonged menses are also possible.</li><li>(Option 5) The early bleeding brings the client to the health care provider.</li><li>(Option 6) The tumour lies on the inner surface of the uterus and bleeds early.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The median age at diagnosis is about <b>60 years</b>.</li><li>(Option 3) The Pap test samples the <b>cervix</b>. There is no routine screening test for endometrial cancer.</li><li>(Option 4) <b>Any</b> bleeding after menopause is abnormal and needs assessment.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata9-gyn.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata9-gyn.svg\" alt=\"Uterus, tubes and ovaries with an endometrial, a cervical and an ovarian cancer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the first sign of each cancer. Number 1 bleeds early.</figcaption></figure><p class=\"rationale-table-title\"><b>Three gynecologic cancers</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cervical</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Endometrial</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Ovarian</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Main cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Persistent high-risk HPV</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unopposed estrogen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many ovulations, BRCA mutations</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">35 to 55 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">55 to 65 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">55 to 65 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First sign</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postcoital bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Postmenopausal bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bloating, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Found</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">By screening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Late</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Screening test</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes: HPV or Pap test</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Endometrial = postmenopausal bleeding. Cervical = postcoital bleeding. Both bleed, but the setting is different.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/gynecologic-tumors/endometrial-cancer\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Endometrial Cancer</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 9 (Reproductive Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 9 SATA set (learning outcome: Cervical, endometrial and ovarian cancer). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-03T00:00:00.000Z"
+  },
+  "isStandalone": true
+}
