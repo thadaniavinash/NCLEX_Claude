@@ -1,0 +1,1972 @@
+[
+ {
+  "id": "standalone_1785050000001",
+  "title": "Unit 5 SATA 1: Causes of secondary polycythemia",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 1,
+   "outcome": "Primary and secondary polycythemia"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the health histories of several clients who have a high red blood cell count.",
+     "stem": "Which of the following are causes of <b>secondary</b> polycythemia? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Severe chronic obstructive pulmonary disease (COPD)",
+       "correct": true
+      },
+      {
+       "text": "Chronic kidney disease",
+       "correct": false
+      },
+      {
+       "text": "Residence at a high altitude",
+       "correct": true
+      },
+      {
+       "text": "Renal cell carcinoma that secretes erythropoietin",
+       "correct": true
+      },
+      {
+       "text": "JAK2 mutation in a hematopoietic stem cell",
+       "correct": false
+      },
+      {
+       "text": "Cigarette smoking",
+       "correct": true
+      },
+      {
+       "text": "Vitamin B₁₂ deficiency",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Secondary polycythemia is a response to <b>more erythropoietin</b>. The cause is chronic tissue hypoxia, a tumour that makes the hormone, or the use of erythropoietin or androgens, for example by athletes (doping).</p><p><b>Correct</b></p><ul><li>(Option 1) Chronic hypoxemia makes the kidneys release more erythropoietin.</li><li>(Option 3) The partial pressure of oxygen is low, so the body makes more red blood cells to carry it.</li><li>(Option 4) The level of erythropoietin is high although the tissues have enough oxygen. This is an inappropriate response.</li><li>(Option 6) Carbon monoxide occupies hemoglobin (carboxyhemoglobin), and the tissues become hypoxic.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The damaged kidneys make <b>less</b> erythropoietin. The result is anemia.</li><li>(Option 5) This causes <b>primary</b> polycythemia (polycythemia vera). The marrow multiplies without a signal.</li><li>(Option 7) DNA synthesis is impaired, which causes megaloblastic anemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-epo.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-epo.svg\" alt=\"Flow chart that compares primary polycythemia, with low erythropoietin, and secondary polycythemia, with high erythropoietin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The direction of erythropoietin separates the two forms.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of secondary polycythemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, prevention of COPD, no use of erythropoietin or androgens without a prescription</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Complete blood count and oxygen saturation in people with chronic lung disease or obstructive sleep apnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Correction of the hypoxemia to prevent complications of viscous blood</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each option, ask: does it cause hypoxia or add erythropoietin? If yes, it is secondary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000002",
+  "title": "Unit 5 SATA 2: Features that separate primary from secondary polycythemia",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 2,
+   "outcome": "Primary and secondary polycythemia"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is comparing polycythemia vera with secondary polycythemia.",
+     "stem": "Which of the following findings are typical of polycythemia vera and <b>not</b> of secondary polycythemia? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "High hemoglobin level",
+       "correct": false
+      },
+      {
+       "text": "Splenomegaly",
+       "correct": true
+      },
+      {
+       "text": "Low oxygen saturation",
+       "correct": false
+      },
+      {
+       "text": "Erythropoietin level above the reference range",
+       "correct": false
+      },
+      {
+       "text": "Serum erythropoietin level below the reference range",
+       "correct": true
+      },
+      {
+       "text": "High white blood cell and platelet counts",
+       "correct": true
+      },
+      {
+       "text": "JAK2 mutation",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Both forms have too many red blood cells. In primary polycythemia, the <b>marrow</b> is the problem. In secondary polycythemia, the marrow is normal and obeys erythropoietin.</p><p><b>Correct</b></p><ul><li>(Option 2) The spleen enlarges because it stores and forms blood cells. This is not a feature of a simple response to hypoxia.</li><li>(Option 5) The stem cell multiplies by itself. The high red cell mass suppresses the release of the hormone.</li><li>(Option 6) The mutation affects a stem cell that forms all three cell lines (panmyelosis).</li><li>(Option 7) It is present in about 95% of clients with polycythemia vera.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This occurs in <b>both</b> forms, so it does not separate them.</li><li>(Option 3) Hypoxemia suggests a <b>secondary</b> cause, such as COPD or sleep apnea.</li><li>(Option 4) This is the typical finding of secondary polycythemia.</li></ul><p class=\"rationale-table-title\"><b>Primary or secondary?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Polycythemia vera (primary)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">JAK2 mutation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoxemia, erythropoietin-secreting tumour</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Erythropoietin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low (sometimes normal)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High (sometimes normal)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">White blood cells, platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often enlarged</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not enlarged</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Oxygen saturation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often low</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: in polycythemia vera, the marrow works without permission, so the erythropoietin level is low.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks for a difference. Delete every finding that both disorders share before you choose.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000003",
+  "title": "Unit 5 SATA 3: Relative polycythemia",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 3,
+   "outcome": "Primary and secondary polycythemia"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Primary and secondary polycythemia). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is caring for a client with a hematocrit of 0.57 L/L (reference range: 0.38–0.50 L/L) after 3 days of severe diarrhea.",
+     "stem": "Which of the following statements about this type of polycythemia are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Extensive burns can cause the same change.",
+       "correct": true
+      },
+      {
+       "text": "The kidneys release erythropoietin because of hypoxemia.",
+       "correct": false
+      },
+      {
+       "text": "The spleen is enlarged because it stores the extra cells.",
+       "correct": false
+      },
+      {
+       "text": "The bone marrow contains a malignant clone.",
+       "correct": false
+      },
+      {
+       "text": "The plasma volume is decreased.",
+       "correct": true
+      },
+      {
+       "text": "The hematocrit falls when the plasma volume is normal again.",
+       "correct": true
+      },
+      {
+       "text": "The total red blood cell mass is normal.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The hematocrit is a <b>fraction</b>: red blood cells divided by whole blood. It rises when the cells increase (absolute) or when the plasma decreases (relative).</p><p><b>Correct</b></p><ul><li>(Option 1) Plasma leaks out of the capillaries, and the red blood cells remain.</li><li>(Option 5) Water is lost, and the cells become more concentrated (hemoconcentration).</li><li>(Option 6) The cells are diluted to their usual concentration.</li><li>(Option 7) The marrow has not made more cells. This is why the condition is also called pseudopolycythemia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes secondary polycythemia, which is also absolute.</li><li>(Option 3) There are no extra cells in relative polycythemia.</li><li>(Option 4) This describes polycythemia vera, which is an absolute polycythemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-hct.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-hct.svg\" alt=\"Three tubes of centrifuged blood: normal, with little plasma, and with many red blood cells\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the height of the red layer, not only the percentage.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for fluid loss in the stem: diarrhea, burns or diuretics. Fluid loss points to relative polycythemia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/secondary-erythrocytosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Secondary Erythrocytosis</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000004",
+  "title": "Unit 5 SATA 4: Manifestations of polycythemia vera",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 4,
+   "outcome": "Polycythemia vera"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 62-year-old client with polycythemia vera.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Generalized pruritus after a hot shower",
+       "correct": true
+      },
+      {
+       "text": "Red, warm and painful palms and feet",
+       "correct": true
+      },
+      {
+       "text": "Fullness in the left upper quadrant of the abdomen",
+       "correct": true
+      },
+      {
+       "text": "Pale conjunctivae",
+       "correct": false
+      },
+      {
+       "text": "Ruddy, plethoric face",
+       "correct": true
+      },
+      {
+       "text": "Headache, dizziness and tinnitus",
+       "correct": true
+      },
+      {
+       "text": "Spoon-shaped nails",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>The high red cell mass makes the blood <b>viscous</b> and the vessels <b>full</b>. Most manifestations follow from slow flow, overfilled vessels or an enlarged spleen.</p><p><b>Correct</b></p><ul><li>(Option 1) Aquagenic pruritus is a hallmark and may be the earliest symptom.</li><li>(Option 2) This is erythromelalgia. Platelets clump in small vessels.</li><li>(Option 3) The spleen is enlarged and presses on the stomach.</li><li>(Option 5) The skin vessels are overfilled with red blood cells.</li><li>(Option 6) Viscous blood flows slowly through the cerebral vessels.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) Pallor indicates <b>anemia</b>, which is the opposite problem.</li><li>(Option 7) Koilonychia is a finding of iron deficiency anemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-visc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-visc.svg\" alt=\"Flow chart from increased blood cells to viscous blood, full vessels and high cell turnover\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Each manifestation belongs to one of three branches.</figcaption></figure><p class=\"rationale-table-title\"><b>Polycythemia vera: PRISM</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Plethora</b><br>Ruddy face and palms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Rubbing the skin</b><br>Pruritus after warm water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ischemia and thrombosis</b><br>Stroke, deep vein thrombosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Splenomegaly</b><br>Early satiety, left upper quadrant fullness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Mind and eyes</b><br>Headache, dizziness, tinnitus, blurred vision</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Too many cells = red and sluggish. Too few cells = pale and breathless. Discard the pale options.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000005",
+  "title": "Unit 5 SATA 5: Pathogenesis of polycythemia vera",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 5,
+   "outcome": "Polycythemia vera"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The student nurse is studying the pathogenesis of polycythemia vera.",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "It is a myeloproliferative neoplasm that arises from one stem cell.",
+       "correct": true
+      },
+      {
+       "text": "Chronic hypoxemia starts the disorder.",
+       "correct": false
+      },
+      {
+       "text": "Red blood cells are produced without the need for erythropoietin.",
+       "correct": true
+      },
+      {
+       "text": "An acquired JAK2 mutation is present in most clients.",
+       "correct": true
+      },
+      {
+       "text": "The bone marrow is replaced by immature blasts.",
+       "correct": false
+      },
+      {
+       "text": "Only the red blood cell line is affected.",
+       "correct": false
+      },
+      {
+       "text": "The cells mature and look normal.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Polycythemia vera is a slow, clonal disorder of the stem cell. The peak incidence is between 50 and 70 years. There is <b>no known primary prevention</b>, because the mutation is acquired by chance during life.</p><p><b>Correct</b></p><ul><li>(Option 1) All the extra cells belong to one clone.</li><li>(Option 3) This is why the serum level of the hormone is usually low.</li><li>(Option 4) JAK2 passes on the signal of erythropoietin. The mutation leaves the signal switched on.</li><li>(Option 7) The problem is the number of cells, not their maturity.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Hypoxemia causes secondary polycythemia.</li><li>(Option 5) This describes <b>acute leukemia</b>.</li><li>(Option 6) White blood cells and platelets usually increase as well.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tree.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tree.svg\" alt=\"Maturation of blood cells from the stem cell, with the malignancy that arises at each stage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Polycythemia vera arises in the myeloid line from cells that mature.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-epo.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-epo.svg\" alt=\"Flow chart that compares primary polycythemia, with low erythropoietin, and secondary polycythemia, with high erythropoietin\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left side: the order comes from the marrow itself.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Keep two questions apart: do the cells mature? Who gives the order? In polycythemia vera, they mature, and nobody gives the order.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000006",
+  "title": "Unit 5 SATA 6: Complications of polycythemia vera",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 6,
+   "outcome": "Polycythemia vera"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Polycythemia vera). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is planning the assessment of a client with untreated polycythemia vera.",
+     "stem": "For which of the following complications is the client at increased risk? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Ischemic stroke",
+       "correct": true
+      },
+      {
+       "text": "Pernicious anemia",
+       "correct": false
+      },
+      {
+       "text": "Gout",
+       "correct": true
+      },
+      {
+       "text": "Acute myeloid leukemia",
+       "correct": true
+      },
+      {
+       "text": "Multiple myeloma",
+       "correct": false
+      },
+      {
+       "text": "Deep vein thrombosis",
+       "correct": true
+      },
+      {
+       "text": "Gastrointestinal bleeding",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The client can <b>clot and bleed</b>. The blood is viscous, but the platelets may not function well. Later, the marrow may become fibrotic (myelofibrosis) or change into acute leukemia.</p><p><b>Correct</b></p><ul><li>(Option 1) Slow, viscous blood clots in the arteries. Thrombosis is the main cause of death.</li><li>(Option 3) The rapid turnover of cells releases nucleic acids, which are broken down to uric acid.</li><li>(Option 4) The abnormal clone changes into acute leukemia in a small number of clients.</li><li>(Option 6) Venous stasis and active platelets promote thrombus formation.</li><li>(Option 7) The platelets function poorly, and peptic ulcers are common.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is an autoimmune disorder of the stomach and has no relation to polycythemia vera.</li><li>(Option 5) Myeloma arises from plasma cells, which belong to the lymphoid line.</li></ul><p class=\"rationale-table-title\"><b>Complications and their mechanisms</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What may be found</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Arterial thrombosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Viscosity, active platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Facial droop, chest pain, transient vision loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Venous thrombosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Stasis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unilateral calf swelling; hepatic vein thrombosis (Budd-Chiari syndrome)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bleeding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal platelets, acquired von Willebrand disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Melena, epistaxis, ecchymoses</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hyperuricemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High cell turnover</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gout, kidney stones</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Transformation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">New mutations in the clone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myelofibrosis, acute myeloid leukemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Do not delete bleeding because you chose thrombosis. In this disorder, both are possible.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/myeloproliferative-disorders/polycythemia-vera\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Polycythemia Vera</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000007",
+  "title": "Unit 5 SATA 7: Manifestations of bone marrow failure in ALL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 7,
+   "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 4-year-old child with newly diagnosed acute lymphoblastic leukemia (ALL).",
+     "stem": "Which of the following findings are caused by <b>bone marrow failure</b>? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Fever with recurrent infections",
+       "correct": true
+      },
+      {
+       "text": "Repeated epistaxis",
+       "correct": true
+      },
+      {
+       "text": "Enlarged, painless cervical lymph nodes",
+       "correct": false
+      },
+      {
+       "text": "Petechiae on the lower extremities",
+       "correct": true
+      },
+      {
+       "text": "Enlarged liver and spleen",
+       "correct": false
+      },
+      {
+       "text": "Headache with vomiting",
+       "correct": false
+      },
+      {
+       "text": "Pallor and fatigue",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Lymphoblasts crowd the marrow, and the normal cells disappear. The result is <b>pancytopenia</b>. All the other manifestations come from blasts that infiltrate organs.</p><p><b>Correct</b></p><ul><li>(Option 1) The marrow makes too few neutrophils, so bacteria multiply.</li><li>(Option 2) Bleeding from mucous membranes is typical of a low platelet count.</li><li>(Option 4) The marrow makes too few platelets (thrombocytopenia).</li><li>(Option 7) The marrow makes too few red blood cells (anemia).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) This is also caused by infiltration.</li><li>(Option 5) This is caused by <b>infiltration</b> of the organs by lymphoblasts.</li><li>(Option 6) This suggests that the blasts have infiltrated the meninges.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-marrow.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-marrow.svg\" alt=\"Normal bone marrow beside a marrow that is filled with blasts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The blasts take the space of the normal cells.</figcaption></figure><p class=\"rationale-table-title\"><b>From the count to the finding</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cells that are missing</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Red blood cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pallor, fatigue, tachycardia, dyspnea on exertion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neutrophils</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, recurrent or severe infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Platelets</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Petechiae, ecchymoses, epistaxis, bleeding gums</td></tr></tbody></table><p class=\"rationale-table-note\">Every other finding is infiltration: nodes, liver, spleen, bone, meninges.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> The stem asks about one mechanism. Sort the options into two groups: cells that are <b>missing</b> and organs that are <b>full</b>.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000008",
+  "title": "Unit 5 SATA 8: Infiltration of organs in ALL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 8,
+   "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is caring for a child with acute lymphoblastic leukemia (ALL).",
+     "stem": "Which of the following findings suggest that leukemic cells have <b>infiltrated</b> tissues outside the blood? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Oral candidiasis",
+       "correct": false
+      },
+      {
+       "text": "Painless swelling of one testis",
+       "correct": true
+      },
+      {
+       "text": "Drooping of one side of the face",
+       "correct": true
+      },
+      {
+       "text": "Bone pain with refusal to walk",
+       "correct": true
+      },
+      {
+       "text": "Abdominal fullness with a palpable spleen and liver",
+       "correct": true
+      },
+      {
+       "text": "Headache, vomiting and nuchal rigidity",
+       "correct": true
+      },
+      {
+       "text": "Ecchymoses after minor trauma",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Involvement of the <b>central nervous system</b> is more common in ALL than in the other leukemias. The brain and the testes are called sanctuary sites, and a relapse often starts there.</p><p><b>Correct</b></p><ul><li>(Option 2) The testis is a sanctuary site, where blasts can survive.</li><li>(Option 3) Meningeal infiltration can cause palsy of a cranial nerve.</li><li>(Option 4) The expanding marrow and the blasts under the periosteum cause pain. A limp is a common first sign.</li><li>(Option 5) Blasts accumulate in the organs of the mononuclear phagocyte system.</li><li>(Option 6) Blasts enter the meninges and raise the intracranial pressure.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is an infection caused by reduced immunity.</li><li>(Option 7) This is caused by thrombocytopenia, not by infiltration.</li></ul><p class=\"rationale-table-title\"><b>Where lymphoblasts go</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Site</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone and periosteum</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, limp, refusal to walk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lymph nodes, liver, spleen</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless enlargement, early satiety</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Meninges, cranial nerves</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Headache, vomiting, nuchal rigidity, facial palsy, diplopia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Thymus (T-cell ALL)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mediastinal mass: cough, dyspnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Testis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Painless, firm enlargement</td></tr></tbody></table><p class=\"rationale-table-note\">In a child with unexplained bone pain and bruising, leukemia must be excluded.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Infiltration makes things larger, painful or compressed. Cytopenia makes the client pale, bleeding or infected.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000009",
+  "title": "Unit 5 SATA 9: Etiology and epidemiology of ALL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 9,
+   "outcome": "Acute lymphoblastic leukemia (ALL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute lymphoblastic leukemia (ALL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is answering questions from the parents of a child with acute lymphoblastic leukemia (ALL).",
+     "stem": "Which of the following statements by the nurse are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "“You could have prevented it with a healthier diet.”",
+       "correct": false
+      },
+      {
+       "text": "“Your other children can catch the disease.”",
+       "correct": false
+      },
+      {
+       "text": "“The genetic changes are acquired in a precursor of the lymphocytes.”",
+       "correct": true
+      },
+      {
+       "text": "“The highest incidence is between 2 and 5 years of age.”",
+       "correct": true
+      },
+      {
+       "text": "“Children with Down syndrome have a higher risk.”",
+       "correct": true
+      },
+      {
+       "text": "“The disease develops slowly over many years.”",
+       "correct": false
+      },
+      {
+       "text": "“ALL is the most common cancer in childhood.”",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Most children with ALL have <b>no known risk factor</b>. Ionizing radiation and some genetic syndromes increase the risk. Lymphoblasts are ≥ 20% of the cells in the bone marrow.</p><p><b>Correct</b></p><ul><li>(Option 3) The cell stops maturing and multiplies. Both B-cell and T-cell forms exist.</li><li>(Option 4) A second, smaller peak occurs in adults after the age of 50.</li><li>(Option 5) Trisomy 21 increases the risk of both ALL and AML.</li><li>(Option 7) It accounts for about 75% of leukemias in children.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) No measure of primary prevention is known for most children. This statement also adds to the parents’ guilt.</li><li>(Option 2) Leukemia is not contagious.</li><li>(Option 6) ALL is <b>acute</b>. The manifestations develop within days to weeks.</li></ul><p class=\"rationale-table-title\"><b>Typical age at diagnosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Leukemia</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Course</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ALL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child of 2 to 5 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days to weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">AML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult over 60 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Days to weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Middle-aged or older adult, mean 66 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Years, then a blast phase</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CLL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, mean 70 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Many years</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: ALL = “all kids”. CLL = “comes late in life”.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Parents often ask, “Did we cause this?” Options that blame the family or call cancer contagious are wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Lymphoblastic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000010",
+  "title": "Unit 5 SATA 10: Manifestations of CLL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 10,
+   "outcome": "Chronic lymphocytic leukemia (CLL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic lymphocytic leukemia (CLL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 71-year-old client with chronic lymphocytic leukemia (CLL).",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Lytic lesions of the skull",
+       "correct": false
+      },
+      {
+       "text": "Recurrent pneumonia",
+       "correct": true
+      },
+      {
+       "text": "Drenching night sweats and weight loss",
+       "correct": true
+      },
+      {
+       "text": "Palpable spleen",
+       "correct": true
+      },
+      {
+       "text": "Gingival hypertrophy",
+       "correct": false
+      },
+      {
+       "text": "No symptoms, with a high lymphocyte count on a routine test",
+       "correct": true
+      },
+      {
+       "text": "Painless enlargement of the cervical lymph nodes",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>CLL is the most common leukemia in adults in the Western world. It is <b>indolent</b>: the cells multiply slowly but live too long. Bone marrow failure is a late finding.</p><p><b>Correct</b></p><ul><li>(Option 2) The malignant B cells do not make effective antibodies (hypogammaglobulinemia).</li><li>(Option 3) These constitutional symptoms occur in a minority of clients, usually in progressive disease.</li><li>(Option 4) The lymphocytes accumulate in the spleen.</li><li>(Option 6) Many clients have no symptoms when the disease is found.</li><li>(Option 7) Lymphadenopathy is the most common physical finding. It is present in more than 50% of clients.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This is a finding of multiple myeloma.</li><li>(Option 5) Infiltration of the gums is typical of some forms of <b>AML</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-cll.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-cll.svg\" alt=\"Flow chart from the accumulation of B lymphocytes to lymphadenopathy, infection, autoimmune cytopenia and marrow failure\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The large number of lymphocytes does not protect the client.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Older adult + lymphadenopathy + lymphocytosis + few complaints = think of CLL.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Lymphocytic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000011",
+  "title": "Unit 5 SATA 11: Laboratory findings in CLL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 11,
+   "outcome": "Chronic lymphocytic leukemia (CLL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic lymphocytic leukemia (CLL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">48.6 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Lymphocytes</b><br>Male: 0.8–3.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">43.1 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Neutrophils, absolute</b><br>2.0–7.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.2 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blasts</b><br>0%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">108 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">176 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Immunoglobulin G (IgG)</b><br>7.0–16.0 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">3.9 g/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the laboratory results of a 68-year-old male client who has fatigue and painless lymphadenopathy.",
+     "stem": "Which of the following results are consistent with chronic lymphocytic leukemia (CLL)? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Lymphocytes",
+       "correct": true
+      },
+      {
+       "text": "Immunoglobulin G",
+       "correct": true
+      },
+      {
+       "text": "Neutrophils",
+       "correct": false
+      },
+      {
+       "text": "Hemoglobin",
+       "correct": true
+      },
+      {
+       "text": "White blood cell count",
+       "correct": true
+      },
+      {
+       "text": "Platelets",
+       "correct": false
+      },
+      {
+       "text": "Blasts",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>CLL is a clone of <b>small, mature-looking B lymphocytes</b>. They are fragile, and some burst when the smear is made. These are called smudge cells.</p><p><b>Correct</b></p><ul><li>(Option 1) CLL is suspected when the count stays above 5 × 10⁹/L (reference range for a male: 0.8–3.5 × 10⁹/L).</li><li>(Option 2) Normal B cells are replaced, so the level of antibodies is low.</li><li>(Option 4) The anemia results from marrow infiltration or autoimmune hemolysis.</li><li>(Option 5) The total is high because of the lymphocytes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The result is within the reference range.</li><li>(Option 6) The result is within the reference range. Thrombocytopenia occurs in late disease.</li><li>(Option 7) No blasts are present. Blasts of 20% or more would indicate <b>acute</b> leukemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-smears.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-smears.svg\" alt=\"Blood smears of AML, ALL, CML and CLL\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">CLL, lower right: many small lymphocytes and a smudge cell.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for two things in the differential count: which cell is high, and whether there are blasts. High lymphocytes without blasts = chronic lymphocytic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Lymphocytic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000012",
+  "title": "Unit 5 SATA 12: Immune complications of CLL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 12,
+   "outcome": "Chronic lymphocytic leukemia (CLL)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic lymphocytic leukemia (CLL)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is explaining to a colleague why clients with chronic lymphocytic leukemia (CLL) have problems with immunity.",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Herpes zoster can occur because immunity is reduced.",
+       "correct": true
+      },
+      {
+       "text": "The client is at risk because the cells are blasts.",
+       "correct": false
+      },
+      {
+       "text": "A low level of immunoglobulins increases the risk of bacterial infections.",
+       "correct": true
+      },
+      {
+       "text": "The malignant B cells do not produce effective antibodies.",
+       "correct": true
+      },
+      {
+       "text": "Autoantibodies may destroy red blood cells.",
+       "correct": true
+      },
+      {
+       "text": "The disease often changes into acute myeloid leukemia.",
+       "correct": false
+      },
+      {
+       "text": "The high lymphocyte count protects the client against viruses.",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>CLL is a paradox: <b>many lymphocytes, little immunity</b>. The client cannot fight infections and may also attack their own blood cells.</p><p><b>Correct</b></p><ul><li>(Option 1) The defect also affects T cells, which normally keep the virus latent.</li><li>(Option 3) Hypogammaglobulinemia develops in up to two-thirds of clients. Infection is a major cause of death.</li><li>(Option 4) They look mature but do not become functional plasma cells.</li><li>(Option 5) The result is autoimmune hemolytic anemia with a positive direct antiglobulin (Coombs) test.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Blasts are the cells of acute leukemia. The cells of CLL look mature.</li><li>(Option 6) This is a risk in <b>CML</b>. CLL can change into an aggressive lymphoma (Richter transformation) in about 2% to 10% of cases.</li><li>(Option 7) The cells belong to one clone and do not function.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-cll.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-cll.svg\" alt=\"Flow chart from the accumulation of B lymphocytes to lymphadenopathy, infection, autoimmune cytopenia and marrow failure\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the amber and the red boxes: too few good antibodies, and some harmful ones.</figcaption></figure><p class=\"rationale-table-title\"><b>Levels of prevention in CLL</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No proven measure; the cause is unknown, and some cases occur in families</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No screening program; most early cases are found on a complete blood count that is done for another reason</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Influenza, pneumococcal and recombinant herpes zoster vaccines, and early recognition of infection</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Count is not the same as function. Do not choose an option that assumes that leukemic cells work.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Lymphocytic Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000013",
+  "title": "Unit 5 SATA 13: Risk factors for AML",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 13,
+   "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is preparing a health education session about the risk factors for acute myeloid leukemia (AML).",
+     "stem": "Which of the following should the nurse include? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Seasonal influenza",
+       "correct": false
+      },
+      {
+       "text": "Down syndrome",
+       "correct": true
+      },
+      {
+       "text": "Occupational exposure to benzene",
+       "correct": true
+      },
+      {
+       "text": "Iron deficiency anemia",
+       "correct": false
+      },
+      {
+       "text": "Myelodysplastic syndrome",
+       "correct": true
+      },
+      {
+       "text": "Previous chemotherapy or radiation therapy",
+       "correct": true
+      },
+      {
+       "text": "Cigarette smoking",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>AML is the most common <b>acute</b> leukemia in adults, and the risk increases with age. Mutations accumulate in a stem cell until it cannot mature beyond the blast stage.</p><p><b>Correct</b></p><ul><li>(Option 2) Genetic syndromes such as trisomy 21 and Fanconi anemia increase the risk.</li><li>(Option 3) Benzene damages the DNA of stem cells. It is found in petroleum products and some industrial solvents.</li><li>(Option 5) This clonal marrow disorder often develops into AML.</li><li>(Option 6) Alkylating agents and ionizing radiation can cause a second cancer years later.</li><li>(Option 7) Tobacco smoke contains benzene and other carcinogens.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Influenza does not cause AML. Some other viruses are linked to lymphoid cancers.</li><li>(Option 4) This is caused by a lack of iron, not by a malignant clone.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention in AML</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking, protective equipment and ventilation where benzene is used, avoidance of unnecessary radiation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No population screening; blood counts in people with myelodysplastic syndrome or earlier chemotherapy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of infection and bleeding in people with AML</td></tr></tbody></table><p class=\"rationale-table-note\">Only a small number of cases have a known, avoidable cause.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the factor can damage DNA in the marrow. Chemicals, radiation and an abnormal clone can. A nutritional deficiency cannot.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/overview-of-leukemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000014",
+  "title": "Unit 5 SATA 14: Findings that point to AML rather than ALL",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 14,
+   "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 66-year-old client with acute leukemia. The type of leukemia is not yet known.",
+     "stem": "Which of the following findings are more typical of acute myeloid leukemia (AML) than of acute lymphoblastic leukemia (ALL)? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "The age of the client",
+       "correct": true
+      },
+      {
+       "text": "Swollen gums that cover part of the teeth",
+       "correct": true
+      },
+      {
+       "text": "Fever with a low neutrophil count",
+       "correct": false
+      },
+      {
+       "text": "Petechiae and epistaxis",
+       "correct": false
+      },
+      {
+       "text": "Auer rods in the cytoplasm of the blasts",
+       "correct": true
+      },
+      {
+       "text": "Blasts that stain positive for myeloperoxidase",
+       "correct": true
+      },
+      {
+       "text": "Mediastinal mass",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Both acute leukemias cause pancytopenia, and the bedside findings overlap. The <b>blast</b> gives the answer: its granules, its stains and its surface markers.</p><p><b>Correct</b></p><ul><li>(Option 1) AML is mainly a disease of older adults. ALL is mainly a disease of children.</li><li>(Option 2) Gingival hypertrophy is caused by blasts of the monocyte line. A dentist may notice it first.</li><li>(Option 5) These red, needle-shaped inclusions are pathognomonic for AML.</li><li>(Option 6) This enzyme belongs to the granules of myeloid cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Neutropenia occurs in both types.</li><li>(Option 4) Thrombocytopenia occurs in <b>both</b> types.</li><li>(Option 7) Infiltration of the thymus suggests T-cell ALL.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-smears.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-smears.svg\" alt=\"Blood smears of AML, ALL, CML and CLL\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare AML and ALL in the upper row.</figcaption></figure><p class=\"rationale-table-title\"><b>AML or ALL?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">AML</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ALL</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adults</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Children of 2 to 5 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large, more cytoplasm, granules, Auer rods</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smaller, little cytoplasm, no Auer rods</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical infiltration</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gums, skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymph nodes, meninges, testes, thymus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stain or marker</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myeloperoxidase</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Terminal deoxynucleotidyl transferase (TdT)</td></tr></tbody></table><p class=\"rationale-table-note\">AML = Auer rods, Adults. ALL = Adenopathy, Little people.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> “More typical of” means that shared findings are wrong, even when they are true for the disease.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-myeloid-leukemia-aml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Myeloid Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000015",
+  "title": "Unit 5 SATA 15: Interpreting a complete blood count in AML",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 15,
+   "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38.0 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Blasts</b><br>0%</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">82%</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Neutrophils, absolute</b><br>2.0–7.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.4 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Female: 115–155 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">71 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14 × 10⁹/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the laboratory results of a female client with newly diagnosed acute myeloid leukemia (AML).",
+     "stem": "Which of the following manifestations should the nurse expect from these results? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Petechiae",
+       "correct": true
+      },
+      {
+       "text": "Plethoric face",
+       "correct": false
+      },
+      {
+       "text": "Dyspnea on exertion",
+       "correct": true
+      },
+      {
+       "text": "Protection from infection by the high white blood cell count",
+       "correct": false
+      },
+      {
+       "text": "Fever without an obvious source",
+       "correct": true
+      },
+      {
+       "text": "Bleeding gums",
+       "correct": true
+      },
+      {
+       "text": "Aquagenic pruritus",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>In AML, the white blood cell count may be high, normal or low. The <b>neutrophil count</b> shows the risk of infection. Blasts of <b>20% or more</b> in the blood or bone marrow support the diagnosis of acute leukemia.</p><p><b>Correct</b></p><ul><li>(Option 1) The platelet count is very low. Spontaneous bleeding is possible.</li><li>(Option 3) The hemoglobin level is low, so less oxygen reaches the tissues.</li><li>(Option 5) The absolute neutrophil count is very low. Infection may cause fever but little pus or erythema.</li><li>(Option 6) Mucosal bleeding is typical of severe thrombocytopenia.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a finding of polycythemia vera. This client is anemic.</li><li>(Option 4) Most of the cells are blasts, which cannot ingest bacteria. Look at the neutrophils.</li><li>(Option 7) This is also a finding of polycythemia vera.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-marrow.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-marrow.svg\" alt=\"Normal bone marrow beside a marrow that is filled with blasts\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Many cells in the marrow, but few useful cells in the blood.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read three lines and connect each to a finding: hemoglobin = fatigue, neutrophils = infection, platelets = bleeding.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/acute-myeloid-leukemia-aml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Myeloid Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000016",
+  "title": "Unit 5 SATA 16: Tumour lysis syndrome",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 16,
+   "outcome": "Acute myeloid leukemia (AML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Acute myeloid leukemia (AML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">2000</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.6 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.3 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Phosphate (PO₄)</b><br>0.81–1.58 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.40 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.60 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.24 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1.78 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Uric acid</b><br>Male: 208–400 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">392 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">790 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">88 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">176 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">139 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.8 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">6.1 mmol/L</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the results of a male client with acute leukemia and a very high blast count.",
+     "stem": "Which of the following changes between 0800 and 2000 are consistent with tumour lysis syndrome? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Glucose",
+       "correct": false
+      },
+      {
+       "text": "Uric acid",
+       "correct": true
+      },
+      {
+       "text": "Creatinine",
+       "correct": true
+      },
+      {
+       "text": "Calcium",
+       "correct": true
+      },
+      {
+       "text": "Potassium",
+       "correct": true
+      },
+      {
+       "text": "Sodium",
+       "correct": false
+      },
+      {
+       "text": "Phosphate",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Tumour lysis syndrome occurs when <b>many malignant cells break down at the same time</b>. It can occur spontaneously, but it is most common soon after treatment starts. The dangers are dysrhythmias, seizures and acute kidney injury.</p><p><b>Correct</b></p><ul><li>(Option 2) Nucleic acids from the cell nuclei are broken down to uric acid.</li><li>(Option 3) Crystals of uric acid and calcium phosphate obstruct the renal tubules.</li><li>(Option 4) Calcium <b>falls</b> because it binds to the phosphate.</li><li>(Option 5) Potassium is the main cation inside cells. It is released when the blasts break down.</li><li>(Option 7) Blasts contain more phosphate than normal cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The result stays within the reference range and is not part of the syndrome.</li><li>(Option 6) The result did not change. Sodium is mainly an extracellular ion.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tls.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tls.svg\" alt=\"Flow chart from cell breakdown to high potassium, uric acid and phosphate, low calcium and kidney injury\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The contents of the cells enter the blood.</figcaption></figure><p class=\"rationale-table-title\"><b>Tumour lysis syndrome: PUCK</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Phosphate ↑</b><br>Binds calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Uric acid ↑</b><br>Crystals in the tubules, oliguria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Calcium ↓</b><br>Tetany, paresthesia, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">K</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Potassium (K⁺) ↑</b><br>Peaked T waves, dysrhythmias</td></tr></tbody></table><p class=\"rationale-table-note\">Only the C goes down.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask of each substance: is it inside the cell? If yes, it rises. Calcium is the exception.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/principles-of-cancer-therapy/management-of-adverse-effects-of-cancer-therapy\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Tumor Lysis Syndrome (in Management of Adverse Effects of Cancer Therapy)</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000017",
+  "title": "Unit 5 SATA 17: Pathogenesis of CML",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 17,
+   "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The student nurse is studying the pathogenesis of chronic myeloid leukemia (CML).",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "The Philadelphia chromosome is inherited from a parent.",
+       "correct": false
+      },
+      {
+       "text": "The cells stop at the blast stage from the beginning.",
+       "correct": false
+      },
+      {
+       "text": "The abnormal cells resist normal cell death.",
+       "correct": true
+      },
+      {
+       "text": "Parts of chromosomes 9 and 22 change places.",
+       "correct": true
+      },
+      {
+       "text": "An excess of erythropoietin starts the disease.",
+       "correct": false
+      },
+      {
+       "text": "The granulocytes can still mature.",
+       "correct": true
+      },
+      {
+       "text": "The BCR::ABL fusion gene codes for an active tyrosine kinase.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>CML is defined by <b>BCR::ABL</b>. Ionizing radiation increases the risk, but most clients have no known risk factor.</p><p><b>Correct</b></p><ul><li>(Option 3) Reduced apoptosis adds to the large number of cells.</li><li>(Option 4) This reciprocal translocation, t(9;22), creates the Philadelphia chromosome.</li><li>(Option 6) The blood therefore contains every stage, from myeloblast to neutrophil.</li><li>(Option 7) The enzyme sends a growth signal that never stops.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The change is <b>acquired</b> in one stem cell. It is not passed on to children.</li><li>(Option 2) This describes acute leukemia. In CML, blasts increase only in the later phases.</li><li>(Option 5) Erythropoietin is the cause of secondary polycythemia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-phil.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-phil.svg\" alt=\"Chromosomes 9 and 22 before and after the translocation, with the BCR::ABL fusion gene on the short chromosome 22\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The new, short chromosome 22 is the Philadelphia chromosome.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the words: Philadelphia, 9 and 22, BCR::ABL, tyrosine kinase, CML. If you recognize one, you know the rest.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000018",
+  "title": "Unit 5 SATA 18: Manifestations of the chronic phase of CML",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 18,
+   "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 64-year-old client in the chronic phase of chronic myeloid leukemia (CML).",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Early satiety",
+       "correct": true
+      },
+      {
+       "text": "Lytic lesions of the vertebrae",
+       "correct": false
+      },
+      {
+       "text": "Fatigue and unintentional weight loss",
+       "correct": true
+      },
+      {
+       "text": "Pain in the left upper quadrant and the left shoulder",
+       "correct": true
+      },
+      {
+       "text": "Severe infection caused by a lack of neutrophils",
+       "correct": false
+      },
+      {
+       "text": "A white blood cell count that is found to be very high on a routine test",
+       "correct": true
+      },
+      {
+       "text": "Night sweats",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>About 85% of clients are diagnosed in the <b>chronic phase</b>. The hallmark finding is <b>splenomegaly</b>, and the blood shows neutrophils, basophils and eosinophils at all stages.</p><p><b>Correct</b></p><ul><li>(Option 1) The large spleen presses on the stomach.</li><li>(Option 3) A large mass of dividing cells increases the metabolic rate.</li><li>(Option 4) The spleen stretches its capsule and irritates the diaphragm. Shoulder pain is referred pain.</li><li>(Option 6) Many clients have no symptoms at the time of diagnosis.</li><li>(Option 7) This is also caused by the high metabolic rate.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a finding of multiple myeloma.</li><li>(Option 5) Neutrophils are plentiful and mostly functional in the chronic phase.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-smears.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-smears.svg\" alt=\"Blood smears of AML, ALL, CML and CLL\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">CML, lower left: many granulocytes of different ages, including an eosinophil (orange granules) and a basophil (dark granules).</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> For CML, connect three findings: older adult, very high granulocyte count, large spleen.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000019",
+  "title": "Unit 5 SATA 19: Progression to the blast phase of CML",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 19,
+   "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a client who has had chronic myeloid leukemia (CML) for 5 years.",
+     "stem": "Which of the following findings suggest progression to the <b>blast phase</b>? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Blasts are 2% of the white blood cells.",
+       "correct": false
+      },
+      {
+       "text": "New bone pain",
+       "correct": true
+      },
+      {
+       "text": "High fever with signs of sepsis",
+       "correct": true
+      },
+      {
+       "text": "Spleen that enlarges rapidly",
+       "correct": true
+      },
+      {
+       "text": "The Philadelphia chromosome is present.",
+       "correct": false
+      },
+      {
+       "text": "Blasts are 34% of the white blood cells.",
+       "correct": true
+      },
+      {
+       "text": "New petechiae and bleeding gums",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>In the blast phase, the cells lose the ability to mature. CML then <b>behaves like an acute leukemia</b>: about two-thirds of cases are myeloid and about one-third are lymphoid.</p><p><b>Correct</b></p><ul><li>(Option 2) Blasts accumulate in the bone and other tissues.</li><li>(Option 3) The blasts replace functional neutrophils.</li><li>(Option 4) Worsening splenomegaly is a sign of progression.</li><li>(Option 6) Blasts of 20% or more in the blood or bone marrow define the blast phase.</li><li>(Option 7) The marrow is replaced by blasts, and the platelet count falls.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A low percentage is typical of the chronic phase.</li><li>(Option 5) It is present from the start in more than 90% of clients. It does not show progression.</li></ul><p class=\"rationale-table-title\"><b>The three phases of untreated CML</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Phase</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Blasts</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Below 10%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Few or no symptoms, splenomegaly; lasts about 5 to 6 years</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Accelerated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">10% to 19%</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anemia, abnormal platelet count, more basophils, larger spleen, fever, weight loss</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">20% or more</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection, bleeding, bone pain: like acute leukemia</td></tr></tbody></table><p class=\"rationale-table-note\">The number to remember is 20%. It is the same for AML, ALL and the blast phase of CML.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for what is <b>new</b>. Findings that were present from the start do not show progression.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Myeloid Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000020",
+  "title": "Unit 5 SATA 20: Comparison of the four leukemias",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 20,
+   "outcome": "Chronic myeloid leukemia (CML)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Chronic myeloid leukemia (CML)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The student nurse is studying the differences between the four main types of leukemia.",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "ALL is the most common leukemia in older adults.",
+       "correct": false
+      },
+      {
+       "text": "Lymphoid leukemias arise from precursors of platelets.",
+       "correct": false
+      },
+      {
+       "text": "The Philadelphia chromosome can also occur in ALL.",
+       "correct": true
+      },
+      {
+       "text": "Auer rods are found in CLL.",
+       "correct": false
+      },
+      {
+       "text": "Chronic leukemias consist mainly of cells that look mature.",
+       "correct": true
+      },
+      {
+       "text": "Without treatment, acute leukemias are fatal within weeks to months.",
+       "correct": true
+      },
+      {
+       "text": "Acute leukemias consist mainly of immature blasts.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Two questions classify every leukemia. <b>How mature</b> is the cell (acute or chronic)? <b>Which line</b> does it belong to (myeloid or lymphoid)?</p><p><b>Correct</b></p><ul><li>(Option 3) It occurs mainly in adults with ALL. It is typical of CML, but it is not limited to CML.</li><li>(Option 5) The cells mature but are too many and live too long.</li><li>(Option 6) The marrow fails quickly.</li><li>(Option 7) The cells stop maturing. Blasts are 20% or more of the cells in the marrow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) In older adults, CLL and AML are the most common. ALL is the most common in children.</li><li>(Option 2) Platelets belong to the <b>myeloid</b> line. Lymphoid leukemias arise from precursors of B and T cells.</li><li>(Option 4) Auer rods are found in AML.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-tree.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-tree.svg\" alt=\"Maturation of blood cells from the stem cell, with the malignancy that arises at each stage\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Find the stage and the line, and you have the name.</figcaption></figure><p class=\"rationale-table-title\"><b>The four leukemias in one table</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main cell</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">ALL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymphoblast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Child, bone pain, meningeal signs, lymphadenopathy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">AML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myeloblast</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, Auer rods, gingival hypertrophy</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CLL</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mature B lymphocyte</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Older adult, lymphadenopathy, infections, smudge cells</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">CML</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Granulocytes at all stages</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Philadelphia chromosome, marked splenomegaly</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the name word by word: acute = blasts, chronic = mature; lympho = B and T cells, myelo = the rest.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/leukemias/overview-of-leukemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Leukemia</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000021",
+  "title": "Unit 5 SATA 21: Manifestations of multiple myeloma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 21,
+   "outcome": "Plasma cell myeloma (multiple myeloma)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Plasma cell myeloma (multiple myeloma)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 69-year-old client with multiple myeloma.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Persistent back pain",
+       "correct": true
+      },
+      {
+       "text": "Gingival hypertrophy",
+       "correct": false
+      },
+      {
+       "text": "Recurrent pneumonia",
+       "correct": true
+      },
+      {
+       "text": "Fracture of a rib after a cough",
+       "correct": true
+      },
+      {
+       "text": "Constipation, polyuria and confusion",
+       "correct": true
+      },
+      {
+       "text": "Fatigue and pallor",
+       "correct": true
+      },
+      {
+       "text": "Marked enlargement of the lymph nodes and spleen",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Myeloma is a malignant clone of <b>plasma cells</b> in the bone marrow. It damages organs in four ways, which the acronym CRAB describes.</p><p><b>Correct</b></p><ul><li>(Option 1) Lytic lesions weaken the vertebrae. Bone pain is the most common symptom.</li><li>(Option 3) The abnormal antibody is useless, and normal antibodies are few.</li><li>(Option 4) A fracture after minimal force is a pathologic fracture.</li><li>(Option 5) These are manifestations of <b>hypercalcemia</b>.</li><li>(Option 6) Plasma cells crowd the marrow, and the kidneys make less erythropoietin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests AML.</li><li>(Option 7) This is unusual in myeloma. It suggests CLL or lymphoma.</li></ul><p class=\"rationale-table-title\"><b>Multiple myeloma: CRAB</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Calcium ↑</b><br>Constipation, polyuria, thirst, confusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Renal failure</b><br>High creatinine, foamy urine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Anemia</b><br>Fatigue, pallor, dyspnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bone lesions</b><br>Back or rib pain, pathologic fracture</td></tr></tbody></table><p class=\"rationale-table-note\">Add I for infection: normal antibodies are few.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-myeloma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-myeloma.svg\" alt=\"Malignant plasma cells, activated osteoclasts on bone, a lytic lesion, calcium and M protein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">One cell, four results.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Test each option against CRAB and infection. If it fits no letter, it is probably wrong.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/plasma-cell-disorders/multiple-myeloma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Myeloma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000022",
+  "title": "Unit 5 SATA 22: Bone destruction in multiple myeloma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 22,
+   "outcome": "Plasma cell myeloma (multiple myeloma)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Plasma cell myeloma (multiple myeloma)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The student nurse is studying how multiple myeloma damages the skeleton.",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Cytokines from the plasma cells activate osteoclasts.",
+       "correct": true
+      },
+      {
+       "text": "Collapse of a vertebra can compress the spinal cord.",
+       "correct": true
+      },
+      {
+       "text": "New, dense bone forms around each lesion.",
+       "correct": false
+      },
+      {
+       "text": "Parathyroid hormone is high and starts the bone loss.",
+       "correct": false
+      },
+      {
+       "text": "Calcium is released from the bone into the blood.",
+       "correct": true
+      },
+      {
+       "text": "The spine, skull, ribs and pelvis are common sites.",
+       "correct": true
+      },
+      {
+       "text": "The activity of osteoblasts is suppressed.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Normal bone is in balance: osteoclasts remove it and osteoblasts build it. Myeloma <b>speeds up removal and stops building</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Osteoclasts dissolve the bone.</li><li>(Option 2) New weakness of the legs or loss of bladder control is an emergency.</li><li>(Option 5) The result is hypercalcemia, which can injure the kidneys.</li><li>(Option 6) These bones contain active red marrow, where the plasma cells grow.</li><li>(Option 7) The lost bone is not replaced. This is why the lesions look like punched-out holes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Dense (osteoblastic) lesions suggest another disorder, such as metastatic prostate cancer.</li><li>(Option 4) This describes primary hyperparathyroidism. In myeloma, the high calcium level suppresses the hormone.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-myeloma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-myeloma.svg\" alt=\"Malignant plasma cells, activated osteoclasts on bone, a lytic lesion, calcium and M protein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow numbers 2 to 5.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Osteo<b>c</b>lasts <b>c</b>hew bone; osteo<b>b</b>lasts <b>b</b>uild it. Myeloma favours the cells that chew.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/plasma-cell-disorders/multiple-myeloma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Myeloma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000023",
+  "title": "Unit 5 SATA 23: Laboratory findings in multiple myeloma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 23,
+   "outcome": "Plasma cell myeloma (multiple myeloma)"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Plasma cell myeloma (multiple myeloma)). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": [
+      {
+       "id": "labs",
+       "title": "Laboratory Results",
+       "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hemoglobin</b><br>Male: 125–170 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">92 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>White blood cell (WBC) count</b><br>3.5–10.5 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">5.9 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Platelet count</b><br>130–380 × 10⁹/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">188 × 10⁹/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Calcium, total</b><br>2.12–2.52 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">2.98 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatinine</b><br>Male: 49–93 µmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">187 µmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Protein, total</b><br>Age ≥ 30 y: 65–78 g/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">104 g/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urine free light chains (Bence Jones protein)</b><br>Not detected</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">Detected</td></tr></tbody></table>"
+      }
+     ]
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the laboratory results of a 70-year-old male client with back pain.",
+     "stem": "Which of the following results are consistent with multiple myeloma? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "White blood cell count",
+       "correct": false
+      },
+      {
+       "text": "Total protein",
+       "correct": true
+      },
+      {
+       "text": "Calcium",
+       "correct": true
+      },
+      {
+       "text": "Creatinine",
+       "correct": true
+      },
+      {
+       "text": "Hemoglobin",
+       "correct": true
+      },
+      {
+       "text": "Urine light chains",
+       "correct": true
+      },
+      {
+       "text": "Platelet count",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>The malignant clone makes <b>one antibody</b>, usually IgG or IgA. It appears as a narrow peak (M spike) on protein electrophoresis. At least 10% of the cells in the marrow are plasma cells.</p><p><b>Correct</b></p><ul><li>(Option 2) The level is high because of the monoclonal antibody (M protein).</li><li>(Option 3) The destroyed bone releases calcium.</li><li>(Option 4) Light chains block and injure the renal tubules. Hypercalcemia adds to the injury.</li><li>(Option 5) The anemia is usually normocytic.</li><li>(Option 6) These are Bence Jones proteins, which are small parts of the antibody.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The result is within the reference range. Plasma cells stay in the marrow and are rarely seen in the blood.</li><li>(Option 7) The result is within the reference range. Thrombocytopenia occurs in advanced disease.</li></ul><p class=\"rationale-table-title\"><b>From the result to CRAB</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Letter</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Calcium high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osteoclasts release calcium from bone</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Creatinine high, light chains in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Casts of light chains block the tubules</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hemoglobin low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Marrow is crowded; less erythropoietin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lytic lesions on the radiograph</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osteoclasts active, osteoblasts suppressed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Total protein high, M spike</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The cause</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">One clone makes one antibody</td></tr></tbody></table><p class=\"rationale-table-note\">A urine dipstick detects albumin. It can miss Bence Jones protein.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-myeloma.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-myeloma.svg\" alt=\"Malignant plasma cells, activated osteoclasts on bone, a lytic lesion, calcium and M protein\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">M protein and light chains: number 6.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> An older adult with back pain, anemia and a high calcium level: think of myeloma before you think of muscle strain.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/hematology/plasma-cell-disorders/multiple-myeloma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Multiple Myeloma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000024",
+  "title": "Unit 5 SATA 24: Manifestations of Hodgkin lymphoma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 24,
+   "outcome": "Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 24-year-old client with a new diagnosis of Hodgkin lymphoma.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Night sweats and fever",
+       "correct": true
+      },
+      {
+       "text": "Tender, warm lymph nodes with a sore throat",
+       "correct": false
+      },
+      {
+       "text": "Generalized pruritus without a rash",
+       "correct": true
+      },
+      {
+       "text": "Pain in the lymph nodes after drinking alcohol",
+       "correct": true
+      },
+      {
+       "text": "Dry cough with a mediastinal mass on the chest radiograph",
+       "correct": true
+      },
+      {
+       "text": "Painless, rubbery lymph nodes in the neck",
+       "correct": true
+      },
+      {
+       "text": "Lytic bone lesions with light chains in the urine",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>Hodgkin lymphoma is a malignancy of germinal centre B cells. Its hallmark is the <b>Reed-Sternberg cell</b>. It usually starts in one group of nodes and spreads to the next group.</p><p><b>Correct</b></p><ul><li>(Option 1) Inflammatory cytokines reset the temperature.</li><li>(Option 3) Cytokines cause intense pruritus, which may occur early.</li><li>(Option 4) This finding is rare, but it strongly suggests Hodgkin lymphoma.</li><li>(Option 5) The enlarged nodes press on the airways.</li><li>(Option 6) This is the most common first finding. The nodes are not tender.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Tender nodes suggest an <b>infection</b>.</li><li>(Option 7) This suggests multiple myeloma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-reed.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-reed.svg\" alt=\"Lymph node with a large cell that has two nuclei, surrounded by lymphocytes and eosinophils\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The diagnosis is made on a biopsy of a lymph node.</figcaption></figure><p class=\"rationale-table-title\"><b>Reading a lymph node</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Infection</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lymphoma</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Metastatic carcinoma</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tenderness</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tender</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not tender</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Not tender</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Consistency</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Soft, warm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rubbery</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hard</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mobility</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mobile, later matted</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fixed</td></tr></tbody></table><p class=\"rationale-table-note\">These are typical findings, not rules. A node that stays enlarged for weeks needs investigation.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Painless is more worrying than painful. A tender node usually means infection.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000025",
+  "title": "Unit 5 SATA 25: B symptoms",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 25,
+   "outcome": "Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is taking the health history of a client with lymphoma.",
+     "stem": "Which of the following statements by the client describe a <b>B symptom</b>? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "“I change my pyjamas every night because they are soaked.”",
+       "correct": true
+      },
+      {
+       "text": "“I have no energy.”",
+       "correct": false
+      },
+      {
+       "text": "“My skin is very itchy.”",
+       "correct": false
+      },
+      {
+       "text": "“I lost 9 kg (20 lb) in 4 months, and I was not on a diet. I used to weigh 75 kg (165 lb).”",
+       "correct": true
+      },
+      {
+       "text": "“My temperature has been above 38° C several times, and I do not have an infection.”",
+       "correct": true
+      },
+      {
+       "text": "“The lump in my neck does not hurt.”",
+       "correct": false
+      }
+     ],
+     "explanation": "<p>B symptoms are <b>fever, drenching night sweats and weight loss</b>. They indicate more extensive disease and a less favourable prognosis. The stage receives the letter <b>B</b> if one or more are present and the letter A if they are absent.</p><p><b>Correct</b></p><ul><li>(Option 1) Night sweats are a B symptom when they are drenching.</li><li>(Option 4) This is a loss of 12% of body weight. The criterion is an unintentional loss of more than 10% in 6 months.</li><li>(Option 5) Unexplained fever above 38° C is a B symptom.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Fatigue is common but nonspecific. It is not part of the definition.</li><li>(Option 3) Pruritus is common in Hodgkin lymphoma, but it is not one of the three B symptoms.</li><li>(Option 6) This describes lymphadenopathy, a local finding.</li></ul><p class=\"rationale-table-title\"><b>The three B symptoms: fever, night sweats, weight loss</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Fever</b><br>Above 38° C, without infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Night sweats</b><br>Drenching: the clothes or sheets must be changed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weight loss</b><br>More than 10% in 6 months, unintentional</td></tr></tbody></table><p class=\"rationale-table-note\">The letter B is a label for the stage. It does not stand for B cells.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> There are only three B symptoms. Check the details: above 38° C, drenching, more than 10% in 6 months.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000026",
+  "title": "Unit 5 SATA 26: Etiology and pathogenesis of Hodgkin lymphoma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 26,
+   "outcome": "Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The student nurse is studying the etiology and pathogenesis of Hodgkin lymphoma.",
+     "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Previous infection with the Epstein-Barr virus is a risk factor.",
+       "correct": true
+      },
+      {
+       "text": "The Reed-Sternberg cell is a malignant B cell with two nuclei.",
+       "correct": true
+      },
+      {
+       "text": "HIV infection increases the risk.",
+       "correct": true
+      },
+      {
+       "text": "The disease usually spreads to the adjacent group of lymph nodes.",
+       "correct": true
+      },
+      {
+       "text": "The disease can be passed on by close contact.",
+       "correct": false
+      },
+      {
+       "text": "The disease arises from plasma cells in the bone marrow.",
+       "correct": false
+      },
+      {
+       "text": "The incidence has two peaks, in young adults and in older adults.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Most people who have had the Epstein-Barr virus never develop lymphoma. <b>No specific primary prevention</b> exists for most clients, but prevention of HIV reduces the risk. Smoking is also associated with Hodgkin lymphoma.</p><p><b>Correct</b></p><ul><li>(Option 1) The virus is found in the malignant cells in up to half of cases.</li><li>(Option 2) Most of the other cells in the node are reactive and not malignant.</li><li>(Option 3) Reduced immunity allows virus-infected B cells to multiply.</li><li>(Option 4) The spread is contiguous and therefore predictable.</li><li>(Option 7) The first peak is between 15 and 40 years. The second is after 60 years.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 5) Lymphoma is not contagious.</li><li>(Option 6) This describes multiple myeloma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Hodgkin lymphoma, left: one group of nodes and then the next.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-reed.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-reed.svg\" alt=\"Lymph node with a large cell that has two nuclei, surrounded by lymphocytes and eosinophils\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The malignant cell is often only about 1% of the cells in the node.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Young adult + painless node + adjacent spread + Reed-Sternberg cell = Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000027",
+  "title": "Unit 5 SATA 27: Compression by a mediastinal mass",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 27,
+   "outcome": "Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is caring for a client with lymphoma and a large mediastinal mass.",
+     "stem": "Which of the following findings suggest compression of the <b>superior vena cava</b>? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Distended veins over the neck and chest wall",
+       "correct": true
+      },
+      {
+       "text": "Edema of the face and neck",
+       "correct": true
+      },
+      {
+       "text": "Pitting edema of both ankles",
+       "correct": false
+      },
+      {
+       "text": "Headache that is worse when the client bends forward",
+       "correct": true
+      },
+      {
+       "text": "Unilateral calf swelling",
+       "correct": false
+      },
+      {
+       "text": "Jaundice",
+       "correct": false
+      },
+      {
+       "text": "Edema of both arms",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Superior vena cava syndrome is an <b>oncologic emergency</b> when the airway or the brain is affected. It occurs in both types of lymphoma and in lung cancer.</p><p><b>Correct</b></p><ul><li>(Option 1) The blood uses collateral veins to pass the blockage.</li><li>(Option 2) Blood from the head cannot drain into the right atrium.</li><li>(Option 4) Venous congestion raises the pressure in the cerebral veins.</li><li>(Option 7) The veins of the arms also drain into the superior vena cava.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The legs drain into the <b>inferior</b> vena cava. Bilateral ankle edema suggests heart failure or a low albumin level.</li><li>(Option 5) This suggests deep vein thrombosis or blocked lymph vessels of the leg.</li><li>(Option 6) This suggests compression of the bile duct by abdominal nodes.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-svc.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-svc.svg\" alt=\"Enlarged mediastinal lymph nodes that compress the superior vena cava and the bronchi, above the heart\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The congestion is above the level of the mass.</figcaption></figure><p class=\"rationale-table-title\"><b>What an enlarged node can compress</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Structure</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Superior vena cava</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Edema of the face, neck and arms, distended chest veins</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Trachea or bronchus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cough, dyspnea, wheeze or stridor</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Recurrent laryngeal nerve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hoarseness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bile duct</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Jaundice</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ureter</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydronephrosis, flank pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spinal cord</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Back pain, leg weakness, loss of bladder control</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Name the area that drains into the vein. Superior = head, neck and arms. Inferior = abdomen and legs.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hodgkin Lymphoma</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000028",
+  "title": "Unit 5 SATA 28: Manifestations of non-Hodgkin lymphoma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 28,
+   "outcome": "Non-Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is assessing a 67-year-old client with non-Hodgkin lymphoma.",
+     "stem": "Which of the following findings would be consistent with this diagnosis? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Painless enlarged lymph nodes in the neck and both groins",
+       "correct": true
+      },
+      {
+       "text": "Ruddy face with a very high hematocrit",
+       "correct": false
+      },
+      {
+       "text": "Auer rods in the blood smear",
+       "correct": false
+      },
+      {
+       "text": "Palpable liver and spleen",
+       "correct": true
+      },
+      {
+       "text": "Reed-Sternberg cells in the biopsy",
+       "correct": false
+      },
+      {
+       "text": "Fatigue, infections and petechiae",
+       "correct": true
+      },
+      {
+       "text": "Abdominal pain and vomiting caused by a bowel mass",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Non-Hodgkin lymphoma is a <b>group of many cancers</b> of B cells (about 85%), T cells or natural killer cells. It is often widespread when it is found. B symptoms are less common than in Hodgkin lymphoma and suggest an aggressive type.</p><p><b>Correct</b></p><ul><li>(Option 1) Several distant groups of nodes are often involved at the time of diagnosis.</li><li>(Option 4) The malignant lymphocytes infiltrate these organs.</li><li>(Option 6) The lymphoma has infiltrated the bone marrow and caused pancytopenia.</li><li>(Option 7) Extranodal disease is common, especially in the gastrointestinal tract.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This suggests polycythemia vera.</li><li>(Option 3) This is a finding of AML.</li><li>(Option 5) This is the hallmark of <b>Hodgkin</b> lymphoma.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Non-Hodgkin lymphoma, right: distant groups and the bowel.</figcaption></figure><p class=\"rationale-table-title\"><b>Indolent or aggressive?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Indolent</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Aggressive</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Growth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow, over months to years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fast, over weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Example</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Follicular lymphoma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diffuse large B-cell lymphoma; Burkitt lymphoma (very aggressive)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical finding</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nodes that come and go, few symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rapidly growing mass, B symptoms</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Widespread, several groups of nodes, or an organ outside the nodes: think of non-Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000029",
+  "title": "Unit 5 SATA 29: Risk factors for non-Hodgkin lymphoma",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 29,
+   "outcome": "Non-Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is reviewing the health history of several clients.",
+     "stem": "Which of the following are risk factors for non-Hodgkin lymphoma? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "Older age",
+       "correct": true
+      },
+      {
+       "text": "Immunosuppression after a kidney transplant",
+       "correct": true
+      },
+      {
+       "text": "Chronic Helicobacter pylori gastritis",
+       "correct": true
+      },
+      {
+       "text": "Seasonal allergic rhinitis",
+       "correct": false
+      },
+      {
+       "text": "Hemophilia A",
+       "correct": false
+      },
+      {
+       "text": "HIV infection",
+       "correct": true
+      },
+      {
+       "text": "Sjögren syndrome",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>Two conditions promote non-Hodgkin lymphoma: <b>immunity that is too weak</b>, as in HIV infection, and <b>lymphocytes that are stimulated for years</b>, as in chronic infection or autoimmunity.</p><p><b>Correct</b></p><ul><li>(Option 1) The incidence increases steadily with age.</li><li>(Option 2) T cells no longer control B cells that carry the Epstein-Barr virus.</li><li>(Option 3) Constant stimulation of lymphocytes can lead to lymphoma of the stomach.</li><li>(Option 6) Non-Hodgkin lymphoma is one of the most common cancers in people with HIV.</li><li>(Option 7) Chronic autoimmune stimulation of B cells increases the risk. Rheumatoid arthritis has the same effect.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This is not an established risk factor.</li><li>(Option 5) This inherited lack of factor VIII does not itself cause lymphoma.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevention of HIV (condoms, sterile injection equipment), hepatitis B immunization, limited exposure to pesticides</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No population screening; testing of a node that stays enlarged for more than 4 weeks</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Immunizations and early recognition of infection in people with lymphoma</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Infections linked to lymphoma</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lymphoma</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Epstein-Barr virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Burkitt lymphoma, Hodgkin lymphoma, lymphoma after a transplant</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">HIV</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aggressive B-cell lymphomas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Helicobacter pylori</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Gastric lymphoma (MALT lymphoma)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Human T-lymphotropic virus 1</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adult T-cell leukemia-lymphoma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hepatitis C virus</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Some B-cell lymphomas</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask whether the condition weakens the immune system or stimulates it for years. Both increase the risk.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+    }
+   }
+  ]
+ },
+ {
+  "id": "standalone_1785050000030",
+  "title": "Unit 5 SATA 30: Hodgkin and non-Hodgkin lymphoma compared",
+  "course": "NURS 1021",
+  "unit": "Unit 5 (Leukemias and Lymphomas)",
+  "topic": "Unit 5 (Leukemias and Lymphomas)",
+  "disorder": "Unit 5 (Leukemias and Lymphomas)",
+  "description": "",
+  "isStandalone": true,
+  "draft": true,
+  "set": {
+   "id": "set_1021_u5_sata",
+   "order": 30,
+   "outcome": "Non-Hodgkin lymphoma"
+  },
+  "authorReview": {
+   "note": "New question for the NURS 1021 Unit 5 SATA set (learning outcome: Non-Hodgkin lymphoma). Please check the stem, the answer key and the rationale.",
+   "flaggedAt": "2027-01-02T01:00:00.000Z"
+  },
+  "screens": [
+   {
+    "step": 1,
+    "leftContent": {
+     "intro": "",
+     "tabs": []
+    },
+    "question": {
+     "type": "select_all",
+     "preamble": "The nurse is comparing Hodgkin lymphoma with non-Hodgkin lymphoma.",
+     "stem": "Which of the following statements describe <b>non-Hodgkin</b> lymphoma? <b>Select all that apply.</b>",
+     "options": [
+      {
+       "text": "It often spreads in a non-contiguous way.",
+       "correct": true
+      },
+      {
+       "text": "The incidence has one peak in young adults and one in older adults.",
+       "correct": false
+      },
+      {
+       "text": "The biopsy shows Reed-Sternberg cells.",
+       "correct": false
+      },
+      {
+       "text": "It is the more common of the two.",
+       "correct": true
+      },
+      {
+       "text": "It usually starts in one group of nodes above the diaphragm and spreads in order.",
+       "correct": false
+      },
+      {
+       "text": "Extranodal sites, such as the bowel or the skin, are often involved.",
+       "correct": true
+      },
+      {
+       "text": "It may arise from B cells, T cells or natural killer cells.",
+       "correct": true
+      }
+     ],
+     "explanation": "<p>The word “Hodgkin” describes <b>one pattern</b>: one marker cell, one starting region and orderly spread. “Non-Hodgkin” contains all the other lymphomas, so it is varied and unpredictable.</p><p><b>Correct</b></p><ul><li>(Option 1) The malignant cells skip groups of nodes, so the spread is hard to predict.</li><li>(Option 4) It occurs about 8 to 9 times as often as Hodgkin lymphoma.</li><li>(Option 6) Extranodal disease is uncommon in Hodgkin lymphoma.</li><li>(Option 7) Most cases arise from B cells.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This bimodal pattern is typical of <b>Hodgkin</b> lymphoma. Non-Hodgkin lymphoma increases with age.</li><li>(Option 3) These cells define Hodgkin lymphoma.</li><li>(Option 5) This describes Hodgkin lymphoma.</li></ul><p class=\"rationale-table-title\"><b>Hodgkin or non-Hodgkin?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hodgkin</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Non-Hodgkin</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Marker cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Reed-Sternberg cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">None</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Two peaks: 15 to 40 years and over 60 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Increases with age</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cell of origin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cell</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">B cell (about 85%), T cell, natural killer cell</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Spread</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Contiguous</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Non-contiguous</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extranodal disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Uncommon</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Common</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">B symptoms</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More common (about 40%)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less common, suggest an aggressive type</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extent at diagnosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often localized</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often widespread</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata5-nodes.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata5-nodes.svg\" alt=\"Two maps of the lymph nodes: adjacent groups in Hodgkin lymphoma, distant groups in non-Hodgkin lymphoma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the order on the left with the scatter on the right.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Hodgkin = one cell, one place, one path. If the option says many, scattered or outside the nodes, choose non-Hodgkin.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Non-Hodgkin Lymphomas</a></p>"
+    }
+   }
+  ]
+ }
+]
