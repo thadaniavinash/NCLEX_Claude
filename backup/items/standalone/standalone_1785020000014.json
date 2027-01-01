@@ -1,0 +1,70 @@
+{
+  "id": "standalone_1785020000014",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 14,
+    "outcome": "Cardiac dysrhythmias"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 14: Rhythm strip: causes of a fast rhythm",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions could be the cause of this rhythm? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypothyroidism",
+            "correct": false
+          },
+          {
+            "text": "Acute pain",
+            "correct": true
+          },
+          {
+            "text": "Hypovolemia",
+            "correct": true
+          },
+          {
+            "text": "Increased vagal tone",
+            "correct": false
+          },
+          {
+            "text": "Fever",
+            "correct": true
+          },
+          {
+            "text": "Hyperthyroidism",
+            "correct": true
+          },
+          {
+            "text": "Complete blockage of the atrioventricular node",
+            "correct": false
+          },
+          {
+            "text": "Anemia",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for an adult client whose rhythm strip is shown.",
+        "explanation": "<p>The strip shows <b>sinus tachycardia</b>: a rate above 100 beats/min (here 130) with a P wave before every narrow QRS complex. It is a normal response to a stressor and points to a cause that must be found.</p><p><b>Correct</b></p><ul><li>(Option 2) Pain activates the sympathetic nervous system.</li><li>(Option 3) The stroke volume falls, so the heart rate rises to maintain the cardiac output.</li><li>(Option 5) Each degree Celsius raises the metabolic rate and the heart rate.</li><li>(Option 6) Thyroid hormone increases the metabolic rate and the sensitivity to catecholamines.</li><li>(Option 8) Less hemoglobin carries less oxygen. A faster rate delivers it more quickly.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A low metabolic rate causes bradycardia.</li><li>(Option 4) Vagal (parasympathetic) stimulation slows the sinoatrial node.</li><li>(Option 7) This causes a slow ventricular rate, with P waves unrelated to the QRS complexes.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-7-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-7-marked.svg\" alt=\"The same strip, marked: a P wave before every narrow QRS complex at 130 beats/min\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Sinus tachycardia.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Name the rhythm first. Then ask “does this condition need more cardiac output, or activate the sympathetic system?” If yes, it fits.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/overview-of-arrhythmias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Arrhythmias</a></p>",
+        "questionImage": "files/rationale/ecg-strip-7.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiac dysrhythmias). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

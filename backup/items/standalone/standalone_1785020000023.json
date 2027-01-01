@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785020000023",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 23,
+    "outcome": "Shock: hypovolemic, cardiogenic and distributive"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 23: Early and late hypovolemic shock",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with the <b>compensatory</b> stage of hypovolemic shock? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Cool, pale, clammy skin",
+            "correct": true
+          },
+          {
+            "text": "Warm, flushed skin with a bounding pulse",
+            "correct": false
+          },
+          {
+            "text": "Decreased urine output",
+            "correct": true
+          },
+          {
+            "text": "Narrowed pulse pressure",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 118 beats/min",
+            "correct": true
+          },
+          {
+            "text": "Restlessness and anxiety",
+            "correct": true
+          },
+          {
+            "text": "Jugular venous distention",
+            "correct": false
+          },
+          {
+            "text": "Blood pressure of 72/40 mm Hg",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a ruptured spleen after a motor vehicle collision. The blood pressure is 112/90 mm Hg.",
+        "explanation": "<p>Less volume means less preload, less stroke volume and less cardiac output. In the compensatory stage the blood pressure is maintained by a higher rate and resistance. <b>Hypotension is a late sign</b>: in adults it usually appears after a loss of about 30% of the blood volume.</p><p><b>Correct</b></p><ul><li>(Option 1) Vasoconstriction directs blood from the skin to the heart and brain.</li><li>(Option 3) Renal vasoconstriction, aldosterone and antidiuretic hormone conserve fluid.</li><li>(Option 4) Here it is 22 mm Hg (normal about 40). Vasoconstriction raises the diastolic pressure while the stroke volume falls.</li><li>(Option 5) Baroreceptors detect the lower volume and activate the sympathetic system. Tachycardia is an early sign.</li><li>(Option 6) Catecholamines and a slight reduction in cerebral perfusion cause an early change in mental status.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of early septic (distributive) shock.</li><li>(Option 7) In hypovolemia the neck veins are flat. Distention suggests cardiogenic or obstructive shock.</li><li>(Option 8) Marked hypotension shows that compensation has failed: the progressive stage.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-bleed.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-bleed.svg\" alt=\"Flow chart of hypovolemia: loss of volume, sympathetic response, fluid retention, then failure of compensation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The signs in order of appearance.</figcaption></figure><p class=\"rationale-table-title\"><b>Stages of shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Compensatory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sympathetic system, RAAS and ADH maintain perfusion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, cool skin, narrow pulse pressure, normal systolic pressure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Progressive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Compensation fails; anaerobic metabolism</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypotension, confusion, oliguria, rising lactate</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Refractory</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Irreversible cell damage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Multiple organ failure, no response to treatment</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The word “compensatory” decides the answer. Choose signs of the body fighting back, not signs that it has lost.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Shock</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Shock: hypovolemic, cardiogenic and distributive). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

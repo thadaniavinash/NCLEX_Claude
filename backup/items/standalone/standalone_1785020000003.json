@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000003",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 3,
+    "outcome": "Stable and unstable angina"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 3: Chronic stable angina",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Chest pressure that awakens the client from sleep",
+            "correct": false
+          },
+          {
+            "text": "Sharp pain that increases with deep inspiration",
+            "correct": false
+          },
+          {
+            "text": "Substernal pressure while climbing stairs",
+            "correct": true
+          },
+          {
+            "text": "The same amount of activity causes each episode",
+            "correct": true
+          },
+          {
+            "text": "Episodes that have become longer and more frequent",
+            "correct": false
+          },
+          {
+            "text": "Discomfort that radiates to the left arm or jaw",
+            "correct": true
+          },
+          {
+            "text": "Relief within a few minutes of rest",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with chronic stable angina.",
+        "explanation": "<p>In stable angina, a <b>fixed plaque</b> limits coronary flow. Supply is sufficient at rest and insufficient when demand rises. No myocardial cells die.</p><p><b>Correct</b></p><ul><li>(Option 3) Exertion raises the oxygen demand above what the fixed narrowing can supply.</li><li>(Option 4) A predictable threshold is what makes the angina “stable”.</li><li>(Option 6) The heart and these areas share sensory pathways in the spinal cord, so the discomfort is referred.</li><li>(Option 7) Rest lowers the demand. The ischemia is reversible.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Angina at rest indicates unstable angina, an acute coronary syndrome.</li><li>(Option 2) Pleuritic pain points to pericarditis, pleuritis or pulmonary embolism.</li><li>(Option 5) An accelerating (crescendo) pattern is unstable angina.</li></ul><p class=\"rationale-table-title\"><b>Supply and demand of the myocardium</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Supply falls</b></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Demand rises</b></th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Atherosclerosis, coronary spasm</li><li>Anemia: less hemoglobin</li><li>Hypoxemia</li><li>Tachycardia: shorter diastole, less coronary filling</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Exertion, emotion, eating (a heavy meal): the three Es</li><li>Tachycardia, for example in hyperthyroidism</li><li>Hypertension, aortic stenosis: more wall tension</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Angina begins when demand is higher than supply.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask two questions: what brings it on, and what takes it away? Predictable on both counts = stable.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/angina-pectoris\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Stable Angina</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Stable and unstable angina). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

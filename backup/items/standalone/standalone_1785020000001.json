@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785020000001",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 1,
+    "outcome": "Coronary heart disease and atherosclerosis"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 1: Modifiable risk factors for coronary heart disease",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following <b>modifiable</b> risk factors should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Elevated low-density lipoprotein (LDL) cholesterol",
+            "correct": true
+          },
+          {
+            "text": "First-degree male relative with a myocardial infarction at age 48",
+            "correct": false
+          },
+          {
+            "text": "Postmenopausal status",
+            "correct": false
+          },
+          {
+            "text": "Cigarette smoking",
+            "correct": true
+          },
+          {
+            "text": "Elevated high-density lipoprotein (HDL) cholesterol",
+            "correct": false
+          },
+          {
+            "text": "Type 2 diabetes mellitus",
+            "correct": true
+          },
+          {
+            "text": "Hypertension",
+            "correct": true
+          },
+          {
+            "text": "Sedentary lifestyle",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is planning a community presentation on the primary prevention of coronary heart disease.",
+        "explanation": "<p>Every modifiable risk factor in this list leads to the same first step of atherosclerosis: <b>endothelial injury</b>. Primary prevention removes the cause before a plaque forms.</p><p><b>Correct</b></p><ul><li>(Option 1) LDL enters the injured intima and is oxidized, which starts the plaque.</li><li>(Option 4) Smoking causes oxidative injury to the endothelium and promotes thrombosis.</li><li>(Option 6) Chronic hyperglycemia damages the endothelium. Type 2 diabetes can often be prevented, and its control reduces the risk.</li><li>(Option 7) High pressure injures the endothelium. Blood pressure can be lowered, so hypertension is modifiable.</li><li>(Option 8) Inactivity contributes to obesity, insulin resistance, hypertension and low HDL cholesterol.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) A family history of premature disease (male relative before age 55, female before age 65) is an important risk factor, but it cannot be changed.</li><li>(Option 3) Risk rises after menopause. Age and menopause are not modifiable.</li><li>(Option 5) HDL carries cholesterol back to the liver. A <b>low</b> HDL level is the risk factor.</li></ul><p class=\"rationale-table-title\"><b>Levels of prevention in coronary heart disease</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Goal</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Prevent the disease</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Smoking cessation, physical activity, healthy diet, control of weight</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Detect it early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Screening of blood pressure, lipids and glucose in adults without symptoms</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Limit its complications</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cardiac rehabilitation after a myocardial infarction</td></tr></tbody></table><p class=\"rationale-table-note\">Cannot change: age, sex, family history. Can change: what you eat, smoke, weigh and do.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Underline the key word “modifiable” first. Then sort: born with it or growing older = not modifiable.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/arteriosclerosis/atherosclerosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Atherosclerosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Coronary heart disease and atherosclerosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

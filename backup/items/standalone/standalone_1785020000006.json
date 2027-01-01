@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785020000006",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 6,
+    "outcome": "Acute coronary syndrome and myocardial infarction"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 6: Interpreting cardiac biomarkers",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following interpretations are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The rising troponin I indicates acute myocardial injury.",
+            "correct": true
+          },
+          {
+            "text": "The results are consistent with unstable angina.",
+            "correct": false
+          },
+          {
+            "text": "The elevated CK alone would confirm a myocardial infarction.",
+            "correct": false
+          },
+          {
+            "text": "The troponin I may remain elevated for a week or longer.",
+            "correct": true
+          },
+          {
+            "text": "The normal result at 0800 did not exclude a myocardial infarction.",
+            "correct": true
+          },
+          {
+            "text": "The troponin I should be normal again by the next morning.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a male client admitted 1 hour after the onset of severe chest pain. The nurse reviews the Laboratory Results.",
+        "explanation": "<p>Dying myocardial cells release their contents into the blood. <b>Troponin</b> is the preferred biomarker. CK-MB clears within 2 to 3 days, so it was used in the past to recognize a second infarction.</p><p><b>Correct</b></p><ul><li>(Option 1) The pattern of a rise (and later a fall) above the limit is the key criterion for acute infarction, together with symptoms or ECG changes.</li><li>(Option 4) It returns to baseline in about 5 to 14 days.</li><li>(Option 5) Troponin takes hours to rise after the cells die. One early normal result is not enough, so tests are repeated.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) In unstable angina there is no necrosis, so the troponin does not rise above the limit.</li><li>(Option 3) CK also rises after intramuscular injection, a fall, a seizure or strenuous exercise.</li><li>(Option 6) It usually peaks at about 24 hours.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-markers.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-markers.svg\" alt=\"Curves of myoglobin, CK-MB and troponin over 10 days after the onset of chest pain\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Troponin rises within hours, peaks at about 24 hours and stays elevated longest.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read results across time, not one by one. Rising troponin = cells are dying now. Normal and staying normal = no infarction.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Myocardial Infarction</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1100</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1400</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Troponin I</b><br>≤ 45 ng/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">18 ng/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">260 ng/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">1950 ng/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Creatine kinase (CK)</b><br>30–250 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">120 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">310 IU/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">840 IU/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.2 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.3 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.2 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Acute coronary syndrome and myocardial infarction). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

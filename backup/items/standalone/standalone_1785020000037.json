@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785020000037",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 37,
+    "outcome": "Primary and secondary hypertension"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 37: Recognizing secondary hypertension",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are most likely to have <b>secondary</b> hypertension? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A 10-year-old with leg blood pressure lower than arm blood pressure",
+            "correct": true
+          },
+          {
+            "text": "A 66-year-old with gradually rising blood pressure and no other findings",
+            "correct": false
+          },
+          {
+            "text": "A 60-year-old with chronic kidney disease",
+            "correct": true
+          },
+          {
+            "text": "A 45-year-old with hypokalemia and resistant hypertension",
+            "correct": true
+          },
+          {
+            "text": "A 58-year-old with a family history of hypertension and a high-sodium diet",
+            "correct": false
+          },
+          {
+            "text": "A 38-year-old with episodes of severe headache, diaphoresis and palpitations",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the health records of clients with hypertension.",
+        "explanation": "<p>Primary (essential) hypertension accounts for about 85% to 90% of cases and has no single cause. Suspect a secondary cause when hypertension begins <b>very early, suddenly or severely, or resists treatment</b>. Most clients have no symptoms while the heart, brain, kidneys, retina and arteries are being damaged. Hypertension Canada (2025) defines hypertension in adults as 130/80 mm Hg or higher.</p><p><b>Correct</b></p><ul><li>(Option 1) Coarctation of the aorta narrows the vessel beyond the arteries to the arms.</li><li>(Option 3) The damaged kidneys retain sodium and release renin. Renal disease is a leading secondary cause.</li><li>(Option 4) Excess aldosterone (primary aldosteronism) retains sodium and excretes potassium.</li><li>(Option 6) A pheochromocytoma releases catecholamines in bursts.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) A slow onset with age and no identifiable cause is typical of primary hypertension.</li><li>(Option 5) Heredity and diet are risk factors for <b>primary</b> hypertension.</li></ul><p class=\"rationale-table-title\"><b>Organs damaged by hypertension</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organ</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Process</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Result</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Heart</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High afterload</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Left ventricular hypertrophy, heart failure, coronary heart disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Atherosclerosis; weakened small arteries</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ischemic or hemorrhagic stroke</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidneys</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nephrosclerosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chronic kidney disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Eyes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Damaged retinal arterioles</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Retinopathy, loss of vision</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Aorta and limbs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Atherosclerosis, weakened wall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Aneurysm, dissection, peripheral arterial disease</td></tr></tbody></table><p class=\"rationale-table-note\">The silent killer: no symptoms until an organ is damaged.</p><p class=\"rationale-table-title\"><b>Causes of secondary hypertension: ABCDE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Apnea and aldosteronism</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Bad kidneys</b><br>Renal parenchymal or renovascular disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Coarctation, Cushing syndrome, catecholamines</b><br>Pheochromocytoma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Drugs</b><br>For example, decongestants, NSAIDs, cocaine</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Endocrine disorders</b><br>Thyroid and parathyroid disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for a clue beyond the blood pressure. If the client has a second disease that explains it, the hypertension is secondary.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypertension</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Primary and secondary hypertension). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

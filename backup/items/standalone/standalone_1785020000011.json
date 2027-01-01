@@ -1,0 +1,66 @@
+{
+  "id": "standalone_1785020000011",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 11,
+    "outcome": "Cardiac dysrhythmias"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 11: Rhythm strip: irregular pulse",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are associated with this rhythm? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Prolonged PR interval",
+            "correct": false
+          },
+          {
+            "text": "Increased risk of ischemic stroke",
+            "correct": true
+          },
+          {
+            "text": "Wide, bizarre QRS complexes",
+            "correct": false
+          },
+          {
+            "text": "Radial pulse slower than the apical pulse",
+            "correct": true
+          },
+          {
+            "text": "Irregularly irregular pulse",
+            "correct": true
+          },
+          {
+            "text": "Fatigue and dyspnea on exertion",
+            "correct": true
+          },
+          {
+            "text": "Absent P waves with an irregular, wavy baseline",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 78-year-old client with hypertension who reports palpitations. The rhythm strip is shown.",
+        "explanation": "<p><b>Atrial fibrillation</b> is the most common sustained dysrhythmia. Risk factors are older age, hypertension, heart failure, coronary heart disease, mitral valve disease, hyperthyroidism, heavy alcohol intake, obstructive sleep apnea and recent cardiac surgery.</p><p><b>Correct</b></p><ul><li>(Option 2) Blood stagnates in the left atrial appendage, a thrombus forms, and an embolus can reach the brain.</li><li>(Option 4) This is a pulse deficit. Some early beats eject too little blood to reach the wrist.</li><li>(Option 5) The AV node lets impulses through at random, so the distances between beats follow no pattern.</li><li>(Option 6) Loss of the atrial contraction reduces ventricular filling by up to about 20% to 30%, so the cardiac output falls.</li><li>(Option 7) The atria quiver instead of contracting. The small irregular waves are fibrillatory (f) waves.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Without P waves there is no PR interval to measure.</li><li>(Option 3) The QRS complexes are narrow because the impulse still travels through the normal ventricular pathway.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-4-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-4-marked.svg\" alt=\"The same strip, marked: unequal distances between R waves and a quivering baseline\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Atrial fibrillation with a ventricular rate of about 90 beats/min.</figcaption></figure><p class=\"rationale-table-title\"><b>Five steps for every rhythm strip</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Step</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Question</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Normal</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1. Rate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">QRS complexes in 6 seconds × 10</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">60 to 100 beats/min</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">2. Rhythm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Are the distances between R waves equal?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Regular</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3. P wave</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Is there one P wave before every QRS complex?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Yes, upright in lead II</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">4. PR interval</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">From the start of the P wave to the start of the QRS complex</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">0.12 to 0.20 second (3 to 5 small squares)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">5. QRS complex</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Narrow or wide?</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Less than 0.12 second (3 small squares)</td></tr></tbody></table><p class=\"rationale-table-note\">Same five steps, same order, every time.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Irregularly irregular + no P waves = atrial fibrillation. Then follow the blood: stasis in the atrium, thrombus, embolus, stroke.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Atrial Fibrillation</a></p>",
+        "questionImage": "files/rationale/ecg-strip-4.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiac dysrhythmias). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

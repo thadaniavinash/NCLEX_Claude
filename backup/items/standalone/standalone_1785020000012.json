@@ -1,0 +1,66 @@
+{
+  "id": "standalone_1785020000012",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 12,
+    "outcome": "Cardiac dysrhythmias"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 12: Rhythm strip: palpitations and syncope",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this rhythm are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The rhythm can deteriorate into ventricular fibrillation.",
+            "correct": true
+          },
+          {
+            "text": "The rate is faster than 100 beats/min.",
+            "correct": true
+          },
+          {
+            "text": "The rhythm is sinus tachycardia.",
+            "correct": false
+          },
+          {
+            "text": "The QRS complexes are wide.",
+            "correct": true
+          },
+          {
+            "text": "A P wave is related to each QRS complex.",
+            "correct": false
+          },
+          {
+            "text": "The rhythm can cause hypotension and syncope.",
+            "correct": true
+          },
+          {
+            "text": "The client may or may not have a pulse.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client who had a myocardial infarction 2 days ago and now reports feeling faint. The monitor displays the rhythm shown.",
+        "explanation": "<p><b>Ventricular tachycardia</b> is three or more consecutive ventricular complexes at more than 100 beats/min. The usual cause is re-entry around a scar or an area of ischemia.</p><p><b>Correct</b></p><ul><li>(Option 1) This is a frequent path to sudden cardiac death.</li><li>(Option 2) There are 16 to 17 complexes in 6 seconds: about 170 beats/min.</li><li>(Option 4) The impulse arises in the ventricle and spreads from cell to cell, outside the fast conduction pathway.</li><li>(Option 6) The ventricles have too little time to fill, so the stroke volume falls.</li><li>(Option 7) Some clients remain awake with a pulse. Others lose cardiac output completely.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Sinus tachycardia has narrow QRS complexes, each preceded by a P wave.</li><li>(Option 5) Atrial and ventricular activity are dissociated. The P waves are hidden.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-5-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-5-marked.svg\" alt=\"The same strip, marked: wide, regular complexes at about 170 beats/min\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Monomorphic ventricular tachycardia.</figcaption></figure><p class=\"rationale-table-title\"><b>V-tach or V-fib?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Ventricular tachycardia</b><br>organized</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Ventricular fibrillation</b><br>chaotic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Wide, regular, each complex alike</li><li>Pulse present or absent</li><li>Palpitations, hypotension, syncope</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>No complexes, no pattern</li><li>Never a pulse</li><li>Unresponsive</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Tachycardia = a row of identical hills. Fibrillation = a scribble.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Wide and fast is ventricular until proved otherwise.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ventricular Tachycardia</a></p>",
+        "questionImage": "files/rationale/ecg-strip-5.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiac dysrhythmias). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

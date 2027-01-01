@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000026",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 26,
+    "outcome": "Shock: hypovolemic, cardiogenic and distributive"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 26: Matching the cause to the type of shock",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are correctly matched with the type of shock for which they are at risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Client with an acute, large left ventricular infarction: cardiogenic shock",
+            "correct": true
+          },
+          {
+            "text": "Client with gram-negative bacteremia: hypovolemic shock",
+            "correct": false
+          },
+          {
+            "text": "Client stung by a wasp, with wheezing and urticaria: distributive shock",
+            "correct": true
+          },
+          {
+            "text": "Client with a ruptured ectopic pregnancy: cardiogenic shock",
+            "correct": false
+          },
+          {
+            "text": "Client with burns to 40% of the body surface: hypovolemic shock",
+            "correct": true
+          },
+          {
+            "text": "Client with a complete spinal cord injury at C6: cardiogenic shock",
+            "correct": false
+          },
+          {
+            "text": "Client with severe vomiting and diarrhea: distributive shock",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing clients at risk for shock.",
+        "explanation": "<p>The circulation needs three things: a <b>pump</b> (heart), <b>volume</b> (blood) and <b>vessels</b> with normal tone. Each type of shock is the failure of one of them. Obstructive shock (for example, cardiac tamponade or massive pulmonary embolism) is a mechanical blockage.</p><p><b>Correct</b></p><ul><li>(Option 1) Loss of contracting muscle lowers the stroke volume.</li><li>(Option 3) Anaphylactic shock is a distributive shock: histamine dilates the vessels.</li><li>(Option 5) Plasma leaks through damaged capillaries. Hypovolemic shock does not require bleeding.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Septic shock is <b>distributive</b>. Fluid leaks as well, but the primary problem is vasodilation.</li><li>(Option 4) Internal bleeding causes <b>hypovolemic</b> shock.</li><li>(Option 6) Neurogenic shock is a <b>distributive</b> shock: sympathetic tone is lost below the injury, and the vessels dilate.</li><li>(Option 7) Loss of water and electrolytes lowers the volume: <b>hypovolemic</b> shock.</li></ul><p class=\"rationale-table-title\"><b>Hemodynamics of shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Hypovolemic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cardiogenic</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Distributive (early septic)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">What fails</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Volume</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pump</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Vessels</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Preload</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIGH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cardiac output</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or HIGH</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Systemic vascular resistance</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">LOW</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cool, clammy</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cool, clammy</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">WARM, flushed</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neck veins</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distended</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat</td></tr></tbody></table><p class=\"rationale-table-note\">Each column has its own “odd one out”. In cardiogenic shock it is the preload; in distributive shock it is the resistance.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate each client into pump, volume or vessels before reading the type of shock.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/shock-and-fluid-resuscitation/shock\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Shock</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Shock: hypovolemic, cardiogenic and distributive). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

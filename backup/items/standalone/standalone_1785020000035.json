@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000035",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 35,
+    "outcome": "Pericardial effusion and cardiac tamponade"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 35: Cardiac tamponade",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate that cardiac tamponade is developing? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bounding pulses with warm skin",
+            "correct": false
+          },
+          {
+            "text": "Systolic pressure 18 mm Hg lower during inspiration",
+            "correct": true
+          },
+          {
+            "text": "Widened pulse pressure",
+            "correct": false
+          },
+          {
+            "text": "Blood pressure falling from 128/76 to 88/70 mm Hg",
+            "correct": true
+          },
+          {
+            "text": "Flat neck veins",
+            "correct": false
+          },
+          {
+            "text": "Distended jugular veins",
+            "correct": true
+          },
+          {
+            "text": "Muffled heart sounds",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with a pericardial effusion.",
+        "explanation": "<p>The <b>speed</b> of accumulation matters more than the amount. The pericardium does not stretch quickly: 150 to 200 mL of blood after trauma can cause tamponade, whereas a litre or more may be tolerated when it collects over months.</p><p><b>Correct</b></p><ul><li>(Option 2) This is pulsus paradoxus: a fall of more than 10 mm Hg.</li><li>(Option 4) Less filling means less stroke volume. The pulse pressure narrows as well.</li><li>(Option 6) The compressed heart cannot fill, so blood backs up into the systemic veins.</li><li>(Option 7) The fluid around the heart dampens the sound.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The cardiac output is low, so the pulses are weak and the skin is cool.</li><li>(Option 3) The pulse pressure <b>narrows</b>. A wide pulse pressure is found in aortic regurgitation or increased intracranial pressure.</li><li>(Option 5) Flat veins suggest hypovolemia. In a client with tamponade who has also lost much blood, distention can be absent.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-tamponade.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-tamponade.svg\" alt=\"Heart compressed by blood in the pericardial sac, and an arterial pressure tracing that falls during inspiration\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Tamponade is a form of obstructive shock.</figcaption></figure><p class=\"rationale-table-title\"><b>Beck triad: three Ds</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Distended jugular veins</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Distant (muffled) heart sounds</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Decreased arterial pressure</b><br>With a narrow pulse pressure</td></tr></tbody></table><p class=\"rationale-table-note\">Plus pulsus paradoxus and tachycardia.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for the contradiction: hypotension together with FULL neck veins. That combination means that the heart is obstructed or failing, not empty.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Cardiac Tamponade</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Pericardial effusion and cardiac tamponade). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

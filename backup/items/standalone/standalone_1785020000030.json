@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785020000030",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 30,
+    "outcome": "Aneurysms"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 30: Abdominal aortic aneurysm",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest that the aneurysm is expanding or rupturing? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Visible abdominal pulsation that has not changed for 2 years",
+            "correct": false
+          },
+          {
+            "text": "Hypotension with tachycardia",
+            "correct": true
+          },
+          {
+            "text": "Syncope",
+            "correct": true
+          },
+          {
+            "text": "New, severe back or flank pain",
+            "correct": true
+          },
+          {
+            "text": "Cramping abdominal pain relieved by a bowel movement",
+            "correct": false
+          },
+          {
+            "text": "Burning epigastric pain relieved by eating",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a 74-year-old male client who smokes and has a known abdominal aortic aneurysm.",
+        "explanation": "<p>An aneurysm is a permanent dilation of a weakened arterial wall. The wall tension rises with the diameter, so <b>the larger the aneurysm, the higher the risk of rupture</b>. Smoking is the strongest risk factor, followed by older age, male sex, hypertension, family history and connective tissue disorders. Most aneurysms cause no symptoms until they expand.</p><p><b>Correct</b></p><ul><li>(Option 2) Blood loss leads to hypovolemic shock.</li><li>(Option 3) A sudden fall in blood pressure reduces the cerebral perfusion.</li><li>(Option 4) Blood leaks behind the peritoneum and irritates the nerves. Pain is the key warning sign.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A pulsation is a sign of the aneurysm itself. New pain or tenderness would be concerning.</li><li>(Option 5) This suggests a functional intestinal disorder.</li><li>(Option 6) This suggests a duodenal ulcer.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-aaa.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-aaa.svg\" alt=\"Dilated abdominal aorta below the renal arteries with a leak on the left side\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Most abdominal aortic aneurysms lie below the renal arteries.</figcaption></figure><p class=\"rationale-table-title\"><b>Three look-alikes</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Term</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens to the wall</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">True aneurysm</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">All three layers bulge (fusiform: the whole circumference; saccular: one side)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">False aneurysm (pseudoaneurysm)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">A hole in the wall; the blood is held by the surrounding tissue</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Dissection</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The intima tears and blood splits the layers: sudden “tearing” chest or back pain</td></tr></tbody></table><p class=\"rationale-table-note\">Berry aneurysm in the circle of Willis: rupture causes a sudden, severe headache.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate “has an aneurysm” from “is losing it”. New pain plus signs of shock means rupture.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/abdominal-aortic-aneurysms-aaa\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Abdominal Aortic Aneurysms</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Aneurysms). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785020000036",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 36,
+    "outcome": "Cardiomyopathies: dilated, hypertrophic and restrictive"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 36: Comparing the cardiomyopathies",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Long-term heavy alcohol use can cause dilated cardiomyopathy.",
+            "correct": true
+          },
+          {
+            "text": "Syncope during exercise can occur in hypertrophic cardiomyopathy.",
+            "correct": true
+          },
+          {
+            "text": "In dilated cardiomyopathy, the ventricles enlarge and contract weakly.",
+            "correct": true
+          },
+          {
+            "text": "Hypertrophic cardiomyopathy is caused by long-standing hypertension.",
+            "correct": false
+          },
+          {
+            "text": "In restrictive cardiomyopathy, the ventricles are thin and overstretched.",
+            "correct": false
+          },
+          {
+            "text": "Hypertrophic cardiomyopathy is usually inherited.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the three types of cardiomyopathy.",
+        "explanation": "<p>A cardiomyopathy is a disease of the heart muscle itself. All three types can lead to <b>heart failure, dysrhythmia, thromboembolism and sudden death</b>, by different routes.</p><p><b>Correct</b></p><ul><li>(Option 1) Other causes are viral myocarditis, genetic variants, pregnancy and some chemotherapy drugs.</li><li>(Option 2) The thick septum can obstruct the outflow, and dysrhythmias are frequent. It is a cause of sudden cardiac death in young athletes.</li><li>(Option 3) The problem is systolic. The ejection fraction is low and emboli can form.</li><li>(Option 6) Most cases are autosomal dominant variants of sarcomere proteins, so first-degree relatives are at risk.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) In hypertrophic cardiomyopathy the wall thickens <b>without</b> a cause such as hypertension or aortic stenosis.</li><li>(Option 5) They are <b>stiff</b>, of normal size, and fill poorly. Thin and stretched describes the dilated type.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-cardiomyopathy.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-cardiomyopathy.svg\" alt=\"Cross-sections of a normal, dilated, hypertrophic and restrictive left ventricle\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the thickness of the wall with the size of the chamber.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Draw the ventricle for each option: big and floppy, thick and narrow, or stiff. Then ask whether it cannot squeeze or cannot fill.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/hypertrophic-cardiomyopathy\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypertrophic Cardiomyopathy</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiomyopathies: dilated, hypertrophic and restrictive). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

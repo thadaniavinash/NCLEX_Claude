@@ -1,0 +1,66 @@
+{
+  "id": "standalone_1785020000019",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 19,
+    "outcome": "Conduction disturbances: first-, second- and third-degree AV block"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 19: Rhythm strip: AV conduction (4)",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are consistent with this rhythm? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Heart rate of 20 to 40 beats/min at the radial pulse",
+            "correct": true
+          },
+          {
+            "text": "PR interval that is prolonged but constant",
+            "correct": false
+          },
+          {
+            "text": "Irregularly irregular radial pulse",
+            "correct": false
+          },
+          {
+            "text": "Hypotension and confusion",
+            "correct": true
+          },
+          {
+            "text": "P waves and QRS complexes that are unrelated",
+            "correct": true
+          },
+          {
+            "text": "More P waves than QRS complexes",
+            "correct": true
+          },
+          {
+            "text": "Wide QRS complexes",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who had a syncopal episode. The rhythm strip is shown.",
+        "explanation": "<p>In <b>third-degree (complete) AV block</b>, atria and ventricles each follow their own pacemaker. Transient loss of output causes syncope (Stokes-Adams attacks). Causes include infarction, fibrosis of the conduction system with age, and damage during cardiac surgery.</p><p><b>Correct</b></p><ul><li>(Option 1) This is the intrinsic rate of the ventricles.</li><li>(Option 4) The very slow rate lowers the cardiac output and the cerebral perfusion.</li><li>(Option 5) No atrial impulse reaches the ventricles (AV dissociation).</li><li>(Option 6) The atria beat about 80 times and the ventricles about 30 times a minute.</li><li>(Option 7) An escape pacemaker in the ventricle has taken over and the impulse spreads slowly.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes first-degree block. Here the PR distance is different every time.</li><li>(Option 3) This is found in atrial fibrillation. Here the escape rhythm is slow and regular.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-12-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-12-marked.svg\" alt=\"The same strip, marked: regular P waves and regular wide QRS complexes that are unrelated\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Third-degree (complete) AV block with a ventricular escape rhythm.</figcaption></figure><p class=\"rationale-table-title\"><b>The heart block poem</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Block</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Memory aid</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the strip shows</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First-degree</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If the R is far from P, then you have a FIRST DEGREE</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR longer than 0.20 second; every P wave is conducted</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Second-degree, Mobitz I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Longer, longer, longer, DROP: then you have a WENCKEBACH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR lengthens until a QRS complex is missing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Second-degree, Mobitz II</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If some Ps don’t get through, then you have a MOBITZ TWO</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR constant; a QRS complex is suddenly missing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Third-degree</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If Ps and Qs don’t agree, then you have a THIRD DEGREE</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">P waves and QRS complexes are unrelated</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> March out the P waves, then the QRS complexes, separately. If both are regular but do not match, the block is complete.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Atrioventricular Block</a></p>",
+        "questionImage": "files/rationale/ecg-strip-12.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Conduction disturbances: first-, second- and third-degree AV block). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

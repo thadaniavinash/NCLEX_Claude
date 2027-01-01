@@ -1,0 +1,62 @@
+{
+  "id": "standalone_1785020000010",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 10,
+    "outcome": "Sudden cardiac death"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 10: Rhythm strip: sudden collapse",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this rhythm are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "No P waves, QRS complexes or T waves can be identified.",
+            "correct": true
+          },
+          {
+            "text": "The atria are fibrillating while the ventricles contract normally.",
+            "correct": false
+          },
+          {
+            "text": "The client is likely to report palpitations and mild dyspnea.",
+            "correct": false
+          },
+          {
+            "text": "It is a common initial rhythm in sudden cardiac death.",
+            "correct": true
+          },
+          {
+            "text": "Acute myocardial ischemia is a common cause.",
+            "correct": true
+          },
+          {
+            "text": "The client has no palpable pulse.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse finds a client who has collapsed in the hallway. The monitor displays the rhythm shown.",
+        "explanation": "<p>In <b>ventricular fibrillation</b>, many small re-entry circuits fire at once. Sudden cardiac death is an unexpected death from a cardiac cause, usually within 1 hour of the onset of symptoms.</p><p><b>Correct</b></p><ul><li>(Option 1) The tracing is a chaotic baseline with waves of changing size and shape.</li><li>(Option 4) Sudden cardiac death often begins with ventricular tachycardia that degenerates into ventricular fibrillation.</li><li>(Option 5) Ischemic heart disease is the leading cause. Cardiomyopathy is another.</li><li>(Option 6) The ventricles quiver and eject no blood. Cardiac output is zero.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) That describes atrial fibrillation, in which QRS complexes are present.</li><li>(Option 3) A client in ventricular fibrillation is unresponsive. These symptoms fit atrial fibrillation.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-3-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-3-marked.svg\" alt=\"The same strip, marked: no P waves, QRS complexes or T waves, and no two waves alike\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Ventricular fibrillation: chaotic electrical activity without any organized contraction.</figcaption></figure><p class=\"rationale-table-title\"><b>Who is at risk of sudden cardiac death?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Adults over about 35 years</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Coronary heart disease, previous infarction, heart failure with a low ejection fraction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Young athletes</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypertrophic cardiomyopathy, inherited channel disorders (long QT syndrome), myocarditis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Any age</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Severe aortic stenosis, hypokalemia, hypomagnesemia, hypoxemia</td></tr></tbody></table><p class=\"rationale-table-note\">V-fib: no output, no pulse, no time.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look at the client before the monitor. An organized contraction is impossible without a QRS complex, so there is no pulse.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ventricular Fibrillation</a></p>",
+        "questionImage": "files/rationale/ecg-strip-3.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Sudden cardiac death). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

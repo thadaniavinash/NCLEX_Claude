@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000009",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 9,
+    "outcome": "Acute coronary syndrome and myocardial infarction"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 9: Complications of myocardial infarction",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings suggest a complication of the infarction? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Crackles in both lungs and an S3 heart sound",
+            "correct": true
+          },
+          {
+            "text": "Hypotension with distended jugular veins and muffled heart sounds",
+            "correct": true
+          },
+          {
+            "text": "Sudden left-sided weakness",
+            "correct": true
+          },
+          {
+            "text": "Troponin that is falling but still above the reference range",
+            "correct": false
+          },
+          {
+            "text": "Pericardial friction rub",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 76 beats/min with regular rhythm",
+            "correct": false
+          },
+          {
+            "text": "New, loud systolic murmur with pulmonary edema",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client 4 days after a large myocardial infarction.",
+        "explanation": "<p>The type of complication depends on time. Dysrhythmias dominate the first 48 hours. The dead muscle is softest at about <b>3 to 7 days</b>, when rupture is most likely, because macrophages have removed the necrotic tissue and the scar has not yet formed.</p><p><b>Correct</b></p><ul><li>(Option 1) The damaged left ventricle is failing.</li><li>(Option 2) This is cardiac tamponade, for example after rupture of the ventricular free wall.</li><li>(Option 3) A mural thrombus on the injured wall, or atrial fibrillation, can send an embolus to the brain.</li><li>(Option 5) Necrosis that reaches the epicardium inflames the pericardium, usually 1 to 4 days after the infarction.</li><li>(Option 7) A ruptured papillary muscle causes sudden, severe mitral regurgitation. A ruptured septum also causes a new systolic murmur.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) This is expected on day 4. A new <b>rise</b> would suggest reinfarction.</li><li>(Option 6) This is a normal finding.</li></ul><p class=\"rationale-table-title\"><b>Complications of infarction by time</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Time</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens in the muscle</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Complication</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First 48 hours</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ischemic, electrically unstable cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventricular fibrillation, AV block, cardiogenic shock</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">1 to 4 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflammation reaches the epicardium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pericarditis: friction rub</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">3 to 7 days</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Soft, necrotic tissue</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rupture: new murmur or tamponade</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Weeks</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Scar; immune response</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ventricular aneurysm, heart failure, Dressler syndrome (pericarditis)</td></tr></tbody></table><p class=\"rationale-table-note\">NEW murmur after an infarction = something has torn.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for the word “new”. New murmur, new rub, new neurological deficit: each one points to a complication.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/complications-of-acute-coronary-syndromes\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Complications of Acute Coronary Syndromes</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Acute coronary syndrome and myocardial infarction). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

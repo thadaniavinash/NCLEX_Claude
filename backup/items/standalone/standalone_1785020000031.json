@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000031",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 31,
+    "outcome": "Valvular disease: stenosis and regurgitation"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 31: Severe aortic stenosis",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would the nurse expect? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Syncope during exertion",
+            "correct": true
+          },
+          {
+            "text": "Widened pulse pressure with a bounding pulse",
+            "correct": false
+          },
+          {
+            "text": "Systolic murmur that radiates to the neck",
+            "correct": true
+          },
+          {
+            "text": "Weak, slowly rising carotid pulse",
+            "correct": true
+          },
+          {
+            "text": "Chest pain on exertion",
+            "correct": true
+          },
+          {
+            "text": "Diastolic rumbling murmur at the apex",
+            "correct": false
+          },
+          {
+            "text": "Irregularly irregular pulse with an opening snap",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing an 80-year-old client with severe aortic stenosis.",
+        "explanation": "<p>The left ventricle pumps against a narrow opening (<b>pressure overload</b>) and becomes hypertrophied. In older adults the usual cause is calcification; in younger adults, a congenital bicuspid valve; rheumatic disease is another cause. The prognosis worsens sharply when symptoms begin.</p><p><b>Correct</b></p><ul><li>(Option 1) The narrow valve fixes the cardiac output. When the vessels in the muscles dilate, the blood pressure falls.</li><li>(Option 3) Turbulent flow through the narrow valve is transmitted to the carotid arteries.</li><li>(Option 4) Blood leaves the ventricle slowly (pulsus parvus et tardus).</li><li>(Option 5) The hypertrophied ventricle needs more oxygen than the coronary arteries can deliver, even without coronary disease.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is typical of chronic aortic <b>regurgitation</b>: a large stroke volume, then a rapid fall as blood leaks back.</li><li>(Option 6) This is the murmur of mitral stenosis.</li><li>(Option 7) Atrial fibrillation and an opening snap after S2 are typical of mitral stenosis.</li></ul><p class=\"rationale-table-title\"><b>Aortic stenosis makes you SAD</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Syncope</b><br>On exertion: fixed cardiac output</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Angina</b><br>Thick ventricle, high oxygen demand</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dyspnea</b><br>Left ventricle failing: pulmonary congestion</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-murmurs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-murmurs.svg\" alt=\"Timing of four murmurs between the heart sounds: aortic stenosis and mitral regurgitation in systole, aortic regurgitation and mitral stenosis in diastole\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Timing of the murmurs.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Stenosis = narrow opening = weak, slow pulse. Regurgitation = leaking valve = bounding pulse.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/aortic-stenosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Aortic Stenosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Valvular disease: stenosis and regurgitation). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

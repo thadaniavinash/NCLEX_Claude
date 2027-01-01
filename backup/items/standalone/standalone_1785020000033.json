@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785020000033",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 33,
+    "outcome": "Rheumatic heart disease"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 33: Acute rheumatic fever",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with acute rheumatic fever? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Generalized petechiae with a low platelet count",
+            "correct": false
+          },
+          {
+            "text": "Involuntary, jerking movements of the hands and face",
+            "correct": true
+          },
+          {
+            "text": "Pink rash with clear centres and wavy borders on the trunk",
+            "correct": true
+          },
+          {
+            "text": "Joint pain and swelling that move from the knees to the wrists",
+            "correct": true
+          },
+          {
+            "text": "Honey-coloured crusts around the mouth",
+            "correct": false
+          },
+          {
+            "text": "New heart murmur",
+            "correct": true
+          },
+          {
+            "text": "Bony swelling of the distal finger joints",
+            "correct": false
+          },
+          {
+            "text": "Painless nodules over the elbows",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a 9-year-old client who had untreated streptococcal pharyngitis 3 weeks ago.",
+        "explanation": "<p>Rheumatic fever is a delayed <b>autoimmune</b> response to group A streptococcal pharyngitis. Repeated attacks scar the valves and cause <b>rheumatic heart disease</b>. Primary prevention is the prompt recognition and treatment of streptococcal pharyngitis.</p><p><b>Correct</b></p><ul><li>(Option 2) Sydenham chorea can appear months after the infection.</li><li>(Option 3) This is erythema marginatum. It does not itch and spares the face.</li><li>(Option 4) Migratory polyarthritis of the large joints is the most common major manifestation.</li><li>(Option 6) Valvulitis, especially of the mitral valve, is the most consistent sign of carditis.</li><li>(Option 8) Subcutaneous nodules occur on the extensor surfaces of large joints, usually with carditis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This suggests immune thrombocytopenia or leukemia.</li><li>(Option 5) This is impetigo, a skin infection.</li><li>(Option 7) These nodes are typical of osteoarthritis in older adults.</li></ul><p class=\"rationale-table-title\"><b>Major criteria: JONES</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">J</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Joints</b><br>Migratory polyarthritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>The heart (draw the O as a heart)</b><br>Carditis: new murmur, friction rub</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Nodules</b><br>Subcutaneous, painless</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Erythema marginatum</b><br>Trunk and proximal limbs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #5b3a8c; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f2ecfa; color: #1e293b; text-align: left; vertical-align: top;\"><b>Sydenham chorea</b><br>Involuntary movements</td></tr></tbody></table><p class=\"rationale-table-note\">Minor criteria: fever, arthralgia, raised ESR or CRP, prolonged PR interval. Evidence of a streptococcal infection is also needed.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-rheumatic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-rheumatic.svg\" alt=\"Flow chart from streptococcal pharyngitis through cross-reacting antibodies to a scarred mitral valve\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">From infection to valve disease.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the history (streptococcal infection 2 to 3 weeks earlier) with five body areas: joints, heart, nodules, skin, movements.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/rheumatic-fever\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Rheumatic Fever</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Rheumatic heart disease). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

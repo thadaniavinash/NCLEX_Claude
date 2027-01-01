@@ -1,0 +1,58 @@
+{
+  "id": "standalone_1785020000008",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 8,
+    "outcome": "Acute coronary syndrome and myocardial infarction"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 8: Rhythm strip with chest pain (2)",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The findings are consistent with NSTEMI.",
+            "correct": true
+          },
+          {
+            "text": "The strip shows atrial fibrillation.",
+            "correct": false
+          },
+          {
+            "text": "The findings are consistent with STEMI.",
+            "correct": false
+          },
+          {
+            "text": "The strip shows ST depression.",
+            "correct": true
+          },
+          {
+            "text": "ST depression shows that no myocardial cells have died.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for a client who has had chest pressure at rest for 40 minutes. The rhythm strip is shown. The troponin I has risen from 30 to 620 ng/L (reference range: ≤ 45 ng/L).",
+        "explanation": "<p>NSTEMI and unstable angina look alike at the bedside. <b>Troponin is the dividing line</b>: normal in unstable angina, elevated in NSTEMI.</p><p><b>Correct</b></p><ul><li>(Option 1) Symptoms and a rising troponin without ST elevation define a non-ST-elevation myocardial infarction.</li><li>(Option 4) The ST segment lies about 2 small squares below the baseline.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) P waves are present and the rhythm is regular.</li><li>(Option 3) The ST segment is below the baseline, not above it.</li><li>(Option 5) The ECG shows ischemia. The troponin shows that cells have died.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-2-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-2-marked.svg\" alt=\"The same rhythm strip with the baseline marked: the ST segment lies below it\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The ST segment sags below the baseline in every complex.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use two steps: the ST segment (elevated or not) separates STEMI from the others; the troponin (elevated or not) separates NSTEMI from unstable angina.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Acute Coronary Syndromes</a></p>",
+        "questionImage": "files/rationale/ecg-strip-2.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Acute coronary syndrome and myocardial infarction). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

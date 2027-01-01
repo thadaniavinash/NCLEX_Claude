@@ -1,0 +1,62 @@
+{
+  "id": "standalone_1785020000007",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 7,
+    "outcome": "Acute coronary syndrome and myocardial infarction"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 7: Rhythm strip with chest pain (1)",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about this client are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The rhythm is ventricular tachycardia.",
+            "correct": false
+          },
+          {
+            "text": "The troponin level is expected to rise.",
+            "correct": true
+          },
+          {
+            "text": "The findings are typical of chronic stable angina.",
+            "correct": false
+          },
+          {
+            "text": "The ST segment is elevated.",
+            "correct": true
+          },
+          {
+            "text": "The PR interval is prolonged.",
+            "correct": false
+          },
+          {
+            "text": "A coronary artery is most likely completely occluded.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with crushing chest pain. The rhythm strip shown is recorded, and a 12-lead ECG confirms the same change in two contiguous leads.",
+        "explanation": "<p>ST elevation in two contiguous leads with ischemic symptoms defines <b>ST-elevation myocardial infarction (STEMI)</b>. Leads II, III and aVF look at the inferior wall, which the right coronary artery usually supplies.</p><p><b>Correct</b></p><ul><li>(Option 2) Myocardial cells are dying. The ECG changes before the troponin does.</li><li>(Option 4) The J point and the ST segment lie 3 to 4 small squares above the baseline.</li><li>(Option 6) Persistent ST elevation reflects transmural (full-thickness) ischemia, usually from an occlusive thrombus.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) There is a P wave before every narrow QRS complex, at about 80 beats/min. This is sinus rhythm.</li><li>(Option 3) Stable angina may cause brief ST depression during exertion, not persistent ST elevation at rest.</li><li>(Option 5) The PR interval is about 0.16 second, which is normal.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-1-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-1-marked.svg\" alt=\"The same rhythm strip with the baseline marked: the ST segment starts well above it\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare the ST segment with the flat line between the T wave and the next P wave.</figcaption></figure><p class=\"rationale-table-title\"><b>The three acute coronary syndromes</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">ECG</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Troponin</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Occlusion</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Unstable angina</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal, or ST depression, T-wave inversion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Partial or brief</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">NSTEMI</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ST depression or T-wave inversion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIGH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Partial or brief</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">STEMI</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ST ELEVATION</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HIGH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually complete</td></tr></tbody></table><p class=\"rationale-table-note\">E for Elevation, E for Emergency. ST depression: the wall is partly deprived.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Find the baseline first (the flat line before the P wave). Then look at where the ST segment starts: above, on, or below it.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acute Myocardial Infarction</a></p>",
+        "questionImage": "files/rationale/ecg-strip-1.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Acute coronary syndrome and myocardial infarction). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

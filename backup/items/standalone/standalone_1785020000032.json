@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785020000032",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 32,
+    "outcome": "Valvular disease: stenosis and regurgitation"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 32: Mitral valve disease and aortic regurgitation",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Aortic regurgitation causes a systolic murmur because the valve does not open.",
+            "correct": false
+          },
+          {
+            "text": "Mitral regurgitation sends blood back into the left atrium during systole.",
+            "correct": true
+          },
+          {
+            "text": "Mitral stenosis increases the risk of atrial fibrillation.",
+            "correct": true
+          },
+          {
+            "text": "Mitral stenosis first causes failure of the left ventricle.",
+            "correct": false
+          },
+          {
+            "text": "Chronic aortic regurgitation causes a wide pulse pressure.",
+            "correct": true
+          },
+          {
+            "text": "Mitral stenosis is most often a late result of rheumatic fever.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying disorders of the heart valves.",
+        "explanation": "<p><b>Stenosis</b> means that a valve does not open fully: the chamber behind it pumps against pressure. <b>Regurgitation</b> means that it does not close fully: the same blood is pumped twice, which overloads the chamber with volume.</p><p><b>Correct</b></p><ul><li>(Option 2) This volume overloads the left atrium and the left ventricle.</li><li>(Option 3) The pressure in the left atrium rises and the chamber dilates. A thrombus can form there.</li><li>(Option 5) The systolic pressure rises with the large stroke volume, and the diastolic pressure falls as blood leaks back.</li><li>(Option 6) The leaflets thicken and fuse over years.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The valve does not <b>close</b>. The murmur is diastolic, a high-pitched, blowing decrescendo.</li><li>(Option 4) The left ventricle is protected and under-filled. Pressure builds up in the left atrium, the lungs and then the right ventricle.</li></ul><p class=\"rationale-table-title\"><b>Four valve lesions of the left heart</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Lesion</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Common causes</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Effect</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Typical findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Aortic stenosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calcification, bicuspid valve</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pressure overload of the left ventricle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Syncope, angina, dyspnea; weak, slow pulse</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Aortic regurgitation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bicuspid valve, aortic root dilation (Marfan syndrome), endocarditis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Volume overload of the left ventricle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Wide pulse pressure, bounding pulse; symptoms late</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mitral stenosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rheumatic fever</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pressure overload of the left atrium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dyspnea, atrial fibrillation, hemoptysis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Mitral regurgitation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Mitral valve prolapse, infarction, dilated ventricle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Volume overload of the left atrium and ventricle</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Dyspnea, fatigue, palpitations</td></tr></tbody></table><p class=\"rationale-table-note\">Stenosis = Stiff and Shut. Regurgitation = Returns.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-murmurs.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-murmurs.svg\" alt=\"Timing of four murmurs between the heart sounds\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In systole the aortic valve is open. In diastole the mitral valve is open.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask two questions: which valve should be open now, and is the problem opening or closing? The timing of the murmur follows.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Mitral Stenosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Valvular disease: stenosis and regurgitation). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

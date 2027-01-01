@@ -1,0 +1,62 @@
+{
+  "id": "standalone_1785020000015",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 15,
+    "outcome": "Cardiac dysrhythmias"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 15: Rhythm strip: a slow rhythm",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The rhythm can be a normal finding in an endurance athlete.",
+            "correct": true
+          },
+          {
+            "text": "The rhythm is third-degree AV block.",
+            "correct": false
+          },
+          {
+            "text": "Hypothyroidism can cause this rhythm.",
+            "correct": true
+          },
+          {
+            "text": "The rhythm is sinus bradycardia.",
+            "correct": true
+          },
+          {
+            "text": "The client must have symptoms at this heart rate.",
+            "correct": false
+          },
+          {
+            "text": "The client may experience dizziness or syncope.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client whose rhythm strip is shown.",
+        "explanation": "<p><b>Sinus bradycardia</b> is a sinus rhythm slower than 60 beats/min. Other causes are vagal stimulation (straining, vomiting), hypothermia and increased intracranial pressure.</p><p><b>Correct</b></p><ul><li>(Option 1) Training increases the stroke volume and the vagal tone, so fewer beats are needed.</li><li>(Option 3) A low metabolic rate slows the sinoatrial node.</li><li>(Option 4) Every narrow QRS complex follows a P wave with a normal PR interval, at about 40 beats/min.</li><li>(Option 6) Cardiac output = heart rate × stroke volume. If the stroke volume cannot rise, the output falls.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Every P wave is conducted, with a constant PR interval.</li><li>(Option 5) Many clients have none. Symptoms depend on the cardiac output, not on the number alone.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-8-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-8-marked.svg\" alt=\"The same strip, marked: a P wave before every QRS complex, slow and regular\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Sinus bradycardia.</figcaption></figure><p class=\"rationale-table-title\"><b>Fast or slow sinus rhythm?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Sinus tachycardia</b><br>above 100 beats/min</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Sinus bradycardia</b><br>below 60 beats/min</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Fever, pain, anxiety</li><li>Hypovolemia, anemia, hypoxia</li><li>Hyperthyroidism</li><li>Heart failure, pulmonary embolism</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Athletes, sleep</li><li>Vagal stimulation</li><li>Hypothyroidism, hypothermia</li><li>Inferior infarction, increased intracranial pressure</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Same normal complexes: only the speed differs.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> P, QRS, P, QRS: if each pair looks normal, the rhythm is sinus and only the rate gives it its name.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/overview-of-arrhythmias\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Arrhythmias</a></p>",
+        "questionImage": "files/rationale/ecg-strip-8.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiac dysrhythmias). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

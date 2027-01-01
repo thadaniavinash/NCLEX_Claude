@@ -1,0 +1,62 @@
+{
+  "id": "standalone_1785020000013",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 13,
+    "outcome": "Cardiac dysrhythmias"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 13: Rhythm strip: skipped beats",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypokalemia can cause this finding.",
+            "correct": true
+          },
+          {
+            "text": "A compensatory pause follows each early complex.",
+            "correct": true
+          },
+          {
+            "text": "The early complexes originate in the sinoatrial node.",
+            "correct": false
+          },
+          {
+            "text": "Two of the QRS complexes occur earlier than expected.",
+            "correct": true
+          },
+          {
+            "text": "The finding always indicates serious heart disease.",
+            "correct": false
+          },
+          {
+            "text": "The early complexes are wide and have no preceding P wave.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who reports “skipped beats”. The rhythm strip is shown.",
+        "explanation": "<p><b>Premature ventricular complexes (PVCs)</b> come from an irritable focus in the ventricle. Three or more in a row at more than 100 beats/min are ventricular tachycardia.</p><p><b>Correct</b></p><ul><li>(Option 1) Hypokalemia, hypomagnesemia, hypoxia and ischemia make ventricular cells more irritable.</li><li>(Option 2) The next sinus impulse finds the ventricle refractory. The client feels the pause as a skipped beat.</li><li>(Option 4) The third and the sixth complexes are premature.</li><li>(Option 6) They arise in the ventricle, so the atria are not activated first.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) A sinus beat has a P wave and a narrow QRS complex.</li><li>(Option 5) Premature ventricular complexes are very common in healthy people. Frequent or consecutive ones are more concerning.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-6-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-6-marked.svg\" alt=\"The same strip, marked: two early wide complexes, each followed by a pause\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Sinus rhythm with two premature ventricular complexes.</figcaption></figure><p class=\"rationale-table-title\"><b>PVC: read the letters</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Premature</b><br>Earlier than the next expected beat</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">V</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ventricular and very wide</b><br>No P wave in front</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Compensatory pause</b><br>A rest before the next normal beat</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> March out the normal beats with the edge of a paper. Whatever comes early is ectopic; narrow or wide tells you from where.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-premature-beats-vpb\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Ventricular Premature Beats</a></p>",
+        "questionImage": "files/rationale/ecg-strip-6.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Cardiac dysrhythmias). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

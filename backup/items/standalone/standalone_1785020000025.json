@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000025",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 25,
+    "outcome": "Shock: hypovolemic, cardiogenic and distributive"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 25: Early septic shock",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be expected in the <b>early (warm)</b> phase? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Increased systemic vascular resistance",
+            "correct": false
+          },
+          {
+            "text": "Cool, mottled extremities",
+            "correct": false
+          },
+          {
+            "text": "Bounding peripheral pulses",
+            "correct": true
+          },
+          {
+            "text": "Hypotension",
+            "correct": true
+          },
+          {
+            "text": "Warm, flushed skin",
+            "correct": true
+          },
+          {
+            "text": "New confusion",
+            "correct": true
+          },
+          {
+            "text": "Bradycardia",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with urosepsis who is developing septic shock.",
+        "explanation": "<p>In <b>distributive shock</b> the volume is normal but the “container” is too large: vasodilation and leaking capillaries cause a relative hypovolemia. Microthrombi and impaired mitochondria add to the cellular hypoxia, so lactate rises.</p><p><b>Correct</b></p><ul><li>(Option 3) A high cardiac output meets a low resistance.</li><li>(Option 4) Blood pressure = cardiac output × systemic vascular resistance. The resistance has fallen.</li><li>(Option 5) Inflammatory mediators and nitric oxide dilate the vessels.</li><li>(Option 6) This is often the first sign in an older adult.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The resistance is decreased. This is the defining feature of distributive shock.</li><li>(Option 2) These appear in the late (cold) phase, when the cardiac output falls.</li><li>(Option 7) Tachycardia is expected. Hypotension with <b>bradycardia</b> suggests neurogenic shock.</li></ul><p class=\"rationale-table-title\"><b>Three types of distributive shock</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Type</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Cause</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Distinguishing finding</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Septic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Infection: cytokines, nitric oxide</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, warm skin, source of infection</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Anaphylactic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">IgE-mediated release of histamine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Urticaria, angioedema, wheezing, stridor within minutes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neurogenic</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Spinal cord injury, usually above T4–T6: loss of sympathetic tone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">BRADYcardia with warm, dry skin below the injury</td></tr></tbody></table><p class=\"rationale-table-note\">Septic is hot, anaphylactic is itchy and wheezy, neurogenic is slow.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Warm + hypotensive = distributive. Then use the heart rate: fast = septic or anaphylactic, slow = neurogenic.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/critical-care-medicine/sepsis-and-septic-shock/sepsis-and-septic-shock\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Sepsis and Septic Shock</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Shock: hypovolemic, cardiogenic and distributive). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

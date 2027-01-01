@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785020000021",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 21,
+    "outcome": "Heart failure, left- and right-sided"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 21: Right-sided heart failure",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings indicate right-sided heart failure? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Jugular venous distention",
+            "correct": true
+          },
+          {
+            "text": "Pink, frothy sputum",
+            "correct": false
+          },
+          {
+            "text": "Weight gain of 3 kg in 1 week",
+            "correct": true
+          },
+          {
+            "text": "Enlarged, tender liver",
+            "correct": true
+          },
+          {
+            "text": "Swelling of one calf only",
+            "correct": false
+          },
+          {
+            "text": "Barrel-shaped chest",
+            "correct": false
+          },
+          {
+            "text": "Pitting edema of both ankles",
+            "correct": true
+          },
+          {
+            "text": "Anorexia and early satiety",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with cor pulmonale due to chronic obstructive pulmonary disease (COPD).",
+        "explanation": "<p>Chronic hypoxia constricts the pulmonary arteries and raises the afterload of the right ventricle. Right ventricular enlargement and failure due to lung disease is called <b>cor pulmonale</b>. Overall, the most common cause of right-sided failure is <b>left-sided failure</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) The right ventricle cannot accept the returning blood, so the superior vena cava and neck veins fill.</li><li>(Option 3) One kilogram of rapid weight gain is about one litre of retained fluid.</li><li>(Option 4) Blood backs up through the inferior vena cava into the hepatic veins.</li><li>(Option 7) Raised venous pressure pushes fluid out of the capillaries, and gravity collects it in the lowest areas.</li><li>(Option 8) The congested liver and intestine, and ascites, cause abdominal fullness.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This is a sign of acute pulmonary edema from left-sided failure.</li><li>(Option 5) Unilateral edema suggests deep vein thrombosis. Heart failure causes bilateral edema.</li><li>(Option 6) This is a sign of the COPD itself (hyperinflation), not of heart failure.</li></ul><p class=\"rationale-table-title\"><b>Follow the blood backward</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Left ventricle fails</b><br>blood backs up into the lungs</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Right ventricle fails</b><br>blood backs up into the body</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Causes: coronary heart disease, hypertension, aortic and mitral valve disease</li><li>Crackles, orthopnea, paroxysmal nocturnal dyspnea</li><li>Pink, frothy sputum when severe</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Causes: left-sided failure, COPD, pulmonary hypertension, right ventricular infarction</li><li>Jugular venous distention, edema, ascites</li><li>Enlarged liver, weight gain</li></ul></td></tr></tbody></table><p class=\"rationale-table-note\">Both sides: fatigue, tachycardia, decreased urine output.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Start at the failing chamber and walk backward: right ventricle, right atrium, venae cavae, then neck, liver, abdomen and ankles.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/right-heart-failure-and-cor-pulmonale\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Right Heart Failure and Cor Pulmonale</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Heart failure, left- and right-sided). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

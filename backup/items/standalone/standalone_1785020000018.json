@@ -1,0 +1,66 @@
+{
+  "id": "standalone_1785020000018",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 18,
+    "outcome": "Conduction disturbances: first-, second- and third-degree AV block"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 18: Rhythm strip: AV conduction (3)",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The rhythm can progress suddenly to third-degree block.",
+            "correct": true
+          },
+          {
+            "text": "The PR interval lengthens until a beat is dropped.",
+            "correct": false
+          },
+          {
+            "text": "The PR interval of the conducted beats is constant.",
+            "correct": true
+          },
+          {
+            "text": "The finding is normal in a well-trained athlete.",
+            "correct": false
+          },
+          {
+            "text": "The dropped beats are caused by failure of the sinoatrial node.",
+            "correct": false
+          },
+          {
+            "text": "The block is usually below the AV node.",
+            "correct": true
+          },
+          {
+            "text": "Some P waves are not followed by a QRS complex.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client with an anterior myocardial infarction who reports light-headedness. The rhythm strip is shown.",
+        "explanation": "<p>This is <b>second-degree AV block, Mobitz type II</b>. The conduction system below the AV node fails abruptly, usually because of structural disease such as infarction or fibrosis.</p><p><b>Correct</b></p><ul><li>(Option 1) This is why type II is more dangerous than type I.</li><li>(Option 3) There is no warning before the QRS complex disappears.</li><li>(Option 6) It lies in the bundle of His or the bundle branches, which an anterior infarction can damage.</li><li>(Option 7) Every third impulse is blocked.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) This describes Mobitz type I (Wenckebach).</li><li>(Option 4) Type II is always pathological. Type I and first-degree block can be normal in athletes.</li><li>(Option 5) The P waves continue at regular intervals, so the sinoatrial node is working.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-11-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-11-marked.svg\" alt=\"The same strip, marked: constant PR intervals, and every third P wave without a QRS complex\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Second-degree AV block, Mobitz type II, with 3:2 conduction.</figcaption></figure><p class=\"rationale-table-title\"><b>The heart block poem</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Block</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Memory aid</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What the strip shows</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">First-degree</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If the R is far from P, then you have a FIRST DEGREE</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR longer than 0.20 second; every P wave is conducted</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Second-degree, Mobitz I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Longer, longer, longer, DROP: then you have a WENCKEBACH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR lengthens until a QRS complex is missing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Second-degree, Mobitz II</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If some Ps don’t get through, then you have a MOBITZ TWO</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PR constant; a QRS complex is suddenly missing</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Third-degree</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">If Ps and Qs don’t agree, then you have a THIRD DEGREE</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">P waves and QRS complexes are unrelated</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Type II has two strikes against it: two (or more) P waves for some QRS complexes, and a high risk of complete block.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Atrioventricular Block</a></p>",
+        "questionImage": "files/rationale/ecg-strip-11.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Conduction disturbances: first-, second- and third-degree AV block). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

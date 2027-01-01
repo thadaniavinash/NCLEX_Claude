@@ -1,0 +1,69 @@
+{
+  "id": "standalone_1785020000028",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 28,
+    "outcome": "Alterations in blood flow: peripheral arterial disease, venous insufficiency, edema"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 28: Chronic venous insufficiency",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this condition? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Gangrene of the toes",
+            "correct": false
+          },
+          {
+            "text": "Aching that improves when the legs are elevated",
+            "correct": true
+          },
+          {
+            "text": "Edema that increases during the day",
+            "correct": true
+          },
+          {
+            "text": "Shallow, moist ulcer near the medial malleolus",
+            "correct": true
+          },
+          {
+            "text": "Cool foot with absent pulses",
+            "correct": false
+          },
+          {
+            "text": "Varicose veins",
+            "correct": true
+          },
+          {
+            "text": "Calf pain after walking one block that stops within minutes of standing still",
+            "correct": false
+          },
+          {
+            "text": "Reddish brown pigmentation above the ankle",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with chronic venous insufficiency of the right leg.",
+        "explanation": "<p>Veins rely on <b>valves and the calf muscle pump</b>. When the valves fail, the pressure in the lower leg stays high. Risk factors are a previous deep vein thrombosis, older age, obesity, pregnancy and prolonged standing.</p><p><b>Correct</b></p><ul><li>(Option 2) Elevation lets gravity drain the veins.</li><li>(Option 3) Standing raises the venous pressure, and fluid leaves the capillaries.</li><li>(Option 4) The venous pressure is highest here.</li><li>(Option 6) Incompetent valves let blood flow back, and the superficial veins dilate.</li><li>(Option 8) Red blood cells leak out and break down. The iron (hemosiderin) stains the skin.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Gangrene results from arterial occlusion.</li><li>(Option 5) This indicates arterial disease.</li><li>(Option 7) This is arterial claudication. Standing makes venous discomfort worse.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-edema.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-edema.svg\" alt=\"Flow chart from failed valves and venous hypertension to edema, brown pigmentation, stasis dermatitis and a venous ulcer\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Why the changes appear at the ankle.</figcaption></figure><p class=\"rationale-table-title\"><b>Four causes of edema</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Example</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Increased hydrostatic pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Venous insufficiency, right-sided heart failure, deep vein thrombosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Decreased oncotic pressure (low albumin)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Liver failure, nephrotic syndrome, malnutrition</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Increased capillary permeability</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Inflammation, burns, sepsis, anaphylaxis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lymphatic obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymph node removal, tumour</td></tr></tbody></table><p class=\"rationale-table-note\">Pushed out, not pulled back, leaking out, or not drained.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Venous = Volume that cannot leave: swollen, warm, brown, better when raised.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/chronic-venous-insufficiency-and-postphlebitic-syndrome\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Chronic Venous Insufficiency and Post-Thrombotic Syndrome</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Alterations in blood flow: peripheral arterial disease, venous insufficiency, edema). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}

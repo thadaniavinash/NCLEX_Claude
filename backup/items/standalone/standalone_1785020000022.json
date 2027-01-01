@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785020000022",
+  "set": {
+    "id": "set_1021_u2_sata",
+    "order": 22,
+    "outcome": "Heart failure, left- and right-sided"
+  },
+  "unit": "Unit 2 (Cardiovascular Disorders)",
+  "draft": true,
+  "title": "Unit 2 SATA 22: Compensation and remodelling in heart failure",
+  "topic": "Unit 2 (Cardiovascular Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are accurate? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Ventricular hypertrophy permanently corrects the cardiac output.",
+            "correct": false
+          },
+          {
+            "text": "The kidneys release renin because their perfusion is reduced.",
+            "correct": true
+          },
+          {
+            "text": "The stretched ventricles release B-type natriuretic peptide (BNP).",
+            "correct": true
+          },
+          {
+            "text": "Aldosterone causes sodium and water retention, which increases preload.",
+            "correct": true
+          },
+          {
+            "text": "The ejection fraction is low in all clients with heart failure.",
+            "correct": false
+          },
+          {
+            "text": "Angiotensin II constricts arterioles, which increases afterload.",
+            "correct": true
+          },
+          {
+            "text": "Sympathetic activation increases the heart rate and contractility.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying how the body responds to a decreased cardiac output in heart failure.",
+        "explanation": "<p>The body reacts as if blood had been lost: it raises the rate, the resistance and the volume. In a failing heart this starts a <b>vicious circle</b>.</p><p><b>Correct</b></p><ul><li>(Option 2) Renin starts the renin-angiotensin-aldosterone system (RAAS).</li><li>(Option 3) BNP promotes the loss of sodium and water, but too weakly to balance the other systems. A high level supports the diagnosis.</li><li>(Option 4) This helps at first and later causes congestion and edema.</li><li>(Option 6) The weak ventricle has to pump against a higher resistance. Angiotensin II also promotes fibrosis.</li><li>(Option 7) Baroreceptors detect the lower pressure. In the long term, the extra work and oxygen demand harm the myocardium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) A thick wall is stiffer and needs more oxygen. Remodelling makes the failure worse.</li><li>(Option 5) In heart failure with preserved ejection fraction, the ventricle contracts well but fills poorly (diastolic dysfunction).</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata2-hfloop.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata2-hfloop.svg\" alt=\"Flow chart: low cardiac output activates the sympathetic nervous system and RAAS, which raise preload and afterload and worsen the ventricle\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compensation helps for hours and harms over months.</figcaption></figure><p class=\"rationale-table-title\"><b>Two kinds of left ventricular failure</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Systolic</b><br>reduced ejection fraction (40% or less)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 400; width: 50%;\"><b>Diastolic</b><br>preserved ejection fraction (50% or more)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Cannot SQUEEZE</li><li>Infarction, dilated cardiomyopathy, myocarditis</li></ul></td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><ul><li>Cannot RELAX and fill</li><li>Long-standing hypertension, older age, hypertrophic or restrictive cardiomyopathy</li></ul></td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Connect hormone and effect: aldosterone = volume (preload), angiotensin II = vessels (afterload). Be suspicious of “all” and “permanently”.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Overview of Heart Failure</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 2 (Cardiovascular Disorders)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 2 SATA set (learning outcome: Heart failure, left- and right-sided). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-01T17:00:00.000Z"
+  },
+  "isStandalone": true
+}
