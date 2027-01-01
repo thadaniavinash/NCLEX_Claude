@@ -367,6 +367,9 @@ One code opens a whole set of stand-alone questions, for practising together in 
   **Laboratory values (user decision, 31 Dec 2026; NCSBN's FAQ: every numeric value comes with its reference range, exhibits are tabs):** three or more results go in a
   Laboratory Results tab (`labs()`), one or two in the question with "(reference range: ...)"; ranges from `js/lab-ranges.js`, sex stated when the range depends on it. No "Exhibit" button.
   Rationale: brief pathophysiology, a reason per option "(Option N)", one hook, exam strategy, Merck link. `node drafts/sata/build_key_pdf.js <set.json> <out.pdf>` = answer key for the user (never commit it).
+  Unit 1 is published (hidden, `S-HHZRD`); Unit 2 (37 questions, `S-UJEUA`) is `drafts/sata/unit2.py`, waiting for the user's approval.
+  **Rhythm strips (Unit 2):** drawn by `drafts/sata/ecgkit.py` and `unit2_strips.py` to scale (lead II, 6 seconds, 25 mm/s): `ecg-strip-<n>.svg` is the question's picture (`q(..., image=...)` → `question.questionImage`; neutral
+  file name, no diagnosis) and `ecg-strip-<n>-marked.svg` the same strip with labels, for the rationale. `trend(times, rows)` = a Laboratory Results tab with a column per time. Drawings of the bank that mention treatment are copied without those lines (`reuse()` in `unit2_figs.py`).
 - `js/question-sets.js`: a set is not stored; each question carries `set: { id, order, outcome }`. Code `S-` + hash of the set id. The code opens the set's page (view `set`, `?code=S-...`): outcomes to
   tick, Practice or Exam. Attempts `set:<id>:<mode>`; results show a score by learning outcome. Studio: `./?studio&page=sets` (Share, Preview, order, "Show in Practise" = draft off/on for the whole set, used after the class). Hidden sets still open with their code. A duplicate of a question leaves the set.
 

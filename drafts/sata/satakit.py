@@ -16,9 +16,12 @@ from unit6_common import table as lab_table, lab
 MERCK = 'https://www.merckmanuals.com/professional/'
 OUT, _now = [], ['']
 def outcome(t): _now[0] = t
-def q(title, kind, stem, options, why, aid, strategy, reading, tabs=()):
+def q(title, kind, stem, options, why, aid, strategy, reading, tabs=(), image=None):
     assert 5 <= len(options) <= 8 and 2 <= sum(o[0] for o in options) < len(options), title
-    OUT.append(dict(outcome=_now[0], title=title, kind=kind, stem=stem, options=options, why=why, aid=aid, strategy=strategy, reading=reading, tabs=list(tabs)))
+    OUT.append(dict(outcome=_now[0], title=title, kind=kind, stem=stem, options=options, why=why, aid=aid, strategy=strategy, reading=reading, tabs=list(tabs), image=image))
+def trend(times, rows, tid='labs'):
+    """A Laboratory Results tab with one column per time: [(test, reference range, [results]), ...]"""
+    return {'id': tid, 'title': 'Laboratory Results', 'content': lab_table(['Laboratory Test and Reference Range', *times], [[lab(t, rng), *v] for t, rng, v in rows])}
 def labs(rows, tid='labs'):
     """A Laboratory Results tab: [(test, reference range, result), ...]. The NCLEX gives the reference range with every numeric result and shows
     exhibits as tabs (NCSBN; user decision, 31 Dec 2026): three or more results go in this tab, one or two in the question with the range in brackets."""
@@ -43,6 +46,8 @@ def write(course, unit, unit_name, when='2026-12-31T23:30:00.000Z'):
                       'screens': [{'step': 1, 'leftContent': {'intro': '', 'tabs': d['tabs']}, 'question': {'type': 'select_all', 'preamble': d['stem'][0], 'stem': d['stem'][1] + ' <b>Select all that apply.</b>',
                                    'options': [{'text': o[1], 'correct': o[0]} for o in opts], 'explanation': rationale(d, opts)}}]})
     text = json.dumps(items, ensure_ascii=False)
+    for i, d in zip(items, OUT): # a picture with the question, such as a rhythm strip (drafts/sata/ecgkit.py)
+        if d['image']: i['screens'][0]['question']['questionImage'] = d['image']
     for i in items: # a laboratory value in the question or an option needs its reference range
         k = i['screens'][0]['question']
         for t in [k['preamble'], k['stem']] + [o['text'] for o in k['options']]:
