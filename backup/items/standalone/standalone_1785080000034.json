@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000034",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 34,
+    "outcome": "Respiratory acidosis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 34: Causes of respiratory acidosis",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with severe kyphoscoliosis",
+            "correct": true
+          },
+          {
+            "text": "A client with an asthma attack who is becoming exhausted",
+            "correct": true
+          },
+          {
+            "text": "A client with a panic attack",
+            "correct": false
+          },
+          {
+            "text": "A client who has taken an overdose of an opioid",
+            "correct": true
+          },
+          {
+            "text": "A client with an exacerbation of COPD",
+            "correct": true
+          },
+          {
+            "text": "A client with prolonged diarrhea",
+            "correct": false
+          },
+          {
+            "text": "A client with Guillain-Barré syndrome and ascending paralysis",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying clients with an increased risk of respiratory acidosis.",
+        "explanation": "<p>Every cause leads to <b>hypoventilation</b>. The problem can be in the <b>brain</b> (drive), the <b>nerves and muscles</b> (pump), the <b>chest wall</b> or the <b>airways and lungs</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) The chest wall cannot expand.</li><li>(Option 2) The respiratory muscles tire, and the PCO₂ rises. This is a sign of danger.</li><li>(Option 4) The respiratory centre is depressed.</li><li>(Option 5) Air is trapped, and gas exchange is impaired.</li><li>(Option 7) The diaphragm and the intercostal muscles become weak.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hyperventilation causes respiratory <b>alkalosis</b>.</li><li>(Option 6) The loss of bicarbonate causes <b>metabolic</b> acidosis.</li></ul><p class=\"rationale-table-title\"><b>Where does ventilation fail?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain: no drive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioids, sedatives, head injury, stroke</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nerve and muscle: no pump</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Guillain-Barré syndrome, myasthenia gravis, ALS, spinal cord injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest wall: no movement</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Kyphoscoliosis, flail chest, severe obesity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Airway and lung: no flow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, severe asthma, aspiration, obstructive sleep apnea</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of respiratory acidosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking; safe opioid use and naloxone kits; influenza and pneumococcal vaccines in COPD</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of sedation and respiratory rate in clients who receive opioids; sleep study in suspected sleep apnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of too much oxygen in chronic hypercapnia (target SpO₂ 88% to 92%)</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> A tired client with asthma and a “normal” or rising PCO₂ is getting worse, not better.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Acidosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory acidosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

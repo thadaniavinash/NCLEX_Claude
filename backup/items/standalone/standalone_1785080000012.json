@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000012",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 12,
+    "outcome": "Edema"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 12: Causes of edema",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following matches are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Right-sided heart failure: increased plasma oncotic pressure",
+            "correct": false
+          },
+          {
+            "text": "Cirrhosis with low albumin: decreased plasma oncotic pressure",
+            "correct": true
+          },
+          {
+            "text": "Deep vein thrombosis: increased capillary hydrostatic pressure",
+            "correct": true
+          },
+          {
+            "text": "Severe burn: increased capillary permeability",
+            "correct": true
+          },
+          {
+            "text": "Nephrotic syndrome: dehydration of the cells",
+            "correct": false
+          },
+          {
+            "text": "Removal of axillary lymph nodes: lymphatic obstruction",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is matching clients with edema to the main mechanism of their edema.",
+        "explanation": "<p>Edema is an <b>excess of interstitial fluid</b>. Every cause changes one of the four forces at the capillary wall or the lymph drainage.</p><p><b>Correct</b></p><ul><li>(Option 2) The liver makes too little albumin.</li><li>(Option 3) The blood cannot leave the limb, and pressure builds up behind the thrombus.</li><li>(Option 4) Inflammatory mediators open gaps in the wall, and protein escapes.</li><li>(Option 6) Fluid and protein remain in the tissue (lymphedema).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The mechanism is increased <b>hydrostatic</b> pressure. A high oncotic pressure would reduce edema.</li><li>(Option 5) The mechanism is <b>loss of albumin</b> and retention of sodium.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-edema.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-edema.svg\" alt=\"Four panels: higher hydrostatic pressure, lower oncotic pressure, more permeable capillaries, blocked lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In each panel, one arrow, the wall or the lymph vessel has changed.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the organ with the force: heart and veins = pressure, liver and kidney = albumin, inflammation = leaky wall, cancer surgery = lymph.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Edema). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

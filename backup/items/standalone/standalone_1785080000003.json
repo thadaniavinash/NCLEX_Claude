@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000003",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 3,
+    "outcome": "Homeostatic mechanisms that control fluid balance"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 3: Aldosterone and natriuretic peptides",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements about the hormonal response are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Aldosterone promotes the reabsorption of sodium and water.",
+            "correct": true
+          },
+          {
+            "text": "The adrenal medulla is the source of aldosterone.",
+            "correct": false
+          },
+          {
+            "text": "The atria release more atrial natriuretic peptide (ANP).",
+            "correct": false
+          },
+          {
+            "text": "The kidneys release renin.",
+            "correct": true
+          },
+          {
+            "text": "Angiotensin II constricts the blood vessels.",
+            "correct": true
+          },
+          {
+            "text": "Aldosterone promotes the excretion of potassium.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing how the body responds to a loss of blood volume.",
+        "explanation": "<p>The body controls the <b>volume</b> with sodium. The renin-angiotensin-aldosterone system (RAAS) <b>saves</b> sodium when the volume is low. Natriuretic peptides <b>waste</b> sodium when the volume is high.</p><p><b>Correct</b></p><ul><li>(Option 1) Water follows the sodium, and the volume increases.</li><li>(Option 4) The juxtaglomerular cells respond to low perfusion and to sympathetic stimulation.</li><li>(Option 5) It also stimulates thirst and the release of aldosterone.</li><li>(Option 6) The distal nephron exchanges sodium for potassium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Aldosterone is made in the adrenal <b>cortex</b>.</li><li>(Option 3) ANP is released when the atria are <b>stretched</b> by a high volume. It promotes the excretion of sodium.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column: volume, renin, aldosterone.</figcaption></figure><p class=\"rationale-table-title\"><b>Three hormones of fluid balance: AAA</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>ADH</b><br>Saves WATER</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Aldosterone</b><br>Saves SODIUM and water, wastes potassium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>ANP</b><br>Wastes sodium and water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low volume switches on everything that saves fluid. ANP does the opposite, so it does not belong in this list.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Homeostatic mechanisms that control fluid balance). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

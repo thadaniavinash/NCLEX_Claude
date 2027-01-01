@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785080000015",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 15,
+    "outcome": "Hyponatremia and hypernatremia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 15: Causes of hyponatremia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The tumour can produce antidiuretic hormone (ADH).",
+            "correct": true
+          },
+          {
+            "text": "The high urine osmolality shows that the client is dehydrated.",
+            "correct": false
+          },
+          {
+            "text": "The sodium level is low because water dilutes the plasma.",
+            "correct": true
+          },
+          {
+            "text": "Edema is usually absent.",
+            "correct": true
+          },
+          {
+            "text": "The urine is concentrated although the serum is dilute.",
+            "correct": true
+          },
+          {
+            "text": "The client will have polyuria with dilute urine.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reviewing the laboratory results of a client with small cell lung cancer and syndrome of inappropriate antidiuretic hormone secretion (SIADH).",
+        "explanation": "<p>Hyponatremia is sorted by volume. <b>Low volume</b>: vomiting, diarrhea, thiazide diuretics, adrenal insufficiency. <b>Normal volume</b>: SIADH, primary polydipsia. <b>High volume</b>: heart failure, cirrhosis, kidney failure.</p><p><b>Correct</b></p><ul><li>(Option 1) Small cell lung cancer is a classic cause of SIADH.</li><li>(Option 3) This is dilutional hyponatremia. The body has not lost much sodium.</li><li>(Option 4) The water spreads over all compartments, and most of it enters the cells.</li><li>(Option 5) Healthy kidneys would excrete the surplus water. ADH prevents this.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The serum osmolality is low, so the client has <b>too much</b> water.</li><li>(Option 6) This describes <b>diabetes insipidus</b>, in which ADH is missing or has no effect.</li></ul><p class=\"rationale-table-title\"><b>Three groups of hyponatremia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Extracellular volume</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium is lost; water is drunk or retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diarrhea, vomiting, thiazide diuretics, adrenal insufficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Water is retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">SIADH (lung cancer, stroke, meningitis), marathon runners who drink too much water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Much water and some sodium are retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heart failure, cirrhosis, kidney failure</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: fluids with electrolytes in long exercise or diarrhea, and sodium monitoring in older adults who take thiazide diuretics.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tonic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tonic.svg\" alt=\"Three cells: swollen in hypotonic plasma, unchanged in isotonic plasma, shrunken in hypertonic plasma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left panel: the effect on every cell.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> SIADH = Soaked Inside: little urine, low sodium. Diabetes insipidus = Dry Inside: much urine, high sodium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyponatremia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">121 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, serum</b><br>275–295 mmol/kg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">252 mmol/kg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, urine</b><br>38–1400 mOsm/kg H₂O</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">580 mOsm/kg H₂O</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

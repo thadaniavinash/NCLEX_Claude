@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000005",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 5,
+    "outcome": "Movement of fluids and electrolytes between the compartments"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 5: Osmosis and cell volume",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hydrostatic pressure is the main force that moves water into the cells.",
+            "correct": false
+          },
+          {
+            "text": "Cells swell when the extracellular fluid is hypotonic.",
+            "correct": true
+          },
+          {
+            "text": "Cells shrink when the serum sodium level is high.",
+            "correct": true
+          },
+          {
+            "text": "The sodium-potassium pump moves sodium into the cell without energy.",
+            "correct": false
+          },
+          {
+            "text": "Loss of isotonic fluid makes the cells shrink immediately.",
+            "correct": false
+          },
+          {
+            "text": "Water moves toward the side with the higher concentration of solute.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is explaining to a nursing student how water moves between the extracellular fluid and the cells.",
+        "explanation": "<p>Two borders have two rules. At the <b>capillary wall</b>, hydrostatic and oncotic pressures compete. At the <b>cell membrane</b>, osmolality decides, and sodium is the main solute outside the cell.</p><p><b>Correct</b></p><ul><li>(Option 2) Water enters the cells, as in hyponatremia.</li><li>(Option 3) The extracellular fluid is hypertonic and draws water out of the cells.</li><li>(Option 6) This movement through the cell membrane is called osmosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) <b>Osmotic</b> pressure is the main force at the cell membrane. Hydrostatic pressure acts at the capillary wall.</li><li>(Option 4) It uses energy (ATP) to move 3 sodium ions <b>out</b> and 2 potassium ions in.</li><li>(Option 5) The osmolality does not change, so there is <b>no osmotic gradient</b>. Only the extracellular volume falls.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tonic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tonic.svg\" alt=\"Three cells: swollen in hypotonic plasma, unchanged in isotonic plasma, shrunken in hypertonic plasma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Brain cells react most, because the skull leaves little space.</figcaption></figure><p class=\"rationale-table-title\"><b>Two borders, two rules</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Border</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Between</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main force</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Capillary wall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Plasma and interstitial fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydrostatic against oncotic pressure (albumin)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cell membrane</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Interstitial and intracellular fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osmolality (sodium)</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: hypO = the cell becomes big and rOund. HypeR = the cell shRinks.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Movement of fluids and electrolytes between the compartments). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

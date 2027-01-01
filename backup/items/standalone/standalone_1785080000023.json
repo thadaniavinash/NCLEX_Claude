@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000023",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 23,
+    "outcome": "Hypocalcemia and hypercalcemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 23: Manifestations of hypocalcemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Twitching of the face when the facial nerve is tapped",
+            "correct": true
+          },
+          {
+            "text": "Carpal spasm when a blood pressure cuff is inflated on the arm",
+            "correct": true
+          },
+          {
+            "text": "Decreased deep tendon reflexes",
+            "correct": false
+          },
+          {
+            "text": "Stridor",
+            "correct": true
+          },
+          {
+            "text": "Prolonged QT interval",
+            "correct": true
+          },
+          {
+            "text": "Tingling around the mouth and in the fingers",
+            "correct": true
+          },
+          {
+            "text": "Constipation with polyuria",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client 24 hours after a total thyroidectomy. The ionized calcium level is 0.92 mmol/L (reference range: 1.14–1.28 mmol/L).",
+        "explanation": "<p>Calcium stabilizes the membranes of nerves and muscles. When it is low, sodium channels open too easily, and the cells fire <b>without a stimulus</b>. After thyroidectomy, the parathyroid glands may be injured or removed.</p><p><b>Correct</b></p><ul><li>(Option 1) This is a positive Chvostek sign.</li><li>(Option 2) This is a positive Trousseau sign.</li><li>(Option 4) Laryngospasm can close the airway.</li><li>(Option 5) The plateau of the cardiac action potential is longer.</li><li>(Option 6) Paresthesia is usually the first symptom.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The reflexes are <b>increased</b>. Decreased reflexes suggest hypercalcemia.</li><li>(Option 7) These suggest <b>hypercalcemia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-sol.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-sol.svg\" alt=\"Flow chart: low calcium makes nerves excitable; high calcium makes them slow\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the left column.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-caecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-caecg.svg\" alt=\"ECG beats with a short, a normal and a long QT interval\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right panel: the QT interval is long.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypocalcemia: CATS go numb</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Convulsions</b><br>Seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Arrhythmias</b><br>Long QT interval</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tetany</b><br>Trousseau and Chvostek signs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Spasm and stridor</b><br>Laryngospasm</td></tr></tbody></table><p class=\"rationale-table-note\">Numbness and tingling come first.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trousseau = Tourniquet (blood pressure cuff on the arm). Chvostek = Cheek.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypocalcemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

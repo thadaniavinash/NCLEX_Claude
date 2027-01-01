@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000018",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 18,
+    "outcome": "Hypokalemia and hyperkalemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 18: Manifestations of hypokalemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Weakness of the leg muscles",
+            "correct": true
+          },
+          {
+            "text": "Tall, peaked T waves",
+            "correct": false
+          },
+          {
+            "text": "Carpopedal spasm as the hallmark",
+            "correct": false
+          },
+          {
+            "text": "Polyuria",
+            "correct": true
+          },
+          {
+            "text": "Hypoactive bowel sounds and constipation",
+            "correct": true
+          },
+          {
+            "text": "U waves on the electrocardiogram",
+            "correct": true
+          },
+          {
+            "text": "Shallow respirations",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with a serum potassium level of 2.4 mmol/L (reference range: 3.5–5.1 mmol/L).",
+        "explanation": "<p>Potassium sets the resting potential of cells. When the extracellular potassium is low, the cell is <b>harder to excite</b>, so muscles become weak and slow. In the heart, arrhythmias occur, and the toxicity of digoxin increases.</p><p><b>Correct</b></p><ul><li>(Option 1) The muscle cells are hyperpolarized and respond poorly.</li><li>(Option 4) The kidneys lose the ability to concentrate urine.</li><li>(Option 5) The smooth muscle of the bowel is affected. Paralytic ileus can develop.</li><li>(Option 6) Repolarization of the ventricles is delayed.</li><li>(Option 7) Severe hypokalemia weakens the respiratory muscles.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These are typical of <b>hyperkalemia</b>.</li><li>(Option 3) This is typical of <b>hypocalcemia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-kecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-kecg.svg\" alt=\"ECG beats: U wave in hypokalemia, normal, peaked T wave in hyperkalemia, sine wave in severe hyperkalemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">First panel: the T wave is flat and a U wave follows.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypokalemia: everything is LOW and SLOW</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lethargy</b><br>Fatigue, weakness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Output of urine is high</b><br>Dilute polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weak muscles</b><br>Legs first, then respiratory muscles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Slow bowel</b><br>Constipation, ileus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low T wave</b><br>With U wave and ST depression</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oxygen at risk</b><br>Shallow respirations</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Wild rhythm</b><br>Ventricular arrhythmias</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low potassium slows skeletal and smooth muscle. The exception is the heart, where extra beats appear.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypokalemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

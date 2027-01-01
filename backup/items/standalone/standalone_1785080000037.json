@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785080000037",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 37,
+    "outcome": "Interpretation of arterial blood gas values and expected compensation"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 37: Matching blood gas results to disorders",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following interpretations are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Client C has had this disorder for several weeks.",
+            "correct": false
+          },
+          {
+            "text": "Client C has respiratory acidosis.",
+            "correct": true
+          },
+          {
+            "text": "Client A has metabolic acidosis.",
+            "correct": true
+          },
+          {
+            "text": "Client A shows no compensation.",
+            "correct": false
+          },
+          {
+            "text": "Client B has respiratory alkalosis.",
+            "correct": true
+          },
+          {
+            "text": "Client D has metabolic alkalosis.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing the arterial blood gas results of four clients.",
+        "explanation": "<p>Read every blood gas in the same order: <b>pH, cause, compensation, oxygen</b>. The value that explains the pH names the disorder. The other value shows whether the body compensates.</p><p><b>Correct</b></p><ul><li>(Option 2) The pH is low and the PCO₂ is high.</li><li>(Option 3) The pH and the bicarbonate are both low (equal direction = metabolic).</li><li>(Option 5) The pH is high and the PCO₂ is low (opposite direction = respiratory).</li><li>(Option 6) The pH and the bicarbonate are both high.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The bicarbonate is still within its range. The kidneys have <b>not yet</b> compensated, so the disorder is acute.</li><li>(Option 4) The PCO₂ is low, because the client hyperventilates. This is respiratory <b>compensation</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-abg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-abg.svg\" alt=\"Flow chart with four steps to read an arterial blood gas\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the same four steps every time.</figcaption></figure><p class=\"rationale-table-title\"><b>The four clients</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">pH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">PCO₂</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">HCO₃⁻</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Interpretation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Metabolic acidosis, partly compensated</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory alkalosis, uncompensated (acute)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory acidosis, uncompensated (acute)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Metabolic alkalosis, partly compensated</td></tr></tbody></table><p class=\"rationale-table-note\">The ranges here are those of the Medical Council of Canada. Many textbooks give a pH of 7.35 to 7.45. Always use the range printed with the result.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> ROME: Respiratory Opposite, Metabolic Equal. Compare the arrow of the pH with the arrow of the PCO₂ and of the bicarbonate.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client A</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client B</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client C</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client D</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.24</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.55</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.21</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.50</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">26 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">70 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">10 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Interpretation of arterial blood gas values and expected compensation). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

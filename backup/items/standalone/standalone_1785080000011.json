@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000011",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 11,
+    "outcome": "Clinical dehydration"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 11: Risk factors and prevention of dehydration",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Free access to water and a normal sensation of thirst",
+            "correct": false
+          },
+          {
+            "text": "Dementia",
+            "correct": true
+          },
+          {
+            "text": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+            "correct": false
+          },
+          {
+            "text": "Dysphagia after a stroke",
+            "correct": true
+          },
+          {
+            "text": "Age over 75 years",
+            "correct": true
+          },
+          {
+            "text": "Infancy",
+            "correct": true
+          },
+          {
+            "text": "Tube feeding with a concentrated formula and little water",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing clients with an increased risk of clinical dehydration.",
+        "explanation": "<p>A healthy adult drinks when the osmolality rises. Dehydration develops when a person <b>does not feel thirst, cannot reach water, or loses water faster</b> than it is replaced.</p><p><b>Correct</b></p><ul><li>(Option 2) The client may forget to drink or may be unable to express thirst.</li><li>(Option 4) Intake is reduced, and the client may avoid fluids.</li><li>(Option 5) Thirst is weaker, the kidneys concentrate urine less well, and total body water is lower.</li><li>(Option 6) Infants have a large body surface for their weight, a high turnover of water, and cannot ask for a drink.</li><li>(Option 7) The solute load draws water into the urine and the bowel.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These <b>protect</b> against dehydration.</li><li>(Option 3) The kidneys <b>retain</b> water.</li></ul><p class=\"rationale-table-title\"><b>Prevention of dehydration</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluids offered regularly to infants, older adults and clients with dementia; water during heat waves; enough free water with tube feeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of weight, urine colour and serum sodium in residents of long-term care homes during fever or heat</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of delirium, falls and acute kidney injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each client, ask three questions: Do they feel thirst? Can they reach water? Do they lose water quickly?</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypernatremia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Clinical dehydration). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

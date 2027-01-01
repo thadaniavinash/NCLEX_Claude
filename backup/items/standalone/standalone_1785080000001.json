@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000001",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 1,
+    "outcome": "Distribution of body fluids in the adult"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 1: Body fluid compartments",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Body water makes up about 90% of an adult’s weight.",
+            "correct": false
+          },
+          {
+            "text": "Plasma is the largest part of the extracellular fluid.",
+            "correct": false
+          },
+          {
+            "text": "Adipose tissue contains less water than muscle.",
+            "correct": true
+          },
+          {
+            "text": "Older adults have a lower percentage of body water than young adults.",
+            "correct": true
+          },
+          {
+            "text": "About two thirds of the body water is inside the cells.",
+            "correct": true
+          },
+          {
+            "text": "Sodium is the main cation of the extracellular fluid.",
+            "correct": true
+          },
+          {
+            "text": "Potassium is the main cation of the plasma.",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the distribution of body fluids in the adult.",
+        "explanation": "<p>Body water is divided into the <b>intracellular fluid (ICF)</b> and the <b>extracellular fluid (ECF)</b>. The ECF consists of interstitial fluid and plasma. Small reserves explain why older adults become dehydrated quickly.</p><p><b>Correct</b></p><ul><li>(Option 3) The percentage of body water is therefore lower in obesity.</li><li>(Option 4) Muscle mass, which contains much water, decreases with age.</li><li>(Option 5) The intracellular fluid is the largest compartment.</li><li>(Option 6) It is the major determinant of plasma osmolality.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is about <b>60%</b> in males and <b>50%</b> in females.</li><li>(Option 2) Plasma is only about <b>one quarter</b>. Three quarters are interstitial fluid.</li><li>(Option 7) Potassium is the main cation <b>inside</b> the cells.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-compart.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-compart.svg\" alt=\"Plasma, interstitial fluid and intracellular fluid with their volumes and main ions\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The wall of the capillary separates plasma from interstitial fluid. The cell membrane separates interstitial fluid from the cells.</figcaption></figure><p class=\"rationale-table-title\"><b>Main ions</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Compartment</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main cation</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main anions</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Intracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Phosphate, proteins</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chloride, bicarbonate</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: PISO = Potassium Inside, Sodium Outside.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Learn one rule: 60-40-20. Water is 60% of the weight, 40% inside the cells and 20% outside.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Distribution of body fluids in the adult). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

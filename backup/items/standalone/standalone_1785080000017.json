@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000017",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 17,
+    "outcome": "Hyponatremia and hypernatremia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 17: Causes of hypernatremia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client in a coma with a fever",
+            "correct": true
+          },
+          {
+            "text": "A client who drinks 10 L of water per day",
+            "correct": false
+          },
+          {
+            "text": "A client with SIADH",
+            "correct": false
+          },
+          {
+            "text": "A client with severe hyperglycemia and polyuria",
+            "correct": true
+          },
+          {
+            "text": "An infant fed with incorrectly mixed, concentrated formula",
+            "correct": true
+          },
+          {
+            "text": "A client with diabetes insipidus who cannot reach water",
+            "correct": true
+          },
+          {
+            "text": "A client with cirrhosis and ascites",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is identifying clients with an increased risk of hypernatremia.",
+        "explanation": "<p>Hypernatremia is less common than hyponatremia, because <b>thirst</b> is a strong defence. It usually needs two conditions: loss of water <b>and</b> no access to water or an impaired sensation of thirst.</p><p><b>Correct</b></p><ul><li>(Option 1) The loss of water is increased, and the client cannot drink.</li><li>(Option 4) Osmotic diuresis removes more water than sodium.</li><li>(Option 5) The sodium load is high for the amount of water.</li><li>(Option 6) Large volumes of dilute urine are lost and not replaced.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The plasma is diluted, and the risk is <b>hyponatremia</b>.</li><li>(Option 3) Water is retained, and the risk is <b>hyponatremia</b>.</li><li>(Option 7) Water retention usually causes <b>hyponatremia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-nacause.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-nacause.svg\" alt=\"Flow chart: hypernatremia from too little water intake or too much water loss\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two questions find the cause: Does water come in? Does water go out?</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of hypernatremia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Water offered regularly to clients who cannot ask or reach for it; correct preparation of infant formula</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium monitoring in clients with tube feeding, fever, brain injury or polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recognition of seizures and intracranial bleeding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for a client who loses water and cannot drink. One without the other rarely causes hypernatremia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypernatremia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

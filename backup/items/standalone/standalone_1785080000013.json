@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785080000013",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 13,
+    "outcome": "Edema"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 13: Manifestations of edema",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings are correctly explained? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Edema of both legs in heart failure is caused by an infection of the skin.",
+            "correct": false
+          },
+          {
+            "text": "A finger leaves an indentation, because the pressure moves interstitial fluid aside.",
+            "correct": true
+          },
+          {
+            "text": "A client on bed rest has edema over the sacrum, because fluid collects in dependent areas.",
+            "correct": true
+          },
+          {
+            "text": "Chronic lymphedema usually pits deeply, because the fluid contains no protein.",
+            "correct": false
+          },
+          {
+            "text": "One swollen, painful, warm leg suggests a local cause such as deep vein thrombosis.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing several clients with edema.",
+        "explanation": "<p>The pattern shows the cause. <b>Generalized or bilateral</b> edema suggests the heart, kidney or liver. <b>Localized</b> edema suggests a vein, a lymph vessel, an infection or an allergy.</p><p><b>Correct</b></p><ul><li>(Option 2) This is pitting edema.</li><li>(Option 3) Gravity raises the hydrostatic pressure in the lowest part of the body.</li><li>(Option 5) Edema on one side indicates a local obstruction or inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is caused by a high <b>venous pressure</b>.</li><li>(Option 4) The fluid is <b>rich in protein</b>. The tissue becomes fibrotic and firm, and edema is often <b>non-pitting</b> in later stages.</li></ul><p class=\"rationale-table-title\"><b>Reading the pattern</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Think of</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Both legs, pitting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heart failure, kidney disease, cirrhosis, venous insufficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Periorbital, in the morning</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nephrotic syndrome, glomerulonephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">One leg, sudden, painful</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Deep vein thrombosis, cellulitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">One arm after surgery for breast cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymphedema</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lips, tongue, throat</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Angioedema: threatens the airway</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Non-pitting, puffy skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myxedema (hypothyroidism), lymphedema</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: movement and elevation of the legs, compression in venous insufficiency, less sodium, and skin care in lymphedema.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-starling.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-starling.svg\" alt=\"Capillary with arrows for four pressures and a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Every pattern goes back to one of these forces.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> One side = local cause. Both sides = systemic cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Edema). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

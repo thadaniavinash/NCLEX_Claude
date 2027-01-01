@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000009",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 9,
+    "outcome": "Extracellular fluid volume excess"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 9: Causes of extracellular fluid volume excess",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Retention of sodium by the kidneys is the key event.",
+            "correct": true
+          },
+          {
+            "text": "Rapid infusion of isotonic fluid can cause it in an older adult.",
+            "correct": true
+          },
+          {
+            "text": "Cirrhosis can cause ascites and peripheral edema.",
+            "correct": true
+          },
+          {
+            "text": "Diabetes insipidus is a typical cause.",
+            "correct": false
+          },
+          {
+            "text": "It always causes hypernatremia.",
+            "correct": false
+          },
+          {
+            "text": "In heart failure, low renal blood flow activates aldosterone.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes and pathogenesis of extracellular fluid volume excess.",
+        "explanation": "<p>The typical causes are failure of the <b>heart, liver or kidneys</b>, and too much intravenous fluid. The body retains sodium because the kidneys sense a low effective circulating volume.</p><p><b>Correct</b></p><ul><li>(Option 1) Water follows the sodium.</li><li>(Option 2) The heart and the kidneys have less reserve to handle the load.</li><li>(Option 3) Portal hypertension, low albumin and aldosterone act together.</li><li>(Option 6) The kidneys react as if the volume were low, although the body already has too much fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It causes loss of <b>water</b>.</li><li>(Option 5) Sodium and water are retained in similar amounts. The serum sodium level can be <b>normal, low or high</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention of fluid volume excess</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Control of hypertension and coronary artery disease to prevent heart failure; less dietary sodium; careful infusion rates</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Daily weight at home in clients with heart failure, to detect fluid retention early</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of pulmonary edema; avoidance of NSAIDs, which promote sodium retention</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In heart failure, the right column stays switched on although the total volume is high.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the amount of sodium (volume) from the concentration of sodium (laboratory value). They are not the same.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-overload\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Overload</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume excess). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

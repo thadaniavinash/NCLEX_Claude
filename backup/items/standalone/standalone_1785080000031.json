@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000031",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 31,
+    "outcome": "Metabolic alkalosis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 31: Causes of metabolic alkalosis",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions can cause this disorder? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Excessive intake of bicarbonate antacids",
+            "correct": true
+          },
+          {
+            "text": "Use of loop or thiazide diuretics",
+            "correct": true
+          },
+          {
+            "text": "Shock with lactic acid production",
+            "correct": false
+          },
+          {
+            "text": "Persistent vomiting",
+            "correct": true
+          },
+          {
+            "text": "Severe diarrhea",
+            "correct": false
+          },
+          {
+            "text": "Continuous nasogastric suction",
+            "correct": true
+          },
+          {
+            "text": "Primary hyperaldosteronism",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes and pathogenesis of metabolic alkalosis.",
+        "explanation": "<p>Metabolic alkalosis starts with <b>loss of acid</b> or <b>gain of base</b>. It persists because the kidneys keep bicarbonate when volume, chloride or potassium is low.</p><p><b>Correct</b></p><ul><li>(Option 1) Base is added to the blood.</li><li>(Option 2) The volume falls, aldosterone rises, and the kidneys excrete hydrogen ions and potassium.</li><li>(Option 4) Hydrochloric acid is lost with the gastric juice.</li><li>(Option 6) It removes gastric acid in the same way.</li><li>(Option 7) Aldosterone promotes the excretion of hydrogen ions.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It causes metabolic <b>acidosis</b>.</li><li>(Option 5) Bowel fluid contains bicarbonate. Its loss causes metabolic <b>acidosis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-malk.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-malk.svg\" alt=\"Flow chart: vomiting leads to loss of acid and volume, retention of bicarbonate, hypokalemia and hypoventilation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The low volume and the low potassium keep the alkalosis going.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of metabolic alkalosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate use of antacids; early recognition of eating disorders with self-induced vomiting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Measurement of potassium, chloride and bicarbonate in clients with gastric suction or diuretics</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Detection of arrhythmias that result from hypokalemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Where does the fluid come from? Above the pylorus = acid is lost = alkalosis. Below it = base is lost = acidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Alkalosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic alkalosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

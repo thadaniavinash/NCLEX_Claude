@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000002",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 2,
+    "outcome": "Homeostatic mechanisms that control fluid balance"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 2: ADH and thirst",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following responses of the body are expected? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The sensation of thirst is suppressed.",
+            "correct": false
+          },
+          {
+            "text": "Osmoreceptors in the hypothalamus are stimulated.",
+            "correct": true
+          },
+          {
+            "text": "The urine output increases.",
+            "correct": false
+          },
+          {
+            "text": "The urine becomes concentrated.",
+            "correct": true
+          },
+          {
+            "text": "The posterior pituitary releases more antidiuretic hormone (ADH).",
+            "correct": true
+          },
+          {
+            "text": "The collecting ducts reabsorb more water.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is caring for a client who has had nothing to drink for 18 hours.",
+        "explanation": "<p>The body controls the <b>concentration</b> of the plasma with <b>thirst</b> (water in) and <b>ADH</b> (water out). Both respond to a rise in osmolality of only 1% to 2%.</p><p><b>Correct</b></p><ul><li>(Option 2) The plasma osmolality rises when water intake is too low.</li><li>(Option 4) Less water leaves the body, so the urine is dark and its specific gravity is high.</li><li>(Option 5) ADH is made in the hypothalamus and stored in the posterior pituitary.</li><li>(Option 6) ADH inserts water channels (aquaporins) into the cells of the ducts.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) High osmolality <b>stimulates</b> thirst.</li><li>(Option 3) The output <b>decreases</b>, because water is conserved.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the left column: osmolality, ADH, water.</figcaption></figure><p class=\"rationale-table-title\"><b>When ADH is wrong</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Too much ADH (SIADH)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Too little ADH (diabetes insipidus)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small volume, concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large volume, dilute</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High if water is not replaced</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Confusion, seizures</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Polyuria, polydipsia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> ADH = Anti-Diuresis = less urine. An option with more urine contradicts the name of the hormone.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Homeostatic mechanisms that control fluid balance). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

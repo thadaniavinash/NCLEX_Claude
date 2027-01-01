@@ -71457,5 +71457,2406 @@ window.NCLEX_STANDALONE = [
       "flaggedAt": "2027-01-02T20:00:00.000Z"
     },
     "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000001",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 1,
+      "outcome": "Distribution of body fluids in the adult"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 1: Body fluid compartments",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Body water makes up about 90% of an adult’s weight.",
+              "correct": false
+            },
+            {
+              "text": "Plasma is the largest part of the extracellular fluid.",
+              "correct": false
+            },
+            {
+              "text": "Adipose tissue contains less water than muscle.",
+              "correct": true
+            },
+            {
+              "text": "Older adults have a lower percentage of body water than young adults.",
+              "correct": true
+            },
+            {
+              "text": "About two thirds of the body water is inside the cells.",
+              "correct": true
+            },
+            {
+              "text": "Sodium is the main cation of the extracellular fluid.",
+              "correct": true
+            },
+            {
+              "text": "Potassium is the main cation of the plasma.",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the distribution of body fluids in the adult.",
+          "explanation": "<p>Body water is divided into the <b>intracellular fluid (ICF)</b> and the <b>extracellular fluid (ECF)</b>. The ECF consists of interstitial fluid and plasma. Small reserves explain why older adults become dehydrated quickly.</p><p><b>Correct</b></p><ul><li>(Option 3) The percentage of body water is therefore lower in obesity.</li><li>(Option 4) Muscle mass, which contains much water, decreases with age.</li><li>(Option 5) The intracellular fluid is the largest compartment.</li><li>(Option 6) It is the major determinant of plasma osmolality.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is about <b>60%</b> in males and <b>50%</b> in females.</li><li>(Option 2) Plasma is only about <b>one quarter</b>. Three quarters are interstitial fluid.</li><li>(Option 7) Potassium is the main cation <b>inside</b> the cells.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-compart.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-compart.svg\" alt=\"Plasma, interstitial fluid and intracellular fluid with their volumes and main ions\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The wall of the capillary separates plasma from interstitial fluid. The cell membrane separates interstitial fluid from the cells.</figcaption></figure><p class=\"rationale-table-title\"><b>Main ions</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Compartment</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main cation</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main anions</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Intracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Phosphate, proteins</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Extracellular</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Chloride, bicarbonate</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: PISO = Potassium Inside, Sodium Outside.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Learn one rule: 60-40-20. Water is 60% of the weight, 40% inside the cells and 20% outside.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Distribution of body fluids in the adult). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000002",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 2,
+      "outcome": "Homeostatic mechanisms that control fluid balance"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 2: ADH and thirst",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following responses of the body are expected? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The sensation of thirst is suppressed.",
+              "correct": false
+            },
+            {
+              "text": "Osmoreceptors in the hypothalamus are stimulated.",
+              "correct": true
+            },
+            {
+              "text": "The urine output increases.",
+              "correct": false
+            },
+            {
+              "text": "The urine becomes concentrated.",
+              "correct": true
+            },
+            {
+              "text": "The posterior pituitary releases more antidiuretic hormone (ADH).",
+              "correct": true
+            },
+            {
+              "text": "The collecting ducts reabsorb more water.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client who has had nothing to drink for 18 hours.",
+          "explanation": "<p>The body controls the <b>concentration</b> of the plasma with <b>thirst</b> (water in) and <b>ADH</b> (water out). Both respond to a rise in osmolality of only 1% to 2%.</p><p><b>Correct</b></p><ul><li>(Option 2) The plasma osmolality rises when water intake is too low.</li><li>(Option 4) Less water leaves the body, so the urine is dark and its specific gravity is high.</li><li>(Option 5) ADH is made in the hypothalamus and stored in the posterior pituitary.</li><li>(Option 6) ADH inserts water channels (aquaporins) into the cells of the ducts.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) High osmolality <b>stimulates</b> thirst.</li><li>(Option 3) The output <b>decreases</b>, because water is conserved.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the left column: osmolality, ADH, water.</figcaption></figure><p class=\"rationale-table-title\"><b>When ADH is wrong</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Too much ADH (SIADH)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Too little ADH (diabetes insipidus)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Small volume, concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Large volume, dilute</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High if water is not replaced</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hallmark</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Confusion, seizures</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Polyuria, polydipsia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> ADH = Anti-Diuresis = less urine. An option with more urine contradicts the name of the hormone.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Homeostatic mechanisms that control fluid balance). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000003",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 3,
+      "outcome": "Homeostatic mechanisms that control fluid balance"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 3: Aldosterone and natriuretic peptides",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about the hormonal response are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Aldosterone promotes the reabsorption of sodium and water.",
+              "correct": true
+            },
+            {
+              "text": "The adrenal medulla is the source of aldosterone.",
+              "correct": false
+            },
+            {
+              "text": "The atria release more atrial natriuretic peptide (ANP).",
+              "correct": false
+            },
+            {
+              "text": "The kidneys release renin.",
+              "correct": true
+            },
+            {
+              "text": "Angiotensin II constricts the blood vessels.",
+              "correct": true
+            },
+            {
+              "text": "Aldosterone promotes the excretion of potassium.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing how the body responds to a loss of blood volume.",
+          "explanation": "<p>The body controls the <b>volume</b> with sodium. The renin-angiotensin-aldosterone system (RAAS) <b>saves</b> sodium when the volume is low. Natriuretic peptides <b>waste</b> sodium when the volume is high.</p><p><b>Correct</b></p><ul><li>(Option 1) Water follows the sodium, and the volume increases.</li><li>(Option 4) The juxtaglomerular cells respond to low perfusion and to sympathetic stimulation.</li><li>(Option 5) It also stimulates thirst and the release of aldosterone.</li><li>(Option 6) The distal nephron exchanges sodium for potassium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) Aldosterone is made in the adrenal <b>cortex</b>.</li><li>(Option 3) ANP is released when the atria are <b>stretched</b> by a high volume. It promotes the excretion of sodium.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column: volume, renin, aldosterone.</figcaption></figure><p class=\"rationale-table-title\"><b>Three hormones of fluid balance: AAA</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>ADH</b><br>Saves WATER</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Aldosterone</b><br>Saves SODIUM and water, wastes potassium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>ANP</b><br>Wastes sodium and water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low volume switches on everything that saves fluid. ANP does the opposite, so it does not belong in this list.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Homeostatic mechanisms that control fluid balance). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000004",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 4,
+      "outcome": "Movement of fluids and electrolytes between the compartments"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 4: Capillary and interstitial pressures",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following changes promote the movement of fluid <b>out</b> of the capillaries? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Leakage of protein into the interstitial space",
+              "correct": true
+            },
+            {
+              "text": "A rise in capillary hydrostatic pressure",
+              "correct": true
+            },
+            {
+              "text": "A rise in capillary osmotic pressure",
+              "correct": false
+            },
+            {
+              "text": "A fall in the plasma albumin level",
+              "correct": true
+            },
+            {
+              "text": "A rise in interstitial hydrostatic pressure",
+              "correct": false
+            },
+            {
+              "text": "A fall in venous pressure",
+              "correct": false
+            }
+          ],
+          "preamble": "The student nurse is studying the forces that move fluid between the capillaries and the interstitial space.",
+          "explanation": "<p>At the arterial end, hydrostatic pressure is higher than osmotic pressure, and fluid leaves. At the venous end, the relation is reversed, and most fluid returns. The <b>lymph vessels</b> collect the rest.</p><p><b>Correct</b></p><ul><li>(Option 1) The protein pulls fluid into the tissue.</li><li>(Option 2) The blood pushes more fluid through the wall.</li><li>(Option 4) Less osmotic pull holds the fluid in the vessel.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It pulls fluid <b>into</b> the capillary.</li><li>(Option 5) The tissue pushes fluid back <b>into</b> the capillary.</li><li>(Option 6) The hydrostatic pressure falls, so <b>less</b> fluid leaves.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-starling.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-starling.svg\" alt=\"Capillary with arrows for four pressures and a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare arrow 1 with arrow 2. The balance of these two decides the direction.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the words: hydrostatic = push, osmotic = pull. Then ask on which side of the wall the force acts.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Movement of fluids and electrolytes between the compartments). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000005",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 5,
+      "outcome": "Movement of fluids and electrolytes between the compartments"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 5: Osmosis and cell volume",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hydrostatic pressure is the main force that moves water into the cells.",
+              "correct": false
+            },
+            {
+              "text": "Cells swell when the extracellular fluid is hypotonic.",
+              "correct": true
+            },
+            {
+              "text": "Cells shrink when the serum sodium level is high.",
+              "correct": true
+            },
+            {
+              "text": "The sodium-potassium pump moves sodium into the cell without energy.",
+              "correct": false
+            },
+            {
+              "text": "Loss of isotonic fluid makes the cells shrink immediately.",
+              "correct": false
+            },
+            {
+              "text": "Water moves toward the side with the higher concentration of solute.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is explaining to a nursing student how water moves between the extracellular fluid and the cells.",
+          "explanation": "<p>Two borders have two rules. At the <b>capillary wall</b>, hydrostatic and oncotic pressures compete. At the <b>cell membrane</b>, osmolality decides, and sodium is the main solute outside the cell.</p><p><b>Correct</b></p><ul><li>(Option 2) Water enters the cells, as in hyponatremia.</li><li>(Option 3) The extracellular fluid is hypertonic and draws water out of the cells.</li><li>(Option 6) This movement through the cell membrane is called osmosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) <b>Osmotic</b> pressure is the main force at the cell membrane. Hydrostatic pressure acts at the capillary wall.</li><li>(Option 4) It uses energy (ATP) to move 3 sodium ions <b>out</b> and 2 potassium ions in.</li><li>(Option 5) The osmolality does not change, so there is <b>no osmotic gradient</b>. Only the extracellular volume falls.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tonic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tonic.svg\" alt=\"Three cells: swollen in hypotonic plasma, unchanged in isotonic plasma, shrunken in hypertonic plasma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Brain cells react most, because the skull leaves little space.</figcaption></figure><p class=\"rationale-table-title\"><b>Two borders, two rules</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Border</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Between</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Main force</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Capillary wall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Plasma and interstitial fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hydrostatic against oncotic pressure (albumin)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cell membrane</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Interstitial and intracellular fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Osmolality (sodium)</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Memory aid: hypO = the cell becomes big and rOund. HypeR = the cell shRinks.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Movement of fluids and electrolytes between the compartments). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000006",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 6,
+      "outcome": "Extracellular fluid volume deficit"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 6: Manifestations of extracellular fluid volume deficit",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with an extracellular fluid volume deficit? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Bounding peripheral pulses",
+              "correct": false
+            },
+            {
+              "text": "Urine output of 15 mL/h",
+              "correct": true
+            },
+            {
+              "text": "Heart rate of 118 beats/min",
+              "correct": true
+            },
+            {
+              "text": "Flat neck veins in the supine position",
+              "correct": true
+            },
+            {
+              "text": "Crackles in the lung bases",
+              "correct": false
+            },
+            {
+              "text": "Dizziness when standing up",
+              "correct": true
+            },
+            {
+              "text": "Loss of 2.5 kg of body weight in 3 days",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client who has had vomiting and diarrhea for 3 days.",
+          "explanation": "<p>In a volume deficit, <b>sodium and water are lost together</b>. The plasma volume falls, and organ perfusion is at risk. Skin turgor and dry mouth are less reliable in older adults.</p><p><b>Correct</b></p><ul><li>(Option 2) The kidneys receive less blood and conserve sodium and water.</li><li>(Option 3) Sympathetic stimulation compensates for the low stroke volume.</li><li>(Option 4) The venous volume is low.</li><li>(Option 6) Too little blood returns to the heart, and the blood pressure falls (orthostatic hypotension).</li><li>(Option 7) One kilogram corresponds to about 1 L of fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The pulses are <b>weak</b> when the volume is low.</li><li>(Option 5) These suggest fluid volume <b>excess</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Second panel: the extracellular fluid falls, and the cells keep their volume.</figcaption></figure><p class=\"rationale-table-title\"><b>Volume deficit or volume excess?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Deficit</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Excess</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Weight</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pulse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fast, weak</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bounding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low, orthostatic fall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or high</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neck veins</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distended</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lungs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crackles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Little, concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depends on the kidneys</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematocrit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises (not in hemorrhage)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Tachycardia comes early, and hypotension comes late. Weight is the best measure of a change in fluid.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Depletion</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume deficit). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000007",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 7,
+      "outcome": "Extracellular fluid volume deficit"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 7: Causes of extracellular fluid volume deficit",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A client with acute pancreatitis and ascites",
+              "correct": true
+            },
+            {
+              "text": "A client with heart failure",
+              "correct": false
+            },
+            {
+              "text": "A client with nephrotic syndrome and weight gain",
+              "correct": false
+            },
+            {
+              "text": "A client with adrenal insufficiency",
+              "correct": true
+            },
+            {
+              "text": "A client with burns over 30% of the body",
+              "correct": true
+            },
+            {
+              "text": "A client with diabetic ketoacidosis",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is identifying clients with an increased risk of extracellular fluid volume deficit.",
+          "explanation": "<p>Fluid can leave by five routes: <b>gastrointestinal tract, kidney, skin, blood loss and third space</b>. In third spacing, the body weight may stay the same or rise, although the circulating volume is low.</p><p><b>Correct</b></p><ul><li>(Option 1) Fluid moves into a third space, where it cannot support the circulation.</li><li>(Option 4) The lack of aldosterone causes loss of sodium in the urine.</li><li>(Option 5) Plasma leaks through the damaged capillaries, and water evaporates from the wounds.</li><li>(Option 6) Glucose in the urine draws water and sodium with it (osmotic diuresis).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The kidneys retain sodium and water, so the risk is fluid <b>excess</b>.</li><li>(Option 3) The total extracellular fluid is <b>increased</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention of fluid volume deficit</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Oral rehydration at the start of vomiting or diarrhea; fluids during heat and exercise; rotavirus vaccine for infants</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Daily weight, intake and output, and orthostatic blood pressure in clients at risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of hypovolemic shock and acute kidney injury</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Where the fluid goes: DRAINS</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diarrhea</b><br>And vomiting, fistulas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Renal loss</b><br>Diuretics, adrenal insufficiency, ketoacidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Accidents</b><br>Trauma with hemorrhage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Integument</b><br>Burns, heavy sweating</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Not in the vessels</b><br>Third spacing: ascites, peritonitis, pancreatitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Severe lack of intake</b><br>Of salt and water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Do not count only what leaves the body. Fluid in the peritoneum is also lost for the circulation.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Depletion</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume deficit). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000008",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 8,
+      "outcome": "Extracellular fluid volume excess"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 8: Manifestations of extracellular fluid volume excess",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with an extracellular fluid volume excess? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Pitting edema of both lower legs",
+              "correct": true
+            },
+            {
+              "text": "Orthostatic hypotension with a weak pulse",
+              "correct": false
+            },
+            {
+              "text": "Distended jugular veins at 45 degrees",
+              "correct": true
+            },
+            {
+              "text": "Crackles on inspiration",
+              "correct": true
+            },
+            {
+              "text": "Increased hematocrit",
+              "correct": false
+            },
+            {
+              "text": "Weight gain of 3 kg in 4 days",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with decompensated heart failure.",
+          "explanation": "<p>In a volume excess, <b>sodium and water are retained together</b>. The fluid appears first in the vessels, then in the tissues and lungs. Edema becomes visible only after several litres have been retained.</p><p><b>Correct</b></p><ul><li>(Option 1) A high hydrostatic pressure pushes fluid into the tissue.</li><li>(Option 3) The venous pressure is high.</li><li>(Option 4) Fluid enters the alveoli (pulmonary edema).</li><li>(Option 6) The retained fluid weighs about 1 kg per litre.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These suggest a volume <b>deficit</b>. In excess, the pulse is bounding.</li><li>(Option 5) The hematocrit <b>decreases</b>, because the plasma is diluted.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Fourth panel: only the extracellular fluid expands.</figcaption></figure><p class=\"rationale-table-title\"><b>Volume excess: WET LUNGS</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weight</b><br>Rises quickly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Dependent, pitting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tense neck veins</b><br>Jugular venous distension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lungs</b><br>Crackles, dyspnea, orthopnea</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden weight gain is fluid, not fat. About 1 kg in a day equals 1 L.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-overload\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Overload</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume excess). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000009",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 9,
+      "outcome": "Extracellular fluid volume excess"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 9: Causes of extracellular fluid volume excess",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Retention of sodium by the kidneys is the key event.",
+              "correct": true
+            },
+            {
+              "text": "Rapid infusion of isotonic fluid can cause it in an older adult.",
+              "correct": true
+            },
+            {
+              "text": "Cirrhosis can cause ascites and peripheral edema.",
+              "correct": true
+            },
+            {
+              "text": "Diabetes insipidus is a typical cause.",
+              "correct": false
+            },
+            {
+              "text": "It always causes hypernatremia.",
+              "correct": false
+            },
+            {
+              "text": "In heart failure, low renal blood flow activates aldosterone.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes and pathogenesis of extracellular fluid volume excess.",
+          "explanation": "<p>The typical causes are failure of the <b>heart, liver or kidneys</b>, and too much intravenous fluid. The body retains sodium because the kidneys sense a low effective circulating volume.</p><p><b>Correct</b></p><ul><li>(Option 1) Water follows the sodium.</li><li>(Option 2) The heart and the kidneys have less reserve to handle the load.</li><li>(Option 3) Portal hypertension, low albumin and aldosterone act together.</li><li>(Option 6) The kidneys react as if the volume were low, although the body already has too much fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 4) It causes loss of <b>water</b>.</li><li>(Option 5) Sodium and water are retained in similar amounts. The serum sodium level can be <b>normal, low or high</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention of fluid volume excess</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Control of hypertension and coronary artery disease to prevent heart failure; less dietary sodium; careful infusion rates</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Daily weight at home in clients with heart failure, to detect fluid retention early</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of pulmonary edema; avoidance of NSAIDs, which promote sodium retention</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-hormones.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-hormones.svg\" alt=\"Flow chart: high osmolality leads to ADH and thirst; low volume leads to renin, angiotensin II and aldosterone\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In heart failure, the right column stays switched on although the total volume is high.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Separate the amount of sodium (volume) from the concentration of sodium (laboratory value). They are not the same.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-overload\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Overload</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume excess). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000010",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 10,
+      "outcome": "Clinical dehydration"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 10: Clinical dehydration",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions do the findings and the laboratory results support? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The client has retained too much sodium and water.",
+              "correct": false
+            },
+            {
+              "text": "The high hematocrit results from a loss of plasma water.",
+              "correct": true
+            },
+            {
+              "text": "The client has lost more water than sodium.",
+              "correct": true
+            },
+            {
+              "text": "Water has moved out of the cells.",
+              "correct": true
+            },
+            {
+              "text": "The confusion may be caused by shrinkage of brain cells.",
+              "correct": true
+            },
+            {
+              "text": "The serum is diluted by an excess of antidiuretic hormone.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for an 84-year-old client with fever and a low fluid intake. The client is confused and has dry mucous membranes.",
+          "explanation": "<p>Clinical dehydration is a <b>combination</b>: a deficit of extracellular volume <b>and</b> hypernatremia. Both the vessels and the cells lose fluid. Therefore, the client has manifestations of hypovolemia and of brain cell shrinkage.</p><p><b>Correct</b></p><ul><li>(Option 2) This is hemoconcentration. The number of red blood cells has not increased.</li><li>(Option 3) The sodium level and the serum osmolality are high.</li><li>(Option 4) The extracellular fluid is hypertonic and draws water from the cells.</li><li>(Option 5) The brain is sensitive to changes in osmolality.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This would cause edema and weight gain, and the hematocrit would be low.</li><li>(Option 6) In this case, the sodium level and the osmolality would be <b>low</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Third panel: both compartments shrink.</figcaption></figure><p class=\"rationale-table-title\"><b>Two problems that are often confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Volume deficit alone</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical dehydration</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lost</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Salt and water in proportion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More water than salt</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually normal (can be low)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unchanged</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Shrink</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, orthostatic hypotension</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The same, with thirst, confusion and dry mucous membranes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Example</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemorrhage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever without enough water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The sodium level decides. A volume deficit with a high sodium level = clinical dehydration.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">156 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, serum</b><br>275–295 mmol/kg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">328 mmol/kg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>Female: 0.35–0.45 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.52 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urea</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.6 mmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Clinical dehydration). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000011",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 11,
+      "outcome": "Clinical dehydration"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 11: Risk factors and prevention of dehydration",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following factors increase the risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Free access to water and a normal sensation of thirst",
+              "correct": false
+            },
+            {
+              "text": "Dementia",
+              "correct": true
+            },
+            {
+              "text": "Syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+              "correct": false
+            },
+            {
+              "text": "Dysphagia after a stroke",
+              "correct": true
+            },
+            {
+              "text": "Age over 75 years",
+              "correct": true
+            },
+            {
+              "text": "Infancy",
+              "correct": true
+            },
+            {
+              "text": "Tube feeding with a concentrated formula and little water",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing clients with an increased risk of clinical dehydration.",
+          "explanation": "<p>A healthy adult drinks when the osmolality rises. Dehydration develops when a person <b>does not feel thirst, cannot reach water, or loses water faster</b> than it is replaced.</p><p><b>Correct</b></p><ul><li>(Option 2) The client may forget to drink or may be unable to express thirst.</li><li>(Option 4) Intake is reduced, and the client may avoid fluids.</li><li>(Option 5) Thirst is weaker, the kidneys concentrate urine less well, and total body water is lower.</li><li>(Option 6) Infants have a large body surface for their weight, a high turnover of water, and cannot ask for a drink.</li><li>(Option 7) The solute load draws water into the urine and the bowel.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) These <b>protect</b> against dehydration.</li><li>(Option 3) The kidneys <b>retain</b> water.</li></ul><p class=\"rationale-table-title\"><b>Prevention of dehydration</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fluids offered regularly to infants, older adults and clients with dementia; water during heat waves; enough free water with tube feeding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of weight, urine colour and serum sodium in residents of long-term care homes during fever or heat</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of delirium, falls and acute kidney injury</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> For each client, ask three questions: Do they feel thirst? Can they reach water? Do they lose water quickly?</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypernatremia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Clinical dehydration). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000012",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 12,
+      "outcome": "Edema"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 12: Causes of edema",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following matches are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Right-sided heart failure: increased plasma oncotic pressure",
+              "correct": false
+            },
+            {
+              "text": "Cirrhosis with low albumin: decreased plasma oncotic pressure",
+              "correct": true
+            },
+            {
+              "text": "Deep vein thrombosis: increased capillary hydrostatic pressure",
+              "correct": true
+            },
+            {
+              "text": "Severe burn: increased capillary permeability",
+              "correct": true
+            },
+            {
+              "text": "Nephrotic syndrome: dehydration of the cells",
+              "correct": false
+            },
+            {
+              "text": "Removal of axillary lymph nodes: lymphatic obstruction",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is matching clients with edema to the main mechanism of their edema.",
+          "explanation": "<p>Edema is an <b>excess of interstitial fluid</b>. Every cause changes one of the four forces at the capillary wall or the lymph drainage.</p><p><b>Correct</b></p><ul><li>(Option 2) The liver makes too little albumin.</li><li>(Option 3) The blood cannot leave the limb, and pressure builds up behind the thrombus.</li><li>(Option 4) Inflammatory mediators open gaps in the wall, and protein escapes.</li><li>(Option 6) Fluid and protein remain in the tissue (lymphedema).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The mechanism is increased <b>hydrostatic</b> pressure. A high oncotic pressure would reduce edema.</li><li>(Option 5) The mechanism is <b>loss of albumin</b> and retention of sodium.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-edema.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-edema.svg\" alt=\"Four panels: higher hydrostatic pressure, lower oncotic pressure, more permeable capillaries, blocked lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">In each panel, one arrow, the wall or the lymph vessel has changed.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the organ with the force: heart and veins = pressure, liver and kidney = albumin, inflammation = leaky wall, cancer surgery = lymph.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Edema). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000013",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 13,
+      "outcome": "Edema"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 13: Manifestations of edema",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings are correctly explained? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Edema of both legs in heart failure is caused by an infection of the skin.",
+              "correct": false
+            },
+            {
+              "text": "A finger leaves an indentation, because the pressure moves interstitial fluid aside.",
+              "correct": true
+            },
+            {
+              "text": "A client on bed rest has edema over the sacrum, because fluid collects in dependent areas.",
+              "correct": true
+            },
+            {
+              "text": "Chronic lymphedema usually pits deeply, because the fluid contains no protein.",
+              "correct": false
+            },
+            {
+              "text": "One swollen, painful, warm leg suggests a local cause such as deep vein thrombosis.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing several clients with edema.",
+          "explanation": "<p>The pattern shows the cause. <b>Generalized or bilateral</b> edema suggests the heart, kidney or liver. <b>Localized</b> edema suggests a vein, a lymph vessel, an infection or an allergy.</p><p><b>Correct</b></p><ul><li>(Option 2) This is pitting edema.</li><li>(Option 3) Gravity raises the hydrostatic pressure in the lowest part of the body.</li><li>(Option 5) Edema on one side indicates a local obstruction or inflammation.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) It is caused by a high <b>venous pressure</b>.</li><li>(Option 4) The fluid is <b>rich in protein</b>. The tissue becomes fibrotic and firm, and edema is often <b>non-pitting</b> in later stages.</li></ul><p class=\"rationale-table-title\"><b>Reading the pattern</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Pattern</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Think of</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Both legs, pitting</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heart failure, kidney disease, cirrhosis, venous insufficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Periorbital, in the morning</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nephrotic syndrome, glomerulonephritis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">One leg, sudden, painful</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Deep vein thrombosis, cellulitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">One arm after surgery for breast cancer</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lymphedema</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lips, tongue, throat</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Angioedema: threatens the airway</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Non-pitting, puffy skin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Myxedema (hypothyroidism), lymphedema</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: movement and elevation of the legs, compression in venous insufficiency, less sodium, and skin care in lymphedema.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-starling.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-starling.svg\" alt=\"Capillary with arrows for four pressures and a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Every pattern goes back to one of these forces.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> One side = local cause. Both sides = systemic cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Edema). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000014",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 14,
+      "outcome": "Hyponatremia and hypernatremia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 14: Manifestations of hyponatremia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Generalized seizure",
+              "correct": true
+            },
+            {
+              "text": "Intense thirst with sticky mucous membranes",
+              "correct": false
+            },
+            {
+              "text": "Nausea and vomiting",
+              "correct": true
+            },
+            {
+              "text": "Confusion and lethargy",
+              "correct": true
+            },
+            {
+              "text": "Headache",
+              "correct": true
+            },
+            {
+              "text": "Muscle cramps",
+              "correct": true
+            },
+            {
+              "text": "Shrinkage of the brain cells",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is caring for a client with a serum sodium level of 116 mmol/L (reference range: 136–146 mmol/L) that developed within 24 hours.",
+          "explanation": "<p>Hyponatremia means <b>too much water for the amount of sodium</b>. The plasma is hypotonic, and water moves into the cells. The manifestations are mainly neurological. They are more severe when the sodium falls <b>quickly</b>, because the brain has no time to adapt.</p><p><b>Correct</b></p><ul><li>(Option 1) Seizures, coma and brain herniation can occur in severe, acute hyponatremia.</li><li>(Option 3) These are early signs of cerebral edema.</li><li>(Option 4) Swollen neurons do not function normally.</li><li>(Option 5) Water enters the brain cells, and the intracranial pressure rises.</li><li>(Option 6) The altered sodium gradient affects nerves and muscles.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These suggest <b>hypernatremia</b>.</li><li>(Option 7) The brain cells <b>swell</b> in hyponatremia.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-brain.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-brain.svg\" alt=\"Brain sections: swollen in hyponatremia, normal, shrunken in hypernatremia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left panel: the skull cannot expand, so the swollen brain is compressed.</figcaption></figure><p class=\"rationale-table-title\"><b>Hyponatremia: SALT LOSS</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Stupor, seizures</b><br>And coma</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Anorexia</b><br>Nausea, vomiting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lethargy</b><br>Headache, confusion</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tendon reflexes decreased</b><br>Weakness, cramps</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low sodium = swollen brain. Think of raised intracranial pressure: headache, vomiting, confusion, seizures.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyponatremia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000015",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 15,
+      "outcome": "Hyponatremia and hypernatremia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 15: Causes of hyponatremia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The tumour can produce antidiuretic hormone (ADH).",
+              "correct": true
+            },
+            {
+              "text": "The high urine osmolality shows that the client is dehydrated.",
+              "correct": false
+            },
+            {
+              "text": "The sodium level is low because water dilutes the plasma.",
+              "correct": true
+            },
+            {
+              "text": "Edema is usually absent.",
+              "correct": true
+            },
+            {
+              "text": "The urine is concentrated although the serum is dilute.",
+              "correct": true
+            },
+            {
+              "text": "The client will have polyuria with dilute urine.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the laboratory results of a client with small cell lung cancer and syndrome of inappropriate antidiuretic hormone secretion (SIADH).",
+          "explanation": "<p>Hyponatremia is sorted by volume. <b>Low volume</b>: vomiting, diarrhea, thiazide diuretics, adrenal insufficiency. <b>Normal volume</b>: SIADH, primary polydipsia. <b>High volume</b>: heart failure, cirrhosis, kidney failure.</p><p><b>Correct</b></p><ul><li>(Option 1) Small cell lung cancer is a classic cause of SIADH.</li><li>(Option 3) This is dilutional hyponatremia. The body has not lost much sodium.</li><li>(Option 4) The water spreads over all compartments, and most of it enters the cells.</li><li>(Option 5) Healthy kidneys would excrete the surplus water. ADH prevents this.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The serum osmolality is low, so the client has <b>too much</b> water.</li><li>(Option 6) This describes <b>diabetes insipidus</b>, in which ADH is missing or has no effect.</li></ul><p class=\"rationale-table-title\"><b>Three groups of hyponatremia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Extracellular volume</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What happens</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium is lost; water is drunk or retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Diarrhea, vomiting, thiazide diuretics, adrenal insufficiency</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Water is retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">SIADH (lung cancer, stroke, meningitis), marathon runners who drink too much water</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Much water and some sodium are retained</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Heart failure, cirrhosis, kidney failure</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: fluids with electrolytes in long exercise or diarrhea, and sodium monitoring in older adults who take thiazide diuretics.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tonic.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tonic.svg\" alt=\"Three cells: swollen in hypotonic plasma, unchanged in isotonic plasma, shrunken in hypertonic plasma\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left panel: the effect on every cell.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> SIADH = Soaked Inside: little urine, low sodium. Diabetes insipidus = Dry Inside: much urine, high sodium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyponatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyponatremia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">121 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, serum</b><br>275–295 mmol/kg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">252 mmol/kg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, urine</b><br>38–1400 mOsm/kg H₂O</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">580 mOsm/kg H₂O</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Potassium (K)</b><br>3.5–5.1 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">4.1 mmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000016",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 16,
+      "outcome": "Hyponatremia and hypernatremia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 16: Manifestations of hypernatremia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Positive Trousseau sign as the hallmark",
+              "correct": false
+            },
+            {
+              "text": "Muscle twitching with brisk reflexes",
+              "correct": true
+            },
+            {
+              "text": "Papilledema due to swelling of the brain",
+              "correct": false
+            },
+            {
+              "text": "Dry, sticky mucous membranes",
+              "correct": true
+            },
+            {
+              "text": "Absence of thirst in most clients who are alert",
+              "correct": false
+            },
+            {
+              "text": "Intense thirst",
+              "correct": true
+            },
+            {
+              "text": "Restlessness and irritability",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client with a serum sodium level of 161 mmol/L (reference range: 136–146 mmol/L).",
+          "explanation": "<p>Hypernatremia means <b>too little water for the amount of sodium</b>. The plasma is hypertonic, and water leaves the cells. When the brain shrinks, bridging veins can tear and cause intracranial bleeding.</p><p><b>Correct</b></p><ul><li>(Option 2) The neuromuscular excitability is increased.</li><li>(Option 4) Water has left the tissues.</li><li>(Option 6) This is the major symptom in a client who is alert.</li><li>(Option 7) Shrinking brain cells become irritable. Confusion and seizures can follow.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This sign suggests <b>hypocalcemia</b>.</li><li>(Option 3) The brain <b>shrinks</b>. Swelling occurs in hyponatremia, or if hypernatremia is corrected too quickly.</li><li>(Option 5) Thirst is normally <b>strong</b>. Its absence suggests damage to the hypothalamus.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-brain.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-brain.svg\" alt=\"Brain sections: swollen in hyponatremia, normal, shrunken in hypernatremia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right panel: the brain pulls away from the skull and stretches the bridging veins.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypernatremia: FRIED</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">F</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Flushed skin, fever</b><br>Low-grade</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Restless</b><br>Irritable, confused</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Increased thirst</b><br>The major symptom</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Excitable muscles</b><br>Twitching, brisk reflexes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Dry mucous membranes</b><br>Decreased urine output, except in diabetes insipidus</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Both sodium disorders cause confusion and seizures. Thirst and dryness separate high sodium from low sodium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypernatremia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000017",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 17,
+      "outcome": "Hyponatremia and hypernatremia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 17: Causes of hypernatremia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A client in a coma with a fever",
+              "correct": true
+            },
+            {
+              "text": "A client who drinks 10 L of water per day",
+              "correct": false
+            },
+            {
+              "text": "A client with SIADH",
+              "correct": false
+            },
+            {
+              "text": "A client with severe hyperglycemia and polyuria",
+              "correct": true
+            },
+            {
+              "text": "An infant fed with incorrectly mixed, concentrated formula",
+              "correct": true
+            },
+            {
+              "text": "A client with diabetes insipidus who cannot reach water",
+              "correct": true
+            },
+            {
+              "text": "A client with cirrhosis and ascites",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is identifying clients with an increased risk of hypernatremia.",
+          "explanation": "<p>Hypernatremia is less common than hyponatremia, because <b>thirst</b> is a strong defence. It usually needs two conditions: loss of water <b>and</b> no access to water or an impaired sensation of thirst.</p><p><b>Correct</b></p><ul><li>(Option 1) The loss of water is increased, and the client cannot drink.</li><li>(Option 4) Osmotic diuresis removes more water than sodium.</li><li>(Option 5) The sodium load is high for the amount of water.</li><li>(Option 6) Large volumes of dilute urine are lost and not replaced.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The plasma is diluted, and the risk is <b>hyponatremia</b>.</li><li>(Option 3) Water is retained, and the risk is <b>hyponatremia</b>.</li><li>(Option 7) Water retention usually causes <b>hyponatremia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-nacause.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-nacause.svg\" alt=\"Flow chart: hypernatremia from too little water intake or too much water loss\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Two questions find the cause: Does water come in? Does water go out?</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of hypernatremia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Water offered regularly to clients who cannot ask or reach for it; correct preparation of infant formula</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Sodium monitoring in clients with tube feeding, fever, brain injury or polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Recognition of seizures and intracranial bleeding</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Look for a client who loses water and cannot drink. One without the other rarely causes hypernatremia.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypernatremia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hyponatremia and hypernatremia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000018",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 18,
+      "outcome": "Hypokalemia and hyperkalemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 18: Manifestations of hypokalemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Weakness of the leg muscles",
+              "correct": true
+            },
+            {
+              "text": "Tall, peaked T waves",
+              "correct": false
+            },
+            {
+              "text": "Carpopedal spasm as the hallmark",
+              "correct": false
+            },
+            {
+              "text": "Polyuria",
+              "correct": true
+            },
+            {
+              "text": "Hypoactive bowel sounds and constipation",
+              "correct": true
+            },
+            {
+              "text": "U waves on the electrocardiogram",
+              "correct": true
+            },
+            {
+              "text": "Shallow respirations",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with a serum potassium level of 2.4 mmol/L (reference range: 3.5–5.1 mmol/L).",
+          "explanation": "<p>Potassium sets the resting potential of cells. When the extracellular potassium is low, the cell is <b>harder to excite</b>, so muscles become weak and slow. In the heart, arrhythmias occur, and the toxicity of digoxin increases.</p><p><b>Correct</b></p><ul><li>(Option 1) The muscle cells are hyperpolarized and respond poorly.</li><li>(Option 4) The kidneys lose the ability to concentrate urine.</li><li>(Option 5) The smooth muscle of the bowel is affected. Paralytic ileus can develop.</li><li>(Option 6) Repolarization of the ventricles is delayed.</li><li>(Option 7) Severe hypokalemia weakens the respiratory muscles.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These are typical of <b>hyperkalemia</b>.</li><li>(Option 3) This is typical of <b>hypocalcemia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-kecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-kecg.svg\" alt=\"ECG beats: U wave in hypokalemia, normal, peaked T wave in hyperkalemia, sine wave in severe hyperkalemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">First panel: the T wave is flat and a U wave follows.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypokalemia: everything is LOW and SLOW</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lethargy</b><br>Fatigue, weakness</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Output of urine is high</b><br>Dilute polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weak muscles</b><br>Legs first, then respiratory muscles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Slow bowel</b><br>Constipation, ileus</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low T wave</b><br>With U wave and ST depression</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">O</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Oxygen at risk</b><br>Shallow respirations</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Wild rhythm</b><br>Ventricular arrhythmias</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Low potassium slows skeletal and smooth muscle. The exception is the heart, where extra beats appear.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypokalemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000019",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 19,
+      "outcome": "Hypokalemia and hyperkalemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 19: Causes of hypokalemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions can cause hypokalemia? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Prolonged vomiting",
+              "correct": true
+            },
+            {
+              "text": "Hypomagnesemia",
+              "correct": true
+            },
+            {
+              "text": "End-stage kidney disease",
+              "correct": false
+            },
+            {
+              "text": "Primary hyperaldosteronism",
+              "correct": true
+            },
+            {
+              "text": "Extensive crush injury",
+              "correct": false
+            },
+            {
+              "text": "Chronic diarrhea",
+              "correct": true
+            },
+            {
+              "text": "Use of a loop or thiazide diuretic",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing clients with a risk of hypokalemia.",
+          "explanation": "<p>Potassium can be low for three reasons: <b>lost</b> (bowel, kidney), <b>shifted into the cells</b> (insulin, alkalosis, beta-adrenergic stimulation) or <b>not eaten</b> (rarely the only cause).</p><p><b>Correct</b></p><ul><li>(Option 1) The loss of volume stimulates aldosterone, and alkalosis promotes potassium loss in the urine.</li><li>(Option 2) The kidneys waste potassium when magnesium is low.</li><li>(Option 4) Aldosterone promotes the excretion of potassium.</li><li>(Option 6) The stool contains much potassium.</li><li>(Option 7) More sodium reaches the distal nephron, where it is exchanged for potassium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Potassium is <b>retained</b>.</li><li>(Option 5) Damaged cells release potassium, which causes <b>hyperkalemia</b>.</li></ul><p class=\"rationale-table-title\"><b>Potassium moves between blood and cells</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Into the cells (serum potassium falls)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Out of the cells (serum potassium rises)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Insulin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lack of insulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Beta-adrenergic stimulation (stress)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Beta-blockers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rapid cell growth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cell death: burns, crush injury, tumour lysis</td></tr></tbody></table><p class=\"rationale-table-note\">About 98% of the body’s potassium is inside the cells. A small shift causes a large change in the blood.</p><p class=\"rationale-table-title\"><b>Prevention of hypokalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium-rich foods (bananas, potatoes, legumes, tomatoes) for clients with normal kidneys; no misuse of laxatives</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium measurement in clients who take diuretics or have persistent vomiting or diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ECG in moderate or severe hypokalemia, to detect arrhythmias</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each condition: lost, shifted or not eaten. Destroyed cells and failed kidneys always mean high potassium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypokalemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000020",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 20,
+      "outcome": "Hypokalemia and hyperkalemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 20: Manifestations of hyperkalemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements about the manifestations are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Peaked T waves are an early sign on the electrocardiogram.",
+              "correct": true
+            },
+            {
+              "text": "U waves are the typical finding on the electrocardiogram.",
+              "correct": false
+            },
+            {
+              "text": "Muscle weakness can ascend from the legs to the trunk.",
+              "correct": true
+            },
+            {
+              "text": "A positive Chvostek sign is expected.",
+              "correct": false
+            },
+            {
+              "text": "The client may have no symptoms before an arrhythmia occurs.",
+              "correct": true
+            },
+            {
+              "text": "Widening of the QRS complex warns of cardiac arrest.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client with hyperkalemia.",
+          "explanation": "<p>A high extracellular potassium brings the resting potential closer to the threshold. The cells are <b>excited at first</b> (paresthesia, cramps, diarrhea) and then <b>cannot repolarize</b> (weakness, paralysis, bradycardia).</p><p><b>Correct</b></p><ul><li>(Option 1) Repolarization is faster.</li><li>(Option 3) The cells stay partly depolarized and cannot fire again.</li><li>(Option 5) Hyperkalemia is often silent until it is severe.</li><li>(Option 6) Conduction slows, and the rhythm can change to ventricular fibrillation or asystole.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) They are typical of <b>hypokalemia</b>.</li><li>(Option 4) It suggests <b>hypocalcemia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-kecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-kecg.svg\" alt=\"ECG beats: U wave in hypokalemia, normal, peaked T wave in hyperkalemia, sine wave in severe hyperkalemia\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Third and fourth panels: first the T wave, then the P wave and the QRS complex.</figcaption></figure><p class=\"rationale-table-title\"><b>Hyperkalemia: MURDER</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Muscle weakness</b><br>Ascending</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Urine: oliguria or anuria</b><br>Kidney failure is the usual cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Respiratory weakness</b><br>Late</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Decreased cardiac contractility</b><br>Hypotension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>ECG changes</b><br>Peaked T, loss of P, wide QRS</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Reflexes</b><br>Increased early, absent late</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The heart decides the priority. In any potassium question, the ECG finding is the most dangerous one.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperkalemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000021",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 21,
+      "outcome": "Hypokalemia and hyperkalemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 21: Causes of hyperkalemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "In diabetic ketoacidosis, potassium moves out of the cells.",
+              "correct": true
+            },
+            {
+              "text": "Kidney failure is the most common cause of sustained hyperkalemia.",
+              "correct": true
+            },
+            {
+              "text": "Loop diuretics reduce the excretion of potassium.",
+              "correct": false
+            },
+            {
+              "text": "A hemolyzed blood sample can give a falsely high result.",
+              "correct": true
+            },
+            {
+              "text": "Insulin moves potassium from the cells into the blood.",
+              "correct": false
+            },
+            {
+              "text": "Rhabdomyolysis releases potassium from damaged muscle.",
+              "correct": true
+            },
+            {
+              "text": "Adrenal insufficiency reduces the excretion of potassium.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes of hyperkalemia.",
+          "explanation": "<p>Potassium can be high for three reasons: <b>not excreted</b> (kidney, aldosterone), <b>released from cells</b> (shift, cell death) or <b>too much taken in</b> (salt substitutes, infusion), usually with poor kidney function.</p><p><b>Correct</b></p><ul><li>(Option 1) Insulin is missing. The serum level can be high although the total body potassium is low.</li><li>(Option 2) Healthy kidneys can excrete a large potassium load.</li><li>(Option 4) This is pseudohyperkalemia. Red blood cells break in the tube.</li><li>(Option 6) Tumour lysis syndrome and severe burns act in the same way.</li><li>(Option 7) Aldosterone is missing.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) They <b>increase</b> it. Potassium-sparing diuretics, ACE inhibitors and NSAIDs can raise the level.</li><li>(Option 5) Insulin moves potassium <b>into</b> the cells.</li></ul><p class=\"rationale-table-title\"><b>Causes of hyperkalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Not excreted</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute kidney injury, chronic kidney disease, adrenal insufficiency, potassium-sparing diuretics, ACE inhibitors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Released from cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crush injury, burns, hemolysis, tumour lysis, acidosis, lack of insulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Too much intake</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Salt substitutes with potassium chloride, rapid infusion, stored blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">False result</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolyzed sample, long tourniquet time, fist clenching</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of hyperkalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of salt substitutes and NSAIDs in chronic kidney disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium measurement in kidney disease and in clients who take ACE inhibitors or potassium-sparing diuretics</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ECG in clients with hyperkalemia, to detect conduction changes early</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> First exclude a false result, then think of the kidneys.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperkalemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000022",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 22,
+      "outcome": "Hypokalemia and hyperkalemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 22: Potassium on a rhythm strip",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions does the strip support? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The strip proves that the potassium level is normal.",
+              "correct": false
+            },
+            {
+              "text": "The client has prominent U waves.",
+              "correct": false
+            },
+            {
+              "text": "The client is at risk of ventricular fibrillation or asystole.",
+              "correct": true
+            },
+            {
+              "text": "The client may have hyperkalemia.",
+              "correct": true
+            },
+            {
+              "text": "The strip shows atrial fibrillation.",
+              "correct": false
+            },
+            {
+              "text": "The T waves are tall, narrow and peaked.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing a rhythm strip of a client with acute kidney injury who missed a dialysis session.",
+          "explanation": "<p>The T wave represents <b>repolarization</b>, which depends on potassium. The T wave becomes narrow and pointed, “like a tent”. If potassium rises further, the P wave disappears and the QRS complex widens.</p><p><b>Correct</b></p><ul><li>(Option 3) Conduction slows further when potassium continues to rise.</li><li>(Option 4) Peaked T waves with kidney failure are typical.</li><li>(Option 6) They are as high as the QRS complexes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The ECG <b>cannot</b> exclude an imbalance, and this strip is not normal.</li><li>(Option 2) No extra wave follows the T wave. U waves suggest hypokalemia.</li><li>(Option 5) The rhythm is regular, and a P wave comes before every QRS complex.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-13-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-13-marked.svg\" alt=\"Marked rhythm strip with arrows to tall, peaked T waves\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">This strip: peaked T waves.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-14-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-14-marked.svg\" alt=\"Marked rhythm strip with flat T waves and U waves\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">For comparison, hypokalemia: a flat T wave and a U wave.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Imagine potassium sitting under the T wave. Much potassium lifts it to a peak. Little potassium lets it go flat.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperkalemia</a></p>",
+          "questionImage": "files/rationale/ecg-strip-13.svg"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000023",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 23,
+      "outcome": "Hypocalcemia and hypercalcemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 23: Manifestations of hypocalcemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Twitching of the face when the facial nerve is tapped",
+              "correct": true
+            },
+            {
+              "text": "Carpal spasm when a blood pressure cuff is inflated on the arm",
+              "correct": true
+            },
+            {
+              "text": "Decreased deep tendon reflexes",
+              "correct": false
+            },
+            {
+              "text": "Stridor",
+              "correct": true
+            },
+            {
+              "text": "Prolonged QT interval",
+              "correct": true
+            },
+            {
+              "text": "Tingling around the mouth and in the fingers",
+              "correct": true
+            },
+            {
+              "text": "Constipation with polyuria",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client 24 hours after a total thyroidectomy. The ionized calcium level is 0.92 mmol/L (reference range: 1.14–1.28 mmol/L).",
+          "explanation": "<p>Calcium stabilizes the membranes of nerves and muscles. When it is low, sodium channels open too easily, and the cells fire <b>without a stimulus</b>. After thyroidectomy, the parathyroid glands may be injured or removed.</p><p><b>Correct</b></p><ul><li>(Option 1) This is a positive Chvostek sign.</li><li>(Option 2) This is a positive Trousseau sign.</li><li>(Option 4) Laryngospasm can close the airway.</li><li>(Option 5) The plateau of the cardiac action potential is longer.</li><li>(Option 6) Paresthesia is usually the first symptom.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The reflexes are <b>increased</b>. Decreased reflexes suggest hypercalcemia.</li><li>(Option 7) These suggest <b>hypercalcemia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-sol.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-sol.svg\" alt=\"Flow chart: low calcium makes nerves excitable; high calcium makes them slow\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the left column.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-caecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-caecg.svg\" alt=\"ECG beats with a short, a normal and a long QT interval\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Right panel: the QT interval is long.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypocalcemia: CATS go numb</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Convulsions</b><br>Seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Arrhythmias</b><br>Long QT interval</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tetany</b><br>Trousseau and Chvostek signs</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Spasm and stridor</b><br>Laryngospasm</td></tr></tbody></table><p class=\"rationale-table-note\">Numbness and tingling come first.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Trousseau = Tourniquet (blood pressure cuff on the arm). Chvostek = Cheek.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypocalcemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000024",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 24,
+      "outcome": "Hypocalcemia and hypercalcemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 24: Causes of hypocalcemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypomagnesemia can cause hypocalcemia.",
+              "correct": true
+            },
+            {
+              "text": "In acute pancreatitis, calcium binds to fatty acids in the necrotic tissue.",
+              "correct": true
+            },
+            {
+              "text": "Alkalosis increases the ionized calcium level.",
+              "correct": false
+            },
+            {
+              "text": "Hypoparathyroidism lowers the release of calcium from bone.",
+              "correct": true
+            },
+            {
+              "text": "A low albumin level always causes tetany.",
+              "correct": false
+            },
+            {
+              "text": "In chronic kidney disease, less active vitamin D is produced.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes and pathogenesis of hypocalcemia.",
+          "explanation": "<p>About half of the serum calcium is <b>ionized</b> (active), and most of the rest is bound to albumin. PTH and active vitamin D raise the calcium level through the <b>bone, kidney and bowel</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Low magnesium reduces the release and the effect of PTH.</li><li>(Option 2) Calcium soaps form (saponification).</li><li>(Option 4) Parathyroid hormone (PTH) is missing, so the kidneys also lose calcium.</li><li>(Option 6) The bowel absorbs less calcium, and the retained phosphate binds calcium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Albumin binds more calcium, so the ionized level <b>falls</b>. This explains tetany in hyperventilation.</li><li>(Option 5) Only the <b>total</b> calcium is low. The ionized calcium, which is the active form, is normal.</li></ul><p class=\"rationale-table-title\"><b>What raises the calcium level?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organ</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Parathyroid hormone (PTH)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Active vitamin D</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Releases calcium and phosphate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Supports the release</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidney</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Keeps calcium, excretes phosphate, activates vitamin D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Keeps calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Indirect, through vitamin D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Absorbs calcium</td></tr></tbody></table><p class=\"rationale-table-note\">Calcium and phosphate usually move in opposite directions.</p><p class=\"rationale-table-title\"><b>Prevention of hypocalcemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enough calcium and vitamin D in the diet; vitamin D supplements for breastfed infants and for older adults</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calcium measurement after thyroid or parathyroid surgery, in kidney disease and in malabsorption</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of laryngospasm, seizures and a long QT interval</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask which step fails: no PTH, no active vitamin D, no magnesium, or calcium that is bound.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypocalcemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000025",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 25,
+      "outcome": "Hypocalcemia and hypercalcemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 25: Manifestations of hypercalcemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Confusion and lethargy",
+              "correct": true
+            },
+            {
+              "text": "Hyperactive reflexes with tetany",
+              "correct": false
+            },
+            {
+              "text": "Prolonged QT interval",
+              "correct": false
+            },
+            {
+              "text": "Polyuria and thirst",
+              "correct": true
+            },
+            {
+              "text": "Muscle weakness with decreased reflexes",
+              "correct": true
+            },
+            {
+              "text": "Diarrhea with abdominal cramps",
+              "correct": false
+            },
+            {
+              "text": "Constipation",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with multiple myeloma. The total calcium level is 3.4 mmol/L (reference range: 2.12–2.52 mmol/L).",
+          "explanation": "<p>Too much calcium makes nerves and muscles <b>slow</b>. Calcium also precipitates in the kidney and causes calculi. The loss of water through polyuria raises the calcium level further.</p><p><b>Correct</b></p><ul><li>(Option 1) The central nervous system is depressed.</li><li>(Option 4) Calcium reduces the effect of ADH on the kidney, and dehydration follows.</li><li>(Option 5) A high calcium level raises the threshold of nerve cells.</li><li>(Option 7) The smooth muscle of the bowel is less excitable.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These suggest <b>hypocalcemia</b>.</li><li>(Option 3) The QT interval is <b>shortened</b>.</li><li>(Option 6) These are more typical of hypocalcemia or hyperkalemia. Hypercalcemia <b>slows</b> the bowel.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-sol.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-sol.svg\" alt=\"Flow chart: low calcium makes nerves excitable; high calcium makes them slow\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-caecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-caecg.svg\" alt=\"ECG beats with a short, a normal and a long QT interval\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left panel: the QT interval is short.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypercalcemia: bones, stones, groans, thrones and psychiatric overtones</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Word</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, fractures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Renal calculi, flank pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Groans</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nausea, constipation, abdominal pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Thrones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Psychiatric overtones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depression, confusion, stupor, coma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> High calcium = a sedative for nerves and muscles. Every option with excitement is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypercalcemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000026",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 26,
+      "outcome": "Hypocalcemia and hypercalcemia"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 26: Causes of hypercalcemia",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Cancer is a common cause in hospitalized clients.",
+              "correct": true
+            },
+            {
+              "text": "Removal of the parathyroid glands is a typical cause.",
+              "correct": false
+            },
+            {
+              "text": "Too much vitamin D can raise the calcium level.",
+              "correct": true
+            },
+            {
+              "text": "Some tumours produce a peptide that acts like parathyroid hormone.",
+              "correct": true
+            },
+            {
+              "text": "Primary hyperparathyroidism is the most common cause in outpatients.",
+              "correct": true
+            },
+            {
+              "text": "Prolonged immobility can contribute.",
+              "correct": true
+            },
+            {
+              "text": "Increased excretion of calcium by the kidneys is the usual mechanism.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is reviewing the causes of hypercalcemia with a nursing student.",
+          "explanation": "<p>Two causes explain about 90% of cases: <b>primary hyperparathyroidism</b> and <b>malignancy</b>. In hyperparathyroidism, the rise is slow and often without symptoms. In malignancy, it is usually fast and severe.</p><p><b>Correct</b></p><ul><li>(Option 1) Examples are lung, breast and kidney cancer, and multiple myeloma.</li><li>(Option 3) The bowel absorbs more calcium.</li><li>(Option 4) PTH-related peptide releases calcium from the bone.</li><li>(Option 5) The source is usually a benign adenoma of one parathyroid gland.</li><li>(Option 6) Bone without mechanical load releases calcium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) It causes <b>hypocalcemia</b>.</li><li>(Option 7) The usual mechanism is <b>bone resorption</b>.</li></ul><p class=\"rationale-table-title\"><b>Two main causes</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary hyperparathyroidism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Malignancy</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical client</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Female after menopause, outpatient</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hospitalized, advanced cancer</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Source</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Adenoma of one gland</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PTH-related peptide or bone metastases</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">PTH level</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High or inappropriately normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Course</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow, often silent</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fast, severe</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: safe doses of vitamin D and calcium supplements, mobility, adequate fluids, and calcium monitoring in clients with cancer.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Use the setting as a hint: outpatient = parathyroid, hospital = cancer.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypercalcemia</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000027",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 27,
+      "outcome": "Regulation of acid-base homeostasis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 27: Mechanisms that regulate the pH",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Chemical buffers act within seconds.",
+              "correct": true
+            },
+            {
+              "text": "The lungs regulate the amount of carbonic acid.",
+              "correct": true
+            },
+            {
+              "text": "The lungs can excrete lactic acid and ketoacids.",
+              "correct": false
+            },
+            {
+              "text": "A low pH means a low concentration of hydrogen ions.",
+              "correct": false
+            },
+            {
+              "text": "The ratio of bicarbonate to carbonic acid is normally about 20 to 1.",
+              "correct": true
+            },
+            {
+              "text": "The kidneys excrete hydrogen ions and regenerate bicarbonate.",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying how the body keeps the pH of the blood within a narrow range.",
+          "explanation": "<p>Metabolism produces acid all the time. Three lines of defence protect the pH: <b>buffers</b> (bicarbonate, hemoglobin, proteins, phosphate), <b>lungs</b> and <b>kidneys</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) They bind or release hydrogen ions immediately.</li><li>(Option 2) They change the excretion of carbon dioxide within minutes to hours.</li><li>(Option 5) The ratio, and not the absolute amounts, decides the pH.</li><li>(Option 6) This takes hours to days, but it has a lasting effect.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The lungs excrete only <b>volatile</b> acid as carbon dioxide. The kidneys excrete metabolic acids.</li><li>(Option 4) A low pH means a <b>high</b> concentration of hydrogen ions.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Kidneys control the left side. Lungs control the right side.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tubule.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tubule.svg\" alt=\"Renal tubular cell that secretes hydrogen ions into the urine and returns bicarbonate to the blood\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">For every hydrogen ion that leaves, one bicarbonate ion returns to the blood.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the speed with the organ: seconds = buffers, minutes = lungs, days = kidneys.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Regulation</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Regulation of acid-base homeostasis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000028",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 28,
+      "outcome": "Regulation of acid-base homeostasis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 28: Compensation",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The kidneys compensate for hyperventilation by retaining bicarbonate.",
+              "correct": false
+            },
+            {
+              "text": "Compensation usually makes the pH overshoot to the opposite side.",
+              "correct": false
+            },
+            {
+              "text": "Compensation moves the pH toward normal but does not remove the cause.",
+              "correct": true
+            },
+            {
+              "text": "In metabolic acidosis, the lungs compensate with hyperventilation.",
+              "correct": true
+            },
+            {
+              "text": "In chronic respiratory acidosis, the kidneys retain bicarbonate.",
+              "correct": true
+            },
+            {
+              "text": "In metabolic alkalosis, the client compensates with rapid, deep breathing.",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is explaining compensation in acid-base disorders to a nursing student.",
+          "explanation": "<p>The system that is <b>not</b> the cause compensates. A respiratory disorder is compensated by the kidneys, and a metabolic disorder by the lungs. Compensation moves PCO₂ and bicarbonate in the <b>same direction</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) The disorder persists until the cause is corrected.</li><li>(Option 4) Less carbon dioxide means less carbonic acid.</li><li>(Option 5) Renal compensation needs about 3 to 5 days.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) They <b>excrete</b> bicarbonate in respiratory alkalosis.</li><li>(Option 2) Compensation <b>never overshoots</b>. An overshoot suggests a second disorder.</li><li>(Option 6) The client breathes more <b>slowly or less deeply</b> and retains carbon dioxide. The need for oxygen limits this response.</li></ul><p class=\"rationale-table-title\"><b>Primary change and compensation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">pH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary change</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Compensation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic acidosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↓ (hyperventilation)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↑ (hypoventilation)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory acidosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↑ (kidneys, days)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↓ (kidneys, days)</td></tr></tbody></table><p class=\"rationale-table-note\">The two arrows in each row always point in the same direction.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compensation restores the ratio, not the amounts.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the last two columns of the table. If one goes up, the other must go up as well.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Regulation of acid-base homeostasis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000029",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 29,
+      "outcome": "Metabolic acidosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 29: Manifestations of metabolic acidosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this acid-base disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Hypotension",
+              "correct": true
+            },
+            {
+              "text": "Headache and drowsiness",
+              "correct": true
+            },
+            {
+              "text": "Increased alertness and euphoria",
+              "correct": false
+            },
+            {
+              "text": "Deep, rapid respirations",
+              "correct": true
+            },
+            {
+              "text": "Slow, shallow respirations as compensation",
+              "correct": false
+            },
+            {
+              "text": "Tingling fingers with carpopedal spasm",
+              "correct": false
+            },
+            {
+              "text": "Nausea, vomiting and abdominal pain",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with severe metabolic acidosis due to diabetic ketoacidosis.",
+          "explanation": "<p>In metabolic acidosis, bicarbonate is low because <b>acid is gained</b> or <b>base is lost</b>. The low pH stimulates the respiratory centre. The deep respirations are a <b>compensation</b> and not a lung disease.</p><p><b>Correct</b></p><ul><li>(Option 1) The heart contracts less strongly, and the vessels respond less to catecholamines.</li><li>(Option 2) Acidosis depresses the central nervous system.</li><li>(Option 4) Kussmaul respirations remove carbon dioxide.</li><li>(Option 7) These are common in severe acidosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Consciousness <b>decreases</b>. Stupor and coma can follow.</li><li>(Option 5) This is the response to metabolic <b>alkalosis</b>.</li><li>(Option 6) These suggest <b>alkalosis</b>, in which ionized calcium falls.</li></ul><p class=\"rationale-table-title\"><b>Acidosis or alkalosis at the bedside</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acidosis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nervous system</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depressed: drowsiness, stupor, coma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Irritable: paresthesia, tetany, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ionized calcium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Heart</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak contraction, arrhythmias</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arrhythmias</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respirations in the metabolic form</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Deep and rapid (Kussmaul)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow and shallow</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: ACIDosis = the brain is Asleep. ALKalosis = the muscles are Alert.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The left side loses weight: bicarbonate is used up or lost.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Kussmaul = the body blows off acid. In a client with diabetes, this is a sign of ketoacidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Acidosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic acidosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000030",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 30,
+      "outcome": "Metabolic acidosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 30: Causes of metabolic acidosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Diarrhea is the most likely cause of this anion gap.",
+              "correct": false
+            },
+            {
+              "text": "Ketoacidosis, lactic acidosis and kidney failure can cause this pattern.",
+              "correct": true
+            },
+            {
+              "text": "The results are typical of hyperventilation due to anxiety.",
+              "correct": false
+            },
+            {
+              "text": "The anion gap is increased.",
+              "correct": true
+            },
+            {
+              "text": "The low bicarbonate level shows that buffers have been used up.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the results of a client with vomiting, polyuria and deep respirations.",
+          "explanation": "<p>The anion gap separates two groups. A <b>high</b> gap means that an acid has been <b>added</b>. A <b>normal</b> gap means that bicarbonate has been <b>lost</b> (diarrhea, renal tubular acidosis).</p><p><b>Correct</b></p><ul><li>(Option 2) Acids that are not measured accumulate.</li><li>(Option 4) Sodium minus chloride minus bicarbonate is 134 − 97 − 9 = 28, which is above the reference range.</li><li>(Option 5) Bicarbonate binds the surplus hydrogen ions.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Diarrhea causes loss of bicarbonate with a <b>normal</b> anion gap, because chloride rises.</li><li>(Option 3) Anxiety causes respiratory alkalosis. The bicarbonate level would be nearly normal and the anion gap would not be high.</li></ul><p class=\"rationale-table-title\"><b>High anion gap: MUDPILES</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">M</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Methanol</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">U</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Uremia</b><br>Kidney failure</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diabetic ketoacidosis</b><br>Also alcohol and starvation</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">P</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Propylene glycol</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Iron, isoniazid</b></td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lactic acidosis</b><br>Shock, sepsis, hypoxia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ethylene glycol</b><br>Antifreeze</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #a32020; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdecec; color: #1e293b; text-align: left; vertical-align: top;\"><b>Salicylates</b><br>Acetylsalicylic acid overdose</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of metabolic acidosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Education about type 1 diabetes and sick days; safe storage of antifreeze and medications</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ketone testing when the blood glucose is high; lactate measurement in suspected sepsis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of bicarbonate in chronic kidney disease</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask: was acid added, or was base lost? Diarrhea is the classic example of lost base.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Acidosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">134 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Chloride (Cl)</b><br>98–107 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">97 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃)</b><br>21–32 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">9 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Anion gap</b><br>5–12 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">28 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Glucose, random</b><br>4.0–11.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">29.6 mmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic acidosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000031",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 31,
+      "outcome": "Metabolic alkalosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 31: Causes of metabolic alkalosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions can cause this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Excessive intake of bicarbonate antacids",
+              "correct": true
+            },
+            {
+              "text": "Use of loop or thiazide diuretics",
+              "correct": true
+            },
+            {
+              "text": "Shock with lactic acid production",
+              "correct": false
+            },
+            {
+              "text": "Persistent vomiting",
+              "correct": true
+            },
+            {
+              "text": "Severe diarrhea",
+              "correct": false
+            },
+            {
+              "text": "Continuous nasogastric suction",
+              "correct": true
+            },
+            {
+              "text": "Primary hyperaldosteronism",
+              "correct": true
+            }
+          ],
+          "preamble": "The student nurse is studying the causes and pathogenesis of metabolic alkalosis.",
+          "explanation": "<p>Metabolic alkalosis starts with <b>loss of acid</b> or <b>gain of base</b>. It persists because the kidneys keep bicarbonate when volume, chloride or potassium is low.</p><p><b>Correct</b></p><ul><li>(Option 1) Base is added to the blood.</li><li>(Option 2) The volume falls, aldosterone rises, and the kidneys excrete hydrogen ions and potassium.</li><li>(Option 4) Hydrochloric acid is lost with the gastric juice.</li><li>(Option 6) It removes gastric acid in the same way.</li><li>(Option 7) Aldosterone promotes the excretion of hydrogen ions.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It causes metabolic <b>acidosis</b>.</li><li>(Option 5) Bowel fluid contains bicarbonate. Its loss causes metabolic <b>acidosis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-malk.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-malk.svg\" alt=\"Flow chart: vomiting leads to loss of acid and volume, retention of bicarbonate, hypokalemia and hypoventilation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The low volume and the low potassium keep the alkalosis going.</figcaption></figure><p class=\"rationale-table-title\"><b>Prevention of metabolic alkalosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Moderate use of antacids; early recognition of eating disorders with self-induced vomiting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Measurement of potassium, chloride and bicarbonate in clients with gastric suction or diuretics</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Detection of arrhythmias that result from hypokalemia</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Where does the fluid come from? Above the pylorus = acid is lost = alkalosis. Below it = base is lost = acidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Alkalosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic alkalosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000032",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 32,
+      "outcome": "Metabolic alkalosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 32: Manifestations of metabolic alkalosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Tingling in the fingers and toes",
+              "correct": true
+            },
+            {
+              "text": "A fruity odour of the breath",
+              "correct": false
+            },
+            {
+              "text": "Kussmaul respirations",
+              "correct": false
+            },
+            {
+              "text": "Slow, shallow respirations",
+              "correct": true
+            },
+            {
+              "text": "Muscle weakness with U waves on the electrocardiogram",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with severe metabolic alkalosis after several days of vomiting.",
+          "explanation": "<p>The findings come from three sources: the <b>alkalosis</b> itself (paresthesia, tetany, confusion), the <b>hypokalemia</b> (weakness, arrhythmias) and the <b>volume deficit</b> (orthostatic hypotension).</p><p><b>Correct</b></p><ul><li>(Option 1) More calcium binds to albumin, and the ionized calcium falls.</li><li>(Option 4) Hypoventilation retains carbon dioxide as compensation.</li><li>(Option 5) Hypokalemia often accompanies metabolic alkalosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) It suggests <b>ketoacidosis</b>.</li><li>(Option 3) They are typical of metabolic <b>acidosis</b>.</li></ul><p class=\"rationale-table-title\"><b>Three sources of the findings</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Source</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ionized calcium falls</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Paresthesia, cramps, tetany, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypokalemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium enters the cells and is lost in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weakness, ileus, U waves, arrhythmias</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Volume deficit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Loss of gastric fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, orthostatic hypotension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Compensation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoventilation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow, shallow respirations, risk of hypoxemia</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-malk.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-malk.svg\" alt=\"Flow chart: vomiting leads to loss of acid and volume, retention of bicarbonate, hypokalemia and hypoventilation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The last row shows two consequences at the bedside.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Alkalosis behaves like hypocalcemia, with tingling and tetany. Look for hypokalemia as well.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Alkalosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic alkalosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000033",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 33,
+      "outcome": "Respiratory acidosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 33: Manifestations of respiratory acidosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A low partial pressure of carbon dioxide",
+              "correct": false
+            },
+            {
+              "text": "Headache",
+              "correct": true
+            },
+            {
+              "text": "Light-headedness with tingling around the mouth",
+              "correct": false
+            },
+            {
+              "text": "Flapping tremor of the outstretched hands",
+              "correct": true
+            },
+            {
+              "text": "Increasing drowsiness",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is assessing a client with acute respiratory acidosis.",
+          "explanation": "<p>In respiratory acidosis, the lungs <b>do not remove enough carbon dioxide</b>. It crosses the blood-brain barrier quickly, so the manifestations are mainly neurological. In the chronic form, the kidneys retain bicarbonate, and the client may have only morning headache and daytime sleepiness.</p><p><b>Correct</b></p><ul><li>(Option 2) Carbon dioxide dilates the cerebral vessels, and the intracranial pressure rises.</li><li>(Option 4) Asterixis is a sign of hypercapnia.</li><li>(Option 5) Carbon dioxide depresses the brain. Coma can follow (CO₂ narcosis).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The partial pressure is <b>high</b>, because ventilation is insufficient.</li><li>(Option 3) These suggest respiratory <b>alkalosis</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-vent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-vent.svg\" alt=\"Flow chart: hypoventilation leads to respiratory acidosis, hyperventilation to respiratory alkalosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the left column.</figcaption></figure><p class=\"rationale-table-title\"><b>Acute or chronic?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acute</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Chronic</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Example</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioid overdose, airway obstruction</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, obesity hypoventilation syndrome</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bicarbonate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nearly normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High (renal compensation)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">pH</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Very low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slightly low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Anxiety, drowsiness, coma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Morning headache, sleepiness, memory problems</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> High CO₂ = vasodilation = headache, flushed skin, sleepiness. Low CO₂ = vasoconstriction = dizziness, tingling.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Acidosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory acidosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000034",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 34,
+      "outcome": "Respiratory acidosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 34: Causes of respiratory acidosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "A client with severe kyphoscoliosis",
+              "correct": true
+            },
+            {
+              "text": "A client with an asthma attack who is becoming exhausted",
+              "correct": true
+            },
+            {
+              "text": "A client with a panic attack",
+              "correct": false
+            },
+            {
+              "text": "A client who has taken an overdose of an opioid",
+              "correct": true
+            },
+            {
+              "text": "A client with an exacerbation of COPD",
+              "correct": true
+            },
+            {
+              "text": "A client with prolonged diarrhea",
+              "correct": false
+            },
+            {
+              "text": "A client with Guillain-Barré syndrome and ascending paralysis",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is identifying clients with an increased risk of respiratory acidosis.",
+          "explanation": "<p>Every cause leads to <b>hypoventilation</b>. The problem can be in the <b>brain</b> (drive), the <b>nerves and muscles</b> (pump), the <b>chest wall</b> or the <b>airways and lungs</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) The chest wall cannot expand.</li><li>(Option 2) The respiratory muscles tire, and the PCO₂ rises. This is a sign of danger.</li><li>(Option 4) The respiratory centre is depressed.</li><li>(Option 5) Air is trapped, and gas exchange is impaired.</li><li>(Option 7) The diaphragm and the intercostal muscles become weak.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Hyperventilation causes respiratory <b>alkalosis</b>.</li><li>(Option 6) The loss of bicarbonate causes <b>metabolic</b> acidosis.</li></ul><p class=\"rationale-table-title\"><b>Where does ventilation fail?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Brain: no drive</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Opioids, sedatives, head injury, stroke</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nerve and muscle: no pump</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Guillain-Barré syndrome, myasthenia gravis, ALS, spinal cord injury</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Chest wall: no movement</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Kyphoscoliosis, flail chest, severe obesity</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Airway and lung: no flow</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">COPD, severe asthma, aspiration, obstructive sleep apnea</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of respiratory acidosis</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">No smoking; safe opioid use and naloxone kits; influenza and pneumococcal vaccines in COPD</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Monitoring of sedation and respiratory rate in clients who receive opioids; sleep study in suspected sleep apnea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of too much oxygen in chronic hypercapnia (target SpO₂ 88% to 92%)</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> A tired client with asthma and a “normal” or rising PCO₂ is getting worse, not better.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Acidosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory acidosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000035",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 35,
+      "outcome": "Respiratory alkalosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 35: Manifestations of respiratory alkalosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following findings would be consistent with this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Rapid, deep respirations",
+              "correct": true
+            },
+            {
+              "text": "Tingling around the mouth and in the hands",
+              "correct": true
+            },
+            {
+              "text": "Bradypnea with pinpoint pupils",
+              "correct": false
+            },
+            {
+              "text": "Carpopedal spasm",
+              "correct": true
+            },
+            {
+              "text": "Decreased neuromuscular excitability",
+              "correct": false
+            },
+            {
+              "text": "Light-headedness",
+              "correct": true
+            },
+            {
+              "text": "Warm, flushed skin with asterixis",
+              "correct": false
+            }
+          ],
+          "preamble": "The nurse is assessing a client with acute respiratory alkalosis due to a panic attack.",
+          "explanation": "<p>In respiratory alkalosis, the lungs <b>remove too much carbon dioxide</b>. Cerebral blood flow falls, and nerves become excitable. The chronic form usually causes no symptoms, because the kidneys excrete bicarbonate.</p><p><b>Correct</b></p><ul><li>(Option 1) Hyperventilation is the cause of the disorder and not a compensation.</li><li>(Option 2) The ionized calcium level falls.</li><li>(Option 4) This is tetany due to low ionized calcium.</li><li>(Option 6) A low carbon dioxide level constricts the cerebral vessels.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) These suggest opioid toxicity, which causes respiratory <b>acidosis</b>.</li><li>(Option 5) The excitability is <b>increased</b>.</li><li>(Option 7) These suggest <b>hypercapnia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-vent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-vent.svg\" alt=\"Flow chart: hypoventilation leads to respiratory acidosis, hyperventilation to respiratory alkalosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column.</figcaption></figure><p class=\"rationale-table-title\"><b>Respiratory alkalosis: TINGLE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tachypnea</b><br>The cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ionized calcium falls</b><br>Albumin binds more calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Numbness</b><br>Mouth, fingers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Giddiness</b><br>Cerebral vasoconstriction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low PCO₂</b><br>High pH</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Excitable muscles</b><br>Cramps, carpopedal spasm</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Alkalosis of any kind lowers ionized calcium. Therefore, tingling and spasm fit every form of alkalosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Alkalosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory alkalosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000036",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 36,
+      "outcome": "Respiratory alkalosis"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 36: Causes of respiratory alkalosis",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conditions can cause this disorder? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Severe acute pain",
+              "correct": true
+            },
+            {
+              "text": "Sedation with benzodiazepines",
+              "correct": false
+            },
+            {
+              "text": "Myasthenic crisis",
+              "correct": false
+            },
+            {
+              "text": "A recent ascent to high altitude",
+              "correct": true
+            },
+            {
+              "text": "Pulmonary embolism",
+              "correct": true
+            },
+            {
+              "text": "Early salicylate toxicity",
+              "correct": true
+            },
+            {
+              "text": "Early sepsis with fever",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is caring for a client with rapid breathing and respiratory alkalosis.",
+          "explanation": "<p>Every cause leads to <b>hyperventilation</b>. Anxiety is common, but it is a diagnosis of exclusion. <b>Hypoxemia, pulmonary embolism and sepsis</b> must be considered first.</p><p><b>Correct</b></p><ul><li>(Option 1) Pain increases the respiratory rate.</li><li>(Option 4) The low oxygen pressure increases ventilation.</li><li>(Option 5) Hypoxemia and receptors in the lung stimulate breathing.</li><li>(Option 6) Salicylates stimulate the respiratory centre directly. Metabolic acidosis follows.</li><li>(Option 7) Endotoxins and fever stimulate the respiratory centre.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) It causes hypoventilation and respiratory <b>acidosis</b>.</li><li>(Option 3) Weak respiratory muscles cause respiratory <b>acidosis</b>.</li></ul><p class=\"rationale-table-title\"><b>Why does the client hyperventilate?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Trigger</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypoxemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Pneumonia, pulmonary embolism, high altitude, severe anemia</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stimulation of the brain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever, sepsis, salicylates, head injury, pregnancy (progesterone)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Emotion and pain</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Panic attack, acute pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ventilator</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rate or volume set too high</td></tr></tbody></table><p class=\"rationale-table-note\">Prevention: slow ascent to altitude, prevention of venous thromboembolism, control of pain and anxiety, and safe storage of acetylsalicylic acid.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> Anxiety is a possible answer, but never the first assumption. Check the oxygen first.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Alkalosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory alkalosis). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000037",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 37,
+      "outcome": "Interpretation of arterial blood gas values and expected compensation"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 37: Matching blood gas results to disorders",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following interpretations are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "Client C has had this disorder for several weeks.",
+              "correct": false
+            },
+            {
+              "text": "Client C has respiratory acidosis.",
+              "correct": true
+            },
+            {
+              "text": "Client A has metabolic acidosis.",
+              "correct": true
+            },
+            {
+              "text": "Client A shows no compensation.",
+              "correct": false
+            },
+            {
+              "text": "Client B has respiratory alkalosis.",
+              "correct": true
+            },
+            {
+              "text": "Client D has metabolic alkalosis.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the arterial blood gas results of four clients.",
+          "explanation": "<p>Read every blood gas in the same order: <b>pH, cause, compensation, oxygen</b>. The value that explains the pH names the disorder. The other value shows whether the body compensates.</p><p><b>Correct</b></p><ul><li>(Option 2) The pH is low and the PCO₂ is high.</li><li>(Option 3) The pH and the bicarbonate are both low (equal direction = metabolic).</li><li>(Option 5) The pH is high and the PCO₂ is low (opposite direction = respiratory).</li><li>(Option 6) The pH and the bicarbonate are both high.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The bicarbonate is still within its range. The kidneys have <b>not yet</b> compensated, so the disorder is acute.</li><li>(Option 4) The PCO₂ is low, because the client hyperventilates. This is respiratory <b>compensation</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-abg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-abg.svg\" alt=\"Flow chart with four steps to read an arterial blood gas\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Use the same four steps every time.</figcaption></figure><p class=\"rationale-table-title\"><b>The four clients</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Client</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">pH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">PCO₂</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">HCO₃⁻</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Interpretation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Metabolic acidosis, partly compensated</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">B</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory alkalosis, uncompensated (acute)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">C</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Respiratory acidosis, uncompensated (acute)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Metabolic alkalosis, partly compensated</td></tr></tbody></table><p class=\"rationale-table-note\">The ranges here are those of the Medical Council of Canada. Many textbooks give a pH of 7.35 to 7.45. Always use the range printed with the result.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> ROME: Respiratory Opposite, Metabolic Equal. Compare the arrow of the pH with the arrow of the PCO₂ and of the bicarbonate.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Disorders</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client A</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client B</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client C</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Client D</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.24</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.55</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.21</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.50</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">26 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">70 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">50 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">10 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">38 mmol/L</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Interpretation of arterial blood gas values and expected compensation). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
+  },
+  {
+    "id": "standalone_1785080000038",
+    "set": {
+      "id": "set_1021_u8_sata",
+      "order": 38,
+      "outcome": "Interpretation of arterial blood gas values and expected compensation"
+    },
+    "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "draft": true,
+    "title": "Unit 8 SATA 38: Chronic respiratory acidosis and compensation",
+    "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "course": "NURS 1021",
+    "screens": [
+      {
+        "step": 1,
+        "question": {
+          "stem": "Which of the following conclusions are correct? <b>Select all that apply.</b>",
+          "type": "select_all",
+          "options": [
+            {
+              "text": "The primary disorder is metabolic alkalosis.",
+              "correct": false
+            },
+            {
+              "text": "The kidneys have retained bicarbonate.",
+              "correct": true
+            },
+            {
+              "text": "The lungs are compensating for a problem of the kidneys.",
+              "correct": false
+            },
+            {
+              "text": "The disorder is partly compensated.",
+              "correct": true
+            },
+            {
+              "text": "The disorder has probably been present for more than several days.",
+              "correct": true
+            },
+            {
+              "text": "The client has respiratory acidosis.",
+              "correct": true
+            }
+          ],
+          "preamble": "The nurse is reviewing the arterial blood gas results of a client with long-standing COPD who feels as usual.",
+          "explanation": "<p>The pH always points to the <b>primary</b> disorder. Here it is acidic, so the high PCO₂ is the cause and the high bicarbonate is the response.</p><p><b>Correct</b></p><ul><li>(Option 2) The bicarbonate is above its range, which shows metabolic compensation.</li><li>(Option 4) The pH has moved toward normal but is still below the range.</li><li>(Option 5) Renal compensation needs about 3 to 5 days.</li><li>(Option 6) The pH is low, and the PCO₂ is high.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The bicarbonate is high, but the pH is <b>low</b>. In primary alkalosis, the pH would be high.</li><li>(Option 3) The reverse is true: the <b>kidneys</b> compensate for the lungs.</li></ul><p class=\"rationale-table-title\"><b>How far has compensation progressed?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">pH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Other value</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Uncompensated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Partly compensated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal, same direction as the primary change</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Fully compensated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Within the range (uncommon: consider a second disorder)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Abnormal, same direction as the primary change</td></tr></tbody></table><p class=\"rationale-table-note\">The ranges here are those of the Medical Council of Canada. Many textbooks give a pH of 7.35 to 7.45. Always use the range printed with the result.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-abg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-abg.svg\" alt=\"Flow chart with four steps to read an arterial blood gas\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Step 3 is the important one in this question.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> When PCO₂ and bicarbonate are both high, the pH decides: low pH = the PCO₂ is the cause, high pH = the bicarbonate is the cause.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Acidosis</a></p>"
+        },
+        "leftContent": {
+          "tabs": [
+            {
+              "id": "labs",
+              "title": "Laboratory Results",
+              "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.34</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">58 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">30 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">62 mm Hg</td></tr></tbody></table>"
+            }
+          ],
+          "intro": ""
+        }
+      }
+    ],
+    "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+    "description": "",
+    "authorReview": {
+      "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Interpretation of arterial blood gas values and expected compensation). Please check the stem, the answer key and the rationale.",
+      "flaggedAt": "2027-01-02T23:00:00.000Z"
+    },
+    "isStandalone": true
   }
 ];

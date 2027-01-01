@@ -1,0 +1,62 @@
+{
+  "id": "standalone_1785080000022",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 22,
+    "outcome": "Hypokalemia and hyperkalemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 22: Potassium on a rhythm strip",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conclusions does the strip support? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The strip proves that the potassium level is normal.",
+            "correct": false
+          },
+          {
+            "text": "The client has prominent U waves.",
+            "correct": false
+          },
+          {
+            "text": "The client is at risk of ventricular fibrillation or asystole.",
+            "correct": true
+          },
+          {
+            "text": "The client may have hyperkalemia.",
+            "correct": true
+          },
+          {
+            "text": "The strip shows atrial fibrillation.",
+            "correct": false
+          },
+          {
+            "text": "The T waves are tall, narrow and peaked.",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing a rhythm strip of a client with acute kidney injury who missed a dialysis session.",
+        "explanation": "<p>The T wave represents <b>repolarization</b>, which depends on potassium. The T wave becomes narrow and pointed, “like a tent”. If potassium rises further, the P wave disappears and the QRS complex widens.</p><p><b>Correct</b></p><ul><li>(Option 3) Conduction slows further when potassium continues to rise.</li><li>(Option 4) Peaked T waves with kidney failure are typical.</li><li>(Option 6) They are as high as the QRS complexes.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The ECG <b>cannot</b> exclude an imbalance, and this strip is not normal.</li><li>(Option 2) No extra wave follows the T wave. U waves suggest hypokalemia.</li><li>(Option 5) The rhythm is regular, and a P wave comes before every QRS complex.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-13-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-13-marked.svg\" alt=\"Marked rhythm strip with arrows to tall, peaked T waves\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">This strip: peaked T waves.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/ecg-strip-14-marked.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/ecg-strip-14-marked.svg\" alt=\"Marked rhythm strip with flat T waves and U waves\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">For comparison, hypokalemia: a flat T wave and a U wave.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Imagine potassium sitting under the T wave. Much potassium lifts it to a peak. Little potassium lets it go flat.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperkalemia</a></p>",
+        "questionImage": "files/rationale/ecg-strip-13.svg"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

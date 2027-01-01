@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000008",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 8,
+    "outcome": "Extracellular fluid volume excess"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 8: Manifestations of extracellular fluid volume excess",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with an extracellular fluid volume excess? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Pitting edema of both lower legs",
+            "correct": true
+          },
+          {
+            "text": "Orthostatic hypotension with a weak pulse",
+            "correct": false
+          },
+          {
+            "text": "Distended jugular veins at 45 degrees",
+            "correct": true
+          },
+          {
+            "text": "Crackles on inspiration",
+            "correct": true
+          },
+          {
+            "text": "Increased hematocrit",
+            "correct": false
+          },
+          {
+            "text": "Weight gain of 3 kg in 4 days",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with decompensated heart failure.",
+        "explanation": "<p>In a volume excess, <b>sodium and water are retained together</b>. The fluid appears first in the vessels, then in the tissues and lungs. Edema becomes visible only after several litres have been retained.</p><p><b>Correct</b></p><ul><li>(Option 1) A high hydrostatic pressure pushes fluid into the tissue.</li><li>(Option 3) The venous pressure is high.</li><li>(Option 4) Fluid enters the alveoli (pulmonary edema).</li><li>(Option 6) The retained fluid weighs about 1 kg per litre.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These suggest a volume <b>deficit</b>. In excess, the pulse is bounding.</li><li>(Option 5) The hematocrit <b>decreases</b>, because the plasma is diluted.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Fourth panel: only the extracellular fluid expands.</figcaption></figure><p class=\"rationale-table-title\"><b>Volume excess: WET LUNGS</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">W</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Weight</b><br>Rises quickly</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Edema</b><br>Dependent, pitting</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tense neck veins</b><br>Jugular venous distension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Lungs</b><br>Crackles, dyspnea, orthopnea</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sudden weight gain is fluid, not fat. About 1 kg in a day equals 1 L.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-overload\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Overload</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume excess). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

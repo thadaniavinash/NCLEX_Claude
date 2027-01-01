@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000029",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 29,
+    "outcome": "Metabolic acidosis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 29: Manifestations of metabolic acidosis",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this acid-base disorder? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypotension",
+            "correct": true
+          },
+          {
+            "text": "Headache and drowsiness",
+            "correct": true
+          },
+          {
+            "text": "Increased alertness and euphoria",
+            "correct": false
+          },
+          {
+            "text": "Deep, rapid respirations",
+            "correct": true
+          },
+          {
+            "text": "Slow, shallow respirations as compensation",
+            "correct": false
+          },
+          {
+            "text": "Tingling fingers with carpopedal spasm",
+            "correct": false
+          },
+          {
+            "text": "Nausea, vomiting and abdominal pain",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with severe metabolic acidosis due to diabetic ketoacidosis.",
+        "explanation": "<p>In metabolic acidosis, bicarbonate is low because <b>acid is gained</b> or <b>base is lost</b>. The low pH stimulates the respiratory centre. The deep respirations are a <b>compensation</b> and not a lung disease.</p><p><b>Correct</b></p><ul><li>(Option 1) The heart contracts less strongly, and the vessels respond less to catecholamines.</li><li>(Option 2) Acidosis depresses the central nervous system.</li><li>(Option 4) Kussmaul respirations remove carbon dioxide.</li><li>(Option 7) These are common in severe acidosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Consciousness <b>decreases</b>. Stupor and coma can follow.</li><li>(Option 5) This is the response to metabolic <b>alkalosis</b>.</li><li>(Option 6) These suggest <b>alkalosis</b>, in which ionized calcium falls.</li></ul><p class=\"rationale-table-title\"><b>Acidosis or alkalosis at the bedside</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Acidosis</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Nervous system</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depressed: drowsiness, stupor, coma</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Irritable: paresthesia, tetany, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Ionized calcium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Potassium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often high</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Often low</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Heart</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weak contraction, arrhythmias</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Arrhythmias</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respirations in the metabolic form</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Deep and rapid (Kussmaul)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow and shallow</td></tr></tbody></table><p class=\"rationale-table-note\">Memory aid: ACIDosis = the brain is Asleep. ALKalosis = the muscles are Alert.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The left side loses weight: bicarbonate is used up or lost.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Kussmaul = the body blows off acid. In a client with diabetes, this is a sign of ketoacidosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-acidosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Acidosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic acidosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000006",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 6,
+    "outcome": "Extracellular fluid volume deficit"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 6: Manifestations of extracellular fluid volume deficit",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with an extracellular fluid volume deficit? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Bounding peripheral pulses",
+            "correct": false
+          },
+          {
+            "text": "Urine output of 15 mL/h",
+            "correct": true
+          },
+          {
+            "text": "Heart rate of 118 beats/min",
+            "correct": true
+          },
+          {
+            "text": "Flat neck veins in the supine position",
+            "correct": true
+          },
+          {
+            "text": "Crackles in the lung bases",
+            "correct": false
+          },
+          {
+            "text": "Dizziness when standing up",
+            "correct": true
+          },
+          {
+            "text": "Loss of 2.5 kg of body weight in 3 days",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client who has had vomiting and diarrhea for 3 days.",
+        "explanation": "<p>In a volume deficit, <b>sodium and water are lost together</b>. The plasma volume falls, and organ perfusion is at risk. Skin turgor and dry mouth are less reliable in older adults.</p><p><b>Correct</b></p><ul><li>(Option 2) The kidneys receive less blood and conserve sodium and water.</li><li>(Option 3) Sympathetic stimulation compensates for the low stroke volume.</li><li>(Option 4) The venous volume is low.</li><li>(Option 6) Too little blood returns to the heart, and the blood pressure falls (orthostatic hypotension).</li><li>(Option 7) One kilogram corresponds to about 1 L of fluid.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) The pulses are <b>weak</b> when the volume is low.</li><li>(Option 5) These suggest fluid volume <b>excess</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Second panel: the extracellular fluid falls, and the cells keep their volume.</figcaption></figure><p class=\"rationale-table-title\"><b>Volume deficit or volume excess?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Deficit</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Excess</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Weight</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Pulse</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fast, weak</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bounding</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Blood pressure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low, orthostatic fall</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal or high</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Neck veins</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Flat</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Distended</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lungs</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Clear</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crackles</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Little, concentrated</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depends on the kidneys</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hematocrit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Rises (not in hemorrhage)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Falls</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Tachycardia comes early, and hypotension comes late. Weight is the best measure of a change in fluid.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Depletion</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume deficit). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

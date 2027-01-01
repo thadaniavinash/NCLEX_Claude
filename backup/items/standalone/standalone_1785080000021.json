@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000021",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 21,
+    "outcome": "Hypokalemia and hyperkalemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 21: Causes of hyperkalemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "In diabetic ketoacidosis, potassium moves out of the cells.",
+            "correct": true
+          },
+          {
+            "text": "Kidney failure is the most common cause of sustained hyperkalemia.",
+            "correct": true
+          },
+          {
+            "text": "Loop diuretics reduce the excretion of potassium.",
+            "correct": false
+          },
+          {
+            "text": "A hemolyzed blood sample can give a falsely high result.",
+            "correct": true
+          },
+          {
+            "text": "Insulin moves potassium from the cells into the blood.",
+            "correct": false
+          },
+          {
+            "text": "Rhabdomyolysis releases potassium from damaged muscle.",
+            "correct": true
+          },
+          {
+            "text": "Adrenal insufficiency reduces the excretion of potassium.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes of hyperkalemia.",
+        "explanation": "<p>Potassium can be high for three reasons: <b>not excreted</b> (kidney, aldosterone), <b>released from cells</b> (shift, cell death) or <b>too much taken in</b> (salt substitutes, infusion), usually with poor kidney function.</p><p><b>Correct</b></p><ul><li>(Option 1) Insulin is missing. The serum level can be high although the total body potassium is low.</li><li>(Option 2) Healthy kidneys can excrete a large potassium load.</li><li>(Option 4) This is pseudohyperkalemia. Red blood cells break in the tube.</li><li>(Option 6) Tumour lysis syndrome and severe burns act in the same way.</li><li>(Option 7) Aldosterone is missing.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) They <b>increase</b> it. Potassium-sparing diuretics, ACE inhibitors and NSAIDs can raise the level.</li><li>(Option 5) Insulin moves potassium <b>into</b> the cells.</li></ul><p class=\"rationale-table-title\"><b>Causes of hyperkalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Group</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Not excreted</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acute kidney injury, chronic kidney disease, adrenal insufficiency, potassium-sparing diuretics, ACE inhibitors</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Released from cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Crush injury, burns, hemolysis, tumour lysis, acidosis, lack of insulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Too much intake</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Salt substitutes with potassium chloride, rapid infusion, stored blood</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">False result</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemolyzed sample, long tourniquet time, fist clenching</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Prevention of hyperkalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Avoidance of salt substitutes and NSAIDs in chronic kidney disease</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium measurement in kidney disease and in clients who take ACE inhibitors or potassium-sparing diuretics</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ECG in clients with hyperkalemia, to detect conduction changes early</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> First exclude a false result, then think of the kidneys.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hyperkalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hyperkalemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

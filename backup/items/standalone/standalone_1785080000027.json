@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000027",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 27,
+    "outcome": "Regulation of acid-base homeostasis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 27: Mechanisms that regulate the pH",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Chemical buffers act within seconds.",
+            "correct": true
+          },
+          {
+            "text": "The lungs regulate the amount of carbonic acid.",
+            "correct": true
+          },
+          {
+            "text": "The lungs can excrete lactic acid and ketoacids.",
+            "correct": false
+          },
+          {
+            "text": "A low pH means a low concentration of hydrogen ions.",
+            "correct": false
+          },
+          {
+            "text": "The ratio of bicarbonate to carbonic acid is normally about 20 to 1.",
+            "correct": true
+          },
+          {
+            "text": "The kidneys excrete hydrogen ions and regenerate bicarbonate.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying how the body keeps the pH of the blood within a narrow range.",
+        "explanation": "<p>Metabolism produces acid all the time. Three lines of defence protect the pH: <b>buffers</b> (bicarbonate, hemoglobin, proteins, phosphate), <b>lungs</b> and <b>kidneys</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) They bind or release hydrogen ions immediately.</li><li>(Option 2) They change the excretion of carbon dioxide within minutes to hours.</li><li>(Option 5) The ratio, and not the absolute amounts, decides the pH.</li><li>(Option 6) This takes hours to days, but it has a lasting effect.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) The lungs excrete only <b>volatile</b> acid as carbon dioxide. The kidneys excrete metabolic acids.</li><li>(Option 4) A low pH means a <b>high</b> concentration of hydrogen ions.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Kidneys control the left side. Lungs control the right side.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tubule.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tubule.svg\" alt=\"Renal tubular cell that secretes hydrogen ions into the urine and returns bicarbonate to the blood\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">For every hydrogen ion that leaves, one bicarbonate ion returns to the blood.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Link the speed with the organ: seconds = buffers, minutes = lungs, days = kidneys.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-regulation\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Regulation</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Regulation of acid-base homeostasis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

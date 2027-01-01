@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000019",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 19,
+    "outcome": "Hypokalemia and hyperkalemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 19: Causes of hypokalemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conditions can cause hypokalemia? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Prolonged vomiting",
+            "correct": true
+          },
+          {
+            "text": "Hypomagnesemia",
+            "correct": true
+          },
+          {
+            "text": "End-stage kidney disease",
+            "correct": false
+          },
+          {
+            "text": "Primary hyperaldosteronism",
+            "correct": true
+          },
+          {
+            "text": "Extensive crush injury",
+            "correct": false
+          },
+          {
+            "text": "Chronic diarrhea",
+            "correct": true
+          },
+          {
+            "text": "Use of a loop or thiazide diuretic",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is reviewing clients with a risk of hypokalemia.",
+        "explanation": "<p>Potassium can be low for three reasons: <b>lost</b> (bowel, kidney), <b>shifted into the cells</b> (insulin, alkalosis, beta-adrenergic stimulation) or <b>not eaten</b> (rarely the only cause).</p><p><b>Correct</b></p><ul><li>(Option 1) The loss of volume stimulates aldosterone, and alkalosis promotes potassium loss in the urine.</li><li>(Option 2) The kidneys waste potassium when magnesium is low.</li><li>(Option 4) Aldosterone promotes the excretion of potassium.</li><li>(Option 6) The stool contains much potassium.</li><li>(Option 7) More sodium reaches the distal nephron, where it is exchanged for potassium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Potassium is <b>retained</b>.</li><li>(Option 5) Damaged cells release potassium, which causes <b>hyperkalemia</b>.</li></ul><p class=\"rationale-table-title\"><b>Potassium moves between blood and cells</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Into the cells (serum potassium falls)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Out of the cells (serum potassium rises)</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Insulin</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Lack of insulin</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Acidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Beta-adrenergic stimulation (stress)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Beta-blockers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Rapid cell growth</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Cell death: burns, crush injury, tumour lysis</td></tr></tbody></table><p class=\"rationale-table-note\">About 98% of the body’s potassium is inside the cells. A small shift causes a large change in the blood.</p><p class=\"rationale-table-title\"><b>Prevention of hypokalemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium-rich foods (bananas, potatoes, legumes, tomatoes) for clients with normal kidneys; no misuse of laxatives</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium measurement in clients who take diuretics or have persistent vomiting or diarrhea</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">ECG in moderate or severe hypokalemia, to detect arrhythmias</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Sort each condition: lost, shifted or not eaten. Destroyed cells and failed kidneys always mean high potassium.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypokalemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypokalemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypokalemia and hyperkalemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000024",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 24,
+    "outcome": "Hypocalcemia and hypercalcemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 24: Causes of hypocalcemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements are correct? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Hypomagnesemia can cause hypocalcemia.",
+            "correct": true
+          },
+          {
+            "text": "In acute pancreatitis, calcium binds to fatty acids in the necrotic tissue.",
+            "correct": true
+          },
+          {
+            "text": "Alkalosis increases the ionized calcium level.",
+            "correct": false
+          },
+          {
+            "text": "Hypoparathyroidism lowers the release of calcium from bone.",
+            "correct": true
+          },
+          {
+            "text": "A low albumin level always causes tetany.",
+            "correct": false
+          },
+          {
+            "text": "In chronic kidney disease, less active vitamin D is produced.",
+            "correct": true
+          }
+        ],
+        "preamble": "The student nurse is studying the causes and pathogenesis of hypocalcemia.",
+        "explanation": "<p>About half of the serum calcium is <b>ionized</b> (active), and most of the rest is bound to albumin. PTH and active vitamin D raise the calcium level through the <b>bone, kidney and bowel</b>.</p><p><b>Correct</b></p><ul><li>(Option 1) Low magnesium reduces the release and the effect of PTH.</li><li>(Option 2) Calcium soaps form (saponification).</li><li>(Option 4) Parathyroid hormone (PTH) is missing, so the kidneys also lose calcium.</li><li>(Option 6) The bowel absorbs less calcium, and the retained phosphate binds calcium.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) Albumin binds more calcium, so the ionized level <b>falls</b>. This explains tetany in hyperventilation.</li><li>(Option 5) Only the <b>total</b> calcium is low. The ionized calcium, which is the active form, is normal.</li></ul><p class=\"rationale-table-title\"><b>What raises the calcium level?</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Organ</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Parathyroid hormone (PTH)</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Active vitamin D</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bone</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Releases calcium and phosphate</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Supports the release</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Kidney</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Keeps calcium, excretes phosphate, activates vitamin D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Keeps calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bowel</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Indirect, through vitamin D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Absorbs calcium</td></tr></tbody></table><p class=\"rationale-table-note\">Calcium and phosphate usually move in opposite directions.</p><p class=\"rationale-table-title\"><b>Prevention of hypocalcemia</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Enough calcium and vitamin D in the diet; vitamin D supplements for breastfed infants and for older adults</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Calcium measurement after thyroid or parathyroid surgery, in kidney disease and in malabsorption</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of laryngospasm, seizures and a long QT interval</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Ask which step fails: no PTH, no active vitamin D, no magnesium, or calcium that is bound.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypocalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypocalcemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

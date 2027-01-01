@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000025",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 25,
+    "outcome": "Hypocalcemia and hypercalcemia"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 25: Manifestations of hypercalcemia",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this result? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Confusion and lethargy",
+            "correct": true
+          },
+          {
+            "text": "Hyperactive reflexes with tetany",
+            "correct": false
+          },
+          {
+            "text": "Prolonged QT interval",
+            "correct": false
+          },
+          {
+            "text": "Polyuria and thirst",
+            "correct": true
+          },
+          {
+            "text": "Muscle weakness with decreased reflexes",
+            "correct": true
+          },
+          {
+            "text": "Diarrhea with abdominal cramps",
+            "correct": false
+          },
+          {
+            "text": "Constipation",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with multiple myeloma. The total calcium level is 3.4 mmol/L (reference range: 2.12–2.52 mmol/L).",
+        "explanation": "<p>Too much calcium makes nerves and muscles <b>slow</b>. Calcium also precipitates in the kidney and causes calculi. The loss of water through polyuria raises the calcium level further.</p><p><b>Correct</b></p><ul><li>(Option 1) The central nervous system is depressed.</li><li>(Option 4) Calcium reduces the effect of ADH on the kidney, and dehydration follows.</li><li>(Option 5) A high calcium level raises the threshold of nerve cells.</li><li>(Option 7) The smooth muscle of the bowel is less excitable.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) These suggest <b>hypocalcemia</b>.</li><li>(Option 3) The QT interval is <b>shortened</b>.</li><li>(Option 6) These are more typical of hypocalcemia or hyperkalemia. Hypercalcemia <b>slows</b> the bowel.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-sol.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-sol.svg\" alt=\"Flow chart: low calcium makes nerves excitable; high calcium makes them slow\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column.</figcaption></figure><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-caecg.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-caecg.svg\" alt=\"ECG beats with a short, a normal and a long QT interval\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Left panel: the QT interval is short.</figcaption></figure><p class=\"rationale-table-title\"><b>Hypercalcemia: bones, stones, groans, thrones and psychiatric overtones</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Word</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Bones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Bone pain, fractures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Stones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Renal calculi, flank pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Groans</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Nausea, constipation, abdominal pain</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Thrones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Polyuria</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Psychiatric overtones</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Depression, confusion, stupor, coma</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> High calcium = a sedative for nerves and muscles. Every option with excitement is incorrect.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/electrolyte-disorders/hypercalcemia\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Hypercalcemia</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Hypocalcemia and hypercalcemia). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

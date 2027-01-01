@@ -1,0 +1,57 @@
+{
+  "id": "standalone_1785080000032",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 32,
+    "outcome": "Metabolic alkalosis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 32: Manifestations of metabolic alkalosis",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this disorder? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Tingling in the fingers and toes",
+            "correct": true
+          },
+          {
+            "text": "A fruity odour of the breath",
+            "correct": false
+          },
+          {
+            "text": "Kussmaul respirations",
+            "correct": false
+          },
+          {
+            "text": "Slow, shallow respirations",
+            "correct": true
+          },
+          {
+            "text": "Muscle weakness with U waves on the electrocardiogram",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is assessing a client with severe metabolic alkalosis after several days of vomiting.",
+        "explanation": "<p>The findings come from three sources: the <b>alkalosis</b> itself (paresthesia, tetany, confusion), the <b>hypokalemia</b> (weakness, arrhythmias) and the <b>volume deficit</b> (orthostatic hypotension).</p><p><b>Correct</b></p><ul><li>(Option 1) More calcium binds to albumin, and the ionized calcium falls.</li><li>(Option 4) Hypoventilation retains carbon dioxide as compensation.</li><li>(Option 5) Hypokalemia often accompanies metabolic alkalosis.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) It suggests <b>ketoacidosis</b>.</li><li>(Option 3) They are typical of metabolic <b>acidosis</b>.</li></ul><p class=\"rationale-table-title\"><b>Three sources of the findings</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Source</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Mechanism</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Findings</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Ionized calcium falls</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Paresthesia, cramps, tetany, seizures</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Hypokalemia</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Potassium enters the cells and is lost in the urine</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Weakness, ileus, U waves, arrhythmias</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Volume deficit</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Loss of gastric fluid</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, orthostatic hypotension</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Compensation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hypoventilation</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Slow, shallow respirations, risk of hypoxemia</td></tr></tbody></table><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-malk.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-malk.svg\" alt=\"Flow chart: vomiting leads to loss of acid and volume, retention of bicarbonate, hypokalemia and hypoventilation\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">The last row shows two consequences at the bedside.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Alkalosis behaves like hypocalcemia, with tingling and tetany. Look for hypokalemia as well.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Metabolic Alkalosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Metabolic alkalosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

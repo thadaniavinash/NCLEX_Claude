@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000007",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 7,
+    "outcome": "Extracellular fluid volume deficit"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 7: Causes of extracellular fluid volume deficit",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following clients are at increased risk? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "A client with acute pancreatitis and ascites",
+            "correct": true
+          },
+          {
+            "text": "A client with heart failure",
+            "correct": false
+          },
+          {
+            "text": "A client with nephrotic syndrome and weight gain",
+            "correct": false
+          },
+          {
+            "text": "A client with adrenal insufficiency",
+            "correct": true
+          },
+          {
+            "text": "A client with burns over 30% of the body",
+            "correct": true
+          },
+          {
+            "text": "A client with diabetic ketoacidosis",
+            "correct": true
+          }
+        ],
+        "preamble": "The nurse is identifying clients with an increased risk of extracellular fluid volume deficit.",
+        "explanation": "<p>Fluid can leave by five routes: <b>gastrointestinal tract, kidney, skin, blood loss and third space</b>. In third spacing, the body weight may stay the same or rise, although the circulating volume is low.</p><p><b>Correct</b></p><ul><li>(Option 1) Fluid moves into a third space, where it cannot support the circulation.</li><li>(Option 4) The lack of aldosterone causes loss of sodium in the urine.</li><li>(Option 5) Plasma leaks through the damaged capillaries, and water evaporates from the wounds.</li><li>(Option 6) Glucose in the urine draws water and sodium with it (osmotic diuresis).</li></ul><p><b>Incorrect</b></p><ul><li>(Option 2) The kidneys retain sodium and water, so the risk is fluid <b>excess</b>.</li><li>(Option 3) The total extracellular fluid is <b>increased</b>.</li></ul><p class=\"rationale-table-title\"><b>Prevention of fluid volume deficit</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Level</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Examples</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Primary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Oral rehydration at the start of vomiting or diarrhea; fluids during heat and exercise; rotavirus vaccine for infants</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Secondary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Daily weight, intake and output, and orthostatic blood pressure in clients at risk</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Tertiary</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Early recognition of hypovolemic shock and acute kidney injury</td></tr></tbody></table><p class=\"rationale-table-title\"><b>Where the fluid goes: DRAINS</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">D</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Diarrhea</b><br>And vomiting, fistulas</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">R</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Renal loss</b><br>Diuretics, adrenal insufficiency, ketoacidosis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">A</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Accidents</b><br>Trauma with hemorrhage</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Integument</b><br>Burns, heavy sweating</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Not in the vessels</b><br>Third spacing: ascites, peritonitis, pancreatitis</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #8a5200; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">S</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #fdf3e0; color: #1e293b; text-align: left; vertical-align: top;\"><b>Severe lack of intake</b><br>Of salt and water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Do not count only what leaves the body. Fluid in the peritoneum is also lost for the circulation.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/volume-depletion\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Volume Depletion</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Extracellular fluid volume deficit). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

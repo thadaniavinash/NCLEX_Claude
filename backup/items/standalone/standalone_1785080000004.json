@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000004",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 4,
+    "outcome": "Movement of fluids and electrolytes between the compartments"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 4: Capillary and interstitial pressures",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following changes promote the movement of fluid <b>out</b> of the capillaries? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Leakage of protein into the interstitial space",
+            "correct": true
+          },
+          {
+            "text": "A rise in capillary hydrostatic pressure",
+            "correct": true
+          },
+          {
+            "text": "A rise in capillary osmotic pressure",
+            "correct": false
+          },
+          {
+            "text": "A fall in the plasma albumin level",
+            "correct": true
+          },
+          {
+            "text": "A rise in interstitial hydrostatic pressure",
+            "correct": false
+          },
+          {
+            "text": "A fall in venous pressure",
+            "correct": false
+          }
+        ],
+        "preamble": "The student nurse is studying the forces that move fluid between the capillaries and the interstitial space.",
+        "explanation": "<p>At the arterial end, hydrostatic pressure is higher than osmotic pressure, and fluid leaves. At the venous end, the relation is reversed, and most fluid returns. The <b>lymph vessels</b> collect the rest.</p><p><b>Correct</b></p><ul><li>(Option 1) The protein pulls fluid into the tissue.</li><li>(Option 2) The blood pushes more fluid through the wall.</li><li>(Option 4) Less osmotic pull holds the fluid in the vessel.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) It pulls fluid <b>into</b> the capillary.</li><li>(Option 5) The tissue pushes fluid back <b>into</b> the capillary.</li><li>(Option 6) The hydrostatic pressure falls, so <b>less</b> fluid leaves.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-starling.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-starling.svg\" alt=\"Capillary with arrows for four pressures and a lymph vessel\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compare arrow 1 with arrow 2. The balance of these two decides the direction.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Translate the words: hydrostatic = push, osmotic = pull. Then ask on which side of the wall the force acts.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Edema</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Movement of fluids and electrolytes between the compartments). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

@@ -1,0 +1,61 @@
+{
+  "id": "standalone_1785080000028",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 28,
+    "outcome": "Regulation of acid-base homeostasis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 28: Compensation",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following statements should the nurse include? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The kidneys compensate for hyperventilation by retaining bicarbonate.",
+            "correct": false
+          },
+          {
+            "text": "Compensation usually makes the pH overshoot to the opposite side.",
+            "correct": false
+          },
+          {
+            "text": "Compensation moves the pH toward normal but does not remove the cause.",
+            "correct": true
+          },
+          {
+            "text": "In metabolic acidosis, the lungs compensate with hyperventilation.",
+            "correct": true
+          },
+          {
+            "text": "In chronic respiratory acidosis, the kidneys retain bicarbonate.",
+            "correct": true
+          },
+          {
+            "text": "In metabolic alkalosis, the client compensates with rapid, deep breathing.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is explaining compensation in acid-base disorders to a nursing student.",
+        "explanation": "<p>The system that is <b>not</b> the cause compensates. A respiratory disorder is compensated by the kidneys, and a metabolic disorder by the lungs. Compensation moves PCO₂ and bicarbonate in the <b>same direction</b>.</p><p><b>Correct</b></p><ul><li>(Option 3) The disorder persists until the cause is corrected.</li><li>(Option 4) Less carbon dioxide means less carbonic acid.</li><li>(Option 5) Renal compensation needs about 3 to 5 days.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) They <b>excrete</b> bicarbonate in respiratory alkalosis.</li><li>(Option 2) Compensation <b>never overshoots</b>. An overshoot suggests a second disorder.</li><li>(Option 6) The client breathes more <b>slowly or less deeply</b> and retains carbon dioxide. The need for oxygen limits this response.</li></ul><p class=\"rationale-table-title\"><b>Primary change and compensation</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Disorder</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">pH</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Primary change</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Compensation</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic acidosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↓ (hyperventilation)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Metabolic alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↑ (hypoventilation)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory acidosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↑ (kidneys, days)</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory alkalosis</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">↑</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">PCO₂ ↓</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">HCO₃⁻ ↓ (kidneys, days)</td></tr></tbody></table><p class=\"rationale-table-note\">The two arrows in each row always point in the same direction.</p><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-balance.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-balance.svg\" alt=\"Scale with 20 parts bicarbonate and 1 part carbonic acid\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Compensation restores the ratio, not the amounts.</figcaption></figure><p class=\"rationale-strategy\"><b>Exam strategy:</b> Read the last two columns of the table. If one goes up, the other must go up as well.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/acid-base-disorders\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Acid-Base Disorders</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Regulation of acid-base homeostasis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

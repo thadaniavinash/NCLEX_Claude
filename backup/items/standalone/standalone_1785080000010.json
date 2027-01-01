@@ -1,0 +1,67 @@
+{
+  "id": "standalone_1785080000010",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 10,
+    "outcome": "Clinical dehydration"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 10: Clinical dehydration",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following conclusions do the findings and the laboratory results support? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "The client has retained too much sodium and water.",
+            "correct": false
+          },
+          {
+            "text": "The high hematocrit results from a loss of plasma water.",
+            "correct": true
+          },
+          {
+            "text": "The client has lost more water than sodium.",
+            "correct": true
+          },
+          {
+            "text": "Water has moved out of the cells.",
+            "correct": true
+          },
+          {
+            "text": "The confusion may be caused by shrinkage of brain cells.",
+            "correct": true
+          },
+          {
+            "text": "The serum is diluted by an excess of antidiuretic hormone.",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is caring for an 84-year-old client with fever and a low fluid intake. The client is confused and has dry mucous membranes.",
+        "explanation": "<p>Clinical dehydration is a <b>combination</b>: a deficit of extracellular volume <b>and</b> hypernatremia. Both the vessels and the cells lose fluid. Therefore, the client has manifestations of hypovolemia and of brain cell shrinkage.</p><p><b>Correct</b></p><ul><li>(Option 2) This is hemoconcentration. The number of red blood cells has not increased.</li><li>(Option 3) The sodium level and the serum osmolality are high.</li><li>(Option 4) The extracellular fluid is hypertonic and draws water from the cells.</li><li>(Option 5) The brain is sensitive to changes in osmolality.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) This would cause edema and weight gain, and the hematocrit would be low.</li><li>(Option 6) In this case, the sodium level and the osmolality would be <b>low</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-tanks.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-tanks.svg\" alt=\"Extracellular and intracellular fluid levels in four states: normal, volume deficit, dehydration, volume excess\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Third panel: both compartments shrink.</figcaption></figure><p class=\"rationale-table-title\"><b>Two problems that are often confused</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\"></th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Volume deficit alone</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Clinical dehydration</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Lost</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Salt and water in proportion</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">More water than salt</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Serum sodium</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Usually normal (can be low)</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Cells</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Unchanged</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Shrink</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Typical findings</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Tachycardia, orthostatic hypotension</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The same, with thirst, confusion and dry mucous membranes</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Example</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Hemorrhage</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Fever without enough water</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> The sodium level decides. A volume deficit with a high sodium level = clinical dehydration.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/fluid-metabolism/water-and-sodium-balance\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Water and Sodium Balance</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Result</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Sodium (Na)</b><br>136–146 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">156 mmol/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Osmolality, serum</b><br>275–295 mmol/kg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">328 mmol/kg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Hematocrit (Hct)</b><br>Female: 0.35–0.45 L/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">0.52 L/L</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Urea</b><br>2.1–8.0 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">14.6 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Clinical dehydration). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}

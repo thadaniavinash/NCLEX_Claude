@@ -1,0 +1,65 @@
+{
+  "id": "standalone_1785080000035",
+  "set": {
+    "id": "set_1021_u8_sata",
+    "order": 35,
+    "outcome": "Respiratory alkalosis"
+  },
+  "unit": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "draft": true,
+  "title": "Unit 8 SATA 35: Manifestations of respiratory alkalosis",
+  "topic": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Which of the following findings would be consistent with this disorder? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Rapid, deep respirations",
+            "correct": true
+          },
+          {
+            "text": "Tingling around the mouth and in the hands",
+            "correct": true
+          },
+          {
+            "text": "Bradypnea with pinpoint pupils",
+            "correct": false
+          },
+          {
+            "text": "Carpopedal spasm",
+            "correct": true
+          },
+          {
+            "text": "Decreased neuromuscular excitability",
+            "correct": false
+          },
+          {
+            "text": "Light-headedness",
+            "correct": true
+          },
+          {
+            "text": "Warm, flushed skin with asterixis",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is assessing a client with acute respiratory alkalosis due to a panic attack.",
+        "explanation": "<p>In respiratory alkalosis, the lungs <b>remove too much carbon dioxide</b>. Cerebral blood flow falls, and nerves become excitable. The chronic form usually causes no symptoms, because the kidneys excrete bicarbonate.</p><p><b>Correct</b></p><ul><li>(Option 1) Hyperventilation is the cause of the disorder and not a compensation.</li><li>(Option 2) The ionized calcium level falls.</li><li>(Option 4) This is tetany due to low ionized calcium.</li><li>(Option 6) A low carbon dioxide level constricts the cerebral vessels.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 3) These suggest opioid toxicity, which causes respiratory <b>acidosis</b>.</li><li>(Option 5) The excitability is <b>increased</b>.</li><li>(Option 7) These suggest <b>hypercapnia</b>.</li></ul><figure style=\"margin: 12px 0; text-align: center;\"><a href=\"files/rationale/sata8-vent.svg\" target=\"_blank\" rel=\"noopener\"><img src=\"files/rationale/sata8-vent.svg\" alt=\"Flow chart: hypoventilation leads to respiratory acidosis, hyperventilation to respiratory alkalosis\" style=\"max-width: 100%; height: auto; border: 1px solid #e2e8f0; border-radius: 6px;\"></a><figcaption style=\"font-size: 12px; color: #64748b; margin-top: 4px; text-align: left;\">Follow the right column.</figcaption></figure><p class=\"rationale-table-title\"><b>Respiratory alkalosis: TINGLE</b></p><table class=\"rationale-table\"><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">T</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Tachypnea</b><br>The cause</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">I</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Ionized calcium falls</b><br>Albumin binds more calcium</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">N</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Numbness</b><br>Mouth, fingers</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">G</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Giddiness</b><br>Cerebral vasoconstriction</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">L</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Low PCO₂</b><br>High pH</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #1d5f9e; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700; font-size: 18px; text-align: center; vertical-align: middle; width: 48px;\">E</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #e8f2fb; color: #1e293b; text-align: left; vertical-align: top;\"><b>Excitable muscles</b><br>Cramps, carpopedal spasm</td></tr></tbody></table><p class=\"rationale-strategy\"><b>Exam strategy:</b> Alkalosis of any kind lowers ionized calcium. Therefore, tingling and spasm fit every form of alkalosis.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/respiratory-alkalosis\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Respiratory Alkalosis</a></p>"
+      },
+      "leftContent": {
+        "tabs": [],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 8 (Fluid, Electrolytes, and Acid-Base Imbalances)",
+  "description": "",
+  "authorReview": {
+    "note": "New question for the NURS 1021 Unit 8 SATA set (learning outcome: Respiratory alkalosis). Please check the stem, the answer key and the rationale.",
+    "flaggedAt": "2027-01-02T23:00:00.000Z"
+  },
+  "isStandalone": true
+}
