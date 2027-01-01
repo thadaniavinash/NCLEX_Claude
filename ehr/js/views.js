@@ -43,17 +43,29 @@ function nowDay() { return clock.scenario.timePoints[clock.tp].day; }
 function when(e) { return escapeHTML(fmtWhen(e, nowDay())); }
 function tpLabel(tp) { return `Day ${tp.day} · ${tp.time}`; }
 
+// The top bar of the pages outside a chart: the same on every site of the platform (js/site-bar.js).
+function siteTopHTML(sub, middle) {
+  return `<header class="ehr-top site-top"><a class="ehr-brand" href="${Platform.HOME}" title="Landing page: all apps"><span class="site-logo" aria-hidden="true">${SiteBar.LOGO}</span><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">${sub}</span></span></a>${middle || ''}<div class="site-top-actions" id="site-top-actions"></div></header>`;
+}
+function mountSiteBar() {
+  SiteBar.mount(document.getElementById('site-top-actions'), { app: 'ehr', author: isAdminLoggedIn || isLocalhost() });
+}
+
+// The author signed out in another tab: the page starts again as a student's.
+function onAuthorSignedOutElsewhere() { window.location.reload(); }
+
 function renderChartShell() {
   const s = clock.scenario;
   document.getElementById('app').innerHTML = `
     <button type="button" class="skip-link" id="ehr-skip">Skip to the chart</button>
     <header class="ehr-top">
       <a class="ehr-brand" href="./" title="All scenarios">
-        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="6" fill="#166da9"></rect><path d="M13 7v12M7 13h12" stroke="#fff" stroke-width="2.6" stroke-linecap="round"></path></svg>
+        <span class="site-logo" aria-hidden="true">${SiteBar.LOGO}</span>
         <span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR</span></span>
       </a>
       <div class="ehr-assignment">${escapeHTML(s.course)} · ${escapeHTML(s.title)} · ${escapeHTML(s.shift.label)}</div>
       <div class="ehr-clock" id="ehr-clock" aria-live="polite"></div>
+      ${isAdminLoggedIn ? `<a class="btn btn-on-dark" href="${SiteBar.studioUrl('ehr')}">Back to studio</a>` : ''}
     </header>
     <section class="ehr-banner" id="ehr-banner" aria-label="Patient"></section>
     <div class="ehr-body">

@@ -480,9 +480,9 @@ function addLabRefLinks(root) {
       link.href = url;
       link.target = '_blank';
       link.rel = 'noopener';
-      link.textContent = 'LabRef';
+      link.textContent = 'Lab values';
       link.title = 'Normal range, what results mean and nursing care (opens in a new tab)';
-      link.setAttribute('aria-label', `Look up ${name} in LabRef (opens in a new tab)`);
+      link.setAttribute('aria-label', `Lab values: look up ${name} (opens in a new tab)`);
       // Right after the name: before the line break that starts the range, else after the bold name.
       const br = (bold || cell).querySelector('br');
       if (br) br.before(' ', link);

@@ -177,11 +177,12 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   /* ---------- Students: NCLEX practice site and EHR ---------- */
   // The app treats localhost as the author's computer; for a student's view, say it is not.
   const student = await newPage({ viewport: { width: 1300, height: 900 } });
-  await student.route(/js\/(session-builder|data|dashboard|auth|main|state|utils|progress|account|config)\.js/, async r => {
+  const notLocal = where => where.route(/js\/(session-builder|data|dashboard|auth|main|state|utils|progress|account|config)\.js/, async r => {
     const res = await r.fetch();
     const body = (await res.text()).replace(/(function (?:isLocalServerHost|isLocalhost)\(\) \{)/, '$1 return false;');
     await r.fulfill({ response: res, body });
   });
+  await notLocal(student);
   const nclexOpen = async () => { await student.goto(`${BASE}/index.html?page=practise&t=${Math.random()}`); await student.waitForFunction(() => typeof routerStarted !== 'undefined' && routerStarted && document.querySelector('.view.active')); return student.evaluate(() => document.querySelector('.view.active').id); };
   settings(() => {});
   check('NCLEX prep on: Practise is open', await nclexOpen() === 'student-view');
@@ -285,6 +286,67 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
     await student.waitForSelector('#code');
     check('the old labs home page leads to the landing page', new URL(student.url()).pathname === '/');
   }
+
+  /* ---------- One sign-in, and the Apps menu (js/site-bar.js) ---------- */
+  settings(off('values', 'ehr'));
+  const menuOf = async p => { await p.waitForTimeout(700); return p.$$eval('.sb-menu a span:first-child', l => l.map(x => x.firstChild.textContent)).then(l => l.join()); };
+  await student.goto(`${BASE}/index.html?t=menu`);
+  check('student: the Apps menu lists the apps switched on, and no studio', await menuOf(student) === 'Home,NCLEX prep,Virtual labs', await menuOf(student));
+  check('student: nothing about a sign-in is stored', await student.evaluate(() => !localStorage.getItem('cjl_author_here') && !sessionStorage.getItem('nclex_admin_session')));
+  settings(off('labs', 'values', 'ehr'));
+  await student.goto(`${BASE}/index.html?t=menu2`);
+  check('student: no menu when there is nothing to choose', await menuOf(student) === '' && !(await student.$('.sb')));
+
+  const studio = await newPage({ viewport: { width: 1300, height: 900 } });
+  const ctx = studio.context();
+  await notLocal(ctx);
+  const tab = async url => { const p = await ctx.newPage(); p.on('pageerror', x => errors.push(`${p.url()}: ${x.message}`)); await p.goto(url); await p.waitForTimeout(900); return p; };
+  const waitingTab = await tab(`${BASE}/index.html?studio`);
+  check('studio signed out: the sign-in page', await waitingTab.isVisible('#signin-form'));
+  await studio.goto(`${BASE}/index.html?studio`);
+  await studio.fill('#signin-email', 'admin@example.com');
+  await studio.fill('#signin-password', 'secret');
+  await studio.click('#signin-form button[type=submit]');
+  await studio.waitForSelector('#overview-view.active');
+  check('signing in once also signs in the other open tab', await waitingTab.waitForSelector('#overview-view.active').then(() => true, () => false));
+  check('studio: the menu lists every app, and marks those switched off', (await studio.$$('.sb-menu a')).length === 6 && (await studio.$$('.sb-off')).length === 3);
+  const ehrTab = await tab(`${BASE}/ehr/`);
+  check('a new tab of another app is signed in', await ehrTab.evaluate(() => isAdminLoggedIn) && /Back to studio/.test(await ehrTab.textContent('#site-top-actions')));
+  check('no tokens outside the tabs', await ehrTab.evaluate(() => !Object.values({ ...localStorage }).some(v => v.includes('admin-token'))));
+  const renewed = await studio.evaluate(async () => { authSession.expires_at = Date.now() - 1; return !!(await getAdminAccessToken()); });
+  await studio.waitForTimeout(200);
+  check('a renewed sign-in reaches the other tabs', renewed && await ehrTab.evaluate(() => authSession.expires_at) === await studio.evaluate(() => authSession.expires_at));
+  if (ROOT) {
+    const rootStudio = await tab(`${ROOT}/NCLEX_Claude/index.html?studio`);
+    await rootStudio.fill('#signin-email', 'admin@example.com');
+    await rootStudio.fill('#signin-password', 'secret');
+    await rootStudio.click('#signin-form button[type=submit]');
+    await rootStudio.waitForSelector('#overview-view.active');
+    for (const [path, page] of [['/', 'access'], ['/anatomy-physiology-virtual-labs/labs/index.html', 'labs'], ['/anatomy-physiology-virtual-labs/chapters/chapter-19/lab-01/', 'labs'], ['/anatomy-physiology-virtual-labs/lab-values/', 'values']]) {
+      const p = await tab(`${ROOT}${path}`);
+      const href = await p.getAttribute('.sb a:has-text("Back to studio")', 'href').catch(() => '');
+      check(`author on ${path}: back to the studio's ${page} page`, href && href.endsWith(`?studio&page=${page}`), href);
+      if (/labs\/index/.test(path)) check('author: the list of labs shows although it is switched off', (await p.$$('.pl-chapter')).length > 0 && /Only you see this/.test(await p.textContent('main')));
+      if (/values/.test(path)) check('author: lab values show although they are switched off', await p.isVisible('#q'));
+      await p.close();
+    }
+    const jump = await tab(`${ROOT}/NCLEX_Claude/ehr/`);
+    await jump.click('.sb a:has-text("Back to studio")');
+    await jump.waitForSelector('#ehr-view.active');
+    check('Back to studio opens the EHR page of the studio, signed in', true);
+    await jump.click('[data-student-view]');
+    await jump.waitForSelector('#join-form');
+    check('View as student goes back to the EHR, still signed in', await jump.evaluate(() => isAdminLoggedIn));
+    await jump.close();
+    await student.goto(`${ROOT}/anatomy-physiology-virtual-labs/chapters/chapter-19/lab-01/`);
+    await student.waitForTimeout(700);
+    check('student in a lab: no studio link; the logo leads to the landing page', !/studio/i.test(await student.textContent('.pl-topbar')) && await student.getAttribute('.pl-brand', 'href') === '/');
+  }
+  await studio.click('#account-btn');
+  await studio.click('[data-account-action="signout"]');
+  await waitingTab.waitForSelector('#signin-view.active');
+  await ehrTab.waitForTimeout(900);
+  check('signing out signs out every tab', !(await ehrTab.evaluate(() => isAdminLoggedIn)) && !(await ehrTab.$('.sb a:has-text("Back to studio")')));
 
   check('no page errors', errors.length === 0, errors.join(' | '));
   await browser.close();

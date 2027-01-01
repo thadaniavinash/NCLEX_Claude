@@ -221,7 +221,7 @@ class PdfDoc {
     objs[catalog - 1] = `<< /Type /Catalog /Pages ${pagesObj} 0 R${names.length ? ` /Names << /EmbeddedFiles << /Names [${names.join(' ')}] >> >>` : ''} >>`;
     const d = new Date();
     const pad = v => String(v).padStart(2, '0');
-    const info = add(`<< /Title ${pdfString(pdfWinAnsi(this.title))} /Producer (Clinical Judgment Lab) /CreationDate (D:${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}${pad(d.getUTCSeconds())}Z) >>`);
+    const info = add(`<< /Title ${pdfString(pdfWinAnsi(this.title))} /Producer (Virtual Experiential Learning for Nurses) /CreationDate (D:${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}${pad(d.getUTCSeconds())}Z) >>`);
     let out = '%PDF-1.7\n%\xE2\xE3\xCF\xD3\n';
     const offsets = [];
     objs.forEach((body, i) => { offsets.push(out.length); out += `${i + 1} 0 obj\n${body}\nendobj\n`; });

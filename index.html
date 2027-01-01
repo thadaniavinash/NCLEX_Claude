@@ -15,14 +15,14 @@
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script>
-  <title>Clinical Judgment Lab · NCLEX-RN® case study practice</title>
+  <title>NCLEX prep · Virtual Experiential Learning for Nurses</title>
   <meta name="description" content="Free unfolding case studies and stand-alone questions for NCLEX-RN® preparation, with a rationale for every answer.">
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="style.css?v=20270101223109">
+  <link rel="stylesheet" href="style.css?v=20270101225025">
 </head>
 <body>
 
@@ -32,11 +32,11 @@
   <div id="app-shell" class="app-shell" data-area="student">
     <button type="button" class="skip-link" id="skip-link">Skip to the page</button>
     <header class="app-topbar">
-      <a class="app-brand" href="./" data-brand-home>
-        <span class="app-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span>
+      <a class="app-brand" href="/" data-platform-home title="Landing page: all apps">
+        <span class="app-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.6 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.4 3.4 4.2 6.7-.4 1.1-1.1 2.2-2 3.2"/><path d="M3.5 12.5h4l1.6-3 2.4 6 1.6-3h3"/></svg></span>
         <span class="app-brand-text">
-          <span class="app-brand-name" data-app-name>Clinical Judgment Lab</span>
-          <span class="app-brand-area"><span class="student-only" data-app-tagline>NCLEX-RN® case study practice</span><span class="studio-only">Authoring studio</span></span>
+          <span class="app-brand-name" data-app-name>Virtual Experiential Learning for Nurses</span>
+          <span class="app-brand-area"><span class="student-only">NCLEX prep</span><span class="studio-only">Authoring studio</span></span>
         </span>
       </a>
       <div class="app-topbar-actions">
@@ -44,8 +44,10 @@
           <span class="status-dot-pulse"></span>
           <span class="save-status-text">Checking…</span>
         </span>
-        <!-- Between the two sites: the studio's "Practice site", and "Back to studio" while the author previews it. -->
-        <button type="button" class="app-topbar-link studio-only" data-nav-to="home"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>Practice site</span></button>
+        <div id="apps-menu"></div>
+        <!-- The "Apps" menu of every site (js/site-bar.js) is added here; then the studio's "View as student" (the app the
+             studio page manages, as students see it) and "Back to studio" on the student pages. -->
+        <button type="button" class="app-topbar-link studio-only" data-student-view><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg><span>View as student</span></button>
         <button type="button" class="app-topbar-link student-only hidden" id="topbar-studio-link" data-nav-to="overview"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span>Back to studio</span></button>
         <!-- The person using the site: Guest today (progress kept in this browser), the author when signed in,
              a student once accounts exist. Menu built by js/account.js. -->
@@ -58,7 +60,7 @@
           <div id="account-menu" class="account-menu hidden" role="menu" aria-labelledby="account-btn">
             <div class="account-menu-head" id="account-menu-head"></div>
             <button type="button" role="menuitem" data-account-action="progress" class="student-only">My progress</button>
-            <button type="button" role="menuitem" data-account-action="home" class="studio-only">Practice site</button>
+            <button type="button" role="menuitem" data-account-action="home" class="studio-only">View as student</button>
             <button type="button" role="menuitem" data-account-action="studio" class="student-only">Authoring studio</button>
             <button type="button" role="menuitem" data-theme-toggle data-account-theme>Dark theme</button>
             <div class="account-menu-sep" role="separator"></div>
@@ -88,7 +90,7 @@
       <!-- The studio is reached only by its own link (?author=1); students see no way in. -->
       <p class="app-sidebar-note student-only">Free practice for nursing students. Nothing to install.</p>
       <div class="app-sidebar-foot studio-only">
-        <button id="author-to-student-btn" type="button" class="app-nav-link studio-only"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Practice site</span></button>
+        <button id="author-to-student-btn" type="button" class="app-nav-link studio-only"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>View as student</span></button>
       </div>
     </nav>
 
@@ -659,7 +661,7 @@
         </div>
       </div>
       <footer class="home-foot">
-        <p><strong data-app-name>Clinical Judgment Lab</strong> · <span data-app-tagline>NCLEX-RN® case study practice</span> · free for nursing students</p>
+        <p><strong data-app-name>Virtual Experiential Learning for Nurses</strong> · <span data-app-tagline>NCLEX-RN® case study practice</span> · free for nursing students</p>
         <p class="home-tm" data-trademark></p>
       </footer>
     </div>
@@ -1359,7 +1361,7 @@
        will use this page too, with an emailed code instead of a password. -->
   <div id="signin-view" class="view signin-page">
     <aside class="signin-side">
-      <a class="signin-brand" href="./" data-brand-home><span class="app-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg></span><span data-app-name>Clinical Judgment Lab</span></a>
+      <a class="signin-brand" href="/" data-platform-home title="Landing page: all apps"><span class="app-logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.2-9.3C1.6 7.9 3.6 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.4 0 5.4 3.4 4.2 6.7-.4 1.1-1.1 2.2-2 3.2"/><path d="M3.5 12.5h4l1.6-3 2.4 6 1.6-3h3"/></svg></span><span data-app-name>Virtual Experiential Learning for Nurses</span></a>
       <div class="signin-side-main">
         <h2>Authoring studio</h2>
         <p>Write, review and share unfolding case studies and stand-alone questions.</p>
@@ -1384,7 +1386,7 @@
           </div>
           <p id="signin-error" class="signin-msg error hidden" role="alert"></p>
           <button type="submit" class="app-btn primary signin-submit">Sign in</button>
-          <p class="signin-foot">Not an author? <a href="./" data-brand-home>Go to the practice site</a></p>
+          <p class="signin-foot">Not an author? <a href="./" data-brand-home>Go to NCLEX prep</a></p>
         </form>
 
         <form id="reset-request-form" class="signin-form hidden" novalidate>
@@ -1494,49 +1496,50 @@
   <div id="toast-container" class="toast-container" role="status" aria-live="polite"></div>
 
   <!-- JS Dependencies -->
-  <script src="cases-data.js?v=20270101223109"></script>
-  <script src="js/platform.js?v=20270101223109"></script>
-  <script src="js/state.js?v=20270101223109"></script>
-  <script src="js/utils.js?v=20270101223109"></script>
-  <script src="js/a11y.js?v=20270101223109"></script>
-  <script src="js/data.js?v=20270101223109"></script>
-  <script src="js/auth.js?v=20270101223109"></script>
-  <script src="js/dashboard.js?v=20270101223109"></script>
-  <script src="js/session-builder.js?v=20270101223109"></script>
-  <script src="js/rich-text.js?v=20270101223109"></script>
-  <script src="js/table-tools.js?v=20270101223109"></script>
-  <script src="js/figure-kit.js?v=20270101223109"></script>
-  <script src="js/figure-editor.js?v=20270101223109"></script>
-  <script src="js/lab-ranges.js?v=20270101223109"></script>
-  <script src="js/notes-editor.js?v=20270101223109"></script>
-  <script src="js/cloze-editor.js?v=20270101223109"></script>
-  <script src="js/chart-continuity.js?v=20270101223109"></script>
-  <script src="js/editor-preview.js?v=20270101223109"></script>
-  <script src="js/embed-checkpoint.js?v=20270101223109"></script>
-  <script src="js/highlight-editor.js?v=20270101223109"></script>
-  <script src="js/editor-header.js?v=20270101223109"></script>
-  <script src="js/editor.js?v=20270101223109"></script>
-  <script src="js/player.js?v=20270101223109"></script>
-  <script src="js/scoring.js?v=20270101223109"></script>
-  <script src="js/exam-timer.js?v=20270101223109"></script>
-  <script src="js/report-problem.js?v=20270101223109"></script>
-  <script src="js/results.js?v=20270101223109"></script>
-  <script src="js/progress.js?v=20270101223109"></script>
-  <script src="js/attempts.js?v=20270101223109"></script>
-  <script src="js/short-codes.js?v=20270101223109"></script>
-  <script src="js/question-sets.js?v=20270101223109"></script>
-  <script src="js/share-link.js?v=20270101223109"></script>
-  <script src="js/account.js?v=20270101223109"></script>
-  <script src="js/home.js?v=20270101223109"></script>
-  <script src="js/overview.js?v=20270101223109"></script>
-  <script src="js/compare.js?v=20270101223109"></script>
-  <script src="js/content-checks.js?v=20270101223109"></script>
-  <script src="js/review.js?v=20270101223109"></script>
-  <script src="js/ehr-studio.js?v=20270101223109"></script>
-  <script src="js/ehr-scenario-editor.js?v=20270101223109"></script>
-  <script src="js/student-access.js?v=20270101223109"></script>
-  <script src="js/calculator.js?v=20270101223109"></script>
-  <script src="js/router.js?v=20270101223109"></script>
-  <script src="js/main.js?v=20270101223109"></script>
+  <script src="cases-data.js?v=20270101225025"></script>
+  <script src="js/platform.js?v=20270101225025"></script>
+  <script src="js/site-bar.js?v=20270101225025"></script>
+  <script src="js/state.js?v=20270101225025"></script>
+  <script src="js/utils.js?v=20270101225025"></script>
+  <script src="js/a11y.js?v=20270101225025"></script>
+  <script src="js/data.js?v=20270101225025"></script>
+  <script src="js/auth.js?v=20270101225025"></script>
+  <script src="js/dashboard.js?v=20270101225025"></script>
+  <script src="js/session-builder.js?v=20270101225025"></script>
+  <script src="js/rich-text.js?v=20270101225025"></script>
+  <script src="js/table-tools.js?v=20270101225025"></script>
+  <script src="js/figure-kit.js?v=20270101225025"></script>
+  <script src="js/figure-editor.js?v=20270101225025"></script>
+  <script src="js/lab-ranges.js?v=20270101225025"></script>
+  <script src="js/notes-editor.js?v=20270101225025"></script>
+  <script src="js/cloze-editor.js?v=20270101225025"></script>
+  <script src="js/chart-continuity.js?v=20270101225025"></script>
+  <script src="js/editor-preview.js?v=20270101225025"></script>
+  <script src="js/embed-checkpoint.js?v=20270101225025"></script>
+  <script src="js/highlight-editor.js?v=20270101225025"></script>
+  <script src="js/editor-header.js?v=20270101225025"></script>
+  <script src="js/editor.js?v=20270101225025"></script>
+  <script src="js/player.js?v=20270101225025"></script>
+  <script src="js/scoring.js?v=20270101225025"></script>
+  <script src="js/exam-timer.js?v=20270101225025"></script>
+  <script src="js/report-problem.js?v=20270101225025"></script>
+  <script src="js/results.js?v=20270101225025"></script>
+  <script src="js/progress.js?v=20270101225025"></script>
+  <script src="js/attempts.js?v=20270101225025"></script>
+  <script src="js/short-codes.js?v=20270101225025"></script>
+  <script src="js/question-sets.js?v=20270101225025"></script>
+  <script src="js/share-link.js?v=20270101225025"></script>
+  <script src="js/account.js?v=20270101225025"></script>
+  <script src="js/home.js?v=20270101225025"></script>
+  <script src="js/overview.js?v=20270101225025"></script>
+  <script src="js/compare.js?v=20270101225025"></script>
+  <script src="js/content-checks.js?v=20270101225025"></script>
+  <script src="js/review.js?v=20270101225025"></script>
+  <script src="js/ehr-studio.js?v=20270101225025"></script>
+  <script src="js/ehr-scenario-editor.js?v=20270101225025"></script>
+  <script src="js/student-access.js?v=20270101225025"></script>
+  <script src="js/calculator.js?v=20270101225025"></script>
+  <script src="js/router.js?v=20270101225025"></script>
+  <script src="js/main.js?v=20270101225025"></script>
 </body>
 </html>

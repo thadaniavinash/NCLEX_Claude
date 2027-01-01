@@ -46,11 +46,8 @@ function renderInstructor() {
   const mode = getRunMode();
   const app = document.getElementById('app');
   app.innerHTML = `
-    <header class="ehr-top">
-      <a class="ehr-brand" href="./"><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR · instructor</span></span></a>
-      <div class="ehr-assignment">${escapeHTML(s.course)} · ${escapeHTML(s.title)}</div>
-      <span class="ehr-saved">${isAdminLoggedIn ? 'Signed in as an author' : isLocalhost() ? 'Local preview' : 'Not signed in'}</span>
-    </header>
+    ${siteTopHTML('Simulated EHR · instructor', `<div class="ehr-assignment">${escapeHTML(s.course)} · ${escapeHTML(s.title)}</div>
+      <span class="ehr-saved">${isAdminLoggedIn ? 'Signed in as an author' : isLocalhost() ? 'Local preview' : 'Not signed in'}</span>`)}
     <main class="page-narrow" id="ehr-main" tabindex="-1">
       <div class="ehr-page-head"><h1>Run this assignment</h1><span class="ehr-muted">${escapeHTML(s.summary || '')}</span></div>
       ${s.draft ? `<details class="notice notice-warn draft-note"><summary>This scenario is a draft${s.authorReview ? ' (notes to review)' : ''}</summary>${s.authorReview ? `<p>${escapeHTML(s.authorReview)}</p>` : ''}</details>` : ''}

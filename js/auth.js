@@ -2,17 +2,13 @@
    signed-in accounts listed in nclex_admins (supabase/002_admin_logins.sql), so this is
    what actually protects the question bank; the admin UI just reflects it. */
 
-const AUTH_STORAGE_KEY = 'nclex_admin_session';
+// Kept per tab and shared between the open tabs of every site on the platform: Platform.author (js/platform.js).
 let authSession = null; // { access_token, refresh_token, expires_at (ms), email }
 
 function storeAuthSession(session) {
   authSession = session;
-  try {
-    if (session) sessionStorage.setItem(AUTH_STORAGE_KEY, JSON.stringify(session));
-    else sessionStorage.removeItem(AUTH_STORAGE_KEY);
-  } catch (e) {
-    // Storage blocked: the session still lasts until the page is closed.
-  }
+  if (session) Platform.author.save(session);
+  else Platform.author.signOut();
 }
 
 function sessionFromTokenResponse(data) {
@@ -146,18 +142,36 @@ async function setNewPassword(session, password) {
   }
 }
 
-async function refreshAuthSession() {
-  if (!authSession || !authSession.refresh_token) return false;
-  try {
-    const res = await authFetch('token?grant_type=refresh_token', { refresh_token: authSession.refresh_token });
-    if (!res.ok) throw new Error(`refresh failed: ${res.status}`);
-    storeAuthSession(sessionFromTokenResponse(await res.json()));
-    return true;
-  } catch (e) {
-    storeAuthSession(null);
+// A refresh token works once, and the open tabs share it: they renew one at a time, and a tab first takes
+// over what another tab has already renewed.
+function refreshAuthSession() {
+  const run = async () => {
+    if (!authSession || !authSession.refresh_token) return false;
+    const takeOver = s => {
+      if (!s || !(s.expires_at > authSession.expires_at) || Date.now() > s.expires_at - 60 * 1000) return false;
+      storeAuthSession(s);
+      return true;
+    };
+    if (takeOver(Platform.author.read()) || takeOver(await Platform.author.ask())) return true;
+    let res;
+    try {
+      res = await authFetch('token?grant_type=refresh_token', { refresh_token: authSession.refresh_token });
+    } catch (e) {
+      return false; // no connection: still signed in, the next try may work
+    }
+    if (res.ok) {
+      const email = authSession.email;
+      const session = sessionFromTokenResponse(await res.json());
+      storeAuthSession({ ...session, email: session.email || email });
+      return true;
+    }
+    if (res.status >= 500 || res.status === 429) return false;
+    authSession = null;
+    Platform.author.forget(); // this tab only; the other tabs may hold a newer one
     isAdminLoggedIn = false;
     return false;
-  }
+  };
+  return navigator.locks ? navigator.locks.request('cjl_author_renew', run) : run();
 }
 
 // A valid access token for saving, refreshed if it is about to expire; null when signed out.
@@ -174,13 +188,18 @@ async function signOutAdmin() {
   if (token) authFetch('logout', {}, token).catch(() => {});
 }
 
-// On page load: pick up a session from earlier in this browser tab.
+// On page load: pick up the session of this tab, or of another open tab.
 async function restoreAdminSession() {
-  try {
-    const raw = sessionStorage.getItem(AUTH_STORAGE_KEY);
-    authSession = raw ? JSON.parse(raw) : null;
-  } catch (e) {
-    authSession = null;
-  }
+  authSession = await Platform.author.find();
   isAdminLoggedIn = !!(await getAdminAccessToken());
 }
+
+// Signed out, or in, in another tab. Pages say what to do in onAuthorSignedOutElsewhere / onAuthorSignedInElsewhere.
+Platform.author.onChange(what => {
+  if (what === 'renewed') authSession = Platform.author.read();
+  else if (what === 'signed-out') {
+    authSession = null;
+    isAdminLoggedIn = false;
+    if (typeof onAuthorSignedOutElsewhere === 'function') onAuthorSignedOutElsewhere();
+  } else if (what === 'signed-in' && typeof onAuthorSignedInElsewhere === 'function') onAuthorSignedInElsewhere();
+});

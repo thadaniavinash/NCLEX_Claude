@@ -7,7 +7,7 @@ const SUPABASE_URL = 'https://wgnrcopjkylviiyllsgz.supabase.co';
 const SUPABASE_ANON_KEY = 'sb_publishable_yHZHAVA7OjJajQJfJ8zFAw_q2ld1l6M';
 let isAdminLoggedIn = false;
 
-const EHR_APP_NAME = 'Clinical Judgment Lab';
+const EHR_APP_NAME = Platform.NAME;
 const EHR_SITE_URL = 'https://thadaniavinash.github.io/NCLEX_Claude/ehr/';
 
 // Scenarios come from two places (see loadScenario in main.js):

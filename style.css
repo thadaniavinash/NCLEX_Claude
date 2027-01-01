@@ -6491,8 +6491,8 @@ html:not([data-theme="dark"]) #editor-view.with-preview .pane-left { border-bott
   }
 
   .app-topbar { min-height: 56px; padding: var(--space-2) var(--space-4); gap: var(--space-3); }
-  .app-brand-area { display: none; }
-  .app-brand-name { font-size: var(--fs-md); }
+  .app-brand .app-brand-name { display: none; }
+  .app-brand-area { font-family: var(--font-title); font-size: var(--fs-md); font-weight: 700; color: var(--brand-text-strong); white-space: nowrap; }
   .app-logo { width: 30px; height: 30px; }
   .account-btn { padding: 4px; }
   .account-text, .account-caret { display: none; }
@@ -6500,7 +6500,6 @@ html:not([data-theme="dark"]) #editor-view.with-preview .pane-left { border-bott
   .app-topbar-link { padding: 0 var(--space-2); }
   .app-nav-tag, .app-sidebar-note { display: none; }
   .app-topbar-actions { flex-shrink: 0; }
-  .app-brand-name { overflow: hidden; text-overflow: ellipsis; }
   /* The bank/save status shrinks to its coloured dot (the words stay in its tooltip and for screen readers). */
   .app-status > span:last-child {
     position: absolute;

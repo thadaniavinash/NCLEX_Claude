@@ -6,7 +6,7 @@ function initDashboardEvents() {
   if (downloadAll) downloadAll.addEventListener('click', downloadAllQuestionsJSON);
   const authorToStudentBtn = document.getElementById('author-to-student-btn');
   if (authorToStudentBtn) {
-    authorToStudentBtn.addEventListener('click', () => switchView('home'));
+    authorToStudentBtn.addEventListener('click', viewAsStudent);
   }
 
   const tabCases = document.getElementById('author-tab-cases');
@@ -584,6 +584,7 @@ function initAuthorTableSorting() {
 // Sign-in and sign-out themselves live in js/account.js (sign-in page, top-bar account menu).
 function applyAdminState() {
   renderAccountButton();
+  renderAppsMenu();
   renderDashboard();
   // Signing in or out changes whether Practise is open to this visitor and whether Home shows the preview note.
   const active = document.querySelector('.view.active');

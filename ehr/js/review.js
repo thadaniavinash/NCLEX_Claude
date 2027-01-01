@@ -90,19 +90,16 @@ function subScores(sub) {
 
 /* ---------- The page ---------- */
 function startReview() {
-  document.title = `Review submissions · ${EHR_APP_NAME}`;
+  document.title = `Review submissions · Simulated EHR · ${EHR_APP_NAME}`;
   renderReview([]);
 }
 
 function renderReview(problems) {
   const app = document.getElementById('app');
   app.innerHTML = `
-    <header class="ehr-top">
-      <a class="ehr-brand" href="./"><span><span class="ehr-brand-name">${EHR_APP_NAME}</span><span class="ehr-brand-sub">Simulated EHR · instructor</span></span></a>
-      <div class="ehr-assignment">Review submissions</div>
-      <span class="ehr-saved">Files stay on this computer</span>
-    </header>
+    ${siteTopHTML('Simulated EHR · instructor', '<span class="ehr-saved">Files stay on this computer</span>')}
     <main class="page-wide" id="ehr-main" tabindex="-1">${review.open >= 0 && review.subs[review.open] ? reviewDetailHTML(review.subs[review.open]) : reviewListHTML(problems)}</main>`;
+  mountSiteBar();
   const main = app.querySelector('#ehr-main');
   main.addEventListener('click', onReviewClick);
   main.addEventListener('change', onReviewChange);
