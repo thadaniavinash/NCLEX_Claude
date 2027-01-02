@@ -320,7 +320,7 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   await card('Virtual labs').getByRole('switch').click();
   await studio.waitForFunction(() => /Saved/.test(document.querySelector('#overview-apps .access-saved').textContent));
   check('Overview: the switch saves, and only that app changes', db.row.value.apps.filter(a => a.on).map(a => a.id).join() === 'nclex,labs' && /On for students/.test(await card('Virtual labs').textContent()));
-  await card('Simulated EHR').getByRole('button', { name: 'Share Simulated EHR' }).click();
+  await card('Simulated EHR').getByRole('button', { name: 'Share with Students: Simulated EHR' }).click();
   const shared = await studio.textContent('#share-dialog');
   check('Overview: Share gives the public address, and says when the app is off', shared.includes('thadaniavinash.github.io/NCLEX_Claude/ehr') && /off for students/.test(shared), shared.slice(0, 200));
   await studio.keyboard.press('Escape');

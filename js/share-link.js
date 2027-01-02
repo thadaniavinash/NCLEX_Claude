@@ -120,7 +120,7 @@ function openShareDialog(item, opts = {}) {
     <div class="share-dialog" role="dialog" aria-modal="true" aria-labelledby="share-title">
       <div class="share-head">
         <div>
-          <h2 id="share-title">Share with students</h2>
+          <h2 id="share-title">Share with Students</h2>
           <p class="share-item"><strong>${escapeHTML(d.title)}</strong> · ${escapeHTML(d.kind)}</p>
         </div>
         <button type="button" class="share-close" data-share-close aria-label="Close">&times;</button>

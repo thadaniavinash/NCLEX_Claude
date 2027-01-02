@@ -7349,11 +7349,13 @@ label.meta-chip::after { content: '\25BE'; font-size: 10px; opacity: .7; }
   .share-options { grid-template-columns: minmax(0, 1fr); }
 }
 
-/* Row actions: Edit, Launch/Preview, Share and ⋯ fit the table at 1440px with the sidebar */
+/* Row actions: Edit, Launch/Preview, Share with Students and ⋯ fit the table at 1440px with the sidebar */
 .author-actions-wrapper .btn-author-edit,
 .author-actions-wrapper .btn-author-launch,
 .author-actions-wrapper .btn-author-share { padding-left: 10px; padding-right: 10px; }
-.author-actions-wrapper { gap: 6px; }
+/* Edit, Launch and ⋯ on one line, "Share with Students" on the next: one long row would cover the other columns */
+.author-actions-wrapper { gap: 6px; flex-wrap: wrap; width: 176px; margin-left: auto; }
+.author-actions-wrapper .btn-author-share { order: 1; flex: 1 0 100%; justify-content: center; text-align: center; }
 
 /* Practise page while the portal is closed to students: only the signed-in author sees it */
 .portal-preview-note {
@@ -8441,3 +8443,8 @@ html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !impo
   .coverage-table th, .coverage-table td { padding-left: 4px; padding-right: 4px; white-space: normal; overflow-wrap: anywhere; }
   .coverage-table thead th { font-size: var(--fs-xs); }
 }
+@media (max-width: 760px) {
+  #values-view .access-row { flex-wrap: wrap; }
+  #values-view .access-row .access-main { flex-basis: 100%; }
+}
+.access-main span .ehrs-link { display: inline; min-height: 0; padding: 0; }

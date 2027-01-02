@@ -130,8 +130,8 @@ function drawAppsPanel() {
         <p class="app-card-sub" data-app-note="${a.id}">${escapeHTML(appPanelNote(a.id))}</p>
         <div class="overview-app-actions">
           <a class="app-btn small primary" href="${escapeHTML(SiteBar.appUrl(a.id))}" aria-label="Open ${name}">Open</a>
-          <button type="button" class="app-btn small" data-access="app-share" data-id="${a.id}" aria-label="Share ${name}">Share</button>
           <button type="button" class="app-btn small" data-nav-to="${APP_STUDIO_PAGES[a.id]}" aria-label="Manage ${name}">Manage</button>
+          <button type="button" class="app-btn small" data-access="app-share" data-id="${a.id}" aria-label="Share with Students: ${name}">Share with Students</button>
         </div>
       </article>`;
     }).join('')}</div>`;

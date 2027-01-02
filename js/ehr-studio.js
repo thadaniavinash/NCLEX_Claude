@@ -295,7 +295,7 @@ async function renderEhrScenarios() {
       <td>${ehrStatusTag(e)} ${draftNote}${e.replacesFile ? '<span class="ehrs-sub">Replaces the built-in file</span>' : ''}<span class="ehrs-sub">${edited}</span></td>
       <td class="ehrs-actions">
         <button type="button" class="app-btn small primary" data-ehr-action="edit" data-id="${ehrEsc(e.id)}">Edit</button>
-        <button type="button" class="app-btn small" data-ehr-action="share" data-id="${ehrEsc(e.id)}">Share</button>
+        <button type="button" class="app-btn small" data-ehr-action="share" data-id="${ehrEsc(e.id)}">Share with Students</button>
         <details class="ehrs-more"><summary class="app-btn small" aria-label="More actions for ${ehrEsc(s.title || e.id)}">⋯</summary>
           <div class="ehrs-menu" role="menu">
             <a role="menuitem" href="${ehrEsc(ehrSiteUrl(e.id))}" target="_blank" rel="noopener">Open in the EHR</a>

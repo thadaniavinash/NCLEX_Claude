@@ -315,7 +315,7 @@ function renderAuthorTable(kind) {
         <div class="author-scenario-title">${escapeHTML(title)}</div>
         <div class="author-scenario-desc">${escapeHTML(item.description || 'No description.')}</div>
         ${readinessReasons(item)}
-        <button type="button" tabindex="-1" class="author-scenario-id card-id-badge" data-id="${escapeHTML(item.id)}" title="Share with students: practice or exam link and QR code"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px; margin-right:3px;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>ID: ${escapeHTML(item.id)}</button>
+        <button type="button" tabindex="-1" class="author-scenario-id card-id-badge" data-id="${escapeHTML(item.id)}" title="Share with Students: practice or exam link and QR code"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" style="vertical-align:-1px; margin-right:3px;"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>ID: ${escapeHTML(item.id)}</button>
       </td>
       <td>${courseBadge}</td>
       <td>${unitBadge}</td>
@@ -326,7 +326,7 @@ function renderAuthorTable(kind) {
         <div class="author-actions-wrapper">
           ${editable ? `<button class="btn-author-edit" type="button" aria-label="Edit ${escapeHTML(title)}">Edit</button>` : ''}
           <button class="btn-author-launch" type="button" aria-label="${editable ? 'Launch' : 'Preview'} ${escapeHTML(title)}">${editable ? 'Launch' : 'Preview'}</button>
-          <button class="btn-author-share" type="button" aria-label="Share ${escapeHTML(title)}" title="Practice or exam link and QR code for students">Share</button>
+          <button class="btn-author-share" type="button" aria-label="Share with Students: ${escapeHTML(title)}" title="Practice or exam link and QR code for students">Share with Students</button>
           <button class="btn-author-more" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="More actions for ${escapeHTML(title)}" title="More actions">&#8943;</button>
         </div>
       </td>
@@ -402,7 +402,7 @@ function openAuthorRowMenu(button, kind, item) {
 
   const editable = canEditBank();
   const actions = [
-    { label: 'Share with students…', run: () => copyStudentLink(kind, item) },
+    { label: 'Share with Students…', run: () => copyStudentLink(kind, item) },
     { label: 'Download JSON', run: () => downloadItemJSON(item) }
   ];
   if (editable) {

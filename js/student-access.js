@@ -257,7 +257,7 @@ async function renderLabsPage() {
           <td>${accessSwitch('lab', l.id, !l.hidden, `Show ${l.title}`, can)}</td>
           <td class="ehrs-actions"><a class="app-btn small" href="${escapeHTML(Platform.LABS_SITE + l.path)}" target="_blank" rel="noopener">Open</a>
             <button type="button" class="app-btn small" data-access="lab-edit" data-id="${escapeHTML(l.id)}" ${can ? '' : 'disabled'}>Edit</button>
-            <button type="button" class="app-btn small primary" data-access="lab-share" data-id="${escapeHTML(l.id)}">Share</button></td>
+            <button type="button" class="app-btn small primary" data-access="lab-share" data-id="${escapeHTML(l.id)}">Share with Students</button></td>
         </tr>`).join('')}</tbody>
       </table>
       ${accessSavedLine()}
@@ -310,7 +310,7 @@ function renderValueResults() {
   document.getElementById('value-results').innerHTML = found.slice(0, 8).map(r => `<div class="access-row">
       <div class="access-main"><strong>${escapeHTML(r.name)}</strong><span>Code ${Platform.code('V', r.labref)}</span></div>
       <a class="app-btn small" href="${escapeHTML(`${Platform.VALUES}?test=${r.labref}`)}" target="_blank" rel="noopener">Open</a>
-      <button type="button" class="app-btn small primary" data-access="value-share" data-id="${escapeHTML(r.labref)}">Share</button>
+      <button type="button" class="app-btn small primary" data-access="value-share" data-id="${escapeHTML(r.labref)}">Share with Students</button>
     </div>`).join('')
     + (found.length > 8 ? `<p class="app-card-sub">And ${found.length - 8} more. Type more of the name.</p>` : '')
     || `<p class="app-card-sub">${accessState.valueSearch.trim() ? 'No test matches.' : 'Type the name of a test.'}</p>`;
@@ -321,7 +321,7 @@ function renderValuesPage() {
     <section class="app-card access-row">
       <div class="access-main"><strong>Whole list</strong><span>Show or hide it on the landing page in <button type="button" class="ehrs-link" data-nav-to="access">Student access</button>.</span></div>
       <a class="app-btn small" href="${escapeHTML(Platform.VALUES)}" target="_blank" rel="noopener">Open</a>
-      <button type="button" class="app-btn small primary" data-access="value-share" data-id="${Platform.VALUES_LIST_ID}">Share</button>
+      <button type="button" class="app-btn small primary" data-access="value-share" data-id="${Platform.VALUES_LIST_ID}">Share with Students</button>
     </section>
     <section class="app-card">
       <h2 class="app-card-title">One test</h2>

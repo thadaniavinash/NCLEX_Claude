@@ -187,7 +187,7 @@ function renderSetsStudio() {
           <div class="access-main"><h2 class="app-card-title">${escapeHTML(set.title)}</h2>
             <span>${escapeHTML(set.name)} · ${set.items.length} questions${review ? ` · ${review} to review` : ''} · code <strong class="access-code">${setCode(set)}</strong></span></div>
           <button type="button" class="app-btn" data-sets-act="preview" data-id="${id}">Preview</button>
-          <button type="button" class="app-btn primary" data-sets-act="share" data-id="${id}">Share</button>
+          <button type="button" class="app-btn primary" data-sets-act="share" data-id="${id}">Share with Students</button>
         </div>
         <div class="access-row">
           <button type="button" class="access-switch" role="switch" aria-checked="${all}" aria-label="Show in Practise: ${escapeHTML(set.title)}" data-sets-act="show" data-id="${id}" ${editable ? '' : 'disabled'}><span></span></button>
