@@ -1,0 +1,63 @@
+{
+  "id": "standalone_1785030000018",
+  "set": {
+    "id": "set_1021_u3_sata",
+    "order": 18,
+    "outcome": "Asthma"
+  },
+  "unit": "Unit 3 (Respiratory Disorders)",
+  "draft": true,
+  "title": "Unit 3 SATA 18: Life-threatening asthma",
+  "topic": "Unit 3 (Respiratory Disorders)",
+  "course": "NURS 1021",
+  "screens": [
+    {
+      "step": 1,
+      "question": {
+        "stem": "Based on the assessment and the laboratory results, which of the following findings indicate impending respiratory failure? <b>Select all that apply.</b>",
+        "type": "select_all",
+        "options": [
+          {
+            "text": "Cough that wakes the client at night",
+            "correct": false
+          },
+          {
+            "text": "Wheezes that are no longer audible, with very faint breath sounds",
+            "correct": true
+          },
+          {
+            "text": "New drowsiness",
+            "correct": true
+          },
+          {
+            "text": "Rise in the PaCO₂ from 0800 to 1000",
+            "correct": true
+          },
+          {
+            "text": "Ability to speak in full sentences",
+            "correct": false
+          },
+          {
+            "text": "Loud wheezes in all lung fields",
+            "correct": false
+          }
+        ],
+        "preamble": "The nurse is reassessing a client with a severe exacerbation of asthma at 1000.",
+        "explanation": "<p>In severe asthma the lungs are hyperinflated and every breath is hard work. When the respiratory muscles <b>tire</b>, ventilation falls, CO₂ accumulates and the wheeze disappears.</p><p><b>Correct</b></p><ul><li>(Option 2) A silent chest means that almost no air is moving.</li><li>(Option 3) Hypoxemia and CO₂ retention depress the brain.</li><li>(Option 4) The PaCO₂ is low early in an attack because of hyperventilation. A normal or rising value means that the client is tiring.</li></ul><p><b>Incorrect</b></p><ul><li>(Option 1) Nocturnal cough shows poor control, not respiratory failure.</li><li>(Option 5) This shows that the client has sufficient respiratory reserve.</li><li>(Option 6) Loud wheezes show that air is still moving.</li></ul><p class=\"rationale-table-title\"><b>PaCO₂ tells the story of a severe attack</b></p><table class=\"rationale-table\"><thead><tr><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">Stage</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">PaCO₂</th><th style=\"border: 1px solid #ccd8e0; padding: 8px; background: #0b2f57; color: #ffffff; text-align: left; vertical-align: top; font-weight: 700;\">What is happening</th></tr></thead><tbody><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Early</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Low</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The client hyperventilates and blows off CO₂</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Worsening</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">Normal</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The client is tiring. “Normal” is a warning sign</td></tr><tr><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #f3f5f7; color: #0b2f57; text-align: left; vertical-align: top; font-weight: 700;\">Respiratory failure</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">High</td><td style=\"border: 1px solid #ccd8e0; padding: 8px; background: #ffffff; color: #1e293b; text-align: left; vertical-align: top;\">The muscles are exhausted</td></tr></tbody></table><p class=\"rationale-table-note\">A quiet, sleepy client with asthma is worse, not better.</p><p class=\"rationale-strategy\"><b>Exam strategy:</b> On the NCLEX, a change toward “normal” can be bad news. Compare the trend, not one value.</p><p>Reading: <a href=\"https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/asthma\" target=\"_blank\" rel=\"noopener\">Merck Manual Professional Edition, Asthma</a></p>"
+      },
+      "leftContent": {
+        "tabs": [
+          {
+            "id": "labs",
+            "title": "Laboratory Results",
+            "content": "<table class=\"nclex-editor-table\" style=\"width:100%; border-collapse:collapse; margin:12px 0;\"><thead><tr><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">Laboratory Test and Reference Range</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">0800</th><th style=\"border:1px solid #ccd8e0; padding:8px; background:#025287; color:white; font-weight:600; text-align:left;\">1000</th></tr></thead><tbody><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>pH, arterial blood</b><br>7.38–7.46</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.48</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">7.31</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PCO₂, arterial blood</b><br>32–45 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">30 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">48 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>PO₂, arterial blood</b><br>83–116 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">74 mm Hg</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">56 mm Hg</td></tr><tr><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\"><b>Bicarbonate (HCO₃), arterial blood</b><br>22–27 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">22 mmol/L</td><td style=\"border:1px solid #ccd8e0; padding:8px; background:white; color:#1e293b;\">24 mmol/L</td></tr></tbody></table>"
+          }
+        ],
+        "intro": ""
+      }
+    }
+  ],
+  "disorder": "Unit 3 (Respiratory Disorders)",
+  "description": "",
+  "isStandalone": true
+}
