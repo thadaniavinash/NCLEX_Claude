@@ -36,6 +36,8 @@ window.Platform = (function () {
   const EHR = NCLEX + 'ehr/';
   const LABS_SITE = HOME + 'anatomy-physiology-virtual-labs/';
   const VALUES = LABS_SITE + 'lab-values/';
+  // The short address of each app, to give to students (folders of thadaniavinash.github.io that forward to the app).
+  const SHORT = { nclex: PUBLIC_HOME + 'nclex/', labs: PUBLIC_HOME + 'labs/', ehr: PUBLIC_HOME + 'ehr/', values: PUBLIC_HOME + 'lab-values/' };
 
   const DB_URL = 'https://wgnrcopjkylviiyllsgz.supabase.co';
   const DB_KEY = 'sb_publishable_yHZHAVA7OjJajQJfJ8zFAw_q2ld1l6M'; // the public key
@@ -277,6 +279,6 @@ window.Platform = (function () {
     });
   }
 
-  return { NAME, author, PUBLIC_HOME, HOME, NCLEX, EHR, LABS_SITE, VALUES, DB_URL, DB_KEY, APPS, VALUES_LIST_ID,
+  return { NAME, author, PUBLIC_HOME, HOME, NCLEX, EHR, LABS_SITE, VALUES, SHORT, DB_URL, DB_KEY, APPS, VALUES_LIST_ID,
     normalise, load, visibleApps, startPageOpen, codeBody, code, parseCode, shareUrl, loadLabs, applyLabSettings, resolve, bindCodeForm };
 })();

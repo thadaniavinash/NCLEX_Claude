@@ -8448,3 +8448,7 @@ html[data-theme="dark"] #editor-view figcaption { color: var(--text-muted) !impo
   #values-view .access-row .access-main { flex-basis: 100%; }
 }
 .access-main span .ehrs-link { display: inline; min-height: 0; padding: 0; }
+@media (max-width: 760px) {
+  .access-col .access-row:has(.access-address) { flex-wrap: wrap; }
+  .access-col .access-row:has(.access-address) .access-main { flex-basis: 100%; }
+}

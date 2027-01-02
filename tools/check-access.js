@@ -243,6 +243,20 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
       check(`landing, ${name}: the code box only`, (await tabs()).length === 0 && await student.isVisible('#code') && await student.isHidden('#apps'));
     }
     settings(() => {});
+    for (const [short, query, to] of [['/nclex/', '?code=C-7KD4M', '/NCLEX_Claude/'], ['/ehr/', '?class=AB2345', '/NCLEX_Claude/ehr/'],
+      ['/labs/', '', '/anatomy-physiology-virtual-labs/labs/'], ['/lab-values/', '?test=potassium-k-blood', '/anatomy-physiology-virtual-labs/lab-values/'], ['/404.html', '', '/404.html']]) {
+      const seen = [];
+      const note = r => { if (r.isNavigationRequest()) seen.push(r.url().slice(ROOT.length)); };
+      student.on('request', note);
+      await student.goto(`${ROOT}${short}${query}`, { waitUntil: 'load' });
+      await student.waitForTimeout(500);
+      student.off('request', note);
+      check(`short address ${short}${query} opens the app and keeps the rest`, seen.includes(to + query), seen.join(' '));
+    }
+    await student.route('**/EHR/*', async r => r.fulfill({ status: 404, contentType: 'text/html', body: await (await student.request.get(`${ROOT}/404.html`)).text() }));
+    await student.goto(`${ROOT}/EHR/?class=AB2345`);
+    await student.waitForURL(/NCLEX_Claude\/ehr\//);
+    check('a short address in capitals opens too', true);
     await student.goto(`${ROOT}/open/`);
     check('code-only page: no menu, no links', (await tabs()).length === 0 && (await student.$$('a')).length === 0);
     await student.fill('#code', 'nope');
@@ -322,7 +336,7 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   check('Overview: the switch saves, and only that app changes', db.row.value.apps.filter(a => a.on).map(a => a.id).join() === 'nclex,labs' && /On for students/.test(await card('Virtual labs').textContent()));
   await card('Simulated EHR').getByRole('button', { name: 'Share with Students: Simulated EHR' }).click();
   const shared = await studio.textContent('#share-dialog');
-  check('Overview: Share gives the public address, and says when the app is off', shared.includes('thadaniavinash.github.io/NCLEX_Claude/ehr') && /off for students/.test(shared), shared.slice(0, 200));
+  check('Overview: Share gives the public address, and says when the app is off', shared.includes('thadaniavinash.github.io/ehr') && /off for students/.test(shared), shared.slice(0, 200));
   await studio.keyboard.press('Escape');
   check('Overview: Open leads to the app', (await card('Simulated EHR').getByRole('link').getAttribute('href')).endsWith('/ehr/'));
   await card('Simulated EHR').getByRole('button', { name: 'Manage Simulated EHR' }).click();

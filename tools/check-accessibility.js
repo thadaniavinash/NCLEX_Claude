@@ -110,6 +110,7 @@ const SCENES = [
 if (ROOT) SCENES.push(
   ['Landing page', `${ROOT}/`, p => p.waitForTimeout(600)],
   ['Code-only page', `${ROOT}/open/`, p => p.waitForTimeout(400)],
+  ['Page not found', `${ROOT}/404.html`, p => p.waitForTimeout(400)],
 );
 
 /* ---- What runs inside the page ---- */

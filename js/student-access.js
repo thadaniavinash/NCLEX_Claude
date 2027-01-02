@@ -163,11 +163,12 @@ async function renderAccessPage() {
         </section>
         <section class="app-card">
           <h2 class="app-card-title">Addresses to give students</h2>
-          ${[['Landing page', '', 'The apps you switched on, and the code box'], ['Code-only page', 'open/', 'Only the code box, whatever is switched on']].map(([name, path, text]) => `
+          ${[['Landing page', '', 'The apps you switched on, and the code box'], ['Code-only page', 'open/', 'Only the code box, whatever is switched on'],
+            ...apps.map(a => [nameOf(a.id), Platform.SHORT[a.id].slice(Platform.PUBLIC_HOME.length), a.on ? 'Opens this app' : 'Off for students: asks for a code'])].map(([name, path, text]) => `
           <div class="access-row">
             <div class="access-main"><strong>${name}</strong><span>${text}</span><span class="access-address">${escapeHTML((Platform.PUBLIC_HOME + path).replace(/^https:\/\/|\/$/g, ''))}</span></div>
-            <button type="button" class="app-btn small" data-access="copy" data-id="${escapeHTML(Platform.PUBLIC_HOME + path)}">Copy</button>
-            <button type="button" class="app-btn small" data-access="qr" data-id="${escapeHTML(Platform.PUBLIC_HOME + path)}" data-name="${name}">QR code</button>
+            <button type="button" class="app-btn small" data-access="copy" data-id="${escapeHTML(Platform.PUBLIC_HOME + path)}" aria-label="Copy the address: ${name}">Copy</button>
+            <button type="button" class="app-btn small" data-access="qr" data-id="${escapeHTML(Platform.PUBLIC_HOME + path)}" data-name="${name}" aria-label="QR code: ${name}">QR code</button>
           </div>`).join('')}
         </section>
       </div>
@@ -231,7 +232,7 @@ async function onAccessClick(e) {
 function shareApp(id) {
   const name = Platform.APPS.find(a => a.id === id).name;
   const a = accessState.settings.apps.find(x => x.id === id);
-  openShareDialog(null, { name, address: SiteBar.appUrl(id).replace(Platform.HOME, Platform.PUBLIC_HOME),
+  openShareDialog(null, { name, address: Platform.SHORT[id],
     note: a.on ? '' : `${name} is off for students. Until you switch it on, this address asks them for a code from you.` });
 }
 
