@@ -65,7 +65,7 @@ function unitParts(unit) {
   const m = /^(Unit\s*\d+)\s*\((.*)\)\s*$/.exec(unit || '');
   if (m) return { num: m[1], name: m[2] };
   if (!unit || unit === 'Others') return { num: 'General practice', name: 'Not assigned to a unit' };
-  return { num: unit, name: NCLEX_TOPICS[unit] ? 'NCLEX topic' : '' };
+  return { num: unit, name: NCLEX_TOPICS[unit] ? 'NCLEX® topic' : '' };
 }
 
 function courseUnitKey(course, unit) {

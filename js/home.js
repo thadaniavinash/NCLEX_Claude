@@ -33,7 +33,7 @@ function renderAuthorPreviewNote(el) {
   const on = isAuthorPreview();
   el.classList.toggle('hidden', !on);
   if (!on) { el.innerHTML = ''; return; }
-  el.innerHTML = `<span><strong>Preview as a student.</strong> You are ${isAdminLoggedIn ? 'signed in as the author' : 'on your own computer'}, so nothing you do here is kept: sessions and progress last only until you close this tab.${studentPortalOpen ? '' : ' Students see this site without Practise until you switch on NCLEX prep (Student access).'}</span>`;
+  el.innerHTML = `<span><strong>Preview as a student.</strong> You are ${isAdminLoggedIn ? 'signed in as the author' : 'on your own computer'}, so nothing you do here is kept: sessions and progress last only until you close this tab.${studentPortalOpen ? '' : ' Students see this site without Practise until you switch on NCLEX® prep (Student access).'}</span>`;
 }
 
 // The sidebar's Practise entry says when it is not open yet.

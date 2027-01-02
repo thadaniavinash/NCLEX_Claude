@@ -308,7 +308,7 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   settings(off('values', 'ehr'));
   const menuOf = async p => { await p.waitForTimeout(700); return p.$$eval('.sb-menu a span:first-child', l => l.map(x => x.firstChild.textContent)).then(l => l.join()); };
   await student.goto(`${BASE}/index.html?t=menu`);
-  check('student: the Apps menu lists the apps switched on, and no studio', await menuOf(student) === 'Home,NCLEX prep,Virtual labs', await menuOf(student));
+  check('student: the Apps menu lists the apps switched on, and no studio', await menuOf(student) === 'Home,NCLEX® prep,Virtual labs', await menuOf(student));
   check('student: nothing about a sign-in is stored', await student.evaluate(() => !localStorage.getItem('cjl_author_here') && !sessionStorage.getItem('nclex_admin_session')));
   settings(off('labs', 'values', 'ehr'));
   await student.goto(`${BASE}/index.html?t=menu2`);
@@ -330,7 +330,7 @@ const off = (...ids) => v => v.apps.forEach(a => { if (ids.includes(a.id)) a.on 
   /* The studio's Overview: one card per app; and the grouped menu */
   const card = name => studio.locator(`.overview-app[aria-label="${name}"]`);
   await studio.waitForFunction(() => document.querySelectorAll('.overview-app').length === 4 && !/Counting/.test(document.getElementById('overview-apps').textContent));
-  check('Overview: a card per app, with its state and counts', /On for students/.test(await card('NCLEX prep').textContent()) && /Off for students/.test(await card('Virtual labs').textContent()) && /2 of 2 labs/.test(await card('Virtual labs').textContent()) && /scenarios shown/.test(await card('Simulated EHR').textContent()));
+  check('Overview: a card per app, with its state and counts', /On for students/.test(await card('NCLEX® prep').textContent()) && /Off for students/.test(await card('Virtual labs').textContent()) && /2 of 2 labs/.test(await card('Virtual labs').textContent()) && /scenarios shown/.test(await card('Simulated EHR').textContent()));
   await card('Virtual labs').getByRole('switch').click();
   await studio.waitForFunction(() => /Saved/.test(document.querySelector('#overview-apps .access-saved').textContent));
   check('Overview: the switch saves, and only that app changes', db.row.value.apps.filter(a => a.on).map(a => a.id).join() === 'nclex,labs' && /On for students/.test(await card('Virtual labs').textContent()));

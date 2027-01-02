@@ -63,7 +63,7 @@ const SHARE_MODES = [
   { mode: 'review', name: 'Practice', badge: 'Recommended for class',
     text: 'After each question students see whether they were right and the rationale. They can go back.' },
   { mode: 'test', name: 'Exam', badge: 'Before a midterm or final',
-    text: 'Like the NCLEX: no going back and no feedback until the end, then results and rationales.' }
+    text: 'Like the NCLEX®: no going back and no feedback until the end, then results and rationales.' }
 ];
 
 function shareStatusHTML(item, fromEditor) {
@@ -79,7 +79,7 @@ function shareStatusHTML(item, fromEditor) {
     notes.push({ tone: 'warn', text: 'The database could not be reached, so this is the backup copy. The link works for items saved in the database.' });
   }
   notes.push(isReadyForStudents(item)
-    ? { tone: 'info', text: 'Also in the practice sessions students build (when NCLEX prep is switched on).' }
+    ? { tone: 'info', text: 'Also in the practice sessions students build (when NCLEX® prep is switched on).' }
     : { tone: 'info', text: 'Hidden from practice sessions. Only students with the code or link can open it.' });
   return notes.map(n => `<p class="share-note ${n.tone}">${escapeHTML(n.text)}</p>`).join('');
 }
@@ -100,7 +100,7 @@ function openShareDialog(item, opts = {}) {
     foot: 'Each student\'s answers are saved on their own device, so a refresh or a closed tab does not lose them. Nothing is sent to you.'
   } : opts.set ? {
     item: opts.set, title: opts.set.title, kind: `${opts.set.items.length} questions`, code: setCode(opts.set),
-    notes: `<p class="share-note info">${opts.set.items.every(q => q.draft !== true) ? 'Also in the practice sessions students build (when NCLEX prep is switched on).' : 'Hidden from practice sessions. Only students with the code or link can open it.'}</p>`,
+    notes: `<p class="share-note info">${opts.set.items.every(q => q.draft !== true) ? 'Also in the practice sessions students build (when NCLEX® prep is switched on).' : 'Hidden from practice sessions. Only students with the code or link can open it.'}</p>`,
     codeText: 'One code for the whole set. Students type it on the landing page, then choose all the learning outcomes or only those you are practising today.',
     links: SHARE_MODES.map(m => ({ ...m, url: studentLink(opts.set, m.mode) })),
     foot: 'Each student\'s answers are saved on their own device. Nothing is sent to you.'

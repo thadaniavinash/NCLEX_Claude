@@ -63,7 +63,7 @@ function askExamTime() {
   document.getElementById('exam-start-options').innerHTML = fixed
     ? `<p>Your instructor set <strong>${minutesText(fixed)}</strong>. The clock starts when you press the button.</p>`
     : `<fieldset><legend>Time</legend>
-        ${option(standard, minutesText(standard), '2 minutes per question, close to the NCLEX pace', true)}
+        ${option(standard, minutesText(standard), '2 minutes per question, close to the NCLEX® pace', true)}
         ${option(extra, minutesText(extra), 'Extra time (one and a half times)', false)}
         ${option(0, 'No time limit', 'Exam conditions without a clock', false)}
       </fieldset>`;

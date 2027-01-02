@@ -373,7 +373,7 @@ function renderSessionTopicsList() {
         <div>
           <div class="topic-chip-name">
             ${escapeHTML(topic)}
-            ${course && course !== 'Others' ? `<span class="topic-course-tag ${course === 'NURS 1021' ? 'course-1021' : 'course-1017'}">${escapeHTML(course)}</span>` : (NCLEX_TOPICS[topic] ? '<span class="topic-course-tag">NCLEX topic</span>' : '')}
+            ${course && course !== 'Others' ? `<span class="topic-course-tag ${course === 'NURS 1021' ? 'course-1021' : 'course-1017'}">${escapeHTML(course)}</span>` : (NCLEX_TOPICS[topic] ? '<span class="topic-course-tag">NCLEX® topic</span>' : '')}
           </div>
           <div style="font-size: 11px; color: var(--text-subtle); font-weight: normal; margin-top: 1px;">${escapeHTML(desc)}</div>
         </div>
@@ -526,7 +526,7 @@ function updateSessionCountsAndBounds() {
   const launchBtnLabel = document.getElementById('launch-btn-label');
   if (launchBtnLabel) {
     launchBtnLabel.textContent = missing
-      || (sessionBuilderMode === 'review' ? 'Start Practice Session (Review Mode)' : 'Start NCLEX Exam Simulation (Test Mode)');
+      || (sessionBuilderMode === 'review' ? 'Start Practice Session (Review Mode)' : 'Start NCLEX® Exam Simulation (Test Mode)');
   }
 }
 
@@ -629,7 +629,7 @@ function startCompiledSession(selectedCaseStudies, selectedStandalone, mode, exa
 function buildCompiledSession(selectedCaseStudies, selectedStandalone, mode) {
   const compiledCase = {
     id: 'compiled_session_' + Date.now(),
-    title: mode === 'review' ? 'NCLEX Practice Session' : 'NextGen NCLEX Exam Simulation',
+    title: mode === 'review' ? 'NCLEX® Practice Session' : 'NextGen NCLEX® Exam Simulation',
     description: `A custom ${mode} testing session containing ${selectedCaseStudies.length} case studies and ${selectedStandalone.length} stand-alone questions.`,
     screens: []
   };

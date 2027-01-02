@@ -74,7 +74,7 @@ const NCLEX_TOPICS = {
   "Reduction of Risk Potential": "Monitoring for complications, tests, laboratory values, focused assessment",
   "Physiological Adaptation": "Acute and chronic illness, medical emergencies, hemodynamics"
 };
-const NCLEX_TOPICS_LABEL = 'NCLEX topics';
+const NCLEX_TOPICS_LABEL = 'NCLEX® topics';
 
 // The options of a unit list: a course's units, the NCLEX topics, or everything ('ALL').
 function unitOptionsHTML(course) {

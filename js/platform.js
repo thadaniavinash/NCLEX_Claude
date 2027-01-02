@@ -44,7 +44,7 @@ window.Platform = (function () {
   const TIMEOUT_MS = 6000;
 
   const APPS = [
-    { id: 'nclex', name: 'NCLEX prep' },
+    { id: 'nclex', name: 'NCLEX® prep' },
     { id: 'labs', name: 'Virtual labs' },
     { id: 'ehr', name: 'Simulated EHR' },
     { id: 'values', name: 'Lab values' }

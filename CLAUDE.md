@@ -376,6 +376,9 @@ lab, and one authoring site for everything. Plan and mock-ups approved by the us
 - **Old sites (step 4, 2 Jan 2027):** the user asked to hide them or put "Old" in their names. `/NCLEX/` and `/3D_Muscle_Labelling/` now show "Old: " before their names (title and heading only; nothing else touched).
   Renaming the repositories (to `NCLEX_Old`, `3D_Muscle_Labelling_Old`) can only be done by the user in GitHub's settings; once done, `404.html` of the front door sends the old addresses to `/nclex/` (links keep `?case=`) and to the chapter 11 lab.
 - The four-step plan for one site is complete.
+- **NCLEX® (user decision, 2 Jan 2027):** the registered symbol goes on app names, headings, labels and the **first** NCLEX or NCLEX-RN of each text (question, source credit, description, rationale), as in "NCLEX® prep",
+  "NCLEX®-style", "NCLEX-RN®"; not on later mentions in the same text, addresses or code. NCSBN's notice (`data-trademark`) is at the foot of every student page except the exam player. The bank: `drafts/build_registered_mark.py`
+  (run it again after adding items that name the NCLEX). The site is free and always will be (user).
 - Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
   and no description on the landing page; each app described as a whole.
 - Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's

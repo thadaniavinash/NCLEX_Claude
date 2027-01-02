@@ -7722,6 +7722,7 @@ input.home-open-input[aria-invalid="true"] { border-color: var(--danger-border);
 
 .home-foot strong { color: var(--text-muted); }
 .home-tm { font-size: var(--fs-xs); color: var(--text-subtle); max-width: 90ch; }
+.page-tm { margin: var(--space-8) auto 0; padding: 0 var(--space-4) var(--space-4); text-align: center; }
 
 @media (max-width: 980px) {
   .home-grid { grid-template-columns: minmax(0, 1fr); }

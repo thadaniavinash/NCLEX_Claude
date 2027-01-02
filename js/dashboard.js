@@ -298,7 +298,7 @@ function renderAuthorTable(kind) {
       ? `<span class="badge-course-1017">NURS 1017</span>`
       : item.course === 'NURS 1021'
         ? `<span class="badge-course-1021">NURS 1021</span>`
-        : `<span class="badge-course-other">${NCLEX_TOPICS[item.unit] ? 'NCLEX topic' : 'Unassigned'}</span>`;
+        : `<span class="badge-course-other">${NCLEX_TOPICS[item.unit] ? 'NCLEX® topic' : 'Unassigned'}</span>`;
     const unitBadge = `<span class="badge-unit">${escapeHTML(item.unit || item.topic || 'Others')}</span>`;
     let thirdColumn;
     if (kind === 'cases') {
