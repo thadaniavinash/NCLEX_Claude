@@ -3,7 +3,7 @@
 Context for working on **NCLEX_Claude**: an experimental copy of the NCLEX NGN Case Study Studio
 (nursing exam practice: unfolding case studies and stand-alone questions for NURS 1017 / NURS 1021).
 The original app lives in `thadaniavinash/NCLEX` with its own Supabase database. **Never modify the
-original repo or write to its database.** This repo was copied from the original at commit `a922452`.
+original repo or write to its database** (one exception, asked for by the user on 2 Jan 2027: "Old: " in front of its name in `index.html`). This repo was copied from the original at commit `a922452`.
 Work is committed and pushed directly to `main` here; GitHub Pages serves `main`.
 
 ## Hard rules
@@ -373,7 +373,9 @@ lab, and one authoring site for everything. Plan and mock-ups approved by the us
 - The button that gives students a code, link and QR code reads **"Share with Students"** everywhere in the studio (user decision, 1 Jan 2027), never just "Share": it gives no editing access.
 - **Short addresses (step 3, 2 Jan 2027):** `thadaniavinash.github.io/nclex/`, `/ehr/`, `/labs/`, `/lab-values/` (`Platform.SHORT`; folders in the front door repository that forward to the app and keep `?code=`, `?class=`, `?test=`).
   The studio gives these to students (Student access, Share with Students). `404.html` there forwards other capitals (`/EHR/`). `/NCLEX/` in capitals is still the old site: always write `/nclex/` in small letters.
-- Plan agreed with the user: steps 1 to 3 done; 4 = the user decides about the old `/NCLEX/` and `/3D_Muscle_Labelling/` sites.
+- **Old sites (step 4, 2 Jan 2027):** the user asked to hide them or put "Old" in their names. `/NCLEX/` and `/3D_Muscle_Labelling/` now show "Old: " before their names (title and heading only; nothing else touched).
+  Renaming the repositories (to `NCLEX_Old`, `3D_Muscle_Labelling_Old`) can only be done by the user in GitHub's settings; once done, `404.html` of the front door sends the old addresses to `/nclex/` (links keep `?case=`) and to the chapter 11 lab.
+- The four-step plan for one site is complete.
 - Design decision (user): one app at a time behind large tabs, NCLEX prep first; labs listed by chapter with small pictures
   and no description on the landing page; each app described as a whole.
 - Checks: `node tools/check-access.js` (CI). With a second address (a folder with the published layout: the front door's
